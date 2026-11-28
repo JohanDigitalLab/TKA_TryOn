@@ -336,7 +336,7 @@ export default function BossFightArena() {
   const [eliminated, setEliminated] = useState([]);
   const [impact, setImpact] = useState(null);
   const [muted, setMuted] = useState(false);
-  const { theme, toggleTheme } = useTheme();
+  const { theme } = useTheme();
   const [review, setReview] = useState(false);
   const [notice, setNotice] = useState(
     "Pilih jawaban yang tepat untuk menyerang!",

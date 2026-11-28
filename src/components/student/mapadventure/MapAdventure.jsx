@@ -869,7 +869,7 @@ function TopicTrail({ node, game }) {
 }
 export default function MapAdventure() {
   const game = useMapAdventure();
-  const { theme, toggleTheme } = useTheme();
+  const { theme } = useTheme();
   const dark = theme === "dark";
   const { selection, setSelection } = game;
   const [bag, setBag] = useState(false);

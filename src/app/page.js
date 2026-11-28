@@ -57,7 +57,7 @@ export default function HomeNewPage() {
   const router = useRouter();
   const [showLogin, setShowLogin] = useState(false);
   const [registerLevel, setRegisterLevel] = useState(null);
-  const { theme, toggleTheme } = useTheme();
+  const { theme } = useTheme();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -146,14 +146,6 @@ export default function HomeNewPage() {
             className="rounded-full border border-white/20 px-4 py-2.5 text-sm font-bold transition hover:border-cyan-300 hover:bg-white/10 sm:px-5"
           >
             Masuk
-          </button>
-          <button
-            type="button"
-            onClick={toggleTheme}
-            aria-label={`Aktifkan mode ${theme === "dark" ? "terang" : "gelap"}`}
-            className="rounded-full border border-white/20 px-3 py-2.5 text-sm transition hover:border-cyan-300 hover:bg-white/10"
-          >
-            {theme === "dark" ? "☀️" : "🌙"}
           </button>
         </div>
       </header>

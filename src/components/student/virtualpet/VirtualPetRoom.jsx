@@ -398,7 +398,7 @@ export default function VirtualPetRoom() {
   const { pet, loaded, session, profileXp, busy, error, tips, hideTips, updateTips, dismissTips, result, dismissResult, run } = useVirtualpetRoom();
   const [species, setSpecies] = useState("capybara");
   const [name, setName] = useState("Mochi");
-  const { theme, toggleTheme } = useTheme();
+  const { theme } = useTheme();
   const dark = theme === "dark";
   const [muted, setMuted] = useState(true);
   const [tab, setTab] = useState("Semua item");

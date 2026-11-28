@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 
- test('root layout mounts one global switch inside the shared provider for every route', () => {
+test('root layout mounts one global switch inside the shared provider for every route', () => {
   const layout = read('src/app/layout.js');
   assert.match(layout, /import ThemeToggle from "@\/components\/theme-toggle"/);
   assert.equal((layout.match(/<ThemeToggle\s*\/>/g) || []).length, 1);
@@ -40,22 +40,26 @@ test('ThemeProvider persists one shared session theme and mirrors it onto html.d
   assert.match(provider, /dataset\.tkaTheme = next/);
 });
 
-test('avatar submenu items share icons for Profil, theme, and Keluar', () => {
+test('avatar submenu retains profile and logout without a duplicate theme control', () => {
   const header = read('src/components/portal-header.js');
-  assert.match(header, /import \{ LogOut, Moon, Sun, UserRound \} from "lucide-react"/);
+  assert.match(header, /import \{ LogOut, UserRound \} from "lucide-react"/);
   assert.match(header, /<UserRound size=\{16\} aria-hidden="true" \/>/);
   assert.match(header, /<LogOut size=\{16\} aria-hidden="true" \/>/);
-  assert.match(header, /<(Sun|Moon) size=\{16\} aria-hidden="true" \/>/);
+  assert.doesNotMatch(header, /toggleTheme|useTheme|Mode Terang|Mode Gelap/);
 });
 
-test('portal header offers exactly one theme menu item that follows the active mode', () => {
-  const header = read('src/components/portal-header.js');
-  assert.match(header, /import \{ useTheme \} from "@\/components\/theme-provider"/);
-  assert.match(header, /const \{ theme, toggleTheme \} = useTheme\(\)/);
-  assert.match(header, /\{darkActive \? "Mode Terang" : "Mode Gelap"\}/);
-  assert.equal((header.match(/Mode Terang/g) || []).length, 1, 'only one light-mode label may exist');
-  assert.equal((header.match(/Mode Gelap/g) || []).length, 1, 'only one dark-mode label may exist');
-  assert.match(header, /onClick=\{\(\) => \{\s*toggleTheme\(\);\s*setMenuOpen\(false\);/);
+test('only the global switch consumes the theme mutation function', () => {
+  const paths = [
+    'src/app/page.js',
+    'src/app/student/challenge/page.js',
+    'src/components/portal-header.js',
+    'src/components/student/fightboss/BossFightArena.jsx',
+    'src/components/student/virtualpet/VirtualPetRoom.jsx',
+    'src/components/student/mapadventure/MapAdventure.jsx',
+  ];
+  for (const path of paths) {
+    assert.doesNotMatch(read(path), /toggleTheme|Mode Terang|Mode Gelap/, path);
+  }
 });
 
 test('game scope breadcrumbs reuse the shared portal dark palette', () => {
@@ -81,15 +85,14 @@ test('games share the session theme instead of private localStorage switches', (
   for (const [path, scope] of Object.entries(games)) {
     const source = read(path);
     assert.match(source, /import \{ useTheme \} from "@\/components\/theme-provider"/, path);
-    assert.match(source, /const \{ theme, toggleTheme \} = useTheme\(\)/, path);
+    assert.match(source, /const \{ theme \} = useTheme\(\)/, path);
     assert.match(source, new RegExp(`${scope}.*dark|dark.*${scope}`, 's'), path);
     assert.doesNotMatch(source, /setDark|setTheme\(|localStorage\.(get|set)Item\([^)]*theme/i, `${path} must not keep a private theme store`);
   }
 });
 
-test('the CBT header carries the same shared theme switcher', () => {
+test('CBT retains its finish action without a page-local theme button', () => {
   const challenge = read('src/app/student/challenge/page.js');
-  assert.match(challenge, /import \{ useTheme \} from "@\/components\/theme-provider"/);
-  assert.match(challenge, /const \{ theme, toggleTheme \} = useTheme\(\)/);
-  assert.match(challenge, /aria-label=\{theme === "dark" \? "Mode Terang" : "Mode Gelap"\}/);
+  assert.match(challenge, /onClick=\{\(\) => setShowConfirm\(true\)\}/);
+  assert.doesNotMatch(challenge, /useTheme|toggleTheme|<Sun|<Moon/);
 });
