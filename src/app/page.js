@@ -137,6 +137,7 @@ export default function HomeNewPage() {
           </div>
         </Link>
         <div className="flex items-center gap-2 sm:gap-3">
+          <span data-theme-slot className="flex shrink-0 items-center" />
           <span className="theme-muted hidden text-sm sm:inline">
             Sudah punya akun?
           </span>

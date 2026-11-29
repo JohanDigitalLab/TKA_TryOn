@@ -26,6 +26,7 @@ export default function PortalHeader({ displayName = "Siswa", signingOut = false
           </div>
         </Link>
         <nav aria-label="Navigasi portal" className="flex items-center gap-1 sm:gap-2">
+          <span data-theme-slot className="flex shrink-0 items-center" />
           <div className="relative">
             <button
               type="button"

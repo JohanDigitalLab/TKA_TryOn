@@ -11,15 +11,19 @@ test('root layout mounts one global switch inside the shared provider for every 
   assert.match(layout, /<ThemeProvider>\s*<ThemeToggle\s*\/>\s*\{children\}/);
 });
 
-test('global switch reserves a top-right toolbar row instead of covering profile controls', () => {
+test('global switch docks into visible header slots without a toolbar or overlay', () => {
   const toggle = read('src/components/theme-toggle.js');
-  assert.match(toggle, /data-global-theme-toolbar/);
-  assert.match(toggle, /min-h-16 shrink-0 justify-end/);
-  assert.match(toggle, /paddingRight: "max\(1rem, env\(safe-area-inset-right\)\)"/);
-  assert.match(toggle, /paddingTop: "max\(0\.5rem, env\(safe-area-inset-top\)\)"/);
-  assert.doesNotMatch(toggle, /createPortal|document\.body|\bfixed\b|\babsolute\b|z-\[/);
-  assert.match(toggle, /disabled=\{!ready\}/);
-  assert.match(toggle, /h-12 w-12/);
+  assert.match(toggle, /return createPortal\(/);
+  assert.match(toggle, /data-theme-slot/);
+  assert.match(toggle, /getClientRects\(\)\.length > 0/);
+  assert.match(toggle, /data-theme-fallback/);
+  assert.match(toggle, /observer\.disconnect\(\)/);
+  assert.doesNotMatch(toggle, /data-global-theme-toolbar|min-h-16|\bfixed\b|\babsolute\b|z-\[/);
+  assert.match(toggle, /h-11 w-11/);
+  for (const path of ['src/components/portal-header.js', 'src/app/page.js', 'src/app/student/challenge/page.js']) {
+    assert.match(read(path), /data-theme-slot/, path);
+  }
+  assert.match(read('src/components/site-footer.js'), /data-theme-fallback/);
 });
 
 test('global switch is keyboard accessible and shares the existing theme state', () => {
@@ -29,7 +33,7 @@ test('global switch is keyboard accessible and shares the existing theme state',
   assert.match(toggle, /onClick=\{toggleTheme\}/);
   assert.match(toggle, /aria-label=\{label\}/);
   assert.match(toggle, /focus-visible:/);
-  assert.doesNotMatch(toggle, /useState|localStorage|sessionStorage/);
+  assert.doesNotMatch(toggle, /localStorage|sessionStorage/);
 });
 
 test('ThemeProvider persists one shared session theme and mirrors it onto html.dark', () => {

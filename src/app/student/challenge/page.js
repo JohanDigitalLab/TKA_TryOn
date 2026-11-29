@@ -1069,6 +1069,7 @@ function ChallengeContent() {
           </div>
 
           <div className="flex items-center justify-end gap-2">
+          <span data-theme-slot className="flex shrink-0 items-center" />
           <button
             onClick={() => setShowConfirm(true)}
             disabled={isFinishing || saving}

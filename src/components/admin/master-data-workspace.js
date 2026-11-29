@@ -227,6 +227,7 @@ export default function MasterDataWorkspace({
             <p className="text-xs text-slate-400">ADMINISTRATION / MASTER DATA / {heading.toUpperCase()}</p>
             <h2 className="mt-1 text-xl font-bold">{heading}</h2>
           </div>
+          <span data-theme-slot className="ml-auto flex shrink-0 items-center" />
           <Link
             href="/admin"
             className={`${buttonClass} border border-slate-300 bg-white text-slate-700 hover:bg-slate-50`}
