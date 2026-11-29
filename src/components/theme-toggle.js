@@ -21,8 +21,8 @@ export default function ThemeToggle() {
       data-global-theme-toggle
       className="fixed z-[2147483647] flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-800 shadow-lg transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-500 dark:border-slate-600 dark:bg-slate-900 dark:text-amber-300 dark:hover:bg-slate-800"
       style={{
-        left: "max(1rem, env(safe-area-inset-left))",
-        bottom: "max(1rem, env(safe-area-inset-bottom))",
+        right: "max(1rem, env(safe-area-inset-right))",
+        top: "max(1rem, env(safe-area-inset-top))",
       }}
     >
       {dark ? <Sun size={22} aria-hidden="true" /> : <Moon size={22} aria-hidden="true" />}

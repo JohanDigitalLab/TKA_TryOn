@@ -17,8 +17,9 @@ test('global switch uses a body portal above page overlays and respects mobile s
   assert.match(toggle, /document\.body/);
   assert.match(toggle, /if \(!ready\) return null/);
   assert.match(toggle, /fixed z-\[2147483647\]/);
-  assert.match(toggle, /safe-area-inset-left/);
-  assert.match(toggle, /safe-area-inset-bottom/);
+  assert.match(toggle, /right: "max\(1rem, env\(safe-area-inset-right\)\)"/);
+  assert.match(toggle, /top: "max\(1rem, env\(safe-area-inset-top\)\)"/);
+  assert.doesNotMatch(toggle, /safe-area-inset-left|safe-area-inset-bottom/);
   assert.match(toggle, /h-12 w-12/);
 });
 
