@@ -71,9 +71,9 @@ export default function RootLayout({ children }) {
         suppressHydrationWarning
       >
         <ThemeProvider>
+          <ThemeToggle />
           {children}
           <SiteFooter />
-          <ThemeToggle />
         </ThemeProvider>
         <SpeedInsights />
       </body>

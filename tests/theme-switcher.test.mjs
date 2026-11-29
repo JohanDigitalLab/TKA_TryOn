@@ -8,18 +8,17 @@ test('root layout mounts one global switch inside the shared provider for every 
   const layout = read('src/app/layout.js');
   assert.match(layout, /import ThemeToggle from "@\/components\/theme-toggle"/);
   assert.equal((layout.match(/<ThemeToggle\s*\/>/g) || []).length, 1);
-  assert.match(layout, /<ThemeProvider>[\s\S]*<ThemeToggle\s*\/>[\s\S]*<\/ThemeProvider>/);
+  assert.match(layout, /<ThemeProvider>\s*<ThemeToggle\s*\/>\s*\{children\}/);
 });
 
-test('global switch uses a body portal above page overlays and respects mobile safe areas', () => {
+test('global switch reserves a top-right toolbar row instead of covering profile controls', () => {
   const toggle = read('src/components/theme-toggle.js');
-  assert.match(toggle, /return createPortal\(/);
-  assert.match(toggle, /document\.body/);
-  assert.match(toggle, /if \(!ready\) return null/);
-  assert.match(toggle, /fixed z-\[2147483647\]/);
-  assert.match(toggle, /right: "max\(1rem, env\(safe-area-inset-right\)\)"/);
-  assert.match(toggle, /top: "max\(1rem, env\(safe-area-inset-top\)\)"/);
-  assert.doesNotMatch(toggle, /safe-area-inset-left|safe-area-inset-bottom/);
+  assert.match(toggle, /data-global-theme-toolbar/);
+  assert.match(toggle, /min-h-16 shrink-0 justify-end/);
+  assert.match(toggle, /paddingRight: "max\(1rem, env\(safe-area-inset-right\)\)"/);
+  assert.match(toggle, /paddingTop: "max\(0\.5rem, env\(safe-area-inset-top\)\)"/);
+  assert.doesNotMatch(toggle, /createPortal|document\.body|\bfixed\b|\babsolute\b|z-\[/);
+  assert.match(toggle, /disabled=\{!ready\}/);
   assert.match(toggle, /h-12 w-12/);
 });
 
