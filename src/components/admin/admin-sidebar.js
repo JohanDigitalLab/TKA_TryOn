@@ -28,14 +28,14 @@ export default function AdminSidebar({ active, onSelect, beforeNavigate }) {
 
   return (
     <aside className="hidden w-64 shrink-0 bg-slate-950 text-white lg:block lg:min-h-screen">
-      <div className="border-b border-white/10 px-6 py-6">
-        <div className="flex items-center gap-3">
+      <div className="border-b border-white/10 px-4 py-6">
+        <div className="flex items-center gap-2">
           <BrandLogo className="h-12 w-14" />
 
           <div>
             <h1 className="text-lg font-bold tracking-wide">TKA TryOn</h1>
 
-            <p className="text-xs text-slate-400">SKILL ON • CONFIDENCE ON</p>
+            <p className="whitespace-nowrap text-[9px] leading-4 text-slate-400">SKILL ON • CONFIDENCE ON</p>
           </div>
         </div>
       </div>
