@@ -289,27 +289,12 @@ function MaterialReader({ material, game }) {
 function Quiz({ session, game }) {
   const [draft, setDraft] = useState({});
   const q = session.question;
-  const [retryFeedback, setRetryFeedback] = useState(null);
   const feedback = session.feedback;
   const readOnly = !!feedback;
-  // SecondChance appears only after a wrong answer or timeout has been locked.
-  const lockedWrong =
-    !!feedback && (feedback.correct === false || feedback.is_timeout === true);
-  const secondchanceUsed = session.tools.some(
-    (t) =>
-      t.tool === "secondchance" &&
-      (t.question_id === q?.id || t.question_index === session.index),
+  // SecondChance and Ganti soal are retired; every locked answer is final.
+  const visibleTools = TOOLS.filter(
+    (tool) => !(tool.id === "clue" && q?.has_clue === false),
   );
-  const visibleTools = TOOLS.filter((tool) => {
-    if (tool.id === "clue" && q?.has_clue === false) return false;
-    if (readOnly)
-      return (
-        lockedWrong &&
-        !secondchanceUsed &&
-        tool.id === "secondchance"
-      );
-    return tool.id !== "secondchance";
-  });
   const answerDraft = readOnly ? session.answer_payload || {} : draft;
   const hasNext = session.index < session.total - 1;
   const allHandled = session.total > 0 && session.answered === session.total;
@@ -353,12 +338,11 @@ function Quiz({ session, game }) {
   async function answer() {
     try {
       const answer_payload = buildAnswer(q, draft, effects);
-      const saved = await game.run(
-        "answer",
-        { attempt_id: session.attempt_id, question_id: q.id, answer_payload },
-        { retried: effects.retried },
-      );
-      if (saved?.answer?.retry) setRetryFeedback(saved.answer);
+      await game.run("answer", {
+        attempt_id: session.attempt_id,
+        question_id: q.id,
+        answer_payload,
+      });
     } catch (error) {
       game.reportError(error.message);
     }
@@ -431,7 +415,6 @@ function Quiz({ session, game }) {
               disabled={game.busy || expired || readOnly}
               onSelect={(i) => {
                 const code = visibleOptions[i].option_code;
-                setRetryFeedback(null);
                 setDraft((previous) => ({
                   option_codes:
                     q.type === "PG_TUNGGAL"
@@ -449,7 +432,6 @@ function Quiz({ session, game }) {
                 }));
               }}
               onCategory={(number, value) => {
-                setRetryFeedback(null);
                 setDraft((previous) => ({
                   category_answers: {
                     ...previous.category_answers,
@@ -464,13 +446,6 @@ function Quiz({ session, game }) {
               {effects.clue && (
                 <p className="mt-4 whitespace-pre-wrap rounded-xl bg-amber-100 p-4 text-amber-900">
                   💡 {effects.clue}
-                </p>
-              )}
-              {effects.secondchance && (
-                <p className="mt-3 text-sm text-indigo-600">
-                  {effects.retried
-                    ? "Jawaban pertama belum tepat. Satu kesempatan terakhir tersedia."
-                    : "Kesempatan kedua aktif untuk soal ini."}
                 </p>
               )}
             </>
@@ -541,7 +516,7 @@ function Quiz({ session, game }) {
             {game.error || game.notice}
           </p>
         )}
-        {(feedback || retryFeedback || effects.retried || expired) && (
+        {(feedback || expired) && (
           <p
             role="status"
             className={`rounded-xl p-3 text-sm font-bold ${feedback?.correct ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}`}
@@ -555,7 +530,7 @@ function Quiz({ session, game }) {
                     : "Jawaban salah. Tetap semangat!"}{" "}
                 Jawaban sudah dikunci.
               </>
-            ) : expired ? (
+            ) : (
               <>
                 Waktu habis. Pilihan dikunci; menunggu konfirmasi server.{" "}
                 {!game.busy && (
@@ -569,8 +544,6 @@ function Quiz({ session, game }) {
                   </button>
                 )}
               </>
-            ) : (
-              "Jawaban salah. Kesempatan kedua masih tersedia; timer tetap berjalan."
             )}
           </p>
         )}

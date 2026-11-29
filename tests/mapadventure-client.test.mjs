@@ -63,18 +63,19 @@ test('account switch while bridge is in flight prevents mutation dispatch', asyn
   await assert.rejects(f.client('buy', { tool: 'clue' }), { code: 'ACCOUNT_CHANGED' });
   assert.equal(f.calls.some(c => c[0] === 'buy'), false);
 });
-test('lost final secondchance answer is replayed identically only while question remains unchanged', async () => {
+test('a lost final answer is reconciled to its locked record and never resubmitted', async () => {
   let answered = false;
-  const retried = { ...active, session: { ...active.session, effects: { secondchance: true, retried: true } } };
+  const locked = { ...active, session: { ...active.session, feedback: { question_id: other, accepted: true, correct: false }, answer_payload: { option_codes: ['A'] } } };
   const f = fixture({ action: async action => {
     if (action === 'answer' && !answered) { answered = true; throw Error('network'); }
-    return { ok: true, userId: user, data: retried };
+    return { ok: true, userId: user, data: locked };
   } });
-  await assert.rejects(f.client('answer', payload, { retried: true }), /jawaban belum dihapus/);
-  await f.client('answer', { ...payload, answer_payload: { option_codes: ['B'] } }, { retried: true });
+  const result = await f.client('answer', payload);
+  assert.equal(result.session.feedback.accepted, true);
+  assert.match(result.notice, /dimuat ulang/);
   const answers = f.calls.filter(c => c[0] === 'answer');
-  assert.equal(answers.length, 2);
-  assert.deepEqual(answers[0][1], answers[1][1]);
+  assert.equal(answers.length, 1);
+  assert.deepEqual(answers[0][1], payload);
 });
 test('lost answer response reconciles advanced question instead of submitting twice', async () => {
   const advanced = { ...active, session: { ...active.session, question: { id: user } } };
@@ -84,10 +85,12 @@ test('lost answer response reconciles advanced question instead of submitting tw
   assert.equal(f.calls.filter(c => c[0] === 'answer').length, 1);
   assert.match(result.notice, /Koneksi terputus/);
 });
-test('lost secondchance response reconciles retried flag without turning retry into final answer', async () => {
-  const f = fixture({ action: async action => { if (action === 'answer') throw Error('network'); return { ok: true, userId: user, data: { ...active, session: { ...active.session, effects: { retried: true } } } }; } });
-  const result = await f.client('answer', payload, { retried: false });
-  assert.equal(result.session.effects.retried, true);
+test('committed locked answer reconciles without replaying a second final answer', async () => {
+  const locked = { ...active, session: { ...active.session, feedback: { question_id: other, accepted: true, correct: true }, answer_payload: { option_codes: ['A'] } } };
+  const f = fixture({ action: async action => { if (action === 'answer') throw Error('network'); return { ok: true, userId: user, data: locked }; } });
+  const result = await f.client('answer', payload);
+  assert.equal(result.session.feedback.accepted, true);
+  assert.equal(result.session.feedback.correct, true);
   assert.equal(f.calls.filter(c => c[0] === 'answer').length, 1);
 });
 test('uncommitted answer retry remains identical, preserving original draft payload', async () => {
@@ -163,16 +166,16 @@ test('gacha helper calls node-scoped server operation; freeze timed only and gra
   await openGachaChest(async (...args) => calls.push(args), user, 'golden');
   assert.deepEqual(calls, [['gacha', { nodeId: user, chestTier: 'golden' }]]);
   assert.deepEqual(STAGES.map(s => s.id), ['material', 'practice', 'sidequest', 'mysterychest', 'gatekeeper']);
+  assert.deepEqual(TOOLS.map(t => t.id), ['clue', 'fiftyfifty', 'freezetime']);
   assert.equal(TOOLS.find(t => t.id === 'freezetime').timedOnly, true);
   assert.equal(TOOLS.find(t => t.id === 'freezetime').price, 40);
-  assert.equal(TOOLS.find(t => t.id === 'secondchance').price, 80);
   assert.equal(STAGES.find(s => s.id === 'practice').requirement, 'Lulus: 3/3 benar (100%).');
   assert.equal(STAGES.find(s => s.id === 'sidequest').requirement, 'Lulus: 5/5 benar (100%).');
   assert.equal(STAGES.find(s => s.id === 'gatekeeper').requirement, 'Lulus: minimal 4/5 benar (80%).');
 });
-test('stage selection copy distinguishes sidequest priority and medium-only gatekeeper without changing pass thresholds', () => {
-  assert.equal(STAGES.find(s => s.id === 'sidequest').selection, '5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit. Ganti soal mengikuti aturan yang sama.');
-  assert.equal(STAGES.find(s => s.id === 'gatekeeper').selection, '5 soal hanya SEDANG. Tidak beralih ke MUDAH atau SUSAH/SULIT bila bank kurang. Ganti soal mengikuti aturan yang sama.');
+test('stage selection copy distinguishes sidequest priority and medium-only gatekeeper without retired replacement copy', () => {
+  assert.equal(STAGES.find(s => s.id === 'sidequest').selection, '5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit.');
+  assert.equal(STAGES.find(s => s.id === 'gatekeeper').selection, '5 soal hanya SEDANG. Tidak beralih ke MUDAH atau SUSAH/SULIT bila bank kurang.');
 });
 test('server-anchored countdown ignores device clock, clamps expiry and leaves practice untimed', () => {
  const s={stage:'sidequest',deadline_at:'2026-01-01T00:02:00Z',server_now:'2026-01-01T00:00:00Z',remaining_seconds:120};
@@ -252,7 +255,8 @@ test('UI integration contract: no demo bank/local progression, reading gate, act
   const map = readFileSync(new URL('../src/components/student/mapadventure/IslandMap.jsx', import.meta.url), 'utf8');
   assert.match(map, /islands.map/);
   assert.doesNotMatch(map, /Math\.random|localStorage|setProgress|answer_keys/);
-  for (const expected of ['state.subjects.map', 'state.wallet.points', 'state.status.stars', 'result.points', 'game.reward.tools', 'session.answered', 'effects.clue', 'effects.eliminated', 'effects.secondchance', 'effects.retried']) assert.ok(ui.includes(expected), expected);
+  for (const expected of ['state.subjects.map', 'state.wallet.points', 'state.status.stars', 'result.points', 'game.reward.tools', 'session.answered', 'effects.clue', 'effects.eliminated']) assert.ok(ui.includes(expected), expected);
+  assert.doesNotMatch(ui, /secondchance|skipreplace|retried|retryFeedback/);
   assert.match(ui, /session.stage !== "practice"/);
   assert.match(ui, /role="timer"/);
   assert.match(ui, /questionSecondsLeft\(session, performance.now\(\) - receivedAt\)/);

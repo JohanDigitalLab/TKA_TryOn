@@ -1172,7 +1172,7 @@ export default function VirtualPetRoom() {
                     Belajar untuk sahabatmu
                   </h2>
                 </div>
-                <p className="mt-3 text-sm leading-relaxed vp-muted">Soal acak lintas mata pelajaran sesuai jenjang, tanpa timer. Hadiah hanya jika minimal 80% benar (4/5 atau 8/10). Sesi aktif harus diselesaikan dan dilanjutkan setelah memuat ulang.</p>
+                <p className="mt-3 text-sm leading-relaxed vp-muted">Mata pelajaran dipilih secara acak sesuai jenjangmu, tanpa timer. Hadiah diberikan jika minimal 80% benar. Sesi yang belum selesai akan dilanjutkan saat kamu memilih mode tersebut kembali.</p>
                 {MODES.filter(mode => mode.id !== "PENYELAMATAN").map(mode => <button key={mode.id} disabled={busy || !pet} className="vp-btn mt-3 w-full flex-col bg-[var(--soft)] text-left" onClick={() => startQuiz(mode.id)}><span>{mode.label} · {mode.count} soal</span><span className="text-xs font-normal">{mode.reward}</span></button>)}
               </section>
             </motion.div>

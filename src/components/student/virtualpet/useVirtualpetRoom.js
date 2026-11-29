@@ -52,8 +52,11 @@ export default function useVirtualpetRoom() {
           const reviewSession = action === "finish" ? latest.current?.session : null;
           const data = await client.current(action, payload);
           if (!mounted.current || generation.current !== version) return resolve(null);
-          latest.current = data;
-          setState(data);
+          const nextData = action === "settings" && latest.current?.session && !data.session
+            ? { ...data, session: latest.current.session }
+            : data;
+          latest.current = nextData;
+          setState(nextData);
           setHideTips(data.settings.SHOW_TIPS === "0");
           if (!tipsSeen.current) {
             tipsSeen.current = true;

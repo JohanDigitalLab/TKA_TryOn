@@ -39,6 +39,12 @@ ALTER TABLE public.question_versions
   ADD COLUMN IF NOT EXISTS clue text;
 ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS xp_score int NOT NULL DEFAULT 0;
 
+-- Add tryout_counter and gamification_counter to public.profiles.
+-- Safe to run repeatedly in Supabase SQL Editor.
+ALTER TABLE public.profiles
+  ADD COLUMN IF NOT EXISTS tryout_counter int NOT NULL DEFAULT 0,
+  ADD COLUMN IF NOT EXISTS gamification_counter int NOT NULL DEFAULT 0;
+
 CREATE TABLE IF NOT EXISTS public.virtual_pets (
   id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
   user_id uuid NOT NULL,
@@ -50,6 +56,9 @@ CREATE TABLE IF NOT EXISTS public.virtual_pets (
   hydration int NOT NULL DEFAULT 100,
   hunger int NOT NULL DEFAULT 100,
   happiness int NOT NULL DEFAULT 100,
+  quiz_attempt_id uuid,
+  hots_attempt_id uuid,
+  saving_attempt_id uuid,
   last_updated_at timestamp,
   is_active bool NOT NULL DEFAULT true
 );
@@ -138,9 +147,7 @@ CREATE TABLE IF NOT EXISTS public.map_adventure_tools (
   user_id uuid NOT NULL,
   clue int NOT NULL DEFAULT 0,
   freezetime int NOT NULL DEFAULT 0,
-  fiftyfifty int NOT NULL DEFAULT 0,
-  skipreplace int NOT NULL DEFAULT 0,
-  secondchance int NOT NULL DEFAULT 0
+  fiftyfifty int NOT NULL DEFAULT 0
 );
 
 -- exam_attempt_answers.is_timeout: bool NOT NULL, DEFAULT false (penanda jawaban

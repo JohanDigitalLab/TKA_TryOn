@@ -13,8 +13,9 @@ export function validPayload(action, payload) {
   if (action === "adopt") return keys(payload, ["pet_type", "pet_name"]) && text(payload.pet_type, 50) && text(payload.pet_name, 50);
   if (action === "feed") return keys(payload, ["item"]) && ITEMS.includes(payload.item);
   if (action === "start") return keys(payload, ["scenario"]) && ["KUIZ", "HOTS", "PENYELAMATAN"].includes(payload.scenario);
-  // 15 remains accepted only for pre-migration sessions; SQL enforces frozen pool size.
-  if (action !== "finish" || !keys(payload, ["attempt_id", "answers"]) || !UUID.test(payload.attempt_id) || !Array.isArray(payload.answers) || ![5, 10, 15].includes(payload.answers.length)) return false;
+  // Allow 1..15 answers so partial question pools (<5 or <10) and legacy 15-question sessions work;
+  // SQL enforces exact match against the frozen session pool length.
+  if (action !== "finish" || !keys(payload, ["attempt_id", "answers"]) || !UUID.test(payload.attempt_id) || !Array.isArray(payload.answers) || payload.answers.length < 1 || payload.answers.length > 15) return false;
   const ids = new Set();
   return payload.answers.every(answer => {
     if (!keys(answer, ["question_id", "answer_payload"]) || !UUID.test(answer.question_id) || ids.has(answer.question_id)) return false;
@@ -31,6 +32,11 @@ function safeError(error) {
   if (error?.code === "42501") return "Akses VirtualPet ditolak. Periksa akun dan sesi login.";
   if (error?.code === "22023" || error?.code === "22P02") return "Jawaban atau perintah tidak valid. Periksa semua jawaban lalu coba lagi.";
   if (error?.code === "P0001") {
+    if (error.message === "No published questions available") return "Soal belum tersedia untuk mata pelajaran yang terpilih. Silakan coba lagi nanti.";
+    const empty = /^Soal published valid belum tersedia untuk (KUIZ|HOTS|PENYELAMATAN) pada mata pelajaran ([A-Za-z0-9_-]{1,50}) jenjang (sd|smp|sma)$/.exec(error.message || "");
+    if (empty) return "Soal belum tersedia untuk mata pelajaran yang terpilih. Silakan coba lagi nanti.";
+    const noSubject = /^Subject unavailable for education level (sd|smp|sma)$/.exec(error.message || "");
+    if (noSubject) return "Mata pelajaran untuk jenjangmu belum tersedia.";
     const match = /^Soal published valid tidak cukup untuk (KUIZ|HOTS|PENYELAMATAN): dibutuhkan (5|10|15), tersedia (\d{1,2}) pada jenjang (sd|smp|sma)$/.exec(error.message || "");
     if (match) return `Soal belum cukup: diperlukan ${match[2]}, tersedia ${match[3]}. Silakan coba lagi nanti.`;
     if (error.message === "Rescue requires a fainted pet") return "Misi penyelamatan hanya tersedia saat pet pingsan.";

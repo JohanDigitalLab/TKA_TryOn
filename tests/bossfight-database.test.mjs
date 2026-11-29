@@ -1,10 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
 // Optional isolated PostgreSQL WASM; no network database, no live credentials.
-const modulePath = process.env.BOSSFIGHT_PGLITE_MODULE;
+const defaultPglite = 'C:/Users/Yoga 7/AppData/Local/npm-cache/_npx/5451a941ffe99421/node_modules/@electric-sql/pglite/dist/index.js';
+const modulePath = process.env.BOSSFIGHT_PGLITE_MODULE || (existsSync(defaultPglite) ? defaultPglite : undefined);
 test('BossFight PostgreSQL integration: real RPC, helpers and persistence', { skip: !modulePath }, async (t) => {
   const { PGlite } = await import(pathToFileURL(modulePath).href);
   const db = new PGlite();
@@ -44,6 +46,8 @@ test('BossFight PostgreSQL integration: real RPC, helpers and persistence', { sk
   `);
   const stage1 = await readFile(new URL('../docs/database/migration-stage-1.sql', import.meta.url), 'utf8');
   await db.exec(stage1.slice(stage1.indexOf('CREATE OR REPLACE FUNCTION private.exam_answer_payload_is_valid'), stage1.indexOf('REVOKE ALL ON FUNCTION private.exam_answer_payload_is_valid')));
+  await db.exec(await readFile(new URL('../docs/database/migration-category-answer-case-insensitive.sql', import.meta.url), 'utf8'));
+  await db.exec(await readFile(new URL('../docs/database/migration-gamification-common.sql', import.meta.url), 'utf8'));
   const generic = await readFile(new URL('../docs/database/migration_generic_exam_attempt.sql', import.meta.url), 'utf8');
   await db.exec(generic);
   await db.exec(generic); // canonical generic RPCs redeploy cleanly.
@@ -160,8 +164,8 @@ test('BossFight PostgreSQL integration: real RPC, helpers and persistence', { sk
   assert.ok(s.questions.every(q => !records.some(r => r.question_id === q.id)));
   while (!s.terminal) s = await rpc('batch', { attempt_id: s.attempt_id, records: [record(s, false)] });
   await rpc('finish', { attempt_id: s.attempt_id });
-  // All three actual question types and published/education/estimate filters.
-  await db.exec(`UPDATE question_versions SET estimate_minutes=6;
+  // All three actual question types and published/education filters via get_gamification_questions.
+  await db.exec(`UPDATE questions SET question_status='DRAFT';
     INSERT INTO questions(id,subject_code,education_level_id,question_status,question_type) VALUES
      ('33333333-3333-3333-3333-333333333333','mat-sd','sd','PUBLISHED','PGK_KATEGORI'),
      ('44444444-4444-4444-4444-444444444444','mat-sd','sd','PUBLISHED','PGK_MA'),

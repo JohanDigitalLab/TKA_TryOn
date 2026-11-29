@@ -43,9 +43,9 @@ test('migration declares critical security and atomic persistence invariants', a
   const sql = await readFile(new URL('../docs/database/migration-bossfight.sql', import.meta.url), 'utf8');
   assert.ok(!/service_role/i.test(sql));
   assert.equal((sql.match(/SECURITY DEFINER/g) || []).length, (sql.match(/SET search_path=pg_catalog/g) || []).length);
-  for (const pattern of [/pg_advisory_xact_lock/, /FOR UPDATE/, /private\.exam_answer_is_correct/, /estimate_minutes<=5/, /version_status='PUBLISHED'/, /question_status='PUBLISHED'/, /bossfight_one_active/, /s\.result IS NOT NULL/, /pos>n/, /pos<n/, /Answer already locked/, /Session not terminal/, /s\.combo\[actor\]>=3 THEN 30 ELSE 20/, /least\(100,s\.hp\[actor\]\+20\)/, /s\.correct\*2>n/, /xp_score=xp_score\+xp/, /REVOKE ALL ON private\.bossfight_sessions/]) assert.match(sql, pattern);
+  for (const pattern of [/pg_advisory_xact_lock/, /FOR UPDATE/, /public\.get_gamification_questions/, /public\.submit_gamification_attempt/, /private\.gamification_grade_frozen/, /bossfight_one_active/, /s\.result IS NOT NULL/, /pos>n/, /pos<n/, /Answer already locked/, /Session not terminal/, /s\.combo\[actor\]>=3 THEN 30 ELSE 20/, /least\(100,s\.hp\[actor\]\+20\)/, /s\.correct\*2>n/, /xp_score=xp_score\+xp/, /REVOKE ALL ON private\.bossfight_sessions/]) assert.match(sql, pattern);
   assert.doesNotMatch(sql, /CREATE OR REPLACE FUNCTION public\.(submit_exam_attempt|save_exam_answer|resume_exam_attempt)/);
-  assert.ok(sql.indexOf("IF p_action='finish' THEN") < sql.indexOf('INSERT INTO public.exam_attempt_questions'));
+  assert.ok(sql.indexOf("IF p_action='finish' THEN") < sql.indexOf('public.submit_gamification_attempt'));
   const generic = await readFile(new URL('../docs/database/migration_generic_exam_attempt.sql', import.meta.url), 'utf8');
   assert.equal((generic.match(/CREATE OR REPLACE FUNCTION public\.(submit_exam_attempt|save_exam_answer|resume_exam_attempt)/g) || []).length, 3);
   assert.equal((generic.match(/RAISE EXCEPTION 'Use BossFight endpoint'/g) || []).length, 3);

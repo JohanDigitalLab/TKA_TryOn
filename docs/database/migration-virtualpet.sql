@@ -1,10 +1,44 @@
 -- MANUAL DEPLOY ONLY. See ../virtualpet-deployment.md. Never connect/apply automatically.
+-- Requires migration-gamification-foundation.sql + migration-gamification-common.sql.
 -- Foundation remains authoritative: type/name/xp_score map to pet_type/pet_name/xp.
 BEGIN;
 SET LOCAL lock_timeout = '10s';
 SET LOCAL statement_timeout = '120s';
 
 ALTER TABLE public.exam_attempts ALTER COLUMN attempt_type TYPE varchar(20);
+ALTER TABLE public.virtual_pets
+  ADD COLUMN IF NOT EXISTS quiz_attempt_id uuid,
+  ADD COLUMN IF NOT EXISTS hots_attempt_id uuid,
+  ADD COLUMN IF NOT EXISTS saving_attempt_id uuid;
+
+-- Exclude VirtualPet from any legacy per-subject active exam uniqueness index so
+-- per-scenario sessions (KUIZ/HOTS/PENYELAMATAN) and regular CBT attempts never collide.
+DO $$
+DECLARE legacy record; definition text;
+BEGIN
+  SELECT i.indexrelid, i.indisunique, i.indisvalid,
+    pg_get_indexdef(i.indexrelid) AS ddl,
+    pg_get_expr(i.indpred, i.indrelid) AS predicate,
+    EXISTS(SELECT 1 FROM pg_constraint c WHERE c.conindid = i.indexrelid) AS constrained
+  INTO legacy
+  FROM pg_index i JOIN pg_class c ON c.oid = i.indexrelid
+  WHERE i.indrelid = 'public.exam_attempts'::regclass
+    AND c.relname = 'uq_exam_attempts_active_user_grade_subject';
+  IF FOUND THEN
+    IF NOT legacy.indisunique OR NOT legacy.indisvalid OR legacy.predicate IS NULL OR legacy.constrained THEN
+      RAISE EXCEPTION 'Unexpected legacy active exam index; operator review required';
+    END IF;
+    IF position('VIRTUALPET' IN upper(legacy.predicate)) = 0 THEN
+      definition := left(legacy.ddl, strpos(legacy.ddl, ' WHERE ') - 1);
+      IF strpos(legacy.ddl, ' WHERE ') = 0 THEN
+        RAISE EXCEPTION 'Unexpected legacy active exam index definition';
+      END IF;
+      EXECUTE 'DROP INDEX public.uq_exam_attempts_active_user_grade_subject';
+      EXECUTE definition || ' WHERE (' || legacy.predicate || ') AND upper(coalesce(gamification_app, '''')) <> ''VIRTUALPET''';
+    END IF;
+  END IF;
+END $$;
+
 -- Fail closed on existing duplicates; never discard pets or inventory silently.
 CREATE UNIQUE INDEX IF NOT EXISTS virtualpet_one_active_pet
   ON public.virtual_pets(user_id) WHERE is_active;
@@ -39,12 +73,17 @@ CREATE TABLE IF NOT EXISTS private.virtualpet_sessions (
   result jsonb,
   writing_results boolean NOT NULL DEFAULT false
 );
-CREATE UNIQUE INDEX IF NOT EXISTS virtualpet_one_active_session
-  ON private.virtualpet_sessions(user_id) WHERE result IS NULL;
+DROP INDEX IF EXISTS private.virtualpet_one_active_session;
+CREATE UNIQUE INDEX IF NOT EXISTS virtualpet_active_scenario_session
+  ON private.virtualpet_sessions(user_id,scenario) WHERE result IS NULL;
 ALTER TABLE private.virtualpet_config ENABLE ROW LEVEL SECURITY;
 ALTER TABLE private.virtualpet_decay ENABLE ROW LEVEL SECURITY;
 ALTER TABLE private.virtualpet_sessions ENABLE ROW LEVEL SECURITY;
 REVOKE ALL ON private.virtualpet_config,private.virtualpet_decay,private.virtualpet_sessions FROM PUBLIC,anon,authenticated;
+
+-- Retire legacy per-game pool helpers replaced by public.get_gamification_questions.
+DROP FUNCTION IF EXISTS private.virtualpet_pool(text,text,integer);
+DROP FUNCTION IF EXISTS private.virtualpet_pool(text,text,text,integer);
 
 CREATE OR REPLACE FUNCTION private.virtualpet_status(p_hunger integer,p_hydration integer,p_happiness integer)
 RETURNS text LANGUAGE sql IMMUTABLE SET search_path=pg_catalog AS $$
@@ -103,8 +142,7 @@ BEGIN
   RETURN jsonb_build_object('SHOW_TIPS',val);
 END $$;
 
--- Snapshot-only grading: never reads mutable question/option/key tables.
--- Throws on malformed/incomplete answers, returns false only for a valid wrong answer.
+-- Strict complete-answer snapshot validator/grader shared with MapAdventure per-question checks.
 CREATE OR REPLACE FUNCTION private.virtualpet_grade(p_question jsonb,p_answer jsonb) RETURNS boolean
 LANGUAGE plpgsql IMMUTABLE SET search_path=pg_catalog AS $$
 DECLARE codes jsonb; cats jsonb; item jsonb; k text; val text; correct boolean:=true;
@@ -143,79 +181,27 @@ BEGIN
   RAISE EXCEPTION 'Unsupported question type' USING ERRCODE='22023';
 END $$;
 
-CREATE OR REPLACE FUNCTION private.virtualpet_pool(p_level text,p_scenario text,p_count integer) RETURNS jsonb
-LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
-DECLARE pool jsonb;
-BEGIN
-  WITH candidates AS MATERIALIZED (
-    SELECT q.id, q.question_type, upper(btrim(q.difficulty)) difficulty,v.estimate_minutes,
-      jsonb_build_object('id',q.id,'version',v.id,'type',q.question_type,'text',v.question_text,
-        'instruction',v.instruction,'subject',q.subject_name,'difficulty',q.difficulty,'estimate_minutes',v.estimate_minutes,
-        'stimulus',(SELECT jsonb_build_object('title',s.title,'content_text',s.content_text,'file_url',s.file_url,'media_description',s.media_description)
-          FROM public.question_stimuli s WHERE s.id=v.stimulus_id),
-        'options',coalesce((SELECT jsonb_agg(jsonb_build_object('option_code',o.option_code,'option_text',o.option_text) ORDER BY o.option_order,o.option_code)
-          FROM public.question_options o WHERE o.question_version_id=v.id),'[]'),
-        'category_items',coalesce((SELECT jsonb_agg(jsonb_build_object('item_number',c.item_number,'item_text',c.item_text,'category_label',c.category_label) ORDER BY c.item_number)
-          FROM public.question_category_items c WHERE c.question_version_id=v.id),'[]'),
-        'answer_keys',jsonb_build_object(
-          'option_codes',coalesce((SELECT jsonb_agg(o.option_code ORDER BY o.option_code) FROM public.question_options o WHERE o.question_version_id=v.id AND o.is_correct),'[]'),
-          'category_answers',coalesce((SELECT jsonb_object_agg(c.item_number::text,c.correct_category) FROM public.question_category_items c WHERE c.question_version_id=v.id),'{}'))
-      ) doc
-    FROM public.questions q
-    JOIN LATERAL(SELECT * FROM public.question_versions WHERE question_id=q.id AND version_status='PUBLISHED'
-      ORDER BY version_number DESC,id DESC LIMIT 1) v ON true
-    WHERE lower(btrim(q.education_level_id))=p_level AND q.question_status='PUBLISHED'
-      AND q.question_type IN('PG_TUNGGAL','PGK_MA','PGK_KATEGORI')
-  ), usable AS (
-    SELECT * FROM candidates WHERE CASE WHEN question_type IN('PG_TUNGGAL','PGK_MA') THEN
-      jsonb_array_length(doc->'options')>=2
-      AND (SELECT count(DISTINCT o->>'option_code') FROM jsonb_array_elements(doc->'options') o)=jsonb_array_length(doc->'options')
-      AND NOT EXISTS(SELECT 1 FROM jsonb_array_elements(doc->'options') o WHERE nullif(btrim(o->>'option_code'),'') IS NULL)
-      AND CASE WHEN question_type='PG_TUNGGAL' THEN jsonb_array_length(doc->'answer_keys'->'option_codes')=1
-        ELSE jsonb_array_length(doc->'answer_keys'->'option_codes')>=1 END
-    ELSE jsonb_array_length(doc->'category_items')>0
-      AND (SELECT count(DISTINCT c->>'item_number') FROM jsonb_array_elements(doc->'category_items') c)=jsonb_array_length(doc->'category_items')
-      AND NOT EXISTS(SELECT 1 FROM jsonb_array_elements(doc->'category_items') c WHERE
-        nullif(btrim(doc->'answer_keys'->'category_answers'->>(c->>'item_number')),'') IS NULL
-        OR NOT EXISTS(SELECT 1 FROM regexp_split_to_table(c->>'category_label','\s*/\s*') allowed
-          WHERE upper(btrim(allowed))=upper(btrim(doc->'answer_keys'->'category_answers'->>(c->>'item_number'))))) END
-  ), chosen AS (
-    -- Only HOTS may fall back to the remaining valid bank. Other scenarios
-    -- require the easy/medium AND <=5-minute intersection, or fail exact count.
-    SELECT doc FROM usable
-    WHERE p_scenario='HOTS' OR (difficulty IN('MUDAH','SEDANG') AND estimate_minutes<=5)
-    ORDER BY CASE WHEN p_scenario='HOTS' AND coalesce(difficulty='SULIT' OR estimate_minutes>5,false)
-      THEN 0 ELSE 1 END,random()
-    LIMIT p_count
-  )
-  SELECT coalesce(jsonb_agg(doc ORDER BY random()),'[]') INTO pool FROM chosen;
-  IF jsonb_array_length(pool)<>p_count THEN
-    RAISE EXCEPTION 'Soal published valid tidak cukup untuk %: dibutuhkan %, tersedia % pada jenjang %',p_scenario,p_count,jsonb_array_length(pool),p_level USING ERRCODE='P0001';
-  END IF;
-  RETURN pool;
-END $$;
-
 -- Both old and new membership are protected. No GUC supplied by a client is trusted.
--- Only the private session write window can authorize writes, including initial INSERT.
+-- Only the private session write window can authorize writes, including initial INSERT and common submit RPC.
 CREATE OR REPLACE FUNCTION private.virtualpet_guard_exam() RETURNS trigger
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE ids uuid[]:='{}'; aid uuid; tagged boolean:=false; s private.virtualpet_sessions%ROWTYPE;
 BEGIN
   IF TG_TABLE_NAME='exam_attempts' THEN
-    IF TG_OP<>'INSERT' THEN ids:=array_append(ids,OLD.id); tagged:=OLD.gamification_app='VIRTUALPET'; END IF;
-    IF TG_OP<>'DELETE' THEN ids:=array_append(ids,NEW.id); tagged:=coalesce(tagged,false) OR NEW.gamification_app='VIRTUALPET'; END IF;
+    IF TG_OP<>'INSERT' THEN ids:=array_append(ids,OLD.id); tagged:=upper(btrim(coalesce(OLD.gamification_app,'')))='VIRTUALPET'; END IF;
+    IF TG_OP<>'DELETE' THEN ids:=array_append(ids,NEW.id); tagged:=coalesce(tagged,false) OR upper(btrim(coalesce(NEW.gamification_app,'')))='VIRTUALPET'; END IF;
   ELSE
     IF TG_OP<>'INSERT' THEN ids:=array_append(ids,OLD.attempt_id); END IF;
     IF TG_OP<>'DELETE' THEN ids:=array_append(ids,NEW.attempt_id); END IF;
   END IF;
   FOREACH aid IN ARRAY ids LOOP
     SELECT * INTO s FROM private.virtualpet_sessions WHERE attempt_id=aid;
-    IF FOUND OR coalesce(tagged,false) OR EXISTS(SELECT 1 FROM public.exam_attempts WHERE id=aid AND gamification_app='VIRTUALPET') THEN
+    IF FOUND OR coalesce(tagged,false) OR EXISTS(SELECT 1 FROM public.exam_attempts WHERE id=aid AND upper(btrim(coalesce(gamification_app,'')))='VIRTUALPET') THEN
       IF s.attempt_id IS NULL OR NOT s.writing_results OR s.result IS NOT NULL OR s.user_id IS DISTINCT FROM auth.uid() OR TG_OP='DELETE' THEN
         RAISE EXCEPTION 'Use VirtualPet RPC; exam snapshot is immutable' USING ERRCODE='42501'; END IF;
       IF TG_TABLE_NAME='exam_attempts' THEN
         IF NEW.id<>s.attempt_id OR NEW.user_id<>s.user_id OR NEW.attempt_type<>'GAMIFICATION'
-          OR NEW.gamification_app IS DISTINCT FROM 'VIRTUALPET' OR NEW.deadline_at IS NOT NULL THEN
+          OR upper(btrim(coalesce(NEW.gamification_app,'')))<>'VIRTUALPET' OR NEW.deadline_at IS NOT NULL THEN
           RAISE EXCEPTION 'Invalid VirtualPet exam identity' USING ERRCODE='42501'; END IF;
       END IF;
     END IF;
@@ -231,7 +217,7 @@ DROP TRIGGER IF EXISTS virtualpet_guard ON public.exam_attempt_answers;
 CREATE TRIGGER virtualpet_guard BEFORE INSERT OR UPDATE OR DELETE ON public.exam_attempt_answers FOR EACH ROW EXECUTE FUNCTION private.virtualpet_guard_exam();
 REVOKE TRUNCATE ON public.exam_attempts,public.exam_attempt_questions,public.exam_attempt_answers FROM PUBLIC,anon,authenticated;
 
-CREATE OR REPLACE FUNCTION private.virtualpet_state() RETURNS jsonb
+CREATE OR REPLACE FUNCTION private.virtualpet_state(p_attempt uuid) RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE p public.virtual_pets%ROWTYPE; cfg jsonb; pet jsonb; inv jsonb; active jsonb;
 BEGIN
@@ -241,21 +227,32 @@ BEGIN
     pet:=(to_jsonb(p)-'type'-'name'-'xp_score')||jsonb_build_object('pet_type',p.type,'pet_name',p.name,'xp',p.xp_score);
     SELECT to_jsonb(i)-'id'-'virtual_pet_id' INTO inv FROM public.virtual_pet_items i WHERE virtual_pet_id=p.id;
   END IF;
-  SELECT jsonb_build_object('attempt_id',s.attempt_id,'pet_id',s.pet_id,'scenario',s.scenario,
-    'questions',s.pool,'total',jsonb_array_length(s.pool),'deadline_at',NULL,'remaining_seconds',NULL)
-    INTO active FROM private.virtualpet_sessions s WHERE s.user_id=auth.uid() AND s.result IS NULL;
+  IF p_attempt IS NOT NULL THEN
+    SELECT jsonb_build_object('attempt_id',s.attempt_id,'pet_id',s.pet_id,'scenario',s.scenario,
+      'subject',ea.subject_name,
+      'questions',s.pool,'total',jsonb_array_length(s.pool),'deadline_at',NULL,'remaining_seconds',NULL)
+      INTO active
+    FROM private.virtualpet_sessions s
+    JOIN public.exam_attempts ea ON ea.id=s.attempt_id
+    WHERE s.attempt_id=p_attempt AND s.user_id=auth.uid() AND s.result IS NULL AND ea.attempt_status='IN_PROGRESS';
+  END IF;
   RETURN jsonb_build_object('pet',pet,'inventory',inv,'settings',cfg,'session',active,
     'profile_xp',(SELECT xp_score FROM public.profiles WHERE id=auth.uid()),
     'tip',CASE WHEN cfg->>'SHOW_TIPS'='1' THEN (SELECT jsonb_build_object('id',id,'message',message)
       FROM public.gamification_tips WHERE application='VIRTUALPET' AND is_active ORDER BY random() LIMIT 1) ELSE NULL END);
 END $$;
 
+CREATE OR REPLACE FUNCTION private.virtualpet_state() RETURNS jsonb
+LANGUAGE sql SECURITY DEFINER SET search_path=pg_catalog AS $$
+  SELECT private.virtualpet_state(NULL::uuid);
+$$;
+
 CREATE OR REPLACE FUNCTION public.virtualpet(p_action text,p_payload jsonb DEFAULT '{}') RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
-DECLARE u uuid:=auth.uid(); lvl text; pid uuid; aid uuid; p public.virtual_pets%ROWTYPE;
+DECLARE u uuid:=auth.uid(); lvl text; sc text; subj text; pid uuid; aid uuid; pointer uuid; p public.virtual_pets%ROWTYPE;
   s private.virtualpet_sessions%ROWTYPE; inv public.virtual_pet_items%ROWTYPE;
-  pool jsonb; scenario text; n integer; correct integer:=0; passed boolean; xp integer:=0;
-  q jsonb; a jsonb; r jsonb; rewards jsonb; snack text; snacks jsonb:='[]'; i integer; item text;
+  v_pool jsonb; v_scenario text; n integer; correct integer:=0; passed boolean; xp integer:=0;
+  q jsonb; a jsonb; r jsonb; v_submit jsonb; rewards jsonb; snack text; snacks jsonb:='[]'; i integer; item text;
   nick text; log_text text;
 BEGIN
   IF u IS NULL OR NOT EXISTS(SELECT 1 FROM public.profiles pr JOIN auth.users au ON au.id=pr.id
@@ -314,25 +311,85 @@ BEGIN
     PERFORM private.virtualpet_apply_decay(pid); -- Recompute canonical status; does not reset time/carry.
   ELSIF p_action='start' THEN
     IF pid IS NULL THEN RAISE EXCEPTION 'Adopt a pet first' USING ERRCODE='P0001'; END IF;
-    SELECT * INTO s FROM private.virtualpet_sessions WHERE user_id=u AND result IS NULL FOR UPDATE;
-    IF FOUND THEN RETURN private.virtualpet_state()||jsonb_build_object('resumed',true); END IF;
-    scenario:=p_payload->>'scenario';
-    IF jsonb_typeof(p_payload->'scenario') IS DISTINCT FROM 'string' OR scenario NOT IN('KUIZ','HOTS','PENYELAMATAN') THEN
+    v_scenario:=p_payload->>'scenario';
+    IF jsonb_typeof(p_payload->'scenario') IS DISTINCT FROM 'string' OR v_scenario NOT IN('KUIZ','HOTS','PENYELAMATAN') THEN
       RAISE EXCEPTION 'Scenario must be KUIZ, HOTS or PENYELAMATAN' USING ERRCODE='22023'; END IF;
+    pointer:=CASE v_scenario WHEN 'KUIZ' THEN p.quiz_attempt_id WHEN 'HOTS' THEN p.hots_attempt_id ELSE p.saving_attempt_id END;
+    IF pointer IS NOT NULL THEN
+      SELECT vs.* INTO s
+      FROM private.virtualpet_sessions vs
+      JOIN public.exam_attempts ea ON ea.id=vs.attempt_id
+      WHERE vs.attempt_id=pointer AND vs.user_id=u AND vs.pet_id=pid AND vs.scenario=v_scenario AND vs.result IS NULL
+        AND ea.user_id=u AND ea.attempt_type='GAMIFICATION'
+        AND upper(btrim(coalesce(ea.gamification_app,'')))='VIRTUALPET'
+        AND ea.attempt_status='IN_PROGRESS'
+      FOR UPDATE OF vs;
+      IF FOUND THEN
+        RETURN private.virtualpet_state(s.attempt_id)||jsonb_build_object('resumed',true);
+      END IF;
+    END IF;
+    -- Adopt any pre-pointer active session for the same scenario rather than rerolling its frozen pool.
+    SELECT vs.* INTO s
+    FROM private.virtualpet_sessions vs
+    JOIN public.exam_attempts ea ON ea.id=vs.attempt_id
+    WHERE vs.user_id=u AND vs.pet_id=pid AND vs.scenario=v_scenario AND vs.result IS NULL
+      AND ea.user_id=u AND ea.attempt_type='GAMIFICATION'
+      AND upper(btrim(coalesce(ea.gamification_app,'')))='VIRTUALPET'
+      AND ea.attempt_status='IN_PROGRESS'
+    FOR UPDATE OF vs;
+    IF FOUND THEN
+      UPDATE public.virtual_pets SET
+        quiz_attempt_id=CASE WHEN v_scenario='KUIZ' THEN s.attempt_id ELSE quiz_attempt_id END,
+        hots_attempt_id=CASE WHEN v_scenario='HOTS' THEN s.attempt_id ELSE hots_attempt_id END,
+        saving_attempt_id=CASE WHEN v_scenario='PENYELAMATAN' THEN s.attempt_id ELSE saving_attempt_id END
+      WHERE id=pid;
+      RETURN private.virtualpet_state(s.attempt_id)||jsonb_build_object('resumed',true);
+    END IF;
+    -- Close any stale private session row whose exam_attempt is no longer IN_PROGRESS.
+    UPDATE private.virtualpet_sessions vs
+      SET result=jsonb_build_object('attempt_id',vs.attempt_id,'scenario',vs.scenario,'closed',true)
+      WHERE vs.user_id=u AND vs.scenario=v_scenario AND vs.result IS NULL;
     SELECT lower(btrim(education_level)) INTO lvl FROM public.profiles WHERE id=u;
     IF lvl IS NULL OR lvl NOT IN('sd','smp','sma') THEN RAISE EXCEPTION 'Persisted education level unavailable' USING ERRCODE='P0001'; END IF;
-    IF scenario='PENYELAMATAN' AND p.status<>'fainted' THEN
+    IF v_scenario='PENYELAMATAN' AND p.status<>'fainted' THEN
       RAISE EXCEPTION 'Rescue requires a fainted pet' USING ERRCODE='P0001'; END IF;
-    n:=CASE WHEN scenario='PENYELAMATAN' THEN 10 ELSE 5 END;
-    pool:=private.virtualpet_pool(lvl,scenario,n); aid:=gen_random_uuid();
+    SELECT sub.subject_code,sub.name INTO sc,subj
+    FROM public.subjects sub
+    WHERE coalesce((to_jsonb(sub)->>'is_active')::boolean,true)
+      AND (
+        lower(btrim(coalesce(to_jsonb(sub)->>'education_level_id','')))=lvl
+        OR (
+          nullif(btrim(coalesce(to_jsonb(sub)->>'education_level_id','')),'') IS NULL
+          AND right(lower(btrim(sub.subject_code)),length(lvl)+1)='-'||lvl
+        )
+      )
+    ORDER BY random()
+    LIMIT 1;
+    IF sc IS NULL OR subj IS NULL THEN
+      RAISE EXCEPTION 'Subject unavailable for education level %',lvl USING ERRCODE='P0001'; END IF;
+    n:=CASE WHEN v_scenario='PENYELAMATAN' THEN 10 ELSE 5 END;
+    aid:=gen_random_uuid();
     -- Deferred FK allows the private authorization row to precede guarded exam INSERT.
-    INSERT INTO private.virtualpet_sessions(attempt_id,user_id,pet_id,scenario,pool,writing_results) VALUES(aid,u,pid,scenario,pool,true);
+    INSERT INTO private.virtualpet_sessions(attempt_id,user_id,pet_id,scenario,pool,writing_results)
+      VALUES(aid,u,pid,v_scenario,'[]'::jsonb,true);
     INSERT INTO public.exam_attempts(id,user_id,education_level,grade,subject_name,duration_minutes,total_questions,attempt_type,gamification_app,started_at,deadline_at)
-      VALUES(aid,u,upper(lvl),CASE lvl WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 ELSE 12 END,'VirtualPet',60,n,'GAMIFICATION','VIRTUALPET',clock_timestamp(),NULL);
-    INSERT INTO public.exam_attempt_questions(attempt_id,question_id,question_version_id,question_order)
-      SELECT aid,(value->>'id')::uuid,(value->>'version')::uuid,ordinality::integer FROM jsonb_array_elements(pool) WITH ORDINALITY;
-    UPDATE private.virtualpet_sessions SET writing_results=false WHERE attempt_id=aid;
-    RETURN private.virtualpet_state()||jsonb_build_object('resumed',false);
+      VALUES(aid,u,upper(lvl),CASE lvl WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 ELSE 12 END,subj,60,0,'GAMIFICATION','VirtualPet',clock_timestamp(),NULL);
+    -- Delegate question selection to common get_gamification_questions (total_questions stays 0; no exam_attempt_questions write yet).
+    v_pool:=(public.get_gamification_questions(
+      aid,
+      n,
+      NULL,
+      NULL,
+      CASE v_scenario WHEN 'KUIZ' THEN 'SEDANG' WHEN 'HOTS' THEN 'SULIT' ELSE 'MUDAH' END,
+      false
+    ))->'questions';
+    UPDATE private.virtualpet_sessions SET pool=v_pool,writing_results=false WHERE attempt_id=aid;
+    UPDATE public.virtual_pets SET
+      quiz_attempt_id=CASE WHEN v_scenario='KUIZ' THEN aid ELSE quiz_attempt_id END,
+      hots_attempt_id=CASE WHEN v_scenario='HOTS' THEN aid ELSE hots_attempt_id END,
+      saving_attempt_id=CASE WHEN v_scenario='PENYELAMATAN' THEN aid ELSE saving_attempt_id END
+      WHERE id=pid;
+    RETURN private.virtualpet_state(aid)||jsonb_build_object('resumed',false);
   ELSIF p_action='finish' THEN
     IF jsonb_typeof(p_payload->'attempt_id') IS DISTINCT FROM 'string' THEN RAISE EXCEPTION 'attempt_id required' USING ERRCODE='22023'; END IF;
     aid:=(p_payload->>'attempt_id')::uuid;
@@ -351,14 +408,15 @@ BEGIN
     END LOOP;
     IF (SELECT count(DISTINCT value->>'question_id') FROM jsonb_array_elements(p_payload->'answers'))<>n THEN
       RAISE EXCEPTION 'Duplicate question answers are forbidden' USING ERRCODE='22023'; END IF;
-    -- Validate and grade the WHOLE input before persisting any exam or reward writes.
+    -- Enforce full category completeness against the frozen pool before delegating persistence/scoring.
     FOR q IN SELECT value FROM jsonb_array_elements(s.pool) LOOP
       SELECT value->'answer_payload' INTO a FROM jsonb_array_elements(p_payload->'answers') WHERE value->>'question_id'=q->>'id';
-      IF private.virtualpet_grade(q,a) THEN correct:=correct+1; END IF;
+      PERFORM private.virtualpet_grade(q,a);
     END LOOP;
-    PERFORM 1 FROM public.exam_attempts WHERE id=aid AND user_id=u AND attempt_type='GAMIFICATION'
-      AND gamification_app='VIRTUALPET' AND attempt_status='IN_PROGRESS' AND deadline_at IS NULL FOR UPDATE;
-    IF NOT FOUND THEN RAISE EXCEPTION 'VirtualPet exam integrity violation' USING ERRCODE='P0001'; END IF;
+    UPDATE private.virtualpet_sessions SET writing_results=true WHERE attempt_id=aid;
+    v_submit:=public.submit_gamification_attempt(aid,p_payload->'answers');
+    correct:=(v_submit->>'correct_answers')::integer;
+    n:=(v_submit->>'total_questions')::integer;
     passed:=correct*100>=n*80;
     rewards:='{"water":0,"rice":0,"apple":0,"donut":0,"cake":0,"vitamin":0,"hunger":0,"hydration":0,"profile_xp":0,"pet_xp":0}';
     IF passed THEN
@@ -381,8 +439,6 @@ BEGIN
       END IF;
       UPDATE public.profiles SET xp_score=xp_score+xp WHERE id=u;
       UPDATE public.virtual_pets SET xp_score=xp_score+xp WHERE id=pid;
-      -- gamification_log has no application column (foundation contract); the app context
-      -- lives in the Indonesian activity sentence. Nickname falls back to full name/Siswa.
       SELECT coalesce(nullif(btrim(pr.nickname),''),nullif(btrim(pr.full_name),''),'Siswa') INTO nick
         FROM public.profiles pr WHERE pr.id=u;
       log_text:=CASE s.scenario
@@ -391,11 +447,7 @@ BEGIN
         ELSE nick||' menyelamatkan '||p.name||' dari kepingsanan.' END;
       INSERT INTO public.gamification_log(user_id,activity,xp_score) VALUES(u,log_text,xp);
     END IF;
-    UPDATE private.virtualpet_sessions SET writing_results=true WHERE attempt_id=aid;
-    INSERT INTO public.exam_attempt_answers(attempt_id,question_id,answer_payload,answered_at,is_timeout)
-      SELECT aid,(value->>'question_id')::uuid,value->'answer_payload',clock_timestamp(),false FROM jsonb_array_elements(p_payload->'answers');
-    UPDATE public.exam_attempts SET attempt_status='SUBMITTED',correct_answers=correct,score=round(correct*100.0/n,2),submitted_at=clock_timestamp() WHERE id=aid;
-    r:=jsonb_build_object('attempt_id',aid,'scenario',s.scenario,'score',round(correct*100.0/n,2),'correct',correct,'total',n,'passed',passed,'rewards',rewards,'snacks',snacks);
+    r:=jsonb_build_object('attempt_id',aid,'scenario',s.scenario,'score',(v_submit->>'score')::numeric,'correct',correct,'total',n,'passed',passed,'rewards',rewards,'snacks',snacks);
     UPDATE private.virtualpet_sessions SET result=r,writing_results=false WHERE attempt_id=aid;
     PERFORM private.virtualpet_apply_decay(pid);
     RETURN r||private.virtualpet_state();
@@ -404,8 +456,8 @@ BEGIN
 END $$;
 
 REVOKE ALL ON FUNCTION private.virtualpet_status(integer,integer,integer),private.virtualpet_apply_decay(uuid),
-  private.virtualpet_settings(jsonb),private.virtualpet_grade(jsonb,jsonb),private.virtualpet_pool(text,text,integer),
-  private.virtualpet_guard_exam(),private.virtualpet_state() FROM PUBLIC,anon,authenticated;
+  private.virtualpet_settings(jsonb),private.virtualpet_grade(jsonb,jsonb),
+  private.virtualpet_guard_exam(),private.virtualpet_state(uuid),private.virtualpet_state() FROM PUBLIC,anon,authenticated;
 REVOKE ALL ON FUNCTION public.virtualpet(text,jsonb) FROM PUBLIC,anon;
 GRANT EXECUTE ON FUNCTION public.virtualpet(text,jsonb) TO authenticated;
 NOTIFY pgrst,'reload schema';

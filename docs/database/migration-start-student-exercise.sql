@@ -239,8 +239,10 @@ BEGIN
   END IF;
   SELECT name INTO subj FROM public.subjects WHERE subject_code=p_subject_code;
   IF subj IS NULL THEN RAISE EXCEPTION 'Subject unavailable' USING ERRCODE='22023'; END IF;
+
   g := CASE lvl WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 ELSE 12 END;
   PERFORM pg_advisory_xact_lock(hashtextextended('learning:user:'||u::text,0));
+
   SELECT id INTO aid FROM public.exam_attempts WHERE user_id=u AND grade=g AND subject_name=subj
     AND attempt_type='EXERCISE' AND attempt_status='IN_PROGRESS'
     -- no need to check so throughly. just use attempt_type
@@ -293,14 +295,20 @@ BEGIN
   END IF;
 
   IF cardinality(selected)=0 THEN RAISE EXCEPTION 'No published questions available'; END IF;
+
   INSERT INTO public.exam_attempts(user_id,education_level,grade,subject_name,duration_minutes,total_questions,attempt_type,started_at,deadline_at)
   VALUES(u,upper(lvl),g,subj,60,cardinality(selected),'EXERCISE',clock_timestamp(),NULL) RETURNING id INTO aid;
+
   INSERT INTO public.exam_attempt_questions(attempt_id,question_id,question_version_id,question_order)
+
   SELECT aid,q.id,v.id,row_number() OVER(ORDER BY random())::integer FROM public.questions q
   JOIN LATERAL(SELECT id FROM public.question_versions WHERE question_id=q.id AND version_status='PUBLISHED'
     ORDER BY version_number DESC,id DESC LIMIT 1) v ON true WHERE q.id=ANY(selected);
+
   GET DIAGNOSTICS actual=ROW_COUNT;
+
   IF actual=0 THEN RAISE EXCEPTION 'No published questions available'; END IF;
+
   UPDATE public.exam_attempts SET total_questions=actual WHERE id=aid;
   RETURN public.resume_student_exercise(aid)||jsonb_build_object('resumed',false);
 END $$;

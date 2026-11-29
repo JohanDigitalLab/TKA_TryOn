@@ -24,7 +24,7 @@ const cases = [
   ['answer', { attempt_id: user, question_id: other, answer_payload: { option_codes: ['A'] } }],
   ['timeout', { attempt_id: user, question_id: other }], ['next', { attempt_id: user, question_id: other }],
   ['use_tool', { attempt_id: user, question_id: other, tool: 'clue' }], ['complete_node', { attempt_id: user }],
-  ['complete_island', { islandId: user }], ['gacha', { nodeId: user, chestTier: 'golden' }], ['buy', { tool: 'secondchance' }],
+  ['complete_island', { islandId: user }], ['gacha', { nodeId: user, chestTier: 'golden' }], ['buy', { tool: 'fiftyfifty' }],
 ];
 test('all supported actions reverify cookie identity and call only user-scoped canonical RPC', async () => {
   const f = fixture();
@@ -143,8 +143,12 @@ test('public return strips answer keys, hidden clue, first answers, audit fields
   assert.doesNotMatch(JSON.stringify(data), /answer_keys|hidden|first_answer|is_correct|correct_category|user_id|secret/);
   assert.equal(data.session.effects.clue, 'paid');
 });
-test('timer projection and strict timeout keys expose no private records; timed tools are allowed', async () => {
-  for(const tool of ['freezetime','secondchance']) assert.equal(validPayload('use_tool',{attempt_id:user,question_id:other,tool}),true);
+test('timer projection and strict timeout keys expose no private records; retired tools are rejected', async () => {
+  assert.equal(validPayload('use_tool',{attempt_id:user,question_id:other,tool:'freezetime'}),true);
+  for (const tool of ['secondchance', 'skipreplace']) {
+    assert.equal(validPayload('use_tool',{attempt_id:user,question_id:other,tool}),false);
+    assert.equal(validPayload('buy',{tool}),false);
+  }
   assert.equal(validPayload('buy',{tool:'freezetime'}),true);
   const s={attempt_id:user,stage:'sidequest',deadline_at:'2026-01-01T00:02:00Z',server_now:'2026-01-01T00:00:00Z',remaining_seconds:120,records:[{answer_payload:'secret'}],question:{id:other,estimate_minutes:2},tools:[{tool:'freezetime',question_id:other,question_index:0}]};
   const data=publicState({...state,session:s,answer:{accepted:true,retry:false,is_timeout:true}});

@@ -1,16 +1,14 @@
 export const TOOLS = [
   { id: "clue", name: "Petunjuk", price: 30, symbol: "💡" },
   { id: "fiftyfifty", name: "50 : 50", price: 50, symbol: "◐" },
-  { id: "skipreplace", name: "Ganti soal", price: 60, symbol: "🔄" },
-  { id: "secondchance", name: "Kesempatan kedua", price: 80, symbol: "🛡️" },
   { id: "freezetime", name: "Freeze Time", price: 40, symbol: "❄️", timedOnly: true },
 ];
 export const STAGES = [
   { id: "material", name: "Kemah Ilmu", symbol: "⛺" },
   { id: "practice", name: "Latihan", symbol: "🏋️", requirement: "Lulus: 3/3 benar (100%)." },
-  { id: "sidequest", name: "Misi Sampingan", symbol: "⚔️", requirement: "Lulus: 5/5 benar (100%).", selection: "5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit. Ganti soal mengikuti aturan yang sama." },
+  { id: "sidequest", name: "Misi Sampingan", symbol: "⚔️", requirement: "Lulus: 5/5 benar (100%).", selection: "5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit." },
   { id: "mysterychest", name: "Peti Misteri", symbol: "🎁" },
-  { id: "gatekeeper", name: "Pos Penjaga", symbol: "🏰", requirement: "Lulus: minimal 4/5 benar (80%).", selection: "5 soal hanya SEDANG. Tidak beralih ke MUDAH atau SUSAH/SULIT bila bank kurang. Ganti soal mengikuti aturan yang sama." },
+  { id: "gatekeeper", name: "Pos Penjaga", symbol: "🏰", requirement: "Lulus: minimal 4/5 benar (80%).", selection: "5 soal hanya SEDANG. Tidak beralih ke MUDAH atau SUSAH/SULIT bila bank kurang." },
 ];
 export function safeMaterialUrl(value) {
   try {
@@ -99,7 +97,7 @@ export function createMapadventureClient({ getSession, actions, fetcher = fetch,
   }
   function answerAdvanced(state, previous) {
     const s = state.session;
-    return !s || s.attempt_id !== previous.attempt_id || s.question?.id !== previous.question_id || s.feedback?.question_id === previous.question_id || !!s.effects?.retried !== previous.retried;
+    return !s || s.attempt_id !== previous.attempt_id || s.question?.id !== previous.question_id || s.feedback?.question_id === previous.question_id;
   }
   async function reconcile(saved) {
     if (saved.action === "start") {
@@ -111,11 +109,11 @@ export function createMapadventureClient({ getSession, actions, fetcher = fetch,
     }
     return send("bootstrap", saved.attempt_id ? { attempt_id: saved.attempt_id } : {});
   }
-  return async function request(action, payload = {}, context = {}) {
+  return async function request(action, payload = {}) {
     if (busy) throw new Error("Perintah sebelumnya masih diproses.");
     busy = true;
     try {
-      // A lost answer response may already have advanced the index (or secondchance).
+      // A lost answer response may already have advanced the index.
       // Reconcile before replay; never turn a retry into a second final answer.
       if (pending) {
         const saved = pending;
@@ -127,8 +125,7 @@ export function createMapadventureClient({ getSession, actions, fetcher = fetch,
         if (action !== saved.action || payload.attempt_id !== saved.attempt_id || payload.question_id !== saved.question_id) { pending = null; return state; }
         payload = saved.payload; // an answer/timeout retry keeps the same frozen keys
       }
-      const retried = !!context.retried;
-      const attempt = { action, payload: structuredClone(payload), attempt_id: payload.attempt_id, question_id: payload.question_id, retried: pending?.retried ?? retried };
+      const attempt = { action, payload: structuredClone(payload), attempt_id: payload.attempt_id, question_id: payload.question_id };
       try {
         const state = await send(action, payload);
         pending = null;

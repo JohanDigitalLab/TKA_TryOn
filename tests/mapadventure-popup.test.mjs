@@ -42,7 +42,7 @@ test('tool badges expose icon and stock only with keyboard accessible tooltip', 
 });
 
 test('inline feedback precedes one-row controls with submit left and navigation right', () => {
-  const status = quiz.indexOf('{(feedback || retryFeedback || effects.retried || expired)');
+  const status = quiz.indexOf('{(feedback || expired)');
   const nav = quiz.search(/<nav[\s\S]{0,40}aria-label="Navigasi soal"/);
   assert.ok(status > 0 && nav > 0, 'feedback block and nav both found');
   assert.ok(status < nav, 'feedback rendered before the control row');
@@ -79,11 +79,9 @@ test('last question replaces Sesudahnya with a responsive finish control', () =>
   assert.doesNotMatch(quiz, /Selesaikan sesi dan lihat hasil/);
 });
 
-test('locked answers expose only an unused secondchance and clue hides without question clue', () => {
-  assert.match(quiz, /if \(tool\.id === "clue" && q\?\.has_clue === false\) return false;/);
-  assert.match(quiz, /const lockedWrong =[\s\S]{0,120}feedback\.correct === false \|\| feedback\.is_timeout === true/);
-  assert.match(quiz, /return tool.id !== "secondchance"/);
-  assert.match(quiz, /if \(readOnly\)[\s\S]{0,120}lockedWrong[\s\S]{0,120}!secondchanceUsed[\s\S]{0,120}tool\.id === "secondchance"/);
+test('retired secondchance/skipreplace stay hidden and clue hides without question clue', () => {
+  assert.match(quiz, /TOOLS\.filter\(\s*\(tool\) => !\(tool\.id === "clue" && q\?\.has_clue === false\),?\s*\)/);
+  assert.doesNotMatch(quiz, /secondchance|skipreplace|lockedWrong|retryFeedback/);
   assert.match(quiz, /\{visibleTools\.length > 0 && \(/);
   assert.match(quiz, /\{visibleTools\.map\(\(tool\) => \{/);
   assert.doesNotMatch(quiz, /\{TOOLS\.map\(\(tool\) => \{/);

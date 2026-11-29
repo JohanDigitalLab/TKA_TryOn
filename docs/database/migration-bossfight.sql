@@ -1,4 +1,5 @@
 -- Pending manual deployment. Never apply automatically.
+-- Requires migration-gamification-common.sql before deploying this migration.
 BEGIN;
 SET LOCAL lock_timeout='10s';
 ALTER TABLE public.exam_attempts ALTER COLUMN attempt_type TYPE varchar(20);
@@ -14,6 +15,9 @@ ALTER TABLE private.bossfight_sessions ENABLE ROW LEVEL SECURITY;
 REVOKE ALL ON private.bossfight_sessions FROM PUBLIC,anon,authenticated;
 CREATE UNIQUE INDEX IF NOT EXISTS bossfight_one_active ON private.bossfight_sessions(user_id) WHERE result IS NULL;
 ALTER TABLE private.bossfight_sessions ADD COLUMN IF NOT EXISTS writing_results boolean NOT NULL DEFAULT false;
+
+-- Retire legacy per-game pool helper replaced by public.get_gamification_questions.
+DROP FUNCTION IF EXISTS private.bossfight_pool(text,text,integer,jsonb);
 
 -- Private transactional gate also blocks writes through unrelated legacy RPCs/RLS.
 CREATE OR REPLACE FUNCTION private.bossfight_guard_exam() RETURNS trigger
@@ -66,6 +70,24 @@ BEGIN
  RETURN d;
 END $$;
 
+-- Adapt answer_keys from get_gamification_questions so BossFight UI receives {options, categories}
+-- while retaining {option_codes, category_answers} for common snapshot grading.
+CREATE OR REPLACE FUNCTION private.bossfight_format_pool(p_questions jsonb) RETURNS jsonb
+LANGUAGE sql IMMUTABLE SECURITY DEFINER SET search_path=pg_catalog AS $$
+  SELECT coalesce(jsonb_agg(
+    jsonb_set(
+      q,
+      ARRAY['answer_keys'],
+      coalesce(q->'answer_keys','{}'::jsonb) || jsonb_build_object(
+        'options', coalesce(q->'answer_keys'->'option_codes','[]'::jsonb),
+        'categories', coalesce(q->'answer_keys'->'category_answers','{}'::jsonb)
+      )
+    )
+    ORDER BY ord
+  ), '[]'::jsonb)
+  FROM jsonb_array_elements(coalesce(p_questions,'[]'::jsonb)) WITH ORDINALITY AS e(q, ord);
+$$;
+
 CREATE OR REPLACE FUNCTION private.bossfight_view(p_id uuid) RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE s private.bossfight_sessions%ROWTYPE; n integer; q jsonb;
@@ -88,35 +110,13 @@ INSERT INTO private.bossfight_config(singleton) VALUES(true) ON CONFLICT DO NOTH
 ALTER TABLE private.bossfight_config ENABLE ROW LEVEL SECURITY;
 REVOKE ALL ON private.bossfight_config FROM PUBLIC,anon,authenticated;
 
-CREATE OR REPLACE FUNCTION private.bossfight_pool(p_subject text,p_level text,p_limit integer,p_excluded jsonb DEFAULT '[]') RETURNS jsonb
-LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
-DECLARE result jsonb;
-BEGIN
-  SELECT jsonb_agg(x.doc ORDER BY x.shuffle) INTO result FROM (
-   SELECT random() shuffle,jsonb_build_object('id',q.id,'version',v.id,'type',q.question_type,'text',v.question_text,'instruction',v.instruction,
-    'stimulus',(SELECT jsonb_build_object('title',st.title,'content_text',st.content_text,'file_url',st.file_url,'media_description',st.media_description) FROM public.question_stimuli st WHERE st.id=v.stimulus_id),
-    'options',coalesce((SELECT jsonb_agg(jsonb_build_object('option_code',o.option_code,'option_text',o.option_text) ORDER BY o.option_order,o.option_code) FROM public.question_options o WHERE o.question_version_id=v.id),'[]'),
-    'category_items',coalesce((SELECT jsonb_agg(jsonb_build_object('item_number',c.item_number,'item_text',c.item_text,'category_label',c.category_label) ORDER BY c.item_number) FROM public.question_category_items c WHERE c.question_version_id=v.id),'[]'),
-    -- Explicit low-stakes review contract: keys travel with the question batch.
-    'answer_keys',jsonb_build_object(
-      'options',coalesce((SELECT jsonb_agg(o.option_code ORDER BY o.option_code) FROM public.question_options o WHERE o.question_version_id=v.id AND o.is_correct),'[]'),
-      'categories',coalesce((SELECT jsonb_object_agg(c.item_number::text,c.correct_category) FROM public.question_category_items c WHERE c.question_version_id=v.id),'{}'))
-   ) doc
-   FROM public.questions q JOIN LATERAL(SELECT * FROM public.question_versions WHERE question_id=q.id AND version_status='PUBLISHED' AND estimate_minutes>0 AND estimate_minutes<=5 ORDER BY version_number DESC,id DESC LIMIT 1) v ON true
-   WHERE q.subject_code=p_subject AND lower(q.education_level_id)=p_level AND q.question_status='PUBLISHED' AND q.question_type IN('PG_TUNGGAL','PGK_MA','PGK_KATEGORI')
-    AND NOT EXISTS (SELECT 1 FROM jsonb_array_elements(p_excluded) e WHERE e->>'id'=q.id::text)
-   ORDER BY random() LIMIT p_limit
-  ) x;
- RETURN coalesce(result,'[]'::jsonb);
-END $$;
-REVOKE ALL ON FUNCTION private.bossfight_pool(text,text,integer,jsonb) FROM PUBLIC,anon,authenticated;
-
 CREATE OR REPLACE FUNCTION public.bossfight(p_action text,p_payload jsonb DEFAULT '{}') RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE
  u uuid:=auth.uid(); cfg jsonb; lvl text; subj text; sc text; aid uuid; pool jsonb;
  s private.bossfight_sessions%ROWTYPE; r jsonb; q jsonb; n integer; pos integer; actor integer; opponent integer;
- ok boolean; timeout boolean; heal boolean; payload jsonb; victory boolean; winner integer; xp integer; nick text; batch_limit integer; extra jsonb; previous_pos integer:=-1;
+ ok boolean; timeout boolean; heal boolean; payload jsonb; victory boolean; winner integer; xp integer; nick text;
+ batch_limit integer; extra jsonb; v_answers jsonb; v_submit jsonb; previous_pos integer:=-1;
 BEGIN
  IF u IS NULL THEN RAISE EXCEPTION 'Authentication required' USING ERRCODE='42501'; END IF;
  IF jsonb_typeof(p_payload) IS DISTINCT FROM 'object' OR octet_length(p_payload::text)>65536 THEN RAISE EXCEPTION 'Invalid payload' USING ERRCODE='22023'; END IF;
@@ -138,13 +138,12 @@ BEGIN
   IF cfg->>'FIGHT_MODE'='Maksimal jumlah soal' THEN
     batch_limit:=(cfg->>'MAX_QUESTIONS')::integer * CASE WHEN cfg->>'IS_PVP'='1' THEN 2 ELSE 1 END;
   END IF;
-  pool:=private.bossfight_pool(sc,lvl,batch_limit);
-  IF jsonb_array_length(pool)=0 THEN RAISE EXCEPTION 'No published questions' USING ERRCODE='P0001'; END IF;
+  INSERT INTO public.exam_attempts(user_id,education_level,grade,subject_name,duration_minutes,total_questions,attempt_type,gamification_app,started_at,deadline_at)
+   VALUES(u,upper(lvl),CASE lvl WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 ELSE 12 END,subj,60,0,'GAMIFICATION','BOSSFIGHT',clock_timestamp(),NULL) RETURNING id INTO aid;
+  pool:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,NULL,false))->'questions');
   -- PvP terbatas wajib mendapat kuota penuh agar kedua pemain punya giliran sama.
   IF cfg->>'FIGHT_MODE'='Maksimal jumlah soal' AND cfg->>'IS_PVP'='1' AND jsonb_array_length(pool)<batch_limit THEN
     RAISE EXCEPTION 'Not enough published questions for PvP' USING ERRCODE='P0001'; END IF;
-  INSERT INTO public.exam_attempts(user_id,education_level,grade,subject_name,duration_minutes,total_questions,attempt_type,gamification_app,started_at,deadline_at)
-   VALUES(u,upper(lvl),CASE lvl WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 ELSE 12 END,subj,60,0,'GAMIFICATION','BOSSFIGHT',clock_timestamp(),NULL) RETURNING id INTO aid;
   INSERT INTO private.bossfight_sessions(attempt_id,user_id,settings,pool) VALUES(aid,u,cfg,pool);
   RETURN private.bossfight_view(aid);
  END IF;
@@ -170,8 +169,8 @@ BEGIN
   timeout:=(r->>'is_timeout')::boolean; heal:=(r->>'heal')::boolean;
   IF timeout THEN
    IF payload IS DISTINCT FROM '{}'::jsonb THEN RAISE EXCEPTION 'Timeout payload must be empty' USING ERRCODE='22023'; END IF;
-  ELSIF NOT coalesce(private.exam_answer_payload_is_valid((q->>'version')::uuid,q->>'type',payload),false) THEN RAISE EXCEPTION 'Invalid answer' USING ERRCODE='22023'; END IF;
-  ok:=NOT timeout AND private.exam_answer_is_correct((q->>'version')::uuid,q->>'type',payload);
+  ELSIF NOT private.gamification_payload_is_valid_frozen(q,payload) THEN RAISE EXCEPTION 'Invalid answer' USING ERRCODE='22023'; END IF;
+  ok:=NOT timeout AND private.gamification_grade_frozen(q,payload);
   actor:=CASE WHEN s.settings->>'IS_PVP'='1' THEN n%2+1 ELSE 1 END; opponent:=3-actor;
   IF heal THEN
    IF s.healed[actor] THEN RAISE EXCEPTION 'Heal already used'; END IF;
@@ -185,10 +184,12 @@ BEGIN
   s.terminal:=s.hp[1]=0 OR s.hp[2]=0 OR (s.settings->>'FIGHT_MODE'='Maksimal jumlah soal' AND n+1=jsonb_array_length(s.pool));
  END LOOP;
  IF NOT s.terminal AND jsonb_array_length(s.records)=jsonb_array_length(s.pool) THEN
-  SELECT lower(btrim(education_level)),subject_name INTO lvl,subj FROM public.exam_attempts WHERE id=aid;
-  SELECT subject_code INTO sc FROM public.subjects WHERE name=subj AND right(lower(subject_code),length(lvl)+1)='-'||lvl ORDER BY subject_code LIMIT 1;
   SELECT death_additional INTO batch_limit FROM private.bossfight_config WHERE singleton;
-  extra:=private.bossfight_pool(sc,lvl,batch_limit,s.pool);
+  BEGIN
+   extra:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,NULL,true))->'questions');
+  EXCEPTION WHEN SQLSTATE 'P0001' THEN
+   extra:='[]'::jsonb;
+  END;
   s.pool:=s.pool||extra;
   s.terminal:=jsonb_array_length(extra)=0;
  END IF;
@@ -199,22 +200,24 @@ BEGIN
   IF s.settings->>'IS_PVP'='1' THEN winner:=CASE WHEN s.hp[1]>s.hp[2] THEN 1 WHEN s.hp[2]>s.hp[1] THEN 2 ELSE 0 END;
   ELSE winner:=CASE WHEN s.hp[1]>0 AND (s.hp[2]=0 OR (s.settings->>'FIGHT_MODE'='Maksimal jumlah soal' AND s.correct*2>n)) THEN 1 ELSE 2 END; END IF;
   victory:=winner=1; xp:=CASE WHEN victory THEN 1 ELSE 0 END;
+  SELECT coalesce(jsonb_agg(jsonb_build_object(
+    'question_id', rec->'input'->>'question_id',
+    'answer_payload', rec->'input'->'answer_payload',
+    'is_timeout', coalesce((rec->'input'->>'is_timeout')::boolean, false)
+  ) ORDER BY ord), '[]'::jsonb)
+  INTO v_answers
+  FROM jsonb_array_elements(s.records) WITH ORDINALITY AS x(rec, ord);
   UPDATE private.bossfight_sessions SET writing_results=true WHERE attempt_id=aid;
-  FOR pos IN 0..n-1 LOOP
-   q:=s.pool->pos; r:=s.records->pos;
-   INSERT INTO public.exam_attempt_questions(attempt_id,question_id,question_version_id,question_order) VALUES(aid,(q->>'id')::uuid,(q->>'version')::uuid,pos+1);
-   INSERT INTO public.exam_attempt_answers(attempt_id,question_id,answer_payload,answered_at,is_timeout) VALUES(aid,(q->>'id')::uuid,r->'input'->'answer_payload',(r->>'answered_at')::timestamptz,(r->'input'->>'is_timeout')::boolean);
-  END LOOP;
-  UPDATE public.exam_attempts SET attempt_status='SUBMITTED',total_questions=n,correct_answers=s.correct,score=round(s.correct*100.0/n,2),submitted_at=clock_timestamp() WHERE id=aid AND user_id=u;
+  v_submit:=public.submit_gamification_attempt(aid,v_answers);
   IF victory THEN
    UPDATE public.profiles SET xp_score=xp_score+xp WHERE id=u RETURNING coalesce(to_jsonb(profiles)->>'nickname',to_jsonb(profiles)->>'full_name','Player 1') INTO nick;
    INSERT INTO public.gamification_log(user_id,activity,xp_score) VALUES(u,nick||' bertarung melawan Boss '||CASE WHEN s.settings->>'IS_PVP'='1' THEN s.settings->>'P2_NAME' ELSE s.settings->>'SUBJECT' END||' dan menang',xp);
   END IF;
-  UPDATE private.bossfight_sessions SET writing_results=false,result=jsonb_build_object('victory',victory,'winner',winner,'xp',xp,'correct',s.correct,'used',n,'hp',s.hp) WHERE attempt_id=aid;
+  UPDATE private.bossfight_sessions SET writing_results=false,result=jsonb_build_object('victory',victory,'winner',winner,'xp',xp,'correct',(v_submit->>'correct_answers')::integer,'used',(v_submit->>'total_questions')::integer,'hp',s.hp) WHERE attempt_id=aid;
  END IF;
  RETURN private.bossfight_view(aid);
 END $$;
-REVOKE ALL ON FUNCTION private.bossfight_settings(jsonb),private.bossfight_view(uuid) FROM PUBLIC,anon,authenticated;
+REVOKE ALL ON FUNCTION private.bossfight_settings(jsonb),private.bossfight_format_pool(jsonb),private.bossfight_view(uuid) FROM PUBLIC,anon,authenticated;
 REVOKE ALL ON FUNCTION public.bossfight(text,jsonb) FROM PUBLIC,anon;
 GRANT EXECUTE ON FUNCTION public.bossfight(text,jsonb) TO authenticated;
 

@@ -1,6 +1,8 @@
 export const SESSION_COOKIE = "tka-mapadventure-session";
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const TOOLS = ["clue", "freezetime", "fiftyfifty", "skipreplace", "secondchance"];
+// skipreplace/secondchance are retired: legacy inventory/ledger rows stay in the database
+// but are no longer sellable, usable, or projected as active effects.
+const TOOLS = ["clue", "freezetime", "fiftyfifty"];
 const object = value => value !== null && typeof value === "object" && !Array.isArray(value) && Object.getPrototypeOf(value) === Object.prototype;
 const keys = (value, allowed) => object(value) && Object.keys(value).every(key => allowed.includes(key));
 const text = (value, max) => typeof value === "string" && value.trim().length > 0 && value.length <= max;
@@ -46,6 +48,7 @@ function safeError(error) {
   const shortage = /^Insufficient published questions: need (3|5|1), available (\d{1,3})$/.exec(error?.message || "");
   if (shortage) return `Soal belum cukup: diperlukan ${shortage[1]}, tersedia ${shortage[2]}. Hubungi pengelola materi.`;
   const known = {
+    "No published questions available": "Soal belum tersedia untuk topik ini. Hubungi pengelola materi.",
     "Insufficient points": "Poin belum cukup untuk membeli alat ini.",
     "Tool inventory empty": "Persediaan alat ini habis.",
     "No clue available": "Petunjuk belum tersedia untuk soal ini.",
@@ -86,7 +89,7 @@ export function publicState(data) {
     sessions: (data.sessions || []).map(s => pick(s, ["attempt_id", "nodeId", "stage", "subject_code", "theme_id", "index", "total", "answered"])),
     session: data.session ? { ...pick(data.session, ["attempt_id", "nodeId", "stage", "index", "total", "answered", "deadline_at", "server_now", "remaining_seconds"]),
       answer_payload: data.session.answer_payload ? answerPayload(data.session.answer_payload) : null,
-      question: question(data.session.question), feedback: feedback(data.session.feedback), tools: ledger(data.session.tools), effects: pick(data.session.effects, ["clue", "eliminated", "secondchance", "retried"]) } : null,
+      question: question(data.session.question), feedback: feedback(data.session.feedback), tools: ledger(data.session.tools), effects: pick(data.session.effects, ["clue", "eliminated"]) } : null,
   };
   if (data.material) result.material = pick(data.material, ["nodeId", "text", "url", "readToken"]);
   if (data.result) result.result = { ...pick(data.result, ["attempt_id", "nodeId", "stage", "passed", "correct", "total", "score", "stars", "best_stars", "points", "xp"]), tools: ledger(data.result.tools), review: review(data.result.review) };

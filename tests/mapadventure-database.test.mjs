@@ -32,6 +32,10 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
   `);
   await db.exec(await sql('migration-create-subject-topics.sql'));
   await db.exec(await sql('migration-gamification-foundation.sql'));
+  const stage1 = await sql('migration-stage-1.sql');
+  await db.exec(stage1.slice(stage1.indexOf('CREATE OR REPLACE FUNCTION private.exam_answer_payload_is_valid'), stage1.indexOf('REVOKE ALL ON FUNCTION private.exam_answer_payload_is_valid')));
+  await db.exec(await sql('migration-category-answer-case-insensitive.sql'));
+  await db.exec(await sql('migration-gamification-common.sql'));
   await db.exec(await sql('migration-virtualpet.sql'));
   await db.exec(await sql('migration-create-map-adventure-logs.sql'));
   await db.exec(await sql('migration-add-map-adventure-logs-stars.sql'));
@@ -151,10 +155,12 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     r = await read(nodeId); assert.equal(r.wallet.points,25); assert.equal(r.profile_xp,1);
     assert.equal(r.nodes[0].practice_status,'UNLOCKED');
   });
-  await t.test('exact-count atomic shortage, exact filters/latest published, 3 types and fallback without duplicates', async () => {
-    const before = await count('exam_attempts'); await assert.rejects(start(nodeId,'practice'), /Insufficient/); assert.equal(await count('exam_attempts'),before);
+  await t.test('zero-question atomic rollback, exact theme/topic filters/latest published, 3 types and fallback without duplicates via get_gamification_questions', async () => {
+    const before = await count('exam_attempts'); await assert.rejects(start(nodeId,'practice'), /No published questions available/); assert.equal(await count('exam_attempts'),before);
     await seedBank();
-    let pool = (await rows("SELECT private.mapadventure_pool($1,'practice',3) p",[nodeId]))[0].p;
+    const probeId = (await rows(`INSERT INTO exam_attempts(user_id,education_level,grade,subject_name,duration_minutes,total_questions,attempt_type,gamification_app) VALUES($1,'SD',6,'Matematika',60,0,'GAMIFICATION','Probe') RETURNING id`, [uid]))[0].id;
+    const commonPool = async (stage, limit) => (await rows('SELECT public.get_gamification_questions($1,$2,$3,$4,$5,false) d', [probeId, limit, 'A', 'A1', stage === 'practice' ? 'MUDAH' : stage === 'sidequest' ? 'SULIT' : 'SEDANG']))[0].d.questions;
+    let pool = await commonPool('practice', 3);
     assert.equal(pool.filter(q=>q.difficulty==='MUDAH').length,2); assert.equal(pool.length,3); assert.equal(new Set(pool.map(q=>q.id)).size,3);
     assert.ok(pool.every(q=>q.subject_code==='mat-sd' && q.theme==='A' && q.topic==='A1' && q.education_level==='sd'));
     // Even matching legacy labels must not admit a different current theme/topic.
@@ -163,17 +169,18 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     await db.exec("UPDATE questions SET material='A',sub_material='A1'");
     await db.query("UPDATE questions SET theme='Wrong theme' WHERE id=$1",[decoys[0].id]);
     await db.query("UPDATE questions SET topic='Wrong topic' WHERE id=$1",[decoys[1].id]);
-    pool=(await rows("SELECT private.mapadventure_pool($1,'practice',3) p",[nodeId]))[0].p;
+    pool=await commonPool('practice', 3);
     assert.ok(pool.every(q=>q.subject_code==='mat-sd' && q.theme==='A' && q.topic==='A1' && q.education_level==='sd'));
     assert.ok(pool.every(q=>!decoys.some(d=>d.id===q.id))); assert.ok(pool.every(q=>q.difficulty==='SEDANG'));
     await db.exec('ROLLBACK');
-    pool = (await rows("SELECT private.mapadventure_pool($1,'sidequest',5) p",[nodeId]))[0].p; assert.ok(pool.every(q=>['SUSAH','SULIT'].includes(q.difficulty)));
+    pool = await commonPool('sidequest', 5); assert.ok(pool.every(q=>['SUSAH','SULIT'].includes(q.difficulty)));
     await db.exec("UPDATE questions SET difficulty='SEDANG' WHERE difficulty IN('SUSAH','SULIT')");
-    pool = (await rows("SELECT private.mapadventure_pool($1,'gatekeeper',5) p",[nodeId]))[0].p; assert.ok(pool.every(q=>q.difficulty==='SEDANG'));
+    pool = await commonPool('gatekeeper', 5); assert.ok(pool.every(q=>q.difficulty==='SEDANG'));
     const q = pool[0]; await db.query("INSERT INTO question_versions(question_id,version_status,version_number,question_text) VALUES($1,'PUBLISHED',2,'Malformed latest'),($1,'DRAFT',3,'Draft')",[q.id]);
-    pool = (await rows("SELECT private.mapadventure_pool($1,'sidequest',5) p",[nodeId]))[0].p; assert.ok(pool.every(x=>x.id!==q.id));
+    pool = await commonPool('sidequest', 5); assert.ok(pool.every(x=>x.id!==q.id));
     await db.query('DELETE FROM question_versions WHERE question_id=$1 AND version_number>1',[q.id]);
-    for (const type of ['PG_TUNGGAL','PGK_MA','PGK_KATEGORI']) assert.ok((await rows("SELECT private.mapadventure_pool($1,'sidequest',10) p",[nodeId]))[0].p.some(q=>q.type===type));
+    for (const type of ['PG_TUNGGAL','PGK_MA','PGK_KATEGORI']) assert.ok((await commonPool('sidequest', 10)).some(q=>q.type===type));
+    await db.query('DELETE FROM exam_attempts WHERE id=$1', [probeId]);
   });
   await t.test('safe resume/ownership, answer validation, failed stored attempts and retry', async () => {
     let s = await start(nodeId,'practice'); assert.equal(s.total,3); assert.equal(s.deadline_at,null);
@@ -240,60 +247,51 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     // A completed stage is replayable; finalizing its old attempt remains immutable.
     assert.equal(r.nodes[0].gatekeeper_status,'COMPLETED');
   });
-  await t.test('secondchance single retry, fiftyfifty constraints and skip replacement records/deduction', async () => {
+  await t.test('retired secondchance/skipreplace storage is dropped and their requests fail closed', async () => {
     let b=await rpc('bootstrap'); const id=b.nodes[1].id; await read(id);
-    // Operator test fixture inventory only; clients cannot grant tools.
-    await db.exec(`UPDATE map_adventure_tools SET fiftyfifty=3,secondchance=3,skipreplace=3 WHERE user_id='${uid}'`);
+    // Fresh-install contract: the retired columns no longer exist in schema or RPC inventory.
+    for (const column of ['skipreplace','secondchance']) assert.equal(
+      (await rows("SELECT 1 FROM information_schema.columns WHERE table_schema='public' AND table_name='map_adventure_tools' AND column_name=$1",[column])).length,0,column);
+    assert.equal((await rows("SELECT 1 FROM information_schema.columns WHERE table_schema='private' AND table_name='mapadventure_sessions' AND column_name='seen_ids'")).length,0);
+    assert.deepEqual(Object.keys((await rpc('bootstrap')).inventory).sort(),['clue','fiftyfifty','freezetime']);
     let s=await start(id,'practice');
-    let r=await use(s,'secondchance'); r=await answer(r.session,wrong(r.session.question)); assert.equal(r.answer.retry,true); assert.equal(r.session.index,0);
-    assert.equal(r.session.effects.first_answer,undefined);
-    assert.ok((await rows('SELECT effects FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0].effects.first_answer);
-    r=await answer(r.session,good(r.session.question)); assert.equal(r.answer.accepted,true); assert.equal(r.session.index,1);
+    // SecondChance/Ganti soal are retired: usage fails before any debit or slot mutation.
+    await assert.rejects(use(s,'secondchance'),/Invalid tool/);
+    await assert.rejects(use(s,'skipreplace'),/Invalid tool/);
+    await assert.rejects(rpc('buy',{tool:'secondchance'}),/not for sale/);
+    await assert.rejects(rpc('buy',{tool:'skipreplace'}),/not for sale/);
+    let r=await answer(s,good(s.question)); assert.equal(r.answer.accepted,true); assert.equal(r.session.answered,1);
     s=r.session;
     if(s.question.type==='PG_TUNGGAL') { r=await use(s,'fiftyfifty'); assert.ok(r.session.effects.eliminated.length>0); assert.ok(!r.session.effects.eliminated.includes('B')); s=r.session; }
     else await assert.rejects(use(s,'fiftyfifty'),/only supports/);
-    const old=s.question.id; const left=(await rpc('bootstrap')).inventory.skipreplace;
-    r=await use(s,'skipreplace'); assert.notEqual(r.session.question.id,old); assert.equal(r.inventory.skipreplace,left-1);
-    assert.equal((await rows('SELECT count(*) n FROM exam_attempt_questions WHERE attempt_id=$1',[s.attempt_id]))[0].n,4);
-    r=await finish(r.session); assert.equal(r.result.stars,2);
+    r=await finish(s);
     r=await finish(await start(id,'sidequest')); await rpc('gacha',{nodeId:id}); r=await finish(await start(id,'gatekeeper'));
     assert.equal(r.islands[0].status,'COMPLETED'); assert.equal(r.islands[0].stars,6); assert.equal(r.islands[1].status,'UNLOCKED');
     const xp=r.profile_xp; r=await rpc('complete_island',{islandId:r.islands[0].id}); assert.equal(r.profile_xp,xp);
     await db.exec(migration); assert.equal((await rpc('bootstrap')).profile_xp,xp);
   });
-  await t.test('secondchance after a locked wrong answer reopens exactly that slot once', async () => {
+  await t.test('locked wrong answers stay final and cannot be reopened after SecondChance removal', async () => {
     await db.exec('BEGIN'); isolated = true;
     let b = await rpc('bootstrap'); const id = b.nodes[1].id; await read(id);
-    await db.exec(`UPDATE map_adventure_tools SET secondchance=2 WHERE user_id='${uid}'`);
+    await db.exec(`UPDATE map_adventure_tools SET clue=2 WHERE user_id='${uid}'`);
     let s = await start(id, 'practice'); const first = s.question.id;
     let r = await rpc('answer', { attempt_id: s.attempt_id, question_id: first, answer_payload: wrong(s.question) });
-    assert.equal(r.answer.accepted, true); assert.equal(r.answer.correct, false);
+    assert.equal(r.answer.accepted, true); assert.equal(r.answer.retry, false); assert.equal(r.answer.correct, false);
     assert.equal(r.session.feedback.correct, false); assert.equal(r.session.answered, 1);
-    // The locked record is replayed for ordinary tools but secondchance reopens the slot.
-    const replay = await use(r.session, 'clue');
-    assert.deepEqual(replay.answer, r.session.feedback); assert.equal(replay.session.answered, 1);
-    r = await use(r.session, 'secondchance');
-    assert.equal(r.session.feedback, null); assert.equal(r.session.answered, 0);
-    assert.equal(r.session.effects.secondchance, true); assert.equal(r.session.effects.retried, true);
-    assert.equal(r.inventory.secondchance, 1);
-    assert.equal((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1', [s.attempt_id]))[0].n, 0);
-    assert.equal(r.session.question.id, first, 'reopening must not move the cursor or replace the question');
-    // A second use on the same slot is still a single-retry contract.
-    await assert.rejects(use(r.session, 'secondchance'), /already used/);
-    r = await rpc('answer', { attempt_id: r.session.attempt_id, question_id: first, answer_payload: wrong(r.session.question) });
-    assert.equal(r.answer.accepted, true); assert.equal(r.answer.retry, false);
-    assert.equal(r.session.feedback.correct, false); assert.equal(r.session.answered, 1);
-    // Correct and timeout results stay frozen; only wrong non-timeout answers can be reopened.
-    await assert.rejects(use(r.session, 'secondchance'), /already used/);
-    s = await navigate(r.session, 'next');
-    r = await rpc('answer', { attempt_id: s.attempt_id, question_id: s.question.id, answer_payload: good(s.question) });
-    assert.equal(r.session.feedback.correct, true);
-    const frozen = await use(r.session, 'secondchance');
-    assert.deepEqual(frozen.answer, r.session.feedback, 'a correct answer replays and is never reopened');
-    assert.equal(frozen.session.answered, r.session.answered);
-    assert.equal(frozen.session.feedback.correct, true);
+    // Retired tools fail closed; the locked record and cursor stay untouched.
+    await assert.rejects(use(r.session, 'secondchance'), /Invalid tool/);
+    await assert.rejects(use(r.session, 'skipreplace'), /Invalid tool/);
+    const replay = await rpc('answer', { attempt_id: r.session.attempt_id, question_id: first, answer_payload: good(r.session.question) });
+    assert.deepEqual(replay.answer, r.session.feedback);
+    assert.deepEqual(replay.session.answer_payload, wrong(s.question));
+    assert.equal(replay.session.answered, 1);
+    assert.equal(replay.session.question.id, first);
+    // Ordinary tools replay without debit on an answered slot.
+    const clueReplay = await use(r.session, 'clue');
+    assert.deepEqual(clueReplay.answer, r.session.feedback);
+    assert.equal(clueReplay.inventory.clue, 2);
     const saved = await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1', [s.attempt_id]);
-    assert.equal(saved[0].records.length, 2);
+    assert.equal(saved[0].records.length, 1);
     await db.exec('ROLLBACK'); isolated = false;
   });
   await t.test('exam generic/direct guards, old/new membership, private role revokes and advisory lock held', async () => {
@@ -301,8 +299,9 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     for(const stmt of ['SELECT submit_exam_attempt($1)','SELECT resume_exam_attempt($1)']) await assert.rejects(db.query(stmt,[s.attempt_id]),/Use MapAdventure/);
     await assert.rejects(db.query('SELECT save_exam_answer($1,$2,$3::jsonb)',[s.attempt_id,s.question.id,JSON.stringify(good(s.question))]),/Use MapAdventure/);
     await db.query("SELECT set_config('mapadventure.writing_results','true',false)");
-    for(const stmt of ["UPDATE exam_attempts SET gamification_app=NULL WHERE id=$1",'DELETE FROM exam_attempts WHERE id=$1','DELETE FROM exam_attempt_questions WHERE attempt_id=$1',
-      'UPDATE exam_attempt_questions SET attempt_id=gen_random_uuid() WHERE attempt_id=$1',"INSERT INTO exam_attempt_answers(attempt_id,question_id,answer_payload) VALUES($1,gen_random_uuid(),'{}')"])
+    for(const stmt of ["UPDATE exam_attempts SET gamification_app=NULL WHERE id=$1",'DELETE FROM exam_attempts WHERE id=$1',
+      "INSERT INTO exam_attempt_questions(attempt_id,question_id,question_version_id,question_order) SELECT $1,id,id,99 FROM questions LIMIT 1",
+      "INSERT INTO exam_attempt_answers(attempt_id,question_id,answer_payload) VALUES($1,gen_random_uuid(),'{}')"])
       await assert.rejects(db.query(stmt,[s.attempt_id]),/Use MapAdventure/);
     await db.exec('BEGIN'); await rpc('bootstrap'); assert.ok((await rows("SELECT * FROM pg_locks WHERE locktype='advisory' AND granted")).length>0); await db.exec('ROLLBACK');
     await db.exec('SET ROLE authenticated');
@@ -317,15 +316,17 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     await assert.rejects(db.query('UPDATE exam_attempt_questions SET attempt_id=$1 WHERE attempt_id=$2',[s.attempt_id,legacy]),/Use MapAdventure/);
     await assert.rejects(db.exec(`INSERT INTO exam_attempts(user_id,duration_minutes,attempt_type,gamification_app) VALUES('${uid}',60,'GAMIFICATION','MAPADVENTURE')`),/Use MapAdventure/);
     await finish(s);
+    await assert.rejects(db.query('DELETE FROM exam_attempt_questions WHERE attempt_id=$1',[s.attempt_id]),/Use MapAdventure/);
+    await assert.rejects(db.query('UPDATE exam_attempt_questions SET attempt_id=gen_random_uuid() WHERE attempt_id=$1',[s.attempt_id]),/Use MapAdventure/);
     await assert.rejects(db.query('DELETE FROM exam_attempt_answers WHERE attempt_id=$1',[s.attempt_id]),/Use MapAdventure/);
   });
-  await t.test('fiftyfifty effects enforced, skip shortage atomic, silver/golden tiers and island completion',async()=>{
+  await t.test('fiftyfifty effects enforced, retired replacement fails closed, silver/golden tiers and island completion',async()=>{
     let b=await rpc('bootstrap'); const id=b.nodes.find(n=>n.theme==='B').id;
-    await db.exec(`UPDATE map_adventure_tools SET fiftyfifty=5,skipreplace=5,secondchance=5 WHERE user_id='${uid}'`);
+    await db.exec(`UPDATE map_adventure_tools SET fiftyfifty=5 WHERE user_id='${uid}'`);
     // Select a single supported type deterministically for this tools test.
-    await db.exec("UPDATE questions SET question_status='DRAFT' WHERE theme='B' AND question_type<>'PG_TUNGGAL'");
+    await db.exec("UPDATE questions SET question_status='DRAFT' WHERE theme='B'");
     let s=await start(id,'sidequest').catch(()=>null);
-    // Four PG_TUNGGAL are insufficient for a five-question sidequest.
+    // Zero published questions are rejected cleanly before creating a session.
     assert.equal(s,null);
     await db.exec("UPDATE questions SET question_status='PUBLISHED',difficulty=CASE WHEN question_type='PG_TUNGGAL' THEN 'SULIT' ELSE 'SEDANG' END WHERE theme='B'");
     s=await start(id,'sidequest');
@@ -334,10 +335,9 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     let r=await use(s,'fiftyfifty');
     await assert.rejects(answer(r.session,{option_codes:[r.session.effects.eliminated[0]]}),/Eliminated/);
     s=r.session;
-    const inv=r.inventory.skipreplace;
     await db.exec("UPDATE questions SET question_status='DRAFT' WHERE theme='B'");
-    await assert.rejects(use(s,'skipreplace'),/Insufficient/);
-    assert.equal((await rpc('bootstrap')).inventory.skipreplace,inv);
+    // Ganti soal is retired: rejected before any pool lookup even with an empty bank.
+    await assert.rejects(use(s,'skipreplace'),/Invalid tool/);
     await db.exec("UPDATE questions SET question_status='PUBLISHED' WHERE theme='B'");
     r=await finish(s); assert.equal(r.result.stars,2);
     r=await rpc('gacha',{nodeId:id,chestTier:'golden'}); assert.equal(r.reward.tier,'silver');
@@ -360,37 +360,33 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     assert.equal(Number((await rows(`SELECT count(*) n FROM user_settings WHERE "group"='MAPADVENTURE' AND name='SHOW_TIPS1'`))[0].n),0);
     assert.equal((await rows(`SELECT value FROM user_settings WHERE user_id=$1 AND "group"='VIRTUALPET' AND name='SHOW_TIPS1'`,[other]))[0].value,'1');
   });
-  await t.test('sidequest prioritizes hard and medium >5, never easy >5; gatekeeper only medium in the same bank',async()=>{
+  await t.test('sidequest prioritizes SULIT/SUSAH then SEDANG/empty (never MUDAH); gatekeeper prioritizes SEDANG then MUDAH/empty (never SULIT)',async()=>{
     await db.exec('BEGIN'); isolated=true;
+    const probeId=(await rows(`INSERT INTO exam_attempts(user_id,education_level,grade,subject_name,duration_minutes,total_questions,attempt_type,gamification_app) VALUES($1,'SD',6,'Matematika',60,0,'GAMIFICATION','Probe') RETURNING id`,[uid]))[0].id;
+    const commonPool=async(stage,limit)=>(await rows('SELECT public.get_gamification_questions($1,$2,$3,$4,$5,false) d',[probeId,limit,'A','A1',stage==='sidequest'?'SULIT':'SEDANG']))[0].d.questions;
     await db.exec("UPDATE questions SET difficulty='SEDANG'; UPDATE question_versions SET estimate_minutes=2");
     const ids=await rows("SELECT id FROM questions WHERE subject_code='mat-sd' AND theme='A' AND topic='A1' ORDER BY id LIMIT 5");
     await db.query("UPDATE questions SET difficulty='SUSAH' WHERE id=$1",[ids[0].id]);
     await db.query("UPDATE questions SET difficulty='MUDAH' WHERE id=$1",[ids[1].id]);
-    await db.query('UPDATE question_versions SET estimate_minutes=6 WHERE question_id IN($1,$2)',[ids[1].id,ids[3].id]);
     await db.query("UPDATE questions SET difficulty='SULIT' WHERE id=$1",[ids[2].id]);
-    await db.query('UPDATE question_versions SET estimate_minutes=5 WHERE question_id=$1',[ids[4].id]);
-    const priority=[ids[0].id,ids[2].id,ids[3].id];
-    const pool=(await rows("SELECT private.mapadventure_pool($1,'sidequest',5) p",[nodeId]))[0].p;
+    const pool=await commonPool('sidequest',5);
     assert.equal(pool.length,5); assert.equal(new Set(pool.map(q=>q.id)).size,5);
-    assert.deepEqual(new Set(pool.slice(0,3).map(q=>q.id)),new Set(priority));
-    assert.ok(pool.slice(3).every(q=>q.difficulty==='SEDANG' && q.estimate_minutes<=5));
-    const all=(await rows("SELECT private.mapadventure_pool($1,'sidequest',11) p",[nodeId]))[0].p;
-    assert.ok(all.every(q=>q.id!==ids[1].id)); assert.ok(all.some(q=>q.id===ids[4].id));
-    const gate=(await rows("SELECT private.mapadventure_pool($1,'gatekeeper',9) p",[nodeId]))[0].p;
-    assert.equal(gate.length,9); assert.ok(gate.every(q=>q.difficulty==='SEDANG'));
-    assert.ok(gate.some(q=>q.id===ids[3].id));
+    assert.ok(pool.some(q=>q.id===ids[0].id)); assert.ok(pool.some(q=>q.id===ids[2].id));
+    assert.ok(pool.every(q=>q.difficulty!=='MUDAH'));
+    const all=await commonPool('sidequest',12);
+    assert.ok(all.every(q=>q.id!==ids[1].id));
+    const gate=await commonPool('gatekeeper',12);
+    assert.ok(gate.every(q=>!['SUSAH','SULIT'].includes(q.difficulty)));
+    assert.ok(gate.some(q=>q.id===ids[1].id));
     for(const selected of [pool,all,gate]) assert.ok(selected.every(q=>q.subject_code==='mat-sd' && q.education_level==='sd' && q.theme==='A' && q.topic==='A1'));
     await db.exec('ROLLBACK'); isolated=false;
   });
-  for(const stage of ['sidequest','gatekeeper']) await t.test(`${stage} start/replacement shortage is atomic and replacement keeps stage restrictions and priority`,async()=>{
+  for(const stage of ['sidequest','gatekeeper']) await t.test(`${stage} zero-question shortage is atomic, partial pools work, and retired replacement fails closed`,async()=>{
     await db.exec('BEGIN'); isolated=true;
     await db.query(`UPDATE map_adventure_topics SET ${stage}_status='UNLOCKED',${stage}_attempt_id=NULL WHERE id=$1`,[nodeId]);
-    await db.exec(`UPDATE map_adventure_tools SET skipreplace=3 WHERE user_id='${uid}'; UPDATE question_versions SET estimate_minutes=6`);
     const ids=(await rows("SELECT id FROM questions WHERE subject_code='mat-sd' AND theme='A' AND topic='A1' ORDER BY id")).map(q=>q.id);
-    // Plenty of published easy-long (and, for gatekeeper, hard) decoys cannot fill a shortage.
-    await db.query("UPDATE questions SET difficulty='MUDAH' WHERE id=ANY($1::uuid[])",[ids]);
-    if(stage==='gatekeeper') await db.query("UPDATE questions SET difficulty=CASE WHEN id=$2 THEN 'SUSAH' ELSE 'SULIT' END WHERE id=ANY($1::uuid[])",[ids.slice(4),ids[4]]);
-    await db.query("UPDATE questions SET difficulty='SEDANG' WHERE id=ANY($1::uuid[])",[ids.slice(0,4)]);
+    // Exclude all A/A1 questions for the chosen stage (MUDAH excluded from sidequest; SULIT excluded from gatekeeper).
+    await db.query(`UPDATE questions SET difficulty=$1 WHERE id=ANY($2::uuid[])`,[stage==='sidequest'?'MUDAH':'SULIT',ids]);
     const snapshot=async()=>({
       attempts:await rows('SELECT * FROM exam_attempts ORDER BY id'),
       membership:await rows('SELECT * FROM exam_attempt_questions ORDER BY attempt_id,question_order'),
@@ -401,29 +397,14 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
       logs:await count('gamification_log'),
     });
     const before=await snapshot();
-    await assert.rejects(start(nodeId,stage),/Insufficient published questions: need 5, available 4/);
+    await assert.rejects(start(nodeId,stage),/No published questions available/);
     assert.deepEqual(await snapshot(),before);
-    await db.query("UPDATE questions SET difficulty='SEDANG' WHERE id=$1",[ids[4]]);
-    const s=await start(nodeId,stage); assert.equal(s.total,5);
+    await db.query("UPDATE questions SET difficulty='SEDANG' WHERE id=ANY($1::uuid[])",[ids.slice(0,4)]);
+    const s=await start(nodeId,stage); assert.equal(s.total,4);
     const started=await snapshot();
-    await assert.rejects(use(s,'skipreplace'),/Insufficient published questions: need 1, available 0/);
+    assert.equal(started.membership.filter(m=>m.attempt_id===s.attempt_id).length,0);
+    await assert.rejects(use(s,'skipreplace'),/Invalid tool/);
     assert.deepEqual(await snapshot(),started);
-    if(stage==='sidequest') {
-      // Only medium-long outranks the short-medium spare; easy-long remains forbidden.
-      await db.query("UPDATE questions SET difficulty='SEDANG' WHERE id IN($1,$2)",[ids[5],ids[6]]);
-      await db.query('UPDATE question_versions SET estimate_minutes=5 WHERE question_id=$1',[ids[6]]);
-    } else {
-      // Hard spares remain published; only this medium spare may replace the question.
-      await db.query("UPDATE questions SET difficulty='SEDANG' WHERE id=$1",[ids[5]]);
-    }
-    const r=await use(s,'skipreplace');
-    assert.equal(r.session.question.id,ids[5]); assert.equal(r.session.question.difficulty,'SEDANG');
-    assert.equal(r.session.question.estimate_minutes,6); assert.equal(r.session.deadline_at,s.deadline_at);
-    assert.equal(r.inventory.skipreplace,2);
-    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_questions WHERE attempt_id=$1',[s.attempt_id]))[0].n),6);
-    const stored=(await rows('SELECT pool,seen_ids,tools FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0];
-    assert.ok(stored.pool.every(q=>q.difficulty==='SEDANG')); assert.equal(new Set(stored.seen_ids).size,6);
-    assert.ok(stored.seen_ids.includes(s.question.id)); assert.equal(stored.tools.length,1);
     await db.exec('ROLLBACK'); isolated=false;
   });
   await t.test('per-question deadlines, strict timeout, late answers, private persistence and no reward bypass',async()=>{
@@ -445,35 +426,38 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     assert.deepEqual((await resume(s)).feedback,expired.feedback);
     let r=await answer(s); assert.equal(r.answer.is_timeout,true); assert.equal(r.session.index,1);
     assert.ok(r.session.remaining_seconds>118); s=r.session;
-    const stored=(await rows('SELECT answer_payload,is_timeout FROM exam_attempt_answers WHERE attempt_id=$1',[s.attempt_id]))[0];
-    assert.deepEqual(stored,{answer_payload:{},is_timeout:true});
+    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[s.attempt_id]))[0].n),0);
     const rec=(await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0].records[0];
     assert.equal(rec.correct,false); assert.equal(rec.is_timeout,true);
     await assert.rejects(timeout(old),/current frozen/);
     await expire(s);
     r=await timeout(s); assert.equal(r.answer.is_timeout,true); assert.equal(r.session.index,2); assert.ok(r.session.remaining_seconds>118);
     r=await finish(r.session); assert.equal(r.result.correct,3); assert.equal(r.result.passed,false);
+    const stored=(await rows('SELECT answer_payload,is_timeout FROM exam_attempt_answers WHERE attempt_id=$1 AND is_timeout ORDER BY answered_at LIMIT 1',[s.attempt_id]))[0];
+    assert.deepEqual(stored,{answer_payload:{},is_timeout:true});
     assert.deepEqual([r.result.xp,r.result.points,r.result.stars],[0,0,0]); assert.deepEqual(r.wallet,before.wallet); assert.equal(r.profile_xp,before.profile_xp);
     assert.deepEqual((await complete(s)).result,r.result);
     await db.exec('ROLLBACK'); isolated=false;
   });
-  await t.test('timed tools atomic +30 once per slot, retry/replacement no reset, practice untimed, legacy resume',async()=>{
+  await t.test('timed tools atomic +30 once per slot, retired tools never touch clocks, practice untimed, legacy resume',async()=>{
     await db.exec('BEGIN'); isolated=true;
     await db.query("UPDATE map_adventure_topics SET sidequest_status='UNLOCKED',practice_status='UNLOCKED',sidequest_attempt_id=NULL,practice_attempt_id=NULL WHERE id=$1",[nodeId]);
-    await db.exec(`UPDATE map_adventure_tools SET freezetime=4,secondchance=4,skipreplace=4 WHERE user_id='${uid}'`);
+    await db.exec(`UPDATE map_adventure_tools SET freezetime=4 WHERE user_id='${uid}'`);
     let s=await start(nodeId,'sidequest'); const aid=s.attempt_id;
     const original=Date.parse(s.deadline_at);
     let r=await use(s,'freezetime'); s=r.session;
     assert.equal(Date.parse(s.deadline_at)-original,30000); assert.equal(r.inventory.freezetime,3);
     await assert.rejects(use(s,'freezetime'),/already used/); assert.equal((await rpc('bootstrap')).inventory.freezetime,3);
-    r=await use(s,'secondchance'); assert.equal(Date.parse(r.session.deadline_at),original+30000);
-    r=await answer(r.session,wrong(r.session.question)); assert.equal(r.answer.retry,true); assert.equal(Date.parse(r.session.deadline_at),original+30000);
-    r=await use(r.session,'skipreplace'); assert.equal(Date.parse(r.session.deadline_at),original+30000);
-    await assert.rejects(use(r.session,'freezetime'),/already used/);
-    await assert.rejects(use(r.session,'skipreplace'),/already used/);
-    await expire(r.session);
-    r=await use(r.session,'freezetime'); assert.equal(r.answer.is_timeout,true); assert.equal(r.inventory.freezetime,3); assert.equal(r.session.index,0);
-    // Simulate pre-timer active row/snapshot at the next unanswered legacy slot.
+    // Retired tools fail closed and leave the extended deadline and stock exactly as they were.
+    await assert.rejects(use(s,'secondchance'),/Invalid tool/);
+    await assert.rejects(use(s,'skipreplace'),/Invalid tool/);
+    assert.equal(Date.parse((await resume(s)).deadline_at),original+30000);
+    // Expire the untouched slot: freezetime records the timeout without any debit.
+    await expire(s);
+    r=await use(s,'freezetime'); assert.equal(r.answer.is_timeout,true); assert.equal(r.answer.correct,false);
+    assert.equal(r.inventory.freezetime,3);
+    assert.deepEqual(Object.keys((await rpc('bootstrap')).inventory).sort(),['clue','fiftyfifty','freezetime']);
+    // Simulate a pre-timer active row/snapshot at the next unanswered legacy slot.
     await db.query("UPDATE private.mapadventure_sessions SET question_index=NULL,question_ledger='{}',feedback=NULL,effects='{}',question_deadline_at=NULL,pool=(SELECT jsonb_agg(x-'estimate_minutes') FROM jsonb_array_elements(pool) x) WHERE attempt_id=$1",[aid]);
     await db.exec('SET CONSTRAINTS ALL IMMEDIATE');
     const transactionalMigration=migration.replace(/^BEGIN;$/m,'').replace(/^COMMIT;$/m,'');
@@ -488,8 +472,8 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     s=await start(nodeId,'practice'); assert.equal(s.deadline_at,null); assert.equal(s.remaining_seconds,null);
     await assert.rejects(rpc('timeout',{attempt_id:s.attempt_id,question_id:s.question.id}),/not expired/);
     await assert.rejects(use(s,'freezetime'),/Practice is untimed/); assert.equal((await rpc('bootstrap')).inventory.freezetime,3);
-    r=await use(s,'secondchance'); assert.equal(r.session.deadline_at,null);
-    r=await finish(r.session); assert.equal(r.result.passed,true);
+    await assert.rejects(use(s,'secondchance'),/Invalid tool/);
+    r=await finish(s); assert.equal(r.result.passed,true);
     await db.exec('ROLLBACK'); isolated=false;
   });
   await t.test('gatekeeper snapshots actual duration across bank edits; all timed-out questions score zero without grader error',async()=>{
@@ -500,8 +484,6 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     const deadline=s.deadline_at; const initial=await rpc('bootstrap');
     await db.exec('UPDATE question_versions SET estimate_minutes=1');
     s=await resume(s); assert.equal(s.deadline_at,deadline); assert.equal(s.question.estimate_minutes,6);
-    await db.exec(`UPDATE map_adventure_tools SET secondchance=5 WHERE user_id='${uid}'`);
-    s=(await use(s,'secondchance')).session;
     while(s.answered < s.total) {
       await expire(s);
       const r=await answer(s); assert.equal(r.answer.is_timeout,true); assert.equal(r.answer.retry,false);
@@ -711,20 +693,20 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     await assert.rejects(db.query('INSERT INTO map_adventure_logs(user_id,topic_attempt_id,node_type,exam_attempt_id) VALUES($1,$2,$3,$4)',[uid,nodeId,'GATEKEEPER',s.attempt_id]),/unique constraint/);
     await db.exec('ROLLBACK'); isolated=false;
   });
-  await t.test('secondchance reopens a locked timeout once with a fresh server deadline',async()=>{
+  await t.test('locked timeout stays final; retired secondchance cannot reopen it',async()=>{
     await db.exec('BEGIN'); isolated=true;
-    await db.exec('UPDATE map_adventure_tools SET secondchance=5');
     let s=await start(nodeId,'sidequest');
     await expire(s); s=await resume(s);
     assert.equal(s.feedback.is_timeout,true);
     const before=s.answered;
-    s=(await use(s,'secondchance')).session;
-    assert.equal(s.feedback,null);
-    assert.equal(s.answered,before-1);
-    assert.ok(new Date(s.deadline_at)>new Date(s.server_now));
-    await assert.rejects(use(s,'secondchance'),/already used/);
-    const saved=await rpc('answer',{attempt_id:s.attempt_id,question_id:s.question.id,answer_payload:good(s.question)});
-    assert.equal(saved.session.feedback.correct,true);
+    await assert.rejects(use(s,'secondchance'),/Invalid tool/);
+    assert.equal((await resume(s)).feedback.is_timeout,true);
+    assert.equal((await resume(s)).answered,before);
+    // The retired column is gone from the fresh-install schema entirely.
+    assert.equal((await rows("SELECT 1 FROM information_schema.columns WHERE table_schema='public' AND table_name='map_adventure_tools' AND column_name='secondchance'")).length,0);
+    const replay=await rpc('answer',{attempt_id:s.attempt_id,question_id:s.question.id,answer_payload:good(s.question)});
+    assert.deepEqual(replay.answer,s.feedback);
+    assert.equal(replay.session.feedback.is_timeout,true);
   });
   await t.test('independent unfinished node/stage sessions, subject switching, descriptors and explicit ownership',async()=>{
     await db.exec('BEGIN'); isolated=true;
@@ -801,7 +783,7 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
       for(const action of ['answer','timeout','use_tool']) {
         const payload={attempt_id:aid,question_id:before.question.id};
         if(action==='answer') payload.answer_payload=wrong(before.question);
-        if(action==='use_tool') payload.tool='skipreplace';
+        if(action==='use_tool') payload.tool='clue';
         const replay=await rpc(action,payload);
         assert.equal(replay.session.attempt_id,aid); assert.deepEqual(replay.answer,before.feedback);
         assert.deepEqual(replay.session.answer_payload,before.answer_payload);
@@ -809,48 +791,56 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
       r={session:await navigate(before,'next')};
     }
     assert.deepEqual((await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].records,records);
-    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[aid]))[0].n),3);
+    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[aid]))[0].n),0);
     const final=await complete(r.session); assert.equal(final.result.correct,3); assert.equal(final.result.review.length,3);
+    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[aid]))[0].n),3);
     assert.deepEqual(final.wallet,initial.wallet); assert.equal(final.profile_xp,initial.profile_xp);
     assert.deepEqual((await complete({attempt_id:aid})).result,final.result);
     await db.exec('ROLLBACK'); isolated=false;
   });
   await t.test('visited slot clocks/effects persist across back/forward/reload; unseen clocks and other sessions stay untouched',async()=>{
     await db.exec('BEGIN'); isolated=true;
-    await db.query('UPDATE map_adventure_tools SET clue=5,secondchance=5,freezetime=5,skipreplace=5 WHERE user_id=$1',[uid]);
+    await db.query('UPDATE map_adventure_tools SET clue=5,freezetime=5 WHERE user_id=$1',[uid]);
     let s=await start(nodeId,'gatekeeper'); const aid=s.attempt_id; const first=s.question.id;
     const unrelated=await start(nodeId,'sidequest');
     const otherBefore=(await rows('SELECT * FROM private.mapadventure_sessions WHERE attempt_id=$1',[unrelated.attempt_id]))[0];
-    s=(await use(s,'clue')).session; s=(await use(s,'secondchance')).session;
-    const retry=await rpc('answer',{attempt_id:aid,question_id:s.question.id,answer_payload:wrong(s.question)});
-    assert.equal(retry.answer.retry,true); s=retry.session;
+    s=(await use(s,'clue')).session;
+    const locked=await rpc('answer',{attempt_id:aid,question_id:s.question.id,answer_payload:wrong(s.question)});
+    assert.equal(locked.answer.retry,false); s=locked.session;
     const firstEffects=s.effects; assert.equal(firstEffects.first_answer,undefined);
     const firstDeadline=s.deadline_at;
-    s=await navigate(s,'next'); const secondDeadline=s.deadline_at; assert.equal(s.index,1); assert.equal(s.answered,0);
+    s=await navigate(s,'next'); const secondDeadline=s.deadline_at; assert.equal(s.index,1); assert.equal(s.answered,1);
     assert.deepEqual(s.effects,{});
     s=await navigate(s,'previous'); assert.equal(s.question.id,first); assert.equal(s.deadline_at,firstDeadline); assert.deepEqual(s.effects,firstEffects);
     s=await resume(s); assert.equal(s.deadline_at,firstDeadline); assert.deepEqual(s.effects,firstEffects);
-    await assert.rejects(use(s,'clue'),/already used/); await assert.rejects(use(s,'secondchance'),/already used/);
-    s=(await use(s,'freezetime')).session; assert.equal(Date.parse(s.deadline_at)-Date.parse(firstDeadline),30000);
-    const frozen=s.deadline_at;
-    const ledger=async()=>(await rows('SELECT question_ledger FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].question_ledger;
-    assert.equal(Date.parse((await ledger())['0'].deadline_at),Date.parse(frozen));
-    s=(await use(s,'skipreplace')).session; assert.notEqual(s.question.id,first); assert.equal(s.deadline_at,frozen); assert.equal(s.answered,0);
-    assert.equal(s.effects.clue,undefined); assert.equal(s.effects.retried,undefined); assert.equal(s.effects.secondchance,undefined);
+    // Retired tools fail closed even on the answered slot; allowed tools replay the locked feedback.
+    await assert.rejects(use(s,'secondchance'),/Invalid tool/);
+    await assert.rejects(use(s,'skipreplace'),/Invalid tool/);
+    const clueReplay=await use(s,'clue'); assert.deepEqual(clueReplay.answer,s.feedback);
+    assert.equal(clueReplay.inventory.clue,4);
+    const freezeReplay=await use(s,'freezetime'); assert.deepEqual(freezeReplay.answer,s.feedback);
+    assert.equal(freezeReplay.inventory.freezetime,5);
+    assert.equal(Date.parse((await resume(s)).deadline_at),Date.parse(firstDeadline));
+    // The unanswered slot gets its own clock; freezetime extends exactly once there.
     s=await navigate(s,'next'); assert.equal(s.deadline_at,secondDeadline);
-    s=await navigate(s,'previous'); s=await resume(s); assert.equal(s.deadline_at,frozen);
-    await assert.rejects(use(s,'freezetime'),/already used/); await assert.rejects(use(s,'skipreplace'),/already used/);
+    s=(await use(s,'freezetime')).session;
+    const frozen=s.deadline_at; assert.equal(Date.parse(frozen)-Date.parse(secondDeadline),30000);
+    const ledger=async()=>(await rows('SELECT question_ledger FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].question_ledger;
+    assert.equal(Date.parse((await ledger())['1'].deadline_at),Date.parse(frozen));
+    await assert.rejects(use(s,'freezetime'),/already used/);
+    await assert.rejects(use(s,'secondchance'),/Invalid tool/);
+    await assert.rejects(use(s,'skipreplace'),/Invalid tool/);
     assert.equal((await ledger())['2'],undefined);
     // Owner ages the selected slot; navigation must expire the source once before leaving.
     await expire(s); s=await navigate(s,'next');
     // Navigation expires the selected source once before leaving, but never unrelated sessions.
-    assert.equal(s.answered,1); assert.equal(s.index,1); assert.equal(s.deadline_at,secondDeadline);
-    s=await navigate(s,'previous'); assert.equal(s.feedback.is_timeout,true); assert.equal(s.answered,1);
+    assert.equal(s.answered,2); assert.equal(s.index,2);
+    s=await navigate(s,'previous'); assert.equal(s.feedback.is_timeout,true); assert.equal(s.answered,2);
     const saved=(await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].records;
     for(let i=0;i<3;i++) await resume(s);
     assert.deepEqual((await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].records,saved);
     assert.deepEqual((await rows('SELECT * FROM private.mapadventure_sessions WHERE attempt_id=$1',[unrelated.attempt_id]))[0],otherBefore);
-    assert.equal((await ledger())['2'],undefined);
+    assert.equal((await ledger())['3'],undefined);
     await db.exec('ROLLBACK'); isolated=false;
   });
   await t.test('lazy expiry processes only explicitly selected slot once, never expires/submits attempt or starts unseen clocks',async()=>{
@@ -872,7 +862,7 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     a=await navigate(a,'next'); assert.equal(a.answered,2);
     const ledger=(await rows('SELECT question_ledger FROM private.mapadventure_sessions WHERE attempt_id=$1',[a.attempt_id]))[0].question_ledger;
     assert.equal(ledger['2'],undefined); assert.equal(ledger['3'],undefined); assert.equal(ledger['4'],undefined);
-    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[a.attempt_id]))[0].n),2);
+    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[a.attempt_id]))[0].n),0);
     await assert.rejects(complete(a),/All questions/);
     const exams=await rows('SELECT attempt_status,deadline_at,submitted_at FROM exam_attempts WHERE id=ANY($1::uuid[])',[[a.attempt_id,b.attempt_id]]);
     assert.ok(exams.every(e=>e.attempt_status==='IN_PROGRESS' && e.deadline_at===null && e.submitted_at===null));
@@ -940,7 +930,7 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
   await t.test('balance conflict, incompatible wallet redeploy and insufficient purchase fail closed',async()=>{
     await db.exec('BEGIN');
     await db.exec(`UPDATE user_wallet SET points=0 WHERE user_id='${uid}'; UPDATE map_adventure_status SET points=0 WHERE user_id='${uid}'`);
-    await assert.rejects(rpc('buy',{tool:'secondchance'}),/Insufficient points/);
+    await assert.rejects(rpc('buy',{tool:'fiftyfifty'}),/Insufficient points/);
     await db.exec('ROLLBACK');
     await db.exec(`UPDATE user_wallet SET points=points+1 WHERE user_id='${uid}'`);
     await assert.rejects(rpc('buy',{tool:'clue'}),/balance conflict/);
@@ -948,5 +938,59 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     await db.exec(`UPDATE user_wallet SET points=points-1 WHERE user_id='${uid}'; ALTER TABLE user_wallet ADD COLUMN coins integer`);
     await assert.rejects(db.exec(migration),/Incompatible user_wallet/); await db.exec('ROLLBACK');
     await db.exec('ALTER TABLE user_wallet DROP COLUMN coins'); await db.exec(migration);
+  });
+  await t.test('reset migration wipes only MapAdventure state and yields a working fresh install',async()=>{
+    // Foreign game evidence must survive: a BossFight attempt with frozen membership and answer,
+    // a VirtualPet pet/inventory row, and activity/settings rows of the other applications.
+    const q=(await rows("SELECT q.id question_id,v.id version_id FROM questions q JOIN question_versions v ON v.question_id=q.id LIMIT 1"))[0];
+    const bid=(await rows("INSERT INTO exam_attempts(user_id,duration_minutes,grade,subject_name,attempt_type,gamification_app,attempt_status) VALUES($1,60,6,'Boss','GAMIFICATION','BOSSFIGHT','IN_PROGRESS') RETURNING id",[uid]))[0].id;
+    await db.query('INSERT INTO private.bossfight_sessions(attempt_id) VALUES($1)',[bid]);
+    await db.query('INSERT INTO exam_attempt_questions(attempt_id,question_id,question_version_id,question_order) VALUES($1,$2,$3,1)',[bid,q.question_id,q.version_id]);
+    await db.query("INSERT INTO exam_attempt_answers(attempt_id,question_id,answer_payload) VALUES($1,$2,'{}')",[bid,q.question_id]);
+    await db.query("INSERT INTO gamification_log(user_id,activity,xp_score) VALUES($1,'Nina bertarung melawan Boss Matematika dan menang',1)",[uid]);
+    const pet=(await rows("INSERT INTO virtual_pets(user_id,type,name,is_active) VALUES($1,'cat','Milo',false) RETURNING id",[uid]))[0].id;
+    await db.query('INSERT INTO virtual_pet_items(virtual_pet_id,rice) VALUES($1,4)',[pet]);
+    await db.query(`INSERT INTO user_settings(user_id,"group",name,value) VALUES($1,'VIRTUALPET','SHOW_TIPS','1')`,[uid]);
+    const mapAttempts=Number((await rows("SELECT count(*) n FROM exam_attempts WHERE gamification_app='MAPADVENTURE'"))[0].n);
+    assert.ok(mapAttempts>0,'earlier tests must have produced MapAdventure attempts');
+    assert.ok(Number((await rows("SELECT count(*) n FROM gamification_log WHERE activity LIKE '%di pulau %'"))[0].n)>0);
+    const xpBefore=(await rows('SELECT xp_score FROM profiles WHERE id=$1',[uid]))[0].xp_score;
+
+    await db.exec(await sql('migration-mapadventure-reset.sql'));
+
+    for(const table of ['private.mapadventure_sessions','private.mapadventure_reads','public.map_adventure_topics','public.map_adventure_themes','public.map_adventure_tools','public.map_adventure_status','public.map_adventure_logs'])
+      assert.equal(await count(table),0,table);
+    assert.equal(Number((await rows("SELECT count(*) n FROM exam_attempts WHERE gamification_app='MAPADVENTURE'"))[0].n),0);
+    assert.equal(Number((await rows("SELECT count(*) n FROM exam_attempts WHERE attempt_type='GAMIFICATION' AND gamification_app='BOSSFIGHT'"))[0].n),1);
+    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_questions WHERE attempt_id=$1',[bid]))[0].n),1);
+    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[bid]))[0].n),1);
+    assert.equal(Number((await rows("SELECT count(*) n FROM gamification_log WHERE activity LIKE '%di pulau %' OR activity LIKE '%kotak misteri%' OR activity LIKE '%menjelajahi%'"))[0].n),0);
+    assert.equal(Number((await rows("SELECT count(*) n FROM gamification_log WHERE activity LIKE '%bertarung%'"))[0].n),1);
+    assert.equal(Number((await rows('SELECT count(*) n FROM virtual_pet_items WHERE virtual_pet_id=$1',[pet]))[0].n),1);
+    assert.equal(Number((await rows(`SELECT count(*) n FROM user_settings WHERE user_id=$1 AND "group"='MAPADVENTURE'`,[uid]))[0].n),0);
+    assert.equal(Number((await rows(`SELECT count(*) n FROM user_settings WHERE user_id=$1 AND "group"='VIRTUALPET'`,[uid]))[0].n),1);
+    assert.equal(Number((await rows('SELECT count(*) n FROM user_wallet WHERE user_id=$1',[uid]))[0].n),0);
+    // Shared profile XP is deliberately untouched by the feature reset.
+    assert.equal((await rows('SELECT xp_score FROM profiles WHERE id=$1',[uid]))[0].xp_score,xpBefore);
+    // The reset is repeatable: it drops the guard first, so a second run must not fail on missing triggers.
+    await db.exec(await sql('migration-mapadventure-reset.sql'));
+    assert.equal(Number((await rows(`SELECT count(*) n FROM pg_trigger t JOIN pg_class c ON c.oid=t.tgrelid JOIN pg_namespace s ON s.oid=c.relnamespace WHERE t.tgname='mapadventure_guard' AND s.nspname='public'`))[0].n),0);
+
+    // Fresh install: canonical migration recreates catalog progress, zero balances and reinstalls the guards.
+    await db.exec(migration);
+    const guard = await rows(`SELECT c.relname n,t.tgenabled FROM pg_trigger t JOIN pg_class c ON c.oid=t.tgrelid JOIN pg_namespace s ON s.oid=c.relnamespace WHERE t.tgname='mapadventure_guard' AND s.nspname='public' ORDER BY c.relname`);
+    assert.deepEqual(guard.map(g=>g.n),['exam_attempt_answers','exam_attempt_questions','exam_attempts']);
+    assert.ok(guard.every(g=>g.tgenabled==='O'),'mapadventure_guard must be re-enabled by the canonical migration');
+    const b=await rpc('bootstrap');
+    assert.deepEqual(b.inventory,{clue:0,freezetime:0,fiftyfifty:0});
+    for(const column of ['skipreplace','secondchance']) assert.equal(
+      (await rows("SELECT 1 FROM information_schema.columns WHERE table_schema='public' AND table_name='map_adventure_tools' AND column_name=$1",[column])).length,0,column);
+    assert.equal((await rows("SELECT 1 FROM information_schema.columns WHERE table_schema='private' AND table_name='mapadventure_sessions' AND column_name='seen_ids'")).length,0);
+    assert.deepEqual(b.wallet,{points:0}); assert.deepEqual(b.status,{points:0,stars:0});
+    assert.equal(b.nodes.length,4); assert.equal(b.nodes.filter(n=>n.material_status==='UNLOCKED').length,1);
+    assert.equal(b.nodes.every(n=>n.practice_status==='LOCKED'&&n.gatekeeper_status==='LOCKED'),true);
+    assert.equal(b.tip.message,'Real tip');
+    await read(b.nodes[0].id); const s=await start(b.nodes[0].id,'practice'); assert.equal(s.total,3);
+    assert.equal((await finish(s)).result.passed,true);
   });
 });

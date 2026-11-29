@@ -41,7 +41,8 @@ test('bounded payloads reject unknown fields, token/score/reward and malformed a
     ['bootstrap', { token: 'secret' }], ['feed', { item: 'food' }], ['feed', { item: 'water', reward: 99 }],
     ['settings', { settings: { SHOW_TIPS: 0 } }], ['settings', { settings: { SHOW_TIPS: '0', rate: 1 } }],
     ['adopt', { pet_type: 'cat', pet_name: 'x'.repeat(51) }], ['start', { scenario: 'MOCK' }],
-    ['finish', { attempt_id: user, answers, score: 100 }], ['finish', { attempt_id: user, answers: answers.slice(1) }],
+    ['finish', { attempt_id: user, answers, score: 100 }], ['finish', { attempt_id: user, answers: [] }],
+    ['finish', { attempt_id: user, answers: Array.from({ length: 16 }, (_, i) => ({ question_id: `00000000-0000-4000-8000-${String(i).padStart(12, '0')}`, answer_payload: { option_codes: ['A'] } })) }],
     ['finish', { attempt_id: user, answers: Array(10).fill(answers[0]) }],
     ['finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { option_codes: ['A', 'A'] } })) }],
     ['finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { option_codes: ['A'], category_answers: { 1: 'Benar' } } })) }],
@@ -53,7 +54,7 @@ test('bounded payloads reject unknown fields, token/score/reward and malformed a
     assert.equal(f.calls.length, 0);
   }
   assert.equal(validPayload('finish', { attempt_id: user, answers: answers.slice(0, 5) }), true);
-  assert.equal(validPayload('finish', { attempt_id: user, answers: answers.slice(0, 4) }), false);
+  assert.equal(validPayload('finish', { attempt_id: user, answers: answers.slice(0, 3) }), true);
   assert.equal(validPayload('finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { option_codes: [] } })) }), true);
   assert.equal(validPayload('finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { category_answers: { 1: 'Benar', 2: 'Salah' } } })) }), true);
 });
@@ -65,6 +66,10 @@ test('RPC errors and thrown auth failures are sanitized; question shortage remai
   }
   const shortage = await fixture({ rpc: { error: { code: 'P0001', message: 'Soal published valid tidak cukup untuk HOTS: dibutuhkan 5, tersedia 3 pada jenjang smp' } } }).execute('start', { scenario: 'HOTS' }, user);
   assert.match(shortage.error, /diperlukan 5, tersedia 3/);
+  const emptyPool = await fixture({ rpc: { error: { code: 'P0001', message: 'Soal published valid belum tersedia untuk KUIZ pada mata pelajaran mat-sd jenjang sd' } } }).execute('start', { scenario: 'KUIZ' }, user);
+  assert.match(emptyPool.error, /Soal belum tersedia untuk mata pelajaran yang terpilih/);
+  const missingSubject = await fixture({ rpc: { error: { code: 'P0001', message: 'Subject unavailable for education level sd' } } }).execute('start', { scenario: 'KUIZ' }, user);
+  assert.match(missingSubject.error, /Mata pelajaran untuk jenjangmu belum tersedia/);
   const execute = createVirtualpetActions({ cookies: async () => { throw Error('secret'); }, getUser: async () => null });
   assert.doesNotMatch(JSON.stringify(await execute('bootstrap', {}, user)), /secret/);
 });

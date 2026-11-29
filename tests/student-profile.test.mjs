@@ -123,3 +123,12 @@ test("migrasi profil membuat RPC hitung kelengkapan", async () => {
   assert.match(sql, /REVOKE ALL ON FUNCTION public\.update_student_profile[\s\S]*FROM PUBLIC, anon/);
   assert.match(sql, /NOTIFY pgrst, 'reload schema'/);
 });
+
+test("migrasi counter profiles menambah tryout_counter dan gamification_counter secara idempoten", async () => {
+  const sql = await read("docs/database/migration-gamification-foundation.sql");
+  assert.match(sql, /BEGIN;[\s\S]*COMMIT;/);
+  assert.match(sql, /ALTER TABLE public\.profiles/);
+  assert.match(sql, /ADD COLUMN IF NOT EXISTS tryout_counter int NOT NULL DEFAULT 0/);
+  assert.match(sql, /ADD COLUMN IF NOT EXISTS gamification_counter int NOT NULL DEFAULT 0/);
+  assert.match(sql, /NOTIFY pgrst, 'reload schema'/);
+});
