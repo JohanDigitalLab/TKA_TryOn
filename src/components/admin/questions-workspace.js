@@ -9,7 +9,43 @@ import { loadMetadataDictionary, metadataOptions, metadataPayload, validateEstim
 
 const PAGE_SIZE_OPTIONS = [25, 50, 100];
 const LIST_STATE_KEY = "tka-question-list-state";
-
+const QUESTION_LIST_SELECT = `
+  id,
+  question_code,
+  education_level_id,
+  grade,
+  school_type,
+  subject_code,
+  subject_name,
+  subject_category,
+  curriculum_reference,
+  element,
+  material,
+  sub_material,
+  theme,
+  topic,
+  competency,
+  indicator,
+  cognitive_level,
+  difficulty,
+  question_structure,
+  group_order,
+  question_type,
+  question_status,
+  source_type,
+  source_reference,
+  usage_rights,
+  created_at,
+  question_versions!inner (
+    id,
+    version_number,
+    instruction,
+    question_text,
+    version_status,
+    is_current,
+    created_at
+  )
+`;
 const QUESTION_SELECT = `
   id,
   question_code,
@@ -545,10 +581,10 @@ export default function QuestionsWorkspace({ questionId = null }) {
       const to = from + pageSize - 1;
 
       let query = supabase
-        .from("questions")
-        .select(QUESTION_SELECT, { count: "exact" })
-        .order("created_at", { ascending: false })
-        .range(from, to);
+  .from("questions")
+  .select(QUESTION_LIST_SELECT, { count: "exact" })
+  .order("created_at", { ascending: false })
+  .range(from, to);
 
       if (filterLevel !== "ALL") {
         query = query.eq("education_level_id", filterLevel);
