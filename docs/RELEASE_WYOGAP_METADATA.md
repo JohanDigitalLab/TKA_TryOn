@@ -1,4 +1,4 @@
-# Pemulihan wyogap + metadata — kandidat aman untuk deploy sumber
+# Pemulihan wyogap + metadata — berhasil deploy produksi
 
 Tanggal: 2 Desember 2026 WIB. Branch: release/restore-wyogap-question-metadata. Worktree terpisah: .vercel/release-wyogap-metadata.
 
@@ -47,6 +47,27 @@ Tidak ada uji simpan metadata terautentikasi live, mutasi database live atau pan
 
 Status sebelum deploy: alias https://tka-tryon-champion.vercel.app menunjuk dpl_m2gR6URqEjgUeiqQq9aoC9K9qegQ; halaman/API game dan API TQBS 404, halaman bank soal/impor 200.
 
-Kandidat telah lolos seluruh pemeriksaan di atas. Deployment sumber dan hasil smoke produksi akan dicatat setelah Vercel menyelesaikan deployment. Proyek linked prj_fK83R0o8uCCHNYH4sx7mRDqIwzYZ, org team_bmk4lamQbPqNUFx5W411msUM, scope johan-digital-lab. File lokal, environment dan log dikecualikan oleh [.vercelignore](../.vercelignore).
+Commit aplikasi ecd35ad telah dipush ke branch release sebelum deploy. Deployment dijalankan dari sumber worktree integrasi memakai `npx --yes vercel deploy --prod --yes --scope johan-digital-lab`, bukan prebuilt. Vercel memakai environment proyek asli dan menjalankan ulang gerbang 53/53 serta build Next.js dengan sukses.
+
+- Deployment: dpl_DBLBzeRQR6JoSkmfbB4Kf8HTH1bY, target production, Ready.
+- URL immutable: https://tka-tryon-3hhbbwimg-johan-digital-lab.vercel.app.
+- Dibuat: 2 Desember 2026 02:09:28 WIB; smoke selesai sekitar 02:12 WIB.
+- Alias https://tka-tryon-champion.vercel.app diverifikasi melalui Vercel inspect menunjuk deployment baru tersebut, bukan deployment lama.
+- Proyek linked prj_fK83R0o8uCCHNYH4sx7mRDqIwzYZ, org team_bmk4lamQbPqNUFx5W411msUM, scope johan-digital-lab.
+- File lokal, environment dan log dikecualikan oleh [.vercelignore](../.vercelignore).
+
+Smoke HTTP terhadap alias produksi:
+
+| Pemeriksaan | Hasil |
+| --- | --- |
+| GET /student/fightboss, /student/mapadventure, /student/virtualpet | Seluruhnya 200, HTML |
+| GET /student/profile, /student/tryout, /student/exercise, /student/challenge | Seluruhnya 200, HTML |
+| GET /admin/questions, /admin/questions/detail, /admin/import, /admin/settings | Seluruhnya 200, HTML |
+| POST /api/bossfight tanpa sesi | 401, Silakan login |
+| POST /api/import/tqbs tanpa sesi | 401, Sesi login tidak ditemukan |
+| POST /api/mapadventure/session, /api/virtualpet/session tanpa Origin | 403, Origin tidak diizinkan (guard CSRF) |
+| POST kedua API sesi tersebut dengan Origin produksi sah, tanpa sesi | 401, Sesi login tidak valid |
+
+Tidak ada lagi 404 pada route game/API/TQBS yang diuji. Pemeriksaan 11 chunk JavaScript halaman tryout menemukan fail-safe CBT dan URL proyek Supabase; nilai dummy build lokal tidak ditemukan. Tidak ada kredensial yang dicetak.
 
 HTTP 200 halaman hanya membuktikan route/render publik; respons API unauthorized membuktikan route terpasang dan menolak request tanpa sesi, bukan gameplay terautentikasi atau simpan metadata end-to-end.
