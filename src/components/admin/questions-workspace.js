@@ -1210,10 +1210,10 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </div>
 
             <div className="flex flex-wrap items-center gap-3">
-              <span className="rounded-full bg-emerald-100 px-4 py-2 text-sm font-semibold text-emerald-700">
-                {userRole}
-              </span>
-
+              <div className="inline-flex items-center gap-2 rounded-full border border-slate-600/70 bg-slate-800/70 px-3.5 py-2 text-xs font-medium text-slate-200 shadow-sm">
+                <span className="h-2 w-2 rounded-full bg-sky-400" aria-hidden="true" />
+                <span>{userRole}</span>
+              </div>
               <button
                 onClick={handleLogout}
                 className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100"
