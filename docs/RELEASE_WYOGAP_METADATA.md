@@ -1,4 +1,26 @@
-# Pemulihan wyogap + metadata — berhasil deploy produksi
+# Pemulihan wyogap + metadata — catatan rilis dan koreksi
+
+## Koreksi klaim metadata final — 2 Desember 2026 WIB
+
+Klaim awal bahwa cherry-pick 087ee08 sudah memulihkan bank soal **final** terlalu luas. Commit itu hanya menambahkan empat input/query/payload. Produksi awal memang mengirim kode tersebut, tetapi Tema/Topik masih input teks, tidak terhubung ke kamus mapel. Pengguna mengonfirmasi posisi final yang dimaksud: dropdown Tema → Topik per mapel, nilai legacy tetap tersedia, Clue dan estimasi dapat disimpan serta dibuka kembali.
+
+Penelusuran read-only mencakup seluruh refs/reflog, kedua stash beserta index/untracked, salinan questions-workspace-BACKUP, objek Git unreachable, enam worktree dan direktori deploy tambahan. Tidak ditemukan implementasi dropdown final lain untuk disalin. Editor tracked stash 68dd936 identik dengan 087ee08; dirty worktree admin hanya menambahkan generator varian, yang tidak diimpor. Dokumen master Materi/Topik di stash adalah rancangan tertahan, bukan implementasi siap deploy.
+
+Bukti aset produksi sebelum koreksi: chunk `25vb2vlncji2e.js`, SHA-256 `628bd17f803a0e51ecd07a47813ab870c020ecd18a8fefc26448a159a66af021`; label keempat metadata ada, koneksi kamus tidak ada. Ini bukan diagnosis cache.
+
+Audit live baru memakai TLS terverifikasi, identitas proyek cocok, transaksi READ ONLY, tanpa RPC bisnis atau mutasi: 2.954 soal, 2.328 mempunyai tema/topik, hanya 31 cocok persis dengan 57 pasangan kamus dari empat mapel. Karena itu pilihan tidak boleh memaksa semua label legacy masuk kamus. Kolom estimasi numeric NOT NULL default 2; definisi RPC simpan identik audit sebelumnya. Estimasi kosong pada UI lama dikirim null lalu menjadi default 2, bukan mempertahankan waktu pengguna.
+
+Perbaikan sumber:
+
+- Helper `src/lib/admin/question-metadata.mjs` membentuk opsi per subject_code dan tema, deduplikasi, menyertakan nilai existing persis, tidak menghapus topik saat tema berubah. Label legacy diberi penjelasan, tanpa backfill atau fuzzy mapping.
+- Kamus dibaca melalui `admin_master_list` existing, dipaginasi dan difilter kode mapel persis. Audit izin membuktikan tabel subject_topics RLS aktif, tidak ada SELECT authenticated/policy; akses tabel langsung ditolak 42501, sehingga pendekatan itu dibuang sebelum deploy. RPC master khusus superadmin, bukan perluasan hak operator. Kegagalan akses/format diberi pesan dan tidak mereset formulir; dropdown nonaktif, metadata existing tetap dapat ikut disimpan. Dukungan dropdown operator non-superadmin memerlukan kontrak baca baru dan persetujuan database terpisah.
+- Estimasi wajib integer 1–180 di validator dan pembentuk payload; kosong/nonfinite/pecahan ditolak sebelum RPC, tidak diam-diam berubah ke default 2. Nama properti tetap theme/topic/clue/estimate_minutes; estimasi dikirim sebagai number.
+- Latest revision tetap dipilih berdasarkan version_number, bukan is_current. Query dan RPC revisi existing dipertahankan. Backend tetap membuat PENDING_REVIEW noncurrent, bukan menerbitkan atau menimpa versi lama. Trim/nullification backend existing tidak diubah.
+- Tidak mengimpor learning/AI generator, mengubah kontrak TQBS, game, atau dispatcher safe-CBT; tidak mengubah worktree lain, stash, atau database live.
+
+Validasi kandidat: 409/409 test lengkap lulus, 0 gagal, 0 skip; termasuk alur fungsi editor sebenarnya dengan provider tiruan untuk ketiga tipe soal, kegagalan simpan, latest/published berbeda, buka ulang, pemetaan opsi serta pagination/error/abort kamus. SQL RPC audit aktual dieksekusi dalam PGlite disposable dengan schema fixture, memverifikasi persistensi, permission, rollback dan versi published lama. Ini bukan uji browser login atau mutasi produksi. Gerbang prebuild 60/60; lint, build dan whitespace lulus. Build dummy hanya lokal/proses; deployment berikut wajib dari sumber dengan konfigurasi asli Vercel.
+
+Catatan deployment koreksi akan dilengkapi setelah verifikasi alias dan hash aset baru. Bagian di bawah merekam rilis awal, bukan bukti dropdown final.
 
 Tanggal: 2 Desember 2026 WIB. Branch: release/restore-wyogap-question-metadata. Worktree terpisah: .vercel/release-wyogap-metadata.
 

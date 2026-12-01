@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import vm from 'node:vm';
+import { metadataPayload } from '../src/lib/admin/question-metadata.mjs';
 
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 const exists = path => assert.ok(existsSync(new URL(`../${path}`, import.meta.url)), `Kontrak rilis hilang: ${path}`);
@@ -39,7 +40,7 @@ function editorFunctions() {
   const start = source.indexOf('function createEditorData(');
   const end = source.indexOf('export default function QuestionsWorkspace');
   assert.ok(start > 0 && end > start);
-  const context = vm.createContext({});
+  const context = vm.createContext({ metadataPayload });
   vm.runInContext(`${source.slice(start, end)};globalThis.editor = { createEditorData, normalizeEditorPayload };`, context);
   return context.editor;
 }
@@ -53,18 +54,21 @@ test('metadata roundtrips through actual editor initialization and save payload 
   };
   const form = createEditorData({ theme: ' Tema ', topic: ' Topik ' }, version);
   const payload = normalizeEditorPayload(form, 'PG_TUNGGAL');
-  assert.equal(payload.theme, 'Tema'); assert.equal(payload.topic, 'Topik');
-  assert.equal(payload.clue, 'Petunjuk'); assert.equal(payload.estimate_minutes, 7);
+  assert.equal(payload.theme, ' Tema '); assert.equal(payload.topic, ' Topik ');
+  assert.equal(payload.clue, ' Petunjuk '); assert.equal(payload.estimate_minutes, 7);
   assert.equal(payload.options[0].option_code, 'A'); assert.equal(payload.options[0].is_correct, true);
   assert.equal(payload.stimulus.source_reference, 'Buku'); assert.equal(payload.stimulus.usage_rights, 'BERLISENSI');
   form.estimate_minutes = '';
-  assert.equal(normalizeEditorPayload(form, 'PG_TUNGGAL').estimate_minutes, null);
+  assert.throws(() => normalizeEditorPayload(form, 'PG_TUNGGAL'), /Estimasi waktu wajib/);
   const source = read('src/components/admin/questions-workspace.js');
   for (const field of ['theme', 'topic', 'clue', 'estimate_minutes']) {
     assert.match(source.slice(0, source.indexOf('const PERMISSIONS')), new RegExp(`\\b${field},`));
     assert.ok(source.includes(`updateEditorField("${field}"`));
   }
-  assert.match(source, /Number\.isInteger\(estimate\).*estimate < 1.*estimate > 180/);
+  assert.match(source, /validateEstimate\(editorForm.estimate_minutes\)/);
+  assert.match(source, /loadMetadataDictionary\(supabase, selectedQuestion.subject_code/);
+  assert.match(source, /<select aria-label="Tema"/);
+  assert.match(source, /<select aria-label="Topik"/);
   assert.match(source, /"save_question_revision",\s*\{\s*p_question_id: selectedQuestion.id,\s*p_payload: payload/);
 });
 

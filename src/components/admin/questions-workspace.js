@@ -5,6 +5,7 @@ import Link from "next/link";
 import { startTransition, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import BrandLogo from "@/components/brand-logo";
 import { supabase } from "@/lib/supabase";
+import { loadMetadataDictionary, metadataOptions, metadataPayload, validateEstimate } from "@/lib/admin/question-metadata.mjs";
 
 const PAGE_SIZE_OPTIONS = [25, 50, 100];
 const LIST_STATE_KEY = "tka-question-list-state";
@@ -187,10 +188,7 @@ function createEditorData(question, version) {
 function normalizeEditorPayload(form, questionType) {
   return {
     // Metadata soal (tabel questions) dan metadata versi (question_versions).
-    theme: form.theme.trim(),
-    topic: form.topic.trim(),
-    clue: form.clue.trim(),
-    estimate_minutes: form.estimate_minutes === "" ? null : Number(form.estimate_minutes),
+    ...metadataPayload(form),
     instruction: form.instruction.trim(),
     question_text: form.question_text.trim(),
     explanation: form.explanation.trim(),
@@ -233,6 +231,9 @@ function normalizeEditorPayload(form, questionType) {
 
 export default function QuestionsWorkspace({ questionId = null }) {
   const detailOnly = questionId !== null;
+  const [metadataRows, setMetadataRows] = useState([]);
+  const [metadataLoading, setMetadataLoading] = useState(false);
+  const [metadataError, setMetadataError] = useState("");
   const reviewPanelRef = useRef(null);
 
   const [session, setSession] = useState(null);
@@ -697,6 +698,30 @@ export default function QuestionsWorkspace({ questionId = null }) {
   // EDITOR SOAL
   // =====================================================
 
+  // Independent, read-only dictionary lookup; failures never reset editor values.
+  useEffect(() => {
+    if (!editorOpen || !selectedQuestion?.subject_code) return;
+    const controller = new AbortController();
+    async function load() {
+      setMetadataLoading(true);
+      setMetadataError("");
+      setMetadataRows([]);
+      try {
+        const rows = await loadMetadataDictionary(supabase, selectedQuestion.subject_code, controller.signal);
+        if (!controller.signal.aborted) setMetadataRows(rows);
+      } catch {
+        if (!controller.signal.aborted) setMetadataError("Kamus tema–topik gagal dimuat. Nilai tersimpan tetap dipertahankan; tutup dan buka editor untuk mencoba lagi.");
+      } finally {
+        if (!controller.signal.aborted) setMetadataLoading(false);
+      }
+    }
+    void load();
+    return () => controller.abort();
+  }, [editorOpen, selectedQuestion?.subject_code]);
+
+  const editorMetadataOptions = metadataOptions(metadataRows, selectedQuestion?.subject_code,
+    editorForm?.theme, selectedQuestion?.theme, editorForm?.topic);
+
   function openEditor() {
     if (!selectedQuestion || !selectedVersion) return;
 
@@ -807,13 +832,8 @@ export default function QuestionsWorkspace({ questionId = null }) {
       return "Teks pertanyaan wajib diisi.";
     }
 
-    const estimateText = String(editorForm.estimate_minutes ?? "").trim();
-    if (estimateText !== "") {
-      const estimate = Number(estimateText);
-      if (!Number.isInteger(estimate) || estimate < 1 || estimate > 180) {
-        return "Estimasi waktu harus berupa bilangan bulat 1–180 menit.";
-      }
-    }
+    const estimateError = validateEstimate(editorForm.estimate_minutes);
+    if (estimateError) return estimateError;
 
     if (selectedQuestion.question_type === "PG_TUNGGAL") {
       if (editorForm.options.length < 2) {
@@ -1889,16 +1909,28 @@ export default function QuestionsWorkspace({ questionId = null }) {
                 <div className="mt-5 rounded-xl border border-line bg-surface p-4">
                   <h4 className="font-bold text-ink-body">Metadata TKA</h4>
                   <p className="mt-1 text-xs text-ink-muted">Tema dan topik melekat pada soal; petunjuk dan estimasi waktu melekat pada versi soal.</p>
+                  <p className="mt-2 text-xs text-ink-muted">Pilihan dari kamus mapel {selectedQuestion.subject_code}. Nilai lama tidak dihapus otomatis ketika tema berubah.</p>
+                  {metadataLoading && <p role="status" className="mt-2 text-xs text-ink-muted">Memuat kamus tema–topik…</p>}
+                  {metadataError && <p role="alert" className="mt-2 text-xs text-red-700">{metadataError}</p>}
                   <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
                     <div>
                       <label className="block text-xs font-semibold text-ink-secondary">Tema</label>
-                      <input value={editorForm.theme} onChange={(event) => updateEditorField("theme", event.target.value)}
-                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm" />
+                      <select aria-label="Tema" value={editorForm.theme} disabled={metadataLoading || !!metadataError}
+                        onChange={(event) => updateEditorField("theme", event.target.value)}
+                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm">
+                        <option value="">Belum ditentukan</option>
+                        {editorMetadataOptions.themes.map(value => <option key={value} value={value}>{value}</option>)}
+                      </select>
                     </div>
                     <div>
                       <label className="block text-xs font-semibold text-ink-secondary">Topik</label>
-                      <input value={editorForm.topic} onChange={(event) => updateEditorField("topic", event.target.value)}
-                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm" />
+                      <select aria-label="Topik" value={editorForm.topic} disabled={metadataLoading || !!metadataError}
+                        onChange={(event) => updateEditorField("topic", event.target.value)}
+                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm">
+                        <option value="">Belum ditentukan</option>
+                        {editorMetadataOptions.topics.map(value => <option key={value} value={value}>{value}</option>)}
+                      </select>
+                      {editorMetadataOptions.legacyTopic && <p className="mt-2 text-xs text-ink-muted">Topik existing dipertahankan di luar pasangan kamus terpilih. Pilih pengganti secara eksplisit bila diperlukan.</p>}
                     </div>
                     <div className="md:col-span-2">
                       <label className="block text-xs font-semibold text-ink-secondary">Petunjuk / Clue</label>
@@ -1907,7 +1939,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
                     </div>
                     <div>
                       <label className="block text-xs font-semibold text-ink-secondary">Estimasi waktu (menit)</label>
-                      <input type="number" min="1" max="180" step="1" value={editorForm.estimate_minutes}
+                      <input aria-label="Estimasi waktu (menit)" required type="number" min="1" max="180" step="1" value={editorForm.estimate_minutes}
                         onChange={(event) => updateEditorField("estimate_minutes", event.target.value)}
                         className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm" />
                     </div>
