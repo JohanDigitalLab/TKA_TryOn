@@ -4,9 +4,9 @@ import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
 // Local disposable PostgreSQL WASM only. Never consumes application DB credentials.
-const modulePath = process.env.MAPADVENTURE_PGLITE_MODULE || 'C:/Users/Yoga 7/AppData/Local/npm-cache/_npx/5451a941ffe99421/node_modules/@electric-sql/pglite/dist/index.js';
+const modulePath = process.env.MAPADVENTURE_PGLITE_MODULE;
 test('MapAdventure actual PostgreSQL migrations and transactional RPC contract', async t => {
-  const { PGlite } = await import(pathToFileURL(modulePath).href);
+  const { PGlite } = await import(modulePath ? pathToFileURL(modulePath).href : '@electric-sql/pglite');
   const db = new PGlite(); t.after(() => db.close());
   const sql = name => readFile(new URL(`../docs/database/${name}`, import.meta.url), 'utf8');
   const uid = '11111111-1111-1111-1111-111111111111';

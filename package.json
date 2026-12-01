@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run test:release",
     "build": "next build",
+    "test:release": "node --test tests/production-release.test.mjs tests/theme-switcher.test.mjs tests/tqbs-import.test.mjs",
     "start": "next start",
     "lint": "eslint",
     "test": "node --test tests/**/*.test.mjs"

@@ -34,7 +34,8 @@ test('hasil siswa mengecualikan VirtualPet dari attempts dan kompetensi', async 
   assert.match(source, /\.filter\(\(attempt\) => !isVirtualpet\(attempt\.subject_name\)\)/);
   assert.match(source, /\.filter\(\(row\) => !isVirtualpet\(row\.subject\)\)/);
   const sql = await read('docs/database/migration-get-student-results.sql');
-  assert.match(sql, /coalesce\(lower\(btrim\(e\.gamification_app\)\), ''\) <> 'virtualpet'/);
+  // The current allowlist excludes ALL gamification, including VirtualPet.
+  assert.match(sql, /AND e\.attempt_type IN \('TRYOUT', 'PRACTICE', 'ASSIGNMENT'\)/);
 });
 
 test('get_student_results membandingkan v_actor_type dengan literal lowercase', async () => {
