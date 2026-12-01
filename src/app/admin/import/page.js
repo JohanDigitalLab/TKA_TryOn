@@ -4,8 +4,8 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import BrandLogo from "@/components/brand-logo";
-import { readSpreadsheet, parseSheet, readCsvRows } from "@/lib/import/spreadsheet";
-import { validateWorkbook } from "@/lib/import/tqbs";
+import { readSpreadsheet, readCsvRows } from "@/lib/import/spreadsheet";
+import { parseTqbsWorkbook } from "@/lib/import/tqbs-workbook";
 import { supabase } from "@/lib/supabase";
 import { isV81Workbook, parseV81Workbook } from "@/lib/import/v81";
 
@@ -23,15 +23,6 @@ const ACCEPTED_SPREADSHEETS = [
   "xlsx", "xls", "csv",
 ];
 
-const REQUIRED_SHEETS = [
-  "PETUNJUK",
-  "MATA_PELAJARAN",
-  "STIMULUS",
-  "SOAL",
-  "RESPON_KUNCI",
-];
-
-const OPERATIONAL_SHEETS = REQUIRED_SHEETS.slice(1);
 const PAGE_SIZE = 10;
 
 const clean = (value) => String(value ?? "").trim();
@@ -369,59 +360,11 @@ export default function ImportCenterPage() {
       return;
     }
 
-    const parsed = {};
-
-    REQUIRED_SHEETS.forEach((name) => {
-      parsed[name] = parseSheet(workbook, name);
-    });
-
-    const missing = REQUIRED_SHEETS.filter(
-      (name) => !parsed[name].exists
-    );
-
-    if (missing.length) {
-      throw new Error(
-        `Sheet wajib tidak ditemukan: ${missing.join(", ")}. Untuk workbook non-TQBS, gunakan proses konversi dokumen.`
-      );
-    }
-
-    const issues = validateWorkbook(parsed);
-
-    const counts = {
-      ERROR: issues.filter((item) => item.severity === "ERROR").length,
-      WARNING: issues.filter((item) => item.severity === "WARNING").length,
-    };
-
-    const invalidQuestionRows = new Set(
-      issues
-        .filter((item) =>
-          item.severity === "ERROR" && item.sheet === "SOAL"
-        )
-        .map((item) => item.row)
-    );
-
-    counts.VALID = Math.max(
-      0,
-      parsed.SOAL.rows.length - invalidQuestionRows.size
-    );
-
-    const totalRows = OPERATIONAL_SHEETS.reduce(
-      (sum, name) => sum + parsed[name].rows.length,
-      0
-    );
-
-    setWorkbookResult({
-      fileName: selectedFile.name,
-      parsed,
-      issues,
-      counts,
-      totalRows,
-      questionCount: parsed.SOAL.rows.length,
-    });
-
-    setNotice(
-      "Workbook TQBS berhasil dibaca dan divalidasi. Periksa hasilnya sebelum melanjutkan."
-    );
+    const result = parseTqbsWorkbook(workbook, selectedFile.name);
+    setWorkbookResult(result);
+    setNotice(result.counts.ERROR
+      ? "Workbook TQBS memiliki kesalahan. Perbaiki rincian validasi lalu unggah ulang."
+      : "Excel standar TQBS siap diimpor langsung ke bank soal tanpa AI atau pengisian metadata ulang.");
   }
 
   async function processDocument(selectedFile) {
@@ -572,6 +515,35 @@ export default function ImportCenterPage() {
     } catch (importError) {
       setDatabasePreview(null);
       setError(`Impor v8.1: ${importError.message} Tidak ada penyimpanan parsial; periksa sheet/baris yang dilaporkan.`);
+    } finally {
+      setSavingDraft(false);
+    }
+  }
+
+  async function handleTqbsImport() {
+    if (savingDraft || loading || savedBatch || !file || workbookResult?.format !== "TQBS_STANDARD" || workbookResult.counts.ERROR) return;
+    if (!isAdmin || !session?.access_token) {
+      setError("Sesi atau izin impor tidak tersedia. Silakan login kembali.");
+      return;
+    }
+    if (!window.confirm(`Impor ${workbookResult.questionCount} soal TQBS ke bank soal sebagai DRAFT? ID soal/stimulus yang sudah ada akan membatalkan seluruh batch.`)) return;
+    setSavingDraft(true);
+    setError("");
+    setNotice("");
+    try {
+      const formData = new FormData();
+      formData.append("file", file);
+      const response = await fetch("/api/import/tqbs", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${session.access_token}` },
+        body: formData,
+      });
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok || !payload.success) throw new Error(payload.message || "Impor belum terkonfirmasi. Periksa bank soal sebelum mencoba kembali.");
+      setSavedBatch(payload.data);
+      setNotice(`${payload.data.questions_imported} soal berhasil masuk ke database bank soal. Batch: ${payload.data.batch_code}. Status DRAFT; menunggu telaah akademik.`);
+    } catch (importError) {
+      setError(importError.message || "Impor belum terkonfirmasi. Periksa bank soal sebelum mencoba kembali.");
     } finally {
       setSavingDraft(false);
     }
@@ -1052,9 +1024,10 @@ export default function ImportCenterPage() {
 
         <section className="rounded-2xl border border-slate-200 bg-white p-5">
           <h2 className="font-bold text-slate-900">
-            Alur Smart Import
+            Excel TQBS: unggah → validasi → impor ke bank soal
           </h2>
 
+          <p className="mt-2 text-sm text-slate-600">Excel standar TQBS tidak memerlukan AI maupun pengisian identitas akademik ulang. Untuk PDF, Word, gambar, atau CSV, gunakan alur konversi berikut.</p>
           <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {[
               ["01", "Unggah"],
@@ -1104,14 +1077,14 @@ export default function ImportCenterPage() {
               XLSX · XLS · CSV · DOCX · PDF · JPG · JPEG · PNG
             </span>
             <span className="mt-1 text-xs text-slate-400">
-              Maksimal 20 MB per file
+              Excel maksimal 10 MB · Dokumen maksimal 20 MB
             </span>
 
             <input
               type="file"
               accept=".xlsx,.xls,.csv,.docx,.pdf,.jpg,.jpeg,.png"
               className="hidden"
-              disabled={loading || structuring}
+              disabled={loading || structuring || savingDraft}
               onChange={(event) => {
                 handleFile(event.target.files?.[0]);
                 event.target.value = "";
@@ -1131,7 +1104,8 @@ export default function ImportCenterPage() {
               </div>
               <button
                 onClick={resetImport}
-                className="rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700"
+                disabled={loading || structuring || savingDraft}
+                className="rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700 disabled:opacity-50"
               >
                 Hapus file
               </button>
@@ -1141,7 +1115,7 @@ export default function ImportCenterPage() {
 
         {/* METADATA */}
 
-        {(documentResult || workbookResult) && (
+        {documentResult && (
           <section className="rounded-2xl border border-slate-200 bg-white p-5">
             <h2 className="text-lg font-bold text-slate-900">
               2. Identitas Akademik Sumber
@@ -1390,6 +1364,37 @@ export default function ImportCenterPage() {
                 </div>
               ))}
             </div>
+
+            {workbookResult.format === "TQBS_STANDARD" && (
+              <div className="space-y-4 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm">
+                <h3 className="font-bold text-blue-950">Impor langsung Excel TQBS</h3>
+                <p>Identitas akademik, stimulus, pertanyaan, pilihan, kunci, dan pembahasan diambil dari workbook. Tidak menggunakan AI. Server memvalidasi ulang file sebelum menyimpan seluruh batch dalam satu transaksi.</p>
+                <p>ID soal dan stimulus harus baru. Duplikat membatalkan seluruh batch tanpa menimpa soal lama.</p>
+                <details>
+                  <summary className="cursor-pointer font-semibold">Pratinjau soal yang akan diimpor</summary>
+                  <div className="mt-3 max-h-80 space-y-2 overflow-auto">
+                    {workbookResult.parsed.SOAL.rows.map(({ rowNumber, data }) => (
+                      <div key={rowNumber} className="rounded-lg border border-slate-200 bg-white p-3">
+                        <p className="font-semibold">{data.id_soal} · {data.jenjang} kelas {data.kelas} · {data.mata_pelajaran} · {data.jenis_soal}</p>
+                        <p className="mt-1 whitespace-pre-wrap">{data.pertanyaan}</p>
+                      </div>
+                    ))}
+                  </div>
+                </details>
+                <button type="button" onClick={handleTqbsImport}
+                  disabled={savingDraft || loading || workbookResult.counts.ERROR > 0 || !workbookResult.questionCount || Boolean(savedBatch)}
+                  className="rounded-lg bg-blue-700 px-5 py-3 font-bold text-white disabled:cursor-not-allowed disabled:opacity-50">
+                  {savingDraft ? "Mengimpor ke bank soal…" : savedBatch ? "Batch sudah diimpor" : `Impor ${workbookResult.questionCount} soal ke Bank Soal`}
+                </button>
+                {savedBatch && (
+                  <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-emerald-800" role="status">
+                    <p className="font-bold">Impor berhasil: {savedBatch.questions_imported} soal · Batch {savedBatch.batch_code}</p>
+                    <p className="mt-1">Soal tersimpan sebagai DRAFT dengan versi menunggu telaah, bukan otomatis diterbitkan.</p>
+                    <Link href="/admin/questions" className="mt-2 inline-block font-semibold underline">Buka Bank Soal →</Link>
+                  </div>
+                )}
+              </div>
+            )}
 
             {workbookResult.format === "TRYOUT_V8_1" && (
               <div className="space-y-4 text-sm text-slate-700">
