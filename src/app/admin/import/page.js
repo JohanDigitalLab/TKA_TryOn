@@ -131,6 +131,9 @@ export default function ImportCenterPage() {
   const [session, setSession] = useState(null);
   const [authReady, setAuthReady] = useState(false);
   const [isAdmin, setIsAdmin] = useState(false);
+  const [canPublishTqbs, setCanPublishTqbs] = useState(false);
+  const [tqbsMode, setTqbsMode] = useState("draft");
+  const [publishConfirmation, setPublishConfirmation] = useState("");
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -169,6 +172,9 @@ export default function ImportCenterPage() {
   ------------------------------------------------------- */
 
   async function verifyAdmin(currentSession) {
+    setCanPublishTqbs(false);
+    setTqbsMode("draft");
+    setPublishConfirmation("");
     if (!currentSession?.user) {
       setIsAdmin(false);
       return;
@@ -180,6 +186,12 @@ export default function ImportCenterPage() {
     );
 
     setIsAdmin(!permissionError && data === true);
+    const publicationPermissions = await Promise.all(
+      ["bank_soal.view", "bank_soal.review", "bank_soal.moderate", "bank_soal.publish"].map(
+        p_permission_code => supabase.rpc("admin_has_permission", { p_permission_code })
+      )
+    );
+    setCanPublishTqbs(publicationPermissions.every(result => !result.error && result.data === true));
   }
 
   useEffect(() => {
@@ -204,6 +216,9 @@ export default function ImportCenterPage() {
 
         if (!nextSession) {
           setIsAdmin(false);
+          setCanPublishTqbs(false);
+          setTqbsMode("draft");
+          setPublishConfirmation("");
         } else {
           Promise.resolve().then(() => verifyAdmin(nextSession));
         }
@@ -255,6 +270,8 @@ export default function ImportCenterPage() {
     setWorkbookResult(null);
     setDatabasePreview(null);
     setDuplicateMode("skip");
+    setTqbsMode("draft");
+    setPublishConfirmation("");
     setSavedBatch(null);
     setSavingDraft(false);
     setQuestions([]);
@@ -526,13 +543,21 @@ export default function ImportCenterPage() {
       setError("Sesi atau izin impor tidak tersedia. Silakan login kembali.");
       return;
     }
-    if (!window.confirm(`Impor ${workbookResult.questionCount} soal TQBS ke bank soal sebagai DRAFT? ID soal/stimulus yang sudah ada akan membatalkan seluruh batch.`)) return;
+    if (tqbsMode === "publish" && (!canPublishTqbs || publishConfirmation !== "TERBITKAN SEMUA")) {
+      setError("Izin publikasi lengkap dan konfirmasi TERBITKAN SEMUA diperlukan.");
+      return;
+    }
+    if (!window.confirm(tqbsMode === "publish"
+      ? `TERBITKAN SELURUH ${workbookResult.questionCount} SOAL SEKARANG? Soal langsung aktif tanpa telaah individual. Kamu menyatakan isi, kunci, dan hak penggunaan siap diterbitkan. Satu kegagalan membatalkan seluruh batch.`
+      : `Impor ${workbookResult.questionCount} soal TQBS ke bank soal sebagai DRAFT? ID soal/stimulus yang sudah ada akan membatalkan seluruh batch.`)) return;
     setSavingDraft(true);
     setError("");
     setNotice("");
     try {
       const formData = new FormData();
       formData.append("file", file);
+      formData.append("mode", tqbsMode);
+      if (tqbsMode === "publish") formData.append("confirmation", publishConfirmation);
       const response = await fetch("/api/import/tqbs", {
         method: "POST",
         headers: { Authorization: `Bearer ${session.access_token}` },
@@ -541,7 +566,7 @@ export default function ImportCenterPage() {
       const payload = await response.json().catch(() => ({}));
       if (!response.ok || !payload.success) throw new Error(payload.message || "Impor belum terkonfirmasi. Periksa bank soal sebelum mencoba kembali.");
       setSavedBatch(payload.data);
-      setNotice(`${payload.data.questions_imported} soal berhasil masuk ke database bank soal. Batch: ${payload.data.batch_code}. Status DRAFT; menunggu telaah akademik.`);
+      setNotice(`${payload.data.questions_imported} soal berhasil masuk ke database bank soal. Batch: ${payload.data.batch_code}. ${payload.data.publication_status === "PUBLISHED" ? "Status PUBLISHED; diterbitkan melalui konfirmasi massal." : "Status DRAFT; menunggu telaah akademik."}`);
     } catch (importError) {
       setError(importError.message || "Impor belum terkonfirmasi. Periksa bank soal sebelum mencoba kembali.");
     } finally {
@@ -1367,7 +1392,24 @@ export default function ImportCenterPage() {
 
             {workbookResult.format === "TQBS_STANDARD" && (
               <div className="space-y-4 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm">
-                <h3 className="font-bold text-blue-950">Impor langsung Excel TQBS</h3>
+                <h3 className="font-bold text-blue-950">Dua jalur impor Excel TQBS</h3>
+                <label className="block font-semibold">Jalur penyimpanan
+                  <select value={tqbsMode} disabled={savingDraft || Boolean(savedBatch)}
+                    onChange={event => { setTqbsMode(event.target.value); setPublishConfirmation(""); }}
+                    className="mt-2 block w-full rounded-lg border border-slate-300 bg-white p-3 text-slate-900">
+                    <option value="draft">Draft / telaah akademik (default)</option>
+                    <option value="publish" disabled={!canPublishTqbs}>Langsung terbitkan seluruh batch</option>
+                  </select>
+                </label>
+                {!canPublishTqbs && <p>Publikasi massal memerlukan izin lihat, telaah, moderasi, dan publikasi. Izin diperiksa ulang oleh server dan database.</p>}
+                {tqbsMode === "publish" && (
+                  <label className="block rounded-lg border border-amber-300 bg-amber-50 p-4 text-amber-950">
+                    Seluruh soal langsung aktif tanpa review satu per satu. Saya bertanggung jawab atas kesiapan isi, kunci, dan hak penggunaan. Ketik TERBITKAN SEMUA untuk mengonfirmasi.
+                    <input aria-label="Konfirmasi publikasi massal" value={publishConfirmation}
+                      disabled={savingDraft || Boolean(savedBatch)} onChange={event => setPublishConfirmation(event.target.value)}
+                      autoComplete="off" className="mt-2 block w-full rounded-lg border border-slate-300 bg-white p-3 text-slate-900" />
+                  </label>
+                )}
                 <p>Identitas akademik, stimulus, pertanyaan, pilihan, kunci, dan pembahasan diambil dari workbook. Tidak menggunakan AI. Server memvalidasi ulang file sebelum menyimpan seluruh batch dalam satu transaksi.</p>
                 <p>ID soal dan stimulus harus baru. Duplikat membatalkan seluruh batch tanpa menimpa soal lama.</p>
                 <details>
@@ -1382,14 +1424,14 @@ export default function ImportCenterPage() {
                   </div>
                 </details>
                 <button type="button" onClick={handleTqbsImport}
-                  disabled={savingDraft || loading || workbookResult.counts.ERROR > 0 || !workbookResult.questionCount || Boolean(savedBatch)}
+                  disabled={savingDraft || loading || workbookResult.counts.ERROR > 0 || !workbookResult.questionCount || Boolean(savedBatch) || (tqbsMode === "publish" && (!canPublishTqbs || publishConfirmation !== "TERBITKAN SEMUA"))}
                   className="rounded-lg bg-blue-700 px-5 py-3 font-bold text-white disabled:cursor-not-allowed disabled:opacity-50">
-                  {savingDraft ? "Mengimpor ke bank soal…" : savedBatch ? "Batch sudah diimpor" : `Impor ${workbookResult.questionCount} soal ke Bank Soal`}
+                  {savingDraft ? "Memproses seluruh batch…" : savedBatch ? "Batch sudah diimpor" : tqbsMode === "publish" ? `Impor dan terbitkan ${workbookResult.questionCount} soal` : `Impor ${workbookResult.questionCount} soal sebagai DRAFT`}
                 </button>
                 {savedBatch && (
                   <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-emerald-800" role="status">
                     <p className="font-bold">Impor berhasil: {savedBatch.questions_imported} soal · Batch {savedBatch.batch_code}</p>
-                    <p className="mt-1">Soal tersimpan sebagai DRAFT dengan versi menunggu telaah, bukan otomatis diterbitkan.</p>
+                    <p className="mt-1">{savedBatch.publication_status === "PUBLISHED" ? "Seluruh soal PUBLISHED dan aktif melalui konfirmasi massal; audit workflow tersimpan." : "Soal tersimpan sebagai DRAFT dengan versi menunggu telaah dan tidak aktif."}</p>
                     <Link href="/admin/questions" className="mt-2 inline-block font-semibold underline">Buka Bank Soal →</Link>
                   </div>
                 )}
@@ -1492,7 +1534,7 @@ export default function ImportCenterPage() {
                 Workbook lolos validasi bukan berarti soal otomatis diterbitkan.
               </p>
               <p className="mt-1 text-sm text-amber-800">
-                Soal tetap harus melewati penyimpanan DRAFT dan telaah akademik.
+                {workbookResult.format === "TQBS_STANDARD" ? "Pilih draft untuk telaah, atau publikasi massal dengan izin lengkap dan konfirmasi eksplisit. Validasi tetap wajib pada kedua jalur." : "Soal tetap harus melewati penyimpanan DRAFT dan telaah akademik."}
               </p>
             </div>
           </section>
