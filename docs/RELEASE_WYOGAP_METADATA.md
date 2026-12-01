@@ -20,7 +20,15 @@ Perbaikan sumber:
 
 Validasi kandidat: 409/409 test lengkap lulus, 0 gagal, 0 skip; termasuk alur fungsi editor sebenarnya dengan provider tiruan untuk ketiga tipe soal, kegagalan simpan, latest/published berbeda, buka ulang, pemetaan opsi serta pagination/error/abort kamus. SQL RPC audit aktual dieksekusi dalam PGlite disposable dengan schema fixture, memverifikasi persistensi, permission, rollback dan versi published lama. Ini bukan uji browser login atau mutasi produksi. Gerbang prebuild 60/60; lint, build dan whitespace lulus. Build dummy hanya lokal/proses; deployment berikut wajib dari sumber dengan konfigurasi asli Vercel.
 
-Catatan deployment koreksi akan dilengkapi setelah verifikasi alias dan hash aset baru. Bagian di bawah merekam rilis awal, bukan bukti dropdown final.
+### Deployment koreksi yang terverifikasi
+
+- Commit aplikasi: da14b56, branch release/restore-wyogap-question-metadata, sudah didorong ke origin. Deployment dilakukan dari sumber dengan konfigurasi asli Vercel, tanpa prebuilt dummy; gerbang rilis 60/60 lulus.
+- Deployment dpl_EBA76XBxgkjFzaXVNxqsdev7PtL8 berstatus **Ready**, target production, dibuat 2 Desember 2026 pukul 02:33:52 WIB. URL immutable: https://tka-tryon-b07ni7zhl-johan-digital-lab.vercel.app. Alias produksi terkonfirmasi: https://tka-tryon-champion.vercel.app.
+- Verifikasi alias pada 2 Desember 2026 sekitar 02:34:54 WIB menerima chunk `/_next/static/immutable/chunks/15gjtu8xzv-35.js`, SHA-256 `c9a6d5d0009b3fb634d1982d024db2e2dacce762c520f6bcfe8f8eb476c4c995`. Chunk baru memuat koneksi kamus, pagination, dropdown Tema/Topik, pelestarian topik existing, Clue dan validator estimasi wajib. Hash berbeda dari rilis awal; penanda dummy build lokal tidak ditemukan.
+- Sembilan halaman bank soal, impor, tiga game dan CBT merespons HTTP 200. Empat API (BossFight, impor TQBS, sesi MapAdventure dan VirtualPet) dengan Origin sah tetapi tanpa sesi tetap merespons HTTP 401. Ini bukti distribusi aset, ketersediaan route dan guard autentikasi, **bukan** bukti simpan atau gameplay melalui browser login.
+- Dokumentasi koreksi dicatat setelah deployment aplikasi; commit dokumentasi berikutnya tidak mengubah kode yang diuji atau aset produksi. Tidak ada migrasi, grant, backfill, RPC mutasi bisnis atau penulisan database live.
+
+Bagian di bawah merekam rilis awal, bukan bukti dropdown final. Angka pengujian dan identitas deployment lama dipertahankan sebagai riwayat; hasil koreksi terbaru ada di atas.
 
 Tanggal: 2 Desember 2026 WIB. Branch: release/restore-wyogap-question-metadata. Worktree terpisah: .vercel/release-wyogap-metadata.
 
