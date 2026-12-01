@@ -22,6 +22,8 @@ const QUESTION_SELECT = `
   element,
   material,
   sub_material,
+  theme,
+  topic,
   competency,
   indicator,
   cognitive_level,
@@ -40,6 +42,8 @@ const QUESTION_SELECT = `
     instruction,
     question_text,
     explanation,
+    clue,
+    estimate_minutes,
     version_status,
     is_current,
     created_at,
@@ -139,6 +143,10 @@ function createEditorData(question, version) {
   const stimulus = version?.question_stimuli || null;
 
   return {
+    theme: question?.theme || "",
+    topic: question?.topic || "",
+    clue: version?.clue || "",
+    estimate_minutes: version?.estimate_minutes ?? "",
     instruction: version?.instruction || "",
     question_text: version?.question_text || "",
     explanation: version?.explanation || "",
@@ -178,6 +186,11 @@ function createEditorData(question, version) {
 
 function normalizeEditorPayload(form, questionType) {
   return {
+    // Metadata soal (tabel questions) dan metadata versi (question_versions).
+    theme: form.theme.trim(),
+    topic: form.topic.trim(),
+    clue: form.clue.trim(),
+    estimate_minutes: form.estimate_minutes === "" ? null : Number(form.estimate_minutes),
     instruction: form.instruction.trim(),
     question_text: form.question_text.trim(),
     explanation: form.explanation.trim(),
@@ -792,6 +805,14 @@ export default function QuestionsWorkspace({ questionId = null }) {
   function validateEditor() {
     if (!editorForm.question_text.trim()) {
       return "Teks pertanyaan wajib diisi.";
+    }
+
+    const estimateText = String(editorForm.estimate_minutes ?? "").trim();
+    if (estimateText !== "") {
+      const estimate = Number(estimateText);
+      if (!Number.isInteger(estimate) || estimate < 1 || estimate > 180) {
+        return "Estimasi waktu harus berupa bilangan bulat 1–180 menit.";
+      }
     }
 
     if (selectedQuestion.question_type === "PG_TUNGGAL") {
@@ -1576,8 +1597,12 @@ export default function QuestionsWorkspace({ questionId = null }) {
 
             <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
               {[
+                ["Tema", selectedQuestion.theme],
+                ["Topik", selectedQuestion.topic],
                 ["Materi", selectedQuestion.material],
-                ["Topik", selectedQuestion.sub_material],
+                ["Submateri", selectedQuestion.sub_material],
+                ["Petunjuk", selectedVersion.clue],
+                ["Estimasi waktu", selectedVersion.estimate_minutes == null ? "—" : `${selectedVersion.estimate_minutes} menit`],
                 ["Status", selectedQuestion.question_status],
               ].map(([label, value]) => (
                 <div
@@ -1859,6 +1884,35 @@ export default function QuestionsWorkspace({ questionId = null }) {
                     {editorSuccess}
                   </div>
                 )}
+
+                {/* METADATA TKA */}
+                <div className="mt-5 rounded-xl border border-line bg-surface p-4">
+                  <h4 className="font-bold text-ink-body">Metadata TKA</h4>
+                  <p className="mt-1 text-xs text-ink-muted">Tema dan topik melekat pada soal; petunjuk dan estimasi waktu melekat pada versi soal.</p>
+                  <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
+                    <div>
+                      <label className="block text-xs font-semibold text-ink-secondary">Tema</label>
+                      <input value={editorForm.theme} onChange={(event) => updateEditorField("theme", event.target.value)}
+                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm" />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-semibold text-ink-secondary">Topik</label>
+                      <input value={editorForm.topic} onChange={(event) => updateEditorField("topic", event.target.value)}
+                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm" />
+                    </div>
+                    <div className="md:col-span-2">
+                      <label className="block text-xs font-semibold text-ink-secondary">Petunjuk / Clue</label>
+                      <textarea rows={2} value={editorForm.clue} onChange={(event) => updateEditorField("clue", event.target.value)}
+                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm" />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-semibold text-ink-secondary">Estimasi waktu (menit)</label>
+                      <input type="number" min="1" max="180" step="1" value={editorForm.estimate_minutes}
+                        onChange={(event) => updateEditorField("estimate_minutes", event.target.value)}
+                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface px-3 py-2.5 text-sm" />
+                    </div>
+                  </div>
+                </div>
 
                 {/* INSTRUKSI */}
 
