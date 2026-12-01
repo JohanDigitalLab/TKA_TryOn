@@ -1,0 +1,2545 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "PENGUMUMAN PERPUSTAKAAN\nSelama pendataan koleksi pada 12–14 Agustus, peminjaman buku dihentikan. Pengembalian tetap dilayani melalui kotak di teras. Ruang baca dibuka kembali pada 15 Agustus pukul 08.00.",
+      "pertanyaan": "Bagaimana siswa mengembalikan buku pada 13 Agustus menurut pengumuman?",
+      "options": [
+        "Menyerahkannya di meja peminjaman.",
+        "Memasukkannya ke kotak di teras.",
+        "Menunggu ruang baca dibuka kembali.",
+        "Menitipkannya kepada petugas pendataan."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Temukan layanan yang tetap tersedia selama pendataan.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "C2 non-HOTS: mencari kanal pengembalian selama rentang tanggal, bukan menilai argumen.",
+      "pembahasan": "Tanggal 13 Agustus termasuk masa pendataan. Pengumuman menyebut pengembalian tetap dilayani melalui kotak di teras.",
+      "option_review": [
+        "13 Agustus berada dalam 12–14 Agustus; pengumuman tidak membuka meja pengembalian.",
+        "Pengembalian tetap melalui kotak di teras selama pendataan.",
+        "Layanan pengembalian tetap berlangsung, sedangkan 15 Agustus hanya pembukaan ruang baca.",
+        "Tidak ada layanan penitipan kepada petugas pendataan."
+      ],
+      "telaah_hots": "C2 non-HOTS: mencari kanal pengembalian selama rentang tanggal, bukan menilai argumen."
+    },
+    {
+      "id": 2,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Catatan kebun sekolah: Stek sirih ditempatkan di tempat teduh selama tujuh hari pertama. Media disiram ketika bagian atasnya mulai kering. Pupuk cair baru diberikan setelah akar baru terlihat.",
+      "pertanyaan": "Kapan pupuk cair mulai diberikan pada stek sirih?",
+      "options": [
+        "Segera setelah batang dipotong.",
+        "Setiap kali permukaan media kering.",
+        "Sesudah akar baru terlihat.",
+        "Tepat pada hari ketujuh tanpa memeriksa akar."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Cari syarat yang secara khusus mengatur pemberian pupuk.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "C2 non-HOTS: membedakan syarat akar terlihat dari jadwal teduh dan penanda penyiraman.",
+      "pembahasan": "Kalimat terakhir menetapkan munculnya akar baru sebagai syarat pemberian pupuk cair, bukan hitungan hari.",
+      "option_review": [
+        "Tidak ada izin pemupukan saat pemotongan batang.",
+        "Permukaan kering mengatur penyiraman, bukan pupuk.",
+        "Pupuk diberikan setelah akar baru terlihat, sesuai kalimat terakhir.",
+        "Tujuh hari mengatur lokasi teduh, bukan memastikan akar sudah tumbuh."
+      ],
+      "telaah_hots": "C2 non-HOTS: membedakan syarat akar terlihat dari jadwal teduh dan penanda penyiraman."
+    },
+    {
+      "id": 3,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Dalam wawancara majalah sekolah, Bu Ratna berkata, 'Saya membuka kelas membatik setiap Sabtu. Peserta pemula berlatih membuat garis di kertas terlebih dahulu. Kain baru digunakan pada pertemuan ketiga. Semua alat latihan disediakan sanggar.'",
+      "pertanyaan": "Bahan apa yang dipakai peserta pemula untuk latihan awal?",
+      "options": [
+        "Kertas.",
+        "Kain.",
+        "Kayu.",
+        "Daun."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Perhatikan kegiatan sebelum pertemuan ketiga.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "C2 non-HOTS: bahan awal kertas disebut langsung; tiga alternatif tidak memerlukan sintesis.",
+      "pembahasan": "Bu Ratna menyatakan peserta pemula membuat garis di kertas terlebih dahulu.",
+      "option_review": [
+        "Bu Ratna menyatakan garis dibuat di kertas terlebih dahulu.",
+        "Kain baru dipakai pada pertemuan ketiga.",
+        "Tidak ada bahan kayu dalam wawancara.",
+        "Tidak ada bahan daun dalam wawancara."
+      ],
+      "telaah_hots": "C2 non-HOTS: bahan awal kertas disebut langsung; tiga alternatif tidak memerlukan sintesis."
+    },
+    {
+      "id": 4,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Petunjuk pengumpulan rekaman puisi: Berkas harus berformat MP3, berdurasi paling lama tiga menit, dan dikirim melalui formulir kelas. Nama berkas ditulis dengan pola nama_kelas. Rekaman tanpa musik pengiring tetap diterima.",
+      "pertanyaan": "Laras, siswa kelas 9B, memiliki rekaman MP3 berdurasi dua menit tanpa musik. Tindakan pengiriman mana yang mengikuti petunjuk?",
+      "options": [
+        "Mengubahnya menjadi video lalu mengirim melalui pesan pribadi.",
+        "Menambahkan musik karena semua rekaman wajib bermusik.",
+        "Memperpanjang rekaman menjadi empat menit sebelum mengirim.",
+        "Menamainya Laras_9B lalu mengunggah melalui formulir kelas."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Terapkan aturan nama berkas dan saluran pengiriman.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C3",
+      "bukti_hots": "C3 non-HOTS: menerapkan format, durasi, kelas, dan kanal pada satu kiriman rutin; kelas kini eksplisit.",
+      "pembahasan": "A: Video mengganti format MP3 dan pesan pribadi mengganti formulir yang diwajibkan. B: Tanpa musik tetap diterima; klaim wajib bermusik bertentangan dengan petunjuk. C: Empat menit melampaui maksimum tiga menit. D: Kelas 9B kini dinyatakan; Laras_9B memenuhi pola dan formulir memenuhi kanal.",
+      "option_review": [
+        "Video mengganti format MP3 dan pesan pribadi mengganti formulir yang diwajibkan.",
+        "Tanpa musik tetap diterima; klaim wajib bermusik bertentangan dengan petunjuk.",
+        "Empat menit melampaui maksimum tiga menit.",
+        "Kelas 9B kini dinyatakan; Laras_9B memenuhi pola dan formulir memenuhi kanal."
+      ],
+      "telaah_hots": "C3 non-HOTS: menerapkan format, durasi, kelas, dan kanal pada satu kiriman rutin; kelas kini eksplisit."
+    },
+    {
+      "id": 5,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Pemandu Museum Bahari menjelaskan bahwa tiket pelajar berlaku untuk ruang pamer tetap. Kunjungan ke bengkel perahu memerlukan pendaftaran terpisah. Loker penitipan dapat digunakan gratis dengan menunjukkan tiket masuk.",
+      "pertanyaan": "Fasilitas apa yang dapat digunakan gratis dengan menunjukkan tiket masuk?",
+      "options": [
+        "Bengkel perahu.",
+        "Loker penitipan.",
+        "Kursus pemandu.",
+        "Penyewaan perahu."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Cari fasilitas yang dihubungkan langsung dengan kata gratis.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "C2 non-HOTS: hanya mengenali fasilitas yang dikaitkan dengan gratis dan tiket.",
+      "pembahasan": "Penjelasan pemandu menyebut loker penitipan dapat digunakan gratis dengan menunjukkan tiket masuk.",
+      "option_review": [
+        "Bengkel perlu pendaftaran terpisah; tidak ada informasi gratis dengan tiket.",
+        "Loker secara eksplisit gratis jika menunjukkan tiket masuk.",
+        "Kursus pemandu tidak disebut.",
+        "Penyewaan perahu tidak disebut."
+      ],
+      "telaah_hots": "C2 non-HOTS: hanya mengenali fasilitas yang dikaitkan dengan gratis dan tiket."
+    },
+    {
+      "id": 6,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Di ujung latihan, Pak Damar meletakkan tiga naskah di meja. 'Naskah bersampul hijau untuk pembaca narasi. Yang biru dibawa penata suara. Naskah kuning tetap di sini untuk pemeran pengganti,' katanya. Nisa mendapat tugas sebagai penata suara.",
+      "pertanyaan": "Naskah mana yang harus dibawa Nisa sesuai pembagian tugas?",
+      "options": [
+        "Naskah kuning.",
+        "Naskah hijau.",
+        "Naskah biru.",
+        "Ketiga naskah sekaligus."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Cocokkan tugas Nisa dengan warna naskah.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C3",
+      "bukti_hots": "C3 sederhana: memasangkan tugas Nisa dengan warna naskah; bukan analisis HOTS.",
+      "pembahasan": "Nisa adalah penata suara dan Pak Damar meminta penata suara membawa naskah biru.",
+      "option_review": [
+        "Kuning tetap untuk pemeran pengganti, bukan penata suara.",
+        "Hijau untuk pembaca narasi, bukan tugas Nisa.",
+        "Penata suara membawa biru; Nisa bertugas sebagai penata suara.",
+        "Instruksi membagi tiga naskah ke peran berbeda, bukan semuanya kepada Nisa."
+      ],
+      "telaah_hots": "C3 sederhana: memasangkan tugas Nisa dengan warna naskah; bukan analisis HOTS."
+    },
+    {
+      "id": 7,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "Poster Pekan Tukar Buku: Peserta membawa paling banyak tiga buku layak baca. Buku pelajaran dan buku dengan halaman hilang tidak diterima. Setiap buku yang lolos pemeriksaan ditukar dengan satu kupon. Kupon hanya berlaku pada hari kegiatan.",
+      "pertanyaan": "Pilih semua ketentuan yang tercantum dalam poster.",
+      "options": [
+        "Peserta boleh membawa hingga tiga buku layak baca.",
+        "Buku pelajaran mendapat dua kupon.",
+        "Satu buku yang lolos pemeriksaan memperoleh satu kupon.",
+        "Kupon dapat dipakai sebulan setelah kegiatan."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Periksa batas jumlah buku dan ketentuan kupon secara terpisah.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "C2 non-HOTS meskipun jawaban majemuk: tiap ketentuan langsung tercantum pada poster.",
+      "pembahasan": "Poster menetapkan maksimal tiga buku layak baca dan satu kupon untuk setiap buku yang lolos. Buku pelajaran ditolak dan kupon hanya berlaku hari itu.",
+      "option_review": [
+        "Paling banyak tiga berarti hingga tiga buku layak baca.",
+        "Buku pelajaran ditolak sehingga tidak mendapat dua kupon.",
+        "Setiap buku lolos ditukar satu kupon.",
+        "Kupon hanya berlaku hari kegiatan, bukan sebulan kemudian."
+      ],
+      "telaah_hots": "C2 non-HOTS meskipun jawaban majemuk: tiap ketentuan langsung tercantum pada poster."
+    },
+    {
+      "id": 8,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "Panduan ruang rekam sekolah: Lepaskan dan tinggalkan alas kaki di rak luar sebelum masuk. Letakkan minuman di rak luar. Setelah selesai, matikan mikrofon dan kembalikan penyangga ke sudut ruangan. Pendingin ruangan hanya dimatikan oleh petugas.",
+      "pertanyaan": "Siswa akan menggunakan ruang rekam dan merapikannya kembali. Pilih semua tindakan yang sesuai panduan.",
+      "options": [
+        "Meninggalkan alas kaki di luar sebelum masuk.",
+        "Menaruh minuman di rak luar.",
+        "Mematikan pendingin sendiri setelah merekam.",
+        "Mengembalikan penyangga ke sudut setelah selesai."
+      ],
+      "kunci": "A,B,D",
+      "categories": [],
+      "clue": "Bedakan kewajiban pengguna dari tugas khusus petugas.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C3",
+      "bukti_hots": "C3 non-HOTS: empat tindakan diuji terhadap instruksi rutin; lokasi alas kaki telah diperjelas.",
+      "pembahasan": "A: Stimulus final memerintahkan alas kaki ditinggalkan di rak luar. B: Rak luar merupakan lokasi minuman yang disebut. C: Hanya petugas boleh mematikan pendingin; siswa tidak berwenang melakukannya sendiri. D: Penyangga dikembalikan ke sudut setelah selesai.",
+      "option_review": [
+        "Stimulus final memerintahkan alas kaki ditinggalkan di rak luar.",
+        "Rak luar merupakan lokasi minuman yang disebut.",
+        "Hanya petugas boleh mematikan pendingin; siswa tidak berwenang melakukannya sendiri.",
+        "Penyangga dikembalikan ke sudut setelah selesai."
+      ],
+      "telaah_hots": "C3 non-HOTS: empat tindakan diuji terhadap instruksi rutin; lokasi alas kaki telah diperjelas."
+    },
+    {
+      "id": 9,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Kabar klub jurnalistik: Rapat redaksi berlangsung Rabu di ruang bahasa. Anggota baru membawa contoh tulisan bebas. Fotografer diminta membawa kamera sekolah yang dipinjam sehari sebelumnya. Rapat dimulai pukul 14.00.",
+      "pertanyaan": "Tentukan apakah setiap pernyataan sesuai dengan kabar klub.",
+      "options": [
+        "Rapat diadakan di ruang bahasa.",
+        "Anggota baru membawa contoh tulisan bebas.",
+        "Kamera sekolah dipinjam sehari sebelum rapat.",
+        "Rapat dimulai pukul 13.00."
+      ],
+      "kunci": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "categories": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "clue": "Cocokkan lokasi, perlengkapan, dan waktu dengan teks.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "C2 non-HOTS: kecocokan ruang, bahan, peminjaman dan jam dapat diperiksa literal satu per satu.",
+      "pembahasan": "Tiga pernyataan pertama mengikuti isi kabar. Pernyataan terakhir mengubah pukul 14.00 menjadi 13.00.",
+      "option_review": [
+        "Ruang bahasa dinyatakan sebagai lokasi rapat.",
+        "Anggota baru diminta membawa tulisan bebas.",
+        "Kamera sekolah dipinjam sehari sebelum rapat menurut keterangan fotografer.",
+        "Teks menyebut 14.00, bukan 13.00."
+      ],
+      "telaah_hots": "C2 non-HOTS: kecocokan ruang, bahan, peminjaman dan jam dapat diperiksa literal satu per satu."
+    },
+    {
+      "id": 10,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Layanan sepeda sekolah dibuka Senin hingga Jumat. Peminjam menyerahkan kartu pelajar dan mengambil helm di meja petugas. Sepeda harus kembali sebelum pukul 16.00. Layanan tutup pada hari libur nasional.",
+      "pertanyaan": "Kelompokkan tindakan berikut sebagai mengikuti atau melanggar aturan layanan.",
+      "options": [
+        "Meminjam pada hari libur nasional meskipun jatuh pada Senin.",
+        "Mengembalikan sepeda pukul 16.30.",
+        "Menyerahkan kartu pelajar saat meminjam pada hari layanan.",
+        "Melewati meja petugas tanpa mengambil helm saat meminjam."
+      ],
+      "kunci": {
+        "A": "Melanggar",
+        "B": "Melanggar",
+        "C": "Mengikuti",
+        "D": "Melanggar"
+      },
+      "categories": [
+        "Mengikuti",
+        "Melanggar"
+      ],
+      "clue": "Gunakan aturan pengecualian hari libur dan batas waktu pengembalian.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C3",
+      "bukti_hots": "C3 non-HOTS: mengaplikasikan pengecualian libur dan batas jam pada tindakan; kategorisasi tidak otomatis C4.",
+      "pembahasan": "Hari libur tetap tutup, pukul 16.30 melewati batas, dan helm wajib diambil. Menyerahkan kartu pelajar sesuai prosedur.",
+      "option_review": [
+        "Pengecualian libur nasional mengalahkan jadwal Senin–Jumat.",
+        "16.30 melewati batas sebelum 16.00.",
+        "Kartu pelajar wajib diserahkan pada hari layanan.",
+        "Pengambilan helm di meja petugas termasuk prosedur yang dilewati."
+      ],
+      "telaah_hots": "C3 non-HOTS: mengaplikasikan pengecualian libur dan batas jam pada tindakan; kategorisasi tidak otomatis C4."
+    },
+    {
+      "id": 11,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Pesan awal panitia: Lokakarya poster dilaksanakan Jumat pukul 13.00 di aula. Peserta membawa pensil dan kertas A3.\nPembaruan Kamis: Aula dipakai rapat, sehingga lokakarya berpindah ke ruang seni. Waktu tetap. Kertas A3 disediakan panitia; peserta tetap membawa pensil.",
+      "pertanyaan": "Pengurus kelas harus menyatukan kedua pesan tanpa mempertahankan informasi yang sudah diganti. Pengumuman mana yang tepat?",
+      "options": [
+        "Jumat pukul 13.00 di aula; bawa pensil, kertas disediakan.",
+        "Jumat pukul 13.00 di ruang seni; bawa pensil, kertas disediakan.",
+        "Kamis pukul 13.00 di ruang seni; bawa pensil dan kertas A3.",
+        "Jumat pukul 13.00 di ruang seni; bawa kertas A3, pensil disediakan."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Pisahkan unsur yang diperbarui dari unsur yang tetap berlaku.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "C4 ringan yang layak sedang: menyatukan waktu dari pesan awal dan perubahan lokasi serta penyedia kertas, sambil membedakan tanggal pembaruan.",
+      "pembahasan": "Pembaruan hanya mengganti aula menjadi ruang seni dan mengalihkan penyediaan kertas kepada panitia. Hari Jumat, pukul 13.00, dan kewajiban membawa pensil tetap berlaku.",
+      "option_review": [
+        "Aula telah diganti ruang seni meskipun jam dan perlengkapan lain benar.",
+        "Jumat 13.00 dipertahankan; revisi menetapkan ruang seni, pensil dibawa, kertas disediakan.",
+        "Kamis ialah tanggal pesan, bukan hari lokakarya; kertas juga tidak perlu dibawa.",
+        "Revisi tidak menyediakan pensil; yang disediakan adalah kertas A3."
+      ],
+      "telaah_hots": "C4 ringan yang layak sedang: menyatukan waktu dari pesan awal dan perubahan lokasi serta penyedia kertas, sambil membedakan tanggal pembaruan."
+    },
+    {
+      "id": 12,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan pos baca: Pada pekan pertama, 36 pengunjung membaca di tempat dan 14 meminjam buku. Pada pekan kedua, 28 membaca di tempat dan 22 meminjam. Dalam laporan ini, kedua kelompok terpisah; setiap pengunjung dicatat hanya pada satu kelompok. Draf berita berbunyi, 'Jumlah pengunjung naik pada pekan kedua karena peminjaman bertambah.'",
+      "pertanyaan": "Koreksi mana yang paling tepat terhadap draf berita berdasarkan seluruh data?",
+      "options": [
+        "Pengunjung berkurang karena pembaca di tempat turun.",
+        "Peminjaman tidak bertambah karena jumlah pengunjung tetap.",
+        "Semua pengunjung pekan kedua meminjam buku.",
+        "Jumlah pengunjung tetap 50, meskipun kelompok peminjam bertambah."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Periksa total kedua kelompok, bukan satu kelompok saja.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 editorial sedang: klaim kenaikan total diuji dengan dua kelompok eksklusif; aritmetika sederhana menjadi bukti penolakan generalisasi.",
+      "pembahasan": "Total pekan pertama 36 + 14 = 50 dan pekan kedua 28 + 22 = 50. Peminjam meningkat, tetapi tidak berarti total pengunjung naik.",
+      "option_review": [
+        "36+14 dan 28+22 sama-sama 50; berkurangnya pembaca tidak menurunkan total.",
+        "Peminjam nyata bertambah 14 menjadi 22 meskipun total tetap.",
+        "Pekan kedua masih ada 28 pembaca di tempat yang terpisah dari peminjam.",
+        "Total 50 pada kedua pekan, tetapi komposisi peminjam meningkat 14 ke 22."
+      ],
+      "telaah_hots": "C5 editorial sedang: klaim kenaikan total diuji dengan dua kelompok eksklusif; aritmetika sederhana menjadi bukti penolakan generalisasi."
+    },
+    {
+      "id": 13,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Notula pameran: Setiap kelompok menyiapkan satu karya utama dan satu kartu penjelasan yang diletakkan mendampingi karya. Karya yang memakai listrik ditempatkan dekat dinding utara.\nDaftar karya: Kelompok Arus membuat lampu dari botol yang harus dihubungkan ke stopkontak saat dipamerkan; Kelompok Rupa membuat kolase daun.\nCatatan teknisi: Stopkontak dinding utara dapat dipakai. Stopkontak di tengah ruangan tidak aktif.",
+      "pertanyaan": "Rencana penataan mana yang memenuhi notula sekaligus keadaan fasilitas?",
+      "options": [
+        "Lampu Arus beserta kartu di dinding utara; kolase Rupa beserta kartu di area tanpa stopkontak.",
+        "Lampu Arus di tengah ruangan; kartu semua kelompok disimpan di meja guru.",
+        "Kolase Rupa wajib di dinding utara; lampu Arus di tengah ruangan.",
+        "Lampu Arus di dinding utara tanpa kartu; kolase Rupa memakai dua kartu sebagai pengganti."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Hubungkan kebutuhan karya dengan lokasi listrik, lalu periksa kewajiban kartu.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "C4 sedang setelah perbaikan premis: perlu memetakan kebutuhan listrik, lokasi aktif dan kartu per karya. Tanpa premis stopkontak soal semula mengandalkan asumsi jenis lampu.",
+      "pembahasan": "A: Lampu memerlukan stopkontak utara aktif; kartu mendampingi setiap karya dan kolase tidak membutuhkan stopkontak. B: Tengah tidak aktif; kartu di meja guru juga tidak mendampingi karya. C: Kewajiban utara untuk karya berlistrik, bukan kolase; lampu di tengah tidak memperoleh listrik. D: Setiap karya wajib didampingi kartunya sendiri; dua kartu Rupa tidak mengganti kartu Arus.",
+      "option_review": [
+        "Lampu memerlukan stopkontak utara aktif; kartu mendampingi setiap karya dan kolase tidak membutuhkan stopkontak.",
+        "Tengah tidak aktif; kartu di meja guru juga tidak mendampingi karya.",
+        "Kewajiban utara untuk karya berlistrik, bukan kolase; lampu di tengah tidak memperoleh listrik.",
+        "Setiap karya wajib didampingi kartunya sendiri; dua kartu Rupa tidak mengganti kartu Arus."
+      ],
+      "telaah_hots": "C4 sedang setelah perbaikan premis: perlu memetakan kebutuhan listrik, lokasi aktif dan kartu per karya. Tanpa premis stopkontak soal semula mengandalkan asumsi jenis lampu."
+    },
+    {
+      "id": 14,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Penggalan cerita: Bu Mira berkata, 'Map lomba sudah saya serahkan kepada panitia di aula.' Lala menambahkan, 'Sesudah bel, saya melihat Bu Mira mengambilnya dari laci meja piket.' Saka berkata, 'Sebelum bel aku menitipkan map itu kepada Rendi.' Rendi menjelaskan, 'Saat bel berbunyi kutaruh map di laci itu; Lala hanya melihat, tidak kuberikan kepadanya.'",
+      "pertanyaan": "Catatan pencarian mencantumkan Saka–Rendi–Lala–Bu Mira–panitia. Perbaikan catatan mana yang sesuai waktu kejadian dan membedakan saksi dari tempat singgah map?",
+      "options": [
+        "Saka–Lala–laci meja piket–Bu Mira–panitia.",
+        "Saka–Rendi–laci meja piket–panitia–Bu Mira.",
+        "Saka–Rendi–laci meja piket–Bu Mira–panitia.",
+        "Saka–Rendi–Bu Mira–laci meja piket–panitia."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Susun waktu kejadian, bukan urutan tokoh berbicara; periksa siapa menerima map.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Semula rantai kronologis tinggal disalin dan C4 lemah. Final C4: susun kesaksian yang tidak kronologis dan koreksi penyisipan saksi Lala pada rantai pemegang.",
+      "pembahasan": "A: Rendi menerima dari Saka; Lala tidak menerima map sebelum laci. B: Bu Mira mengambil dari laci lalu menyerahkan kepada panitia, bukan sebaliknya. C: Penanda sebelum bel, saat bel, sesudah bel dan penyerahan akhir menghasilkan rantai ini. D: Laci berada sebelum pengambilan Bu Mira, bukan sesudahnya.",
+      "option_review": [
+        "Rendi menerima dari Saka; Lala tidak menerima map sebelum laci.",
+        "Bu Mira mengambil dari laci lalu menyerahkan kepada panitia, bukan sebaliknya.",
+        "Penanda sebelum bel, saat bel, sesudah bel dan penyerahan akhir menghasilkan rantai ini.",
+        "Laci berada sebelum pengambilan Bu Mira, bukan sesudahnya."
+      ],
+      "telaah_hots": "Semula rantai kronologis tinggal disalin dan C4 lemah. Final C4: susun kesaksian yang tidak kronologis dan koreksi penyisipan saksi Lala pada rantai pemegang."
+    },
+    {
+      "id": 15,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Ketentuan lomba ulasan: Peserta kelas VIII atau IX; ulasan 400–600 kata; karya belum pernah dipublikasikan.\nData berkas: Nara kelas IX, 520 kata, pernah dimuat di majalah sekolah. Bimo kelas VIII, 480 kata, belum dipublikasikan. Raka kelas VII, 550 kata, belum dipublikasikan. Dini kelas IX, 650 kata, belum dipublikasikan.",
+      "pertanyaan": "Petugas menyatakan hanya berkas Bimo yang memenuhi seluruh ketentuan. Alasan pemeriksaan mana yang membuktikan keputusan itu?",
+      "options": [
+        "Bimo satu-satunya peserta kelas VIII dan kelas VIII menjadi syarat wajib.",
+        "Bimo memenuhi tiga syarat; Nara gagal pada publikasi, Raka pada kelas, dan Dini pada panjang ulasan.",
+        "Bimo memiliki tulisan terpendek sehingga otomatis menang.",
+        "Nara dan Dini tidak memenuhi ketentuan karena kelas IX tidak diperbolehkan."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Uji setiap berkas dengan ketiga syarat, bukan satu ciri saja.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 sedang: menilai alasan seleksi dengan tiga kriteria untuk empat berkas, bukan memilih Bimo karena satu ciri menonjol.",
+      "pembahasan": "Bimo berasal dari kelas yang diizinkan, jumlah katanya sesuai, dan belum memublikasikan karya. Masing-masing peserta lain melanggar satu syarat berbeda.",
+      "option_review": [
+        "Ketentuan menerima VIII atau IX sehingga VIII bukan syarat eksklusif.",
+        "Bimo VIII/480/belum terbit lolos; Nara pernah terbit, Raka VII, Dini 650 kata masing-masing gagal.",
+        "Tulisan terpendek bukan kriteria kemenangan maupun satu-satunya syarat administrasi.",
+        "Kelas IX diizinkan; Nara dan Dini gagal pada publikasi dan jumlah kata."
+      ],
+      "telaah_hots": "C5 sedang: menilai alasan seleksi dengan tiga kriteria untuk empat berkas, bukan memilih Bimo karena satu ciri menonjol."
+    },
+    {
+      "id": 16,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Brosur Klinik Remaja: Konsultasi gizi dilayani Selasa dan Kamis pukul 13.00–15.00 dengan pendaftaran sehari sebelumnya. Pemeriksaan tekanan darah tersedia setiap hari kerja pukul 08.00–10.00 tanpa pendaftaran.\nCatatan dibuat Senin; pendaftaran dapat dilakukan jarak jauh. Catatan Dina: Saya membutuhkan konsultasi gizi, baru bisa datang Kamis pukul 14.00, dan belum mendaftar.",
+      "pertanyaan": "Teman Dina menyarankan datang langsung karena brosur memuat layanan tanpa pendaftaran. Koreksi mana yang sesuai dengan kebutuhan Dina?",
+      "options": [
+        "Datang Kamis pukul 09.00 karena semua layanan berlangsung pagi.",
+        "Datang Jumat pukul 14.00 tanpa mendaftar karena termasuk hari kerja.",
+        "Tidak perlu mendaftar karena aturan tekanan darah berlaku juga untuk gizi.",
+        "Mendaftar pada Rabu untuk konsultasi gizi Kamis pukul 14.00; aturan tanpa pendaftaran hanya untuk tekanan darah."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Jangan memindahkan ketentuan satu layanan ke layanan lain.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 sedang: menolak pemindahan aturan antarlayanan dan mengoreksi hari pendaftaran. Penetapan Senin menutup ketidakpastian apakah Rabu sudah lewat.",
+      "pembahasan": "A: Gizi berlangsung 13.00–15.00; 09.00 hanya cocok untuk tekanan darah. B: Jumat bukan hari konsultasi gizi meskipun hari kerja. C: Tanpa pendaftaran hanya melekat pada tekanan darah, tidak pada gizi. D: Catatan Senin memungkinkan daftar jarak jauh Rabu; Kamis 14.00 sesuai gizi dan sehari sebelumnya Rabu.",
+      "option_review": [
+        "Gizi berlangsung 13.00–15.00; 09.00 hanya cocok untuk tekanan darah.",
+        "Jumat bukan hari konsultasi gizi meskipun hari kerja.",
+        "Tanpa pendaftaran hanya melekat pada tekanan darah, tidak pada gizi.",
+        "Catatan Senin memungkinkan daftar jarak jauh Rabu; Kamis 14.00 sesuai gizi dan sehari sebelumnya Rabu."
+      ],
+      "telaah_hots": "C5 sedang: menolak pemindahan aturan antarlayanan dan mengoreksi hari pendaftaran. Penetapan Senin menutup ketidakpastian apakah Rabu sudah lewat."
+    },
+    {
+      "id": 17,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Surat undangan menyebut diskusi cerpen berlangsung di ruang 2 pukul 10.00, dilanjutkan bedah ilustrasi di ruang 3 pukul 11.00. Pesan koordinator menyatakan, 'Kedua sesi bertukar ruang, tetapi urutan dan jam tidak berubah.' Seorang peserta menulis agenda: diskusi cerpen ruang 3 pukul 11.00; bedah ilustrasi ruang 2 pukul 10.00.",
+      "pertanyaan": "Bagian agenda peserta yang harus diperbaiki setelah kedua sumber dibandingkan adalah ....",
+      "options": [
+        "Jam kedua kegiatan, karena yang bertukar hanya ruangnya.",
+        "Nama kedua kegiatan, karena diskusi cerpen telah dibatalkan.",
+        "Ruang kedua kegiatan, karena pertukaran ruang tidak jadi berlaku.",
+        "Seluruh lokasi dan waktu, karena keduanya belum pernah ditentukan."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Pisahkan variabel ruang dari variabel jam.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "C4 sedang: bandingkan undangan, perubahan ruang dan agenda untuk mengisolasi dimensi jam yang salah tanpa membatalkan perubahan ruang.",
+      "pembahasan": "Agenda sudah benar menempatkan diskusi di ruang 3 dan bedah ilustrasi di ruang 2. Namun, diskusi tetap pukul 10.00 dan bedah ilustrasi tetap pukul 11.00.",
+      "option_review": [
+        "Diskusi seharusnya 10.00 dan ilustrasi 11.00; hanya ruang bertukar.",
+        "Tidak ada pembatalan diskusi atau pergantian nama.",
+        "Ruang 3 untuk diskusi dan ruang 2 untuk ilustrasi sudah benar setelah revisi.",
+        "Sumber awal menentukan jam dan revisi menentukan ruang; keduanya bukan belum ditentukan."
+      ],
+      "telaah_hots": "C4 sedang: bandingkan undangan, perubahan ruang dan agenda untuk mengisolasi dimensi jam yang salah tanpa membatalkan perubahan ruang."
+    },
+    {
+      "id": 18,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan pengamatan kantin mencatat: Senin, 18 siswa membawa wadah sendiri dan 12 memakai wadah sekali pakai. Rabu, 24 siswa membawa wadah sendiri dan 6 memakai wadah sekali pakai. Kedua pengamatan mencakup 30 siswa yang sama. Pengamat menegaskan bahwa jenis makanan tidak dicatat.",
+      "pertanyaan": "Kalimat laporan mana yang mempertahankan batas informasi pengamatan tersebut?",
+      "options": [
+        "Makanan sehat lebih diminati pada Rabu karena wadah sendiri bertambah.",
+        "Seluruh siswa berhenti memakai wadah sekali pakai pada Rabu.",
+        "Di antara 30 siswa yang diamati, pengguna wadah sendiri bertambah dari 18 menjadi 24; perubahan jenis makanan tidak diketahui.",
+        "Jumlah siswa yang diamati meningkat dari 18 menjadi 24."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Bedakan variabel yang dicatat, ukuran kelompok, dan hal yang tidak diamati.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 sedang: memisahkan populasi pengamatan tetap, kategori yang berubah dan jenis makanan yang tidak diukur; klaim makanan sehat tidak dapat disimpulkan.",
+      "pembahasan": "Data menunjukkan peningkatan pengguna wadah sendiri dalam kelompok tetap 30 siswa. Data tidak menyediakan informasi jenis makanan dan masih mencatat enam pengguna wadah sekali pakai.",
+      "option_review": [
+        "Jenis makanan tidak dicatat sehingga klaim makanan sehat tidak teruji.",
+        "Rabu masih enam pengguna wadah sekali pakai; kata seluruh bertentangan dengan data.",
+        "Membatasi klaim pada 30 siswa, perubahan 18 ke 24, dan variabel makanan yang tidak diukur.",
+        "18 dan 24 adalah ukuran kategori wadah sendiri; jumlah kelompok tetap 30."
+      ],
+      "telaah_hots": "C5 sedang: memisahkan populasi pengamatan tetap, kategori yang berubah dan jenis makanan yang tidak diukur; klaim makanan sehat tidak dapat disimpulkan."
+    },
+    {
+      "id": 19,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Transkrip rapat radio sekolah:\nKetua: 'Episode Senin berisi wawancara alumni, direkam Jumat.'\nEditor: 'Jumat studio dipakai. Saya dapat merekam Sabtu, tetapi alumni hanya tersedia Jumat melalui panggilan suara.'\nKetua: 'Gunakan cara yang sesuai ketersediaan alumni tanpa memakai studio Jumat. Hari berikutnya khusus untuk penyuntingan. Jadwal tayang tidak berubah.'",
+      "pertanyaan": "Ringkasan keputusan akhir mana yang membedakan usul editor dari keputusan yang disepakati?",
+      "options": [
+        "Wawancara direkam Sabtu di studio dan tayang Senin.",
+        "Wawancara direkam Jumat melalui panggilan suara, disunting Sabtu, lalu tayang Senin.",
+        "Wawancara direkam Jumat di studio, sedangkan penyuntingan dibatalkan.",
+        "Alumni diwawancarai Senin karena Jumat studio dipakai."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Tandai mana alternatif yang diajukan dan mana keputusan ketua setelah tanggapan.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "C4 sedang: pisahkan usul editor, ketersediaan alumni, keputusan memakai cara yang tersedia dan hari edit relatif; hasil bukan kutipan satu ujaran.",
+      "pembahasan": "Alumni hanya tersedia Jumat melalui panggilan suara, sehingga usul merekam Sabtu tidak dapat dipilih. Hari sesudah perekaman adalah Sabtu untuk penyuntingan, sedangkan jadwal tayang awal tetap Senin.",
+      "option_review": [
+        "Sabtu hanya usul editor; alumni tersedia Jumat saja.",
+        "Jumat melalui suara mengikuti ketersediaan alumni, Sabtu hari berikutnya untuk edit, Senin tetap tayang.",
+        "Studio Jumat tidak tersedia dan keputusan tetap menyisihkan hari berikutnya untuk edit.",
+        "Senin adalah jadwal tayang, bukan waktu alumni bersedia diwawancarai."
+      ],
+      "telaah_hots": "C4 sedang: pisahkan usul editor, ketersediaan alumni, keputusan memakai cara yang tersedia dan hari edit relatif; hasil bukan kutipan satu ujaran."
+    },
+    {
+      "id": 20,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Panduan pengiriman cerpen: Naskah dikirim sebagai lampiran dokumen; badan surel berisi nama, kelas, dan nomor kontak. Ralat panitia: Jika lampiran gagal terkirim, peserta boleh menaruh naskah di badan surel dengan kode GAGAL pada subjek dan bukti kegagalan terlampir. Pengecualian hanya berlaku bila kedua penanda itu ada.\nLaporan pemeriksa: Identitas dan cerpen Tio lengkap di badan surel; subjek memuat GAGAL, tetapi tidak ada lampiran apa pun. Tio berpendapat, 'Kode GAGAL dan isi lengkap sudah cukup untuk memakai pengecualian.'",
+      "pertanyaan": "Penilaian mana yang paling tepat terhadap pendapat Tio?",
+      "options": [
+        "Tepat, sebab kode GAGAL membuat bukti kegagalan tidak lagi diperlukan.",
+        "Tepat, sebab cerpen dan identitas lengkap memenuhi semua syarat pengecualian.",
+        "Tidak tepat, sebab ralat tidak pernah membolehkan cerpen di badan surel.",
+        "Tidak tepat, sebab kode sudah ada tetapi bukti kegagalan belum ada sehingga pengecualian belum berlaku."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Periksa dua syarat pengecualian secara terpisah.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Semula pelanggaran lokasi naskah cukup dicocokkan, C5 berlebihan. Final C5 sedang: uji pembenaran pengecualian dengan dua syarat kumulatif dan bedakan penolakan kasus dari larangan mutlak.",
+      "pembahasan": "A: Ralat mensyaratkan kode dan bukti, bukan kode sebagai pengganti bukti. B: Kelengkapan isi tidak memenuhi syarat bukti kegagalan yang terpisah. C: Ralat memang mengizinkan badan surel bila dua syarat terpenuhi, jadi larangan mutlak keliru. D: Tio mempunyai kode tetapi tidak mempunyai lampiran bukti; satu syarat wajib masih gagal.",
+      "option_review": [
+        "Ralat mensyaratkan kode dan bukti, bukan kode sebagai pengganti bukti.",
+        "Kelengkapan isi tidak memenuhi syarat bukti kegagalan yang terpisah.",
+        "Ralat memang mengizinkan badan surel bila dua syarat terpenuhi, jadi larangan mutlak keliru.",
+        "Tio mempunyai kode tetapi tidak mempunyai lampiran bukti; satu syarat wajib masih gagal."
+      ],
+      "telaah_hots": "Semula pelanggaran lokasi naskah cukup dicocokkan, C5 berlebihan. Final C5 sedang: uji pembenaran pengecualian dengan dua syarat kumulatif dan bedakan penolakan kasus dari larangan mutlak."
+    },
+    {
+      "id": 21,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Resensi buku menyatakan: 'Edisi pertama memuat delapan cerita tanpa glosarium. Edisi kedua mempertahankan delapan cerita itu, menambahkan dua cerita baru, serta glosarium istilah daerah. Ilustrasi edisi pertama dicetak hitam putih; pada edisi kedua tetap hitam putih.' Toko menulis iklan: 'Edisi kedua: sepuluh cerita, glosarium baru, dan ilustrasi berwarna.'",
+      "pertanyaan": "Perbaikan iklan mana yang diperlukan agar seluruh keterangannya sesuai resensi?",
+      "options": [
+        "Pertahankan sepuluh cerita dan glosarium baru; ubah ilustrasi menjadi hitam putih.",
+        "Pertahankan glosarium baru; ubah cerita menjadi delapan dan ilustrasi menjadi hitam putih.",
+        "Pertahankan sepuluh cerita; hapus glosarium baru dan ubah ilustrasi menjadi hitam putih.",
+        "Pertahankan sepuluh cerita dan ilustrasi berwarna; hapus glosarium baru."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Verifikasi setiap unsur iklan, termasuk jumlah hasil penambahan.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Semula cukup menemukan warna untuk menebak opsi A. Final C5 sedang: beberapa opsi memperbaiki warna sehingga jumlah sepuluh dan tambahan glosarium juga harus diaudit.",
+      "pembahasan": "A: Delapan lama ditambah dua baru menghasilkan sepuluh; glosarium baru dan warna tetap hitam putih. B: Warna diperbaiki, tetapi mengembalikan jumlah ke delapan menghapus dua cerita tambahan. C: Warna diperbaiki, tetapi menghapus glosarium bertentangan dengan tambahan edisi kedua. D: Glosarium semestinya dipertahankan dan warna berwarna justru tetap salah.",
+      "option_review": [
+        "Delapan lama ditambah dua baru menghasilkan sepuluh; glosarium baru dan warna tetap hitam putih.",
+        "Warna diperbaiki, tetapi mengembalikan jumlah ke delapan menghapus dua cerita tambahan.",
+        "Warna diperbaiki, tetapi menghapus glosarium bertentangan dengan tambahan edisi kedua.",
+        "Glosarium semestinya dipertahankan dan warna berwarna justru tetap salah."
+      ],
+      "telaah_hots": "Semula cukup menemukan warna untuk menebak opsi A. Final C5 sedang: beberapa opsi memperbaiki warna sehingga jumlah sepuluh dan tambahan glosarium juga harus diaudit."
+    },
+    {
+      "id": 22,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Jadwal latihan: Tim musik memakai aula Selasa pukul 14.00–15.00; tim tari memakai aula pukul 15.00–16.00. Surat pengelola menyatakan aula ditutup Selasa mulai pukul 15.00 untuk perawatan. Ruang serbaguna tersedia pukul 15.00–16.00 dan boleh dipakai kedua tim. Jam latihan tidak boleh diubah.",
+      "pertanyaan": "Penyesuaian minimum mana yang menjaga kedua latihan tetap berlangsung sesuai jamnya?",
+      "options": [
+        "Pindahkan tim musik ke ruang serbaguna pukul 15.00–16.00.",
+        "Biarkan kedua tim di aula karena penutupan hanya satu jam.",
+        "Pertahankan tim musik di aula dan pindahkan tim tari ke ruang serbaguna.",
+        "Tukar jam kedua tim, lalu gunakan aula untuk keduanya."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Tentukan latihan mana yang beririsan dengan waktu penutupan.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "C4 sedang: cari irisan penutupan dengan dua interval dan pertahankan kendala jam; satu pemindahan ruang cukup, bukan sekadar mengetahui aula tutup.",
+      "pembahasan": "Latihan musik selesai tepat ketika penutupan mulai, sehingga tidak perlu dipindah. Latihan tari seluruhnya berada pada waktu penutupan dan dapat dipindahkan ke ruang serbaguna pada jam yang sama.",
+      "option_review": [
+        "Menggeser musik 14–15 ke 15–16 melanggar jam tetap dan tidak membereskan lokasi tari.",
+        "Aula tutup mulai 15.00 sehingga latihan tari 15–16 tetap tidak dapat berlangsung di sana.",
+        "Musik selesai saat penutupan mulai; tari pindah ke ruang tersedia pada jam asli 15–16.",
+        "Pertukaran jam dilarang dan satu sesi tetap akan terkena penutupan aula."
+      ],
+      "telaah_hots": "C4 sedang: cari irisan penutupan dengan dua interval dan pertahankan kendala jam; satu pemindahan ruang cukup, bukan sekadar mengetahui aula tutup."
+    },
+    {
+      "id": 23,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Catatan pengelola bank sampah: Setoran Selasa terdiri atas kertas 18 kg dan plastik 7 kg. Setoran Jumat terdiri atas kertas 12 kg dan plastik 13 kg. Kedua hari tidak menerima jenis lain. Draf laporan menyebut total setoran Jumat lebih besar dan plastik tetap menjadi jenis paling sedikit pada kedua hari.",
+      "pertanyaan": "Pilih semua koreksi yang didukung perbandingan lengkap catatan setoran.",
+      "options": [
+        "Total setoran kedua hari sama, masing-masing 25 kg.",
+        "Kertas menjadi jenis paling sedikit pada Selasa.",
+        "Plastik menjadi jenis paling banyak pada Jumat.",
+        "Total kertas dua hari lebih sedikit daripada total plastik dua hari."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Bandingkan total harian dan urutan besar tiap jenis secara terpisah.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 sedang: dua klaim laporan diuji memakai total harian dan peringkat jenis yang berbeda; semua angka terikat pada koreksi bahasa laporan.",
+      "pembahasan": "Kedua total harian adalah 25 kg. Pada Jumat plastik 13 kg melebihi kertas 12 kg. Kertas dua hari berjumlah 30 kg, sedangkan plastik 20 kg.",
+      "option_review": [
+        "18+7=25 dan 12+13=25; klaim total Jumat lebih besar gugur.",
+        "Selasa kertas 18 lebih besar dari plastik 7, bukan paling sedikit.",
+        "Jumat plastik 13 melebihi kertas 12 sehingga klaim plastik selalu paling sedikit gugur.",
+        "Total kertas 30 melebihi plastik 20, bukan lebih sedikit."
+      ],
+      "telaah_hots": "C5 sedang: dua klaim laporan diuji memakai total harian dan peringkat jenis yang berbeda; semua angka terikat pada koreksi bahasa laporan."
+    },
+    {
+      "id": 24,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Pedoman kunjungan arsip: Pengunjung boleh memotret tanpa lampu kilat. Dokumen asli hanya dibaca di meja pengawas dan tidak boleh dibawa keluar. Salinan digital diminta melalui formulir. Memo petugas: Saat lampu meja padam, hanya salinan digital boleh dibaca di halaman; pembatasan dokumen asli tetap berlaku.\nCatatan kunjungan: Lampu meja padam. Rani memotret dokumen asli tanpa lampu kilat di meja pengawas. Edo mengisi formulir lalu membaca salinan digital yang diterimanya di halaman. Seno membawa dokumen asli ke halaman dengan alasan memo memperbolehkan perpindahan saat lampu padam.",
+      "pertanyaan": "Pilih semua catatan audit yang tepat dengan membedakan cakupan memo dan aturan dasar.",
+      "options": [
+        "Rani mematuhi pedoman; lampu padam tidak mewajibkan semua pengunjung pindah ke halaman.",
+        "Edo mengikuti jalur permintaan salinan dan memakai izin halaman untuk jenis dokumen yang tepat.",
+        "Seno memenuhi memo karena izin halaman berlaku sama bagi asli dan salinan digital.",
+        "Seno memperluas pengecualian untuk salinan digital kepada dokumen asli yang tetap dibatasi."
+      ],
+      "kunci": "A,B,D",
+      "categories": [],
+      "clue": "Izin lokasi baru memiliki batas jenis dokumen, bukan berlaku bagi semua berkas.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Semula penerapan pedoman rutin lebih dekat C3. Final C4 sedang: analisis izin khusus digital saat lampu padam dan tolak perluasan ke dokumen asli atau anggapan semua orang wajib pindah.",
+      "pembahasan": "A: Memo hanya memberi izin halaman untuk digital; Rani boleh tetap di meja dan tanpa kilat. B: Formulir memenuhi permintaan digital; salinan yang diterima boleh dibaca di halaman saat lampu padam. C: Memo secara eksplisit membatasi izin halaman pada digital, bukan asli. D: Seno memakai asli; alasan lampu padam tidak memperluas pengecualian digital.",
+      "option_review": [
+        "Memo hanya memberi izin halaman untuk digital; Rani boleh tetap di meja dan tanpa kilat.",
+        "Formulir memenuhi permintaan digital; salinan yang diterima boleh dibaca di halaman saat lampu padam.",
+        "Memo secara eksplisit membatasi izin halaman pada digital, bukan asli.",
+        "Seno memakai asli; alasan lampu padam tidak memperluas pengecualian digital."
+      ],
+      "telaah_hots": "Semula penerapan pedoman rutin lebih dekat C3. Final C4 sedang: analisis izin khusus digital saat lampu padam dan tolak perluasan ke dokumen asli atau anggapan semua orang wajib pindah."
+    },
+    {
+      "id": 25,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Berita awal: Festival dongeng menampilkan enam pendongeng di taman kota pada Minggu.\nRalat redaksi: Satu pendongeng berhalangan dan diganti satu pendongeng lain. Karena hujan, tempat dipindah ke gedung pemuda. Hari pelaksanaan tidak berubah.\nUnggahan pembaca: 'Festival kini hanya menampilkan lima pendongeng dan ditunda ke Senin di gedung pemuda.'",
+      "pertanyaan": "Pilih semua penilaian yang tepat terhadap unggahan pembaca setelah berita dan ralat digabungkan.",
+      "options": [
+        "Jumlah lima benar karena satu pendongeng berhalangan.",
+        "Penyebutan gedung pemuda sesuai dengan ralat.",
+        "Penyebutan Senin salah karena hari tetap Minggu.",
+        "Jumlah seharusnya tujuh karena ada pendongeng pengganti."
+      ],
+      "kunci": "B,C",
+      "categories": [],
+      "clue": "Penggantian satu orang berbeda dari pengurangan atau penambahan jumlah penampil.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 sedang: audit jumlah penggantian setara, lokasi baru dan hari lama; dua sumber diperlukan agar ralat tidak dibaca sebagai penundaan.",
+      "pembahasan": "Jumlah tetap enam karena satu orang diganti satu orang. Tempat menjadi gedung pemuda, tetapi hari tetap Minggu, bukan Senin.",
+      "option_review": [
+        "Satu orang berhalangan diganti satu orang sehingga jumlah tidak turun ke lima.",
+        "Ralat memindahkan taman kota ke gedung pemuda.",
+        "Hari tidak berubah berarti Minggu dari berita awal, bukan Senin.",
+        "Pengganti mengisi posisi kosong, bukan menambah peserta ketujuh."
+      ],
+      "telaah_hots": "C5 sedang: audit jumlah penggantian setara, lokasi baru dan hari lama; dua sumber diperlukan agar ralat tidak dibaca sebagai penundaan."
+    },
+    {
+      "id": 26,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Hasil wawancara pengrajin:\nIbu Suri memakai pewarna daun untuk syal dan pewarna sintetis untuk spanduk pesanan luar ruang.\nPak Jalu memakai pewarna daun untuk seluruh kain saputangannya dan tidak membuat spanduk.\nKeduanya menyatakan proses pengeringan dilakukan di tempat teduh. Draf artikel memberi judul 'Semua Produk Kedua Pengrajin Menggunakan Pewarna Daun'.",
+      "pertanyaan": "Pilih semua catatan penyuntingan yang didukung bukti wawancara.",
+      "options": [
+        "Judul terlalu luas karena spanduk Ibu Suri memakai pewarna sintetis.",
+        "Kesamaan kedua pengrajin dapat dinyatakan pada tempat pengeringan.",
+        "Pak Jalu membuat spanduk dengan pewarna daun.",
+        "Pernyataan tentang pewarna daun perlu dibatasi pada produk yang memang disebut menggunakannya."
+      ],
+      "kunci": "A,B,D",
+      "categories": [],
+      "clue": "Periksa cakupan kata semua dengan membandingkan produk tiap narasumber.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 sedang: uji kuantor semua dengan contoh tandingan spanduk sintetis lalu bedakan kesamaan proses dari kesamaan bahan.",
+      "pembahasan": "Spanduk sintetis Ibu Suri membantah kata semua. Pewarna daun dapat dilaporkan untuk syal Ibu Suri dan seluruh saputangan Pak Jalu. Tempat pengeringan merupakan kesamaan yang mereka nyatakan bersama.",
+      "option_review": [
+        "Spanduk Suri sintetis menjadi contoh tandingan atas semua produk berpewarna daun.",
+        "Keduanya menyatakan pengeringan di tempat teduh.",
+        "Jalu menyatakan tidak membuat spanduk, jadi jenis pewarnanya pun tidak dapat diklaim.",
+        "Bukti pewarna daun terbatas pada syal Suri dan saputangan Jalu, bukan semua produk keduanya."
+      ],
+      "telaah_hots": "C5 sedang: uji kuantor semua dengan contoh tandingan spanduk sintetis lalu bedakan kesamaan proses dari kesamaan bahan."
+    },
+    {
+      "id": 27,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Ketentuan pameran foto: Foto boleh disunting pada kecerahan, tetapi objek tidak boleh ditambah atau dihapus. Keterangan foto harus menyebut tempat dan tanggal pengambilan.\nCatatan berkas Hana: Kecerahan dinaikkan, tidak ada objek diubah, keterangan memuat 'Pasar Pagi, 8 September'.\nCatatan berkas Uli: Kecerahan tetap, satu tiang dihapus, keterangan hanya memuat 'Lapangan Kota'.\nMemo juri: Berkas boleh masuk seleksi isi setelah lolos pemeriksaan penyuntingan dan keterangan sekaligus. Kekurangan keterangan boleh diperbaiki sebelum tenggat, tetapi tidak menghapus pelanggaran pengubahan objek. Uli kemudian menambahkan tanggal sebelum tenggat.",
+      "pertanyaan": "Nilai ketepatan catatan audit setelah perbaikan Uli dengan membedakan kelengkapan keterangan dan kelayakan masuk seleksi isi.",
+      "options": [
+        "Hana boleh masuk seleksi isi karena penyuntingan dan keterangannya memenuhi kedua gerbang pemeriksaan.",
+        "Uli boleh masuk seleksi isi karena penambahan tanggal telah menghapus semua masalah berkasnya.",
+        "Keterangan Uli kini lengkap, tetapi penghapusan tiang tetap menghalangi berkasnya masuk seleksi isi.",
+        "Berkas Hana harus ditahan sampai kecerahan dikembalikan karena memo membatalkan izin penyesuaian kecerahan."
+      ],
+      "kunci": {
+        "A": "Tepat",
+        "B": "Tidak tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Periksa hasil perbaikan pada tiap dimensi; jangan menyamakan satu perbaikan dengan kelulusan menyeluruh.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Semula empat kecocokan rutin belum kuat sebagai C4. Final C4 sedang: lacak dampak revisi keterangan Uli terhadap dua gerbang yang independen; satu perbaikan tidak memberi kelulusan menyeluruh.",
+      "pembahasan": "A: Hana hanya mengubah kecerahan yang diizinkan dan memuat tempat serta tanggal, jadi dua gerbang lolos. B: Tanggal memperbaiki keterangan Uli tetapi tiang yang dihapus tetap melanggar aturan objek. C: Perbaikan tanggal melengkapi keterangan, sementara memo menegaskan pelanggaran objek tidak terhapus. D: Memo menambah gerbang seleksi, tidak mencabut izin penyesuaian kecerahan Hana.",
+      "option_review": [
+        "Hana hanya mengubah kecerahan yang diizinkan dan memuat tempat serta tanggal, jadi dua gerbang lolos.",
+        "Tanggal memperbaiki keterangan Uli tetapi tiang yang dihapus tetap melanggar aturan objek.",
+        "Perbaikan tanggal melengkapi keterangan, sementara memo menegaskan pelanggaran objek tidak terhapus.",
+        "Memo menambah gerbang seleksi, tidak mencabut izin penyesuaian kecerahan Hana."
+      ],
+      "telaah_hots": "Semula empat kecocokan rutin belum kuat sebagai C4. Final C4 sedang: lacak dampak revisi keterangan Uli terhadap dua gerbang yang independen; satu perbaikan tidak memberi kelulusan menyeluruh."
+    },
+    {
+      "id": 28,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Rekap peminjaman alat: Senin tersedia 12 kompas, dipinjam 8. Selasa tersedia 12 kompas, dipinjam 10. Alat yang tidak dipinjam tetap berada di lemari. Rekap tidak mencatat nama peminjam maupun tujuan peminjaman.",
+      "pertanyaan": "Kelompokkan klaim berikut berdasarkan cukup atau tidaknya bukti pada rekap.",
+      "options": [
+        "Kompas yang tetap di lemari pada Selasa lebih sedikit daripada Senin.",
+        "Jumlah kompas yang dipinjam meningkat, sementara jumlah yang tersedia tetap.",
+        "Kenaikan peminjaman terjadi karena siswa bersiap mengikuti lomba.",
+        "Pada dua hari tersebut selalu ada kompas yang tidak dipinjam."
+      ],
+      "kunci": {
+        "A": "Didukung",
+        "B": "Didukung",
+        "C": "Tidak didukung",
+        "D": "Didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Gunakan hubungan tersedia dan dipinjam, tetapi jangan menambahkan tujuan yang tidak dicatat.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 ringan: dukungan sisa dan perubahan stok perlu agregasi dua hari, sedangkan alasan lomba berada di luar bukti; sebagian opsi sendiri masih C2/C3.",
+      "pembahasan": "Sisa Senin empat kompas dan Selasa dua. Stok tetap 12, sedangkan peminjaman naik. Kedua hari masih menyisakan alat, tetapi alasan kenaikan tidak tersedia.",
+      "option_review": [
+        "Sisa Senin 12−8=4, Selasa 12−10=2; Selasa lebih sedikit.",
+        "Dipinjam naik 8 ke 10 dan tersedia tetap 12 pada kedua hari.",
+        "Rekap tidak mencatat tujuan; lomba bukan sebab yang dapat dibuktikan.",
+        "Sisa 4 dan 2 keduanya positif sehingga tiap hari ada yang tidak dipinjam."
+      ],
+      "telaah_hots": "C5 ringan: dukungan sisa dan perubahan stok perlu agregasi dua hari, sedangkan alasan lomba berada di luar bukti; sebagian opsi sendiri masih C2/C3."
+    },
+    {
+      "id": 29,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Memo awal latihan debat: Semua peserta berkumpul di kelas 9A pukul 13.30 dan membawa bahan cetak.\nMemo revisi: Tim inti pindah ke perpustakaan; cadangan tetap di 9A. Jam tidak berubah. Bahan digital diperbolehkan hanya bagi peserta yang namanya ada pada daftar peminjaman tablet disetujui.\nDaftar persetujuan: Sinta dan Beni. Riko, peserta cadangan, baru mengajukan permohonan; belum disetujui. Riko berencana datang ke 9A pukul 13.30 dengan bahan cetak.",
+      "pertanyaan": "Nilai ketepatan komentar berikut terhadap rencana Riko dengan mengutamakan memo revisi pada unsur yang berubah.",
+      "options": [
+        "Riko salah tempat karena revisi perpustakaan berlaku juga bagi semua cadangan.",
+        "Riko wajib mengganti bahan cetak dengan digital karena sudah mengajukan peminjaman tablet.",
+        "Rencana Riko tepat: lokasi dan jamnya tetap, sedangkan izin digital belum berlaku baginya sehingga bahan cetak masih sesuai.",
+        "Riko harus menunggu persetujuan tablet sebelum boleh hadir meskipun membawa bahan cetak."
+      ],
+      "kunci": {
+        "A": "Tidak tepat",
+        "B": "Tidak tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Bedakan cakupan perubahan lokasi, izin bersyarat, dan kewajiban hadir.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Semula memo revisi lengkap sudah menjawab semua klaim, sehingga HOTS lemah. Final C5 sedang: gabungkan kelompok peserta, daftar otorisasi dan aturan bahan; izin bersyarat tidak boleh diubah menjadi kewajiban.",
+      "pembahasan": "A: Hanya tim inti pindah; cadangan seperti Riko tetap 9A. B: Permohonan belum disetujui; bahkan izin digital bukan kewajiban mengganti bahan cetak. C: Riko cadangan tetap 9A/13.30; bahan cetak memenuhi aturan karena pengecualian digital belum berlaku. D: Aturan tidak menjadikan persetujuan tablet syarat hadir bagi pemakai bahan cetak.",
+      "option_review": [
+        "Hanya tim inti pindah; cadangan seperti Riko tetap 9A.",
+        "Permohonan belum disetujui; bahkan izin digital bukan kewajiban mengganti bahan cetak.",
+        "Riko cadangan tetap 9A/13.30; bahan cetak memenuhi aturan karena pengecualian digital belum berlaku.",
+        "Aturan tidak menjadikan persetujuan tablet syarat hadir bagi pemakai bahan cetak."
+      ],
+      "telaah_hots": "Semula memo revisi lengkap sudah menjawab semua klaim, sehingga HOTS lemah. Final C5 sedang: gabungkan kelompok peserta, daftar otorisasi dan aturan bahan; izin bersyarat tidak boleh diubah menjadi kewajiban."
+    },
+    {
+      "id": 30,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Cuplikan drama:\nMaya: 'Aku sudah menyerahkan daftar peserta kepada ketua, tetapi izin orang tua masih kusimpan.'\nKetua: 'Daftar itu sudah kuteruskan ke pembina. Izin orang tua harus dikumpulkan besok.'\nPembina: 'Daftar peserta sudah saya terima; saya belum menerima izin orang tua.'",
+      "pertanyaan": "Tentukan apakah setiap simpulan pemeriksa berkas didukung atau tidak didukung oleh gabungan dialog.",
+      "options": [
+        "Semua berkas sudah diterima pembina karena daftar telah diteruskan.",
+        "Daftar sudah sampai kepada pembina, sedangkan izin masih dipegang Maya.",
+        "Ketua sedang memegang daftar peserta dan izin orang tua sekaligus.",
+        "Pernyataan Maya dan pembina bertentangan mengenai izin orang tua."
+      ],
+      "kunci": {
+        "A": "Tidak didukung",
+        "B": "Didukung",
+        "C": "Tidak didukung",
+        "D": "Tidak didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Lacak dua jenis berkas secara terpisah, bukan menganggap semua dokumen berpindah bersama.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "C4 sedang: pisahkan dua objek dokumen dan tiga penutur untuk menguji konsistensi; perpindahan daftar tidak menyiratkan perpindahan izin.",
+      "pembahasan": "Daftar telah berpindah dari Maya melalui ketua kepada pembina. Izin masih disimpan Maya, sesuai dengan pernyataan pembina yang belum menerimanya. Tidak ada pertentangan tentang izin.",
+      "option_review": [
+        "Daftar diterima tidak berarti izin diterima; Maya masih menyimpannya.",
+        "Pembina mengonfirmasi daftar diterima; Maya mengonfirmasi izin belum dipindahkan.",
+        "Ketua sudah meneruskan daftar dan tidak pernah dinyatakan menerima izin.",
+        "Izin disimpan Maya konsisten dengan pembina belum menerima; tidak ada kontradiksi."
+      ],
+      "telaah_hots": "C4 sedang: pisahkan dua objek dokumen dan tiga penutur untuk menguji konsistensi; perpindahan daftar tidak menyiratkan perpindahan izin."
+    },
+    {
+      "id": 31,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Dokumen A, undangan: Kelas IX mengikuti pelatihan arsip Jumat pukul 09.00 di aula; seluruh peserta membawa laptop.\nDokumen B, revisi pengelola: Aula ditutup Jumat. Sesi kelas IX dipindah ke perpustakaan pada jam yang sama. Peserta yang peminjaman komputernya sudah disetujui memakai komputer sekolah dan tidak wajib membawa laptop; peserta lainnya tetap membawa laptop.\nDokumen C, daftar persetujuan: Peminjaman komputer disetujui untuk Nala dan Oki; permohonan Putri belum disetujui.\nPesan Putri: 'Karena lokasi berubah dan sekolah menyediakan komputer, saya akan datang pukul 10.00 tanpa laptop.'",
+      "pertanyaan": "Tanggapan mana yang paling lengkap mengoreksi pesan Putri tanpa menambahkan ketentuan di luar dokumen?",
+      "options": [
+        "Datang Jumat pukul 09.00 ke perpustakaan dan tetap membawa laptop karena peminjaman Putri belum disetujui.",
+        "Datang Jumat pukul 10.00 ke perpustakaan dan memakai komputer sekolah karena semua permohonan otomatis berlaku.",
+        "Datang Jumat pukul 09.00 ke aula dan membawa laptop karena revisi hanya berlaku bagi Nala dan Oki.",
+        "Datang Jumat pukul 09.00 ke perpustakaan tanpa laptop karena semua peserta dibebaskan dari kewajiban membawa alat."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Pisahkan perubahan lokasi, waktu yang tetap, dan pengecualian alat yang bergantung pada persetujuan.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5 berlapis: gabungkan aturan dasar, revisi umum dan persetujuan individual untuk menilai dua kekeliruan Putri. Label sulit masih perlu uji siswa.",
+      "pembahasan": "Revisi mengganti lokasi, bukan waktu. Pengecualian membawa laptop didukung penyediaan komputer bagi peminjaman yang disetujui; daftar belum menyetujui Putri. Karena itu aturan awal membawa laptop masih berlaku baginya.",
+      "option_review": [
+        "Revisi berlaku lokasi perpustakaan/jam 09.00; Putri belum disetujui sehingga laptop tetap wajib.",
+        "10.00 tidak didukung; permohonan bukan persetujuan otomatis.",
+        "Pindah lokasi berlaku sesi IX seluruhnya, tidak terbatas pada penerima komputer.",
+        "Bebas laptop hanya bagi yang disetujui, sementara Putri belum masuk daftar persetujuan."
+      ],
+      "telaah_hots": "C5 berlapis: gabungkan aturan dasar, revisi umum dan persetujuan individual untuk menilai dua kekeliruan Putri. Label sulit masih perlu uji siswa."
+    },
+    {
+      "id": 32,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan program baca membedakan kunjungan dan pengunjung unik. Setiap kedatangan dihitung satu kunjungan; orang yang datang berulang tetap dihitung satu pengunjung unik dalam sebulan. September mencatat 120 kunjungan dari 80 pengunjung unik. Oktober mencatat 150 kunjungan dari 75 pengunjung unik. Catatan petugas: Oktober menambah satu hari buka per pekan; laporan tidak mencatat alasan kedatangan setiap orang. Draf evaluasi: 'Jumlah orang yang terjangkau naik karena hari buka bertambah.'",
+      "pertanyaan": "Revisi evaluasi mana yang paling dapat dipertanggungjawabkan dari seluruh keterangan?",
+      "options": [
+        "Jumlah orang yang terjangkau naik dari 120 menjadi 150 dan penyebabnya sudah terbukti.",
+        "Jumlah pengunjung unik tetap karena orang yang berulang tidak dihitung lagi.",
+        "Kunjungan naik, pengunjung unik turun, dan catatan ini belum membuktikan bahwa tambahan hari buka menyebabkan kenaikan kunjungan.",
+        "Tambahan hari buka menyebabkan pengunjung unik turun sehingga program harus dihentikan."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Periksa definisi ukuran terlebih dahulu, lalu bedakan perubahan yang tercatat dari hubungan sebab.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: definisi kunjungan versus unik membatasi indikator dan data observasi tidak mengesahkan sebab; dua cacat evaluasi harus dibedakan.",
+      "pembahasan": "Kunjungan bertambah 120 menjadi 150, tetapi orang unik turun 80 menjadi 75. Tambahan hari buka memang tercatat, namun catatan tidak menguji penyebab perubahan sehingga kata karena tidak terbukti.",
+      "option_review": [
+        "120 dan 150 mengukur kunjungan, bukan orang; perubahan hari buka tidak membuktikan sebab.",
+        "Pengunjung unik nyata 80 lalu 75; definisi menghapus pengulangan tidak membuat total tetap.",
+        "Kunjungan 120→150, unik 80→75; tidak ada pengujian sebab tambahan hari buka.",
+        "Sebab penurunan dan keputusan menghentikan program tidak disediakan laporan."
+      ],
+      "telaah_hots": "C5: definisi kunjungan versus unik membatasi indikator dan data observasi tidak mengesahkan sebab; dua cacat evaluasi harus dibedakan."
+    },
+    {
+      "id": 33,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Ketentuan antologi: Naskah utama boleh berupa cerpen atau puisi. Semua naskah wajib disertai biodata dan surat keaslian. Foto penulis wajib hanya untuk naskah yang dipilih sebagai pembuka.\nKeputusan editor: Puisi Sera menjadi pembuka; cerpen Luki masuk bagian tengah.\nDaftar penerimaan: Sera telah menyerahkan puisi, biodata, dan foto, tetapi belum surat keaslian. Luki telah menyerahkan cerpen, biodata, dan surat keaslian, tanpa foto.\nAsisten menyebut kedua berkas belum lengkap karena sama-sama belum memiliki empat jenis dokumen.",
+      "pertanyaan": "Koreksi mana yang paling tepat terhadap cara pemeriksaan asisten?",
+      "options": [
+        "Sera lengkap karena foto menggantikan surat keaslian; Luki belum lengkap karena tidak memiliki foto.",
+        "Sera masih perlu surat keaslian; Luki sudah lengkap karena kewajiban foto tidak berlaku untuk bagian tengah.",
+        "Keduanya lengkap karena naskah utama sudah diterima editor.",
+        "Keduanya belum lengkap karena semua penulis wajib menyerahkan cerpen sekaligus puisi."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bedakan persyaratan universal dari persyaratan yang bergantung pada posisi naskah.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: audit metode menghitung dokumen tanpa memperhatikan syarat kondisional foto; pembuka dan bagian tengah tunduk kewajiban berbeda.",
+      "pembahasan": "Surat keaslian wajib untuk semua naskah, sehingga Sera belum lengkap. Luki telah memenuhi tiga dokumen wajib dan tidak memerlukan foto karena bukan penulis pembuka. Jumlah dokumen tidak boleh dipakai tanpa melihat keberlakuan syarat.",
+      "option_review": [
+        "Foto tidak mengganti surat keaslian Sera dan tidak wajib bagi Luki yang bukan pembuka.",
+        "Sera belum menyerahkan surat universal; Luki memenuhi naskah/biodata/surat dan tidak terkena foto pembuka.",
+        "Diterimanya naskah utama tidak mengganti kewajiban biodata dan surat.",
+        "Cerpen atau puisi adalah alternatif; tidak ada kewajiban kedua bentuk sekaligus."
+      ],
+      "telaah_hots": "C5: audit metode menghitung dokumen tanpa memperhatikan syarat kondisional foto; pembuka dan bagian tengah tunduk kewajiban berbeda."
+    },
+    {
+      "id": 34,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Berkas produksi pentas:\nCatatan sutradara: Adegan pasar membutuhkan lampu kuning dan suara keramaian; adegan dermaga membutuhkan lampu biru tanpa suara keramaian.\nRevisi naskah: Urutan awal pasar–dermaga diubah menjadi dermaga–pasar. Kebutuhan teknis tiap adegan tidak berubah.\nDaftar operator: Bagian pertama memakai lampu kuning tanpa suara keramaian; bagian kedua memakai lampu biru dengan suara keramaian.",
+      "pertanyaan": "Perbaikan minimum pada daftar operator mana yang membuat kedua bagian sesuai seluruh berkas?",
+      "options": [
+        "Tukar pengaturan suara saja dan pertahankan warna lampu.",
+        "Ubah urutan adegan kembali ke pasar–dermaga tanpa menyentuh pengaturan.",
+        "Tukar warna lampu dan pengaturan suara kedua bagian sekaligus.",
+        "Tukar warna lampu kedua bagian; pertahankan pengaturan suara masing-masing bagian."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Petakan ulang kebutuhan teknis berdasarkan nama adegan, lalu bandingkan lampu dan suara secara terpisah.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "C4 berlapis: petakan posisi baru ke pasangan lampu/suara lalu tentukan perbaikan minimum; kompleksitas berasal dari pemetaan, bukan kata sulit.",
+      "pembahasan": "Bagian pertama kini dermaga, sehingga perlu biru tanpa keramaian. Bagian kedua pasar, sehingga perlu kuning dengan keramaian. Suara sudah benar pada masing-masing bagian; hanya lampunya tertukar.",
+      "option_review": [
+        "Suara saat ini sudah sesuai dermaga lalu pasar; menukarnya menambah kesalahan dan lampu tetap salah.",
+        "Urutan revisi wajib dermaga–pasar; mengembalikan urutan juga tidak membetulkan pasangan suara.",
+        "Menukar lampu benar tetapi menukar suara membuat dermaga bising dan pasar tanpa keramaian.",
+        "Pertama dermaga perlu biru/tanpa suara, kedua pasar kuning/keramaian; cukup tukar lampu."
+      ],
+      "telaah_hots": "C4 berlapis: petakan posisi baru ke pasangan lampu/suara lalu tentukan perbaikan minimum; kompleksitas berasal dari pemetaan, bukan kata sulit."
+    },
+    {
+      "id": 35,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan penerimaan donasi: Pos Barat menerima 40 paket pangan dan 20 paket kebersihan. Pos Timur menerima 25 paket pangan dan 35 paket kebersihan. Kedua pos belum menyalurkan paket ketika laporan dibuat. Catatan gudang menyatakan 10 paket pangan dari Barat kemudian dipindahkan ke Timur; perpindahan dicatat sebagai mutasi, bukan donasi baru. Draf berita setelah mutasi: 'Total bantuan bertambah sepuluh paket, dan kedua pos kini memiliki jumlah paket pangan yang sama.'",
+      "pertanyaan": "Koreksi lengkap mana yang didukung laporan penerimaan dan catatan mutasi?",
+      "options": [
+        "Total tetap 120 paket; sesudah mutasi Barat memiliki 30 paket pangan dan Timur 35 paket pangan.",
+        "Total menjadi 130 paket; sesudah mutasi kedua pos memiliki 30 paket pangan.",
+        "Total tetap 120 paket; kedua pos masing-masing memiliki 35 paket pangan.",
+        "Total turun menjadi 110 paket karena sepuluh paket keluar dari Barat; Timur tetap memiliki 25 paket pangan."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Mutasi mengubah lokasi persediaan, bukan jumlah gabungan; hitung kedua sisi perpindahan.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: tolak donasi baru akibat mutasi internal dan periksa kedua sisi persediaan; beban hitung ada tetapi sasaran ialah akurasi dua klaim berita.",
+      "pembahasan": "Total awal 40 + 20 + 25 + 35 = 120 dan mutasi tidak mengubahnya. Pangan Barat menjadi 40 − 10 = 30, sedangkan pangan Timur menjadi 25 + 10 = 35. Kedua klaim draf salah.",
+      "option_review": [
+        "Jumlah awal 120 tetap; pangan Barat 40−10=30, Timur 25+10=35.",
+        "Mutasi bukan donasi baru; Timur menjadi 35, bukan 30.",
+        "Jumlah gabungan benar tetapi pangan Barat sesudah mutasi hanya 30, bukan 35.",
+        "Perpindahan harus menambah Timur juga; total tetap 120, bukan 110."
+      ],
+      "telaah_hots": "C5: tolak donasi baru akibat mutasi internal dan periksa kedua sisi persediaan; beban hitung ada tetapi sasaran ialah akurasi dua klaim berita."
+    },
+    {
+      "id": 36,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Dokumen program magang perpustakaan:\nAturan umum: Siswa kelas IX dapat mendaftar jika memiliki izin orang tua dan dapat hadir Selasa serta Kamis.\nKetentuan khusus: Peserta klub sains boleh mengganti kehadiran Kamis dengan Sabtu apabila bentrok dengan praktikum resmi. Penggantian hanya berlaku setelah disetujui pembina.\nProfil Fara: Kelas IX, izin orang tua lengkap, anggota klub sains, praktikum resmi Kamis, tersedia Selasa dan Sabtu.\nBalasan pembina: 'Permohonan penggantian Fara sudah diterima, tetapi belum disetujui.'",
+      "pertanyaan": "Pernyataan status Fara mana yang paling akurat berdasarkan semua dokumen?",
+      "options": [
+        "Sudah memenuhi seluruh ketentuan karena menerima permohonan sama dengan menyetujuinya.",
+        "Tidak mungkin memenuhi ketentuan karena peserta klub sains dilarang mengikuti magang.",
+        "Memenuhi syarat kelas dan izin, tetapi penggantian jadwal belum berlaku sehingga pemenuhan syarat kehadiran belum dapat dinyatakan.",
+        "Tidak memerlukan persetujuan karena bentrok praktikum otomatis mengganti Kamis menjadi Sabtu."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Pisahkan alasan berhak mengajukan pengecualian dari syarat agar pengecualian mulai berlaku.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: bedakan kelayakan mengajukan pengecualian dengan status pengecualian yang berlaku; syarat kelas dan izin tidak menutup kekurangan otorisasi jadwal.",
+      "pembahasan": "Fara memenuhi syarat kelas serta izin dan memiliki alasan untuk mengajukan penggantian. Namun, pembina baru menerima, belum menyetujui permohonannya. Karena itu kehadiran Sabtu belum sah menggantikan Kamis.",
+      "option_review": [
+        "Balasan membedakan diterima dari disetujui; belum ada otorisasi penggantian.",
+        "Klub sains tidak dilarang; justru memiliki jalur pengecualian bersyarat.",
+        "Kelas IX dan izin lengkap terverifikasi, tetapi jadwal Sabtu belum sah mengganti Kamis.",
+        "Bentrok resmi adalah alasan mengajukan, bukan pengganti persetujuan pembina."
+      ],
+      "telaah_hots": "C5: bedakan kelayakan mengajukan pengecualian dengan status pengecualian yang berlaku; syarat kelas dan izin tidak menutup kekurangan otorisasi jadwal."
+    },
+    {
+      "id": 37,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "Laporan dua kanal pengumpulan tugas: Sebanyak 24 siswa mengirim melalui formulir dan 18 melalui surel. Dari mereka, 6 siswa mengirim melalui kedua kanal. Semua kiriman berasal dari kelas yang berisi 40 siswa; tidak ada kanal lain. Catatan operator menyatakan jumlah siswa dihitung sekali meskipun mengirim dua kali. Draf wali kelas: 'Sebanyak 42 siswa sudah mengirim, sehingga seluruh kelas telah mengumpulkan tugas.'",
+      "pertanyaan": "Pilih semua hasil audit yang benar terhadap draf wali kelas.",
+      "options": [
+        "Angka 42 merupakan penjumlahan catatan kedua kanal sebelum menghilangkan hitungan ganda.",
+        "Siswa unik yang telah mengirim berjumlah 36.",
+        "Semua 40 siswa telah mengirim karena kedua kanal bersama-sama mencatat lebih dari 40 kiriman.",
+        "Ada empat siswa kelas tersebut yang belum mengirim melalui kanal mana pun."
+      ],
+      "kunci": "A,B,D",
+      "categories": [],
+      "clue": "Perhatikan enam siswa yang muncul di kedua daftar sebelum menilai klaim seluruh kelas.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: deduplikasi kanal diperlukan sebelum menilai seluruh kelas; 42 catatan bukan 42 orang dan empat belum mengirim dapat dipertanggungjawabkan.",
+      "pembahasan": "Penjumlahan 24 + 18 menghasilkan 42 catatan siswa antarkanal, tetapi enam siswa terhitung dua kali. Siswa unik berjumlah 42 − 6 = 36; dari 40 siswa, empat belum mengirim.",
+      "option_review": [
+        "24+18=42 adalah total kemunculan nama antarkanal sebelum mengurangi enam irisan.",
+        "24+18−6=36 orang unik.",
+        "Lebih dari 40 catatan berasal dari tumpang tindih, bukan bukti 40 orang sudah mengirim.",
+        "40−36=4 orang belum mengirim dan stimulus menutup kemungkinan kanal lain."
+      ],
+      "telaah_hots": "C5: deduplikasi kanal diperlukan sebelum menilai seluruh kelas; 42 catatan bukan 42 orang dan empat belum mengirim dapat dipertanggungjawabkan."
+    },
+    {
+      "id": 38,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "Aturan penerbitan buletin: Kutipan wawancara harus sesuai rekaman. Nama narasumber hanya boleh ditulis jika ada izin tertulis; tanpa izin, gunakan sebutan peran.\nRekaman penjaga taman: 'Lampu jalur utama sudah diperbaiki. Lampu dekat kolam belum diperbaiki.'\nFormulir izin: Narasumber mengizinkan kutipan, tetapi tidak mengizinkan pencantuman nama.\nDraf redaksi: 'Semua lampu taman sudah diperbaiki,' kata Pak Wira, penjaga taman.",
+      "pertanyaan": "Pilih semua perubahan yang diperlukan agar draf memenuhi bukti rekaman dan batas izin tanpa membuang informasi yang sah.",
+      "options": [
+        "Pertahankan kata semua karena jalur utama merupakan bagian taman.",
+        "Batasi klaim pada lampu jalur utama dan nyatakan lampu dekat kolam belum diperbaiki.",
+        "Hapus seluruh kutipan karena larangan nama berarti larangan mengutip.",
+        "Ganti penyebutan nama dengan sebutan penjaga taman."
+      ],
+      "kunci": "B,D",
+      "categories": [],
+      "clue": "Audit akurasi isi dan izin identitas sebagai dua kewajiban terpisah.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: dua audit independen, akurasi isi dan izin identitas, harus dipenuhi tanpa menghapus kutipan yang sebenarnya diizinkan.",
+      "pembahasan": "Kata semua bertentangan dengan lampu kolam yang belum diperbaiki. Narasumber mengizinkan kutipan tetapi bukan nama, sehingga isi perlu diperbaiki sesuai rekaman dan atribusi memakai peran penjaga taman.",
+      "option_review": [
+        "Lampu dekat kolam belum diperbaiki secara eksplisit membantah semua lampu.",
+        "Dua keadaan jalur utama dan kolam harus dipulihkan agar isi sesuai rekaman tanpa membuang informasi.",
+        "Formulir mengizinkan kutipan, hanya nama yang ditolak; menghapus semua tidak diperlukan.",
+        "Tanpa izin nama, aturan mewajibkan atribusi peran penjaga taman."
+      ],
+      "telaah_hots": "C5: dua audit independen, akurasi isi dan izin identitas, harus dipenuhi tanpa menghapus kutipan yang sebenarnya diizinkan."
+    },
+    {
+      "id": 39,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Pedoman layanan dokumen: Berkas berstatus final boleh dicetak. Berkas final yang memuat data pribadi hanya boleh dibagikan kepada penerima yang tercantum pada lembar izin. Berkas draf tidak boleh dicetak meskipun memiliki lembar izin.\nInventaris: Berkas P final, tanpa data pribadi. Berkas Q final, memuat data pribadi, izin hanya untuk wali kelas. Berkas R draf, memuat data pribadi, izin untuk panitia.\nPetugas hendak mencetak P untuk papan informasi, Q untuk seluruh siswa, dan R untuk panitia.",
+      "pertanyaan": "Kelompokkan hasil pemeriksaan berikut sebagai tepat atau tidak tepat berdasarkan status berkas dan cakupan izin.",
+      "options": [
+        "R boleh dicetak karena panitia tercantum dalam lembar izinnya.",
+        "Q boleh dibagikan kepada seluruh siswa karena statusnya final.",
+        "Rencana mencetak P tidak melanggar pembatasan final maupun data pribadi.",
+        "Pembatasan penerima pada Q dapat diabaikan selama jumlah cetak hanya satu."
+      ],
+      "kunci": {
+        "A": "Tidak tepat",
+        "B": "Tidak tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Izin penerima tidak menghapus syarat final; status final tidak menghapus batas penerima data pribadi.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: finalitas mengizinkan cetak tetapi tidak meniadakan privasi; izin penerima juga tidak meniadakan larangan cetak draf.",
+      "pembahasan": "P final dan tidak memuat data pribadi sehingga tidak terkena pembatasan penerima khusus. Q final boleh dicetak, tetapi distribusinya hanya kepada wali kelas. R tetap draf sehingga tidak boleh dicetak meskipun panitia memiliki izin penerimaan.",
+      "option_review": [
+        "Draf R tidak boleh dicetak meskipun izin panitia ada.",
+        "Q final boleh dicetak tetapi penerima hanya wali kelas, bukan seluruh siswa.",
+        "P final dan tanpa data pribadi sehingga tidak melanggar dua pembatasan yang dinyatakan.",
+        "Satu cetakan tetap memuat data pribadi; jumlah tidak menjadi pengecualian izin penerima."
+      ],
+      "telaah_hots": "C5: finalitas mengizinkan cetak tetapi tidak meniadakan privasi; izin penerima juga tidak meniadakan larangan cetak draf."
+    },
+    {
+      "id": 40,
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Laporan survei majalah: Dari 60 siswa responden, 38 memilih rubrik sains dan 32 memilih rubrik budaya. Siswa boleh memilih kedua rubrik, tetapi setiap responden memilih sedikitnya satu. Ada 10 siswa yang memilih keduanya. Sekolah memiliki 240 siswa. Laporan hanya memuat pilihan rubrik, bukan alasan memilih. Draf rapat menyatakan pilihan 60 responden itu membuktikan semua siswa sekolah lebih menyukai sains karena isinya mudah.",
+      "pertanyaan": "Tentukan dukungan bukti terhadap setiap catatan audit draf rapat.",
+      "options": [
+        "Di antara responden, pemilih sains lebih banyak daripada pemilih budaya, tetapi data tidak mencakup pilihan semua 240 siswa.",
+        "Jumlah 70 pilihan rubrik menunjukkan ada 70 responden berbeda.",
+        "Ada 28 responden yang memilih sains saja dan 22 yang memilih budaya saja.",
+        "Alasan isi mudah tidak dapat diverifikasi dari laporan pilihan rubrik ini."
+      ],
+      "kunci": {
+        "A": "Didukung",
+        "B": "Tidak didukung",
+        "C": "Didukung",
+        "D": "Didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Pisahkan orang dan pilihan, perhatikan irisan, lalu periksa batas populasi serta variabel survei.",
+      "estimate_minutes": 4,
+      "cognitive_level": "C5",
+      "bukti_hots": "C5: pisahkan unit pilihan dari responden, irisan kelompok, cakupan sampel, dan alasan yang tidak dicatat; klaim universal tidak mengikuti data 60 responden.",
+      "pembahasan": "Sains dipilih 38 responden dan budaya 32, tetapi hanya 60 dari 240 siswa yang disurvei. Sepuluh orang memilih keduanya, sehingga sains saja 28 dan budaya saja 22. Total 70 adalah jumlah pilihan, bukan orang unik; alasan mudah tidak dicatat.",
+      "option_review": [
+        "38>32 di antara 60 responden; data bukan seluruh 240 siswa.",
+        "38+32=70 pilihan memuat sepuluh orang dua kali; responden unik tetap 60.",
+        "38−10=28 sains saja dan 32−10=22 budaya saja, ditambah 10 keduanya menjadi 60.",
+        "Alasan memilih tidak dicatat sehingga mudah tidak dapat diverifikasi, bukan otomatis terbukti salah."
+      ],
+      "telaah_hots": "C5: pisahkan unit pilihan dari responden, irisan kelompok, cakupan sampel, dan alasan yang tidak dicatat; klaim universal tidak mengikuti data 60 responden."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "telaah_hots": "C2 non-HOTS: mencari kanal pengembalian selama rentang tanggal, bukan menilai argumen.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Menyerahkannya di meja peminjaman.",
+          "bukti": "13 Agustus berada dalam 12–14 Agustus; pengumuman tidak membuka meja pengembalian.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Memasukkannya ke kotak di teras.",
+          "bukti": "Pengembalian tetap melalui kotak di teras selama pendataan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Menunggu ruang baca dibuka kembali.",
+          "bukti": "Layanan pengembalian tetap berlangsung, sedangkan 15 Agustus hanya pembukaan ruang baca.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Menitipkannya kepada petugas pendataan.",
+          "bukti": "Tidak ada layanan penitipan kepada petugas pendataan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 2,
+      "telaah_hots": "C2 non-HOTS: membedakan syarat akar terlihat dari jadwal teduh dan penanda penyiraman.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Segera setelah batang dipotong.",
+          "bukti": "Tidak ada izin pemupukan saat pemotongan batang.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Setiap kali permukaan media kering.",
+          "bukti": "Permukaan kering mengatur penyiraman, bukan pupuk.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Sesudah akar baru terlihat.",
+          "bukti": "Pupuk diberikan setelah akar baru terlihat, sesuai kalimat terakhir.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tepat pada hari ketujuh tanpa memeriksa akar.",
+          "bukti": "Tujuh hari mengatur lokasi teduh, bukan memastikan akar sudah tumbuh.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 3,
+      "telaah_hots": "C2 non-HOTS: bahan awal kertas disebut langsung; tiga alternatif tidak memerlukan sintesis.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kertas.",
+          "bukti": "Bu Ratna menyatakan garis dibuat di kertas terlebih dahulu.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Kain.",
+          "bukti": "Kain baru dipakai pada pertemuan ketiga.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kayu.",
+          "bukti": "Tidak ada bahan kayu dalam wawancara.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Daun.",
+          "bukti": "Tidak ada bahan daun dalam wawancara.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 4,
+      "telaah_hots": "C3 non-HOTS: menerapkan format, durasi, kelas, dan kanal pada satu kiriman rutin; kelas kini eksplisit.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mengubahnya menjadi video lalu mengirim melalui pesan pribadi.",
+          "bukti": "Video mengganti format MP3 dan pesan pribadi mengganti formulir yang diwajibkan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Menambahkan musik karena semua rekaman wajib bermusik.",
+          "bukti": "Tanpa musik tetap diterima; klaim wajib bermusik bertentangan dengan petunjuk.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Memperpanjang rekaman menjadi empat menit sebelum mengirim.",
+          "bukti": "Empat menit melampaui maksimum tiga menit.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Menamainya Laras_9B lalu mengunggah melalui formulir kelas.",
+          "bukti": "Kelas 9B kini dinyatakan; Laras_9B memenuhi pola dan formulir memenuhi kanal.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menyatakan kelas Laras 9B agar nama berkas pada opsi D tidak bergantung asumsi kelas yang hilang."
+      ]
+    },
+    {
+      "id": 5,
+      "telaah_hots": "C2 non-HOTS: hanya mengenali fasilitas yang dikaitkan dengan gratis dan tiket.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Bengkel perahu.",
+          "bukti": "Bengkel perlu pendaftaran terpisah; tidak ada informasi gratis dengan tiket.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Loker penitipan.",
+          "bukti": "Loker secara eksplisit gratis jika menunjukkan tiket masuk.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kursus pemandu.",
+          "bukti": "Kursus pemandu tidak disebut.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Penyewaan perahu.",
+          "bukti": "Penyewaan perahu tidak disebut.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 6,
+      "telaah_hots": "C3 sederhana: memasangkan tugas Nisa dengan warna naskah; bukan analisis HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Naskah kuning.",
+          "bukti": "Kuning tetap untuk pemeran pengganti, bukan penata suara.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Naskah hijau.",
+          "bukti": "Hijau untuk pembaca narasi, bukan tugas Nisa.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Naskah biru.",
+          "bukti": "Penata suara membawa biru; Nisa bertugas sebagai penata suara.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Ketiga naskah sekaligus.",
+          "bukti": "Instruksi membagi tiga naskah ke peran berbeda, bukan semuanya kepada Nisa.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 7,
+      "telaah_hots": "C2 non-HOTS meskipun jawaban majemuk: tiap ketentuan langsung tercantum pada poster.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Peserta boleh membawa hingga tiga buku layak baca.",
+          "bukti": "Paling banyak tiga berarti hingga tiga buku layak baca.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Buku pelajaran mendapat dua kupon.",
+          "bukti": "Buku pelajaran ditolak sehingga tidak mendapat dua kupon.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Satu buku yang lolos pemeriksaan memperoleh satu kupon.",
+          "bukti": "Setiap buku lolos ditukar satu kupon.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Kupon dapat dipakai sebulan setelah kegiatan.",
+          "bukti": "Kupon hanya berlaku hari kegiatan, bukan sebulan kemudian.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 8,
+      "telaah_hots": "C3 non-HOTS: empat tindakan diuji terhadap instruksi rutin; lokasi alas kaki telah diperjelas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Meninggalkan alas kaki di luar sebelum masuk.",
+          "bukti": "Stimulus final memerintahkan alas kaki ditinggalkan di rak luar.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Menaruh minuman di rak luar.",
+          "bukti": "Rak luar merupakan lokasi minuman yang disebut.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mematikan pendingin sendiri setelah merekam.",
+          "bukti": "Hanya petugas boleh mematikan pendingin; siswa tidak berwenang melakukannya sendiri.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengembalikan penyangga ke sudut setelah selesai.",
+          "bukti": "Penyangga dikembalikan ke sudut setelah selesai.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menegaskan lokasi alas kaki di luar agar opsi A tidak menambahkan kewajiban lokasi yang semula tidak tertulis."
+      ]
+    },
+    {
+      "id": 9,
+      "telaah_hots": "C2 non-HOTS: kecocokan ruang, bahan, peminjaman dan jam dapat diperiksa literal satu per satu.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Rapat diadakan di ruang bahasa.",
+          "bukti": "Ruang bahasa dinyatakan sebagai lokasi rapat.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "B",
+          "teks": "Anggota baru membawa contoh tulisan bebas.",
+          "bukti": "Anggota baru diminta membawa tulisan bebas.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kamera sekolah dipinjam sehari sebelum rapat.",
+          "bukti": "Kamera sekolah dipinjam sehari sebelum rapat menurut keterangan fotografer.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "D",
+          "teks": "Rapat dimulai pukul 13.00.",
+          "bukti": "Teks menyebut 14.00, bukan 13.00.",
+          "putusan": "Tidak sesuai"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 10,
+      "telaah_hots": "C3 non-HOTS: mengaplikasikan pengecualian libur dan batas jam pada tindakan; kategorisasi tidak otomatis C4.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Meminjam pada hari libur nasional meskipun jatuh pada Senin.",
+          "bukti": "Pengecualian libur nasional mengalahkan jadwal Senin–Jumat.",
+          "putusan": "Melanggar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Mengembalikan sepeda pukul 16.30.",
+          "bukti": "16.30 melewati batas sebelum 16.00.",
+          "putusan": "Melanggar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Menyerahkan kartu pelajar saat meminjam pada hari layanan.",
+          "bukti": "Kartu pelajar wajib diserahkan pada hari layanan.",
+          "putusan": "Mengikuti"
+        },
+        {
+          "opsi": "D",
+          "teks": "Melewati meja petugas tanpa mengambil helm saat meminjam.",
+          "bukti": "Pengambilan helm di meja petugas termasuk prosedur yang dilewati.",
+          "putusan": "Melanggar"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 11,
+      "telaah_hots": "C4 ringan yang layak sedang: menyatukan waktu dari pesan awal dan perubahan lokasi serta penyedia kertas, sambil membedakan tanggal pembaruan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumat pukul 13.00 di aula; bawa pensil, kertas disediakan.",
+          "bukti": "Aula telah diganti ruang seni meskipun jam dan perlengkapan lain benar.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumat pukul 13.00 di ruang seni; bawa pensil, kertas disediakan.",
+          "bukti": "Jumat 13.00 dipertahankan; revisi menetapkan ruang seni, pensil dibawa, kertas disediakan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kamis pukul 13.00 di ruang seni; bawa pensil dan kertas A3.",
+          "bukti": "Kamis ialah tanggal pesan, bukan hari lokakarya; kertas juga tidak perlu dibawa.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Jumat pukul 13.00 di ruang seni; bawa kertas A3, pensil disediakan.",
+          "bukti": "Revisi tidak menyediakan pensil; yang disediakan adalah kertas A3.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 12,
+      "telaah_hots": "C5 editorial sedang: klaim kenaikan total diuji dengan dua kelompok eksklusif; aritmetika sederhana menjadi bukti penolakan generalisasi.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pengunjung berkurang karena pembaca di tempat turun.",
+          "bukti": "36+14 dan 28+22 sama-sama 50; berkurangnya pembaca tidak menurunkan total.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Peminjaman tidak bertambah karena jumlah pengunjung tetap.",
+          "bukti": "Peminjam nyata bertambah 14 menjadi 22 meskipun total tetap.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Semua pengunjung pekan kedua meminjam buku.",
+          "bukti": "Pekan kedua masih ada 28 pembaca di tempat yang terpisah dari peminjam.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Jumlah pengunjung tetap 50, meskipun kelompok peminjam bertambah.",
+          "bukti": "Total 50 pada kedua pekan, tetapi komposisi peminjam meningkat 14 ke 22.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 13,
+      "telaah_hots": "C4 sedang setelah perbaikan premis: perlu memetakan kebutuhan listrik, lokasi aktif dan kartu per karya. Tanpa premis stopkontak soal semula mengandalkan asumsi jenis lampu.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Lampu Arus beserta kartu di dinding utara; kolase Rupa beserta kartu di area tanpa stopkontak.",
+          "bukti": "Lampu memerlukan stopkontak utara aktif; kartu mendampingi setiap karya dan kolase tidak membutuhkan stopkontak.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Lampu Arus di tengah ruangan; kartu semua kelompok disimpan di meja guru.",
+          "bukti": "Tengah tidak aktif; kartu di meja guru juga tidak mendampingi karya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kolase Rupa wajib di dinding utara; lampu Arus di tengah ruangan.",
+          "bukti": "Kewajiban utara untuk karya berlistrik, bukan kolase; lampu di tengah tidak memperoleh listrik.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Lampu Arus di dinding utara tanpa kartu; kolase Rupa memakai dua kartu sebagai pengganti.",
+          "bukti": "Setiap karya wajib didampingi kartunya sendiri; dua kartu Rupa tidak mengganti kartu Arus.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menyatakan lampu memerlukan stopkontak sehingga penempatan tidak bergantung asumsi bahwa lampu bukan bertenaga baterai.",
+        "Menyatakan kartu harus mendampingi karya; alasan penolakan penyimpanan kartu di meja guru kini ditopang aturan eksplisit."
+      ]
+    },
+    {
+      "id": 14,
+      "telaah_hots": "Semula rantai kronologis tinggal disalin dan C4 lemah. Final C4: susun kesaksian yang tidak kronologis dan koreksi penyisipan saksi Lala pada rantai pemegang.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Saka–Lala–laci meja piket–Bu Mira–panitia.",
+          "bukti": "Rendi menerima dari Saka; Lala tidak menerima map sebelum laci.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Saka–Rendi–laci meja piket–panitia–Bu Mira.",
+          "bukti": "Bu Mira mengambil dari laci lalu menyerahkan kepada panitia, bukan sebaliknya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Saka–Rendi–laci meja piket–Bu Mira–panitia.",
+          "bukti": "Penanda sebelum bel, saat bel, sesudah bel dan penyerahan akhir menghasilkan rantai ini.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Saka–Rendi–Bu Mira–laci meja piket–panitia.",
+          "bukti": "Laci berada sebelum pengambilan Bu Mira, bukan sesudahnya.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengacak urutan kesaksian dan menambahkan catatan keliru untuk diperiksa, menggantikan tugas menyalin urutan cerita yang semula sudah kronologis.",
+        "Mengganti seluruh pengecoh dengan rantai berunsur sebanding agar jawaban tidak ditandai oleh satu-satunya rantai terlengkap."
+      ]
+    },
+    {
+      "id": 15,
+      "telaah_hots": "C5 sedang: menilai alasan seleksi dengan tiga kriteria untuk empat berkas, bukan memilih Bimo karena satu ciri menonjol.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Bimo satu-satunya peserta kelas VIII dan kelas VIII menjadi syarat wajib.",
+          "bukti": "Ketentuan menerima VIII atau IX sehingga VIII bukan syarat eksklusif.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Bimo memenuhi tiga syarat; Nara gagal pada publikasi, Raka pada kelas, dan Dini pada panjang ulasan.",
+          "bukti": "Bimo VIII/480/belum terbit lolos; Nara pernah terbit, Raka VII, Dini 650 kata masing-masing gagal.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Bimo memiliki tulisan terpendek sehingga otomatis menang.",
+          "bukti": "Tulisan terpendek bukan kriteria kemenangan maupun satu-satunya syarat administrasi.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Nara dan Dini tidak memenuhi ketentuan karena kelas IX tidak diperbolehkan.",
+          "bukti": "Kelas IX diizinkan; Nara dan Dini gagal pada publikasi dan jumlah kata.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 16,
+      "telaah_hots": "C5 sedang: menolak pemindahan aturan antarlayanan dan mengoreksi hari pendaftaran. Penetapan Senin menutup ketidakpastian apakah Rabu sudah lewat.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Datang Kamis pukul 09.00 karena semua layanan berlangsung pagi.",
+          "bukti": "Gizi berlangsung 13.00–15.00; 09.00 hanya cocok untuk tekanan darah.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Datang Jumat pukul 14.00 tanpa mendaftar karena termasuk hari kerja.",
+          "bukti": "Jumat bukan hari konsultasi gizi meskipun hari kerja.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak perlu mendaftar karena aturan tekanan darah berlaku juga untuk gizi.",
+          "bukti": "Tanpa pendaftaran hanya melekat pada tekanan darah, tidak pada gizi.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mendaftar pada Rabu untuk konsultasi gizi Kamis pukul 14.00; aturan tanpa pendaftaran hanya untuk tekanan darah.",
+          "bukti": "Catatan Senin memungkinkan daftar jarak jauh Rabu; Kamis 14.00 sesuai gizi dan sehari sebelumnya Rabu.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menetapkan hari catatan Senin dan akses pendaftaran jarak jauh agar saran mendaftar Rabu masih mungkin serta tidak bertentangan dengan waktu kunjungan Dina."
+      ]
+    },
+    {
+      "id": 17,
+      "telaah_hots": "C4 sedang: bandingkan undangan, perubahan ruang dan agenda untuk mengisolasi dimensi jam yang salah tanpa membatalkan perubahan ruang.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jam kedua kegiatan, karena yang bertukar hanya ruangnya.",
+          "bukti": "Diskusi seharusnya 10.00 dan ilustrasi 11.00; hanya ruang bertukar.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Nama kedua kegiatan, karena diskusi cerpen telah dibatalkan.",
+          "bukti": "Tidak ada pembatalan diskusi atau pergantian nama.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Ruang kedua kegiatan, karena pertukaran ruang tidak jadi berlaku.",
+          "bukti": "Ruang 3 untuk diskusi dan ruang 2 untuk ilustrasi sudah benar setelah revisi.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Seluruh lokasi dan waktu, karena keduanya belum pernah ditentukan.",
+          "bukti": "Sumber awal menentukan jam dan revisi menentukan ruang; keduanya bukan belum ditentukan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 18,
+      "telaah_hots": "C5 sedang: memisahkan populasi pengamatan tetap, kategori yang berubah dan jenis makanan yang tidak diukur; klaim makanan sehat tidak dapat disimpulkan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Makanan sehat lebih diminati pada Rabu karena wadah sendiri bertambah.",
+          "bukti": "Jenis makanan tidak dicatat sehingga klaim makanan sehat tidak teruji.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Seluruh siswa berhenti memakai wadah sekali pakai pada Rabu.",
+          "bukti": "Rabu masih enam pengguna wadah sekali pakai; kata seluruh bertentangan dengan data.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Di antara 30 siswa yang diamati, pengguna wadah sendiri bertambah dari 18 menjadi 24; perubahan jenis makanan tidak diketahui.",
+          "bukti": "Membatasi klaim pada 30 siswa, perubahan 18 ke 24, dan variabel makanan yang tidak diukur.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Jumlah siswa yang diamati meningkat dari 18 menjadi 24.",
+          "bukti": "18 dan 24 adalah ukuran kategori wadah sendiri; jumlah kelompok tetap 30.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 19,
+      "telaah_hots": "C4 sedang: pisahkan usul editor, ketersediaan alumni, keputusan memakai cara yang tersedia dan hari edit relatif; hasil bukan kutipan satu ujaran.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Wawancara direkam Sabtu di studio dan tayang Senin.",
+          "bukti": "Sabtu hanya usul editor; alumni tersedia Jumat saja.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Wawancara direkam Jumat melalui panggilan suara, disunting Sabtu, lalu tayang Senin.",
+          "bukti": "Jumat melalui suara mengikuti ketersediaan alumni, Sabtu hari berikutnya untuk edit, Senin tetap tayang.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Wawancara direkam Jumat di studio, sedangkan penyuntingan dibatalkan.",
+          "bukti": "Studio Jumat tidak tersedia dan keputusan tetap menyisihkan hari berikutnya untuk edit.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Alumni diwawancarai Senin karena Jumat studio dipakai.",
+          "bukti": "Senin adalah jadwal tayang, bukan waktu alumni bersedia diwawancarai.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 20,
+      "telaah_hots": "Semula pelanggaran lokasi naskah cukup dicocokkan, C5 berlebihan. Final C5 sedang: uji pembenaran pengecualian dengan dua syarat kumulatif dan bedakan penolakan kasus dari larangan mutlak.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tepat, sebab kode GAGAL membuat bukti kegagalan tidak lagi diperlukan.",
+          "bukti": "Ralat mensyaratkan kode dan bukti, bukan kode sebagai pengganti bukti.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tepat, sebab cerpen dan identitas lengkap memenuhi semua syarat pengecualian.",
+          "bukti": "Kelengkapan isi tidak memenuhi syarat bukti kegagalan yang terpisah.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak tepat, sebab ralat tidak pernah membolehkan cerpen di badan surel.",
+          "bukti": "Ralat memang mengizinkan badan surel bila dua syarat terpenuhi, jadi larangan mutlak keliru.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tidak tepat, sebab kode sudah ada tetapi bukti kegagalan belum ada sehingga pengecualian belum berlaku.",
+          "bukti": "Tio mempunyai kode tetapi tidak mempunyai lampiran bukti; satu syarat wajib masih gagal.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti kasus penerapan larangan tunggal dengan aturan umum dan ralat bersyarat; siswa harus menguji alasan Tio terhadap dua syarat kumulatif.",
+        "Menulis ulang empat opsi serta pembahasan sesuai bukti kode ada tetapi bukti kegagalan tidak ada; kunci tetap D."
+      ]
+    },
+    {
+      "id": 21,
+      "telaah_hots": "Semula cukup menemukan warna untuk menebak opsi A. Final C5 sedang: beberapa opsi memperbaiki warna sehingga jumlah sepuluh dan tambahan glosarium juga harus diaudit.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pertahankan sepuluh cerita dan glosarium baru; ubah ilustrasi menjadi hitam putih.",
+          "bukti": "Delapan lama ditambah dua baru menghasilkan sepuluh; glosarium baru dan warna tetap hitam putih.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pertahankan glosarium baru; ubah cerita menjadi delapan dan ilustrasi menjadi hitam putih.",
+          "bukti": "Warna diperbaiki, tetapi mengembalikan jumlah ke delapan menghapus dua cerita tambahan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pertahankan sepuluh cerita; hapus glosarium baru dan ubah ilustrasi menjadi hitam putih.",
+          "bukti": "Warna diperbaiki, tetapi menghapus glosarium bertentangan dengan tambahan edisi kedua.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pertahankan sepuluh cerita dan ilustrasi berwarna; hapus glosarium baru.",
+          "bukti": "Glosarium semestinya dipertahankan dan warna berwarna justru tetap salah.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Membuat tiga opsi sama-sama memperbaiki warna; menemukan kata hitam putih saja tidak lagi cukup untuk memilih kunci A, sehingga jumlah cerita dan status glosarium wajib diverifikasi."
+      ]
+    },
+    {
+      "id": 22,
+      "telaah_hots": "C4 sedang: cari irisan penutupan dengan dua interval dan pertahankan kendala jam; satu pemindahan ruang cukup, bukan sekadar mengetahui aula tutup.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pindahkan tim musik ke ruang serbaguna pukul 15.00–16.00.",
+          "bukti": "Menggeser musik 14–15 ke 15–16 melanggar jam tetap dan tidak membereskan lokasi tari.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Biarkan kedua tim di aula karena penutupan hanya satu jam.",
+          "bukti": "Aula tutup mulai 15.00 sehingga latihan tari 15–16 tetap tidak dapat berlangsung di sana.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pertahankan tim musik di aula dan pindahkan tim tari ke ruang serbaguna.",
+          "bukti": "Musik selesai saat penutupan mulai; tari pindah ke ruang tersedia pada jam asli 15–16.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tukar jam kedua tim, lalu gunakan aula untuk keduanya.",
+          "bukti": "Pertukaran jam dilarang dan satu sesi tetap akan terkena penutupan aula.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 23,
+      "telaah_hots": "C5 sedang: dua klaim laporan diuji memakai total harian dan peringkat jenis yang berbeda; semua angka terikat pada koreksi bahasa laporan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Total setoran kedua hari sama, masing-masing 25 kg.",
+          "bukti": "18+7=25 dan 12+13=25; klaim total Jumat lebih besar gugur.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Kertas menjadi jenis paling sedikit pada Selasa.",
+          "bukti": "Selasa kertas 18 lebih besar dari plastik 7, bukan paling sedikit.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Plastik menjadi jenis paling banyak pada Jumat.",
+          "bukti": "Jumat plastik 13 melebihi kertas 12 sehingga klaim plastik selalu paling sedikit gugur.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Total kertas dua hari lebih sedikit daripada total plastik dua hari.",
+          "bukti": "Total kertas 30 melebihi plastik 20, bukan lebih sedikit.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 24,
+      "telaah_hots": "Semula penerapan pedoman rutin lebih dekat C3. Final C4 sedang: analisis izin khusus digital saat lampu padam dan tolak perluasan ke dokumen asli atau anggapan semua orang wajib pindah.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Rani mematuhi pedoman; lampu padam tidak mewajibkan semua pengunjung pindah ke halaman.",
+          "bukti": "Memo hanya memberi izin halaman untuk digital; Rani boleh tetap di meja dan tanpa kilat.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Edo mengikuti jalur permintaan salinan dan memakai izin halaman untuk jenis dokumen yang tepat.",
+          "bukti": "Formulir memenuhi permintaan digital; salinan yang diterima boleh dibaca di halaman saat lampu padam.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Seno memenuhi memo karena izin halaman berlaku sama bagi asli dan salinan digital.",
+          "bukti": "Memo secara eksplisit membatasi izin halaman pada digital, bukan asli.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Seno memperluas pengecualian untuk salinan digital kepada dokumen asli yang tetap dibatasi.",
+          "bukti": "Seno memakai asli; alasan lampu padam tidak memperluas pengecualian digital.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengubah pencocokan tiga tindakan rutin menjadi analisis cakupan memo pengecualian terhadap aturan dasar.",
+        "Mengganti opsi dan pembahasan untuk menguji perbedaan izin, kewajiban, serta jenis dokumen; kunci tetap A,B,D."
+      ]
+    },
+    {
+      "id": 25,
+      "telaah_hots": "C5 sedang: audit jumlah penggantian setara, lokasi baru dan hari lama; dua sumber diperlukan agar ralat tidak dibaca sebagai penundaan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah lima benar karena satu pendongeng berhalangan.",
+          "bukti": "Satu orang berhalangan diganti satu orang sehingga jumlah tidak turun ke lima.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Penyebutan gedung pemuda sesuai dengan ralat.",
+          "bukti": "Ralat memindahkan taman kota ke gedung pemuda.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Penyebutan Senin salah karena hari tetap Minggu.",
+          "bukti": "Hari tidak berubah berarti Minggu dari berita awal, bukan Senin.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Jumlah seharusnya tujuh karena ada pendongeng pengganti.",
+          "bukti": "Pengganti mengisi posisi kosong, bukan menambah peserta ketujuh.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 26,
+      "telaah_hots": "C5 sedang: uji kuantor semua dengan contoh tandingan spanduk sintetis lalu bedakan kesamaan proses dari kesamaan bahan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Judul terlalu luas karena spanduk Ibu Suri memakai pewarna sintetis.",
+          "bukti": "Spanduk Suri sintetis menjadi contoh tandingan atas semua produk berpewarna daun.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Kesamaan kedua pengrajin dapat dinyatakan pada tempat pengeringan.",
+          "bukti": "Keduanya menyatakan pengeringan di tempat teduh.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pak Jalu membuat spanduk dengan pewarna daun.",
+          "bukti": "Jalu menyatakan tidak membuat spanduk, jadi jenis pewarnanya pun tidak dapat diklaim.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pernyataan tentang pewarna daun perlu dibatasi pada produk yang memang disebut menggunakannya.",
+          "bukti": "Bukti pewarna daun terbatas pada syal Suri dan saputangan Jalu, bukan semua produk keduanya.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 27,
+      "telaah_hots": "Semula empat kecocokan rutin belum kuat sebagai C4. Final C4 sedang: lacak dampak revisi keterangan Uli terhadap dua gerbang yang independen; satu perbaikan tidak memberi kelulusan menyeluruh.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Hana boleh masuk seleksi isi karena penyuntingan dan keterangannya memenuhi kedua gerbang pemeriksaan.",
+          "bukti": "Hana hanya mengubah kecerahan yang diizinkan dan memuat tempat serta tanggal, jadi dua gerbang lolos.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Uli boleh masuk seleksi isi karena penambahan tanggal telah menghapus semua masalah berkasnya.",
+          "bukti": "Tanggal memperbaiki keterangan Uli tetapi tiang yang dihapus tetap melanggar aturan objek.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Keterangan Uli kini lengkap, tetapi penghapusan tiang tetap menghalangi berkasnya masuk seleksi isi.",
+          "bukti": "Perbaikan tanggal melengkapi keterangan, sementara memo menegaskan pelanggaran objek tidak terhapus.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Berkas Hana harus ditahan sampai kecerahan dikembalikan karena memo membatalkan izin penyesuaian kecerahan.",
+          "bukti": "Memo menambah gerbang seleksi, tidak mencabut izin penyesuaian kecerahan Hana.",
+          "putusan": "Tidak tepat"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menambahkan memo dua gerbang seleksi dan tindakan perbaikan Uli agar tugas tidak berhenti pada mencocokkan aturan rutin.",
+        "Mengganti empat klaim dan pembahasan untuk mengaudit dampak perbaikan pada satu dimensi tanpa menghapus pelanggaran lain; kategori kunci tetap."
+      ]
+    },
+    {
+      "id": 28,
+      "telaah_hots": "C5 ringan: dukungan sisa dan perubahan stok perlu agregasi dua hari, sedangkan alasan lomba berada di luar bukti; sebagian opsi sendiri masih C2/C3.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kompas yang tetap di lemari pada Selasa lebih sedikit daripada Senin.",
+          "bukti": "Sisa Senin 12−8=4, Selasa 12−10=2; Selasa lebih sedikit.",
+          "putusan": "Didukung"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah kompas yang dipinjam meningkat, sementara jumlah yang tersedia tetap.",
+          "bukti": "Dipinjam naik 8 ke 10 dan tersedia tetap 12 pada kedua hari.",
+          "putusan": "Didukung"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kenaikan peminjaman terjadi karena siswa bersiap mengikuti lomba.",
+          "bukti": "Rekap tidak mencatat tujuan; lomba bukan sebab yang dapat dibuktikan.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pada dua hari tersebut selalu ada kompas yang tidak dipinjam.",
+          "bukti": "Sisa 4 dan 2 keduanya positif sehingga tiap hari ada yang tidak dipinjam.",
+          "putusan": "Didukung"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 29,
+      "telaah_hots": "Semula memo revisi lengkap sudah menjawab semua klaim, sehingga HOTS lemah. Final C5 sedang: gabungkan kelompok peserta, daftar otorisasi dan aturan bahan; izin bersyarat tidak boleh diubah menjadi kewajiban.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Riko salah tempat karena revisi perpustakaan berlaku juga bagi semua cadangan.",
+          "bukti": "Hanya tim inti pindah; cadangan seperti Riko tetap 9A.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Riko wajib mengganti bahan cetak dengan digital karena sudah mengajukan peminjaman tablet.",
+          "bukti": "Permohonan belum disetujui; bahkan izin digital bukan kewajiban mengganti bahan cetak.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Rencana Riko tepat: lokasi dan jamnya tetap, sedangkan izin digital belum berlaku baginya sehingga bahan cetak masih sesuai.",
+          "bukti": "Riko cadangan tetap 9A/13.30; bahan cetak memenuhi aturan karena pengecualian digital belum berlaku.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Riko harus menunggu persetujuan tablet sebelum boleh hadir meskipun membawa bahan cetak.",
+          "bukti": "Aturan tidak menjadikan persetujuan tablet syarat hadir bagi pemakai bahan cetak.",
+          "putusan": "Tidak tepat"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti memo akhir yang semula sudah memuat semua jawaban dengan izin digital bersyarat serta daftar persetujuan terpisah.",
+        "Mengubah rencana Riko menjadi bahan cetak dan menulis ulang komentar serta pembahasan untuk menguji izin versus kewajiban dan permohonan versus persetujuan."
+      ]
+    },
+    {
+      "id": 30,
+      "telaah_hots": "C4 sedang: pisahkan dua objek dokumen dan tiga penutur untuk menguji konsistensi; perpindahan daftar tidak menyiratkan perpindahan izin.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Semua berkas sudah diterima pembina karena daftar telah diteruskan.",
+          "bukti": "Daftar diterima tidak berarti izin diterima; Maya masih menyimpannya.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "B",
+          "teks": "Daftar sudah sampai kepada pembina, sedangkan izin masih dipegang Maya.",
+          "bukti": "Pembina mengonfirmasi daftar diterima; Maya mengonfirmasi izin belum dipindahkan.",
+          "putusan": "Didukung"
+        },
+        {
+          "opsi": "C",
+          "teks": "Ketua sedang memegang daftar peserta dan izin orang tua sekaligus.",
+          "bukti": "Ketua sudah meneruskan daftar dan tidak pernah dinyatakan menerima izin.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pernyataan Maya dan pembina bertentangan mengenai izin orang tua.",
+          "bukti": "Izin disimpan Maya konsisten dengan pembina belum menerima; tidak ada kontradiksi.",
+          "putusan": "Tidak didukung"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 31,
+      "telaah_hots": "C5 berlapis: gabungkan aturan dasar, revisi umum dan persetujuan individual untuk menilai dua kekeliruan Putri. Label sulit masih perlu uji siswa.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Datang Jumat pukul 09.00 ke perpustakaan dan tetap membawa laptop karena peminjaman Putri belum disetujui.",
+          "bukti": "Revisi berlaku lokasi perpustakaan/jam 09.00; Putri belum disetujui sehingga laptop tetap wajib.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Datang Jumat pukul 10.00 ke perpustakaan dan memakai komputer sekolah karena semua permohonan otomatis berlaku.",
+          "bukti": "10.00 tidak didukung; permohonan bukan persetujuan otomatis.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Datang Jumat pukul 09.00 ke aula dan membawa laptop karena revisi hanya berlaku bagi Nala dan Oki.",
+          "bukti": "Pindah lokasi berlaku sesi IX seluruhnya, tidak terbatas pada penerima komputer.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Datang Jumat pukul 09.00 ke perpustakaan tanpa laptop karena semua peserta dibebaskan dari kewajiban membawa alat.",
+          "bukti": "Bebas laptop hanya bagi yang disetujui, sementara Putri belum masuk daftar persetujuan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 32,
+      "telaah_hots": "C5: definisi kunjungan versus unik membatasi indikator dan data observasi tidak mengesahkan sebab; dua cacat evaluasi harus dibedakan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah orang yang terjangkau naik dari 120 menjadi 150 dan penyebabnya sudah terbukti.",
+          "bukti": "120 dan 150 mengukur kunjungan, bukan orang; perubahan hari buka tidak membuktikan sebab.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah pengunjung unik tetap karena orang yang berulang tidak dihitung lagi.",
+          "bukti": "Pengunjung unik nyata 80 lalu 75; definisi menghapus pengulangan tidak membuat total tetap.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kunjungan naik, pengunjung unik turun, dan catatan ini belum membuktikan bahwa tambahan hari buka menyebabkan kenaikan kunjungan.",
+          "bukti": "Kunjungan 120→150, unik 80→75; tidak ada pengujian sebab tambahan hari buka.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tambahan hari buka menyebabkan pengunjung unik turun sehingga program harus dihentikan.",
+          "bukti": "Sebab penurunan dan keputusan menghentikan program tidak disediakan laporan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 33,
+      "telaah_hots": "C5: audit metode menghitung dokumen tanpa memperhatikan syarat kondisional foto; pembuka dan bagian tengah tunduk kewajiban berbeda.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Sera lengkap karena foto menggantikan surat keaslian; Luki belum lengkap karena tidak memiliki foto.",
+          "bukti": "Foto tidak mengganti surat keaslian Sera dan tidak wajib bagi Luki yang bukan pembuka.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Sera masih perlu surat keaslian; Luki sudah lengkap karena kewajiban foto tidak berlaku untuk bagian tengah.",
+          "bukti": "Sera belum menyerahkan surat universal; Luki memenuhi naskah/biodata/surat dan tidak terkena foto pembuka.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Keduanya lengkap karena naskah utama sudah diterima editor.",
+          "bukti": "Diterimanya naskah utama tidak mengganti kewajiban biodata dan surat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Keduanya belum lengkap karena semua penulis wajib menyerahkan cerpen sekaligus puisi.",
+          "bukti": "Cerpen atau puisi adalah alternatif; tidak ada kewajiban kedua bentuk sekaligus.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 34,
+      "telaah_hots": "C4 berlapis: petakan posisi baru ke pasangan lampu/suara lalu tentukan perbaikan minimum; kompleksitas berasal dari pemetaan, bukan kata sulit.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tukar pengaturan suara saja dan pertahankan warna lampu.",
+          "bukti": "Suara saat ini sudah sesuai dermaga lalu pasar; menukarnya menambah kesalahan dan lampu tetap salah.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Ubah urutan adegan kembali ke pasar–dermaga tanpa menyentuh pengaturan.",
+          "bukti": "Urutan revisi wajib dermaga–pasar; mengembalikan urutan juga tidak membetulkan pasangan suara.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tukar warna lampu dan pengaturan suara kedua bagian sekaligus.",
+          "bukti": "Menukar lampu benar tetapi menukar suara membuat dermaga bising dan pasar tanpa keramaian.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tukar warna lampu kedua bagian; pertahankan pengaturan suara masing-masing bagian.",
+          "bukti": "Pertama dermaga perlu biru/tanpa suara, kedua pasar kuning/keramaian; cukup tukar lampu.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 35,
+      "telaah_hots": "C5: tolak donasi baru akibat mutasi internal dan periksa kedua sisi persediaan; beban hitung ada tetapi sasaran ialah akurasi dua klaim berita.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Total tetap 120 paket; sesudah mutasi Barat memiliki 30 paket pangan dan Timur 35 paket pangan.",
+          "bukti": "Jumlah awal 120 tetap; pangan Barat 40−10=30, Timur 25+10=35.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Total menjadi 130 paket; sesudah mutasi kedua pos memiliki 30 paket pangan.",
+          "bukti": "Mutasi bukan donasi baru; Timur menjadi 35, bukan 30.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Total tetap 120 paket; kedua pos masing-masing memiliki 35 paket pangan.",
+          "bukti": "Jumlah gabungan benar tetapi pangan Barat sesudah mutasi hanya 30, bukan 35.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Total turun menjadi 110 paket karena sepuluh paket keluar dari Barat; Timur tetap memiliki 25 paket pangan.",
+          "bukti": "Perpindahan harus menambah Timur juga; total tetap 120, bukan 110.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 36,
+      "telaah_hots": "C5: bedakan kelayakan mengajukan pengecualian dengan status pengecualian yang berlaku; syarat kelas dan izin tidak menutup kekurangan otorisasi jadwal.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Sudah memenuhi seluruh ketentuan karena menerima permohonan sama dengan menyetujuinya.",
+          "bukti": "Balasan membedakan diterima dari disetujui; belum ada otorisasi penggantian.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tidak mungkin memenuhi ketentuan karena peserta klub sains dilarang mengikuti magang.",
+          "bukti": "Klub sains tidak dilarang; justru memiliki jalur pengecualian bersyarat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Memenuhi syarat kelas dan izin, tetapi penggantian jadwal belum berlaku sehingga pemenuhan syarat kehadiran belum dapat dinyatakan.",
+          "bukti": "Kelas IX dan izin lengkap terverifikasi, tetapi jadwal Sabtu belum sah mengganti Kamis.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tidak memerlukan persetujuan karena bentrok praktikum otomatis mengganti Kamis menjadi Sabtu.",
+          "bukti": "Bentrok resmi adalah alasan mengajukan, bukan pengganti persetujuan pembina.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 37,
+      "telaah_hots": "C5: deduplikasi kanal diperlukan sebelum menilai seluruh kelas; 42 catatan bukan 42 orang dan empat belum mengirim dapat dipertanggungjawabkan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Angka 42 merupakan penjumlahan catatan kedua kanal sebelum menghilangkan hitungan ganda.",
+          "bukti": "24+18=42 adalah total kemunculan nama antarkanal sebelum mengurangi enam irisan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Siswa unik yang telah mengirim berjumlah 36.",
+          "bukti": "24+18−6=36 orang unik.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Semua 40 siswa telah mengirim karena kedua kanal bersama-sama mencatat lebih dari 40 kiriman.",
+          "bukti": "Lebih dari 40 catatan berasal dari tumpang tindih, bukan bukti 40 orang sudah mengirim.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Ada empat siswa kelas tersebut yang belum mengirim melalui kanal mana pun.",
+          "bukti": "40−36=4 orang belum mengirim dan stimulus menutup kemungkinan kanal lain.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 38,
+      "telaah_hots": "C5: dua audit independen, akurasi isi dan izin identitas, harus dipenuhi tanpa menghapus kutipan yang sebenarnya diizinkan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pertahankan kata semua karena jalur utama merupakan bagian taman.",
+          "bukti": "Lampu dekat kolam belum diperbaiki secara eksplisit membantah semua lampu.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Batasi klaim pada lampu jalur utama dan nyatakan lampu dekat kolam belum diperbaiki.",
+          "bukti": "Dua keadaan jalur utama dan kolam harus dipulihkan agar isi sesuai rekaman tanpa membuang informasi.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Hapus seluruh kutipan karena larangan nama berarti larangan mengutip.",
+          "bukti": "Formulir mengizinkan kutipan, hanya nama yang ditolak; menghapus semua tidak diperlukan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Ganti penyebutan nama dengan sebutan penjaga taman.",
+          "bukti": "Tanpa izin nama, aturan mewajibkan atribusi peran penjaga taman.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 39,
+      "telaah_hots": "C5: finalitas mengizinkan cetak tetapi tidak meniadakan privasi; izin penerima juga tidak meniadakan larangan cetak draf.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "R boleh dicetak karena panitia tercantum dalam lembar izinnya.",
+          "bukti": "Draf R tidak boleh dicetak meskipun izin panitia ada.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Q boleh dibagikan kepada seluruh siswa karena statusnya final.",
+          "bukti": "Q final boleh dicetak tetapi penerima hanya wali kelas, bukan seluruh siswa.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Rencana mencetak P tidak melanggar pembatasan final maupun data pribadi.",
+          "bukti": "P final dan tanpa data pribadi sehingga tidak melanggar dua pembatasan yang dinyatakan.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pembatasan penerima pada Q dapat diabaikan selama jumlah cetak hanya satu.",
+          "bukti": "Satu cetakan tetap memuat data pribadi; jumlah tidak menjadi pengecualian izin penerima.",
+          "putusan": "Tidak tepat"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    },
+    {
+      "id": 40,
+      "telaah_hots": "C5: pisahkan unit pilihan dari responden, irisan kelompok, cakupan sampel, dan alasan yang tidak dicatat; klaim universal tidak mengikuti data 60 responden.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Di antara responden, pemilih sains lebih banyak daripada pemilih budaya, tetapi data tidak mencakup pilihan semua 240 siswa.",
+          "bukti": "38>32 di antara 60 responden; data bukan seluruh 240 siswa.",
+          "putusan": "Didukung"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah 70 pilihan rubrik menunjukkan ada 70 responden berbeda.",
+          "bukti": "38+32=70 pilihan memuat sepuluh orang dua kali; responden unik tetap 60.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "C",
+          "teks": "Ada 28 responden yang memilih sains saja dan 22 yang memilih budaya saja.",
+          "bukti": "38−10=28 sains saja dan 32−10=22 budaya saja, ditambah 10 keduanya menjadi 60.",
+          "putusan": "Didukung"
+        },
+        {
+          "opsi": "D",
+          "teks": "Alasan isi mudah tidak dapat diverifikasi dari laporan pilihan rubrik ini.",
+          "bukti": "Alasan memilih tidak dicatat sehingga mudah tidak dapat diverifikasi, bukan otomatis terbukti salah.",
+          "putusan": "Didukung"
+        }
+      ],
+      "decision": "PERTAHANKAN",
+      "changes": []
+    }
+  ],
+  "limitations": [
+    "Lingkup tepat urutan global 1–40, indeks sumber 0–39. ID eksplisit ditambahkan pada soal dan ulasan; bukan ID yang diklaim berasal dari input.",
+    "Seluruh objek 40 soal dibaca lengkap melalui keluaran tool, termasuk pemulihan keluaran terpotong. AGENTS.md dan seluruh materi-topik.csv dibaca; topik SMP kelas 9 Informasi tersurat cocok dengan tema Menemukan informasi pada baris 46.",
+    "Audit1.json metadata, catatan substantif, revisi dan audit_individual 1–40 dibaca lengkap sebagai pembanding. Bukti 160 opsi dan telaah di sini ditulis baru; putusan lama tidak disalin menjadi audit independen.",
+    "Kesukaran sedang/sulit dan penilaian C4/C5 adalah estimasi editorial, bukan indeks empiris. Sebagian butir mengandung opsi literal; penilaian HOTS mengacu operasi utama butir, bukan mengklaim semua opsi C4/C5.",
+    "Topik informasi tersurat dioperasionalkan lewat integrasi bukti eksplisit; sejumlah konteks administrasi, angka dan audit redaksi berulang. Numerasi pada 12, 23, 28, 32, 35, 37, 40 dapat memengaruhi skor bahasa.",
+    "Tidak dilakukan uji peserta, daya pembeda, fungsi distraktor, reliabilitas, DIF atau verifikasi dokumen dunia nyata; stimulus diperlakukan sebagai teks mandiri.",
+    "Sumber group1.json dan audit1.json tidak ditulis ulang. Tidak membuat atau mengubah workbook, aplikasi, maupun basis data."
+  ]
+}

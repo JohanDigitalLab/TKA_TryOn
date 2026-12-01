@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "total_scopes": 57,
+  "total_questions": 2280,
+  "per_level": {
+    "SD": 1040,
+    "SMP": 1240
+  },
+  "per_difficulty": {
+    "MUDAH": 570,
+    "SEDANG": 1140,
+    "SULIT": 570
+  },
+  "per_type": {
+    "PG_TUNGGAL": 1368,
+    "PGK_MA": 456,
+    "PGK_KATEGORI": 456
+  },
+  "unique_normalized_texts": 2280,
+  "unique_codes": 2280,
+  "max_clue_words": 23,
+  "option_rows": 7296,
+  "category_rows": 1824,
+  "exact_ratio_per_scope_and_difficulty": true,
+  "media_required": false,
+  "metadata_source": "docs/database/ADDENDUM_02_AUDIT.md section 8.1; subject_code requires deployment reconciliation",
+  "import_ready": false,
+  "human_editorial_review": "Belum dilakukan; status PUBLISHED adalah nilai yang diminta, bukan bukti review.",
+  "xlsx_bytes": 4035123,
+  "sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+  "roundtrip_all_sheets": true
+}

@@ -1,0 +1,271 @@
+{
+  "tanggal": "2026-12-01",
+  "scope": "Integrasi final group2; tidak ada fetch independen pada sesi integrator.",
+  "provenance": [
+    {
+      "kind": "LAPORAN_PARENT_EKSTERNAL_BUKAN_BUKTI_FETCH_LOKAL_INTEGRATOR",
+      "date": "2026-12-01",
+      "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "http_status": 200,
+      "artifact": "cmd-1796095279714.txt",
+      "before_authoring": "2026-12-01T03:21:22.993Z",
+      "parent_report": "Parent melaporkan fetch HTTP200 dan membaca contoh nyata sebelum authoring.",
+      "examples": [
+        "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?",
+        "Evaluasi slogan “Sehat cerdas dan pintar karena makan ikan”: berlebihan karena ikan bukan satu-satunya faktor."
+      ],
+      "integrator_read_artifact_directly": false
+    },
+    {
+      "kind": "LAPORAN_SUBTASK_EKSTERNAL",
+      "http_status": 503,
+      "message": "no healthy upstream",
+      "success": false
+    },
+    {
+      "kind": "LAPORAN_PENYUSUN_IDE",
+      "http_status": 200,
+      "independent_author_fetch": true,
+      "integrator_independent_fetch": false,
+      "evidence": "Detail asli lengkap pada embedded_sources.ide.references2; integrator hanya membaca rekaman lokal."
+    }
+  ],
+  "local_direct_evidence": {
+    "files_read": [
+      "audit1.json",
+      "audit2-amanat.json",
+      "audit2-ide.json",
+      "audit2-tokoh.json",
+      "final2-amanat.json",
+      "final2-ide.json",
+      "final2-tokoh.json",
+      "finalaudit2-amanat.json",
+      "finalaudit2-ide.json",
+      "finalaudit2-tokoh.json",
+      "group1.json",
+      "group2-amanat.json",
+      "group2-ide.json",
+      "group2-tokoh.json",
+      "integrate-final.cjs",
+      "integrator-review2-amanat.json",
+      "integrator-review2-ide.json",
+      "integrator-review2-tokoh.json",
+      "part1-audit.json",
+      "part1.json",
+      "part2-audit.json",
+      "part2.json",
+      "part3-audit.json",
+      "part3.json",
+      "part4-audit.json",
+      "part4.json",
+      "references1.json",
+      "references2-amanat.json",
+      "references2-ide.json",
+      "references2-tokoh.json"
+    ],
+    "sha256": {
+      "audit1.json": "cfbbfe44d47095c00c153b71543859fea2d5843b46f7012a4370e1c5bb0816a6",
+      "audit2-amanat.json": "60011926b87d5b5c5015d7772ddaed0056f4e42a83ee0554affead872e9c70a9",
+      "audit2-ide.json": "a951e1786d3d62c4791c4cbf886cc16a2a0920820c6252b425861ccc71ec40fa",
+      "audit2-tokoh.json": "5719f8350d194366aba25f6deca6fa05e15ad48cb6fc15469a812b120bf2d085",
+      "final2-amanat.json": "2046fd8d1ed812386fcd1494426cf23688439661593ef903e939d1bad2e7c763",
+      "final2-ide.json": "066a840bd6206de0c51ccfd15823d0b99cfb55ea1f917e1041dd6a8aa9c93a0f",
+      "final2-tokoh.json": "6fdb1e4160cb96bdfa2a55927fcd886a977bde5873583fb23223e51a745cd9ff",
+      "finalaudit2-amanat.json": "a4746935bd0ff1a1dce251ba22af430e7d5666394fada4f95ac76f521648d8d5",
+      "finalaudit2-ide.json": "97f5ac7ceda63142d7d8012be625a153a7f9e76f0b809ba450e99ba3555ff1e2",
+      "finalaudit2-tokoh.json": "e9be578fcc3ba5a9b30a21bc5e01e5bfefacc5eff43fb9ebae496c0f956762c3",
+      "group1.json": "cd4fe64851b6ad60666f649612c911556a0b0822099c871eddea4eb3440080ef",
+      "group2-amanat.json": "7cda56806d51f5000504717a22e54bc6187a7b72d0fcd221293c514fa07fb116",
+      "group2-ide.json": "c1431c48cb7c2cd851dc5dd60e4de7d65822417ca69e45ccd017cc70da9d592c",
+      "group2-tokoh.json": "bbf73bc85276896cf7d64bcf8b6b9a1713dac5d25c9c6550adb866d03d833305",
+      "integrate-final.cjs": "8e4c58fb8e2ef1e0c753ed8bfc62eca962f2e04430d71106d6d685d2c3fa8604",
+      "integrator-review2-amanat.json": "c0fe6e1824c39772d70f4414b7b6b059d816c96a0328c1e39570bc5fb7e5a431",
+      "integrator-review2-ide.json": "3a1cedb2fd038058466e2b72a37d890d277440f94e5cd76e8e6b69827a2436db",
+      "integrator-review2-tokoh.json": "fa06fa3ba89a999cafb080b0e03039bdc6916f0b89c74336ce6fe950535a2b73",
+      "part1-audit.json": "49de7c74f6e3de7c9ffae162a336927cd412521258e5604187f3ba959b604069",
+      "part1.json": "ee205985b94f29646bc57cb6063255bfc9538c8aa7e016541fb8d1bece27242e",
+      "part2-audit.json": "df6102866b97d081c798c7a7298be85e383e15e4140ff273c8ff30a5ead68b51",
+      "part2.json": "d73233e9fff466d861f6272230b7d639c3a77194224f61aa17a63b03d7556031",
+      "part3-audit.json": "1edde7c29b3021ab5fca8ef4d3015b75e26d88ed5c0c1ba1d0144ba5674febff",
+      "part3.json": "b01de17fb76faa1aad82bdd7be0cde84719f7e9f78f9a21247ae9103a4bf74ea",
+      "part4-audit.json": "ffa37fc2d6a042f42963271da7d3f3f28100525381a61257ac23f0be2e6eb976",
+      "part4.json": "c747e100c39c1bd1ffd7576795fa4f4e42887fd458198c06f6ae882034d74ee5",
+      "references1.json": "797ab321401690d434533f3e4b270b4594b36c0aacbfe91622c652657dd947d7",
+      "references2-amanat.json": "0b5b5a6304dd4e3452784c6badb044555cbb8af994ac66ecf8d0f862c23888c4",
+      "references2-ide.json": "60e17898f3a6c1716c51a9cf16b8e1dda7837736498ec088edfa8c9dc547f0ac",
+      "references2-tokoh.json": "b4cc7aa84452afe0872f592b9367f8cb6cb76f416e2b7e01e58dcec2052a44b2"
+    },
+    "agents": "../../AGENTS.md",
+    "curriculum": "../../docs/materi-topik.csv baris 50–52",
+    "scope": "Berkas lokal dibaca langsung oleh proses. Isi laporan web tetap laporan eksternal, bukan observasi HTTP integrator."
+  },
+  "embedded_sources": {
+    "ide": {
+      "references2": {
+        "subtask": "group2-ide",
+        "tanggal_akses": "2026-12-01",
+        "sasaran": "SMP Kelas 9 / Menyimpulkan isi bacaan / Ide pokok dan simpulan",
+        "sumber_lokal": [
+          {
+            "path": "TKA_TryOn/AGENTS.md",
+            "pemanfaatan": "Dibaca; tidak mengubah kode aplikasi atau memakai API Next.js."
+          },
+          {
+            "path": "TKA_TryOn/docs/materi-topik.csv",
+            "baris": 50,
+            "pemanfaatan": "Memastikan pasangan tema-topik untuk SMP kelas 9."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+            "bagian_dibaca": "Baris 1–210 dan 226–301",
+            "pemanfaatan": "Mempelajari array soal, 17 field, ulasan empat opsi, serta kunci kategori per huruf dan label kategori identik. Tidak memakai ulang stimulus atau soal."
+          }
+        ],
+        "internet": [
+          {
+            "url_akses": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "url_artikel": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+            "judul": "Contoh Soal AKM Numerasi & Literasi di Asesmen Nasional 2024",
+            "penulis": "Shabrina Alfari",
+            "tanggal_akses": "2026-12-01",
+            "status_http": 200,
+            "status": "Berhasil diambil dan bagian contoh literasi serta pembahasannya dibaca sebelum penulisan soal.",
+            "bukti_akses": {
+              "metode": "GET melalui curl.exe, kemudian GET melalui fetch Node untuk menampilkan content.rendered yang dibersihkan dari HTML, tanpa menyimpan berkas sumber tambahan.",
+              "hasil_pertama": "HTTP_STATUS:200; objek JSON id 2842, status publish, title.rendered Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+              "artifact_raw": "cmd-1796095308654.txt",
+              "hasil_kedua": "HTTP 200 POST 2842 TITLE Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+              "artifact_teks": "cmd-1796095323282.txt",
+              "catatan": "Artifact adalah bukti keluaran alat sesi, bukan berkas tambahan dalam direktori subtask. Contoh berbasis gambar tidak diklaim telah dibaca dari gambarnya; yang dipelajari ialah teks pertanyaan dan pembahasan yang tersedia dalam respons."
+            },
+            "cuplikan_nyata": [
+              "Pilihan ganda kompleks: memilih lebih dari satu jawaban benar dalam satu soal.",
+              "Secara keseluruhan, infografisnya membahas berbagai nutrisi yang terkandung dalam ikan beserta manfaatnya.",
+              "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar.",
+              "Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud."
+            ],
+            "pemanfaatan_jujur": [
+              "Contoh ide pokok ikan memperlihatkan perbedaan rincian dan cakupan keseluruhan; prinsip cakupan digunakan dalam perumusan jawaban tanpa mengambil konteks ikan atau opsi sumber.",
+              "Pembahasan slogan ikan memberi contoh pembatas klaim tunggal; digunakan sebagai acuan menilai kecukupan bukti, bukan sebagai bukti bahwa soal baru otomatis HOTS.",
+              "Contoh tanah liat memperlihatkan penarikan makna dari kondisi cerita. Cerpen baru ditulis dengan konflik, tindakan, dan petunjuk yang berbeda.",
+              "Contoh bentuk kompleks menjadi acuan pemilihan beberapa jawaban. Struktur kategori per huruf mengikuti berkas lokal, bukan diklaim berasal dari endpoint."
+            ],
+            "batasan": "Bukan sumber fakta empiris stimulus baru. Semua catatan, data kecil, dialog, surat, cerpen, puisi, dan laporan dalam bank adalah teks asesmen rekaan orisinal; tidak dinyatakan sebagai hasil penelitian nyata. Tidak menyalin pertanyaan, opsi, tokoh, atau narasi sumber."
+          }
+        ]
+      }
+    },
+    "tokoh": {
+      "references2": {
+        "subtask": "group2-tokoh",
+        "tanggal": "2026-12-01",
+        "sasaran": "SMP Kelas 9 / Menyimpulkan isi bacaan / Tokoh dan perasaan",
+        "sumber_lokal": [
+          {
+            "path": "TKA_TryOn/AGENTS.md",
+            "bagian": "Seluruh berkas",
+            "pemanfaatan": "Aturan dibaca. Tidak mengubah kode Next.js, aplikasi, DB, workbook, atau generator lama."
+          },
+          {
+            "path": "TKA_TryOn/docs/materi-topik.csv",
+            "baris": 51,
+            "pemanfaatan": "Memastikan jenjang SMP kelas 9 dan pasangan tema-topik."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+            "bagian": "Baris 1–230 dan 226–305",
+            "pemanfaatan": "Struktur array, 17 field, format kunci, kategori, dan option_review; isi tidak digunakan ulang."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/references2-ide.json",
+            "bagian": "Baris 1–54",
+            "pemanfaatan": "Konteks pencatatan sumber lokal; bukan bukti pengambilan HTTP mandiri subtask ini."
+          }
+        ],
+        "internet": [
+          {
+            "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "status_akses_parent": "Menurut pesan tugas, parent telah mengambil HTTP 200 dan membaca artikel sebelum penulisan pada 2026-12-01T03:21:22.993Z.",
+            "artifact_parent": "cmd-1796095279714.txt",
+            "verifikasi_artifact_sesi_ini": {
+              "alat": "read_command_output",
+              "hasil": "Artifact not found: cmd-1796095279714.txt",
+              "batasan": "Artifact tidak dapat dibuka dalam sesi ini; tidak diklaim telah membaca artifact secara langsung. Prasyarat akses parent diterima sesuai instruksi tugas."
+            },
+            "akses_http_mandiri": {
+              "dilakukan": false,
+              "status_http": null,
+              "kegagalan_503": [],
+              "catatan": "Tidak ada permintaan HTTP mandiri dalam subtask ini; tidak mencatat 503 yang tidak dialami."
+            },
+            "cuplikan_dibaca_dari_pesan_parent": [
+              "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?",
+              "Pembahasan parent: gadis mengubah tanah liat tersimpan menjadi barang berguna sesuai harapannya.",
+              "Seorang pengamat nutrisi mengatakan bahwa slogan Sehat cerdas dan pintar karena makan ikan adalah berlebihan ... setujukah kamu ...?",
+              "Pembahasan parent: evaluasi diperlukan karena ikan bukan satu-satunya faktor."
+            ],
+            "pemanfaatan": "Prinsip mengaitkan tindakan tokoh dengan perubahan keadaan dan menguji kecukupan alasan. Semua stimulus, tokoh, pertanyaan, serta opsi baru ditulis orisinal; tidak mengadaptasi plot tanah liat atau konteks ikan. Contoh sumber tidak otomatis menjadikan soal baru HOTS."
+          }
+        ],
+        "batasan": "Seluruh stimulus merupakan teks sastra atau catatan rekaan untuk asesmen, bukan surat autentik, hasil riset, atau peristiwa faktual yang dikutip. Tidak memakai ulang isi group1. Audit semantik merupakan telaah penulis, bukan uji psikometrik atau penilaian pakar independen."
+      }
+    },
+    "amanat": {
+      "references2": {
+        "scope": "40 soal orisinal SMP kelas 9; Amanat dan nilai; Menyimpulkan isi bacaan",
+        "sources": [
+          {
+            "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "access_mode": "Akses parent yang dilaporkan dalam instruksi pengguna; bukan fetch mandiri oleh penulis subtask.",
+            "http_status_reported": 200,
+            "accessed_at_reported": "2026-12-01T03:21:22.993Z",
+            "artifact_reported": "cmd-1796095279714.txt",
+            "kutipan_diberikan_parent": "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?",
+            "pembahasan_diberikan_parent": "Gadis membentuk tanah liat tersimpan menjadi barang berguna sesuai harapannya.",
+            "contoh_evaluasi_diberikan_parent": "Slogan Sehat cerdas dan pintar karena makan ikan berlebihan karena ikan bukan satu-satunya faktor.",
+            "penggunaan": "Rujukan prinsip inferensi berdasarkan peran dan perubahan, serta pengujian klaim berlebihan. Tidak menyalin cerita tanah liat, pertanyaan, maupun slogan menjadi soal; butir 30 memakai mekanisme evaluasi klaim universal dengan konteks bantuan yang baru.",
+            "batas_verifikasi": "Respons lengkap artikel dan artifact parent tidak dibaca ulang pada subtask ini; catatan akses dan cuplikan berasal dari handoff parent."
+          },
+          {
+            "path": "TKA_TryOn/AGENTS.md",
+            "penggunaan": "Dibaca untuk aturan repositori; tidak menulis kode aplikasi Next.js."
+          },
+          {
+            "path": "TKA_TryOn/docs/materi-topik.csv",
+            "line": 52,
+            "penggunaan": "Pemetaan resmi SMP kelas 9, tema Menyimpulkan isi bacaan, topik Amanat dan nilai."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+            "ranges_read": [
+              "1-210",
+              "225-314"
+            ],
+            "penggunaan": "Referensi struktur bidang, empat opsi, format kunci MA string koma, dan kategori objek per huruf. Isi tidak digunakan ulang."
+          }
+        ],
+        "originality": {
+          "stimulus": "Seluruh 40 stimulus ditulis orisinal dalam subtask ini, masing-masing berdiri sendiri.",
+          "genres": [
+            "cerpen mini",
+            "dialog",
+            "surat pribadi",
+            "surat pembaca",
+            "catatan harian",
+            "jurnal",
+            "puisi orisinal"
+          ],
+          "batas": "Tidak ada klaim pemeriksaan plagiarisme lintas internet. Keunikan lokal dan ketidaksamaan stimulus dengan group1 diperiksa saat validasi."
+        },
+        "files_written": [
+          "group2-amanat.json",
+          "audit2-amanat.json",
+          "references2-amanat.json"
+        ],
+        "integration": "Kode integrasi, aplikasi, DB, workbook, dan generator lama tidak diubah."
+      }
+    }
+  },
+  "authoring": "Stimulus asesmen rekaan; tidak menyalin stimulus group1. Contoh eksternal adalah acuan tuntutan penalaran, bukan sumber jawaban.",
+  "limits": "Audit editorial berbantuan AI, bukan psikometrik, panel pakar manusia, atau pemeriksaan plagiarisme internet."
+}

@@ -1,0 +1,2710 @@
+[
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Perpustakaan memiliki 1.275 buku. Sebanyak 248 buku dipinjam dan 96 buku sumbangan datang.",
+    "pertanyaan": "Berapa buku yang kini ada di perpustakaan?",
+    "options": [
+      "931",
+      "1.123",
+      "1.427",
+      "1.619"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Buku yang dipinjam mengurangi persediaan, sedangkan sumbangan menambahnya. Jadi 1.275 − 248 + 96 = 1.123.",
+    "clue": "Pisahkan perubahan yang mengurangi dan menambah persediaan.",
+    "strategy": "Cerita perubahan persediaan",
+    "check": "1275−248=1027; 1027+96=1123."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah papan skor menampilkan 36 + 8 × 7.",
+    "pertanyaan": "Berapa hasil yang harus ditampilkan?",
+    "options": [
+      "308",
+      "84",
+      "92",
+      "364"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Kerjakan perkalian lebih dahulu: 8 × 7 = 56. Kemudian 36 + 56 = 92.",
+    "clue": "Perkalian didahulukan daripada penjumlahan.",
+    "strategy": "Prioritas operasi tanpa kurung",
+    "check": "36+8×7=36+56=92."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah mesin mengalikan bilangan masukan dengan 6. Bilangan keluarannya 174.",
+    "pertanyaan": "Berapa bilangan masukannya?",
+    "options": [
+      "29",
+      "28",
+      "180",
+      "1.044"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Untuk membalik perkalian dengan 6, bagi hasilnya dengan 6. Diperoleh 174 ÷ 6 = 29.",
+    "clue": "Gunakan operasi kebalikan.",
+    "strategy": "Balik mesin perkalian",
+    "check": "29×6=174."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ada 7 baris kursi, masing-masing berisi 18 kursi. Sebanyak 9 kursi rusak.",
+    "pertanyaan": "Berapa kursi yang dapat dipakai?",
+    "options": [
+      "135",
+      "126",
+      "108",
+      "117"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah awal 7 × 18 = 126. Kurangi 9 kursi rusak sehingga tersisa 117 kursi layak pakai.",
+    "clue": "Hitung seluruh kursi sebelum mengurangi yang rusak.",
+    "strategy": "Representasi susunan baris",
+    "check": "7×18−9=126−9=117."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Doni menulis 240 ÷ 6 = 4. Ia lupa menuliskan satu angka pada hasilnya.",
+    "pertanyaan": "Hasil pembagian yang benar adalah ....",
+    "options": [
+      "400",
+      "40",
+      "24",
+      "14"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Karena 24 ÷ 6 = 4, maka 240 ÷ 6 = 40. Pemeriksaan: 40 × 6 = 240.",
+    "clue": "Periksa hasil dengan perkalian.",
+    "strategy": "Deteksi kesalahan nilai tempat",
+    "check": "240÷6=40; 4×6=24, bukan 240."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk memperkirakan 398 + 605, kedua bilangan dibulatkan ke ratusan terdekat.",
+    "pertanyaan": "Berapa hasil perkiraannya?",
+    "options": [
+      "900",
+      "1.100",
+      "1.000",
+      "1.003"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "398 dibulatkan menjadi 400 dan 605 menjadi 600. Jumlah perkiraan adalah 1.000.",
+    "clue": "Bulatkan setiap bilangan terlebih dahulu, bukan menjumlahkan tepatnya.",
+    "strategy": "Estimasi penjumlahan ratusan",
+    "check": "398≈400; 605≈600; 400+600=1000."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Satu kotak memuat 24 kapur. Ada 5 kotak penuh.",
+    "pertanyaan": "Pilih semua perhitungan yang menghasilkan jumlah seluruh kapur.",
+    "options": [
+      "24 × 5",
+      "24 + 5",
+      "(20 × 5) + (4 × 5)",
+      "24 + 24 + 24 + 24"
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Lima kelompok berisi 24 dapat ditulis 24 × 5 atau diuraikan menjadi 20 × 5 + 4 × 5. Keduanya bernilai 120.",
+    "clue": "Perhatikan banyak kelompok dan isi setiap kelompok.",
+    "strategy": "Representasi distributif kelompok",
+    "check": "A=120; B=29; C=120; D=96."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Empat kartu berisi operasi hitung.",
+    "pertanyaan": "Pilih semua kartu yang bernilai 72.",
+    "options": [
+      "9 × 8",
+      "144 ÷ 2",
+      "60 + 22",
+      "100 − 28"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "9 × 8, 144 ÷ 2, dan 100 − 28 semuanya 72. Adapun 60 + 22 = 82.",
+    "clue": "Hitung setiap kartu secara terpisah.",
+    "strategy": "Kesetaraan lintas operasi",
+    "check": "A=72; B=72; C=82; D=72."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Toko memiliki 80 pensil. Datang 4 bungkus, masing-masing berisi 10 pensil. Kemudian 25 pensil terjual.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Jumlah pensil yang datang adalah 40.",
+      "Sebelum penjualan tersedia 120 pensil.",
+      "Sesudah penjualan tersisa 105 pensil.",
+      "Jumlah akhir dihitung dengan 80 + 4 + 10 − 25."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Tambahan pensil 4 × 10 = 40. Persediaan sebelum terjual 120, sesudahnya 95. Isi bungkus harus dikalikan, bukan ditambahkan.",
+    "clue": "Ubah bungkus menjadi banyak pensil sebelum menggabungkan jumlahnya.",
+    "strategy": "Audit model persediaan",
+    "check": "4×10=40; 80+40=120; 120−25=95; 80+4+10−25=69."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bilangan yang diamati adalah 48 dan 6.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "48 ÷ 6 = 7.",
+      "48 − 6 = 42.",
+      "48 + 6 = 54.",
+      "48 × 6 = 248."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Hasil pembagian 8 dan perkalian 288. Pengurangan 42 dan penjumlahan 54 benar.",
+    "clue": "Gunakan perkalian untuk memeriksa pembagian.",
+    "strategy": "Verifikasi empat operasi dasar",
+    "check": "48÷6=8; 48−6=42; 48+6=54; 48×6=288."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Koperasi membeli 12 pak buku, tiap pak berisi 25 buku. Sebanyak 168 buku dibagikan sama banyak kepada 6 kelas.",
+    "pertanyaan": "Berapa buku yang belum dibagikan?",
+    "options": [
+      "22",
+      "132",
+      "282",
+      "468"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Persediaan awal 12 × 25 = 300 buku. Yang dibagikan seluruhnya 168 buku, sehingga sisa 132. Banyak kelas tidak mengubah total yang dibagikan.",
+    "clue": "Bedakan total buku yang dibagikan dari banyak penerimanya.",
+    "strategy": "Memilah informasi relevan",
+    "check": "12×25−168=300−168=132."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Enam belas siswa akan naik mobil berkapasitas 6 siswa. Semua siswa harus terangkut dalam satu perjalanan.",
+    "pertanyaan": "Berapa mobil paling sedikit yang diperlukan?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dua mobil hanya menampung 12 siswa. Tiga mobil menampung 18 siswa sehingga cukup.",
+    "clue": "Sisa penumpang tetap memerlukan mobil.",
+    "strategy": "Pembagian bersisa dan pembulatan kapasitas",
+    "check": "16=2×6+4; 3×6=18≥16."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rani menghitung 720 − 180 ÷ 6 menjadi 90 dengan mengerjakan pengurangan lebih dahulu.",
+    "pertanyaan": "Berapa hasil yang benar?",
+    "options": [
+      "690",
+      "90",
+      "540",
+      "120"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Pembagian harus didahulukan: 180 ÷ 6 = 30. Setelah itu 720 − 30 = 690.",
+    "clue": "Tanpa tanda kurung, pengurangan tidak mendahului pembagian.",
+    "strategy": "Koreksi prioritas operasi",
+    "check": "720−(180÷6)=720−30=690."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Harga 3 buku tulis dan sebuah penggaris adalah Rp19.500. Harga penggaris Rp4.500. Semua buku berharga sama.",
+    "pertanyaan": "Berapa harga satu buku?",
+    "options": [
+      "Rp6.500",
+      "Rp8.000",
+      "Rp4.500",
+      "Rp5.000"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Harga ketiga buku 19.500 − 4.500 = 15.000 rupiah. Harga satu buku 15.000 ÷ 3 = 5.000 rupiah.",
+    "clue": "Keluarkan harga penggaris sebelum membagi tiga.",
+    "strategy": "Balik masalah harga gabungan",
+    "check": "(19500−4500)÷3=5000; 3×5000+4500=19500."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petugas perlu menghitung 25 × 48 dengan cepat.",
+    "pertanyaan": "Perhitungan pengganti manakah yang setara dan langsung memanfaatkan 25 × 4 = 100?",
+    "options": [
+      "100 × 48",
+      "100 × 12",
+      "25 × 12",
+      "100 × 44"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "48 = 4 × 12. Maka 25 × 48 = (25 × 4) × 12 = 100 × 12.",
+    "clue": "Uraikan 48 menjadi perkalian yang salah satu faktornya 4.",
+    "strategy": "Strategi pengelompokan faktor",
+    "check": "25×48=1200; 100×12=1200."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jumlah dua bilangan cacah adalah 450. Salah satunya 178.",
+    "pertanyaan": "Berapa selisih kedua bilangan tersebut?",
+    "options": [
+      "272",
+      "628",
+      "94",
+      "178"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Bilangan lainnya 450 − 178 = 272. Selisihnya 272 − 178 = 94.",
+    "clue": "Temukan bilangan kedua dahulu; pertanyaan meminta selisih, bukan bilangan kedua.",
+    "strategy": "Rekonstruksi pasangan dari jumlah",
+    "check": "178+272=450; 272−178=94."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiket anak Rp8.000 dan tiket dewasa Rp12.000. Sebuah keluarga membeli 3 tiket anak dan 2 tiket dewasa, lalu membayar Rp50.000.",
+    "pertanyaan": "Berapa uang kembaliannya?",
+    "options": [
+      "Rp2.000",
+      "Rp4.000",
+      "Rp10.000",
+      "Rp26.000"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Biaya anak 24.000 dan dewasa 24.000 rupiah. Total 48.000, sehingga kembaliannya 2.000 rupiah.",
+    "clue": "Hitung biaya tiap kelompok sebelum menjumlahkannya.",
+    "strategy": "Transaksi dua tarif",
+    "check": "50000−(3×8000+2×12000)=2000."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah truk dapat membawa paling banyak 900 kg. Truk sudah berisi 18 karung, masing-masing 35 kg. Akan ditambahkan peti, masing-masing 45 kg.",
+    "pertanyaan": "Berapa peti paling banyak yang dapat ditambahkan?",
+    "options": [
+      "5",
+      "7",
+      "20",
+      "6"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Muatan awal 630 kg, sisa kapasitas 270 kg. Karena 270 ÷ 45 = 6, maksimal enam peti.",
+    "clue": "Pembatasnya adalah kapasitas yang masih kosong.",
+    "strategy": "Batas kapasitas muatan",
+    "check": "18×35=630; (900−630)÷45=6."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Hasil 49 × 21 diperkirakan memakai 50 × 20. Setelah menentukan perkiraan, hitung hasil tepat untuk memeriksa arah selisihnya.",
+    "pertanyaan": "Berapa hasil perkiraan dan hubungannya dengan hasil tepat?",
+    "options": [
+      "1.000, lebih besar dari hasil tepat",
+      "1.000, lebih kecil dari hasil tepat",
+      "1.050, sama dengan hasil tepat",
+      "980, lebih besar dari hasil tepat"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Perkiraan 50 × 20 = 1.000. Hasil tepat 49 × 21 = 1.029, jadi perkiraan lebih kecil.",
+    "clue": "Satu faktor naik dan satu turun; periksa hasil tepat untuk menentukan arah selisih.",
+    "strategy": "Evaluasi arah estimasi perkalian",
+    "check": "A: Perkiraan 1000 benar tetapi lebih kecil, bukan lebih besar, dari 1029. B: 1000 < 1029, jadi opsi B benar. C: Perkiraan yang ditetapkan 50×20=1000, bukan 1050. D: 980 bukan perkiraan yang ditetapkan dan lebih kecil dari 1029."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah pola dimulai dari 5. Setiap langkah mengalikan bilangan sebelumnya dengan 2 lalu menambah 3.",
+    "pertanyaan": "Berapa bilangan pada langkah ketiga setelah bilangan awal?",
+    "options": [
+      "29",
+      "32",
+      "61",
+      "64"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Langkah pertama 5 × 2 + 3 = 13; kedua 13 × 2 + 3 = 29; ketiga 29 × 2 + 3 = 61.",
+    "clue": "Terapkan kedua operasi pada setiap langkah, bukan hanya sekali di akhir.",
+    "strategy": "Iterasi aturan dua operasi",
+    "check": "5→13→29→61."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panitia menyediakan 9 baki berisi 24 kue per baki. Setelah sebagian kue dimakan, tersisa 156 kue.",
+    "pertanyaan": "Jika setiap tamu memakan 3 kue, berapa tamu yang sudah makan?",
+    "options": [
+      "20",
+      "52",
+      "60",
+      "72"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Awalnya ada 216 kue. Yang dimakan 216 − 156 = 60 kue. Banyak tamu 60 ÷ 3 = 20.",
+    "clue": "Cari banyak kue yang dimakan, lalu ubah menjadi banyak tamu.",
+    "strategy": "Selisih persediaan menjadi jumlah penerima",
+    "check": "(9×24−156)÷3=(216−156)÷3=20."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Angka 2, 5, dan 8 masing-masing dipakai sekali untuk membentuk bilangan tiga angka terbesar dan terkecil.",
+    "pertanyaan": "Berapa selisih kedua bilangan itu?",
+    "options": [
+      "594",
+      "596",
+      "684",
+      "1.110"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Bilangan terbesar 852 dan terkecil 258. Selisihnya 852 − 258 = 594.",
+    "clue": "Urutkan digit menurun untuk terbesar dan menaik untuk terkecil.",
+    "strategy": "Optimasi susunan digit dan selisih",
+    "check": "852−258=594."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebanyak 360 bibit ditanam sama banyak pada 12 petak.",
+    "pertanyaan": "Pilih semua cara yang benar untuk menghitung bibit per petak.",
+    "options": [
+      "360 ÷ 3 ÷ 4",
+      "360 ÷ (3 + 4)",
+      "(240 ÷ 12) + (120 ÷ 12)",
+      "360 ÷ 6 × 2"
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Membagi dengan 12 setara membagi dengan 3 lalu 4. Pemisahan 360 menjadi 240 + 120 juga sah jika kedua bagian dibagi 12.",
+    "clue": "Pembagian berurutan memakai hasil kali pembagi, bukan jumlahnya.",
+    "strategy": "Membandingkan strategi pembagian",
+    "check": "A=30; B=360/7; C=20+10=30; D=120."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah kantin menjual 28 paket sarapan seharga Rp15.000 per paket. Modal seluruh paket Rp300.000.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Pendapatan seluruhnya Rp420.000.",
+      "Keuntungan seluruhnya Rp120.000.",
+      "Keuntungan seluruhnya Rp720.000.",
+      "Pendapatan kurang dari Rp400.000."
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Pendapatan 28 × 15.000 = 420.000 rupiah. Keuntungan diperoleh dengan mengurangi modal, yaitu 120.000 rupiah.",
+    "clue": "Pendapatan berbeda dari keuntungan.",
+    "strategy": "Membedakan pendapatan dan keuntungan",
+    "check": "28×15000=420000; 420000−300000=120000."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Bilangan cacah n memenuhi 7 × n < 50.",
+    "pertanyaan": "Pilih semua bilangan yang dapat menggantikan n.",
+    "options": [
+      "0",
+      "7",
+      "8",
+      "6"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Hasil perkalian untuk 0, 7, dan 6 adalah 0, 49, dan 42, semuanya kurang dari 50. Untuk 8 hasilnya 56.",
+    "clue": "Bilangan cacah mencakup nol; tanda kurang dari tidak mencakup nilai yang lebih besar.",
+    "strategy": "Menguji batas hasil kali",
+    "check": "7×0=0<50; 7×7=49<50; 7×8=56>50; 7×6=42<50."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Nadia ingin menghitung 99 × 37 tanpa perkalian bersusun.",
+    "pertanyaan": "Pilih semua bentuk yang setara dengan perhitungan Nadia.",
+    "options": [
+      "100 × 37 − 37",
+      "100 × 37 − 1",
+      "99 × 30 + 99 × 7",
+      "(100 − 1) × (40 − 3)"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "99 adalah 100 − 1 dan 37 adalah 30 + 7 atau 40 − 3. Pengurangan satu kelompok 37 harus mengurangi 37, bukan 1.",
+    "clue": "Pertahankan nilai kedua faktor ketika menguraikannya.",
+    "strategy": "Kompensasi dan distributif perkalian",
+    "check": "99×37=3663; A=3663; B=3699; C=2970+693=3663; D=99×37."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebanyak 245 jeruk dimasukkan ke kantong berisi 8 jeruk. Kantong yang belum penuh tidak dijual.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Ada 30 kantong penuh.",
+      "Ada 5 jeruk yang tidak masuk kantong penuh.",
+      "Diperlukan hanya 30 kantong untuk menampung semua jeruk.",
+      "Jumlah jeruk dalam kantong penuh adalah 245."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "245 = 30 × 8 + 5. Ada 30 kantong penuh dengan 240 jeruk. Untuk menampung semuanya perlu satu kantong tambahan.",
+    "clue": "Bedakan kantong penuh dari kantong yang diperlukan untuk menampung seluruh isi.",
+    "strategy": "Interpretasi hasil bagi dan sisa",
+    "check": "30×8=240; 245−240=5; jumlah kantong semua=31."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua ekspresi adalah P = (60 + 24) ÷ 6 dan Q = 60 + 24 ÷ 6.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Nilai P adalah 64.",
+      "Nilai Q adalah 64.",
+      "P dan Q mempunyai nilai sama.",
+      "Selisih Q dan P adalah 50."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "P = 84 ÷ 6 = 14, sedangkan Q = 60 + 4 = 64. Selisihnya 50.",
+    "clue": "Tanda kurung mengubah bagian yang harus dibagi.",
+    "strategy": "Dampak tanda kurung pada hasil",
+    "check": "P=14; Q=64; Q−P=50."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Biaya sewa satu bus Rp750.000. Tiga bus disewa. Sebanyak 90 peserta masing-masing membayar Rp25.000 khusus untuk sewa bus.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Biaya seluruh bus Rp2.250.000.",
+      "Uang peserta berjumlah Rp2.500.000.",
+      "Uang peserta tepat menutup biaya bus.",
+      "Panitia kekurangan Rp250.000."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Biaya 3 × 750.000 = 2.250.000 rupiah. Iuran 90 × 25.000 juga 2.250.000 rupiah, sehingga tidak ada kekurangan.",
+    "clue": "Bandingkan dua hasil perkalian, bukan hanya angka iuran per orang.",
+    "strategy": "Keseimbangan anggaran kelompok",
+    "check": "3×750000=2250000=90×25000; selisih=0."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Seorang siswa memecah 1.008 ÷ 8 menjadi beberapa langkah.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "1.008 ÷ 8 sama dengan 1.000 ÷ 8 + 8.",
+      "1.008 ÷ 8 sama dengan 960 ÷ 8 + 48 ÷ 8.",
+      "Hasil pembagiannya adalah 126.",
+      "Hasil pembagiannya lebih kecil dari 120."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Setiap bagian harus dibagi 8. Pemecahan 960 + 48 memberi 120 + 6 = 126. Bentuk 1.000 ÷ 8 + 8 bernilai 133.",
+    "clue": "Jika bilangan yang dibagi dipecah, semua bagiannya tetap dibagi pembagi yang sama.",
+    "strategy": "Audit pemecahan bilangan terbagi",
+    "check": "1008÷8=126; 1000÷8+8=133; 960÷8+48÷8=126."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga rak berisi buku sama banyak. Setelah 18 buku dipindahkan dari rak pertama ke rak kedua, rak kedua berisi 74 buku.",
+    "pertanyaan": "Berapa jumlah buku pada ketiga rak sebelum pemindahan?",
+    "options": [
+      "168",
+      "222",
+      "276",
+      "114"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Rak kedua semula berisi 74 − 18 = 56 buku. Setiap rak semula berisi 56 sehingga totalnya 3 × 56 = 168.",
+    "clue": "Pemindahan mengubah isi rak, tetapi tidak menambah jumlah buku keseluruhan.",
+    "strategy": "Rekonstruksi kondisi sebelum transfer",
+    "check": "74−18=56; 3×56=168; isi akhir 38+74+56=168."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah aula mempunyai 24 baris, tiap baris 18 kursi. Dua baris seluruhnya ditutup. Dari kursi yang masih dibuka, 37 belum terisi.",
+    "pertanyaan": "Berapa orang yang duduk jika setiap kursi terisi oleh satu orang?",
+    "options": [
+      "395",
+      "359",
+      "396",
+      "431"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Baris yang dibuka 24 − 2 = 22. Tersedia 22 × 18 = 396 kursi. Yang terisi 396 − 37 = 359.",
+    "clue": "Keluarkan kursi yang ditutup sebelum mengurangi kursi kosong.",
+    "strategy": "Penyaringan kapasitas bertingkat",
+    "check": "(24−2)×18−37=396−37=359."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pabrik harus mengirim 1.000 botol. Ada 17 kardus penuh berisi 48 botol per kardus dan 65 botol lepas. Sisa kebutuhan dibuat dalam kelompok berisi 12 botol; kelompok harus dibuat utuh.",
+    "pertanyaan": "Berapa kelompok paling sedikit yang harus dibuat?",
+    "options": [
+      "9",
+      "11",
+      "10",
+      "12"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Persediaan 17 × 48 + 65 = 881 botol. Kekurangan 119 botol. Sembilan kelompok hanya 108 botol, sedangkan sepuluh menghasilkan 120 botol.",
+    "clue": "Kebutuhan tambahan boleh terlampaui, tetapi tidak boleh kurang.",
+    "strategy": "Kebutuhan bersih dengan produksi diskret",
+    "check": "1000−(17×48+65)=119; 9×12=108<119≤120=10×12."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jumlah dua bilangan cacah 864. Bilangan pertama tiga kali bilangan kedua.",
+    "pertanyaan": "Berapa selisih kedua bilangan itu?",
+    "options": [
+      "216",
+      "288",
+      "648",
+      "432"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah terdiri atas 3 + 1 = 4 bagian sama. Satu bagian 864 ÷ 4 = 216. Selisihnya dua bagian, yaitu 432.",
+    "clue": "Gambarkan bilangan sebagai tiga bagian dan satu bagian.",
+    "strategy": "Model batang jumlah dan kelipatan",
+    "check": "864÷4=216; pertama=648; 648−216=432."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada perhitungan 120 ÷ 8 + 4 × 3, tepat satu pasang tanda kurung akan ditambahkan tanpa mengubah urutan bilangan dan operasi.",
+    "pertanyaan": "Penempatan mana yang menghasilkan nilai paling kecil?",
+    "options": [
+      "120 ÷ (8 + 4) × 3",
+      "120 ÷ 8 + (4 × 3)",
+      "(120 ÷ 8 + 4) × 3",
+      "120 ÷ (8 + 4 × 3)"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Nilai keempat pilihan berturut-turut 30, 27, 57, dan 6. Nilai paling kecil adalah 6, diperoleh dengan membagi 120 dengan seluruh nilai dalam kurung, yaitu 20.",
+    "clue": "Hitung isi kurung dengan tetap menjaga prioritas perkalian.",
+    "strategy": "Optimasi pengelompokan operasi",
+    "check": "A=120÷12×3=30; B=15+12=27; C=19×3=57; D=120÷20=6."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panitia membeli 8 paket alat seharga Rp27.500 per paket. Toko memberi potongan total Rp20.000. Biaya akhir dibagi rata kepada 25 anggota.",
+    "pertanyaan": "Jika setiap anggota membayar dengan uang Rp10.000, berapa kembalian untuk setiap anggota?",
+    "options": [
+      "Rp1.200",
+      "Rp2.000",
+      "Rp800",
+      "Rp8.000"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Biaya awal 220.000 rupiah, setelah potongan 200.000 rupiah. Bagian per anggota 8.000 rupiah, sehingga kembaliannya 2.000 rupiah.",
+    "clue": "Potongan diberikan sekali untuk seluruh pembelian, bukan per paket.",
+    "strategy": "Rantai biaya bersih dan iuran",
+    "check": "8×27500−20000=200000; 200000÷25=8000; 10000−8000=2000."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah bilangan cacah dikalikan 9 lalu dikurangi 17. Hasil akhirnya harus berada dari 70 sampai 100, termasuk kedua batas.",
+    "pertanyaan": "Pilih semua bilangan masukan yang memenuhi syarat.",
+    "options": [
+      "9",
+      "10",
+      "12",
+      "13"
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Untuk masukan 9, hasilnya 64 dan tidak memenuhi. Masukan 10, 12, dan 13 menghasilkan 73, 91, dan 100 yang berada dalam rentang.",
+    "clue": "Uji kedua batas setelah menjalankan seluruh aturan mesin.",
+    "strategy": "Penyaringan masukan dengan batas ganda",
+    "check": "9n−17: n=9→64; 10→73; 12→91; 13→100."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Barang A dijual Rp18.000 satuan atau Rp100.000 per paket isi 6. Pembeli memerlukan tepat 14 barang dan boleh menggabungkan paket dengan satuan.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Membeli 14 satuan memerlukan Rp252.000.",
+      "Dua paket dan dua satuan berharga Rp236.000.",
+      "Satu paket dan delapan satuan lebih murah daripada dua paket dan dua satuan.",
+      "Cara termurah untuk tepat 14 barang menghemat Rp16.000 dibandingkan membeli semua satuan."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Semua satuan berharga 252.000. Satu paket dan delapan satuan 244.000, sedangkan dua paket dan dua satuan 236.000. Pilihan terakhir termurah dengan penghematan 16.000 rupiah.",
+    "clue": "Untuk tepat 14 barang, banyak paket hanya mungkin 0, 1, atau 2.",
+    "strategy": "Optimasi pembelian paket dan satuan",
+    "check": "0 paket=252000; 1 paket=100000+8×18000=244000; 2 paket=236000; hemat=16000."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Gudang berisi 1.250 kg beras. Beras dikirim ke 7 toko sebanyak 85 kg per toko. Sisanya dikemas dalam kantong 12 kg; hanya kantong penuh yang dihitung.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Beras yang dikirim seluruhnya 595 kg.",
+      "Sisa sebelum dikemas adalah 665 kg.",
+      "Dapat dibuat 54 kantong penuh.",
+      "Sisa beras di luar kantong penuh adalah 5 kg."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Pengiriman 7 × 85 = 595 kg. Sisa 655 kg. Sebanyak 54 kantong memuat 648 kg dan menyisakan 7 kg.",
+    "clue": "Periksa pengurangan terlebih dahulu karena kesalahan di sana memengaruhi pembagian berikutnya.",
+    "strategy": "Audit rantai distribusi bersisa",
+    "check": "1250−7×85=655; 655=54×12+7."
+  },
+  {
+    "topic": "Operasi hitung bilangan cacah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua mesin pengemas bekerja terpisah. Mesin A mengisi 18 kotak per jam dan mesin B 24 kotak per jam. Keduanya bekerja 5 jam, lalu 16 kotak ditolak pemeriksaan.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Sebelum pemeriksaan ada 200 kotak.",
+      "Jumlah kotak lolos adalah 194.",
+      "(18 + 24) × 5 − 16 memodelkan jumlah kotak lolos.",
+      "Jika waktu kerja ditambah satu jam untuk kedua mesin dan penolakan tetap 16, kotak lolos bertambah 26."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Kedua mesin menghasilkan 42 kotak per jam, sehingga dalam 5 jam ada 210 kotak dan yang lolos 194. Tambahan satu jam menambah 42 kotak jika penolakan tetap.",
+    "clue": "Gabungkan laju kedua mesin; jangan kurangi kotak ditolak pada setiap jam.",
+    "strategy": "Model produksi gabungan dan perubahan marginal",
+    "check": "(18+24)×5=210; 210−16=194; (42×6−16)−194=42."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bilangan 36 akan dibagi tanpa sisa menjadi beberapa kelompok sama besar.",
+    "pertanyaan": "Bilangan manakah yang merupakan faktor 36?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "14"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "36 ÷ 9 = 4 tanpa sisa. Pembagian 36 oleh 8, 10, dan 14 tidak menghasilkan bilangan bulat.",
+    "clue": "Faktor membagi suatu bilangan tanpa sisa.",
+    "strategy": "Identifikasi faktor melalui pembagian",
+    "check": "36=9×4; 36 mod 8=4; mod 10=6; mod 14=8."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Katak melompat pada garis bilangan dari 0 dengan panjang lompatan selalu 7 satuan.",
+    "pertanyaan": "Titik manakah yang dapat didarati katak?",
+    "options": [
+      "20",
+      "25",
+      "28",
+      "30"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Titik yang didarati adalah kelipatan 7: 7, 14, 21, 28, dan seterusnya. Dari pilihan yang ada hanya 28.",
+    "clue": "Buat daftar beberapa kelipatan panjang lompatan.",
+    "strategy": "Representasi kelipatan pada garis bilangan",
+    "check": "28=4×7; 20,25,30 bukan kelipatan 7."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua pita berulang mempunyai pola sepanjang 4 manik dan 6 manik. Kedua pola dimulai bersamaan.",
+    "pertanyaan": "Setelah berapa manik paling sedikit kedua pola mencapai ujung ulangannya bersamaan?",
+    "options": [
+      "12",
+      "10",
+      "24",
+      "2"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Kelipatan 4 adalah 4, 8, 12; kelipatan 6 adalah 6, 12. Kelipatan persekutuan terkecilnya 12.",
+    "clue": "Cari panjang positif terkecil yang habis dibagi kedua panjang pola.",
+    "strategy": "KPK pertemuan batas pola",
+    "check": "12÷4=3; 12÷6=2; KPK(4,6)=12."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ada 18 kelereng merah dan 24 kelereng biru. Semuanya dibagi ke beberapa kantong dengan komposisi sama dan tanpa sisa.",
+    "pertanyaan": "Berapa kantong paling banyak yang dapat dibuat?",
+    "options": [
+      "3",
+      "12",
+      "9",
+      "6"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Banyak kantong harus membagi 18 dan 24. Faktor persekutuan terbesarnya 6.",
+    "clue": "Pembagian maksimal tanpa sisa menggunakan FPB.",
+    "strategy": "FPB pembagian komposisi identik",
+    "check": "FPB(18,24)=6; per kantong 3 merah dan 4 biru."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Siswa mengelompokkan kartu 1, 2, dan 9 menurut sifat prima.",
+    "pertanyaan": "Kartu manakah yang memuat bilangan prima?",
+    "options": [
+      "1",
+      "2",
+      "9",
+      "1 dan 9"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Bilangan prima mempunyai tepat dua faktor positif. Bilangan 2 mempunyai faktor 1 dan 2, sedangkan 1 hanya memiliki satu faktor dan 9 memiliki tiga faktor: 1, 3, dan 9.",
+    "clue": "Bilangan 1 bukan prima dan 2 adalah bilangan prima genap.",
+    "strategy": "Klasifikasi prima berdasarkan banyak faktor",
+    "check": "Faktor 2={1,2}; faktor 1={1}; faktor 9={1,3,9}."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lina menulis kelipatan positif 9 secara berurutan: 9, 18, 27, ....",
+    "pertanyaan": "Bilangan berikutnya adalah ....",
+    "options": [
+      "30",
+      "35",
+      "36",
+      "45"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Kelipatan 9 berikutnya diperoleh dengan menambah 9 pada 27, yaitu 36.",
+    "clue": "Selisih dua kelipatan berurutan sama dengan bilangan dasarnya.",
+    "strategy": "Melanjutkan urutan kelipatan",
+    "check": "27+9=36=9×4."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Guru menyediakan kartu 2, 4, 6, dan 10.",
+    "pertanyaan": "Pilih semua kartu yang merupakan faktor 24.",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "10"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Bilangan 2, 4, dan 6 membagi 24 tanpa sisa, dengan hasil bagi 12, 6, dan 4. Bilangan 10 bukan faktor 24 karena pembagiannya menyisakan 4.",
+    "clue": "Uji apakah setiap bilangan membagi 24 tanpa sisa.",
+    "strategy": "Pemeriksaan himpunan faktor",
+    "check": "24÷2=12; 24÷4=6; 24÷6=4; 24=2×10+4."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Bilangan yang dicari harus merupakan kelipatan 3 sekaligus kelipatan 5.",
+    "pertanyaan": "Pilih semua bilangan yang memenuhi.",
+    "options": [
+      "15",
+      "20",
+      "30",
+      "45"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Kelipatan persekutuan 3 dan 5 adalah kelipatan 15. Maka 15, 30, dan 45 memenuhi; 20 tidak habis dibagi 3.",
+    "clue": "Kedua syarat harus terpenuhi sekaligus.",
+    "strategy": "Irisan dua himpunan kelipatan",
+    "check": "15=3×5; 30=3×10=5×6; 45=3×15=5×9; 20 mod 3=2."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Perhatikan hubungan faktor dan kelipatan antara 6 dan 30.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "6 adalah faktor 30.",
+      "30 adalah kelipatan 6.",
+      "30 adalah faktor 6.",
+      "6 adalah kelipatan 30."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "30 = 6 × 5 menunjukkan bahwa 6 faktor 30 dan 30 kelipatan 6. Hubungan tersebut tidak dapat dibalik sembarangan.",
+    "clue": "Kalimat faktor dan kelipatan berlawanan arah.",
+    "strategy": "Membedakan arah relasi faktor-kelipatan",
+    "check": "30÷6=5; 6÷30 bukan bilangan bulat."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Faktor positif 12 sedang dicatat pada papan tulis.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "12 mempunyai lima faktor positif.",
+      "3 dan 4 merupakan pasangan faktor 12.",
+      "5 termasuk faktor 12.",
+      "1 dan 12 termasuk faktor 12."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Faktor 12 adalah 1, 2, 3, 4, 6, dan 12, berjumlah enam. Pasangan 3 dan 4 menghasilkan 12.",
+    "clue": "Daftarkan faktor melalui pasangan perkalian.",
+    "strategy": "Enumerasi pasangan faktor",
+    "check": "12=1×12=2×6=3×4; ada 6 faktor."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lampu merah berkedip setiap 8 detik dan lampu biru setiap 12 detik. Keduanya berkedip bersama pada detik ke-0.",
+    "pertanyaan": "Pada detik ke berapa keduanya pertama kali berkedip bersama lagi?",
+    "options": [
+      "4",
+      "20",
+      "24",
+      "96"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "KPK 8 dan 12 adalah 24, sehingga pertemuan pertama setelah awal terjadi pada detik ke-24.",
+    "clue": "Yang dicari bukan selisih waktu atau hasil kali langsung, melainkan KPK.",
+    "strategy": "Sinkronisasi dua kejadian periodik",
+    "check": "8=2³; 12=2²×3; KPK=2³×3=24."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Papan berukuran panjang 84 cm dan 126 cm akan dipotong menjadi bagian-bagian sama panjang tanpa sisa.",
+    "pertanyaan": "Berapa panjang potongan terbesar yang mungkin?",
+    "options": [
+      "42 cm",
+      "21 cm",
+      "14 cm",
+      "252 cm"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Panjang potongan harus menjadi faktor kedua panjang papan. FPB 84 dan 126 adalah 42.",
+    "clue": "Potongan terbesar tanpa sisa menggunakan FPB, bukan KPK.",
+    "strategy": "FPB pemotongan panjang maksimal",
+    "check": "84=2×42; 126=3×42; FPB=42."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dina menulis KPK(12, 18) = 216 karena mengalikan kedua bilangan.",
+    "pertanyaan": "Koreksi yang tepat adalah ....",
+    "options": [
+      "216 bukan kelipatan 12",
+      "KPK sebenarnya 6",
+      "216 bukan kelipatan 18",
+      "216 kelipatan persekutuan, tetapi yang terkecil adalah 36"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "216 memang habis dibagi 12 dan 18, tetapi ada kelipatan persekutuan lebih kecil, yaitu 36. Karena itu 216 bukan KPK.",
+    "clue": "Kelipatan persekutuan belum tentu yang terkecil.",
+    "strategy": "Deteksi kesalahan mengalikan untuk KPK",
+    "check": "216÷12=18; 216÷18=12; KPK(12,18)=36."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bilangan 72 ditulis sebagai perkalian faktor prima.",
+    "pertanyaan": "Bentuk manakah yang benar?",
+    "options": [
+      "2² × 3²",
+      "2³ × 3²",
+      "2³ × 3³",
+      "2 × 3 × 12"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "72 = 8 × 9 = 2³ × 3². Bentuk 2 × 3 × 12 bernilai 72, tetapi 12 bukan prima sehingga bukan faktorisasi prima.",
+    "clue": "Semua faktor dasarnya harus bilangan prima.",
+    "strategy": "Representasi faktorisasi prima",
+    "check": "2³×3²=8×9=72; 12 komposit."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tersedia 48 roti dan 60 kotak susu untuk paket bantuan identik. Semua barang harus dipakai dan jumlah paket dibuat sebanyak mungkin.",
+    "pertanyaan": "Apa isi setiap paket?",
+    "options": [
+      "4 roti dan 5 susu",
+      "12 roti dan 12 susu",
+      "5 roti dan 4 susu",
+      "8 roti dan 10 susu"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "FPB 48 dan 60 adalah 12, jadi dibuat 12 paket. Isi per paket 48 ÷ 12 = 4 roti dan 60 ÷ 12 = 5 susu.",
+    "clue": "Cari banyak paket maksimal terlebih dahulu, baru isi paketnya.",
+    "strategy": "FPB dilanjutkan komposisi paket",
+    "check": "FPB(48,60)=12; 48/12=4; 60/12=5."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bilangan rahasia merupakan kelipatan 6 dan 8, lebih besar dari 30 tetapi kurang dari 60.",
+    "pertanyaan": "Bilangan rahasia itu adalah ....",
+    "options": [
+      "36",
+      "40",
+      "48",
+      "56"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "KPK 6 dan 8 adalah 24. Kelipatannya 24, 48, 72, dan seterusnya. Hanya 48 berada di antara 30 dan 60.",
+    "clue": "Cari kelipatan KPK yang berada dalam rentang.",
+    "strategy": "Kelipatan persekutuan dengan batas rentang",
+    "check": "KPK(6,8)=24; 30<48<60; 48/6=8; 48/8=6."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua bilangan adalah 14 dan 25.",
+    "pertanyaan": "Berapa KPK keduanya?",
+    "options": [
+      "39",
+      "175",
+      "70",
+      "350"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "14 = 2 × 7 dan 25 = 5² tidak memiliki faktor prima bersama. KPK keduanya adalah hasil kali, 14 × 25 = 350.",
+    "clue": "Hasil kali langsung menjadi KPK jika kedua bilangan relatif prima.",
+    "strategy": "KPK pasangan relatif prima",
+    "check": "FPB(14,25)=1; KPK=14×25=350."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bus A berangkat setiap 15 menit dan bus B setiap 20 menit. Keduanya berangkat bersama pukul 07.10.",
+    "pertanyaan": "Pukul berapa keberangkatan bersama berikutnya?",
+    "options": [
+      "07.45",
+      "08.10",
+      "08.00",
+      "08.30"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "KPK 15 dan 20 adalah 60 menit. Tambahkan satu jam ke 07.10 sehingga menjadi 08.10.",
+    "clue": "Ubah selang KPK menjadi waktu pada jam.",
+    "strategy": "KPK pada jadwal jam",
+    "check": "KPK(15,20)=60; 07.10+60 menit=08.10."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebanyak 40 ubin disusun menjadi persegi panjang. Banyak baris dan kolom harus bilangan bulat positif. Susunan yang hanya berbeda karena diputar dianggap sama.",
+    "pertanyaan": "Berapa susunan berbeda yang mungkin?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "8"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Pasangan faktor 40 adalah 1 × 40, 2 × 20, 4 × 10, dan 5 × 8. Ada empat susunan tanpa menghitung putaran lagi.",
+    "clue": "Cari pasangan faktor, bukan jumlah semua faktor.",
+    "strategy": "Enumerasi susunan persegi panjang",
+    "check": "Pasangan tak berurutan={(1,40),(2,20),(4,10),(5,8)}; jumlah=4."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Nomor peserta terdiri dari tiga angka: 4□2. Nomor tersebut harus habis dibagi 9.",
+    "pertanyaan": "Angka berapa yang mengisi kotak?",
+    "options": [
+      "3",
+      "2",
+      "6",
+      "9"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah angka 4 + □ + 2 = 6 + □ harus kelipatan 9. Satu-satunya digit yang memenuhi adalah 3 sehingga jumlahnya 9.",
+    "clue": "Bilangan habis dibagi 9 jika jumlah angkanya habis dibagi 9.",
+    "strategy": "Balik kriteria keterbagian sembilan",
+    "check": "4+3+2=9; 432÷9=48."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua alarm berbunyi setiap 10 menit dan 14 menit. Keduanya berbunyi bersama pada awal pengamatan.",
+    "pertanyaan": "Selama 100 menit setelah awal, berapa kali keduanya berbunyi bersama lagi?",
+    "options": [
+      "0",
+      "2",
+      "7",
+      "1"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "KPK 10 dan 14 adalah 70 menit. Setelah awal, pertemuan pada menit 70 masuk rentang, sedangkan menit 140 tidak.",
+    "clue": "Awal pengamatan tidak dihitung sebagai bunyi bersama lagi.",
+    "strategy": "Menghitung pertemuan dalam interval",
+    "check": "KPK=70; kelipatan positif ≤100 hanya 70; jumlah=1."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kelas memiliki 32 siswa. Mereka harus dibagi menjadi kelompok sama besar tanpa sisa, dengan 3 sampai 10 siswa per kelompok.",
+    "pertanyaan": "Berapa kemungkinan ukuran kelompok?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Faktor 32 adalah 1, 2, 4, 8, 16, 32. Yang berada dari 3 sampai 10 hanya 4 dan 8, jadi ada dua kemungkinan.",
+    "clue": "Saring faktor berdasarkan batas ukuran kelompok.",
+    "strategy": "Faktor dengan pembatas ukuran",
+    "check": "Faktor 32∩[3,10]={4,8}; jumlah=2."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Diketahui 60 = 2² × 3 × 5.",
+    "pertanyaan": "Pilih semua bilangan yang merupakan faktor 60.",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "12, 15, dan 20 memakai faktor prima dengan pangkat tidak melebihi milik 60. Bilangan 18 memerlukan 3², sedangkan 60 hanya memiliki satu faktor 3.",
+    "clue": "Bandingkan kebutuhan faktor prima setiap pilihan dengan persediaan pada 60.",
+    "strategy": "Keanggotaan faktor melalui pangkat prima",
+    "check": "60/12=5; 60/15=4; 60/18=10/3; 60/20=3."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Panitia mempunyai 36 bendera kecil dan 54 pita. Semuanya harus dibagi ke paket-paket identik tanpa sisa.",
+    "pertanyaan": "Pilih semua banyak paket yang mungkin dibuat.",
+    "options": [
+      "6 paket",
+      "9 paket",
+      "12 paket",
+      "18 paket"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Banyak paket harus faktor persekutuan 36 dan 54. Pilihan 6, 9, dan 18 memenuhi, tetapi 12 tidak membagi 54 tanpa sisa.",
+    "clue": "Tidak harus jumlah paket maksimal; semua jumlah yang memenuhi boleh dipilih.",
+    "strategy": "Seluruh jumlah paket layak",
+    "check": "36/6=6,54/6=9; 36/9=4,54/9=6; 54/12=4,5; 36/18=2,54/18=3."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Siswa mempelajari pasangan bilangan 16 dan 24.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "FPB keduanya 8.",
+      "KPK keduanya 48.",
+      "Setiap kelipatan 8 pasti kelipatan 16 dan 24.",
+      "48 merupakan kelipatan persekutuan keduanya."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "FPB 16 dan 24 adalah 8 dan KPK-nya 48. Kelipatan 8 belum tentu kelipatan keduanya, misalnya 8 itu sendiri.",
+    "clue": "Jangan menukar peran FPB dan KPK.",
+    "strategy": "Membedakan sifat FPB dan KPK",
+    "check": "16=2⁴; 24=2³×3; FPB=8; KPK=48; 8 bukan kelipatan 16."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Untuk menghitung KPK 9 dan 12, beberapa strategi diusulkan.",
+    "pertanyaan": "Pilih semua strategi yang menghasilkan KPK dengan benar.",
+    "options": [
+      "Cari bilangan positif pertama yang muncul pada kedua daftar kelipatan.",
+      "Kalikan 9 dan 12, lalu bagi dengan FPB keduanya.",
+      "Ambil pangkat terkecil setiap faktor prima yang muncul.",
+      "Ambil 2² × 3² dari faktorisasi kedua bilangan."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Daftar kelipatan bertemu pertama pada 36. Rumus 9 × 12 ÷ 3 juga 36. Untuk KPK, pangkat prima terbesar adalah 2² dan 3², bukan pangkat terkecil.",
+    "clue": "KPK harus memuat cukup faktor prima untuk dibagi kedua bilangan.",
+    "strategy": "Evaluasi metode mencari KPK",
+    "check": "KPK(9,12)=36; 9×12/FPB(9,12)=108/3=36; 2²×3²=36."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua tali panjangnya 45 cm dan 75 cm. Keduanya dipotong sama panjang, dengan potongan sepanjang mungkin dan tanpa sisa.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Panjang setiap potongan 15 cm.",
+      "Tali pertama menghasilkan 5 potongan.",
+      "Tali kedua menghasilkan 5 potongan.",
+      "Jumlah seluruh potongan adalah 6."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "FPB 45 dan 75 adalah 15. Tali pertama menghasilkan 3 potongan dan tali kedua 5, sehingga total 8 potongan.",
+    "clue": "FPB menyatakan panjang potongan, bukan banyak potongan.",
+    "strategy": "Menafsirkan satuan hasil FPB",
+    "check": "FPB=15; 45/15=3; 75/15=5; total=8."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah lonceng berbunyi setiap 6 menit dan lonceng lain setiap 9 menit. Keduanya berbunyi bersama pukul 09.00.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Keduanya bersama lagi pukul 09.15.",
+      "Selang bunyi bersama adalah 18 menit.",
+      "Pukul 09.36 keduanya berbunyi bersama.",
+      "Dalam 40 menit setelah 09.00, keduanya bersama lagi sebanyak tiga kali."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "KPK 6 dan 9 adalah 18. Pertemuan sesudah awal terjadi menit 18 dan 36 dalam rentang 40 menit, jadi dua kali.",
+    "clue": "Buat jadwal pertemuan dari kelipatan KPK.",
+    "strategy": "Audit jadwal dan frekuensi pertemuan",
+    "check": "KPK=18; waktu 09.18,09.36,09.54; dalam 40 menit ada 2."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bilangan 28 dan 42 dibandingkan melalui faktor primanya.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "28 = 2² × 7.",
+      "42 = 2 × 3 × 7.",
+      "FPB keduanya 7.",
+      "KPK keduanya 168."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Faktorisasi kedua bilangan benar. Faktor bersama 2 × 7 memberi FPB 14. Pangkat prima terbesar memberi KPK 2² × 3 × 7 = 84.",
+    "clue": "Sertakan semua faktor prima bersama saat mencari FPB.",
+    "strategy": "Audit faktorisasi dan pemilihan pangkat",
+    "check": "FPB(28,42)=14; KPK=84; 14×84=28×42=1176."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Nomor kotak yang diperiksa adalah 135.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "135 habis dibagi 2.",
+      "135 habis dibagi 5.",
+      "135 habis dibagi 9.",
+      "135 merupakan bilangan prima."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "135 ganjil sehingga tidak habis dibagi 2. Angka terakhir 5 menunjukkan habis dibagi 5, dan jumlah angka 9 menunjukkan habis dibagi 9. Jadi 135 bukan prima.",
+    "clue": "Gunakan angka satuan dan jumlah angka untuk pemeriksaan cepat.",
+    "strategy": "Gabungan kriteria keterbagian",
+    "check": "135/5=27; 135/9=15; 135 mod 2=1; 135=5×27."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga pengunjung rutin datang ke taman setiap 12, 18, dan 30 hari. Hari ini mereka datang bersama.",
+    "pertanyaan": "Berapa hari lagi mereka pertama kali datang bersama?",
+    "options": [
+      "60",
+      "90",
+      "180",
+      "360"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "12 = 2² × 3, 18 = 2 × 3², dan 30 = 2 × 3 × 5. KPK mengambil pangkat terbesar setiap prima, yaitu 2² × 3² × 5 = 180.",
+    "clue": "Pertemuan harus memenuhi tiga jadwal sekaligus.",
+    "strategy": "Sinkronisasi tiga periode",
+    "check": "KPK(12,18,30)=180; 180/12=15; /18=10; /30=6."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bilangan n mempunyai FPB 6 dengan 18 dan KPK 72 dengan 18.",
+    "pertanyaan": "Berapa nilai n?",
+    "options": [
+      "24",
+      "12",
+      "36",
+      "48"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Hasil kali dua bilangan sama dengan FPB dikali KPK. Jadi 18 × n = 6 × 72, sehingga n = 24. Pemeriksaan memberi FPB 6 dan KPK 72.",
+    "clue": "Hubungkan pasangan bilangan dengan hasil kali FPB dan KPK.",
+    "strategy": "Balik pasangan dari FPB dan KPK",
+    "check": "n=6×72/18=24; FPB(18,24)=6; KPK=72."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sejumlah kancing dapat dibagi rata kepada 8 anak atau 12 anak tanpa sisa. Jika dibagi kepada 5 anak, tersisa 1 kancing. Jumlahnya lebih dari 50 dan kurang dari 100.",
+    "pertanyaan": "Berapa jumlah kancing tersebut?",
+    "options": [
+      "60",
+      "72",
+      "84",
+      "96"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah harus kelipatan KPK 8 dan 12, yaitu 24. Dalam rentang itu kandidatnya 72 dan 96. Hanya 96 yang bersisa 1 jika dibagi 5.",
+    "clue": "Saring kandidat berdasarkan syarat tanpa sisa sebelum memeriksa sisa pembagian lain.",
+    "strategy": "Irisan kelipatan dan syarat sisa",
+    "check": "KPK=24; kandidat 72,96; 72 mod 5=2; 96 mod 5=1."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ada 72 apel, 90 jeruk, dan 126 salak. Semua buah dibagi menjadi paket identik sebanyak mungkin. Setiap paket dimasukkan ke keranjang berkapasitas 20 buah.",
+    "pertanyaan": "Berapa ruang buah yang masih kosong pada setiap keranjang?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "16"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "FPB 72, 90, dan 126 adalah 18 paket. Isi setiap paket 4 apel + 5 jeruk + 7 salak = 16 buah. Ruang kosong 20 − 16 = 4.",
+    "clue": "Setelah menemukan jumlah paket, hitung total isi satu paket.",
+    "strategy": "FPB tiga jenis dan kapasitas lanjutan",
+    "check": "FPB=18; (72+90+126)/18=16; 20−16=4."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lantai berukuran 180 cm × 252 cm akan ditutup ubin persegi sama besar tanpa dipotong. Panjang sisi ubin dipilih sebesar mungkin.",
+    "pertanyaan": "Berapa ubin yang dibutuhkan?",
+    "options": [
+      "12",
+      "24",
+      "35",
+      "70"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Sisi ubin maksimal adalah FPB 180 dan 252, yaitu 36 cm. Banyak ubin 180 ÷ 36 × 252 ÷ 36 = 5 × 7 = 35.",
+    "clue": "FPB memberi panjang sisi; banyak ubin diperoleh dari banyak baris dikali kolom.",
+    "strategy": "Ubin persegi maksimal pada persegi panjang",
+    "check": "FPB(180,252)=36; (180/36)×(252/36)=35."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Nomor halaman rahasia adalah bilangan tiga angka terkecil yang habis dibagi 12 dan 15.",
+    "pertanyaan": "Berapa nomor halaman itu?",
+    "options": [
+      "120",
+      "100",
+      "180",
+      "300"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "KPK 12 dan 15 adalah 60. Kelipatan positifnya 60, 120, 180, dan seterusnya. Yang pertama memiliki tiga angka adalah 120.",
+    "clue": "Bilangan tiga angka dimulai dari 100; KPK sendiri belum tentu memenuhi batas itu.",
+    "strategy": "Kelipatan persekutuan minimum dengan batas digit",
+    "check": "KPK=60; 60<100≤120; 120/12=10; /15=8."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Bilangan n kurang dari 40 dan mempunyai FPB 6 dengan 30.",
+    "pertanyaan": "Pilih semua nilai n yang memenuhi.",
+    "options": [
+      "12",
+      "18",
+      "30",
+      "36"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "FPB 12 dengan 30 adalah 6; demikian pula 18 dan 36. Jika n = 30, FPB-nya 30, bukan 6.",
+    "clue": "Menjadi kelipatan 6 saja belum cukup; jangan sampai memiliki faktor bersama tambahan.",
+    "strategy": "Penyaringan bilangan berdasarkan FPB tepat",
+    "check": "FPB(12,30)=6; FPB(18,30)=6; FPB(30,30)=30; FPB(36,30)=6."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua petugas memeriksa alat setiap 16 dan 24 menit. Mereka memeriksa bersama pukul 08.00. Pengamatan berakhir pukul 10.30.",
+    "pertanyaan": "Pilih semua waktu pemeriksaan bersama setelah 08.00 dan sebelum pengamatan berakhir.",
+    "options": [
+      "08.48",
+      "09.12",
+      "09.36",
+      "10.24"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "KPK 16 dan 24 adalah 48 menit. Waktu bersama berikutnya 08.48, 09.36, dan 10.24. Pukul 09.12 berselang 72 menit dari awal, bukan kelipatan 48.",
+    "clue": "Tambahkan selang KPK berulang, bukan selang salah satu petugas saja.",
+    "strategy": "Enumerasi jadwal bersama berbatas waktu",
+    "check": "KPK=48; selang pilihan 48,72,96,144 menit; kelipatan 48:48,96,144."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua bilangan positif a dan b mempunyai FPB 4 dan KPK 60.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Hasil kali a dan b adalah 240.",
+      "Pasangan 12 dan 20 dapat menjadi a dan b.",
+      "Pasangan 8 dan 30 dapat menjadi a dan b.",
+      "Kedua bilangan harus sama-sama kelipatan 60."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Hasil kali a dan b = 4 × 60 = 240. Pasangan 12 dan 20 mempunyai FPB 4 serta KPK 60. Pasangan 8 dan 30 mempunyai FPB 2 dan KPK 120. Kedua bilangan harus faktor KPK, bukan kelipatannya.",
+    "clue": "Syarat hasil kali saja tidak menjamin FPB dan KPK sesuai.",
+    "strategy": "Audit pasangan dengan dua invarian",
+    "check": "12×20=240; FPB(12,20)=4; KPK=60; FPB(8,30)=2; KPK=120."
+  },
+  {
+    "topic": "Kelipatan, faktor, KPK, dan FPB",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah bilangan positif N habis dibagi 6 dan 10, serta berada dari 80 sampai 130.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "N harus merupakan kelipatan 60.",
+      "Nilai N yang mungkin adalah 90 dan 120.",
+      "Ada tepat dua nilai N yang memenuhi.",
+      "N pasti habis dibagi 4."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "KPK 6 dan 10 adalah 30. Kelipatan 30 dalam rentang tersebut adalah 90 dan 120. Bilangan 90 bukan kelipatan 60 maupun 4.",
+    "clue": "Hasil kali 6 dan 10 bukan KPK karena ada faktor bersama.",
+    "strategy": "Batas kandidat dan sangkalan sifat wajib",
+    "check": "KPK=30; 80≤30k≤130 memberi k=3,4; 90 mod 4=2."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah pita dibagi menjadi 4 bagian sama panjang. Tiga bagiannya diwarnai.",
+    "pertanyaan": "Jika pita itu dibagi lagi menjadi 8 bagian sama panjang tanpa mengubah daerah berwarna, berapa bagian yang berwarna?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Setiap seperempat menjadi dua seperdelapan. Maka tiga bagian berwarna menjadi enam bagian, sesuai 3/4 = 6/8.",
+    "clue": "Banyak bagian keseluruhan menjadi dua kali semula.",
+    "strategy": "Kesetaraan melalui pembagian ulang pita",
+    "check": "3/4=(3×2)/(4×2)=6/8."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua gelas sama besar berisi air masing-masing 2/7 dan 5/7 kapasitas gelas.",
+    "pertanyaan": "Gelas mana berisi air lebih banyak?",
+    "options": [
+      "Gelas berisi 5/7",
+      "Gelas berisi 2/7",
+      "Keduanya sama banyak",
+      "Tidak dapat dibandingkan"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Penyebut sama berarti ukuran setiap bagian sama. Lima bagian lebih banyak daripada dua bagian.",
+    "clue": "Jika penyebut sama, bandingkan pembilang.",
+    "strategy": "Perbandingan penyebut sama dalam konteks",
+    "check": "5>2 sehingga 5/7>2/7."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu roti utuh yang sama dapat dipotong menjadi 3 atau 6 bagian sama besar.",
+    "pertanyaan": "Manakah perbandingan yang benar untuk satu potongnya?",
+    "options": [
+      "1/3 < 1/6",
+      "1/3 = 1/6",
+      "1/3 > 1",
+      "1/3 > 1/6"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Semakin sedikit pembagian suatu keseluruhan yang sama, semakin besar tiap potongnya. Satu pertiga lebih besar dari satu perenam.",
+    "clue": "Jangan menganggap penyebut lebih besar berarti nilai pecahan lebih besar.",
+    "strategy": "Perbandingan pecahan satuan",
+    "check": "1/3=2/6>1/6."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kartu pecahan bertuliskan 6/10.",
+    "pertanyaan": "Pecahan paling sederhana yang senilai dengan kartu tersebut adalah ....",
+    "options": [
+      "6/5",
+      "3/5",
+      "3/10",
+      "2/5"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Pembilang dan penyebut dibagi FPB-nya, yaitu 2. Hasilnya 3/5 dan tidak dapat disederhanakan lagi.",
+    "clue": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "strategy": "Penyederhanaan menggunakan faktor bersama",
+    "check": "6÷2=3; 10÷2=5; FPB(3,5)=1."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga kartu adalah 1/8, 5/8, dan 3/8.",
+    "pertanyaan": "Urutan dari terkecil ke terbesar adalah ....",
+    "options": [
+      "5/8, 3/8, 1/8",
+      "3/8, 1/8, 5/8",
+      "1/8, 3/8, 5/8",
+      "1/8, 5/8, 3/8"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Penyebut semuanya sama sehingga urutan mengikuti pembilang: 1 < 3 < 5.",
+    "clue": "Ukuran bagiannya sama; cukup urutkan jumlah bagiannya.",
+    "strategy": "Urutan tiga pecahan berpenyebut sama",
+    "check": "1<3<5 ⇒ 1/8<3/8<5/8."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Garis bilangan dari 0 sampai 1 dibagi menjadi 6 selang sama panjang. Titik P berada pada tanda kedua setelah 0.",
+    "pertanyaan": "Pecahan manakah yang menyatakan posisi P dalam bentuk paling sederhana?",
+    "options": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "1/6"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Titik kedua menyatakan 2/6. Membagi pembilang dan penyebut dengan 2 menghasilkan 1/3.",
+    "clue": "Hitung selang dari nol, lalu sederhanakan.",
+    "strategy": "Membaca garis bilangan dan menyederhanakan",
+    "check": "P=2/6=1/3."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Seorang siswa mencari pecahan yang menyatakan setengah bagian.",
+    "pertanyaan": "Pilih semua pecahan yang senilai dengan 1/2.",
+    "options": [
+      "2/4",
+      "3/6",
+      "4/6",
+      "5/10"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "2/4, 3/6, dan 5/10 mempunyai penyebut dua kali pembilang, sehingga nilainya setengah. 4/6 = 2/3.",
+    "clue": "Untuk setengah, pembilang adalah setengah penyebut.",
+    "strategy": "Pengenalan berbagai representasi setengah",
+    "check": "2×2=4; 2×3=6; 2×5=10; 2×4≠6."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Semua kartu memakai penyebut 9.",
+    "pertanyaan": "Pilih semua pecahan yang lebih besar dari 4/9.",
+    "options": [
+      "2/9",
+      "5/9",
+      "7/9",
+      "4/9"
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dengan penyebut sama, pembilang yang lebih besar dari 4 memberi pecahan lebih besar. Hanya 5 dan 7 memenuhi.",
+    "clue": "Lebih besar tidak sama dengan sama besar.",
+    "strategy": "Seleksi pecahan di atas batas sepenyebut",
+    "check": "2<4; 5>4; 7>4; 4=4."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Satu persegi dibagi menjadi 12 petak sama luas dan 6 petak diarsir.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Bagian diarsir menyatakan 6/12.",
+      "Bagian diarsir sama dengan 1/2 persegi.",
+      "Bagian diarsir sama dengan 6/6 persegi.",
+      "Bagian tidak diarsir lebih kecil daripada bagian diarsir."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Enam dari dua belas petak adalah 6/12 = 1/2. Enam petak lainnya tidak diarsir, jadi kedua daerah sama luas.",
+    "clue": "Penyebut menyatakan seluruh petak, bukan hanya petak berwarna.",
+    "strategy": "Interpretasi model luas setengah",
+    "check": "6/12=1/2; sisa=(12−6)/12=6/12; 6/6=1."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bandingkan pecahan yang berasal dari satu keseluruhan sama besar.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "1/5 lebih besar dari 1/4.",
+      "3/7 lebih kecil dari 6/7.",
+      "2/3 senilai dengan 4/6.",
+      "2/8 senilai dengan 2/4."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "1/5 lebih kecil dari 1/4. Pembilang 3 lebih kecil dari 6 pada penyebut 7. 2/3 = 4/6, sedangkan 2/8 = 1/4 tidak sama dengan 2/4 = 1/2.",
+    "clue": "Bedakan aturan pembilang sama dan penyebut sama.",
+    "strategy": "Audit perbandingan dan kesetaraan dasar",
+    "check": "1/5<1/4; 3/7<6/7; 2×6=3×4; 2×4≠8×2."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua tangki identik terisi masing-masing 3/4 dan 5/6 bagian.",
+    "pertanyaan": "Tangki mana yang lebih penuh?",
+    "options": [
+      "Tangki 3/4 karena 4 lebih kecil dari 6",
+      "Keduanya sama penuh",
+      "Tangki 5/6 karena 10/12 lebih besar dari 9/12",
+      "Tidak dapat dibandingkan tanpa volume tangki"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Karena tangki identik, pecahan isi dapat dibandingkan langsung. 3/4 = 9/12 dan 5/6 = 10/12 sehingga tangki kedua lebih penuh.",
+    "clue": "Samakan penyebut agar ukuran bagian sebanding.",
+    "strategy": "Perbandingan kontekstual beda penyebut",
+    "check": "3/4=9/12<10/12=5/6."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada kartu tertulis 7/12 = □/36.",
+    "pertanyaan": "Bilangan apa yang harus mengisi kotak?",
+    "options": [
+      "21",
+      "19",
+      "14",
+      "28"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Penyebut 12 dikalikan 3 menjadi 36. Pembilang juga harus dikalikan 3 sehingga 7 × 3 = 21.",
+    "clue": "Gunakan faktor pengali yang sama di atas dan di bawah.",
+    "strategy": "Melengkapi pembilang pecahan senilai",
+    "check": "36/12=3; 7×3=21; 7×36=12×21=252."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ari menyatakan 2/3 = 4/5 karena pembilang dan penyebut sama-sama ditambah 2.",
+    "pertanyaan": "Tanggapan yang tepat adalah ....",
+    "options": [
+      "Benar, menambah bilangan sama selalu menjaga nilai pecahan",
+      "Benar, karena 4 lebih besar dari 2",
+      "Salah, pecahan senilai harus selalu berpenyebut sama",
+      "Salah, 2 × 5 tidak sama dengan 3 × 4"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Penambahan bilangan sama pada pembilang dan penyebut tidak menjamin kesetaraan. Perkalian silang memberi 10 dan 12, jadi kedua pecahan tidak senilai.",
+    "clue": "Kesetaraan terjaga oleh perkalian atau pembagian dengan faktor sama, bukan penambahan sembarang.",
+    "strategy": "Deteksi kesalahan aditif pada kesetaraan",
+    "check": "2×5=10≠12=3×4; 2/3<4/5."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Empat pelari telah menempuh 2/3, 3/5, 5/6, dan 7/10 dari lintasan yang sama.",
+    "pertanyaan": "Siapa yang telah menempuh bagian lintasan paling sedikit?",
+    "options": [
+      "Pelari 2/3",
+      "Pelari 3/5",
+      "Pelari 5/6",
+      "Pelari 7/10"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Dengan penyebut 30, bagiannya menjadi 20/30, 18/30, 25/30, dan 21/30. Yang terkecil 18/30 = 3/5.",
+    "clue": "Buat semua pecahan memakai unit yang sama.",
+    "strategy": "Menentukan minimum dari empat pecahan",
+    "check": "2/3=20/30; 3/5=18/30; 5/6=25/30; 7/10=21/30."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah pecahan senilai dengan 5/8 mempunyai pembilang 35.",
+    "pertanyaan": "Berapa penyebut pecahan tersebut?",
+    "options": [
+      "40",
+      "48",
+      "56",
+      "64"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Pembilang 5 menjadi 35 dengan dikalikan 7. Penyebut juga dikalikan 7 sehingga 8 × 7 = 56.",
+    "clue": "Cari faktor pengali dari pembilang yang diketahui.",
+    "strategy": "Balik kesetaraan untuk mencari penyebut",
+    "check": "35/5=7; penyebut=8×7=56; 35/56=5/8."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga kartu adalah 4/5, 7/10, dan 3/4.",
+    "pertanyaan": "Urutan dari terbesar ke terkecil adalah ....",
+    "options": [
+      "4/5, 3/4, 7/10",
+      "7/10, 3/4, 4/5",
+      "4/5, 7/10, 3/4",
+      "3/4, 4/5, 7/10"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Dengan penyebut 20, nilainya 16/20, 14/20, dan 15/20. Urutan menurun adalah 16/20, 15/20, 14/20.",
+    "clue": "Perhatikan bahwa yang diminta urutan menurun.",
+    "strategy": "Urutan menurun tiga pecahan beda penyebut",
+    "check": "4/5=16/20>3/4=15/20>7/10=14/20."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bilangan pecahan harus lebih besar dari 1/2 tetapi lebih kecil dari 2/3.",
+    "pertanyaan": "Pecahan mana yang memenuhi?",
+    "options": [
+      "3/8",
+      "2/3",
+      "5/6",
+      "7/12"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Batasnya dapat ditulis 6/12 dan 8/12. Nilai 7/12 berada tepat di antaranya. Pecahan 2/3 sama dengan batas atas sehingga tidak memenuhi.",
+    "clue": "Ubah batas ke penyebut yang sama dan ingat kedua batas tidak termasuk.",
+    "strategy": "Mencari pecahan pada interval terbuka",
+    "check": "1/2=6/12<7/12<8/12=2/3; 3/8<1/2; 5/6>2/3."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua pecahan adalah 8/9 dan 7/8. Keduanya hampir sama dengan satu.",
+    "pertanyaan": "Penjelasan mana yang benar?",
+    "options": [
+      "7/8 lebih besar karena 8 lebih kecil dari 9",
+      "8/9 lebih besar karena kekurangannya 1/9 lebih kecil daripada 1/8",
+      "Keduanya sama karena selisih pembilang dan penyebutnya satu",
+      "7/8 lebih besar karena pembilangnya lebih kecil"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "8/9 kekurangan 1/9 untuk menjadi satu. 7/8 kekurangan 1/8. Kekurangan 1/9 lebih kecil sehingga 8/9 lebih dekat ke satu dan lebih besar.",
+    "clue": "Bandingkan bagian yang belum terisi menuju satu utuh.",
+    "strategy": "Perbandingan melalui komplemen satu",
+    "check": "8×8=64>63=7×9; 1/9<1/8."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua pita P dan Q panjangnya tidak sama: P sepanjang 12 cm dan Q sepanjang 18 cm. Bagian berwarna pada P adalah 3/4 dari P, sedangkan pada Q adalah 1/2 dari Q.",
+    "pertanyaan": "Pernyataan manakah yang benar?",
+    "options": [
+      "Bagian berwarna P lebih panjang karena 3/4 > 1/2.",
+      "Bagian berwarna Q lebih panjang karena Q lebih panjang.",
+      "Bagian berwarna keduanya sama panjang walaupun pecahan bagiannya berbeda.",
+      "Pecahan 3/4 senilai dengan 1/2 karena panjang bagian berwarna sama."
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Bagian berwarna P panjangnya 9 cm dan Q juga 9 cm. Pecahan 3/4 dan 1/2 tetap tidak senilai; bagian keseluruhan yang dijadikan acuan berbeda.",
+    "clue": "Bandingkan bagian dengan satuan cm dan bedakan dari perbandingan pecahan pada satu keseluruhan.",
+    "strategy": "Membedakan kesenilaian pecahan dan kesamaan ukuran dengan acuan berbeda",
+    "check": "A: 3/4 ×12=9, tidak lebih panjang dari 1/2 ×18=9. B: Pita utuh lebih panjang tidak menjamin bagian berwarna lebih panjang. C: Keduanya 9 cm; pecahannya berbeda karena keseluruhannya berbeda. D: 3/4=0,75 dan 1/2=0,5, jadi tidak senilai."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kartu 18/24 akan dipasangkan dengan kartu pecahan senilai yang penyebutnya paling kecil.",
+    "pertanyaan": "Kartu mana yang dipilih?",
+    "options": [
+      "3/4",
+      "6/8",
+      "9/12",
+      "12/16"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Semua pilihan senilai dengan 18/24. Bentuk paling sederhana 3/4 memiliki penyebut terkecil, yaitu 4.",
+    "clue": "Mencari pecahan senilai saja belum cukup; periksa syarat penyebut terkecil.",
+    "strategy": "Optimasi penyebut dalam kelas kesetaraan",
+    "check": "18/24=3/4=6/8=9/12=12/16; min penyebut=4."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pecahan 5/7 dibandingkan dengan 5/9.",
+    "pertanyaan": "Perbandingan dan alasannya yang tepat adalah ....",
+    "options": [
+      "5/7 < 5/9 karena 7 < 9",
+      "5/7 = 5/9 karena pembilangnya sama",
+      "5/7 > 5/9 karena 7 > 5",
+      "5/7 > 5/9 karena setiap sepertujuh lebih besar daripada setiap sepersembilan"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Pembilang sama berarti banyak bagian sama. Karena satu per tujuh lebih besar dari satu per sembilan, lima bagian sepertujuh lebih besar.",
+    "clue": "Untuk pembilang sama, bandingkan ukuran setiap bagian.",
+    "strategy": "Justifikasi perbandingan pembilang sama",
+    "check": "5×9=45>35=5×7; 5/7>5/9."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua kartu berisi 11/20 dan 5/8. Keduanya akan diletakkan pada garis bilangan.",
+    "pertanyaan": "Kartu manakah yang terletak lebih dekat ke nol?",
+    "options": [
+      "5/8",
+      "11/20",
+      "Keduanya sama dekat",
+      "Tidak ada karena keduanya melebihi 1/2"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Untuk pecahan positif, nilai lebih kecil lebih dekat ke nol. 11/20 = 22/40 dan 5/8 = 25/40, jadi 11/20 lebih dekat.",
+    "clue": "Lebih dekat ke nol berarti nilai lebih kecil untuk bilangan positif.",
+    "strategy": "Jarak ke nol melalui perbandingan pecahan",
+    "check": "11/20=22/40<25/40=5/8."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Target pada papan adalah 3/5.",
+    "pertanyaan": "Pilih semua pecahan yang senilai dengan target.",
+    "options": [
+      "12/20",
+      "9/15",
+      "15/20",
+      "21/35"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Mengalikan pembilang dan penyebut 3/5 dengan 4, 3, atau 7 menghasilkan 12/20, 9/15, dan 21/35. 15/20 menyederhana menjadi 3/4.",
+    "clue": "Periksa apakah pembilang dan penyebut berubah dengan faktor yang sama.",
+    "strategy": "Seleksi kelas kesetaraan nonsetengah",
+    "check": "12/20=9/15=21/35=3/5; 15/20=3/4."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pecahan-pecahan pada kartu akan dibandingkan dengan 1/2.",
+    "pertanyaan": "Pilih semua pecahan yang lebih kecil dari 1/2.",
+    "options": [
+      "4/9",
+      "5/12",
+      "7/12",
+      "3/8"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sebuah pecahan positif kurang dari setengah jika dua kali pembilangnya kurang dari penyebut. Syarat ini dipenuhi 4/9, 5/12, dan 3/8.",
+    "clue": "Bandingkan dua kali pembilang dengan penyebut.",
+    "strategy": "Tolok ukur setengah tanpa menyamakan penyebut",
+    "check": "2×4=8<9; 2×5=10<12; 2×7=14>12; 2×3=6<8."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pecahan yang dicari harus berada di antara 2/5 dan 3/4, tidak termasuk batas.",
+    "pertanyaan": "Pilih semua pecahan yang memenuhi.",
+    "options": [
+      "1/2",
+      "2/3",
+      "4/5",
+      "7/10"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Dengan penyebut 60, batasnya 24/60 dan 45/60. Pilihan 1/2, 2/3, dan 7/10 menjadi 30/60, 40/60, dan 42/60, semuanya di antara batas. 4/5 = 48/60 melampaui batas.",
+    "clue": "Setiap pilihan harus lolos pemeriksaan batas bawah dan atas.",
+    "strategy": "Seleksi multipecahan dalam interval",
+    "check": "24<30<45; 24<40<45; 48>45; 24<42<45, semua per 60."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Mira hendak membuktikan bahwa 4/7 lebih kecil dari 3/5.",
+    "pertanyaan": "Pilih semua alasan yang sah.",
+    "options": [
+      "4/7 = 20/35 dan 3/5 = 21/35.",
+      "4 × 5 = 20 lebih kecil dari 3 × 7 = 21.",
+      "4 lebih besar dari 3 sehingga 4/7 lebih kecil.",
+      "Kekurangan 4/7 dari satu adalah 3/7, lebih besar dari 2/5 yang merupakan kekurangan 3/5."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Penyebut bersama dan perkalian silang sama-sama memberi 20 < 21. Perbandingan komplemen juga sah karena 3/7 > 2/5. Membandingkan pembilang saja pada penyebut berbeda tidak sah.",
+    "clue": "Alasan yang benar harus memperhitungkan pembilang dan penyebut.",
+    "strategy": "Evaluasi ragam bukti perbandingan",
+    "check": "4×5=20<21=3×7; 3×5=15>14=2×7 sehingga 3/7>2/5."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Empat pecahan di papan adalah 2/3, 4/6, 6/9, dan 8/10.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "2/3 dan 4/6 senilai.",
+      "6/9 lebih besar daripada 2/3.",
+      "8/10 lebih besar daripada 2/3.",
+      "Keempat pecahan semuanya senilai."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Tiga pecahan pertama semuanya sama dengan 2/3. Pecahan 8/10 = 4/5 lebih besar karena 4 × 3 = 12 > 10 = 2 × 5.",
+    "clue": "Sederhanakan pecahan sebelum memutuskan hubungan nilainya.",
+    "strategy": "Membedakan kesetaraan dan urutan dalam kumpulan",
+    "check": "4/6=6/9=2/3; 8/10=4/5; 4×3=12>10=2×5."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Garis bilangan dari 0 sampai 1 dibagi menjadi 20 selang sama panjang. P di tanda ke-8 dan Q di tanda ke-15 setelah 0.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Posisi P adalah 4/5.",
+      "Posisi Q adalah 3/4.",
+      "P terletak di kiri Q.",
+      "P terletak di kanan 1/2."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "P = 8/20 = 2/5 dan Q = 15/20 = 3/4. Karena 8 < 15, P di kiri Q. P juga di kiri 10/20 = 1/2.",
+    "clue": "Bandingkan nomor tanda pada pembagian yang sama.",
+    "strategy": "Audit posisi dua titik dan tolok ukur",
+    "check": "P=8/20=2/5; Q=15/20=3/4; 8<10<15."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah resep memakai pecahan bagian dari wadah takar yang sama: 5/6, 7/12, dan 2/3.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "5/6 senilai dengan 10/12.",
+      "Urutan naiknya adalah 7/12, 2/3, 5/6.",
+      "2/3 lebih kecil dari 7/12.",
+      "5/6 adalah pecahan terkecil."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Dengan penyebut 12, ketiganya adalah 10/12, 7/12, dan 8/12. Urutan naik mengikuti 7 < 8 < 10.",
+    "clue": "Gunakan penyebut 12 untuk ketiga pecahan.",
+    "strategy": "Audit urutan bahan dengan penyebut bersama",
+    "check": "7/12<8/12=2/3<10/12=5/6."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua pecahan adalah 9/12 dan 15/20.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "15/20 lebih besar karena pembilangnya lebih besar.",
+      "Kedua pecahan senilai dengan 3/4.",
+      "Hasil kali 9 × 20 dan 15 × 12 sama.",
+      "Bentuk paling sederhana 9/12 adalah 9/4."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "9/12 dibagi 3 dan 15/20 dibagi 5 sama-sama menjadi 3/4. Perkalian silangnya sama-sama 180. Penyederhanaan harus membagi pembilang serta penyebut.",
+    "clue": "Pembilang yang lebih besar belum tentu menghasilkan pecahan lebih besar.",
+    "strategy": "Pemeriksaan kesetaraan dengan dua metode",
+    "check": "9/12=3/4; 15/20=3/4; 9×20=15×12=180; 9/4≠3/4."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pecahan n/24 harus lebih besar dari 2/3 dan lebih kecil dari 3/4. Nilai n adalah bilangan cacah.",
+    "pertanyaan": "Berapa nilai n yang memenuhi?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Batasnya adalah 16/24 dan 18/24. Maka 16 < n < 18, sehingga satu-satunya nilai cacah adalah 17.",
+    "clue": "Ubah kedua batas ke penyebut 24; pembilang batas tidak ikut diterima.",
+    "strategy": "Pembilang bulat di antara dua batas ketat",
+    "check": "2/3=16/24; 3/4=18/24; 16<17<18."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga pecahan adalah 11/12, 13/15, dan 17/20. Semuanya dekat dengan satu.",
+    "pertanyaan": "Urutan dari terkecil ke terbesar adalah ....",
+    "options": [
+      "11/12, 13/15, 17/20",
+      "13/15, 17/20, 11/12",
+      "17/20, 13/15, 11/12",
+      "17/20, 11/12, 13/15"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dengan penyebut 60, ketiganya menjadi 55/60, 52/60, dan 51/60. Jadi urutan naik adalah 17/20, 13/15, 11/12.",
+    "clue": "Boleh membandingkan kekurangan dari satu atau memakai penyebut 60.",
+    "strategy": "Urutan pecahan dekat satu dengan selisih kecil",
+    "check": "17/20=51/60<52/60=13/15<55/60=11/12."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah pecahan senilai dengan 4/7. Jumlah pembilang dan penyebutnya 55.",
+    "pertanyaan": "Pecahan manakah yang dimaksud?",
+    "options": [
+      "20/35",
+      "24/31",
+      "16/39",
+      "28/27"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Pembilang dan penyebut berbentuk 4k dan 7k. Jumlahnya 11k = 55, maka k = 5. Pecahannya 20/35.",
+    "clue": "Jumlah bagian perbandingan pembilang dan penyebut adalah 4 + 7.",
+    "strategy": "Rekonstruksi pecahan senilai dari jumlah unsur",
+    "check": "55/(4+7)=5; 4×5=20; 7×5=35; 20+35=55."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kartu pecahan n/18 senilai dengan 5/6. Siswa lalu membandingkannya dengan 7/9.",
+    "pertanyaan": "Pernyataan mana yang benar?",
+    "options": [
+      "n = 12 dan n/18 < 7/9",
+      "n = 15 dan n/18 = 7/9",
+      "n = 15 dan n/18 < 7/9",
+      "n = 15 dan n/18 > 7/9"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "5/6 = 15/18, sehingga n = 15. Adapun 7/9 = 14/18. Jadi pecahan kartu lebih besar.",
+    "clue": "Gunakan penyebut kartu sebagai penyebut bersama untuk perbandingan berikutnya.",
+    "strategy": "Kesetaraan berantai lalu perbandingan",
+    "check": "5/6=15/18; 7/9=14/18; 15>14."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Seorang siswa mengatakan tidak ada pecahan di antara 3/7 dan 4/7 karena tidak ada bilangan bulat di antara 3 dan 4.",
+    "pertanyaan": "Pecahan manakah yang membantah pernyataan siswa itu?",
+    "options": [
+      "5/14",
+      "7/14",
+      "8/14",
+      "9/14"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "3/7 = 6/14 dan 4/7 = 8/14. Nilai 7/14 berada di antaranya, sehingga pernyataan siswa tidak benar.",
+    "clue": "Pembilang tidak harus memakai penyebut 7; bagi setiap bagian menjadi lebih kecil.",
+    "strategy": "Sangkalan kerapatan pecahan lewat penyebut baru",
+    "check": "3/7=6/14<7/14<8/14=4/7; 5/14 di bawah dan 9/14 di atas."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Empat kartu menunjukkan 1 2/3, 8/5, 1 3/4, dan 17/10.",
+    "pertanyaan": "Kartu mana yang menempati urutan kedua dari terbesar?",
+    "options": [
+      "1 2/3",
+      "8/5",
+      "17/10",
+      "1 3/4"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dengan penyebut 60, nilainya 100/60, 96/60, 105/60, dan 102/60. Urutan menurun 105, 102, 100, 96 per 60, sehingga urutan kedua 17/10.",
+    "clue": "Ubah pecahan campuran ke pecahan biasa sebelum mengurutkan.",
+    "strategy": "Peringkat pecahan campuran dan tidak sejati",
+    "check": "1 3/4=105/60>17/10=102/60>1 2/3=100/60>8/5=96/60."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Pecahan n/30 harus berada dari 3/5 sampai 5/6, termasuk kedua batas. Nilai n adalah bilangan cacah.",
+    "pertanyaan": "Pilih semua nilai n yang memenuhi.",
+    "options": [
+      "18",
+      "22",
+      "25",
+      "26"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Batasnya 18/30 dan 25/30. Maka 18 ≤ n ≤ 25. Pilihan 18, 22, dan 25 memenuhi; 26 tidak.",
+    "clue": "Kata termasuk berarti nilai pada batas bawah dan atas diterima.",
+    "strategy": "Seleksi pembilang dengan batas tertutup",
+    "check": "3/5=18/30; 5/6=25/30; 18≤18,22,25≤25; 26>25."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah pecahan senilai dengan 7/9 harus mempunyai pembilang dan penyebut bilangan positif serta penyebut antara 20 dan 50.",
+    "pertanyaan": "Pilih semua pecahan yang memenuhi seluruh syarat.",
+    "options": [
+      "21/27",
+      "28/36",
+      "35/45",
+      "42/54"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Semua pilihan senilai dengan 7/9, tetapi penyebut 54 melampaui 50. Penyebut 27, 36, dan 45 berada dalam rentang.",
+    "clue": "Uji kesetaraan dan batas penyebut secara terpisah.",
+    "strategy": "Kesetaraan pecahan dengan batas representasi",
+    "check": "A=7×3/(9×3); B=7×4/(9×4); C=7×5/(9×5); D=7×6/(9×6); 54>50."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua pecahan 5/8 dan 7/12 akan dibandingkan. Seorang siswa memakai penyebut 24.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "5/8 senilai dengan 15/24.",
+      "7/12 senilai dengan 14/24.",
+      "5/8 lebih kecil dari 7/12 karena 5 lebih kecil dari 7.",
+      "Tidak ada pecahan berpenyebut 48 yang terletak ketat di antara 5/8 dan 7/12."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Konversi 15/24 dan 14/24 benar, sehingga 5/8 lebih besar. Pada penyebut 48, batasnya 30/48 dan 28/48; pecahan 29/48 terletak ketat di antaranya sehingga pernyataan terakhir salah.",
+    "clue": "Pecahan yang berdekatan pada satu penyebut dapat mempunyai pecahan lain di antaranya jika penyebut diperbesar.",
+    "strategy": "Audit perbandingan dan pecahan antara",
+    "check": "5/8=15/24=30/48; 7/12=14/24=28/48; 28/48<29/48<30/48."
+  },
+  {
+    "topic": "Pecahan senilai dan urutan pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pecahan a/28 senilai dengan 3/4. Pecahan b/35 senilai dengan 4/5. Nilai a dan b adalah bilangan cacah.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Nilai a adalah 24.",
+      "Nilai b adalah 28.",
+      "a/28 lebih kecil daripada b/35.",
+      "Karena b lebih besar dari a, setiap pecahan dengan pembilang b pasti lebih besar daripada setiap pecahan dengan pembilang a."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "a = 21 dan b = 28. Nilai 3/4 = 15/20 lebih kecil dari 4/5 = 16/20. Klaim umum tentang pembilang saja salah; misalnya 28/100 lebih kecil dari 21/28.",
+    "clue": "Setelah memperoleh pembilang, tetap perhatikan penyebut untuk menyimpulkan urutan.",
+    "strategy": "Rekonstruksi dua pecahan dan sangkalan generalisasi",
+    "check": "a=3×7=21; b=4×7=28; 3×5=15<16=4×4; 28/100<21/28 karena 784<2100."
+  }
+]

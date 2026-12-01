@@ -1,0 +1,901 @@
+[
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nSetiap Selasa, mobil perpustakaan berhenti di balai desa. Anak-anak boleh meminjam dua buku selama seminggu. Bu Rumi mencatat judul dan nama peminjam.\n\nTeks II\nPojok baca di pos ronda dibuka setiap sore. Buku di sana hanya dibaca di tempat. Pak Danu merapikan buku sebelum pos ditutup.",
+    "pertanyaan": "Apa perbedaan aturan penggunaan buku pada kedua teks?",
+    "options": [
+      "Buku pada Teks I boleh dibawa pulang, sedangkan pada Teks II dibaca di tempat.",
+      "Buku pada kedua teks hanya boleh dibaca di tempat.",
+      "Teks I melarang peminjaman, sedangkan Teks II mengizinkannya.",
+      "Teks II mengizinkan anak membawa pulang dua buku."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bandingkan kata meminjam dengan aturan membaca di pos ronda.",
+    "pembahasan": "Teks I mengizinkan peminjaman dua buku selama seminggu. Teks II secara jelas membatasi penggunaan buku untuk dibaca di tempat.",
+    "strategy": "Temukan aturan yang membahas tindakan sama pada kedua teks, lalu sandingkan.",
+    "check": "Kode2041; dua teks mandiri; kunci A berdasarkan aturan peminjaman, bukan jadwal."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nKelas enam membuat tempat pensil dari kaleng bekas. Tepi kaleng ditutup kain agar tidak tajam. Hasilnya dipakai di meja belajar.\n\nTeks II\nKelompok Pramuka mengubah botol plastik bekas menjadi pot. Bagian bawah botol dilubangi untuk jalan air. Pot diletakkan di halaman.",
+    "pertanyaan": "Apa persamaan kegiatan dalam kedua teks?",
+    "options": [
+      "Keduanya membuat wadah tanaman.",
+      "Keduanya memanfaatkan barang bekas menjadi benda berguna.",
+      "Keduanya menutup tepi kaleng dengan kain.",
+      "Keduanya menghasilkan perlengkapan yang diletakkan di halaman."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Cari kesamaan bahan awal dan kegunaan hasil, bukan bentuk bendanya.",
+    "pembahasan": "Kaleng bekas menjadi tempat pensil dan botol bekas menjadi pot. Persamaannya ialah mengolah barang bekas menjadi benda berguna, bukan menghasilkan benda yang sama.",
+    "strategy": "Cari gagasan yang mencakup kedua kegiatan tanpa menambahkan rincian khusus salah satu teks.",
+    "check": "Kode2042; kunci B; bahan dan produk dibedakan secara eksplisit."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nDina menyiram bibit cabai setiap pagi sebelum berangkat sekolah. Ia menggunakan gayung kecil agar tanah tidak hanyut.\n\nTeks II\nRafi menyiram bibit tomat pada sore hari sesudah bermain. Ia memakai botol berlubang supaya air jatuh perlahan.",
+    "pertanyaan": "Perbedaan waktu kegiatan kedua tokoh adalah ....",
+    "options": [
+      "Dina sore hari, Rafi pagi hari.",
+      "Dina dan Rafi menyiram saat siang hari.",
+      "Dina pagi hari, Rafi sore hari.",
+      "Dina malam hari, Rafi sebelum sekolah."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Tandai keterangan waktu pada masing-masing teks.",
+    "pembahasan": "Dina menyiram pada pagi hari sebelum sekolah, sedangkan Rafi pada sore hari sesudah bermain. Jenis tanaman dan alat bukan hal yang ditanyakan.",
+    "strategy": "Bandingkan satu unsur yang diminta, yaitu waktu kegiatan.",
+    "check": "Kode2043; kunci C; informasi waktu tersurat pada kedua teks."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nPengumuman: Latihan paduan suara hari Jumat dipindahkan dari aula ke ruang musik karena aula digunakan untuk rapat. Waktu latihan tetap pukul 14.00.\n\nTeks II\nPengumuman: Latihan tari hari Jumat tetap di sanggar. Waktu mulai diubah dari pukul 14.00 menjadi pukul 15.00 karena pelatih menghadiri pertemuan.",
+    "pertanyaan": "Apa perbedaan perubahan yang diumumkan?",
+    "options": [
+      "Kedua latihan berganti hari.",
+      "Paduan suara berganti waktu, tari berganti tempat.",
+      "Kedua latihan dibatalkan karena rapat.",
+      "Paduan suara berganti tempat, tari berganti waktu."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan hal yang tetap dan hal yang diubah dalam setiap pengumuman.",
+    "pembahasan": "Pengumuman pertama mengubah tempat tetapi mempertahankan waktu. Pengumuman kedua mempertahankan tempat tetapi mengubah jam mulai.",
+    "strategy": "Buat pasangan tempat dan waktu untuk masing-masing pengumuman.",
+    "check": "Kode2044; kunci D; kedua kegiatan tetap berlangsung hari Jumat."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nUntuk menyeberang, tunggulah lampu pejalan kaki menyala hijau. Perhatikan kendaraan sebelum melangkah. Jangan berlari di jalur penyeberangan.\n\nTeks II\nPagi tadi, Lala menunggu lampu pejalan kaki berubah hijau. Setelah melihat kendaraan berhenti, ia menyeberang perlahan bersama ayahnya.",
+    "pertanyaan": "Bagaimana perbedaan penyajian kedua teks?",
+    "options": [
+      "Teks I memberikan petunjuk, Teks II menceritakan pengalaman.",
+      "Teks I menceritakan pengalaman, Teks II memberikan petunjuk.",
+      "Keduanya berisi pengumuman perubahan jadwal.",
+      "Keduanya menjelaskan cara membuat lampu."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bandingkan kalimat anjuran dengan kejadian yang dialami tokoh.",
+    "pembahasan": "Teks I berisi perintah dan larangan untuk menyeberang. Teks II mengisahkan tindakan Lala pada pagi tadi, bukan memerintah pembaca.",
+    "strategy": "Amati apakah teks mengarahkan pembaca atau menceritakan peristiwa.",
+    "check": "Kode2045; kunci A; fungsi teks dinilai melalui bentuk kalimat dan isinya."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nNiko menemukan dompet di bangku taman. Ia menyerahkannya kepada petugas tanpa mengambil isinya. Petugas kemudian menghubungi pemiliknya.\n\nTeks II\nSari menerima uang kembalian yang berlebih dari penjual roti. Ia segera mengembalikan kelebihan itu. Penjual mengucapkan terima kasih.",
+    "pertanyaan": "Sikap yang sama-sama ditunjukkan kedua tokoh adalah ....",
+    "options": [
+      "berani mengikuti perlombaan",
+      "jujur terhadap barang atau uang milik orang lain",
+      "tekun merawat tumbuhan",
+      "hemat saat membeli makanan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan tindakan tokoh terhadap sesuatu yang bukan haknya.",
+    "pembahasan": "Niko tidak mengambil isi dompet dan Sari mengembalikan kelebihan kembalian. Kedua tindakan menunjukkan kejujuran, meskipun situasinya berbeda.",
+    "strategy": "Hubungkan tindakan nyata kedua tokoh dengan satu sikap yang sama.",
+    "check": "Kode2046; kunci B; tidak ada lomba, tanaman, atau upaya menghemat belanja."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nPada kerja bakti Sabtu, warga Gang Kenari menyapu jalan dan mengangkat sampah ke gerobak. Kegiatan dimulai pukul tujuh pagi.\n\nTeks II\nWarga Gang Melati membersihkan selokan pada Minggu pagi. Mereka bekerja berkelompok agar aliran air tidak tersumbat sampah.",
+    "pertanyaan": "Pilih semua persamaan yang didukung kedua teks.",
+    "options": [
+      "Warga bekerja bersama membersihkan lingkungan.",
+      "Kegiatan dilaksanakan pada hari Sabtu.",
+      "Kegiatan berlangsung pada pagi hari.",
+      "Semua warga membersihkan selokan."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Pernyataan persamaan harus berlaku pada kedua gang.",
+    "pembahasan": "Kedua teks menunjukkan kerja bersama untuk kebersihan pada pagi hari. Hari dan bagian lingkungan yang dibersihkan berbeda: Sabtu dengan jalan, Minggu dengan selokan.",
+    "strategy": "Uji setiap pernyataan terhadap Teks I dan Teks II secara terpisah.",
+    "check": "Kode2047; MA dua jawaban A dan C; B dan D hanya cocok untuk salah satu teks."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nUndangan untuk orang tua: Hadirilah pameran gambar kelas enam di aula pada Rabu pukul 09.00. Siswa akan menjelaskan karya masing-masing.\n\nTeks II\nPesan untuk siswa kelas enam: Bawalah gambar kalian ke aula pada Selasa pagi. Tuliskan nama dan judul karya sebelum gambar diserahkan kepada guru.",
+    "pertanyaan": "Pilih semua perbandingan yang tepat.",
+    "options": [
+      "Kedua teks meminta orang tua membawa gambar pada Selasa.",
+      "Teks I mengundang orang tua, sedangkan Teks II memberi petunjuk kepada siswa.",
+      "Teks I dan Teks II sama-sama menyebut aula.",
+      "Kedua teks berkaitan dengan penyiapan atau pelaksanaan pameran gambar kelas enam."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "clue": "Bandingkan penerima pesan, tempat, dan kegiatan yang dihubungkan kedua teks.",
+    "pembahasan": "Teks I ditujukan kepada orang tua untuk menghadiri pameran. Teks II mengarahkan siswa menyiapkan gambar. Keduanya menyebut aula dan berkaitan dengan pameran, tetapi tidak sama-sama memerintah orang tua.",
+    "strategy": "Pisahkan penerima pesan dari kegiatan bersama yang menjadi konteksnya.",
+    "check": "Kode2048; MA tiga jawaban B,C,D; persiapan Selasa dibedakan dari pameran Rabu."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nDi kantin sekolah, sup disajikan dalam mangkuk yang disediakan kantin dan dicuci setelah dipakai. Siswa mengembalikan mangkuk ke meja pengumpulan.\n\nTeks II\nSaat berkemah, peserta membawa mangkuk sendiri untuk makan sup. Seusai makan, setiap peserta mencuci mangkuknya di tempat cuci bersama.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap perbandingan berikut.",
+    "options": [
+      "Kedua teks menyebut mangkuk yang digunakan untuk sup.",
+      "Pada kedua teks, siswa atau peserta mencuci sendiri mangkuknya.",
+      "Teks I menyebut meja pengumpulan, sedangkan Teks II menyebut tempat cuci bersama.",
+      "Pada Teks I mangkuk disediakan kantin, sedangkan pada Teks II dibawa peserta."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "clue": "Jangan menyamakan mengembalikan mangkuk dengan mencucinya sendiri.",
+    "pembahasan": "Kedua teks memakai mangkuk untuk sup. Di kantin siswa hanya disebut mengembalikan mangkuk; pencucinya tidak dinyatakan. Saat kemah peserta membawa dan mencuci mangkuk sendiri. Tempat pengumpulan dan pencucian juga berbeda.",
+    "strategy": "Periksa pelaku setiap tindakan sebelum memberi kategori.",
+    "check": "Kode2049; kategori 3 Benar/1 Salah; B tidak didukung Teks I."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nKlub catur berlatih setiap Senin di perpustakaan. Anggota baru belajar menggerakkan bidak bersama Kak Arman.\n\nTeks II\nKlub bulu tangkis berlatih setiap Kamis di lapangan. Anggota baru belajar memegang raket bersama Bu Ratna.",
+    "pertanyaan": "Kelompokkan pernyataan berikut sebagai Sesuai atau Tidak sesuai dengan kedua teks.",
+    "options": [
+      "Kedua klub berlatih pada hari Senin.",
+      "Kedua klub mengenalkan keterampilan dasar kepada anggota baru.",
+      "Pelatih kedua klub adalah Kak Arman.",
+      "Kedua klub menggunakan perpustakaan untuk latihan."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Kesamaan dapat berupa kegiatan belajar dasar, bukan harus alat atau harinya.",
+    "pembahasan": "Catur dan bulu tangkis sama-sama mengajarkan dasar kepada anggota baru. Jadwal, pelatih, dan tempat berbeda sehingga tiga pernyataan penyamaan rincian tersebut tidak sesuai.",
+    "strategy": "Sandingkan hari, sasaran belajar, pembimbing, dan tempat dalam dua kolom.",
+    "check": "Kode2050; kategori 1 Sesuai/3 Tidak sesuai; semua rincian dapat dilacak langsung."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nKelompok Rena menulis nama tanaman dengan pensil pada karton. Label mudah dibuat, tetapi tulisannya memudar setelah dua kali terkena hujan. Mereka harus menulis ulang nama tanaman.\n\nTeks II\nKelompok Bayu menulis nama tanaman pada potongan plastik bekas dengan spidol tahan air. Setelah hujan, tulisan tetap terbaca. Kelompok itu lebih lama memotong dan merapikan tepi label.",
+    "pertanyaan": "Simpulan perbandingan kelebihan dan kekurangan label yang tepat adalah ....",
+    "options": [
+      "Label Rena lebih tahan hujan, tetapi lebih lama dibuat.",
+      "Kedua label sama-sama tidak dapat dibaca setelah hujan.",
+      "Label Bayu lebih tahan hujan, tetapi memerlukan persiapan lebih lama.",
+      "Label Bayu lebih cepat dibuat karena tidak perlu dirapikan."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Hubungkan hasil setelah hujan dengan waktu persiapan setiap kelompok.",
+    "pembahasan": "Label Bayu tetap terbaca setelah hujan, namun proses memotong dan merapikan lebih lama. Label Rena mudah dibuat tetapi tulisannya memudar. Perbandingan harus memuat dua sisi hasil tersebut.",
+    "strategy": "Catat keuntungan dan biaya usaha dari setiap pilihan bahan.",
+    "check": "Kode2051; kunci C; membandingkan ketahanan sekaligus proses pembuatan."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nDalam surat kepada pengurus kelas, Fani mengusulkan musik pelan saat menggambar. Menurutnya, ia lebih tenang jika mendengar musik tanpa lirik. Ia meminta usul itu dicoba sekali sebelum diputuskan.\n\nTeks II\nDamar menulis bahwa suara musik membuatnya sulit mendengar penjelasan guru. Ia menyarankan musik hanya diputar setelah petunjuk tugas selesai diberikan, bukan sepanjang pelajaran.",
+    "pertanyaan": "Bagaimana hubungan pendapat Fani dan Damar?",
+    "options": [
+      "Damar menolak semua kegiatan menggambar yang disukai Fani.",
+      "Fani dan Damar sepakat musik harus diputar saat guru menjelaskan.",
+      "Fani sudah membuktikan musik membantu semua siswa, sedangkan Damar tidak memberi saran.",
+      "Keduanya mempertimbangkan musik saat menggambar, tetapi Damar menambahkan batas waktu pemutarannya."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Penolakan terhadap satu waktu pemutaran belum tentu penolakan terhadap seluruh usul.",
+    "pembahasan": "Fani meminta percobaan musik saat menggambar. Damar tidak menolak seluruhnya; ia membatasi pemutaran agar penjelasan guru tetap terdengar. Pendapat Damar memberi syarat pada gagasan Fani.",
+    "strategy": "Bedakan menolak gagasan dengan membatasi pelaksanaannya.",
+    "check": "Kode2052; kunci D; tidak menggeneralisasi pengalaman pribadi Fani."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nKetika layang-layangnya robek menjelang lomba, Edo hampir pulang. Nenek mengajaknya menambal bagian yang sobek. Edo kembali ke lapangan meskipun tambalannya terlihat jelas.\n\nTeks II\nKue percobaan pertama Nisa terlalu keras. Ia mencatat jumlah tepung yang digunakan, lalu mengurangi tepung pada percobaan berikutnya. Kue kedua lebih lembut dan dibagikan kepada teman.",
+    "pertanyaan": "Pesan bersama yang paling tepat dari kedua cerita adalah ....",
+    "options": [
+      "Kegagalan awal dapat dihadapi dengan memperbaiki usaha, bukan langsung menyerah.",
+      "Hasil terbaik hanya dapat diperoleh dengan bantuan nenek.",
+      "Setiap perlombaan pasti dimenangkan setelah alat ditambal.",
+      "Kesalahan sebaiknya disembunyikan agar tidak terlihat teman."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bandingkan cara tokoh merespons masalah, bukan jenis benda yang dibuat.",
+    "pembahasan": "Edo memperbaiki layang-layang dan kembali mencoba; Nisa mengubah takaran setelah hasil pertama kurang baik. Keduanya memperbaiki usaha. Tidak ada kepastian Edo menang atau upaya menyembunyikan kesalahan.",
+    "strategy": "Tarik pesan dari pola masalah, tindakan, dan hasil pada kedua cerita.",
+    "check": "Kode2053; kunci A; pesan ditopang tindakan kedua tokoh, bukan hasil lomba yang tidak disebut."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nDi Desa Lembah, kentongan dibunyikan untuk mengabarkan kerja bakti. Warga yang mendengarnya datang ke balai desa untuk mendapat penjelasan tentang tugas masing-masing.\n\nTeks II\nDi Perumahan Anggrek, pengurus mengirim pesan kerja bakti melalui grup telepon. Pesan memuat waktu, lokasi, dan pembagian tugas. Warga membalas pesan jika memerlukan keterangan tambahan.",
+    "pertanyaan": "Perbedaan cara memperoleh rincian tugas pada kedua teks adalah ....",
+    "options": [
+      "Kedua tempat membagikan seluruh rincian lewat bunyi kentongan.",
+      "Warga Desa Lembah mendapat penjelasan di balai desa, sedangkan warga Anggrek menerima rincian melalui pesan.",
+      "Warga Anggrek harus datang ke balai desa sebelum membaca tugas.",
+      "Di Desa Lembah, warga membalas pesan telepon untuk mengetahui tugas."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Bedakan tanda awal pemberitahuan dengan tempat atau media penjelasan tugas.",
+    "pembahasan": "Kentongan menjadi tanda agar warga Desa Lembah berkumpul dan mendengar penjelasan. Pesan di Anggrek sudah memuat pembagian tugas sehingga rincian diperoleh melalui pesan, dengan balasan untuk pertanyaan tambahan.",
+    "strategy": "Lacak urutan pemberitahuan hingga penerimaan rincian pada setiap teks.",
+    "check": "Kode2054; kunci B; tidak menganggap bunyi kentongan memuat semua rincian."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nLaporan pengamatan: Di halaman yang terbuka, genangan kecil mengering sebelum tengah hari. Hari itu matahari bersinar terik dan tidak turun hujan.\n\nTeks II\nCatatan perjalanan: Aku singgah di lorong rumah yang teduh. Genangan kecil sejak pagi masih terlihat saat makan siang. Angin di lorong itu hampir tidak terasa dan cuaca di luar cerah.",
+    "pertanyaan": "Perbandingan keadaan yang paling didukung kedua teks adalah ....",
+    "options": [
+      "Genangan di tempat terbuka bertahan lebih lama daripada di lorong.",
+      "Kedua teks membuktikan seluruh genangan selalu kering sebelum siang.",
+      "Genangan di tempat terik lebih cepat hilang daripada genangan di tempat teduh yang diceritakan.",
+      "Genangan di lorong muncul karena hujan turun saat makan siang."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Batasi simpulan pada dua pengamatan yang diberikan.",
+    "pembahasan": "Genangan pada halaman terik mengering sebelum tengah hari, sedangkan di lorong teduh masih ada saat makan siang. Ini mendukung perbandingan dua keadaan tersebut, bukan hukum tentang seluruh genangan atau kepastian satu penyebab.",
+    "strategy": "Bandingkan hasil pengamatan sambil menjaga batas cakupan simpulan.",
+    "check": "Kode2055; kunci C; tidak menuntut klaim sebab tunggal karena ukuran awal tidak dirinci."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nPoster: Ayo bergabung dalam kelas merajut pemula! Benang dan jarum disediakan. Peserta akan belajar membuat alas gelas. Daftarkan diri sebelum Jumat di rumah baca.\n\nTeks II\nLaporan: Kelas merajut pemula di rumah baca diikuti dua belas peserta. Pada pertemuan pertama, mereka berlatih membuat simpul. Sebagian peserta baru menyelesaikan alas gelas pada pertemuan ketiga.",
+    "pertanyaan": "Apa perbedaan tujuan utama kedua teks?",
+    "options": [
+      "Teks I melaporkan hasil, Teks II mengajak mendaftar.",
+      "Kedua teks terutama mengajarkan langkah membuat simpul.",
+      "Kedua teks mengumumkan pembatalan kelas merajut.",
+      "Teks I mengajak mengikuti kegiatan, Teks II melaporkan pelaksanaannya."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan ajakan mendaftar dan informasi tentang kejadian yang telah berlangsung.",
+    "pembahasan": "Poster mengajak pembaca mendaftar serta menyebut fasilitas. Laporan menyampaikan peserta dan perkembangan belajar setelah kelas berlangsung. Menyebut simpul tidak berarti laporan berisi langkah merajut.",
+    "strategy": "Kenali tindakan yang diharapkan dari pembaca dan waktu peristiwa dalam teks.",
+    "check": "Kode2056; kunci D; fungsi ajakan dan laporan dibedakan berdasarkan isi."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nRombongan kelas enam memilih berjalan kaki ke museum yang berjarak dekat. Guru membagi siswa menjadi kelompok kecil dan meminta setiap kelompok membawa kantong sampah sendiri.\n\nTeks II\nRombongan kelas lima naik bus ke kebun raya di luar kota. Sebelum berangkat, guru membagi siswa ke dalam kelompok kecil dan menunjuk seorang pendamping untuk tiap kelompok.",
+    "pertanyaan": "Kesamaan pengaturan rombongan yang didukung kedua teks adalah ....",
+    "options": [
+      "Siswa dibagi menjadi kelompok kecil untuk mengikuti perjalanan.",
+      "Setiap kelompok di kedua rombongan membawa kantong sampah.",
+      "Kedua rombongan menggunakan bus karena tujuan berada di luar kota.",
+      "Setiap kelompok di kedua rombongan disebut memiliki seorang pendamping."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Pilih pengaturan yang dinyatakan dalam kedua teks, bukan yang hanya masuk akal dilakukan.",
+    "pembahasan": "Kedua guru membagi siswa dalam kelompok kecil. Kantong sampah hanya disebut pada Teks I, sedangkan pendamping per kelompok hanya dinyatakan dalam Teks II. Kendaraan dan tujuan juga berbeda.",
+    "strategy": "Pisahkan bukti tertulis dari kebiasaan perjalanan yang mungkin diketahui pembaca.",
+    "check": "Kode2057; kunci A; opsi D tidak dianggap benar hanya karena lazim ada pendamping."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nDalam cerita panggung, Kancil menyeberang sungai dengan menghitung buaya yang berbaris. Setelah sampai di seberang, ia melompat pergi dan meninggalkan buaya yang merasa ditipu.\n\nTeks II\nDalam cerita bergambar, Kancil meminta izin kepada buaya untuk menumpang lewat. Sebagai imbalan, ia menunjukkan tempat buah jatuh di tepi sungai. Keduanya berpisah tanpa bertengkar.",
+    "pertanyaan": "Perubahan cara Kancil mencapai tujuannya pada Teks II dibandingkan Teks I adalah ....",
+    "options": [
+      "Dari meminta izin menjadi menyembunyikan tujuan dengan tipuan.",
+      "Dari memperdaya buaya menjadi membuat kesepakatan yang memberi imbalan.",
+      "Dari menyeberang sungai menjadi menolak menyeberang sama sekali.",
+      "Dari bekerja sama menjadi meninggalkan buaya yang merasa ditipu."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Bandingkan hubungan Kancil dengan buaya setelah ia sampai di seberang.",
+    "pembahasan": "Buaya pada Teks I merasa ditipu. Pada Teks II ada permintaan izin dan imbalan berupa informasi tempat buah. Karena itu, cara Kancil berubah dari memperdaya menjadi bersepakat.",
+    "strategy": "Bandingkan tindakan tokoh dan akibatnya terhadap tokoh lain.",
+    "check": "Kode2058; kunci B; tidak menilai seluruh sifat Kancil di luar dua versi ini."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nCara menanam kacang: Rendam biji semalam. Letakkan biji pada kapas lembap di wadah terbuka. Periksa setiap hari dan tambahkan sedikit air jika kapas mulai kering.\n\nTeks II\nCatatan kelompok Lusi: Kami merendam biji semalam lalu meletakkannya pada kapas. Pada hari kedua kapas dibiarkan kering karena kami lupa memeriksa. Biji belum menunjukkan akar saat kelompok lain mulai melihat akar kecil.",
+    "pertanyaan": "Perbedaan pelaksanaan yang dapat ditemukan dengan membandingkan kedua teks adalah ....",
+    "options": [
+      "Kelompok Lusi tidak merendam biji seperti petunjuk.",
+      "Petunjuk meminta kapas kering, tetapi kelompok Lusi membasahinya terus.",
+      "Kelompok Lusi melewatkan pemeriksaan kelembapan harian yang dianjurkan.",
+      "Petunjuk meminta wadah tertutup, tetapi kelompok Lusi memakai wadah terbuka."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Cocokkan langkah yang dianjurkan dengan kejadian yang dilaporkan kelompok.",
+    "pembahasan": "Kedua teks menyebut perendaman. Perbedaan yang jelas ialah anjuran pemeriksaan harian dan penambahan air tidak dijalankan sehingga kapas kering. Teks II tidak menyebut jenis penutup wadah.",
+    "strategy": "Tandai langkah yang sama, kemudian cari penyimpangan yang benar-benar dilaporkan.",
+    "check": "Kode2059; kunci C; tidak menyimpulkan keadaan penutup wadah yang tidak dijelaskan."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nPuisi\nDi ujung dermaga aku menunggu,\nperahu Ayah masih jauh.\nOmbak kecil menghitung rindu,\nsenja perlahan menjadi teduh.\n\nTeks II\nCerita\nAku berlari ke dermaga ketika perahu Ayah merapat. Ayah turun membawa tas lusuh. Kami tertawa saat ia menunjukkan kerang kecil yang disimpannya untukku.",
+    "pertanyaan": "Perbandingan situasi dan perasaan pada kedua teks yang paling tepat adalah ....",
+    "options": [
+      "Keduanya menggambarkan tokoh kecewa karena Ayah tidak pernah pulang.",
+      "Teks I menggambarkan pertemuan gembira, Teks II menggambarkan penantian sedih.",
+      "Keduanya hanya berisi petunjuk menaiki perahu di dermaga.",
+      "Teks I menonjolkan kerinduan saat menunggu, Teks II kegembiraan ketika bertemu."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Hubungkan posisi perahu dengan kata rindu dan tindakan tertawa.",
+    "pembahasan": "Pada puisi perahu masih jauh dan tokoh menunggu dengan rindu. Dalam cerita perahu sudah merapat dan tokoh tertawa bersama Ayah. Bentuk teks berbeda, tetapi keduanya dapat dibandingkan melalui situasi dan emosi.",
+    "strategy": "Gunakan petunjuk peristiwa dan pilihan kata untuk membandingkan suasana.",
+    "check": "Kode2060; kunci D; tidak menambahkan kepastian Ayah tidak pulang."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nBu Hana membuka layanan perbaikan tas. Pelanggan diminta menunjukkan bagian yang rusak. Bu Hana menjelaskan biaya sebelum memperbaiki agar pelanggan dapat memutuskan.\n\nTeks II\nPak Joko menjahit sepatu yang solnya terlepas. Setelah memeriksa kerusakan, ia memberi perkiraan biaya. Pekerjaan baru dimulai jika pemilik sepatu menyetujuinya.",
+    "pertanyaan": "Prinsip pelayanan yang sama dalam kedua teks adalah ....",
+    "options": [
+      "Pelanggan diberi informasi biaya sebelum pekerjaan dilakukan.",
+      "Semua barang rusak diperbaiki tanpa biaya.",
+      "Biaya baru diberitahukan setelah pekerjaan selesai.",
+      "Pekerjaan dimulai tanpa pemeriksaan kerusakan."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan urutan pemeriksaan, pemberitahuan biaya, dan keputusan pelanggan.",
+    "pembahasan": "Bu Hana dan Pak Joko sama-sama menyampaikan biaya sebelum mengerjakan perbaikan. Dengan demikian pelanggan memiliki kesempatan memutuskan, meskipun barang yang diperbaiki berbeda.",
+    "strategy": "Cari prinsip umum dari urutan tindakan pada dua layanan.",
+    "check": "Kode2061; kunci A; tidak mengasumsikan harga pasti sama atau jasa gratis."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nBerita sekolah: Klub sains menguji tiga jenis kertas untuk menyaring air keruh. Laporan mereka mencatat bahwa hasil saringan tampak lebih jernih, tetapi air itu tidak dinyatakan aman untuk diminum.\n\nTeks II\nPesan di papan kelas: Air yang terlihat jernih belum tentu aman diminum. Untuk kegiatan minum bersama, gunakan air minum yang memang disediakan sekolah, bukan air hasil percobaan.",
+    "pertanyaan": "Bagaimana Teks II melengkapi Teks I?",
+    "options": [
+      "Teks II membuktikan seluruh kertas dapat membuat air aman diminum.",
+      "Teks II menegaskan bahwa kejernihan hasil percobaan tidak cukup menjadi alasan untuk meminumnya.",
+      "Teks II membantah bahwa hasil penyaringan dapat terlihat lebih jernih.",
+      "Teks II memberikan rincian merek tiga jenis kertas yang diuji."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Bedakan penampakan air dari keterangan tentang keamanannya.",
+    "pembahasan": "Teks I hanya melaporkan kejernihan visual tanpa klaim aman diminum. Teks II memberi batas pemanfaatannya: jangan meminum air percobaan hanya karena jernih. Ini melengkapi, bukan membantah, hasil pengamatan.",
+    "strategy": "Cari informasi tambahan yang membatasi penafsiran hasil laporan.",
+    "check": "Kode2062; kunci B; keselamatan didasarkan langsung pada isi kedua teks."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nKelas A mencoba antre dengan nomor kertas selama tiga hari. Siswa tidak lagi berdesakan di depan meja peminjaman alat. Namun, beberapa nomor tercecer sehingga petugas harus menuliskannya lagi.\n\nTeks II\nKelas B mencoba antre dengan daftar nama di papan selama tiga hari. Siswa menunggu sampai namanya dipanggil. Mereka tidak memakai nomor kertas, tetapi siswa yang berdiri jauh kesulitan membaca urutan namanya.",
+    "pertanyaan": "Pilih semua perbandingan yang didukung laporan kedua kelas.",
+    "options": [
+      "Kedua kelas mencoba cara mengatur giliran selama tiga hari.",
+      "Cara Kelas A tidak mempunyai kendala karena siswa tidak berdesakan.",
+      "Kelas B memakai daftar nama, sedangkan Kelas A memakai nomor kertas.",
+      "Kendala Kelas A berkaitan dengan nomor tercecer, sedangkan Kelas B dengan keterbacaan dari jauh."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Hasil yang baik tidak berarti suatu cara bebas dari kendala.",
+    "pembahasan": "Kedua uji berlangsung tiga hari. Media pengatur giliran berbeda dan keduanya memiliki kendala tersendiri. Karena nomor Kelas A tercecer, klaim bahwa cara itu tanpa kendala tidak benar.",
+    "strategy": "Pisahkan durasi uji, media yang dipakai, manfaat, dan kendalanya.",
+    "check": "Kode2063; MA tiga jawaban A,C,D; B mengabaikan masalah nomor tercecer."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nPengrajin Mira memakai daun pandan yang dikeringkan untuk membuat tikar. Ia menganyam helai daun dengan pola selang-seling. Tikar dijual setelah tepinya dirapikan.\n\nTeks II\nPengrajin Ranu membuat keranjang dari bilah bambu. Bilah disilangkan dan dianyam hingga membentuk wadah. Pegangan dipasang setelah badan keranjang selesai.",
+    "pertanyaan": "Pilih semua persamaan yang benar-benar dinyatakan pada kedua teks.",
+    "options": [
+      "Keduanya menggunakan daun pandan yang dikeringkan.",
+      "Keduanya membentuk benda dengan teknik menganyam.",
+      "Keduanya memasang pegangan sebelum produk selesai.",
+      "Keduanya menjual hasil karya setelah merapikan tepinya."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Persamaan harus disebut pada kedua teks; jangan menebak kegiatan penjualan Ranu.",
+    "pembahasan": "Teknik menganyam terdapat pada kedua teks. Pandan, perapian tepi sebelum penjualan, dan pegangan merupakan rincian yang tidak berlaku atau tidak dinyatakan pada keduanya. Karena itu hanya B benar meskipun bentuknya pilihan majemuk.",
+    "strategy": "Verifikasi setiap unsur kalimat, bukan hanya kesamaan topik kerajinan.",
+    "check": "Kode2064; MA satu jawaban B; jumlah benar sengaja tidak selalu dua atau tiga."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nSinta mengusulkan agar siswa membawa bekal buah potong. Alasannya, waktu istirahat singkat dan buah siap dimakan lebih praktis. Ia mengingatkan agar wadah bekal dicuci bersih.\n\nTeks II\nYoga lebih memilih membawa buah utuh yang sudah dicuci. Menurutnya, kulit buah membantu menjaga bagian dalam selama perjalanan. Ia tetap mengingatkan teman untuk mencuci tangan sebelum makan.",
+    "pertanyaan": "Pilih semua perbandingan yang tepat mengenai kedua usul.",
+    "options": [
+      "Kedua usul berkaitan dengan membawa buah sebagai bekal.",
+      "Sinta mengutamakan perlindungan kulit buah, Yoga kepraktisan buah potong.",
+      "Keduanya melarang siswa mencuci buah atau wadah.",
+      "Pilihan bentuk buah berbeda, tetapi keduanya memuat perhatian terhadap kebersihan."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "clue": "Perhatikan alasan pemilihan bentuk buah dan pesan kebersihan yang berbeda.",
+    "pembahasan": "Sinta memilih buah potong karena praktis dan menekankan wadah bersih. Yoga memilih buah utuh karena perlindungan kulit dan mengingatkan cuci tangan. Keduanya membahas bekal buah serta kebersihan, tetapi alasannya tidak boleh ditukar.",
+    "strategy": "Pasangkan setiap pendapat dengan alasan milik penuturnya.",
+    "check": "Kode2065; MA dua jawaban A,D; B menukar alasan kedua tokoh."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nKelompok Tari Pesisir berlatih di pendapa setiap sore. Ketika hujan disertai angin, lantai pendapa menjadi basah dan latihan dihentikan. Pelatih meminta anggota mengulang gerak tangan di rumah.\n\nTeks II\nKelompok Tari Bukit berlatih di ruang kelas yang mejanya sudah disisihkan. Hujan sore tidak menghentikan latihan, tetapi ruang yang sempit membuat gerak berpindah tempat harus dilakukan bergantian.",
+    "pertanyaan": "Pilih semua simpulan perbandingan yang sesuai.",
+    "options": [
+      "Kedua tempat latihan memiliki keterbatasan yang memengaruhi pelaksanaan latihan.",
+      "Kelompok Pesisir berhenti ketika lantai basah, sedangkan kelompok Bukit masih dapat berlatih saat hujan.",
+      "Kendala yang disebut pada kedua teks sama-sama berupa hujan yang membasahi lantai kelas.",
+      "Gerak tangan di rumah dan gerak berpindah bergantian merupakan penyesuaian terhadap kendala masing-masing."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "clue": "Cari hubungan antara keadaan tempat dan perubahan cara latihan.",
+    "pembahasan": "Pendapa terdampak hujan berangin sehingga latihan dihentikan dan tugas dialihkan ke rumah. Kelas tetap bisa dipakai, tetapi gerak berpindah diatur bergantian karena sempit. Kendala dan penyesuaiannya berbeda.",
+    "strategy": "Hubungkan kendala dengan tanggapan pada tiap kelompok sebelum membandingkan.",
+    "check": "Kode2066; MA tiga jawaban A,B,D; C menyamakan penyebab yang berbeda."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nDi pasar pagi, Ibu membeli sayur dari pedagang yang menimbang pesanan saat pembeli datang. Ibu dapat meminta jumlah sesuai kebutuhan. Antrean lebih panjang ketika banyak pembeli datang bersamaan.\n\nTeks II\nDi kios dekat rumah, sayur sudah dibungkus dengan berat yang sama. Ayah tinggal memilih bungkus dan membayar. Ia membeli dua bungkus meskipun kebutuhannya sedikit lebih banyak dari satu bungkus.",
+    "pertanyaan": "Nilai setiap perbandingan sebagai Didukung atau Tidak didukung oleh kedua teks.",
+    "options": [
+      "Teks I menunjukkan jumlah pesanan lebih mudah disesuaikan dengan kebutuhan.",
+      "Teks II memungkinkan pembeli langsung memilih sayur yang sudah dibungkus.",
+      "Kedua teks menyatakan harga sayur di kios lebih murah daripada di pasar.",
+      "Sayur Teks I ditimbang saat dipesan, sedangkan sayur Teks II telah dibagi dalam bungkus."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Didukung",
+      "Tidak didukung",
+      "Didukung"
+    ],
+    "clue": "Kecepatan memilih atau ukuran bungkus tidak dengan sendirinya menjelaskan harga.",
+    "pembahasan": "Pasar melayani penimbangan sesuai kebutuhan. Kios menyediakan bungkus dengan berat sama yang langsung dipilih. Tidak ada informasi harga, sehingga perbandingan murah tidak didukung.",
+    "strategy": "Pisahkan perbandingan sistem penjualan dari dugaan tentang harga.",
+    "check": "Kode2067; kategori 3 Didukung/1 Tidak didukung; C tidak mempunyai bukti harga."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nPemandu museum menjelaskan bahwa perahu kayu dalam ruang pamer dahulu digunakan nelayan mengangkut hasil tangkapan. Pengunjung dilarang menyentuhnya karena beberapa bagiannya rapuh.\n\nTeks II\nDalam lokakarya, peserta memakai model perahu baru dari kayu ringan. Mereka boleh memegang dan memindahkan model untuk mempelajari bentuk lambung. Model itu dibuat khusus untuk kegiatan belajar.",
+    "pertanyaan": "Tentukan Tepat atau Tidak tepat untuk setiap pernyataan.",
+    "options": [
+      "Kedua perahu boleh disentuh karena sama-sama terbuat dari kayu.",
+      "Perahu Teks I dibuat khusus untuk lokakarya, sedangkan model Teks II pernah dipakai nelayan.",
+      "Perbedaan aturan menyentuh berkaitan dengan kondisi dan fungsi benda yang berbeda.",
+      "Larangan menyentuh dalam Teks I membuktikan pengunjung tidak boleh mempelajari perahu."
+    ],
+    "categories": [
+      "Tepat",
+      "Tidak tepat"
+    ],
+    "answers": [
+      "Tidak tepat",
+      "Tidak tepat",
+      "Tepat",
+      "Tidak tepat"
+    ],
+    "clue": "Bedakan benda peninggalan yang rapuh dengan model belajar yang baru dibuat.",
+    "pembahasan": "Perahu museum rapuh dan dahulu dipakai nelayan; model lokakarya dibuat agar dapat dipegang untuk belajar. Kesamaan bahan tidak berarti aturan sama. Larangan menyentuh juga bukan larangan mempelajari.",
+    "strategy": "Hubungkan aturan dengan alasan serta fungsi benda pada tiap teks.",
+    "check": "Kode2068; kategori 1 Tepat/3 Tidak tepat; C merangkum alasan lintasteks."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nLaporan tim merah: Kami menyiapkan drama dengan membagi peran sejak awal. Saat satu anggota tidak hadir, tidak ada yang hafal dialognya sehingga latihan terhenti.\n\nTeks II\nLaporan tim biru: Setiap pemain tetap mempunyai peran utama. Namun, kami juga membaca seluruh naskah bersama. Saat seorang pemain sakit, pemain lain dapat membacakan dialognya agar latihan berlanjut.",
+    "pertanyaan": "Kategorikan pernyataan berikut sebagai Sesuai atau Tidak sesuai.",
+    "options": [
+      "Kedua tim tetap memiliki pembagian peran.",
+      "Teks II menunjukkan manfaat mengenal naskah di luar dialog peran sendiri.",
+      "Teks I membuktikan pembagian peran selalu membuat latihan gagal.",
+      "Kedua tim menghentikan latihan karena tidak ada pengganti yang bisa membaca dialog."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Jangan mengubah satu kejadian menjadi aturan yang berlaku selalu.",
+    "pembahasan": "Kedua tim membagi peran. Membaca naskah bersama membantu tim biru menggantikan pembacaan dialog saat ada pemain sakit. Tim merah mengalami hambatan, tetapi kejadian itu tidak membuktikan semua pembagian peran akan gagal.",
+    "strategy": "Bandingkan persiapan dan dampaknya dengan menghindari simpulan mutlak.",
+    "check": "Kode2069; kategori 2/2; C ditolak karena generalisasi, D bertentangan dengan kelanjutan latihan tim biru."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nDi taman kota, papan bertuliskan nama burung dipasang dekat pohon. Pengunjung dapat membaca ciri-cirinya, tetapi burung liar tidak selalu muncul saat pengunjung datang.\n\nTeks II\nDi ruang belajar alam, rekaman suara dan foto burung ditampilkan pada layar. Pengunjung dapat melihat gambar kapan pun ruang dibuka, tetapi tidak menyaksikan burung bergerak langsung di habitatnya.",
+    "pertanyaan": "Tentukan Didukung atau Tidak didukung untuk perbandingan berikut.",
+    "options": [
+      "Kedua tempat memberikan informasi tentang burung.",
+      "Teks I memberi peluang melihat burung langsung, tetapi kemunculannya tidak terjamin.",
+      "Teks II menyediakan foto yang bisa dilihat selama ruang dibuka, bukan burung hidup di habitatnya.",
+      "Kedua teks menyatakan bahwa semua jenis burung pasti dapat dilihat langsung."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Didukung",
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Bedakan tersedianya media belajar dengan kepastian melihat hewan hidup.",
+    "pembahasan": "Taman dan ruang belajar sama-sama memberi informasi burung melalui media berbeda. Taman memungkinkan pengamatan langsung yang tidak pasti; ruang belajar menyediakan gambar dan suara, bukan perjumpaan burung di habitatnya.",
+    "strategy": "Bandingkan sumber informasi serta batas pengalaman yang ditawarkan.",
+    "check": "Kode2070; kategori 3/1; D melebihkan kepastian dan cakupan kedua teks."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nPanitia menyebut program botol isi ulang berhasil karena selama pekan uji coba jumlah gelas sekali pakai di tempat sampah kantin turun dari empat kantong menjadi dua kantong. Pada pekan itu, dua kelas sedang mengikuti kegiatan di luar sekolah. Jumlah siswa yang membeli minuman tidak dicatat.\n\nTeks II\nTim pemeriksa menyarankan menghitung gelas yang dibuang untuk setiap seratus pembeli minuman. Mereka juga meminta perbandingan dilakukan pada pekan dengan jumlah kelas yang hadir serupa. Dengan cara itu, perubahan kebiasaan lebih mudah dibedakan dari perubahan jumlah pembeli.",
+    "pertanyaan": "Penilaian paling kuat terhadap klaim keberhasilan panitia setelah membaca kedua teks adalah ....",
+    "options": [
+      "Program pasti gagal karena ada dua kelas yang tidak hadir.",
+      "Penurunan sampah pasti seluruhnya disebabkan botol isi ulang.",
+      "Penurunan sampah menjanjikan, tetapi belum cukup untuk memastikan perubahan kebiasaan tanpa memperhitungkan jumlah pembeli.",
+      "Jumlah kantong sampah tidak memiliki hubungan apa pun dengan pemakaian gelas."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Cari faktor lain yang dapat membuat sampah berkurang, lalu gunakan saran pengukuran Teks II.",
+    "pembahasan": "Sampah berkurang, tetapi pembeli mungkin juga berkurang karena dua kelas keluar. Teks II menawarkan pembanding per seratus pembeli dan kehadiran serupa. Maka keberhasilan belum dapat dipastikan hanya dari kantong sampah, tetapi juga belum terbukti gagal.",
+    "strategy": "Uji klaim dengan kemungkinan penjelasan lain dan kebutuhan data pembanding.",
+    "check": "Kode2071; kunci C; inferensi mengintegrasikan faktor kehadiran dan saran ukuran per pembeli."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nDalam rapat, pengurus mengusulkan semua tugas rumah dikirim melalui aplikasi agar kertas berkurang. Contoh dari kelas enam A menunjukkan pengumpulan lebih cepat pada pekan pertama. Namun, laporan contoh itu tidak mencatat siswa yang memakai telepon bersama anggota keluarga.\n\nTeks II\nSurat orang tua menyatakan bahwa beberapa anak baru dapat memakai telepon keluarga setelah malam. Mereka mendukung pengurangan kertas, tetapi meminta pilihan mengumpulkan di sekolah atau tenggat yang tidak bergantung pada jam penggunaan telepon.",
+    "pertanyaan": "Keputusan yang paling mempertimbangkan bukti dan keterbatasan kedua teks adalah ....",
+    "options": [
+      "Mewajibkan aplikasi dengan tenggat sore karena satu kelas sudah lebih cepat.",
+      "Menghapus semua tugas rumah karena telepon tidak tersedia setiap saat.",
+      "Menolak pengurangan kertas karena orang tua menentang tujuan program.",
+      "Menguji pengumpulan melalui aplikasi sambil menyediakan cara di sekolah dan menilai kendala akses sebelum memperluasnya."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Pertahankan manfaat yang dilaporkan tanpa mengabaikan kelompok yang belum tercatat.",
+    "pembahasan": "Laporan awal memberi alasan mencoba aplikasi, tetapi belum memperhitungkan akses telepon bersama. Orang tua mendukung tujuan sambil meminta pilihan. Uji dengan alternatif dan penilaian akses memadukan manfaat serta batas bukti kedua teks.",
+    "strategy": "Susun keputusan yang menanggapi manfaat, kekurangan data, dan kebutuhan pihak terdampak.",
+    "check": "Kode2072; kunci D; tidak menyamakan keberatan cara pelaksanaan dengan penolakan tujuan."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nCatatan penjaga taman: Lampu di dekat kolam dimatikan lebih awal selama empat malam. Pada malam-malam itu, lebih banyak kunang-kunang terlihat dari bangku pengamatan. Penjaga menduga cahaya lampu biasanya membuat kunang-kunang sulit terlihat. Ia tidak menghitung jumlah kunang-kunang di seluruh taman.\n\nTeks II\nCatatan klub alam: Banyaknya kunang-kunang yang terlihat tidak selalu sama dengan banyaknya kunang-kunang yang hidup di suatu tempat. Cahaya sekitar dan posisi pengamat dapat mengubah kemudahan melihatnya. Pengamatan berulang dari posisi yang sama membantu membandingkan keterlihatan.",
+    "pertanyaan": "Simpulan lintasteks yang paling dapat dipertanggungjawabkan adalah ....",
+    "options": [
+      "Lampu yang dimatikan mungkin meningkatkan keterlihatan kunang-kunang, tetapi catatan itu belum membuktikan populasinya bertambah.",
+      "Mematikan lampu selama empat malam pasti melahirkan kunang-kunang baru.",
+      "Karena jumlah seluruh taman tidak dihitung, catatan penjaga tidak memuat pengamatan apa pun.",
+      "Teks II membuktikan bahwa penjaga salah melihat kunang-kunang di dekat kolam."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bedakan perubahan yang terlihat dari perubahan jumlah hewan yang sebenarnya.",
+    "pembahasan": "Penjaga mencatat lebih banyak kunang-kunang terlihat, bukan pertambahan populasi. Teks II menjelaskan keterlihatan dipengaruhi cahaya dan posisi. Jadi dugaan perubahan keterlihatan masuk akal, sedangkan pertambahan populasi belum terbukti.",
+    "strategy": "Periksa apakah simpulan memakai ukuran yang sama dengan data yang dikumpulkan.",
+    "check": "Kode2073; kunci A; menggabungkan cakupan pengamatan dan batas makna jumlah terlihat."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nDalam cerita, Lintang tidak menyerahkan gambar kelompok pada hari yang dijanjikan. Temannya menuduh ia tidak peduli. Lintang hanya menunduk dan berkata, 'Besok kubawa.' Keesokan harinya ia datang dengan gambar utuh, sementara ujung lengan bajunya masih bernoda lumpur.\n\nTeks II\nCatatan harian Lintang: Kemarin air masuk ke rumah. Aku memindahkan kotak gambar kelompok ke rak tinggi sebelum membantu Ibu mengangkat barang. Aku tidak sempat menuju rumah ketua kelompok. Gambarnya selamat, tetapi aku belum menjelaskan kejadian itu kepada teman-teman.",
+    "pertanyaan": "Bagaimana Teks II mengubah penafsiran terhadap Lintang dalam Teks I?",
+    "options": [
+      "Teks II membuktikan Lintang sengaja merusak gambar agar tidak perlu mengumpulkannya.",
+      "Teks II memberi alasan keterlambatan dan bukti usaha menjaga tugas, sehingga tuduhan tidak peduli menjadi kurang berdasar.",
+      "Teks II membuktikan teman-teman sudah mengetahui banjir sebelum menuduh Lintang.",
+      "Teks II menghapus fakta bahwa Lintang terlambat menyerahkan gambar."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Informasi baru dapat mengubah penilaian motif tanpa mengubah fakta keterlambatan.",
+    "pembahasan": "Catatan harian menjelaskan keadaan rumah dan tindakan menyelamatkan gambar. Hal itu melemahkan tafsir tidak peduli, tetapi tidak menghapus keterlambatan. Teman-teman belum mendapat penjelasan, sehingga pengetahuan mereka tidak boleh disamakan dengan pengetahuan pembaca.",
+    "strategy": "Pisahkan fakta kejadian, motif tokoh, dan informasi yang dimiliki masing-masing pihak.",
+    "check": "Kode2074; kunci B; inferensi lintasteks tentang motif didukung penyelamatan gambar dan belum adanya penjelasan."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nTim majalah ingin memuat kisah Pak Surya sebagai penjaga mata air. Dalam wawancara, beliau berkata bahwa warga dahulu bergiliran membersihkan saluran. Ia mengusulkan kerja bakti dimulai lagi. Tim menulis judul sementara: 'Pak Surya Sendirian Menyelamatkan Mata Air'.\n\nTeks II\nArsip foto kampung memperlihatkan banyak warga membersihkan saluran pada beberapa tahun berbeda. Keterangan foto menyebut Pak Surya sebagai pengatur jadwal pada salah satu tahun. Arsip tidak menjelaskan seluruh penyebab perubahan aliran mata air.",
+    "pertanyaan": "Perbaikan judul yang paling setia pada gabungan bukti kedua teks adalah ....",
+    "options": [
+      "Pak Surya Terbukti Satu-satunya Penyebab Air Kembali Mengalir",
+      "Warga Tidak Pernah Terlibat dalam Perawatan Mata Air",
+      "Pak Surya dan Kerja Bersama Warga Merawat Saluran Mata Air",
+      "Arsip Membuktikan Semua Masalah Mata Air Telah Selesai"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Judul perlu mengakui peran tokoh tanpa menghapus kontribusi yang dibuktikan sumber lain.",
+    "pembahasan": "Wawancara menyebut giliran warga, sedangkan foto menunjukkan banyak warga dan peran Pak Surya mengatur jadwal. Judul kerja bersama didukung keduanya. Tidak ada bukti ia satu-satunya penyebab aliran pulih atau seluruh masalah selesai.",
+    "strategy": "Uji setiap kata kuat dalam judul terhadap bukti dari lebih dari satu sumber.",
+    "check": "Kode2075; kunci C; judul dibatasi pada perawatan saluran, bukan klaim sebab pemulihan mata air."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Teks I\nPanitia pertunjukan memilih halaman karena mampu menampung seluruh keluarga siswa. Pengalaman tahun lalu menunjukkan ruang serbaguna tidak cukup menampung semua tamu sekaligus. Panitia ingin semua keluarga mendapat kesempatan menonton.\n\nTeks II\nPrakiraan setempat menyebut kemungkinan hujan pada sore pertunjukan. Tim perlengkapan melaporkan bahwa alat suara tidak boleh terkena air. Ruang serbaguna dapat dipakai dengan membagi penonton menjadi dua sesi, tetapi pemain perlu beristirahat di antara sesi.",
+    "pertanyaan": "Rencana paling kuat berdasarkan tujuan Teks I dan kendala Teks II adalah ....",
+    "options": [
+      "Tetap di halaman tanpa rencana cadangan karena kapasitas lebih penting daripada keselamatan alat.",
+      "Membatasi undangan hanya untuk satu keluarga tanpa mempertimbangkan tujuan panitia.",
+      "Memindahkan acara ke ruang serbaguna dalam satu sesi dengan jumlah tamu tetap.",
+      "Menyiapkan dua sesi di ruang serbaguna dengan jeda pemain agar semua keluarga tetap berkesempatan menonton dan alat terlindung."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Cari rencana yang memenuhi tujuan keikutsertaan sekaligus menanggapi cuaca, kapasitas, dan kebutuhan pemain.",
+    "pembahasan": "Halaman memadai untuk kapasitas tetapi menghadapi risiko hujan bagi alat. Ruang serbaguna dalam dua sesi mengatasi kapasitas; jeda memenuhi kebutuhan pemain. Rencana ini mempertahankan kesempatan bagi seluruh keluarga tanpa mengabaikan kendala.",
+    "strategy": "Gabungkan tujuan, batas kapasitas, risiko, dan syarat pelaksanaan menjadi satu keputusan.",
+    "check": "Kode2076; kunci D; integrasi empat unsur lintasteks, bukan sekadar memilih lokasi tertutup."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nLaporan uji bangku baca: Selama lima hari, pojok dekat jendela paling sering dipilih siswa. Pengurus menyimpulkan bahwa semua siswa menyukai tempat terang. Laporan hanya menghitung jumlah penggunaan tiap bangku; alasan siswa dan jam kunjungan tidak ditanyakan.\n\nTeks II\nWawancara lanjutan: Beberapa siswa memilih jendela karena dekat rak komik. Dua siswa memilihnya pada pagi hari karena sejuk, tetapi menghindarinya saat siang terasa panas. Ada pula siswa yang memilih sudut lain karena lebih sunyi.",
+    "pertanyaan": "Pilih semua penilaian yang dapat didukung dengan menggabungkan kedua teks.",
+    "options": [
+      "Bangku paling sering dipilih belum membuktikan bahwa semua siswa memilihnya karena terang.",
+      "Wawancara memberi beberapa kemungkinan alasan selain terang yang tidak dicatat dalam laporan awal.",
+      "Karena ada alasan berbeda, jumlah penggunaan bangku dalam Teks I pasti dipalsukan.",
+      "Jam kunjungan layak dicatat karena kenyamanan dekat jendela menurut sebagian siswa berubah antara pagi dan siang."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "clue": "Bedakan data pilihan tempat dari dugaan alasan dan perhatikan perubahan menurut waktu.",
+    "pembahasan": "Laporan awal mengukur penggunaan, bukan alasan seluruh siswa. Wawancara menunjukkan kedekatan komik, kesejukan, panas, dan kesunyian sebagai pertimbangan. Perbedaan alasan tidak membuktikan pemalsuan hitungan, tetapi mendukung pencatatan alasan serta waktu.",
+    "strategy": "Uji lompatan dari data ke klaim dengan informasi tambahan dari sumber kedua.",
+    "check": "Kode2077; MA tiga jawaban A,B,D; C menambahkan tuduhan yang tidak didukung."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Teks I\nSelebaran: Sabun buatan klub sains memakai minyak sisa yang telah diolah dengan pendamping ahli. Karena memanfaatkan limbah, selebaran menyatakan sabun ini pasti cocok untuk semua orang dan tidak mungkin menimbulkan keluhan kulit. Belum ada catatan uji pemakaian yang ditampilkan.\n\nTeks II\nCatatan pendamping: Pemanfaatan minyak sisa menjelaskan asal bahan, bukan jaminan kecocokan bagi setiap pengguna. Sebelum membagikan produk, klub perlu menilai keamanan bersama ahli dan menulis batas penggunaan berdasarkan hasil penilaian. Keluhan pengguna harus dicatat, bukan diabaikan.",
+    "pertanyaan": "Pilih semua tindak lanjut yang paling beralasan setelah membandingkan kedua teks.",
+    "options": [
+      "Mempertahankan jaminan cocok untuk semua orang karena asal bahan sudah disebutkan.",
+      "Mengganti jaminan mutlak dengan informasi yang sesuai hasil penilaian ahli dan batas penggunaan.",
+      "Menganggap semua sabun dari minyak sisa pasti berbahaya tanpa perlu penilaian.",
+      "Meminta bukti penilaian keamanan dan sistem pencatatan keluhan sebelum produk dibagikan."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Asal bahan tidak sama dengan bukti keamanan; hindari pula klaim berbahaya yang sama mutlaknya.",
+    "pembahasan": "Teks II menunjukkan kelemahan jaminan dalam selebaran dan memberi langkah penilaian serta pencatatan. B dan D mengikuti kebutuhan bukti itu. A mempertahankan klaim tanpa bukti, sedangkan C menggantinya dengan klaim negatif yang juga tidak terbukti.",
+    "strategy": "Pilih tindak lanjut yang memperbaiki hubungan klaim dan bukti tanpa membuat kepastian baru.",
+    "check": "Kode2078; MA dua jawaban B,D; tidak mengajarkan proses pembuatan sabun atau mengklaim produk aman."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nCatatan percobaan kebun: Dua petak bayam ditanam pada hari yang sama. Petak A diberi kompos dan disiram pagi-sore. Petak B tidak diberi kompos dan disiram hanya pagi. Setelah dua pekan, daun di petak A tampak lebih lebar. Kelompok menyatakan kompos pasti satu-satunya penyebab perbedaan itu.\n\nTeks II\nSaran guru: Untuk memeriksa pengaruh kompos, bandingkan petak yang mendapat air, cahaya, dan jenis bibit serupa. Bedakan perlakuan komposnya saja. Catat hasil beberapa kali agar simpulan tidak hanya bergantung pada satu pengamatan.",
+    "pertanyaan": "Tentukan Didukung atau Tidak didukung untuk setiap penilaian lintasteks.",
+    "options": [
+      "Klaim satu-satunya penyebab belum kuat karena jadwal penyiraman dua petak juga berbeda.",
+      "Saran guru meminta jumlah air dibedakan bersamaan dengan kompos agar hasil lebih jelas.",
+      "Percobaan lanjutan perlu menyamakan kondisi lain dan membedakan kompos untuk menilai dugaan kelompok.",
+      "Pengamatan berulang yang disarankan guru dapat memperkuat dasar simpulan dibanding hanya satu pengamatan."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Tidak didukung",
+      "Didukung",
+      "Didukung"
+    ],
+    "clue": "Cari lebih dari satu perbedaan perlakuan dalam percobaan awal dan cocokkan dengan saran guru.",
+    "pembahasan": "Percobaan awal mengubah kompos sekaligus jadwal air sehingga sebab tunggal belum dapat dipastikan. Guru meminta kondisi selain kompos serupa dan pengamatan berulang. B justru membalik prinsip perbandingan yang disarankan.",
+    "strategy": "Identifikasi faktor yang berubah, lalu nilai apakah simpulan berhasil memisahkan pengaruhnya.",
+    "check": "Kode2079; kategori 3 Didukung/1 Tidak didukung; penilaian mengintegrasikan rancangan awal dan perbaikan kontrol."
+  },
+  {
+    "topic": "Membandingkan teks",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Teks I\nCerita dari sudut pandang Arga: Aku melihat Bima meninggalkan latihan ansambel sebelum selesai. Kursinya kosong ketika kami memainkan lagu penutup. Aku mengira ia bosan, padahal besok kami tampil. Ia tidak membalas pesanku sampai malam.\n\nTeks II\nPesan Bima kepada pelatih: Saya pulang lebih awal karena diminta mengantar adik ke klinik. Saya menitipkan lembar nada kepada Seno agar bagian saya tetap bisa dilatih. Telepon saya tertinggal di tas Ibu sampai malam. Saya ingin mengulang bagian penutup sebelum tampil besok.",
+    "pertanyaan": "Nilai setiap simpulan berdasarkan hubungan kedua teks sebagai Beralasan atau Tidak beralasan.",
+    "options": [
+      "Kursi kosong dan pesan yang belum dibalas membuktikan Bima tidak ingin ikut tampil.",
+      "Pesan Bima memberi penjelasan alternatif tentang kepulangan dan keterlambatan balasan, serta menunjukkan upaya tetap membantu latihan.",
+      "Teks II membuktikan Arga sudah mengetahui urusan klinik saat ia menduga Bima bosan.",
+      "Karena ada penjelasan Bima, peristiwa meninggalkan latihan lebih awal dalam Teks I pasti tidak terjadi."
+    ],
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "answers": [
+      "Tidak beralasan",
+      "Beralasan",
+      "Tidak beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Pisahkan kejadian yang terlihat Arga, dugaannya, dan informasi yang baru disampaikan Bima.",
+    "pembahasan": "Teks I memuat pengamatan dan dugaan Arga. Teks II tidak menyangkal kepulangan awal, tetapi menjelaskan urusan klinik, telepon yang tertinggal, serta lembar nada yang dititipkan. Ini mendukung penafsiran alternatif tanpa memastikan Arga sudah tahu atau kejadian awal tidak ada.",
+    "strategy": "Bandingkan pengetahuan narator dengan informasi sumber kedua sebelum menilai motif tokoh.",
+    "check": "Kode2080; kategori 1 Beralasan/3 Tidak beralasan; inferensi motif dan batas pengetahuan dipisahkan dari fakta kepergian."
+  }
+]

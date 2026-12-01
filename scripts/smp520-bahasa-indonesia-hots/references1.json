@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+    "access_url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+    "tanggal_akses": "2026-12-01",
+    "fetched_at": "2026-12-01T02:27:32Z",
+    "status": 200,
+    "metode": "Node fetch; membaca content.rendered respons WordPress REST API artikel yang ditemukan melalui endpoint pencarian publik",
+    "bukti_akses": "Respons HTTP 200; judul artikel Contoh Soal AKM Numerasi & Literasi di Asesmen Nasional 2024; keluaran terminal cmd-1796092052109.txt.",
+    "cuplikan_contoh_nyata": [
+      "Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut?",
+      "Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia.",
+      "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?"
+    ],
+    "pemanfaatan": "Mempelajari verifikasi klaim terhadap data, perhatian pada satuan, serta penautan alasan dengan bukti bacaan. Stimulus, pertanyaan, angka, dan opsi bank baru ditulis orisinal; tidak menyalin konteks ikan, tanah liat, atau dekomposisi.",
+    "batasan": "Contoh campuran jenjang dan domain; bukan bukti kalibrasi empiris kesulitan kelas 9. Bentuk kategori baru menggunakan label sesuai tugas, bukan mengadopsi kunci artikel."
+  },
+  {
+    "url": "https://www.ruangguru.com/blog/contoh-soal-akm-literasi-smp",
+    "tanggal_akses": "2026-12-01",
+    "status": 404,
+    "bukti_akses": "Node fetch mengembalikan Page not found; tidak digunakan sebagai contoh soal.",
+    "pemanfaatan": "Tidak dipakai."
+  },
+  {
+    "url": "https://www.ruangguru.com/blog/contoh-soal-akm-smp",
+    "tanggal_akses": "2026-12-01",
+    "status": 404,
+    "bukti_akses": "Node fetch HTTP 404; kemudian penelusuran endpoint pencarian menemukan artikel ID 2842.",
+    "pemanfaatan": "Tidak dipakai."
+  }
+]

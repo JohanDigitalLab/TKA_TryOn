@@ -1,0 +1,940 @@
+[
+  {
+    "kode_induk": 1801,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ketika istirahat, Nala membuka kotak bekalnya. Sendoknya tertinggal di rumah. Ia menatap nasi tanpa menyentuhnya. Sari mengambil sendok cadangan yang masih terbungkus dari tasnya. “Pakai ini saja, belum pernah kupakai,” katanya. Nala tersenyum. “Terima kasih, sekarang aku bisa makan.”",
+    "pertanyaan": "Perasaan Nala setelah menerima sendok Sari adalah ....",
+    "options": [
+      "kecewa karena bekalnya tidak disukai",
+      "lega karena kesulitannya teratasi",
+      "malu karena dimarahi Sari",
+      "iri karena sendok Sari lebih bagus"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan ucapan Nala setelah mendapat bantuan.",
+    "pembahasan": "Nala semula tidak bisa makan karena tidak membawa sendok. Senyum dan ucapannya bahwa ia sekarang bisa makan menunjukkan kelegaan setelah masalahnya teratasi.",
+    "strategy": "Bandingkan keadaan sebelum dan sesudah Sari memberikan sendok.",
+    "check": "Pastikan pilihan menjelaskan perubahan yang benar-benar terjadi, bukan persoalan rasa atau bentuk sendok."
+  },
+  {
+    "kode_induk": 1802,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bima bertugas mengembalikan bola kelas sebelum pulang. Di gerbang, ia melihat bola itu masih berada di dalam tasnya. Teman-temannya sudah berangkat. Bima berbalik ke ruang olahraga dan menyerahkan bola kepada penjaga, meskipun ia harus berjalan sendirian ke halte.",
+    "pertanyaan": "Sifat Bima yang paling tampak melalui tindakannya adalah ....",
+    "options": [
+      "ingin selalu ditemani",
+      "mudah melupakan aturan",
+      "senang mencari pujian",
+      "bertanggung jawab terhadap tugas"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Hubungkan tugas Bima dengan keputusannya kembali ke sekolah.",
+    "pembahasan": "Bima memperbaiki kelalaiannya dengan mengembalikan bola meski teman-temannya sudah pergi. Ia menuntaskan kewajiban tanpa harus ditunggu atau dipuji.",
+    "strategy": "Temukan kewajiban tokoh, lalu lihat tindakan yang dilakukannya ketika sadar belum menuntaskannya.",
+    "check": "Jangan menganggap lupa sesaat sebagai sifat utama apabila tokoh segera memperbaikinya."
+  },
+  {
+    "kode_induk": 1803,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di ruang tunggu puskesmas, Tio duduk sambil meremas ujung bajunya. Ketika perawat memanggil nama adiknya untuk pemeriksaan, Tio berbisik kepada Ibu, “Nanti sakitnya bertambah parah tidak, Bu?” Ibu menggenggam tangannya dan mengajaknya menunggu hasil pemeriksaan.",
+    "pertanyaan": "Perasaan Tio saat menunggu adiknya diperiksa adalah ....",
+    "options": [
+      "khawatir akan keadaan adiknya",
+      "bangga pada pekerjaan perawat",
+      "kesal karena Ibu memegang tangannya",
+      "gembira mendapat giliran pemeriksaan"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Pertanyaan Tio kepada Ibu menyebut hal yang sedang ia pikirkan.",
+    "pembahasan": "Tio mempertanyakan kemungkinan sakit adiknya bertambah parah. Gerak meremas baju mendukung rasa khawatir itu, bukan kegembiraan atau kebanggaan.",
+    "strategy": "Gunakan dialog untuk menjelaskan arti gerak tubuh tokoh.",
+    "check": "Yang diperiksa adalah adik Tio, bukan Tio sendiri."
+  },
+  {
+    "kode_induk": 1804,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laras selesai membaca puisi di depan kelas. Biasanya suaranya hampir tidak terdengar, tetapi kali ini semua baris terdengar sampai bangku belakang. “Latihanmu setiap sore berhasil,” kata Bu Weni. Laras menegakkan bahu dan tersenyum sambil memeluk buku puisinya.",
+    "pertanyaan": "Mengapa Laras merasa bangga?",
+    "options": [
+      "Ia mendapat buku puisi baru dari gurunya.",
+      "Ia tidak perlu berlatih lagi selamanya.",
+      "Usaha latihannya menghasilkan kemajuan.",
+      "Semua temannya gagal membaca puisi."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Cari hubungan antara latihan sore dan penampilan Laras.",
+    "pembahasan": "Keberhasilan Laras terdengar sampai bangku belakang merupakan kemajuan dari kebiasaannya bersuara lirih. Ucapan guru mengaitkan kemajuan itu dengan latihan, sehingga kebanggaannya beralasan.",
+    "strategy": "Cari penyebab perasaan di kejadian sebelum senyum tokoh.",
+    "check": "Bedakan keberhasilan pribadi dari mengalahkan orang lain."
+  },
+  {
+    "kode_induk": 1805,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Reno menemukan penghapus bergambar kapal di bawah meja. “Ini milik siapa?” tanyanya kepada seluruh kelas. Ketika tidak ada yang mengaku, ia meletakkannya di kotak barang temuan, bukan di tempat pensilnya sendiri.",
+    "pertanyaan": "Tindakan Reno menunjukkan bahwa ia ....",
+    "options": [
+      "takut memakai penghapus bergambar",
+      "jujur terhadap barang yang bukan miliknya",
+      "enggan berbicara kepada teman",
+      "ingin menukar penghapusnya sendiri"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan tempat Reno menaruh barang temuan.",
+    "pembahasan": "Reno mencari pemilik penghapus dan menyimpannya di tempat barang temuan. Ia tidak mengambilnya untuk diri sendiri; tindakan ini memperlihatkan kejujuran.",
+    "strategy": "Nilai sifat dari perlakuan tokoh terhadap barang milik orang lain.",
+    "check": "Pertanyaan yang Reno ajukan membantah anggapan bahwa ia enggan berbicara."
+  },
+  {
+    "kode_induk": 1806,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Mira sudah menyiapkan topi untuk kunjungan ke kebun teh. Pagi itu, sekolah mengumumkan kunjungan ditunda karena jalan tertutup longsor. Mira menaruh kembali topinya ke lemari. “Padahal aku ingin sekali melihat pemetik teh hari ini,” gumamnya sambil menunduk.",
+    "pertanyaan": "Perasaan yang paling sesuai dengan keadaan Mira adalah ....",
+    "options": [
+      "takut dimarahi pemetik teh",
+      "lega karena tidak jadi berangkat",
+      "bangga telah memiliki topi",
+      "kecewa karena rencananya tertunda"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Keinginan Mira bertentangan dengan kabar penundaan.",
+    "pembahasan": "Mira sangat ingin berkunjung hari itu, tetapi perjalanan ditunda. Gumaman dan sikap menunduk menunjukkan kekecewaan karena harapannya belum terlaksana.",
+    "strategy": "Bandingkan harapan tokoh dengan peristiwa yang diterimanya.",
+    "check": "Penyebab penundaan tidak otomatis menjadi hal yang ditakuti tokoh."
+  },
+  {
+    "kode_induk": 1807,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Raka melihat Ali sendirian saat kelompok lain mulai bermain bentengan. Ali baru pindah sekolah minggu itu. Raka menghampirinya. “Kamu mau ikut timku? Kalau belum tahu caranya, kujelaskan dulu.” Raka kemudian memperkenalkan Ali kepada anggota timnya.",
+    "pertanyaan": "Pilih semua tindakan Raka yang menunjukkan kepedulian kepada Ali.",
+    "options": [
+      "Mengajak Ali bergabung dengan timnya.",
+      "Membiarkan Ali mempelajari aturan sendirian.",
+      "Menawarkan penjelasan cara bermain.",
+      "Mengenalkan Ali kepada anggota tim."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Cari tindakan yang membantu anak baru merasa diterima.",
+    "pembahasan": "Ajakan bergabung, tawaran menjelaskan aturan, dan perkenalan kepada tim membantu Ali masuk ke lingkungan baru. Membiarkan Ali belajar sendirian tidak dilakukan Raka.",
+    "strategy": "Cocokkan setiap pilihan dengan tindakan yang benar-benar membantu Ali.",
+    "check": "Ada tiga tindakan mendukung; jangan membatasi jawaban menjadi dua."
+  },
+  {
+    "kode_induk": 1808,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Dina tidak sengaja menumpahkan air pada gambar milik Luki. Ia segera mengambil kain. “Maaf, aku terlalu dekat dengan mejamu. Bolehkah aku membantu menggambar ulang bagian yang luntur?” Luki mengangguk. Dina tetap tinggal setelah bel pulang sampai kertas pengganti selesai diberi warna.",
+    "pertanyaan": "Pilih semua pernyataan yang sesuai dengan sikap Dina.",
+    "options": [
+      "Ia menyalahkan posisi meja Luki.",
+      "Ia mengakui kesalahannya.",
+      "Ia meninggalkan Luki setelah meminta maaf.",
+      "Ia berusaha memperbaiki akibat tindakannya."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Permintaan maaf Dina diikuti bantuan nyata.",
+    "pembahasan": "Dina mengakui bahwa dirinya terlalu dekat dengan meja dan membantu menggambar ulang. Ia tidak menyalahkan Luki serta tidak pulang sebelum bantuan selesai.",
+    "strategy": "Pisahkan ucapan pengakuan dari tindakan perbaikan, lalu cek keduanya.",
+    "check": "Meminta maaf saja berbeda dengan meninggalkan pekerjaan perbaikan."
+  },
+  {
+    "kode_induk": 1809,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sita kehilangan gantungan kunci buatan kakaknya. Ia memeriksa saku berkali-kali dan berkata, “Kakak membuatnya khusus untukku.” Ketika petugas perpustakaan mengangkat gantungan itu dari bawah kursi, Sita mengembuskan napas panjang. “Syukurlah, ternyata tidak hilang,” katanya.",
+    "pertanyaan": "Tentukan apakah setiap pernyataan Sesuai atau Tidak sesuai dengan perasaan dan tindakan Sita.",
+    "options": [
+      "Sita cemas ketika gantungan belum ditemukan.",
+      "Gantungan itu berharga bagi Sita karena dibuat kakaknya.",
+      "Sita merasa lega setelah gantungan ditemukan.",
+      "Sita marah karena petugas menemukan gantungannya."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Ikuti urutan sebelum dan sesudah penemuan barang.",
+    "pembahasan": "Pemeriksaan saku berulang menunjukkan kecemasan. Penyebutan kakak menjelaskan nilai pribadi gantungan. Ucapan syukur setelah penemuan menunjukkan lega, bukan marah kepada petugas.",
+    "strategy": "Nilai tiap pernyataan berdasarkan bagian waktu yang disebutnya.",
+    "check": "Tiga pernyataan sesuai; tidak ada keharusan membagi kategori secara seimbang."
+  },
+  {
+    "kode_induk": 1810,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Hujan deras terdengar dari jendela sanggar. Fajar menunggu ayahnya yang belum datang menjemput. “Ayah tahu aku masih di sini, kan?” tanyanya kepada pelatih. Setelah telepon pelatih tersambung dan Ayah mengatakan sedang menuju sanggar, Fajar berhenti mondar-mandir lalu duduk menunggu.",
+    "pertanyaan": "Kelompokkan setiap pernyataan sebagai Sesuai atau Tidak sesuai dengan cerita.",
+    "options": [
+      "Fajar kesal karena latihan belum dimulai.",
+      "Fajar lebih tenang setelah mendapat kabar Ayah.",
+      "Fajar takut pelatih akan mengambil tasnya.",
+      "Fajar pulang sendiri sebelum telepon tersambung."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Duduk setelah mondar-mandir menandai perubahan keadaan Fajar.",
+    "pembahasan": "Fajar ingin memastikan Ayah mengetahui keberadaannya. Kabar bahwa Ayah sedang menuju sanggar membuatnya lebih tenang. Tidak ada masalah awal latihan, ancaman tas, atau kepulangan sendiri.",
+    "strategy": "Cocokkan setiap klaim dengan sebab kegelisahan dan akhir cerita.",
+    "check": "Hanya satu pernyataan didukung; tiga lainnya menambahkan kejadian yang tidak ada."
+  },
+  {
+    "kode_induk": 1811,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk majalah dinding, Jihan menggambar pohon dengan daun ungu. “Daun biasanya hijau,” komentar Edo. Jihan menggulung kertasnya tanpa menjawab. Ketika Edo menambahkan, “Tapi ungu membuat gambar mimpimu menarik. Boleh kubantu memberi bingkai?”, Jihan membuka kembali gulungannya dan menggeser pensil warna ke arah Edo.",
+    "pertanyaan": "Mengapa Jihan bersedia melanjutkan pekerjaannya bersama Edo?",
+    "options": [
+      "Ia akhirnya merasa gagasannya dihargai oleh Edo.",
+      "Ia ingin Edo mengganti semua daun menjadi hijau.",
+      "Ia menyadari bahwa menggambar pohon dilarang.",
+      "Ia tidak lagi membutuhkan pensil warna."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Hubungkan komentar kedua Edo dengan respons Jihan.",
+    "pembahasan": "Jihan sempat menutup gambar setelah komentar tentang warna daun. Ketika Edo menghargai keunikan gambar dan menawarkan bantuan, Jihan membukanya lagi. Perubahan itu menunjukkan ia merasa idenya diterima.",
+    "strategy": "Bandingkan dua respons Jihan terhadap dua komentar Edo yang berbeda.",
+    "check": "Tidak ada permintaan mengganti warna daun; bantuan yang ditawarkan adalah bingkai."
+  },
+  {
+    "kode_induk": 1812,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebelum pemilihan ketua regu, Yuda mengatakan bahwa ia ingin mendapat jabatan itu. Hasil suara justru memilih Intan. Yuda diam sebentar, lalu mengambil buku jadwal. “Kamu perlu daftar giliran piket? Catatanku boleh dipakai,” ujarnya kepada Intan. Ia tetap mengikuti rapat sampai selesai.",
+    "pertanyaan": "Simpulan paling tepat tentang Yuda adalah ....",
+    "options": [
+      "Ia berpura-pura mengikuti rapat agar Intan kehilangan jabatan.",
+      "Ia sama sekali tidak pernah berharap menjadi ketua.",
+      "Ia dapat menerima hasil meskipun harapannya tidak terpenuhi.",
+      "Ia menyerahkan catatan karena ingin segera meninggalkan rapat."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Bedakan harapan awal Yuda dengan sikapnya setelah hasil diumumkan.",
+    "pembahasan": "Yuda ingin menjadi ketua, tetapi tetap mendukung Intan dengan menyediakan catatan dan mengikuti rapat. Ia menunjukkan penerimaan meskipun hasil berbeda dari keinginannya.",
+    "strategy": "Nilai sikap akhir melalui tindakan, tanpa menghapus harapan awal.",
+    "check": "Tidak terpilih bukan bukti niat membalas atau mengganggu ketua baru."
+  },
+  {
+    "kode_induk": 1813,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Selama latihan paduan suara, suara Nuri beberapa kali tertinggal. Ia mundur ke barisan belakang. Selesai latihan, Wulan tidak menegurnya di depan kelompok. Ia mendekat dan berkata, “Bagian masuknya memang cepat. Mau kita hitung ketukannya berdua besok?” Nuri mengangguk dan mencatat waktu latihan tambahan.",
+    "pertanyaan": "Alasan Wulan berbicara secara pribadi paling masuk akal adalah ....",
+    "options": [
+      "Ia ingin menyembunyikan jadwal latihan dari guru.",
+      "Ia ingin membantu tanpa membuat Nuri semakin malu.",
+      "Ia takut Nuri mengambil posisinya sebagai penyanyi utama.",
+      "Ia ingin menghentikan kegiatan paduan suara."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan cara Wulan memilih waktu dan menawarkan bantuan.",
+    "pembahasan": "Nuri menarik diri setelah kesulitan bernyanyi. Wulan menunggu latihan selesai, tidak menegur di depan kelompok, lalu menawarkan latihan berdua. Cara itu membantu sambil menjaga perasaan Nuri.",
+    "strategy": "Hubungkan keadaan teman dengan cara tokoh menyampaikan bantuan.",
+    "check": "Gunakan alasan yang menjelaskan sekaligus percakapan pribadi dan tawaran latihan."
+  },
+  {
+    "kode_induk": 1814,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Paket bibit kelas datang saat Arga bertugas menyiram kebun. Ia hampir merobek pembungkusnya ketika membaca nama Bu Ratih di bagian penerima. Arga membawa paket itu ke ruang guru. “Saya penasaran isinya, Bu, tetapi belum minta izin membukanya.” Bu Ratih lalu mengajaknya membuka paket bersama.",
+    "pertanyaan": "Pertentangan dalam diri Arga sebelum menyerahkan paket adalah antara ....",
+    "options": [
+      "keinginan menyiram dan ketakutan pada tanaman",
+      "keinginan pulang dan kewajiban membeli bibit",
+      "rasa marah dan keinginan menyalahkan pengirim",
+      "rasa ingin tahu dan kesadaran untuk meminta izin"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Cari keinginan yang ia tahan dan alasan ia menahannya.",
+    "pembahasan": "Arga ingin mengetahui isi paket, tetapi menghentikan tindakan ketika melihat penerimanya orang lain. Ucapannya tentang belum meminta izin menegaskan pertentangan rasa ingin tahu dengan penghormatan pada izin.",
+    "strategy": "Temukan dua dorongan yang bertemu tepat sebelum keputusan tokoh.",
+    "check": "Jangan mengganti rasa penasaran dengan marah atau takut yang tidak disebut."
+  },
+  {
+    "kode_induk": 1815,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada latihan sepak takraw, Damar gagal menerima bola dan tertawa keras. “Memang aku paling hebat kalau membuat bola jatuh,” katanya. Namun, ketika teman-teman bubar, ia meminta pelatih mengulang latihan penerimaan bola. Damar mencoba berkali-kali sampai keringat membasahi lehernya.",
+    "pertanyaan": "Bagaimana sebaiknya ucapan bercanda Damar dipahami berdasarkan tindakannya sesudah itu?",
+    "options": [
+      "Ia menutupi rasa tidak enak atas kegagalan, tetapi tetap ingin memperbaiki kemampuan.",
+      "Ia sungguh merasa menjatuhkan bola adalah tujuan latihan.",
+      "Ia menolak nasihat pelatih dan ingin semua orang pulang.",
+      "Ia tidak peduli pada permainan karena hanya ingin membuat lelucon."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Jangan berhenti pada candaan; baca permintaan Damar kepada pelatih.",
+    "pembahasan": "Candaan muncul setelah kegagalan, tetapi latihan berulang menunjukkan Damar menganggap keterampilan itu penting. Ucapan merendahkan diri lebih tepat dibaca sebagai cara menghadapi rasa tidak enak, bukan ketidakpedulian.",
+    "strategy": "Uji makna ucapan dengan tindakan tokoh ketika perhatian teman-teman sudah beralih.",
+    "check": "Latihan tambahan membantah penafsiran bahwa Damar sengaja ingin selalu gagal."
+  },
+  {
+    "kode_induk": 1816,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ayah mengajak Seno memilih sepatu untuk mengganti sepatunya yang sempit. Seno menunjuk model sederhana, lalu melihat adiknya mengelus tas sekolah yang talinya hampir putus. “Sepatuku cukup yang ini, Yah. Boleh kita lihat tas untuk Rafi juga?” Ia menyerahkan kembali sepatu lain yang lebih mahal kepada penjaga toko.",
+    "pertanyaan": "Sifat Seno yang paling didukung cerita adalah ....",
+    "options": [
+      "sulit mengambil keputusan karena semua sepatu sempit",
+      "ingin menguasai pilihan belanja adiknya",
+      "peka terhadap kebutuhan anggota keluarga",
+      "malas mencoba barang yang ditawarkan penjaga"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan apa yang Seno lihat sebelum mengubah pilihan belanja.",
+    "pembahasan": "Seno memperhatikan tas adiknya yang hampir putus, lalu memilih sepatu sederhana agar kebutuhan adik juga dipertimbangkan. Tindakan itu menunjukkan kepekaan terhadap keluarga, bukan keinginan menguasai adik.",
+    "strategy": "Hubungkan pengamatan terhadap orang lain dengan keputusan tokoh.",
+    "check": "Tidak perlu menduga jumlah uang keluarga; kepedulian tampak dari permintaannya."
+  },
+  {
+    "kode_induk": 1817,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada papan pengumuman, nama Tari tercantum sebagai peserta pameran, tetapi nama Rendi yang membantu membuat rangka miniatur tidak tertulis. Tari membaca daftar itu, lalu mengetuk pintu ruang panitia. “Karyanya memang idemu,” kata panitia. Tari menjawab, “Tetapi rangkanya tidak akan berdiri tanpa bantuan Rendi. Tolong tambahkan namanya.”",
+    "pertanyaan": "Mengapa Tari meminta nama Rendi ditambahkan?",
+    "options": [
+      "Ia ingin menghindari tanggung jawab atas miniaturnya.",
+      "Ia menganggap semua ide berasal dari panitia.",
+      "Ia merasa namanya sendiri salah ditulis.",
+      "Ia menghargai sumbangan kerja Rendi."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Jawaban Tari menjelaskan bagian karya yang dikerjakan Rendi.",
+    "pembahasan": "Tari mengakui bantuan Rendi pada rangka yang membuat miniatur bisa berdiri. Ia ingin penghargaan pada karya mencakup orang yang benar-benar berkontribusi.",
+    "strategy": "Cari alasan eksplisit tokoh ketika ia meminta perubahan pengumuman.",
+    "check": "Penambahan nama tidak sama dengan penghapusan nama Tari."
+  },
+  {
+    "kode_induk": 1818,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bus wisata berhenti di museum. Semua anak turun cepat, kecuali Hana yang masih memeriksa kursinya. “Dompetmu hilang?” tanya guru. Hana menggeleng dan mengangkat kantong sampah kecil. “Tadi bungkus rotiku jatuh ke sela kursi. Aku tidak mau meninggalkannya untuk dibersihkan orang lain.” Setelah menemukannya, ia menyusul rombongan.",
+    "pertanyaan": "Sifat Hana yang paling jelas terlihat adalah ....",
+    "options": [
+      "khawatir tertinggal karena kehilangan dompet",
+      "bertanggung jawab atas sampahnya sendiri",
+      "ingin mendapat giliran pertama masuk museum",
+      "senang memisahkan diri dari semua kegiatan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Gunakan penjelasan Hana, bukan dugaan pertama gurunya.",
+    "pembahasan": "Hana kembali memeriksa kursi untuk mengambil bungkus rotinya, bukan mencari dompet. Ia tidak ingin memindahkan kewajiban membersihkan sampahnya kepada orang lain.",
+    "strategy": "Bedakan dugaan tokoh lain dengan alasan yang dikonfirmasi tokoh utama.",
+    "check": "Hana menyusul rombongan setelah tugasnya selesai, sehingga bukan menghindari kunjungan."
+  },
+  {
+    "kode_induk": 1819,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Nadim menulis namanya untuk lomba bercerita, tetapi menjelang latihan ia berkali-kali meminta teman maju lebih dulu. “Nanti kalau aku lupa ceritanya, bagaimana?” bisiknya. Kakaknya membantu membuat kartu berisi kata kunci. Pada latihan berikutnya, Nadim masih menggenggam kartu itu, tetapi ia mengangkat tangan untuk mendapat giliran pertama.",
+    "pertanyaan": "Perubahan perasaan Nadim yang paling tepat adalah ....",
+    "options": [
+      "dari ragu menjadi lebih berani mencoba",
+      "dari bangga menjadi ingin menyalahkan kakak",
+      "dari tenang menjadi menolak latihan",
+      "dari bosan menjadi takut pada kartu"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan perbedaan sikap Nadim terhadap urutan tampil.",
+    "pembahasan": "Awalnya Nadim menunda giliran karena takut lupa. Setelah mendapat alat bantu, ia mau tampil pertama meskipun masih memegang kartu. Ini menunjukkan keberanian bertambah, bukan hilangnya seluruh kegugupan.",
+    "strategy": "Gunakan perubahan keputusan sebagai bukti perubahan emosi.",
+    "check": "Lebih berani tidak berarti pasti sudah hafal sempurna atau bebas gugup."
+  },
+  {
+    "kode_induk": 1820,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Saat kerja kelompok, Bagas cepat-cepat menyelesaikan poster tanpa bertanya kepada anggota lain. Ketika hasilnya diperiksa, beberapa informasi penting belum tercantum. Bagas hendak membela diri, tetapi melihat catatan lengkap di tangan Aisyah. Ia meletakkan spidol. “Aku terlalu buru-buru. Sekarang kita susun dari catatan kalian.”",
+    "pertanyaan": "Apa yang berubah pada sikap Bagas?",
+    "options": [
+      "Ia semakin yakin hanya pekerjaannya yang layak dipakai.",
+      "Ia memutuskan tidak akan ikut bekerja lagi.",
+      "Ia mulai mau mendengar dan memakai sumbangan teman.",
+      "Ia menyalahkan Aisyah karena menyimpan catatan."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Bandingkan cara Bagas bekerja pada awal dan akhir cerita.",
+    "pembahasan": "Awalnya Bagas bekerja sendiri tanpa meminta pendapat. Setelah melihat informasi yang terlewat dan catatan Aisyah, ia mengakui ketergesaan lalu mengajak memakai catatan teman. Sikapnya bergeser menjadi lebih terbuka.",
+    "strategy": "Tandai kebiasaan awal, pemicu kesadaran, dan ajakan pada akhir.",
+    "check": "Meletakkan spidol dalam konteks ini bukan bukti berhenti membantu selamanya."
+  },
+  {
+    "kode_induk": 1821,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sepulang sekolah, Mila melihat Bu Rukmi menutup kios lebih awal. Biasanya ia langsung membeli kue, tetapi hari itu ia melihat Bu Rukmi beberapa kali memijat pergelangan tangan. Mila menahan pertanyaan tentang kue kesukaannya. “Saya bantu masukkan bangku ini, Bu?” tanyanya. Ia mengangkat bangku kecil sesuai arahan Bu Rukmi.",
+    "pertanyaan": "Mengapa Mila tidak langsung menanyakan kue kesukaannya?",
+    "options": [
+      "Ia lupa bahwa Bu Rukmi menjual kue.",
+      "Ia mendahulukan perhatian pada keadaan Bu Rukmi.",
+      "Ia ingin menggantikan Bu Rukmi sebagai pemilik kios.",
+      "Ia takut diminta membayar bangku kecil."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Amati hal yang dilihat Mila sebelum ia menawarkan bantuan.",
+    "pembahasan": "Gerakan memijat pergelangan tangan memberi petunjuk Bu Rukmi sedang tidak nyaman. Mila menunda keinginan membeli kue dan menawarkan bantuan yang sesuai, sehingga kepedulian menjadi alasan paling kuat.",
+    "strategy": "Cari pengamatan yang mengubah kebiasaan tokoh.",
+    "check": "Jangan menyimpulkan penyakit tertentu dari gerak memijat tangan."
+  },
+  {
+    "kode_induk": 1822,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Buku cerita yang dipinjamkan Salma kembali dengan sampul terlipat. Iwan segera berkata, “Adikku yang memegangnya kemarin.” Salma menarik napas lalu menunjuk rak kosong. “Aku meminjamkan ini kepadamu. Lain kali simpan di tempat yang tidak dijangkau adikmu, ya.” Ia menerima buku itu tanpa membentak.",
+    "pertanyaan": "Sikap Salma saat menanggapi Iwan adalah ....",
+    "options": [
+      "membenarkan bahwa peminjam tidak perlu menjaga buku",
+      "menolak berbicara tentang kerusakan sampul",
+      "ingin menghukum adik Iwan di depan kelas",
+      "tegas mengingatkan tanggung jawab sambil tetap tenang"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan isi teguran dan cara Salma menyampaikannya.",
+    "pembahasan": "Salma tetap menegaskan bahwa Iwan adalah peminjam yang bertanggung jawab menjaga buku. Ia memberi saran penyimpanan tanpa membentak, sehingga sikapnya tegas sekaligus tenang.",
+    "strategy": "Nilai isi ucapan dan cara penyampaian secara bersama.",
+    "check": "Tenang tidak berarti setuju bahwa kerusakan boleh diabaikan."
+  },
+  {
+    "kode_induk": 1823,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Joko mengira Kirana sengaja tidak membalas salamnya di halaman. Ia hampir menegur dengan keras. Ketika mendekat, ia melihat Kirana memakai alat bantu dengar dan sedang mengganti baterainya bersama guru. Joko menunggu, lalu melambai di depan Kirana. “Tadi kukira kamu mengabaikanku. Maaf, aku belum tahu,” katanya.",
+    "pertanyaan": "Pilih semua simpulan yang didukung perubahan tindakan Joko.",
+    "options": [
+      "Ia meninjau kembali dugaan awal setelah mendapat informasi baru.",
+      "Ia memutuskan Kirana harus selalu mendengar salam dari jauh.",
+      "Ia tetap yakin Kirana sengaja meremehkannya.",
+      "Ia memilih cara menyapa yang dapat dilihat Kirana."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "clue": "Bandingkan dugaan sebelum mendekat dengan ucapan sesudah melihat keadaan Kirana.",
+    "pembahasan": "Joko membatalkan niat menegur ketika memahami situasi alat bantu dengar. Permintaan maaf mengoreksi dugaan awal, sedangkan lambaian menjadi cara menyapa yang terlihat.",
+    "strategy": "Temukan informasi baru, lalu cek keputusan mana yang benar-benar berubah.",
+    "check": "Jangan menjadikan alat bantu dengar dasar asumsi tentang seluruh kemampuan Kirana."
+  },
+  {
+    "kode_induk": 1824,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Latihan tari akan dimulai, tetapi kain selendang Ayu belum ditemukan. Ayu memeriksa tas dengan tangan gemetar. Lani berkata, “Aku masih punya satu di lemari sanggar. Kita ambil bersama.” Setelah kain itu dipakai, Ayu dapat mengikuti hitungan. Usai latihan, ia melipat selendang Lani dengan hati-hati dan berjanji mengembalikannya setelah dicuci.",
+    "pertanyaan": "Pilih semua penafsiran yang sesuai dengan cerita.",
+    "options": [
+      "Ayu gemetar karena ingin meninggalkan kelompok selamanya.",
+      "Lani membantu dengan menawarkan barang dan pendampingan.",
+      "Ayu menunjukkan penghargaan terhadap bantuan Lani.",
+      "Ayu langsung menganggap selendang pinjaman sebagai miliknya."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Pisahkan keadaan saat kehilangan perlengkapan dari sikap setelah dibantu.",
+    "pembahasan": "Lani menawarkan selendang sekaligus menemani mengambilnya. Ayu merawat barang pinjaman dan berjanji mengembalikannya bersih sebagai bentuk penghargaan. Tidak ada bukti ingin keluar dari kelompok atau mengambil hak milik.",
+    "strategy": "Periksa bukti untuk penolong dan penerima bantuan secara terpisah.",
+    "check": "Memakai barang untuk latihan tidak mengubah statusnya menjadi milik peminjam."
+  },
+  {
+    "kode_induk": 1825,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Ketika percobaan penyaring air gagal, Ilham menatap botol keruh dan menutup buku catatannya. “Kita ulang minggu depan saja,” katanya. Siska menunjukkan lapisan pasir yang tertukar dengan kerikil. Ilham membuka buku lagi. “Kalau urutannya kita benahi sekarang, mungkin masih sempat diuji.” Ia mulai mencatat susunan baru.",
+    "pertanyaan": "Pilih semua bukti bahwa harapan Ilham untuk melanjutkan percobaan mulai tumbuh kembali.",
+    "options": [
+      "Ia membuka lagi buku catatannya.",
+      "Ia melihat botol air yang masih keruh sebelum mendapat penjelasan.",
+      "Ia mengusulkan perbaikan susunan untuk diuji saat itu.",
+      "Ia mencatat susunan penyaring yang baru."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Cari tindakan setelah Siska menunjukkan sumber kesalahan.",
+    "pembahasan": "Membuka buku, mengusulkan perbaikan segera, dan mencatat susunan baru menunjukkan Ilham kembali mau mencoba. Menatap air keruh terjadi sebelum penjelasan dan justru disertai niat menunda.",
+    "strategy": "Tentukan titik perubahan, lalu pilih bukti yang berada setelah titik itu.",
+    "check": "Mulai berharap tidak sama dengan sudah berhasil menghasilkan air jernih."
+  },
+  {
+    "kode_induk": 1826,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pada acara tukar cerita keluarga, Risa membawa foto neneknya yang baru meninggal. Ia terdiam ketika gilirannya tiba. Ketua kelas menawarkan untuk melewati gilirannya tanpa bertanya macam-macam. Risa mengusap mata, lalu berkata, “Aku mau bercerita, tapi tunggu sebentar.” Teman-temannya menunggu tanpa mendesak.",
+    "pertanyaan": "Pilih semua penilaian yang didukung cerita.",
+    "options": [
+      "Risa menolak selamanya untuk menceritakan neneknya.",
+      "Diamnya teman-teman membuktikan mereka tidak peduli.",
+      "Ketua kelas sengaja memaksa Risa mengakhiri cerita.",
+      "Teman-teman memberi Risa waktu menghadapi perasaannya."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan permintaan tunggu sebentar dan respons teman-teman.",
+    "pembahasan": "Risa masih ingin bercerita, tetapi membutuhkan waktu. Teman-teman menunggu tanpa mendesak, sehingga mereka menghormati kebutuhan emosinya. Diam dalam situasi ini bukan bukti tidak peduli.",
+    "strategy": "Baca tindakan diam sesuai konteks permintaan tokoh, bukan sebagai sikap yang selalu buruk.",
+    "check": "Bentuk MA dapat memiliki satu jawaban benar; periksa semua pilihan sebelum memutuskan."
+  },
+  {
+    "kode_induk": 1827,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Saat peta buatan kelompok robek, Vino langsung menatap Cika yang duduk paling dekat. Cika diam dan menunjukkan ujung paku yang menonjol di papan. Vino memeriksa sobekan yang tersangkut di sana. Ia menunduk. “Aku terlalu cepat curiga. Maaf.” Setelah itu, ia mengajak Cika menambal peta.",
+    "pertanyaan": "Tentukan apakah setiap pernyataan Didukung atau Tidak didukung oleh cerita.",
+    "options": [
+      "Vino mula-mula menduga Cika terkait dengan robeknya peta.",
+      "Vino mengubah penilaiannya setelah memeriksa bukti.",
+      "Cika mengaku merobek peta karena marah.",
+      "Permintaan maaf Vino menunjukkan ia menyadari kekeliruan sikapnya."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Didukung",
+      "Tidak didukung",
+      "Didukung"
+    ],
+    "clue": "Paku dan sobekan menjadi informasi penting di tengah cerita.",
+    "pembahasan": "Pandangan awal Vino disertai pengakuan terlalu cepat curiga menguatkan dugaan awalnya. Setelah melihat paku, ia meminta maaf dan mengajak memperbaiki. Cika tidak mengaku merobek atau menyatakan marah.",
+    "strategy": "Pisahkan dugaan awal, pemeriksaan bukti, dan pengakuan setelahnya.",
+    "check": "Duduk paling dekat tidak cukup untuk membuktikan Cika pelakunya."
+  },
+  {
+    "kode_induk": 1828,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bu Diah mengumumkan bahwa cerpen Wira terpilih untuk dibacakan di radio sekolah. Wira tersenyum, tetapi segera menatap naskah yang penuh coretan dari Tami. Saat diwawancarai, ia berkata, “Tami membantu menemukan akhir yang lebih jelas. Aku ingin ia ikut menjelaskan prosesnya.” Wira menggeser kursi agar tersedia tempat di sampingnya.",
+    "pertanyaan": "Kelompokkan setiap tafsiran sebagai Didukung atau Tidak didukung.",
+    "options": [
+      "Wira menganggap coretan Tami merusak cerpennya.",
+      "Wira menyesal cerpennya terpilih untuk radio.",
+      "Wira ingin menyingkirkan Tami dari proses wawancara.",
+      "Wira menghargai bantuan Tami dan ingin melibatkannya."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Tidak didukung",
+      "Tidak didukung",
+      "Tidak didukung",
+      "Didukung"
+    ],
+    "clue": "Ucapan Wira dan kursi yang digeser memberikan petunjuk yang sejalan.",
+    "pembahasan": "Wira mengakui bantuan Tami dalam memperjelas akhir cerita dan menyediakan tempat untuknya. Senyum menunjukkan penerimaan kabar baik; coretan dilihat bersama pengakuan bantuan, bukan dianggap kerusakan.",
+    "strategy": "Gunakan ucapan dan tindakan akhir untuk menguji arti pandangan pada naskah.",
+    "check": "Jangan otomatis mengartikan coretan sebagai ejekan atau penolakan."
+  },
+  {
+    "kode_induk": 1829,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Fina membayangkan akan mendapat peran utama dalam drama. Ketika diberi tugas membuat bunyi hujan di belakang panggung, ia berkata pelan, “Jadi penonton tidak akan melihatku?” Saat latihan, ia melihat adegan menjadi hidup ketika bunyi hujannya masuk tepat waktu. Sesudahnya, Fina meminta berlatih sekali lagi agar bunyinya lebih halus.",
+    "pertanyaan": "Tentukan apakah pernyataan berikut Didukung atau Tidak didukung.",
+    "options": [
+      "Fina sejak awal lebih ingin tampil terlihat oleh penonton.",
+      "Fina meminta latihan ulang karena ingin mengacaukan adegan.",
+      "Fina mulai menekuni tugas setelah melihat pengaruhnya pada adegan.",
+      "Fina kemudian dipastikan memperoleh peran utama."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Tidak didukung",
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Bandingkan harapan awal dengan alasan latihan ulang pada akhir.",
+    "pembahasan": "Harapan peran utama dan pertanyaan tentang dilihat penonton menunjukkan keinginan tampil. Sesudah menyadari bunyi hujan menghidupkan adegan, Fina ingin memperhalus hasilnya. Tidak ada perubahan pembagian peran.",
+    "strategy": "Ikuti perubahan penghargaan tokoh terhadap tugas yang semula kurang diinginkan.",
+    "check": "Mulai menekuni tugas bukan berarti seluruh harapan awal hilang atau perannya berganti."
+  },
+  {
+    "kode_induk": 1830,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Doni meminjam kompas milik pamannya untuk kegiatan pramuka. Ketika jarumnya tidak bergerak, Doni menyimpan kompas di tas dan berniat diam saja. Namun, malamnya ia menemui paman. “Aku takut Paman kecewa. Tadi kompasnya terjatuh saat kupakai.” Paman mengajaknya memeriksa kompas bersama, dan Doni mengambilnya dari tas.",
+    "pertanyaan": "Nilai setiap pernyataan sebagai Didukung atau Tidak didukung oleh cerita.",
+    "options": [
+      "Doni sempat ingin menyembunyikan masalah kompas.",
+      "Doni akhirnya menceritakan kejadian meskipun merasa takut.",
+      "Paman langsung memutuskan Doni dilarang ikut pramuka.",
+      "Doni bersedia memperlihatkan kompas untuk diperiksa."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Didukung",
+      "Tidak didukung",
+      "Didukung"
+    ],
+    "clue": "Keinginan awal Doni tidak sama dengan keputusan akhirnya.",
+    "pembahasan": "Doni sempat berniat diam, lalu mengakui kompas terjatuh dan rasa takutnya. Mengambil kompas dari tas menindaklanjuti ajakan paman memeriksa. Tidak ada larangan mengikuti pramuka.",
+    "strategy": "Pisahkan niat awal, pengakuan malam hari, dan tindakan sesudah respons paman.",
+    "check": "Jarum tidak bergerak belum menjadi bukti kerusakan permanen."
+  },
+  {
+    "kode_induk": 1831,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Larasati berlatih menjadi pembawa acara, tetapi pada hari pentas ia diminta menggantikan petugas lampu yang sakit. “Berarti semua latihanku tidak terpakai,” katanya sambil menutup kartu acara. Dari meja lampu, ia melihat pembawa acara pengganti kebingungan ketika satu penampilan belum siap. Larasati menyorot kartu urutan yang disiapkannya dan memberi isyarat jeda. Acara kembali lancar. Seusai pentas, ketika guru meminta maaf karena tugasnya berubah, ia menjawab, “Kartuku ternyata tetap berguna. Besok ajari aku lampu yang bagian kiri, Bu.”",
+    "pertanyaan": "Pemahaman Larasati pada akhir cerita yang paling menjelaskan perubahan sikapnya adalah ....",
+    "options": [
+      "Ia pasti akan menjadi pembawa acara utama pada pentas berikutnya.",
+      "Petugas lampu lebih penting daripada semua pengisi acara.",
+      "Persiapannya tetap bernilai meskipun ia berkontribusi dari peran berbeda.",
+      "Guru mengganti tugasnya karena latihan pembawa acaranya buruk."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Hubungkan keluhan awal, penggunaan kartu, dan permintaan belajar lampu.",
+    "pembahasan": "Larasati awalnya menganggap persiapan sia-sia karena kehilangan peran yang diharapkan. Penggunaan kartu untuk menyelamatkan alur acara membuktikan persiapannya tetap bermanfaat. Kesediaan belajar lampu menunjukkan ia mulai menerima nilai kontribusi dari peran baru.",
+    "strategy": "Cari keyakinan awal yang dibantah pengalaman, lalu cocokkan dengan dialog penutup.",
+    "check": "Kesediaan belajar tidak membuktikan janji jabatan berikutnya atau perbandingan derajat antarperan."
+  },
+  {
+    "kode_induk": 1832,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Aku mengira Kakek tidak menyukai rekaman wawancaraku. Setiap kali kuminta mengulang cerita perjalanan merantaunya, ia menunduk dan membetulkan posisi cangkir. Aku hampir menghapus rekaman. Lalu Kakek menyentuh foto seorang lelaki di rak. “Dulu aku berangkat bersamanya. Kalau bercerita, aku ingat dia belum sempat pulang.” Aku mematikan alat perekam. “Kita tidak harus melanjutkan sekarang.” Kakek mengangguk, lalu meminta agar rekaman yang sudah ada jangan dihapus.",
+    "pertanyaan": "Perubahan pemahaman tokoh aku yang paling tepat adalah ....",
+    "options": [
+      "Ia menyadari diam Kakek berkaitan dengan kenangan yang berat, bukan semata penolakan terhadap wawancaranya.",
+      "Ia mengetahui Kakek tidak pernah ingin kisahnya direkam dalam keadaan apa pun.",
+      "Ia menyimpulkan foto itu harus disembunyikan agar Kakek selalu gembira.",
+      "Ia menganggap Kakek marah karena posisi cangkir tidak rapi."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bandingkan dugaan aku dengan penjelasan Kakek dan permintaan terakhirnya.",
+    "pembahasan": "Gerak menunduk semula ditafsirkan sebagai ketidaksukaan terhadap rekaman. Penjelasan tentang teman merantau memberi sebab emosional lain. Aku memberi jeda, sementara permintaan menyimpan rekaman membantah penolakan mutlak terhadap wawancara.",
+    "strategy": "Pisahkan penafsiran narator dari informasi yang kemudian diberikan tokoh lain.",
+    "check": "Jangan memastikan nasib lelaki dalam foto lebih jauh daripada keterangan belum sempat pulang."
+  },
+  {
+    "kode_induk": 1833,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Saat seleksi tim kuis, Galih menjawab paling banyak soal. Ia terkejut ketika pelatih memilih Nessa sebagai kapten. “Kalau begitu, buat apa aku belajar keras?” tanyanya. Pada simulasi berikutnya, Galih menjawab sebelum teman selesai berbicara sehingga dua petunjuk terlewat. Nessa menghentikan perdebatan dan meminta setiap anggota menyampaikan satu petunjuk. Jawaban kelompok akhirnya benar. Galih mengembalikan kartu giliran yang tadi ia simpan sendiri. “Besok aku mau latihan mendengarkan juga,” katanya.",
+    "pertanyaan": "Mengapa Galih akhirnya ingin berlatih mendengarkan?",
+    "options": [
+      "Ia tidak lagi ingin menguasai pengetahuan untuk kuis.",
+      "Ia ingin menghindari semua pertanyaan sulit dari pelatih.",
+      "Ia menyadari Nessa dipilih semata karena lebih lama bersekolah.",
+      "Ia mulai memahami bahwa kemampuan tim memerlukan ruang bagi sumbangan anggota lain."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan akibat cara Galih menjawab dan hasil cara Nessa memimpin.",
+    "pembahasan": "Galih semula menilai kelayakan kapten hanya dari banyaknya jawaban pribadi. Simulasi memperlihatkan bahwa mendominasi membuat petunjuk hilang, sedangkan memberi giliran membantu tim. Mengembalikan kartu dan meminta latihan mendengar menandai perubahan ukuran keberhasilan.",
+    "strategy": "Bandingkan dua cara bekerja dan konsekuensinya, lalu baca keputusan akhir.",
+    "check": "Galih menambah kemampuan mendengar, bukan menyatakan akan berhenti belajar pengetahuan."
+  },
+  {
+    "kode_induk": 1834,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lila kesal ketika sahabatnya, Amel, tidak mau ikut berjualan pada bazar bantuan buku. “Kamu tidak peduli, ya?” katanya. Amel hanya menggeleng. Sore itu Lila melihat Amel menempelkan label harga dalam ruang yang sepi. “Kalau ramai, suaraku sering macet. Tapi label ini bisa kuselesaikan,” kata Amel. Lila terdiam, lalu menyerahkan tumpukan label tanpa menarik Amel ke halaman. Saat guru bertanya tentang pembagian kerja, Lila menyebut Amel sebagai penyiap label, bukan sebagai teman yang absen.",
+    "pertanyaan": "Gabungan tindakan Lila pada akhir cerita menunjukkan bahwa ia ....",
+    "options": [
+      "menganggap Amel harus bekerja sendirian sebagai hukuman",
+      "mengubah ukuran kepedulian dari kesediaan tampil menjadi kesediaan memberi kontribusi yang sesuai",
+      "berpura-pura menerima Amel agar guru tidak mengetahui bazar itu ramai",
+      "memutuskan kegiatan penjualan tidak lagi membutuhkan bantuan siapa pun"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Hubungkan penjelasan Amel dengan cara Lila memberi tugas dan melaporkannya.",
+    "pembahasan": "Lila semula menyamakan kepedulian dengan ikut berjualan di keramaian. Setelah mengetahui kesulitan Amel dan melihat pekerjaan label, ia menerima bentuk sumbangan lain serta mengakuinya kepada guru. Perubahan tampak pada tindakan dan bahasa yang dipakai untuk menyebut peran Amel.",
+    "strategy": "Cari ukuran penilaian awal, lalu uji apakah pilihan akhir masih memakai ukuran itu.",
+    "check": "Bekerja di ruang sepi di sini adalah pilihan kontribusi yang cocok, bukan hukuman yang disebut teks."
+  },
+  {
+    "kode_induk": 1835,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pak Jaya memuji ketelitian Dita saat menyalin cerita rakyat. Dita tersenyum, lalu menyadari dua paragraf terakhir disalin dari ringkasan Roni tanpa menyebut namanya. Ia menunggu sampai teman-teman keluar, kemudian mendekati meja guru. “Bagian akhir bukan susunanku sendiri, Pak.” Pak Jaya mengembalikan lembar tugas dan mengizinkannya memperbaiki keterangan sumber. Ketika Roni bertanya apakah ia masih mendapat pujian, Dita menjawab, “Belum tahu. Tapi sekarang aku bisa menyerahkan tugas ini tanpa menyembunyikan bagianmu.”",
+    "pertanyaan": "Perubahan perasaan Dita yang paling kuat didukung rangkaian cerita adalah ....",
+    "options": [
+      "dari takut kepada Roni menjadi yakin dapat mengalahkannya",
+      "dari tidak peduli terhadap tugas menjadi bangga karena nilai sudah pasti tinggi",
+      "dari senang menerima pujian menuju tidak nyaman, lalu lebih tenteram setelah memilih jujur",
+      "dari marah kepada guru menjadi puas karena tidak perlu memperbaiki tugas"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan perubahan setelah Dita menyadari asal dua paragraf dan isi jawaban akhirnya.",
+    "pembahasan": "Senyum memperlihatkan kesenangan menerima pujian. Kesadaran bahwa kontribusi Roni disembunyikan mendorong pengakuan meskipun pujian belum pasti bertahan. Kalimat akhir menunjukkan ketenteraman karena tidak lagi menyembunyikan sumber, bukan kepastian nilai.",
+    "strategy": "Rangkai pemicu emosi, keputusan yang berisiko kehilangan pujian, dan alasan tenang pada akhir.",
+    "check": "Tidak nyaman disimpulkan dari pengakuan dan kontras akhir; nilai tugas belum diketahui."
+  },
+  {
+    "kode_induk": 1836,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Menjelang lomba perahu mini, Saka menolak usul Dewi untuk memasang penyeimbang. “Modelku sudah menang tahun lalu,” katanya. Saat uji coba, perahu miring ketika membawa muatan baru. Dewi tidak menertawakan; ia meletakkan potongan gabus di dekat Saka. Saka mula-mula menyilangkan tangan, lalu bertanya, “Kalau gabusnya di sisi ini, muatannya masih cukup?” Mereka menguji bersama. Setelah perahu stabil, Saka menulis pada kartu karya: rancangan Saka, perbaikan keseimbangan bersama Dewi.",
+    "pertanyaan": "Makna perubahan sikap Saka yang paling tepat adalah ....",
+    "options": [
+      "Ia tetap menghargai rancangan sendiri, tetapi mulai terbuka pada bantuan dan mengakui kontribusi Dewi.",
+      "Ia menganggap kemenangan lama sama sekali tidak berharga dan membuang seluruh rancangan.",
+      "Ia hanya mengikuti Dewi agar tidak perlu melakukan pengujian lagi.",
+      "Ia menerima bantuan sambil tetap menutupi peran Dewi pada kartu karya."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Pertanyaan tentang gabus dan tulisan pada kartu sama-sama penting.",
+    "pembahasan": "Saka semula menutup usul dengan alasan kemenangan lama. Kegagalan pada muatan baru dan bantuan Dewi membuatnya mulai mempertimbangkan penyeimbang. Pengujian bersama serta pencantuman kontribusi menunjukkan keterbukaan tanpa menghapus asal rancangan sendiri.",
+    "strategy": "Bedakan mempertahankan identitas karya dari menolak semua masukan.",
+    "check": "Menerima perbaikan bukan berarti membuang keseluruhan rancangan atau berhenti menguji."
+  },
+  {
+    "kode_induk": 1837,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dalam rapat kelas, usul taman baca milik Ega tidak dipilih karena membutuhkan biaya besar. Ega melipat rancangan dan duduk diam. Seusai rapat, Faris menunjukkan rencana sudut baca dari peti bekas. Ega berkata, “Aku masih suka ide tamanku. Tapi tujuan kita agar teman mudah membaca, kan?” Besoknya ia membawa kain pelapis dan meminta Faris memilih bagian rancangan lamanya yang dapat dipakai. Saat ada yang mengejek gambar taman itu gagal total, Ega menjawab, “Belum cocok untuk sekarang, bukan berarti tidak berguna.”",
+    "pertanyaan": "Pilih semua simpulan yang didukung tindakan dan ucapan Ega.",
+    "options": [
+      "Ega tidak mungkin masih kecewa karena ia sudah membantu Faris.",
+      "Ega dapat mendukung tujuan bersama tanpa harus menganggap ide awalnya tidak bernilai.",
+      "Ega mengubah penolakan terhadap usulnya menjadi kesempatan menyesuaikan kontribusi.",
+      "Ega membantu hanya setelah Faris berjanji mewujudkan seluruh taman baca."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Pisahkan nilai ide awal, tujuan bersama, dan bentuk bantuan yang berubah.",
+    "pembahasan": "Ega masih menyukai idenya, tetapi menerima bentuk kegiatan yang lebih memungkinkan. Kain pelapis dan bagian rancangan lama menjadi kontribusi yang disesuaikan. Bantuan tidak membuktikan kekecewaan hilang, dan tidak ada janji melaksanakan seluruh taman.",
+    "strategy": "Uji simpulan dengan semua tahap: reaksi awal, pembicaraan tujuan, bantuan, dan pembelaan terhadap nilai ide.",
+    "check": "Perhatikan kata mutlak tidak mungkin dan syarat hanya setelah yang tidak didukung cerita."
+  },
+  {
+    "kode_induk": 1838,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Nina ditunjuk menjelaskan hasil pengamatan kupu-kupu. Ia berkata kepada Bayu, “Kamu saja yang bicara. Kalau aku berhenti di tengah, semua akan menunggu.” Bayu menawarkan membacakan bagian pembuka, lalu memberi Nina waktu menjelaskan gambar. Saat presentasi, Nina sempat terdiam. Bayu tidak mengambil alih; ia menunjuk gambar yang berikutnya. Nina menarik napas dan melanjutkan sampai selesai. Setelah kelas bubar, Nina berkata, “Ternyata jeda tidak selalu berarti aku gagal. Besok bagian pembuka ingin kucoba juga.”",
+    "pertanyaan": "Pilih semua penafsiran yang sesuai dengan rangkaian cerita.",
+    "options": [
+      "Nina semula memandang jeda bicara sebagai kemungkinan kegagalan.",
+      "Bayu memberi bantuan yang tetap menyisakan kesempatan Nina berbicara.",
+      "Keberhasilan melanjutkan membuat Nina berani menambah peran pada kesempatan berikutnya.",
+      "Nina sudah pasti tidak akan pernah gugup lagi setelah presentasi itu."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "clue": "Perhatikan bantuan yang tidak mengambil alih dan perubahan arti jeda bagi Nina.",
+    "pembahasan": "Ketakutan awal Nina berpusat pada berhenti dan membuat orang menunggu. Bayu memberi penanda gambar tanpa merebut penjelasan. Pengalaman melanjutkan mengubah makna jeda dan menumbuhkan keinginan mencoba pembuka, tetapi tidak menjamin kegugupan hilang selamanya.",
+    "strategy": "Bandingkan keyakinan awal dengan kalimat penutup, lalu nilai peran bantuan dalam perubahan itu.",
+    "check": "Keinginan mencoba tugas lebih besar adalah bukti keberanian bertambah, bukan jaminan emosi masa depan."
+  },
+  {
+    "kode_induk": 1839,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Reza yakin tetangganya, Bu Sani, tidak menyukai anak-anak karena selalu menutup jendela saat mereka berlatih angklung. Ia ingin memindahkan latihan jauh dari rumah itu. Suatu sore, Bu Sani datang membawa tikar. “Ibu menjaga bayi yang mudah terbangun. Kalau latihan setelah pukul empat, Ibu bisa membawa bayi ke taman.” Reza menatap jadwal, lalu menawarkan mulai pukul setengah lima. Minggu berikutnya, ia menaruh kursi untuk Bu Sani. Ketika teman menyebut Bu Sani pembenci musik, Reza berkata, “Kita dulu belum tahu keadaannya.”",
+    "pertanyaan": "Tentukan apakah setiap tafsiran Didukung atau Tidak didukung oleh keseluruhan cerita.",
+    "options": [
+      "Reza memperbaiki penilaian awal setelah mengetahui alasan Bu Sani menutup jendela.",
+      "Usul jam baru menunjukkan Reza mempertimbangkan kebutuhan tetangga dan latihan sekaligus.",
+      "Bu Sani meminta semua kegiatan musik anak dihentikan selamanya.",
+      "Reza membela Bu Sani dengan menyadari keterbatasan informasi mereka sebelumnya."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Didukung",
+      "Tidak didukung",
+      "Didukung"
+    ],
+    "clue": "Bandingkan dugaan tentang jendela dengan penjelasan, penyesuaian jadwal, dan pembelaan Reza.",
+    "pembahasan": "Alasan menjaga tidur bayi mengoreksi dugaan bahwa Bu Sani membenci anak atau musik. Reza menyesuaikan jam tanpa membatalkan latihan, menyediakan kursi, dan mengingatkan teman bahwa dugaan lama dibuat tanpa informasi cukup.",
+    "strategy": "Periksa apakah tiap tafsiran menjelaskan sekaligus perubahan penilaian dan tindakan penyesuaian.",
+    "check": "Menutup jendela bukan bukti tunggal membenci musik; penjelasan Bu Sani harus diperhitungkan."
+  },
+  {
+    "kode_induk": 1840,
+    "topic": "Tokoh dan perasaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Untuk pameran kelas, Mira membuat komik tentang anak yang belajar meminta bantuan. Ketika Yusuf mengusulkan mengganti akhir ceritanya, Mira menutup buku. “Kamu pikir aku tidak bisa menulis?” Yusuf menjelaskan bahwa tokoh komik tiba-tiba berhasil tanpa pernah mencoba meminta bantuan. Mira membaca halaman awal, lalu membuka halaman kosong. “Aku masih ingin akhir yang gembira. Bagaimana kalau sebelum berhasil, ia menemui temannya?” Pada kartu proses, Mira menulis bahwa masukan Yusuf membantunya menyambungkan awal dan akhir cerita.",
+    "pertanyaan": "Kelompokkan setiap simpulan sebagai Didukung atau Tidak didukung oleh cerita.",
+    "options": [
+      "Mira sejak awal menerima kritik tanpa merasa kemampuan dirinya dipersoalkan.",
+      "Mira menghapus keinginannya membuat akhir yang gembira demi mengikuti semua usul Yusuf.",
+      "Yusuf menilai Mira tidak mampu menulis cerita dalam keadaan apa pun.",
+      "Mira akhirnya membedakan perbaikan karya dari serangan terhadap kemampuan dirinya."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Tidak didukung",
+      "Tidak didukung",
+      "Tidak didukung",
+      "Didukung"
+    ],
+    "clue": "Perhatikan pertanyaan defensif, penjelasan masalah alur, dan usul revisi Mira sendiri.",
+    "pembahasan": "Mira awalnya mengartikan usul revisi sebagai penilaian terhadap kemampuan dirinya. Setelah mendengar masalah hubungan alur, ia mengusulkan perubahan sambil mempertahankan akhir gembira. Pengakuan pada kartu proses menunjukkan ia dapat memakai kritik sebagai bantuan terhadap karya, bukan serangan pribadi.",
+    "strategy": "Pisahkan penilaian terhadap bagian karya dari penilaian terhadap diri penulis; cek tujuan yang tetap dipertahankan.",
+    "check": "Jangan menukar pertanyaan Mira yang defensif menjadi pernyataan faktual Yusuf."
+  }
+]

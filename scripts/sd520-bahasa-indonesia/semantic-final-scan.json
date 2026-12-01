@@ -1,0 +1,13 @@
+{
+  "pairs_checked": 134940,
+  "threshold": 0.3,
+  "patternGroups": [],
+  "candidates": [
+    {
+      "a": 1685,
+      "b": 1692,
+      "score": 0.3
+    }
+  ],
+  "limitations": "Heuristik bukan bukti semua parafrasa terdeteksi."
+}

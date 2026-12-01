@@ -1,0 +1,42 @@
+﻿[
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\public\\downloads\\bank-soal-AI-20261130-2280-soal.xlsx",
+        "bytes":  4035123,
+        "sha256":  "CE2F86C3F0DE25A3F3001CDF6E0F848EBDBD7640BD2B68FC0E1F63FB33C85B4D"
+    },
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\public\\downloads\\bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "bytes":  1226709,
+        "sha256":  "0BE132526BCB7C9F13BA38DC378D034218AD08C2F3AA46BFEB4D94248A286724"
+    },
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\public\\downloads\\bank-soal-sd-matematika-520-20261130-audited.xlsx",
+        "bytes":  649249,
+        "sha256":  "2D62C99C91B2DA1AAA7DC4C689C16C147561D4AE595DF500268D54B0FFA7D05B"
+    },
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\public\\downloads\\bank-soal-sd-matematika-520-20261130.xlsx",
+        "bytes":  320288,
+        "sha256":  "DF5D55F423C9A0B62660C66E0B495DD873A6F37428204C4F795BF93A7E7D1506"
+    },
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\public\\downloads\\bank-soal-smp-matematika-hots-720-20261130.xlsx",
+        "bytes":  1306799,
+        "sha256":  "8D69E0814887BAC5F61F1660A392B9B917724557670A6C56183503329B9EAA4E"
+    },
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\public\\downloads\\soal-sd6-bilangan-operasi-40-20261130.xlsx",
+        "bytes":  41967,
+        "sha256":  "D3E3EEA2BCE9457C54D503ECFE4F5C639313408B286126806DC968F7D0792989"
+    },
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\scripts\\sd520-original\\history-before-semantic-revision\\bank-soal-sd-matematika-520-20261130-audited.xlsx",
+        "bytes":  618550,
+        "sha256":  "FB7BC4389F6EF9F446582AA0D147D2B80DCC7EFA0C01CF06F028F16941FB7C47"
+    },
+    {
+        "path":  "C:\\wamp64\\www\\genai\\TKA_TryOn\\bank-soal-tka-20261130.xlsx",
+        "bytes":  1489541,
+        "sha256":  "579BB0D267CC65FB7BB80881AF0191DE295B17DA44C91150C3EE2B75E536D80C"
+    }
+]

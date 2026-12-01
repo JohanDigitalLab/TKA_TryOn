@@ -1,0 +1,3347 @@
+[
+  {
+    "kode": 1481,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Pasangan (x,y) yang memenuhi x+y=9 dan x−y=3 adalah ...",
+    "opsi": [
+      "(3,6)",
+      "(6,3)",
+      "(5,4)",
+      "(9,3)"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Penjumlahan kedua persamaan memberi 2x=12, sehingga x=6 dan y=3.",
+    "auditOpsi": [
+      "Salah: selisihnya −3.",
+      "Benar: jumlah 9 dan selisih 3.",
+      "Salah: selisihnya 1.",
+      "Salah: jumlahnya 12."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; eliminasi langsung.",
+    "signature": "spldv-jumlah-selisih-pasangan"
+  },
+  {
+    "kode": 1482,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua buku dan satu pena berharga Rp11.000. Satu buku dan satu pena berharga Rp7.000. Harga satu pena adalah ...",
+    "opsi": [
+      "Rp2.000",
+      "Rp4.000",
+      "Rp5.000",
+      "Rp3.000"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Selisih transaksi memberi harga buku Rp4.000; pena Rp7.000−Rp4.000=Rp3.000.",
+    "auditOpsi": [
+      "Salah: bersama buku Rp4.000 hanya Rp6.000.",
+      "Salah: ini harga buku.",
+      "Salah: total satu buku dan pena menjadi Rp9.000.",
+      "Benar: 2(4.000)+3.000=11.000."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; selisih dua transaksi langsung.",
+    "signature": "spldv-buku-pena-selisih"
+  },
+  {
+    "kode": 1483,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+    "opsi": [
+      "5",
+      "10",
+      "3",
+      "7,5"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Substitusi menghasilkan 3x=15, jadi x=5.",
+    "auditOpsi": [
+      "Benar: y=10 dan jumlahnya 15.",
+      "Salah: jumlah menjadi 30.",
+      "Salah: jumlah menjadi 9.",
+      "Salah: jumlah menjadi 22,5."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi langsung.",
+    "signature": "spldv-substitusi-kelipatan"
+  },
+  {
+    "kode": 1484,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Panjang p dan lebar l sebuah persegi panjang berkeliling 34 cm. Panjangnya 5 cm lebih dari lebarnya. Model yang benar adalah ...",
+    "opsi": [
+      "p+l=34 dan p−l=5",
+      "p+l=17 dan l−p=5",
+      "p+l=17 dan p−l=5",
+      "2p+l=34 dan p=5l"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Keliling 2(p+l)=34 berarti p+l=17; selisih panjang dan lebar 5.",
+    "auditOpsi": [
+      "Salah: setengah keliling adalah 17.",
+      "Salah: tanda selisih terbalik.",
+      "Benar: kedua kalimat diterjemahkan tepat.",
+      "Salah: keliling dan hubungan panjang keduanya keliru."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; menerjemahkan dua informasi eksplisit.",
+    "signature": "spldv-model-persegi-panjang"
+  },
+  {
+    "kode": 1485,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Titik potong garis x+2y=8 dan x=2 adalah ...",
+    "opsi": [
+      "(2,4)",
+      "(3,2)",
+      "(2,6)",
+      "(2,3)"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Dengan x=2, diperoleh 2y=6 sehingga y=3.",
+    "auditOpsi": [
+      "Salah: 2+2(4)=10.",
+      "Salah: koordinat x bukan 2.",
+      "Salah: 2+2(6)=14.",
+      "Benar: 2+2(3)=8."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mencari titik potong langsung.",
+    "signature": "spldv-garis-vertikal"
+  },
+  {
+    "kode": 1486,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Jumlah umur kakak dan adik sekarang 26 tahun. Kakak 4 tahun lebih tua. Umur adik sekarang adalah ...",
+    "opsi": [
+      "15 tahun",
+      "11 tahun",
+      "13 tahun",
+      "9 tahun"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jika umur adik a, maka umur kakak a+4. Jadi 2a+4=26 dan a=11.",
+    "auditOpsi": [
+      "Salah: 15 adalah umur kakak.",
+      "Benar: 11+15=26.",
+      "Salah: umur sama tidak berselisih 4.",
+      "Salah: 9+13=22."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; model jumlah dan selisih langsung.",
+    "signature": "spldv-umur-saat-ini"
+  },
+  {
+    "kode": 1487,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua pernyataan benar untuk sistem 2x+y=13 dan x−y=2.",
+    "opsi": [
+      "x=5",
+      "y=2",
+      "x+y=8",
+      "2x−y=7"
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Penjumlahan memberi 3x=15; x=5, y=3. Jumlahnya 8 dan 2x−y=7.",
+    "auditOpsi": [
+      "Benar: 3x=15.",
+      "Salah: y=3.",
+      "Benar: 5+3=8.",
+      "Benar: 10−3=7."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi nilai solusi.",
+    "signature": "spldv-evaluasi-ekspresi"
+  },
+  {
+    "kode": 1488,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua pasangan (x,y) yang merupakan solusi sistem x+y=6 dan 2x+2y=12.",
+    "opsi": [
+      "(1,5)",
+      "(2,3)",
+      "(0,6)",
+      "(6,6)"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Persamaan kedua dua kali persamaan pertama; setiap pasangan berjumlah 6 memenuhi keduanya.",
+    "auditOpsi": [
+      "Benar: jumlah 6.",
+      "Salah: jumlah 5.",
+      "Benar: jumlah 6.",
+      "Salah: jumlah 12."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; pengujian pasangan langsung.",
+    "signature": "spldv-pasangan-garis-berimpit"
+  },
+  {
+    "kode": 1489,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan tentang sistem x+y=7 dan x−y=1.",
+    "opsi": [
+      "Solusinya (4,3).",
+      "Nilai y adalah 4.",
+      "Menjumlahkan persamaan memberi 2x=8.",
+      "Pasangan (7,0) memenuhi kedua persamaan."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Penjumlahan memberi x=4 lalu y=3. (7,0) tidak memenuhi selisih 1.",
+    "auditOpsi": [
+      "Benar: 4+3=7 dan 4−3=1.",
+      "Salah: y=3.",
+      "Benar: suku y saling menghapus.",
+      "Salah: selisihnya 7."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; pemeriksaan dasar eliminasi.",
+    "signature": "spldv-kategori-operasi-dasar"
+  },
+  {
+    "kode": 1490,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Harga satu roti r dan susu s dalam ribuan rupiah memenuhi r+s=12 dan 2r+s=19. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Harga roti Rp7.000.",
+      "Harga susu Rp5.000.",
+      "Dua susu berharga Rp14.000.",
+      "Roti lebih murah daripada susu."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "pembahasan": "Pengurangan memberi r=7, kemudian s=5. Dua susu berharga 10 ribu dan roti lebih mahal.",
+    "auditOpsi": [
+      "Benar: 19−12=7.",
+      "Benar: 12−7=5.",
+      "Salah: 2s=10 ribu.",
+      "Salah: 7>5."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung harga langsung.",
+    "signature": "spldv-roti-susu-harga"
+  },
+  {
+    "kode": 1491,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Raka mengerjakan 2x+3y=18 dan 2x−y=2. Ia menulis hasil pengurangan persamaan pertama dengan kedua sebagai 2y=16. Penilaian yang tepat adalah ...",
+    "opsi": [
+      "Benar karena 3y−y=2y.",
+      "Salah; ruas kanan seharusnya 20.",
+      "Salah; 3y−(−y)=4y sehingga y=4.",
+      "Salah; x juga harus tetap muncul."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Mengurangkan seluruh ruas berarti 3y−(−y)=4y dan 18−2=16. Jadi y=4; x tereliminasi.",
+    "auditOpsi": [
+      "Salah: koefisien pada persamaan kedua adalah −1.",
+      "Salah: 18−2=16.",
+      "Benar: tanda minus harus didistribusikan.",
+      "Salah: 2x−2x=0."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis letak kesalahan tanda dalam bukti eliminasi, bukan sekadar mencari solusi.",
+    "signature": "spldv-diagnosis-minus-negatif"
+  },
+  {
+    "kode": 1492,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua catatan menyatakan 3a+2b=21 dan 6a+4b=42. Petugas ingin mengetahui a dan b secara unik. Catatan tambahan mana yang cukup?",
+    "opsi": [
+      "9a+6b=63",
+      "a+b=8",
+      "6a+4b=42",
+      "3a+2b=21"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Catatan awal saling bergantung. a+b=8 tidak sebanding dengan 3a+2b=21 dan memberi a=5,b=3; lainnya hanya pengulangan.",
+    "auditOpsi": [
+      "Salah: tiga kali catatan pertama.",
+      "Benar: determinan 3−2=1 tidak nol.",
+      "Salah: sama dengan catatan kedua.",
+      "Salah: tidak menambah informasi."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan informasi independen dari data berulang untuk keteridentifikasian solusi.",
+    "signature": "spldv-data-tambahan-independen"
+  },
+  {
+    "kode": 1493,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Di parkiran hanya ada sepeda dan becak, total 17 kendaraan dan 43 roda. Penjaga menyatakan ada 10 becak. Alasan penolakan yang paling tepat adalah ...",
+    "opsi": [
+      "Setelah memberi setiap kendaraan 2 roda, tersisa 9 roda; jadi becak 9, bukan 10.",
+      "Jumlah roda harus genap karena jumlah kendaraannya bulat.",
+      "Becak harus lebih banyak daripada sepeda.",
+      "Sepeda dan becak tidak dapat dimodelkan dengan dua variabel."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Model s+b=17 dan 2s+3b=43. Mengurangkan dua kali persamaan pertama memberi b=9 dan s=8.",
+    "auditOpsi": [
+      "Benar: 43−34=9 adalah banyak becak.",
+      "Salah: roda becak berjumlah ganjil.",
+      "Salah: bukan syarat model; yang menentukan adalah total roda.",
+      "Salah: dua jenis kendaraan tepat menjadi dua variabel."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai klaim dengan strategi dasar dua roda dan interpretasi sisa.",
+    "signature": "spldv-parkir-roda-dasar"
+  },
+  {
+    "kode": 1494,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah kantin mencatat 2 jus+3 roti=Rp31.000 dan 4 jus+6 roti=Rp60.000, dengan harga satuan tetap. Kesimpulan paling kuat adalah ...",
+    "opsi": [
+      "Harga jus pasti Rp1.000.",
+      "Ada tak hingga pasangan harga yang cocok.",
+      "Harga roti pasti negatif.",
+      "Tidak ada pasangan harga yang memenuhi kedua catatan."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Melipatgandakan transaksi pertama seharusnya menghasilkan Rp62.000, bukan Rp60.000. Koefisien sebanding tetapi total tidak.",
+    "auditOpsi": [
+      "Salah: ketidakkonsistenan tidak menentukan harga jus.",
+      "Salah: total tidak sebanding.",
+      "Salah: bahkan harga negatif tidak mengatasi 62≠60.",
+      "Benar: eliminasi menghasilkan 0=−2 ribu."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis konsistensi data transaksi sebelum menghitung harga.",
+    "signature": "spldv-transaksi-kontradiksi"
+  },
+  {
+    "kode": 1495,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Paket A berisi 2 pensil dan 1 penghapus seharga Rp8.000. Paket B berisi 1 pensil dan 2 penghapus seharga Rp7.000. Tanpa menghitung setiap harga dahulu, strategi paling langsung untuk harga 3 pensil dan 3 penghapus adalah ...",
+    "opsi": [
+      "Mengurangkan harga A dan B, hasil Rp1.000.",
+      "Menjumlahkan harga A dan B, hasil Rp15.000.",
+      "Mengalikan harga A dengan 3, hasil Rp24.000.",
+      "Mengalikan harga B dengan 3, hasil Rp21.000."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Vektor isi (2,1)+(1,2)=(3,3), sehingga target tepat gabungan kedua paket.",
+    "auditOpsi": [
+      "Salah: pengurangan mewakili pensil dikurangi penghapus.",
+      "Benar: jumlah isi dan harga sesuai target.",
+      "Salah: isinya 6 pensil dan 3 penghapus.",
+      "Salah: isinya 3 pensil dan 6 penghapus."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih kombinasi linear yang tepat untuk target tanpa menyelesaikan harga satuan.",
+    "signature": "spldv-target-kombinasi-paket"
+  },
+  {
+    "kode": 1496,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk 3x+2y=16 dan 5x−2y=8, Nia memilih penjumlahan langsung, sedangkan Bayu mengalikan persamaan pertama dengan 5 dan kedua dengan 3 lalu mengurangkan. Penilaian yang tepat adalah ...",
+    "opsi": [
+      "Hanya cara Bayu sah.",
+      "Hanya cara Nia sah.",
+      "Keduanya sah, tetapi Nia langsung menghapus y tanpa perkalian awal.",
+      "Keduanya tidak sah karena koefisien x berbeda."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Nia memperoleh 8x=24. Bayu menyamakan koefisien x menjadi 15 dan dapat mengeliminasinya. Kedua operasi mempertahankan solusi.",
+    "auditOpsi": [
+      "Salah: 2y+(−2y)=0 menjamin cara Nia sah.",
+      "Salah: perkalian tak nol dan pengurangan Bayu juga sah.",
+      "Benar: keduanya ekuivalen, Nia lebih singkat pada langkah awal.",
+      "Salah: cukup satu variabel memiliki koefisien berlawanan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi keabsahan dan efisiensi dua strategi eliminasi.",
+    "signature": "spldv-banding-strategi-eliminasi"
+  },
+  {
+    "kode": 1497,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Koperasi membeli 12 kemasan, masing-masing kecil atau besar. Kemasan kecil memuat 4 spidol, besar 7 spidol. Catatan menyebut total 65 spidol. Evaluasi yang benar adalah ...",
+    "opsi": [
+      "Catatan mustahil: kelebihan dari 48 harus kelipatan 3, sedangkan 17 bukan.",
+      "Catatan pasti benar karena 65 berada antara 48 dan 84.",
+      "Ada 5 kemasan besar dan 7 kecil.",
+      "Ada 6 kemasan besar dan 6 kecil."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jika b besar, total 4(12−b)+7b=48+3b. Total 65 mengharuskan b=17/3, bukan bilangan bulat.",
+    "auditOpsi": [
+      "Benar: syarat kebulatan dilanggar.",
+      "Salah: batas minimum-maksimum hanya syarat perlu.",
+      "Salah: totalnya 63.",
+      "Salah: totalnya 66."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan model linear dengan syarat jumlah kemasan bulat untuk menguji kelayakan.",
+    "signature": "spldv-kemasan-kongruensi"
+  },
+  {
+    "kode": 1498,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada percobaan timbangan, 2 balok merah dan 1 biru bermassa 11 kg; 1 merah dan 2 biru bermassa 10 kg. Semua pembacaan ternyata memuat tambahan tetap 2 kg dari wadah yang sama. Dampak jika wadah diabaikan adalah ...",
+    "opsi": [
+      "Hanya massa balok merah yang terlalu besar.",
+      "Kedua massa tetap benar karena wadahnya sama.",
+      "Kedua massa masing-masing terlalu besar 2 kg.",
+      "Kedua massa masing-masing terlalu besar 2/3 kg."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Massa bersih memenuhi 2r+b=9 dan r+2b=8. Selisih solusi salah dan benar memenuhi 2u+v=2, u+2v=2, sehingga u=v=2/3.",
+    "auditOpsi": [
+      "Salah: kedua variabel terkena bias.",
+      "Salah: penjumlahan masih memuat bias walau pengurangan menghapusnya.",
+      "Salah: tambahan 2 terbagi pada tiga balok dalam tiap pembacaan.",
+      "Benar: 2(2/3)+2/3=2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menelusuri propagasi kesalahan tetap pada solusi dua pengukuran.",
+    "signature": "spldv-bias-wadah-bersama"
+  },
+  {
+    "kode": 1499,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tarif taksi P berbentuk biaya awal ditambah biaya per km. Biaya 2 km Rp14.000 dan 5 km Rp26.000. Taksi Q tanpa biaya awal mengenakan Rp6.000/km. Pernyataan keputusan yang benar adalah ...",
+    "opsi": [
+      "P selalu lebih murah.",
+      "Pada jarak 3 km tarif sama; lebih dari 3 km P lebih murah.",
+      "Pada jarak 2 km tarif sama.",
+      "Q lebih murah untuk semua jarak positif."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Model a+2b=14 dan a+5b=26 memberi b=4,a=6 (ribu). Bandingkan 6+4d dengan 6d; selisih 6−2d nol saat d=3.",
+    "auditOpsi": [
+      "Salah: pada 1 km, P=10 dan Q=6 ribu.",
+      "Benar: tanda 6−2d berubah setelah d=3.",
+      "Salah: P=14 dan Q=12 ribu pada 2 km.",
+      "Salah: pada 4 km P=22 dan Q=24 ribu."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyimpulkan ambang keputusan dari model tarif yang direkonstruksi.",
+    "signature": "spldv-tarif-ambang-pilihan"
+  },
+  {
+    "kode": 1500,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk x+y=10 dan 2x+y=14, seorang siswa hanya mengecek bahwa pasangan (7,3) memenuhi persamaan pertama lalu menyebutnya solusi. Tanggapan terbaik adalah ...",
+    "opsi": [
+      "Benar, satu persamaan cukup.",
+      "Salah karena kedua koordinat harus sama.",
+      "Belum sah; 2(7)+3=17≠14, sehingga pasangan itu bukan solusi sistem.",
+      "Benar karena kedua koordinat positif."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Solusi sistem harus berada pada irisan kedua himpunan solusi. Pasangan tersebut gagal pada persamaan kedua.",
+    "auditOpsi": [
+      "Salah: memenuhi satu persamaan hanya syarat perlu.",
+      "Salah: tidak ada syarat x=y.",
+      "Benar: substitusi kedua memberi kontradiksi.",
+      "Salah: tanda positif tidak menjamin kedua persamaan."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengkritik kecukupan verifikasi dan memberikan bukti penyangkal.",
+    "signature": "spldv-verifikasi-irisan"
+  },
+  {
+    "kode": 1501,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah panitia menjual tiket dewasa Rp20.000 dan anak Rp12.000, total 50 tiket dan pendapatan Rp760.000. Kemudian diketahui 5 tiket anak tercatat sebagai tiket dewasa, tanpa mengubah jumlah tiket sebenarnya. Jika pendapatan dihitung dari catatan yang salah itu, akibatnya ...",
+    "opsi": [
+      "Pendapatan catatan lebih besar Rp40.000 daripada pendapatan sebenarnya.",
+      "Pendapatan catatan lebih kecil Rp40.000.",
+      "Jumlah tiket dalam catatan bertambah 5.",
+      "Pendapatan tidak berubah karena jumlah tiket sama."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Model benar d+a=50 dan 20d+12a=760 memberi d=20,a=30. Salah klasifikasi menjadi (25,25), pendapatan hitung 800 ribu; selisih 5(20−12)=40 ribu.",
+    "auditOpsi": [
+      "Benar: setiap salah klasifikasi menaikkan hitungan 8 ribu.",
+      "Salah: arah perubahan justru naik.",
+      "Salah: (d+5)+(a−5)=50.",
+      "Salah: harga kedua jenis berbeda."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis perubahan dua variabel yang menjaga jumlah tetapi mengubah total berbobot.",
+    "signature": "spldv-salah-klasifikasi-tiket"
+  },
+  {
+    "kode": 1502,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua larutan berkadar garam 10% dan 30% dicampur menjadi 10 liter. Siswa mengusulkan campuran berkadar 35% dengan model x+y=10 dan 0,1x+0,3y=3,5. Penilaian yang benar adalah ...",
+    "opsi": [
+      "Model menghasilkan x=2,5 dan y=7,5 sehingga layak.",
+      "Campuran layak karena persamaan linear selalu punya solusi positif.",
+      "Kadar akhir boleh melebihi kedua kadar awal.",
+      "Solusi aljabarnya x=−2,5 dan y=12,5, sehingga tidak layak sebagai volume."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Kurangi 0,1(x+y)=1 dari persamaan garam: 0,2y=2,5 sehingga y=12,5,x=−2,5. Volume negatif melanggar konteks.",
+    "auditOpsi": [
+      "Salah: campuran itu hanya mengandung 2,5 liter garam.",
+      "Salah: solusi unik tidak menjamin nonnegatif.",
+      "Salah: rata-rata berbobot volume nonnegatif tidak melebihi 30%.",
+      "Benar: nilai negatif menunjukkan ketidaklayakan."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan solusi aljabar dari kelayakan fisik dan batas campuran.",
+    "signature": "spldv-larutan-batas-fisik"
+  },
+  {
+    "kode": 1503,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Pada sistem x+2y=11 dan 3x−y=5, pilih semua transformasi yang, jika menggantikan persamaan kedua sementara persamaan pertama dipertahankan, tetap memberi sistem ekuivalen.",
+    "opsi": [
+      "7x=21, hasil persamaan pertama ditambah dua kali persamaan kedua.",
+      "4x+y=16, hasil menjumlahkan kedua persamaan.",
+      "2x+4y=22, hasil menggandakan persamaan pertama.",
+      "3x−y=0, hasil menghapus ruas kanan kedua."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Transformasi A dan B masih menyimpan informasi kedua persamaan karena koefisien persamaan kedua dalam kombinasinya tidak nol. C menyisakan satu informasi saja; D mengubah solusi.",
+    "auditOpsi": [
+      "Benar: dari x+2y=11 dan 7x=21 dapat dipulihkan 3x−y=5.",
+      "Benar: mengurangi persamaan pertama dari persamaan baru memulihkan yang kedua.",
+      "Salah: kedua persamaan menjadi bergantung.",
+      "Salah: solusi asli (3,4) memberi 3x−y=5, bukan 0."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis reversibilitas transformasi dan risiko kehilangan informasi.",
+    "signature": "spldv-ekuivalensi-penggantian-baris"
+  },
+  {
+    "kode": 1504,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah toko hanya mencatat 2m+3n=24 untuk harga m dan n yang positif, dalam ribuan rupiah. Pilih semua kesimpulan yang dijamin tanpa informasi tambahan.",
+    "opsi": [
+      "Harga m pasti 6.",
+      "Harga 4 barang m dan 6 barang n adalah 48 ribu.",
+      "Jika m naik 3 ribu dengan total tetap, n harus turun 2 ribu.",
+      "Harga m+n pasti 10 ribu."
+    ],
+    "kunci": [
+      "B",
+      "C"
+    ],
+    "pembahasan": "Menggandakan persamaan menentukan 4m+6n. Perubahan harus memenuhi 2Δm+3Δn=0. Pasangan (3,6) dan (6,4) sama-sama mungkin, tetapi jumlah harganya berbeda.",
+    "auditOpsi": [
+      "Salah: m=3,n=6 juga memenuhi.",
+      "Benar: dua kali total 24.",
+      "Benar: 2(3)+3(−2)=0.",
+      "Salah: contoh (3,6) berjumlah 9."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan besaran teridentifikasi dari harga yang tidak tunggal serta menalar perubahan terikat.",
+    "signature": "spldv-invarian-data-tunggal"
+  },
+  {
+    "kode": 1505,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Untuk memenuhi 18 tempat duduk, sekolah menyewa meja tipe A berkapasitas 2 orang dan tipe B berkapasitas 4 orang. Tepat 6 meja disewa. Pilih semua penilaian yang benar atas usulan berikut.",
+    "opsi": [
+      "Usulan 3 meja A dan 3 meja B memenuhi kedua syarat.",
+      "Usulan 5 meja A dan 2 meja B boleh karena kapasitasnya 18.",
+      "Mengganti satu A dengan satu B sambil menjaga 6 meja menaikkan kapasitas 2.",
+      "Semua susunan 6 meja mempunyai kapasitas 18."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "a+b=6 dan 2a+4b=18 memberi b=3,a=3. Usulan (5,2) berjumlah 7 meja. Perubahan (−1,+1) menambah kapasitas 2.",
+    "auditOpsi": [
+      "Benar: 3+3=6 dan 6+12=18.",
+      "Salah: melanggar jumlah meja meskipun kapasitas benar.",
+      "Benar: −2+4=2.",
+      "Salah: 6 meja A hanya memuat 12 orang."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi usulan terhadap dua kendala dan menganalisis pertukaran unit.",
+    "signature": "spldv-meja-dua-kendala"
+  },
+  {
+    "kode": 1506,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sistem x+y=9 dan kx+3y=27 bergantung pada k. Pilih semua pernyataan yang benar.",
+    "opsi": [
+      "Jika k=3, sistem memiliki tak hingga solusi real.",
+      "Jika k=2, sistem tidak memiliki solusi.",
+      "Jika k≠3, solusi tunggalnya (0,9).",
+      "Untuk setiap k, (9,0) merupakan solusi."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Kurangi tiga kali persamaan pertama: (k−3)x=0. Untuk k≠3, x=0,y=9; untuk k=3 kedua persamaan berimpit.",
+    "auditOpsi": [
+      "Benar: persamaan kedua menjadi tiga kali pertama.",
+      "Salah: k=2 memberi (0,9).",
+      "Benar: faktor k−3 tidak nol memaksa x=0.",
+      "Salah: 9k=27 hanya saat k=3."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengelompokkan perilaku sistem menurut parameter, termasuk kasus pengecualian.",
+    "signature": "spldv-parameter-titik-tetap"
+  },
+  {
+    "kode": 1507,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dini menyelesaikan x+y=8 dan 2x+2y=16 lalu memperoleh 0=0. Tentukan Benar atau Salah untuk penilaian berikut.",
+    "opsi": [
+      "Hasil 0=0 membuktikan x=y=0.",
+      "Persamaan kedua tidak memberi batasan baru.",
+      "Pasangan (−1,9) juga solusi jika domainnya real.",
+      "Tambahan syarat x dan y positif membuat solusi pasti tunggal."
+    ],
+    "kunci": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "0=0 menunjukkan ketergantungan, bukan nilai variabel. Seluruh garis x+y=8 adalah solusi; bahkan syarat positif masih menyisakan banyak pasangan.",
+    "auditOpsi": [
+      "Salah: (0,0) bahkan gagal pada jumlah 8.",
+      "Benar: persamaan kedua dua kali pertama.",
+      "Benar: −1+9=8.",
+      "Salah: (1,7) dan (2,6) sama-sama positif."
+    ],
+    "level": "C4",
+    "alasanHots": "Menafsirkan identitas eliminasi dan menguji klaim ketunggalan pada domain berbeda.",
+    "signature": "spldv-identitas-domain-positif"
+  },
+  {
+    "kode": 1508,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Model pemasukan donasi adalah 5x+10y=100, dengan x dan y jumlah lembar uang Rp5.000 dan Rp10.000. Seorang siswa menambahkan x+y=12 dari laporan jumlah lembar. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Laporan jumlah lembar merupakan informasi independen.",
+      "Solusinya x=4 dan y=8.",
+      "Sebelum laporan jumlah lembar, x dan y sudah tunggal karena harus bulat nonnegatif.",
+      "Jika laporan jumlah lembar diganti 25, kedua persamaan masih punya solusi real, tetapi bukan jumlah lembar yang layak."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Dari x+2y=20 dan x+y=12 diperoleh y=8,x=4. Tanpa jumlah lembar ada misalnya (20,0) dan (0,10). Untuk 25 lembar, y=−5,x=30.",
+    "auditOpsi": [
+      "Benar: koefisien (1,1) tidak sebanding dengan (1,2).",
+      "Benar: 5(4)+10(8)=100 dan 4+8=12.",
+      "Salah: sedikitnya dua pasangan bulat nonnegatif memenuhi.",
+      "Benar: y=−5 melanggar syarat jumlah lembar."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai kecukupan informasi dan membedakan keunikan real dari kelayakan diskret.",
+    "signature": "spldv-donasi-domain-diskret"
+  },
+  {
+    "kode": 1509,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Sebuah kapal menempuh 36 km searah arus dalam 2 jam dan 24 km melawan arus dalam 2 jam. Kecepatan kapal di air tenang v dan arus a dianggap tetap. Tentukan Benar atau Salah atas analisis berikut.",
+    "opsi": [
+      "Modelnya v+a=18 dan v−a=12.",
+      "Mengurangkan dua kecepatan menghasilkan a=6 km/jam.",
+      "Kecepatan kapal di air tenang adalah rata-rata 18 dan 12, yaitu 15 km/jam.",
+      "Jika arus menjadi nol, waktu menempuh 30 km adalah 2 jam."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Kecepatan terhadap darat 18 dan 12. Selisihnya 2a=6 sehingga a=3; v=15. Tanpa arus, 30/15=2.",
+    "auditOpsi": [
+      "Benar: jarak dibagi waktu dan arah arus menentukan tanda.",
+      "Salah: selisih adalah dua kali arus.",
+      "Benar: penjumlahan menghapus arus.",
+      "Benar: menggunakan v, bukan kecepatan searah arus."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis makna penjumlahan dan selisih kecepatan serta transfer kondisi tanpa arus.",
+    "signature": "spldv-kapal-makna-selisih"
+  },
+  {
+    "kode": 1510,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dua garis adalah 2x+y=6 dan 4x+2y=15. Seorang siswa menggambar keduanya tampak berpotongan akibat skala gambar kasar. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Kedua garis sebenarnya sejajar berbeda.",
+      "Hasil eliminasi 0=3 menunjukkan tidak ada titik potong.",
+      "Gambar kasar dapat mengalahkan kontradiksi aljabar yang tepat.",
+      "Mengganti 15 dengan 12 membuat garis berimpit, bukan berpotongan tunggal."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Dua kali ruas kiri pertama sama dengan ruas kiri kedua, tetapi 12≠15. Jika total kedua 12, kedua persamaan ekuivalen.",
+    "auditOpsi": [
+      "Benar: kemiringan sama dan konstanta berbeda.",
+      "Benar: persamaan kedua dikurangi dua kali pertama menghasilkan 0=3.",
+      "Salah: bukti eksak menolak kesan dari gambar tidak teliti.",
+      "Benar: semua titik garis pertama memenuhi yang kedua."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kekuatan bukti visual dibanding kontradiksi eksak dan menguji perbaikan konstanta.",
+    "signature": "spldv-grafik-bukti-eksak"
+  },
+  {
+    "kode": 1511,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua sensor memberi persamaan 2x+y=13 dan x+2y=14. Diketahui tepat satu ruas kanan salah sebesar +3 (tercatat 3 lebih besar daripada nilai sebenarnya), tetapi tidak diketahui sensor mana. Informasi tambahan mana yang dapat membedakan dua kemungkinan itu?",
+    "opsi": [
+      "Nilai x+y.",
+      "Nilai 3x+3y.",
+      "Nilai x−y.",
+      "Nilai 2x+2y."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Jika sensor pertama salah, sistem bersih (10,14) memberi (x,y)=(2,6). Jika kedua salah, (13,11) memberi (5,3). Jumlah keduanya 8, tetapi selisihnya −4 dan 2.",
+    "auditOpsi": [
+      "Salah: kedua kemungkinan memiliki jumlah 8.",
+      "Salah: keduanya menghasilkan 24.",
+      "Benar: −4 berbeda dari 2 sehingga membedakan sensor.",
+      "Salah: keduanya menghasilkan 16."
+    ],
+    "level": "C5",
+    "alasanHots": "Membandingkan dua hipotesis kesalahan dan memilih pengukuran yang benar-benar diskriminatif.",
+    "signature": "spldv-dua-hipotesis-sensor"
+  },
+  {
+    "kode": 1512,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Pengelola memiliki catatan x+y=20 dan 3x+5y=76 untuk jumlah paket dua jenis. Ia ingin menaikkan total paket menjadi 24 tanpa mengubah total berbobot 76, dengan jumlah tiap jenis tetap bulat nonnegatif. Evaluasi yang benar adalah ...",
+    "opsi": [
+      "Mungkin, dengan menambah 10 paket x dan mengurangi 6 paket y.",
+      "Mustahil, sebab setiap penambahan jumlah pasti menaikkan total berbobot.",
+      "Mungkin, dengan menambah 4 paket x tanpa mengubah y.",
+      "Mungkin, dengan mengurangi 10 paket x dan menambah 6 paket y."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Awalnya y=8,x=12. Perubahan memenuhi u+v=4 dan 3u+5v=0, sehingga u=10,v=−6. Hasil (22,2) tetap nonnegatif dan berbobot 76.",
+    "auditOpsi": [
+      "Benar: perubahan jumlah 4 dan bobot 30−30=0.",
+      "Salah: penggantian jenis dapat menurunkan rata-rata bobot.",
+      "Salah: total berbobot naik 12.",
+      "Salah: perubahan jumlah −4, bukan +4."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyusun sistem perubahan dan menguji kelayakan redistribusi yang mempertahankan invarian.",
+    "signature": "spldv-redistribusi-bobot-tetap"
+  },
+  {
+    "kode": 1513,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sistem ax+2y=6 dan 3x+y=5 memiliki solusi tunggal dengan x dan y keduanya positif. Syarat tepat bagi bilangan real a adalah ...",
+    "opsi": [
+      "a<6",
+      "a>6",
+      "a>18/5",
+      "a<18/5"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Eliminasi memberi (6−a)x=4, jadi x=4/(6−a), y=(18−5a)/(6−a). x>0 mensyaratkan a<6; lalu y>0 mensyaratkan a<18/5. Gabungannya a<18/5.",
+    "auditOpsi": [
+      "Salah: a=4<6 memberi y=−1.",
+      "Salah: penyebut negatif membuat x negatif.",
+      "Salah: misalnya a=4 tidak memenuhi positif.",
+      "Benar: kedua pembilang dan penyebut positif; a≠6 otomatis."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan ketunggalan parameter dengan dua kendala tanda dan menolak syarat perlu yang belum cukup.",
+    "signature": "spldv-parameter-positivitas"
+  },
+  {
+    "kode": 1514,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Diketahui 2p+q=17 dan p+3q=21. Siswa ingin menentukan 7p+6q tanpa mencari p dan q satu per satu. Ia mencari pengali u,v agar u(2p+q)+v(p+3q)=7p+6q. Penilaian strategi yang tepat adalah ...",
+    "opsi": [
+      "Gunakan u=2,v=3 sehingga target bernilai 97.",
+      "Gunakan u=3,v=1 sehingga target bernilai 72.",
+      "Strategi mustahil karena target bukan kelipatan satu persamaan.",
+      "Gunakan u=1,v=5 sehingga target bernilai 122."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Koefisien harus memenuhi 2u+v=7 dan u+3v=6. Solusinya u=3,v=1; target 3(17)+21=72.",
+    "auditOpsi": [
+      "Salah: koefisien menjadi (7,11), bukan (7,6).",
+      "Benar: (6,3)+(1,3)=(7,6).",
+      "Salah: kombinasi dua persamaan tidak harus kelipatan salah satunya.",
+      "Salah: koefisien menjadi (7,16)."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi strategi kombinasi linear melalui sistem baru pada pengali, bukan rutin menyelesaikan variabel asal.",
+    "signature": "spldv-dual-pengali-target"
+  },
+  {
+    "kode": 1515,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Panitia mencatat 18 tiket reguler dan VIP seluruhnya. Harga reguler Rp30.000 dan VIP Rp50.000; total tertulis Rp710.000. Hanya angka total uang boleh dikoreksi, dengan perubahan sekecil mungkin agar jumlah tiket tiap jenis bulat nonnegatif. Koreksi yang mungkin adalah ...",
+    "opsi": [
+      "Hanya menjadi Rp700.000.",
+      "Hanya menjadi Rp720.000.",
+      "Menjadi Rp700.000 atau Rp720.000; keduanya sama dekat.",
+      "Tidak perlu koreksi karena Rp710.000 berada dalam rentang pendapatan."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Dengan v tiket VIP, pendapatan dalam ribu adalah 30(18−v)+50v=540+20v. Angka 710 terletak tepat di antara 700 (v=8) dan 720 (v=9), keduanya berjarak 10.",
+    "auditOpsi": [
+      "Salah: 720 juga layak dan sama dekat.",
+      "Salah: 700 juga layak dan sama dekat.",
+      "Benar: keduanya nilai terdekat pada deret berjarak 20.",
+      "Salah: 710 memerlukan v=8,5."
+    ],
+    "level": "C5",
+    "alasanHots": "Menentukan koreksi minimum pada himpunan pendapatan diskret, termasuk dua optimum yang seri.",
+    "signature": "spldv-koreksi-minimum-diskret"
+  },
+  {
+    "kode": 1516,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah mesin menghitung skor dua tombol dengan bobot x dan y. Catatan A: 2x+y=11; B: x+2y=10; C: 3x+3y=24. Diketahui paling banyak satu catatan salah. Pernyataan paling tepat adalah ...",
+    "opsi": [
+      "C pasti satu-satunya catatan salah.",
+      "A pasti salah karena koefisiennya paling kecil.",
+      "Ketiganya konsisten karena 24 habis dibagi 3.",
+      "Ada tiga kemungkinan catatan salah; tanpa informasi lain tidak bisa menunjuk satu secara pasti."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "A+B menuntut C=21, jadi ada kesalahan. Jika C salah, (x,y)=(4,3). Jika B salah, dari A dan C didapat (3,5). Jika A salah, dari B dan C didapat (6,2). Semua pasangan positif dan memenuhi dua catatan yang dipertahankan.",
+    "auditOpsi": [
+      "Salah: A atau B juga bisa menjadi satu-satunya yang salah.",
+      "Salah: ukuran koefisien bukan bukti kesalahan.",
+      "Salah: A+B memberi 21≠24.",
+      "Benar: tiga pasangan saksi membuktikan ketidakpastian diagnosis."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi identifiabilitas kesalahan menggunakan tiga hipotesis dan pasangan saksi, bukan langsung menyalahkan data terakhir.",
+    "signature": "spldv-tiga-catatan-diagnosis"
+  },
+  {
+    "kode": 1517,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Dua tim mengukur panjang benda dengan model 2x+y=12+e dan x+2y=12−e, dengan e kesalahan real yang belum diketahui dan |e|≤3. Pilih semua pernyataan yang dijamin.",
+    "opsi": [
+      "x+y selalu 8.",
+      "x−y selalu nol.",
+      "Kedua variabel tetap positif untuk seluruh e yang diizinkan.",
+      "Nilai x dapat mencapai 8."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Menjumlahkan memberi x+y=8; mengurangkan memberi x−y=2e. Maka x=4+e,y=4−e, masing-masing berada pada [1,7].",
+    "auditOpsi": [
+      "Benar: kesalahan berlawanan saling menghapus.",
+      "Salah: e=1 memberi selisih 2.",
+      "Benar: batas minimum keduanya 1.",
+      "Salah: maksimum x adalah 7."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis ketahanan invarian dan batas solusi terhadap seluruh rentang galat.",
+    "signature": "spldv-galat-berlawanan-rentang"
+  },
+  {
+    "kode": 1518,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Resep memerlukan tepat 20 unit zat dengan total biaya 92 ribu. Bahan A menyumbang 2 unit dan berbiaya 8 ribu per bungkus; bahan B menyumbang 3 unit dan berbiaya 15 ribu per bungkus. Jumlah bungkus boleh real nonnegatif pada model awal. Pilih semua evaluasi yang benar.",
+    "opsi": [
+      "Modelnya 2a+3b=20 dan 8a+15b=92.",
+      "Solusi awal a=4,b=4, sehingga sudah berupa bungkus utuh.",
+      "Jika hanya biaya diubah menjadi 91 ribu, solusi real nonnegatif masih ada, tetapi bungkus utuh tidak mungkin.",
+      "Setiap biaya antara 80 dan 100 ribu menghasilkan jumlah bungkus utuh."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Kurangi empat kali persamaan zat dari biaya: 3b=12, sehingga b=4,a=4. Biaya 91 memberi b=11/3,a=9/2. Rentang biaya menjamin kelayakan real, bukan kebulatan.",
+    "auditOpsi": [
+      "Benar: koefisien sesuai kontribusi dan biaya.",
+      "Benar: 8+12=20 dan 32+60=92.",
+      "Benar: solusi tunggal pecahan positif berarti tidak ada solusi bungkus utuh.",
+      "Salah: biaya 91 adalah contoh penyangkal."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan model kontinu dan diskret serta mengevaluasi klaim rentang melalui eliminasi dan contoh penyangkal.",
+    "signature": "spldv-resep-kontinu-diskret"
+  },
+  {
+    "kode": 1519,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Diberikan sistem x+y=s dan 2x+ky=10, dengan s dan k real. Tentukan Benar atau Salah atas klasifikasi berikut.",
+    "opsi": [
+      "Jika k=2 dan s=5, ada tak hingga solusi real.",
+      "Jika k=2 dan s≠5, tidak ada solusi.",
+      "Jika k≠2, sistem selalu memiliki solusi tunggal, apa pun s.",
+      "Jika s=5, solusi tunggal ada untuk semua k, termasuk k=2."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Eliminasi menghasilkan (k−2)y=10−2s. Saat k=2, ruas kanan menentukan identitas atau kontradiksi. Saat k≠2, y lalu x ditentukan tunggal.",
+    "auditOpsi": [
+      "Benar: kedua persamaan menjadi x+y=5.",
+      "Benar: 0=10−2s memiliki ruas kanan tidak nol.",
+      "Benar: pembagian oleh k−2 sah dan menentukan y.",
+      "Salah: k=2,s=5 adalah kasus berimpit."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengklasifikasikan sistem dengan dua parameter dan memeriksa kasus singular secara lengkap.",
+    "signature": "spldv-dua-parameter-klasifikasi"
+  },
+  {
+    "kode": 1520,
+    "topik": "Sistem persamaan linear dua variabel",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Dua bilangan bulat positif x dan y memenuhi 4x+6y=48. Seorang siswa mengklaim informasi ini belum cukup untuk menentukan pasangan, tetapi cukup untuk menentukan apakah x genap. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Klaim bahwa x harus genap benar.",
+      "Pasangan (3,6) membuktikan x boleh ganjil.",
+      "Jika ditambah syarat x+y=10, diperoleh solusi bulat positif tunggal.",
+      "Jika ditambah syarat x+y=9, diperoleh solusi bulat positif tunggal (3,6)."
+    ],
+    "kunci": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Persamaan setara 2x+3y=24; justru y harus genap, sedangkan x bisa 3 atau 6. Untuk jumlah 10 diperoleh y=4,x=6; untuk jumlah 9 diperoleh y=6,x=3.",
+    "auditOpsi": [
+      "Salah: x=3,y=6 adalah contoh penyangkal.",
+      "Benar: 4(3)+6(6)=48 dan x ganjil.",
+      "Benar: eliminasi dengan 2(x+y)=20 memberi y=4,x=6.",
+      "Benar: eliminasi memberi y=6,x=3 dan determinan tidak nol."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji klaim paritas melalui contoh penyangkal dan menilai kecukupan dua informasi tambahan yang berbeda.",
+    "signature": "spldv-paritas-kecukupan-klaim"
+  },
+  {
+    "kode": 1521,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Relasi dari A={1,2,3} ke B={a,b} manakah yang merupakan fungsi?",
+    "opsi": [
+      "{(1,a),(2,a),(3,b)}",
+      "{(1,a),(1,b),(2,a),(3,b)}",
+      "{(1,a),(2,b)}",
+      "{(1,a),(3,b)}"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Setiap anggota A harus mempunyai tepat satu pasangan; hanya pilihan A memenuhi.",
+    "auditOpsi": [
+      "Benar: ketiga masukan muncul sekali.",
+      "Salah: 1 mempunyai dua keluaran.",
+      "Salah: 3 belum dipasangkan.",
+      "Salah: 2 belum dipasangkan."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali definisi fungsi.",
+    "signature": "fungsi-pasangan-tepat-satu"
+  },
+  {
+    "kode": 1522,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Fungsi dari {−2,0,3} ke {0,1,4,9} ditentukan oleh f(x)=x². Daerah hasilnya adalah ...",
+    "opsi": [
+      "{−2,0,3}",
+      "{0,1,4,9}",
+      "{0,4,9}",
+      "{4,9}"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Kuadrat ketiga masukan adalah 4,0,9; angka 1 hanya anggota kodomain.",
+    "auditOpsi": [
+      "Salah: ini domain.",
+      "Salah: 1 tidak dicapai.",
+      "Benar: semua keluaran tepat 0,4,9.",
+      "Salah: keluaran 0 hilang."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; menentukan daerah hasil langsung.",
+    "signature": "range-kuadrat-domain-tiga"
+  },
+  {
+    "kode": 1523,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Mesin f(x)=3x−5 menerima masukan −2. Keluarannya adalah ...",
+    "opsi": [
+      "1",
+      "−11",
+      "−1",
+      "11"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "3(−2)−5=−11.",
+    "auditOpsi": [
+      "Salah: −6−5 bukan 1.",
+      "Benar: hasilnya −11.",
+      "Salah: −6−5 bukan −1.",
+      "Salah: tanda hasil negatif."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi langsung.",
+    "signature": "evaluasi-mesin-negatif"
+  },
+  {
+    "kode": 1524,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Relasi 'merupakan faktor dari' menghubungkan {2,3,5} ke {6,10}. Pasangan yang termasuk relasi adalah ...",
+    "opsi": [
+      "(3,10)",
+      "(5,6)",
+      "(2,5)",
+      "(3,6)"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "6 habis dibagi 3; pasangan lain gagal syarat pembagian atau himpunan tujuan.",
+    "auditOpsi": [
+      "Salah: 10 tidak habis dibagi 3.",
+      "Salah: 6 tidak habis dibagi 5.",
+      "Salah: 5 bukan anggota himpunan tujuan.",
+      "Benar: 6=3×2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca relasi faktor.",
+    "signature": "relasi-faktor-pasangan"
+  },
+  {
+    "kode": 1525,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+    "opsi": [
+      "{2,4,6}",
+      "{7,9}",
+      "{2,4,6,7,9}",
+      "{2,7}"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Domain adalah himpunan komponen pertama setiap pasangan, yaitu {2,4,6}; keluaran yang sama tidak mengubah domain.",
+    "auditOpsi": [
+      "Benar: komponen pertama adalah 2, 4, dan 6.",
+      "Salah: {7,9} merupakan range, bukan domain.",
+      "Salah: gabungan komponen pertama dan kedua bukan domain.",
+      "Salah: pasangan pertama bukan himpunan semua masukan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mengidentifikasi domain dari representasi pasangan berurutan.",
+    "signature": "domain-relasi-diskret-komponen-pertama"
+  },
+  {
+    "kode": 1526,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Banyak fungsi dari himpunan dua anggota ke himpunan tiga anggota adalah ...",
+    "opsi": [
+      "6",
+      "8",
+      "9",
+      "3"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Masing-masing dari dua masukan mempunyai tiga pilihan sehingga 3×3=9.",
+    "auditOpsi": [
+      "Salah: 2×3 bukan aturan pilihan independen.",
+      "Salah: 2³ membalik peran himpunan.",
+      "Benar: 3²=9.",
+      "Salah: hanya menghitung pilihan satu masukan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; aturan perkalian sederhana.",
+    "signature": "jumlah-fungsi-dua-ke-tiga"
+  },
+  {
+    "kode": 1527,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Untuk f(x)=|x| dengan domain {−3,−1,1,3}, pilih semua pernyataan benar.",
+    "opsi": [
+      "Daerah hasilnya {1,3}.",
+      "f(−1)=f(1).",
+      "Ada masukan yang memiliki dua keluaran.",
+      "Semua keluaran bernilai negatif."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Nilai mutlak menghasilkan 3,1,1,3. Keluaran sama untuk dua masukan diperbolehkan.",
+    "auditOpsi": [
+      "Benar: hanya 1 dan 3 dicapai.",
+      "Benar: keduanya bernilai 1.",
+      "Salah: setiap masukan tetap satu keluaran.",
+      "Salah: seluruh keluaran positif."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca nilai mutlak dan fungsi.",
+    "signature": "nilai-mutlak-banyak-ke-satu"
+  },
+  {
+    "kode": 1528,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Diberikan tabel x: 0,1,2 dan y: 4,7,10. Pilih rumus yang cocok pada ketiga pasangan.",
+    "opsi": [
+      "y=3x+4",
+      "y=4x+3",
+      "y=4+3x",
+      "y=3(x+4)"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Kenaikan y adalah 3 dan saat x=0 nilainya 4. A dan C adalah rumus identik.",
+    "auditOpsi": [
+      "Benar: menghasilkan 4,7,10.",
+      "Salah: pada x=0 menghasilkan 3.",
+      "Benar: penjumlahan komutatif memberi rumus yang sama.",
+      "Salah: pada x=0 menghasilkan 12."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mencocokkan rumus tabel.",
+    "signature": "tabel-rumus-ekuivalen"
+  },
+  {
+    "kode": 1529,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Fungsi h dari {a,b,c} ke {1,2,3,4} memiliki panah a→2, b→2, c→4. Tentukan Benar/Salah setiap pernyataan.",
+    "opsi": [
+      "Domainnya {a,b,c}.",
+      "Kodomainnya {2,4}.",
+      "Daerah hasilnya {2,4}.",
+      "h(b)=4."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Domain adalah himpunan asal, kodomain seluruh himpunan tujuan, dan hasil hanya yang terkena panah.",
+    "auditOpsi": [
+      "Benar: a,b,c adalah semua masukan.",
+      "Salah: kodomain juga memuat 1 dan 3.",
+      "Benar: hanya 2 dan 4 dicapai.",
+      "Salah: panah b menuju 2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali unsur pemetaan.",
+    "signature": "panah-domain-kodomain-hasil"
+  },
+  {
+    "kode": 1530,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Diberikan g(x)=10−2x. Tentukan Benar/Salah setiap pernyataan.",
+    "opsi": [
+      "g(0)=10.",
+      "g(3)=6.",
+      "g(5)=0.",
+      "g(−1)=8."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Substitusi menghasilkan g(0)=10, g(3)=4, g(5)=0, dan g(−1)=12.",
+    "auditOpsi": [
+      "Benar: 10−0=10.",
+      "Salah: 10−6=4.",
+      "Benar: 10−10=0.",
+      "Salah: 10+2=12."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; evaluasi nilai fungsi.",
+    "signature": "evaluasi-fungsi-menurun"
+  },
+  {
+    "kode": 1531,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Basis data memuat pasangan (1,4),(2,5),(2,7),(3,7). Agar menjadi fungsi dengan domain {1,2,3}, petugas hanya boleh menghapus satu pasangan. Tindakan mana yang pasti berhasil?",
+    "opsi": [
+      "Menghapus (1,4)",
+      "Menghapus (2,5)",
+      "Menghapus (3,7)",
+      "Menghapus sembarang pasangan"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Konflik hanya pada masukan 2. Menghapus salah satu dari dua pasangannya menghilangkan konflik tanpa kehilangan domain.",
+    "auditOpsi": [
+      "Salah: 1 hilang dan konflik 2 tetap.",
+      "Benar: tersisa satu keluaran untuk setiap 1,2,3.",
+      "Salah: 3 hilang dan konflik 2 tetap.",
+      "Salah: menghapus pasangan 1 merupakan contoh kegagalan."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis konflik data dan mengevaluasi perbaikan dengan domain tetap.",
+    "signature": "perbaikan-minimal-data-konflik"
+  },
+  {
+    "kode": 1532,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Siswa menyatakan tabel (0,1),(1,3),(2,5) membuktikan f(x)=2x+1 untuk semua bilangan real, tanpa asumsi bentuk fungsi. Penilaian yang tepat adalah ...",
+    "opsi": [
+      "Benar, tiga titik selalu menentukan semua fungsi.",
+      "Benar, karena selisih keluaran sama.",
+      "Belum terbukti; 2x+1+x(x−1)(x−2) juga cocok tetapi berbeda pada x=3.",
+      "Salah, sebab tidak ada fungsi yang cocok."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Suku tambahan nol pada 0,1,2 tetapi bernilai 6 pada 3. Data terbatas tidak menjamin rumus global tanpa pembatasan jenis fungsi.",
+    "auditOpsi": [
+      "Salah: banyak fungsi dapat melewati tiga titik.",
+      "Salah: selisih pada sampel tidak mengendalikan masukan lain.",
+      "Benar: rumus alternatif memberi 13, bukan 7, pada 3.",
+      "Salah: 2x+1 sendiri cocok."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi validitas generalisasi melalui fungsi tandingan.",
+    "signature": "bukti-tabel-tidak-menjamin-global"
+  },
+  {
+    "kode": 1533,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tarif A untuk x km adalah 8000+2000x rupiah, tarif B adalah 2000+3500x rupiah. Panitia hanya menempuh jarak bulat 1 sampai 6 km dan ingin memilih A hanya saat benar-benar lebih murah. Daftar jarak yang tepat adalah ...",
+    "opsi": [
+      "1,2,3",
+      "4,5,6",
+      "4 saja",
+      "5,6"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "A<B setara 6000<1500x, yakni x>4. Pada 4 km tarif sama sehingga tidak dipilih.",
+    "auditOpsi": [
+      "Salah: pada 1 sampai 3 tarif A lebih mahal.",
+      "Salah: 4 memberikan seri.",
+      "Salah: pada 4 tidak lebih murah.",
+      "Benar: hanya 5 dan 6 memenuhi ketaksamaan ketat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis dua model tarif dengan batas domain dan syarat ketat.",
+    "signature": "tarif-domain-bulat-tanpa-seri"
+  },
+  {
+    "kode": 1534,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Relasi pada bilangan real ditulis y²=x. Dita ingin membatasi nilai y agar setiap x≥0 mempunyai tepat satu pasangan. Pembatasan mana yang berhasil?",
+    "opsi": [
+      "y≥0",
+      "y≠0",
+      "y boleh semua real",
+      "y>0"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Akar nonnegatif tunggal tersedia untuk setiap x≥0. Syarat y>0 justru menghilangkan pasangan x=0.",
+    "auditOpsi": [
+      "Benar: y=√x tunggal dan selalu tersedia.",
+      "Salah: x=0 tidak terlayani, x>0 masih dua pasangan.",
+      "Salah: x=1 memiliki y=1 dan −1.",
+      "Salah: x=0 tidak mempunyai pasangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pembatasan cabang sekaligus keberadaan pasangan di batas domain.",
+    "signature": "cabang-akar-dan-titik-nol"
+  },
+  {
+    "kode": 1535,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tabel suatu fungsi affine f(x)=ax+b memuat (1,5),(3,9),(5,14). Tepat satu keluaran salah. Pemeriksa menyimpulkan keluaran pada x=5 pasti salah. Penilaian terbaik adalah ...",
+    "opsi": [
+      "Pasti benar karena dua baris pertama selalu benar.",
+      "Tidak pasti; setiap pasangan dua baris menentukan affine dan dapat menempatkan kesalahan pada baris sisanya.",
+      "Pasti salah karena baris x=1 harus salah.",
+      "Tak ada perbaikan satu keluaran yang dapat membuat tabel affine."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dua titik berlainan absis menentukan satu affine. Ketiga titik tidak segaris; mempertahankan pasangan mana pun menghasilkan perbaikan berbeda pada titik ketiga.",
+    "auditOpsi": [
+      "Salah: tidak ada jaminan dua baris pertama benar.",
+      "Benar: kemiringan pasangan adalah 2,9/4,5/2 dan berbeda.",
+      "Salah: mempertahankan dua baris pertama memberi kesalahan pada x=5.",
+      "Salah: mengganti 14 menjadi 13 sudah berhasil."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi keunikan diagnosis kesalahan dari data tidak konsisten.",
+    "signature": "tiga-baris-affine-diagnosis-ambigu"
+  },
+  {
+    "kode": 1536,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Enam siswa masing-masing memilih tepat satu dari empat klub. Koordinator ingin pasangan (klub,siswa) setelah arah panah dibalik tetap menjadi fungsi dari keempat klub ke siswa. Kesimpulan yang tepat adalah ...",
+    "opsi": [
+      "Selalu bisa karena semula merupakan fungsi.",
+      "Bisa jika semua siswa memilih klub sama.",
+      "Mustahil: setiap klub harus mempunyai tepat satu siswa sehingga hanya empat siswa dapat dipasangkan.",
+      "Bisa jika semua klub dipilih minimal sekali."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Fungsi balik pada empat klub menuntut tepat satu siswa per klub. Enam siswa tidak dapat menempati empat klub dengan syarat itu.",
+    "auditOpsi": [
+      "Salah: pembalikan dapat memberi banyak keluaran.",
+      "Salah: satu klub akan mempunyai enam keluaran dan tiga klub kosong.",
+      "Benar: kebutuhan tepat satu per klub bertentangan dengan enam siswa.",
+      "Salah: ketercakupan saja tidak mencegah klub berisi dua siswa."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis syarat pembalikan relasi melalui kendala banyak anggota.",
+    "signature": "balik-klub-prinsip-sarang"
+  },
+  {
+    "kode": 1537,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Mesin P menambah 3 lalu mengalikan 2; mesin Q mengalikan 2 lalu menambah 3. Teknisi menduga ada masukan yang membuat hasil keduanya sama. Evaluasi yang benar adalah ...",
+    "opsi": [
+      "Ada, yaitu 0.",
+      "Ada, yaitu −3.",
+      "Ada, yaitu 3.",
+      "Tidak ada, sebab P(x)−Q(x)=3 untuk setiap x."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "P(x)=2x+6 dan Q(x)=2x+3; selisih tetap 3 sehingga tidak pernah sama.",
+    "auditOpsi": [
+      "Salah: pada 0 hasilnya 6 dan 3.",
+      "Salah: pada −3 hasilnya 0 dan −3.",
+      "Salah: pada 3 hasilnya 12 dan 9.",
+      "Benar: selisih konstan tak nol menolak semua masukan."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan urutan operasi dan membuktikan kemustahilan secara umum.",
+    "signature": "urutan-mesin-selisih-invarian"
+  },
+  {
+    "kode": 1538,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Kode kursi f(n)=2n+1 memakai domain n bilangan bulat 1 sampai 20. Petugas menemukan kode 24 dan 25. Diagnosis yang benar adalah ...",
+    "opsi": [
+      "24 tidak sah; 25 sah untuk kursi 12.",
+      "Keduanya sah karena di antara 3 dan 41.",
+      "24 sah untuk kursi 12; 25 tidak sah.",
+      "Keduanya tidak sah karena bukan anggota domain."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Hasil fungsi adalah bilangan ganjil 3 sampai 41. Prapeta 24 adalah 11,5 yang bukan domain, sedangkan 25 berasal dari 12.",
+    "auditOpsi": [
+      "Benar: paritas dan domain terpenuhi hanya oleh 25.",
+      "Salah: berada dalam interval tidak cukup.",
+      "Salah: f(12)=25, bukan 24.",
+      "Salah: kode adalah keluaran, bukan harus anggota domain."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan interval keluaran dan hasil diskret untuk mendeteksi kode tak sah.",
+    "signature": "kode-kursi-paritas-domain"
+  },
+  {
+    "kode": 1539,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sensor S memberi f(t)=t² untuk suhu t∈{−2,−1,0,1,2}. Agar suhu selalu dapat ditentukan unik dari hasil sensor, domain baru harus tetap memuat 0 dan memiliki anggota sebanyak mungkin. Pilihan mana memenuhi?",
+    "opsi": [
+      "{−2,−1,0,1}",
+      "{−2,0,1}",
+      "{−2,−1,0,1,2}",
+      "{0,2}"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dari setiap pasangan ±1 dan ±2 boleh dipilih paling banyak satu, ditambah 0. Maksimum tiga anggota; pilihan B mencapai batas itu dengan keluaran berbeda.",
+    "auditOpsi": [
+      "Salah: −1 dan 1 bertabrakan.",
+      "Benar: hasil 4,0,1 berbeda dan ukuran tiga maksimal.",
+      "Salah: dua pasang suhu menghasilkan keluaran sama.",
+      "Salah: unik tetapi ukurannya belum maksimal."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengoptimalkan pembatasan domain dengan kendala pemulihan masukan unik.",
+    "signature": "sensor-kuadrat-domain-maksimal"
+  },
+  {
+    "kode": 1540,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Harga sebelum pajak x diproses dengan diskon tetap Rp10.000 lalu pajak 10%, sehingga F(x)=1,1(x−10000). Kasir memakai G(x)=1,1x−10000. Strategi koreksi yang berlaku untuk semua x≥10000 adalah ...",
+    "opsi": [
+      "Menambah hasil G sebesar Rp1.000.",
+      "Mengurangi hasil G sebesar Rp10.000.",
+      "Mengurangi hasil G sebesar Rp1.000.",
+      "Tidak perlu koreksi karena rumus ekuivalen."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "F(x)=1,1x−11000, jadi G selalu Rp1.000 lebih tinggi.",
+    "auditOpsi": [
+      "Salah: penambahan memperbesar kesalahan.",
+      "Salah: selisih hanya 1000.",
+      "Benar: G−1000=F untuk seluruh domain.",
+      "Salah: konstanta −11000 berbeda dari −10000."
+    ],
+    "level": "C4",
+    "alasanHots": "Menentukan koreksi universal dari kesalahan komposisi operasi harga.",
+    "signature": "diskon-pajak-koreksi-universal"
+  },
+  {
+    "kode": 1541,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah aplikasi menyimpan f: {a,b,c}→{1,2,3}. Diketahui f(a)≠f(b), f(b)≠f(c), dan semua tiga nilai tujuan harus terpakai. Kesimpulan mana wajib benar?",
+    "opsi": [
+      "f(a)=f(c).",
+      "f(a)=1.",
+      "f(c)=3.",
+      "f(a)≠f(c)."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Tiga masukan harus mencakup tiga keluaran, sehingga tidak boleh ada dua masukan berbagi keluaran. Nilai spesifik tidak ditentukan.",
+    "auditOpsi": [
+      "Salah: akan menyisakan paling banyak dua keluaran.",
+      "Salah: permutasi (2,1,3) memenuhi syarat.",
+      "Salah: permutasi (1,3,2) memenuhi syarat.",
+      "Benar: semua nilai harus berbeda."
+    ],
+    "level": "C4",
+    "alasanHots": "Menarik konsekuensi wajib dari gabungan kendala ketaksamaan dan cakupan.",
+    "signature": "tiga-keluaran-kendala-wajib"
+  },
+  {
+    "kode": 1542,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk menguji apakah relasi 'x lebih kecil dari y' dari A={1,2,3} ke B={2,3,4} merupakan fungsi, bukti penolakan yang paling tepat adalah ...",
+    "opsi": [
+      "Masukan 1 berpasangan dengan 2,3,4 sehingga keluaran tidak tunggal.",
+      "Dua masukan dapat menuju 4 sehingga pasti bukan fungsi.",
+      "Ada sembilan pasangan karena |A|×|B|=9.",
+      "Domain dan kodomain berbeda sehingga tidak mungkin fungsi."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Relasi mempunyai 6 pasangan, tetapi cukup menunjukkan satu masukan dengan beberapa keluaran untuk menolak fungsi.",
+    "auditOpsi": [
+      "Benar: 1<2,1<3,1<4.",
+      "Salah: banyak-ke-satu diperbolehkan.",
+      "Salah: hanya pasangan yang memenuhi x<y dihitung, jumlahnya 6.",
+      "Salah: domain dan kodomain boleh berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih bukti penolakan yang sah sambil membedakan miskonsepsi banyak-ke-satu.",
+    "signature": "bukti-relasi-kurang-dari"
+  },
+  {
+    "kode": 1543,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua calon model adalah p(x)=x+2 dan q(x)=x²+2. Penguji hanya boleh memilih masukan dari {−1,0,1,2}. Pilih semua masukan yang dapat membedakan kedua model melalui satu pengukuran tepat.",
+    "opsi": [
+      "−1",
+      "0",
+      "1",
+      "2"
+    ],
+    "kunci": [
+      "A",
+      "D"
+    ],
+    "pembahasan": "Kedua model sama jika x²=x, yakni x=0 atau 1. Dua masukan lain memberi hasil berbeda.",
+    "auditOpsi": [
+      "Benar: p(−1)=1, q(−1)=3.",
+      "Salah: keduanya 2.",
+      "Salah: keduanya 3.",
+      "Benar: p(2)=4, q(2)=6."
+    ],
+    "level": "C4",
+    "alasanHots": "Merancang eksperimen pembeda model, bukan sekadar mencari satu nilai fungsi.",
+    "signature": "uji-pembeda-linear-kuadrat"
+  },
+  {
+    "kode": 1544,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Pemetaan awal A={1,2,3} ke B={a,b,c} adalah 1→a,2→a,3→b. Satu panah boleh dipindah tujuan tanpa mengganti masukan. Pilih semua perubahan yang membuat setiap anggota B terpakai.",
+    "opsi": [
+      "Ubah 1→a menjadi 1→c.",
+      "Ubah 3→b menjadi 3→c.",
+      "Ubah 2→a menjadi 2→c.",
+      "Ubah 1→a menjadi 1→b."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Harus mengisi c tanpa mengosongkan b. Salah satu panah menuju a dapat dialihkan karena masih ada panah lain ke a.",
+    "auditOpsi": [
+      "Benar: tujuan menjadi c,a,b.",
+      "Salah: b menjadi kosong.",
+      "Benar: tujuan menjadi a,c,b.",
+      "Salah: c tetap kosong."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi perbaikan pemetaan dengan kendala cakupan dan satu perubahan.",
+    "signature": "alih-panah-cakupan-tunggal"
+  },
+  {
+    "kode": 1545,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Rani mengklaim 'jika f(2)=f(5), maka f bukan fungsi'. Pilih semua contoh yang sah untuk membantah klaim itu pada domain real.",
+    "opsi": [
+      "f(x)=7",
+      "f(x)=x",
+      "f(x)=(x−2)(x−5)",
+      "f(x)=2x+1"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Satu keluaran boleh dimiliki beberapa masukan. Fungsi konstan memberi 7 pada keduanya, sedangkan fungsi hasil kali memberi 0 pada keduanya.",
+    "auditOpsi": [
+      "Benar: f(2)=f(5)=7 dan fungsi tetap tunggal.",
+      "Salah: f(2)=2 berbeda dari 5.",
+      "Benar: kedua masukan menghasilkan 0.",
+      "Salah: hasilnya 5 dan 11, tidak memenuhi premis."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih contoh tandingan yang memenuhi premis dan menolak kesimpulan keliru.",
+    "signature": "tandingan-keluaran-sama-fungsi"
+  },
+  {
+    "kode": 1546,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Biaya penyimpanan C(n)=5000+2000n berlaku untuk n bilangan bulat 0 sampai 4. Petugas menerima empat laporan biaya. Pilih semua laporan yang mustahil berasal dari model ini.",
+    "opsi": [
+      "Rp5.000",
+      "Rp10.000",
+      "Rp13.000",
+      "Rp15.000"
+    ],
+    "kunci": [
+      "B",
+      "D"
+    ],
+    "pembahasan": "Daerah hasilnya 5000,7000,9000,11000,13000. Rp10.000 melanggar langkah diskret dan Rp15.000 melanggar batas domain.",
+    "auditOpsi": [
+      "Salah: dicapai saat n=0.",
+      "Benar: memerlukan n=2,5 yang bukan bilangan bulat.",
+      "Salah: dicapai saat n=4.",
+      "Benar: memerlukan n=5 di luar domain."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis dua jenis pelanggaran model: diskret dan batas kapasitas.",
+    "signature": "biaya-laporan-diskret-kapasitas"
+  },
+  {
+    "kode": 1547,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Untuk f(x)=x² pada domain {−2,0,2}, Bima mengusulkan pemulihan masukan dari keluaran. Tentukan Benar/Salah setiap penilaian.",
+    "opsi": [
+      "Keluaran 0 menentukan masukan secara unik.",
+      "Keluaran 4 menentukan masukan secara unik.",
+      "Membuang −2 dari domain membuat semua masukan dapat dipulihkan unik.",
+      "Menambah 3 ke kodomain menghilangkan ambiguitas keluaran 4."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Prapeta 0 hanya 0, sedangkan prapeta 4 adalah ±2. Pembatasan domain dapat menghapus tabrakan; perluasan kodomain tidak mengubah panah.",
+    "auditOpsi": [
+      "Benar: hanya 0²=0.",
+      "Salah: dua masukan menghasilkan 4.",
+      "Benar: sisa domain {0,2} memberi hasil berbeda.",
+      "Salah: panah dari ±2 tetap sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis strategi pemulihan masukan dan membedakan peran domain dengan kodomain.",
+    "signature": "pemulihan-prapeta-kodomain-tidak-menolong"
+  },
+  {
+    "kode": 1548,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Tabel memuat f(1)=4 dan f(3)=8. Tanpa informasi jenis fungsi, tentukan Benar/Salah penilaian berikut.",
+    "opsi": [
+      "Rumus f(x)=2x+2 cocok dengan data.",
+      "Data itu memaksa f(2)=6.",
+      "Jika dinyatakan f affine, f(2)=6 dapat disimpulkan.",
+      "Rumus f(x)=2x+2+(x−1)(x−3) juga cocok dengan data."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Dua titik menentukan affine, tetapi tidak semua fungsi. Suku tambahan nol di 1 dan 3 namun −1 di 2.",
+    "auditOpsi": [
+      "Benar: menghasilkan 4 dan 8.",
+      "Salah: rumus alternatif menghasilkan 5 pada 2.",
+      "Benar: gradiennya 2 dan konstantanya 2.",
+      "Benar: faktor tambahan nol pada kedua titik data."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan kecocokan model dan konsekuensi logis berdasarkan asumsi affine.",
+    "signature": "asumsi-affine-interpolasi-sah"
+  },
+  {
+    "kode": 1549,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Aturan nomor antrean F(n)=3n−1 berlaku untuk n=1,2,...,10. Tentukan Benar/Salah setiap alasan pemeriksa.",
+    "opsi": [
+      "Nomor 20 sah karena berasal dari n=7.",
+      "Nomor 21 sah karena berada antara keluaran terkecil dan terbesar.",
+      "Dua orang dengan n berbeda tidak mungkin memperoleh nomor sama.",
+      "Nomor 32 tidak sah meskipun memenuhi bentuk 3n−1 untuk suatu bilangan bulat."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Hasil adalah 2,5,...,29. Kesamaan 3n−1=3m−1 memaksa n=m. Nomor 32 membutuhkan n=11 yang melampaui batas.",
+    "auditOpsi": [
+      "Benar: 3(7)−1=20.",
+      "Salah: 21 memerlukan n=22/3.",
+      "Benar: koefisien 3 tak nol menjamin keunikan.",
+      "Benar: prapetanya 11, di luar domain."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi validitas kode memakai kongruensi, batas, dan keunikan.",
+    "signature": "antrean-validitas-bukti-injektif"
+  },
+  {
+    "kode": 1550,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Mesin M memberi 2x, lalu mesin N memberi x+5. Teknisi membandingkan N(M(x)) dengan M(N(x)). Tentukan Benar/Salah setiap klaim.",
+    "opsi": [
+      "Urutan M lalu N menghasilkan 2x+5.",
+      "Urutan N lalu M menghasilkan 2x+10.",
+      "Kedua urutan sama hanya saat x=5.",
+      "Mengurangi hasil urutan N lalu M sebesar 5 menyamai urutan M lalu N untuk semua x."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Kedua urutan berselisih tetap 5, bukan berselisih bergantung masukan.",
+    "auditOpsi": [
+      "Benar: N(2x)=2x+5.",
+      "Benar: M(x+5)=2x+10.",
+      "Salah: tidak ada x yang membuat selisih 5 menjadi nol.",
+      "Benar: 2x+10−5=2x+5."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis komposisi serta menguji klaim kesamaan dan koreksi universal.",
+    "signature": "komposisi-dua-urutan-koreksi"
+  },
+  {
+    "kode": 1551,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Empat sensor x=0,1,2,3 melaporkan keluaran 1,3,6,7. Model sebenarnya affine dan tepat satu laporan salah. Strategi diagnosis mana memberikan kesimpulan yang dapat dibuktikan?",
+    "opsi": [
+      "Ambil dua laporan pertama; laporan x=2 pasti salah tanpa memeriksa yang lain.",
+      "Bandingkan garis dari pasangan laporan; satu-satunya garis yang memuat tiga laporan adalah y=2x+1 sehingga laporan x=2 harus 5.",
+      "Rata-ratakan semua kenaikan lalu gunakan hasilnya sebagai model tepat.",
+      "Tidak mungkin memperbaiki hanya satu laporan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Titik pada x=0,1,3 segaris dengan gradien 2. Tiga pilihan tripel lain tidak segaris. Karena tiga laporan benar wajib segaris, laporan x=2 unik salah.",
+    "auditOpsi": [
+      "Salah: dua titik saja belum membuktikan keduanya benar; laporan keempat diperlukan untuk sertifikasi.",
+      "Benar: tiga titik konsisten dan titik (2,6) menyimpang satu.",
+      "Salah: rata-rata kenaikan 2 tidak membuktikan lokasi kesalahan tanpa uji konsistensi.",
+      "Salah: mengganti 6 dengan 5 sudah menghasilkan empat titik segaris."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi strategi diagnosis dan membuktikan keunikan koreksi melalui konsensus tiga titik.",
+    "signature": "sensor-empat-konsensus-affine"
+  },
+  {
+    "kode": 1552,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Fungsi f memetakan {1,2,3,4} ke {a,b,c}, dengan f(1)=f(2) dan ketiga anggota tujuan wajib terpakai. Banyak pemetaan yang memenuhi adalah ... Pilih jawaban beserta alasan yang sah.",
+    "opsi": [
+      "27, karena ada tiga pilihan untuk setiap 1,3,4.",
+      "18, karena 1 dan 2 boleh berbeda.",
+      "3, karena hanya keluaran bersama yang dipilih.",
+      "6, karena keluaran bersama dipilih 3 cara lalu dua keluaran tersisa ditempatkan 2 cara."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Gabungkan 1 dan 2 sebagai satu blok. Tiga blok harus menggunakan tiga keluaran berbeda, sehingga banyaknya 3×2×1=6.",
+    "auditOpsi": [
+      "Salah: 27 juga menghitung pemetaan yang tidak mencakup semua tujuan.",
+      "Salah: melanggar syarat f(1)=f(2) dan hitungan 18 tidak sesuai.",
+      "Salah: urutan dua keluaran tersisa masih mempunyai dua pilihan.",
+      "Benar: tiga blok membentuk permutasi ketiga tujuan."
+    ],
+    "level": "C4",
+    "alasanHots": "Merestrukturisasi kendala kesamaan menjadi blok lalu menerapkan cakupan untuk menghitung.",
+    "signature": "pemetaan-blok-sama-surjektif"
+  },
+  {
+    "kode": 1553,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Mesin affine f(x)=ax+b memenuhi f(f(x))=4x+3 untuk semua real x. Dua teknisi menawarkan f(x)=2x+1 dan f(x)=−2x−3. Penilaian yang lengkap adalah ...",
+    "opsi": [
+      "Keduanya benar dan tidak ada fungsi affine lain.",
+      "Hanya 2x+1 benar karena a harus positif.",
+      "Hanya −2x−3 benar karena b harus negatif.",
+      "Keduanya salah sebab komposisi affine tidak dapat memiliki konstanta 3."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Komposisi memberi a²x+b(a+1). Syarat a²=4 memberi a=±2; masing-masing memaksa b=1 atau −3. Keduanya menghasilkan 4x+3.",
+    "auditOpsi": [
+      "Benar: dua pilihan tanda a menghasilkan tepat dua solusi.",
+      "Salah: a negatif juga berkuadrat 4.",
+      "Salah: b=1 dengan a=2 memenuhi.",
+      "Salah: konstanta komposisi b(a+1) dapat bernilai 3."
+    ],
+    "level": "C5",
+    "alasanHots": "Memeriksa kelengkapan dua model melalui kendala komposisi dan cabang tanda.",
+    "signature": "akar-komposisi-affine-dua-cabang"
+  },
+  {
+    "kode": 1554,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Fungsi affine tak konstan f memetakan himpunan {0,1,2} tepat ke {1,3,5}, tanpa informasi urutan pasangan. Kesimpulan mana lengkap?",
+    "opsi": [
+      "Hanya f(x)=2x+1.",
+      "Ada enam fungsi karena semua permutasi keluaran diperbolehkan.",
+      "Tepat dua fungsi: f(x)=2x+1 dan f(x)=−2x+5.",
+      "Tidak ada fungsi karena kedua himpunan berbeda."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Nilai tengah affine f(1) harus rata-rata f(0) dan f(2). Dari {1,3,5}, hanya 3 merupakan rata-rata dua lainnya. Ujung bisa berurutan naik atau turun.",
+    "auditOpsi": [
+      "Salah: urutan turun juga memenuhi.",
+      "Salah: empat permutasi tidak memiliki beda keluaran tetap.",
+      "Benar: hanya dua urutan aritmetis dengan himpunan hasil itu.",
+      "Salah: perbedaan himpunan bukan penghalang fungsi."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan struktur affine dan pemetaan himpunan tanpa pasangan yang telah ditentukan.",
+    "signature": "affine-citra-himpunan-tanpa-urutan"
+  },
+  {
+    "kode": 1555,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Relasi R pada {1,2,3,4} memuat pasangan (x,y) jika x+y=5 atau x=y. Petugas boleh menghapus pasangan saja agar tersisa fungsi dari seluruh himpunan ke dirinya dengan semua keluaran berbeda. Banyak hasil fungsi berbeda yang dapat diperoleh adalah ...",
+    "opsi": [
+      "16",
+      "4",
+      "2",
+      "1"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Untuk blok {1,4}, pilihan bijektif hanya keduanya tetap atau keduanya saling bertukar; pilihan campuran membuat keluaran sama. Blok {2,3} juga dua pilihan. Total 2×2=4.",
+    "auditOpsi": [
+      "Salah: 2⁴ menghitung fungsi yang keluarannya bertabrakan.",
+      "Benar: dua pilihan independen pada masing-masing dari dua blok.",
+      "Salah: melupakan pilihan independen blok kedua.",
+      "Salah: identitas bukan satu-satunya hasil; pembalikan penuh juga sah."
+    ],
+    "level": "C4",
+    "alasanHots": "Memecah relasi menjadi blok dan menyaring pilihan dengan kendala keunikan keluaran.",
+    "signature": "relasi-diagonal-antidiagonal-blok"
+  },
+  {
+    "kode": 1556,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Model laba L(x)=−(x−4)²+9 berlaku untuk jumlah produksi bulat x dari 0 sampai 8. Manajer menuntut laba minimal 5 dan memilih domain terbesar agar setiap laba dalam hasil baru menunjukkan tepat satu jumlah produksi. Ukuran maksimum domain tersebut adalah ...",
+    "opsi": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Syarat laba memberi x=2,3,4,5,6 dengan laba 5,8,9,8,5. Hanya tiga laba berbeda, maka paling banyak tiga masukan; contoh {2,3,4} mencapainya.",
+    "auditOpsi": [
+      "Salah: lima masukan layak tetapi dua pasangan mempunyai laba sama.",
+      "Salah: tiga masukan dengan laba berbeda masih mungkin.",
+      "Salah: hanya tersedia tiga nilai laba yang memenuhi batas.",
+      "Benar: batas tiga tercapai oleh {2,3,4}."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengoptimalkan domain di bawah kendala laba dan pemulihan unik, dengan bukti batas atas serta konstruksi.",
+    "signature": "laba-domain-injektif-ambang"
+  },
+  {
+    "kode": 1557,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Fungsi f:{1,2,3}→{1,2,3} memenuhi f(f(x))=x untuk setiap x. Pilih semua daftar [f(1),f(2),f(3)] yang mungkin.",
+    "opsi": [
+      "[1,2,3]",
+      "[2,3,1]",
+      "[2,1,3]",
+      "[3,3,1]"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Syarat dua kali penerapan kembali ke masukan dipenuhi identitas dan pertukaran 1 dengan 2. Siklus panjang tiga tidak kembali setelah dua langkah; daftar dengan keluaran berulang juga gagal.",
+    "auditOpsi": [
+      "Benar: identitas dua kali tetap x.",
+      "Salah: f(f(1))=3, bukan 1.",
+      "Benar: pertukaran dua anggota pulih setelah dua langkah.",
+      "Salah: f(f(2))=f(3)=1, bukan 2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis struktur siklus dan ketergantungan nilai komposisi pada domain hingga.",
+    "signature": "involusi-domain-tiga-siklus"
+  },
+  {
+    "kode": 1558,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Dua rumus P(x)=(x²−1)/(x−1) dengan domain real kecuali 1 dan Q(x)=x+1 dengan domain seluruh real dibandingkan. Pilih semua penilaian yang benar.",
+    "opsi": [
+      "P dan Q merupakan fungsi yang sama termasuk domainnya.",
+      "Pada setiap masukan domain P, keluaran P dan Q sama.",
+      "Menetapkan P(1)=2 menghasilkan perluasan fungsi yang sama dengan Q.",
+      "P(1)=0 karena pembilangnya nol."
+    ],
+    "kunci": [
+      "B",
+      "C"
+    ],
+    "pembahasan": "Penyederhanaan menjadi x+1 sah hanya jika x≠1. Kesamaan fungsi memerlukan domain sama; lubang pada 1 dapat diisi nilai 2 untuk membentuk Q.",
+    "auditOpsi": [
+      "Salah: domain berbeda.",
+      "Benar: faktor x−1 dapat dicoret untuk x≠1.",
+      "Benar: satu-satunya masukan yang kurang diisi dengan Q(1)=2.",
+      "Salah: bentuk 0/0 tidak terdefinisi."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kesetaraan fungsi dengan memperhatikan domain dan perluasan setelah pencoretan faktor.",
+    "signature": "fungsi-rasional-lubang-ekuivalensi"
+  },
+  {
+    "kode": 1559,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Suatu fungsi f dari himpunan A ke A memenuhi f(f(x))=x untuk semua x∈A. Tentukan Benar/Salah setiap kesimpulan beserta alasan yang dinyatakan.",
+    "opsi": [
+      "Jika f(u)=f(v), menerapkan f lagi membuktikan u=v.",
+      "Setiap y∈A tercapai, sebab y=f(f(y)).",
+      "Pasti f(x)=x untuk seluruh x.",
+      "Jika A memiliki lima anggota, setidaknya satu anggota harus dipetakan ke dirinya sendiri."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Komposisi identitas menjamin satu-satu dan mencakup seluruh A. Anggota yang tidak tetap harus berpasangan saling bertukar; jumlah ganjil tidak dapat habis menjadi pasangan.",
+    "auditOpsi": [
+      "Benar: f(f(u))=u dan f(f(v))=v.",
+      "Benar: f(y) adalah prapeta bagi y.",
+      "Salah: pertukaran dua anggota memberi contoh bukan identitas.",
+      "Benar: lima dikurangi kelompok dua-dua menyisakan paling sedikit satu titik tetap."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai bukti umum, membangun tandingan, dan memakai paritas struktur pertukaran.",
+    "signature": "involusi-bukti-injektif-surjektif-paritas"
+  },
+  {
+    "kode": 1560,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Kartu akses bernomor x∈{0,1,2,3,4,5} dienkripsi menjadi E(x), sisa pembagian 2x oleh 6. Petugas ingin memulihkan nomor kartu secara unik. Tentukan Benar/Salah setiap analisis.",
+    "opsi": [
+      "Domain penuh tidak dapat dipulihkan unik karena E(0)=E(3).",
+      "Mengganti kodomain menjadi {0,2,4} saja membuat pemulihan domain penuh menjadi unik.",
+      "Domain {0,1,2} memungkinkan pemulihan unik.",
+      "Tidak ada domain beranggota empat yang memungkinkan pemulihan unik."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Keluaran berturut-turut 0,2,4,0,2,4. Ada tiga kelas tabrakan {0,3},{1,4},{2,5}; paling banyak satu wakil tiap kelas dapat dipakai.",
+    "auditOpsi": [
+      "Benar: keduanya bersisa 0.",
+      "Salah: perubahan kodomain tidak mengubah tabrakan panah.",
+      "Benar: keluaran 0,2,4 berbeda.",
+      "Benar: empat masukan ke tiga keluaran pasti bertabrakan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis enkripsi modular, menilai perbaikan, dan membuktikan batas kapasitas domain unik.",
+    "signature": "enkripsi-modular-kelas-tabrakan"
+  },
+  {
+    "kode": 1561,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Nomor loker membentuk barisan aritmetika 7, 11, 15, 19, .... Nomor pada urutan keenam adalah ...",
+    "opsi": [
+      "23",
+      "27",
+      "31",
+      "35"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Bedanya 4, sehingga suku keenam 7+5×4=27.",
+    "auditOpsi": [
+      "Salah: 23 suku kelima.",
+      "Benar: 7+20=27.",
+      "Salah: 31 suku ketujuh.",
+      "Salah: 35 suku kedelapan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; melanjutkan barisan aritmetika yang dinyatakan eksplisit.",
+    "signature": "barisan-loker-suku-enam"
+  },
+  {
+    "kode": 1562,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Pita dipotong menjadi lima bagian dengan panjang 4, 7, 10, 13, dan 16 cm. Jumlah panjang kelimanya adalah ...",
+    "opsi": [
+      "40 cm",
+      "45 cm",
+      "50 cm",
+      "55 cm"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "4+7+10+13+16=50 cm.",
+    "auditOpsi": [
+      "Salah: jumlahnya bukan 40.",
+      "Salah: pasangan ujung berjumlah 20, bukan 18.",
+      "Benar: dua pasangan 20 ditambah 10 menjadi 50.",
+      "Salah: 55 lebih besar 5 dari jumlah sebenarnya."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penjumlahan deret pendek.",
+    "signature": "deret-pita-lima-potongan"
+  },
+  {
+    "kode": 1563,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Banyak sel pada pengamatan pertama 3 dan selalu menjadi dua kali pengamatan sebelumnya. Banyak sel pada pengamatan kelima adalah ...",
+    "opsi": [
+      "24",
+      "30",
+      "48",
+      "96"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Urutannya 3,6,12,24,48.",
+    "auditOpsi": [
+      "Salah: 24 pengamatan keempat.",
+      "Salah: penggandaan tidak menghasilkan 30.",
+      "Benar: 3×2⁴=48.",
+      "Salah: 96 pengamatan keenam."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan rasio tetap.",
+    "signature": "geometri-sel-pengamatan"
+  },
+  {
+    "kode": 1564,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Diketahui Uₙ=5n−2 untuk n bilangan asli. Nilai U₈ adalah ...",
+    "opsi": [
+      "30",
+      "35",
+      "38",
+      "42"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "U₈=5×8−2=38.",
+    "auditOpsi": [
+      "Salah: 30 bukan 40−2.",
+      "Salah: 35 mengurangi 5 dari 40.",
+      "Benar: 40−2=38.",
+      "Salah: 42 memakai penjumlahan 2."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi indeks langsung.",
+    "signature": "rumus-suku-substitusi-delapan"
+  },
+  {
+    "kode": 1565,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Barisan aritmetika menurun dimulai 32, 27, 22, .... Suku positif terakhirnya adalah ...",
+    "opsi": [
+      "7",
+      "2",
+      "−3",
+      "5"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Suku-sukunya 32,27,22,17,12,7,2,−3; positif terakhir 2.",
+    "auditOpsi": [
+      "Salah: setelah 7 masih ada 2 yang positif.",
+      "Benar: 2 positif dan berikutnya −3.",
+      "Salah: −3 negatif.",
+      "Salah: 5 tidak muncul dalam barisan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; melanjutkan pengurangan tetap.",
+    "signature": "aritmetika-positif-terakhir"
+  },
+  {
+    "kode": 1566,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Di antara 6 dan 22 disisipkan tiga bilangan sehingga kelimanya membentuk barisan aritmetika. Bilangan sisipan tengah adalah ...",
+    "opsi": [
+      "10",
+      "12",
+      "14",
+      "18"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Ada empat selang dengan beda (22−6)/4=4, sehingga 6,10,14,18,22.",
+    "auditOpsi": [
+      "Salah: 10 sisipan pertama.",
+      "Salah: 12 tidak berada pada barisan tersebut.",
+      "Benar: sisipan tengah 14.",
+      "Salah: 18 sisipan ketiga."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menentukan beda dan suku tengah.",
+    "signature": "sisipan-tiga-bilangan"
+  },
+  {
+    "kode": 1567,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua pernyataan benar tentang barisan aritmetika 2, 7, 12, 17, ....",
+    "opsi": [
+      "Bedanya 5.",
+      "Suku kesepuluhnya 47.",
+      "Rumusnya Uₙ=5n+2.",
+      "Jumlah empat suku pertamanya 38."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Beda 5, Uₙ=5n−3, U₁₀=47, dan S₄=38.",
+    "auditOpsi": [
+      "Benar: 7−2=5.",
+      "Benar: 2+9×5=47.",
+      "Salah: 5×1+2=7, bukan 2.",
+      "Benar: 2+7+12+17=38."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; memeriksa sifat dasar barisan.",
+    "signature": "sifat-barisan-dua-tujuh"
+  },
+  {
+    "kode": 1568,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua pernyataan benar untuk barisan geometri 81, 27, 9, 3, ....",
+    "opsi": [
+      "Rasionya 3.",
+      "Suku kelimanya 1.",
+      "Jumlah tiga suku pertamanya 117.",
+      "Semua suku bernomor asli positif."
+    ],
+    "kunci": [
+      "B",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Rasio 1/3; U₅=1; S₃=117; perkalian bilangan positif tetap positif.",
+    "auditOpsi": [
+      "Salah: 27/81=1/3.",
+      "Benar: 3 dibagi 3 menjadi 1.",
+      "Benar: 81+27+9=117.",
+      "Benar: 81(1/3)ⁿ⁻¹>0."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; sifat geometri langsung.",
+    "signature": "geometri-sepertiga-positif"
+  },
+  {
+    "kode": 1569,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan tentang susunan titik dengan banyak titik tahap n sebesar n².",
+    "opsi": [
+      "Tahap ketiga memuat 9 titik.",
+      "Pertambahan dari tahap kedua ke ketiga adalah 5 titik.",
+      "Banyak titik membentuk barisan aritmetika.",
+      "Tahap kelima memuat 20 titik."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "pembahasan": "Urutannya 1,4,9,16,25 dengan beda 3,5,7,9 yang tidak tetap.",
+    "auditOpsi": [
+      "Benar: 3²=9.",
+      "Benar: 9−4=5.",
+      "Salah: beda 3 dan 5 tidak sama.",
+      "Salah: 5²=25."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca pola kuadrat eksplisit.",
+    "signature": "titik-kuadrat-dasar"
+  },
+  {
+    "kode": 1570,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Saldo awal hari pertama Rp10.000 dan setiap hari berikutnya bertambah Rp3.000 tanpa penarikan. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Saldo hari keempat Rp19.000.",
+      "Kenaikan dari hari pertama sampai kelima Rp15.000.",
+      "Saldo hari ketujuh Rp28.000.",
+      "Barisan saldo memiliki rasio tetap."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Dalam ribuan rupiah, Uₙ=10+3(n−1); kenaikan empat selang 12 dan rasio tidak tetap.",
+    "auditOpsi": [
+      "Benar: 10+3×3=19.",
+      "Salah: kenaikannya 4×3=12 ribu.",
+      "Benar: 10+6×3=28.",
+      "Salah: 13/10 berbeda dari 16/13."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penerapan beda tetap.",
+    "signature": "saldo-harian-selang"
+  },
+  {
+    "kode": 1571,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Empat pembacaan sensor harus membentuk barisan aritmetika. Catatan yang terbaca 12, 17, 23, 27 dan tepat satu angka salah. Perbaikan mana yang dapat dipertanggungjawabkan?",
+    "opsi": [
+      "Ganti 12 menjadi 11.",
+      "Ganti 17 menjadi 18.",
+      "Ganti 23 menjadi 22.",
+      "Ganti 27 menjadi 29."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Angka pada posisi 1,2,4 sesuai beda 5. Posisi 3 harus 22; perubahan lain tetap menyisakan beda tidak sama.",
+    "auditOpsi": [
+      "Salah: bedanya menjadi 6,6,4.",
+      "Salah: bedanya menjadi 6,5,4.",
+      "Benar: 12,17,22,27 memiliki beda 5.",
+      "Salah: bedanya menjadi 5,6,6."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis satu data rusak dengan menguji konsistensi global, bukan meneruskan pola.",
+    "signature": "sensor-koreksi-satu-data"
+  },
+  {
+    "kode": 1572,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua paket tabungan berlangsung 6 minggu. Paket P menyetor 20 ribu pada minggu pertama lalu naik 4 ribu tiap minggu. Paket Q menyetor 30 ribu tiap minggu. Rani memilih P karena setoran terakhirnya lebih besar. Evaluasi yang tepat adalah ...",
+    "opsi": [
+      "Alasannya cukup karena setoran terakhir menentukan total.",
+      "Total keduanya sama sehingga alasan Rani tidak membuktikan keunggulan total P.",
+      "Total P lebih kecil 20 ribu.",
+      "Total P lebih besar 60 ribu."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "P:20+24+28+32+36+40=180 ribu; Q:6×30=180 ribu. Membandingkan satu suku tidak cukup untuk membandingkan deret.",
+    "auditOpsi": [
+      "Salah: satu suku terakhir bukan jumlah seluruh suku.",
+      "Benar: kedua jumlah 180 ribu.",
+      "Salah: selisihnya 0.",
+      "Salah: tidak ada kelebihan total P."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi keputusan berdasarkan pembeda suku terakhir dan jumlah kumulatif.",
+    "signature": "tabungan-paket-argumen-terakhir"
+  },
+  {
+    "kode": 1573,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah aula memiliki 8 baris kursi. Banyak kursi tiap baris membentuk barisan aritmetika dan baris pertama berisi 14 kursi. Kapasitas maksimal aula 200 kursi. Tambahan kursi antarbaris harus bilangan bulat positif. Pilihan beda terbesar yang layak beserta alasannya adalah ...",
+    "opsi": [
+      "2, sebab totalnya 168 sedangkan beda 3 menghasilkan 196.",
+      "3, sebab totalnya 196 sedangkan beda 4 menghasilkan 224.",
+      "4, sebab hanya baris terakhir yang perlu kurang dari 200.",
+      "5, sebab 14+7×5 kurang dari 200."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Total 8×14+28d=112+28d≤200 memberi d≤22/7; bilangan bulat terbesar 3.",
+    "auditOpsi": [
+      "Salah: 2 layak tetapi bukan terbesar karena 3 juga layak.",
+      "Benar: 196≤200<224.",
+      "Salah: kendala berlaku pada jumlah, bukan satu baris.",
+      "Salah: d=5 memberi total 252."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengubah batas kapasitas menjadi kendala deret dan memilih maksimum diskret.",
+    "signature": "aula-kapasitas-beda-maksimum"
+  },
+  {
+    "kode": 1574,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk menghitung 3+6+9+...+60, Tono memasangkan 3 dengan 60, 6 dengan 57, dan seterusnya. Ia menulis 'ada 20 pasangan, masing-masing 63'. Koreksi yang tepat adalah ...",
+    "opsi": [
+      "Jumlah tiap pasangan seharusnya 60.",
+      "Ada 10 pasangan sehingga hasilnya 630.",
+      "Ada 19 pasangan sehingga hasilnya 1197.",
+      "Metode pasangan tidak dapat dipakai untuk deret ini."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Ada 20 suku, sehingga pasangan tak tumpang tindih berjumlah 10; setiap pasangan 63.",
+    "auditOpsi": [
+      "Salah: 3+60=63.",
+      "Benar: 10×63=630.",
+      "Salah: 19 bukan banyak pasangan dari 20 suku.",
+      "Salah: pasangan ujung sah karena deret aritmetika."
+    ],
+    "level": "C4",
+    "alasanHots": "Menemukan penghitungan ganda dalam strategi penjumlahan.",
+    "signature": "pasangan-deret-hitung-ganda"
+  },
+  {
+    "kode": 1575,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua bilangan x dan y disisipkan sehingga 5,x,y,26 menjadi barisan aritmetika. Panitia hanya memiliki kartu bernomor genap untuk x dan kartu kelipatan 5 untuk y. Apa keputusan yang benar?",
+    "opsi": [
+      "Dapat dilakukan dengan x=12 dan y=19.",
+      "Tidak dapat dilakukan karena x yang wajib 12 cocok, tetapi y yang wajib 19 bukan kelipatan 5.",
+      "Dapat dilakukan dengan x=10 dan y=20.",
+      "Tidak dapat dilakukan karena bedanya harus 21."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Tiga selang memberi beda 7, jadi x=12,y=19. Syarat kartu y gagal.",
+    "auditOpsi": [
+      "Salah: y=19 tidak tersedia.",
+      "Benar: solusi aritmetika tunggal melanggar kendala kelipatan 5.",
+      "Salah: beda 5,10,6 tidak tetap.",
+      "Salah: 21 merupakan selisih ujung, bukan beda."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesesuaian solusi pola dengan dua batasan jenis kartu.",
+    "signature": "sisipan-kartu-kendala"
+  },
+  {
+    "kode": 1576,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Produksi awal P dan Q masing-masing 6 unit pada hari pertama. P bertambah 6 unit per hari, Q menjadi dua kali hari sebelumnya. Seorang siswa menganggap keduanya selalu sama karena hari kedua sama-sama 12. Bukti paling tepat untuk menolak klaim itu adalah ...",
+    "opsi": [
+      "Hari ketiga P=18 dan Q=24, jadi satu kesamaan tambahan tidak menetapkan seluruh barisan.",
+      "Hari kedua P sebenarnya 18.",
+      "Q selalu lebih besar sejak hari pertama.",
+      "Keduanya tidak dapat dibandingkan karena aturan berbeda."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Pada hari ketiga aturan aditif menghasilkan 18 sedangkan aturan multiplikatif 24; satu contoh tandingan cukup.",
+    "auditOpsi": [
+      "Benar: 12+6=18 sedangkan 12×2=24.",
+      "Salah: hari kedua P=6+6=12.",
+      "Salah: hari pertama dan kedua sama.",
+      "Salah: nilai pada hari yang sama dapat dibandingkan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi generalisasi dengan contoh tandingan dari dua aturan pertumbuhan.",
+    "signature": "aditif-multiplikatif-contoh-tandingan"
+  },
+  {
+    "kode": 1577,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Barisan aritmetika memiliki suku ketiga 16 dan suku ketujuh 32. Dini mengatakan jumlah sembilan suku pertama dapat ditentukan tanpa menghitung suku pertama karena U₅ adalah rata-rata sembilan suku itu. Tanggapan tepat adalah ...",
+    "opsi": [
+      "Salah, rata-rata selalu sama dengan U₁.",
+      "Benar, U₅=24 dan pasangan simetris berjumlah 48 sehingga totalnya 216.",
+      "Benar, tetapi totalnya 9×48=432.",
+      "Salah, data dua suku tidak cukup menentukan beda."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Empat selang memberi beda 4; U₅=24. Empat pasangan simetris masing-masing 48 ditambah 24 menghasilkan 216.",
+    "auditOpsi": [
+      "Salah: pada beda 4, U₁=8 bukan rata-rata 24.",
+      "Benar: 4×48+24=216.",
+      "Salah: 48 jumlah dua suku, bukan rata-rata.",
+      "Salah: (32−16)/4 menentukan beda 4."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai validitas strategi simetri penjumlahan dan menghindari penggandaan rata-rata.",
+    "signature": "simetri-sembilan-suku"
+  },
+  {
+    "kode": 1578,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah laporan menyatakan banyak pengunjung selama empat hari adalah barisan geometri positif. Hari pertama 8, hari kedua 12, dan hari keempat 27. Seorang editor menolak laporan karena rasionya bukan bilangan bulat. Penilaian yang benar adalah ...",
+    "opsi": [
+      "Penolakan benar karena rasio geometri wajib bulat.",
+      "Laporan konsisten: hari ketiga 18 dan rasio 3/2 memenuhi semua data.",
+      "Laporan tidak konsisten karena hari ketiga harus 16.",
+      "Laporan konsisten hanya jika hari keempat diubah menjadi 24."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Rasio 12/8=3/2 menghasilkan 18 lalu 27; rasio boleh pecahan dan semua banyak pengunjung tetap bulat.",
+    "auditOpsi": [
+      "Salah: definisi geometri tidak mensyaratkan rasio bulat.",
+      "Benar: 8,12,18,27 memiliki rasio 1,5.",
+      "Salah: 16 tidak sama dengan 12×1,5.",
+      "Salah: 27 sudah konsisten; 24 justru melanggar rasio."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji kritik berbasis syarat yang keliru terhadap konsistensi model geometri.",
+    "signature": "rasio-pecahan-data-pengunjung"
+  },
+  {
+    "kode": 1579,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah pola pagar terdiri dari persegi-persegi berjajar, dua persegi bertetangga berbagi satu sisi. Satu persegi memakai 4 batang. Untuk memeriksa klaim '10 persegi memerlukan 40 batang', analisis mana yang benar?",
+    "opsi": [
+      "Benar karena setiap persegi selalu menambah 4 batang baru.",
+      "Salah; ada 9 sisi bersama yang terhitung dua kali, sehingga perlu 31 batang.",
+      "Salah; setiap persegi hanya perlu 2 batang, sehingga total 20.",
+      "Benar jika persegi-persegi itu berbagi sisi."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Persegi pertama 4 batang, sembilan berikutnya masing-masing menambah 3; total 4+9×3=31.",
+    "auditOpsi": [
+      "Salah: persegi tambahan berbagi satu batang.",
+      "Benar: 40−9=31.",
+      "Salah: tambahan sebenarnya 3 batang, bukan 2.",
+      "Salah: berbagi sisi justru mengurangi kebutuhan dari 40."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis struktur berbagi sisi untuk mengoreksi model perkalian yang salah.",
+    "signature": "pagar-persegi-sisi-bersama"
+  },
+  {
+    "kode": 1580,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Nomor tiket yang mendapat hadiah adalah 11,18,25,... sampai tidak melebihi 100. Petugas menyebut ada 14 pemenang karena (100−11)/7 dibulatkan ke atas. Koreksi yang tepat adalah ...",
+    "opsi": [
+      "Tetap 14 karena pembulatan ke atas selalu benar.",
+      "Ada 13; tiket terakhir 95 dan tiket berikutnya 102 melewati batas.",
+      "Ada 12; banyak selang selalu sama dengan banyak suku.",
+      "Ada 15 karena tiket pertama harus dihitung dua kali."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "11+7(n−1)≤100 memberi n≤13,714..., sehingga n maksimum 13. Nomor ke-13 adalah 95.",
+    "auditOpsi": [
+      "Salah: suku ke-14=102 melampaui 100.",
+      "Benar: 95≤100<102.",
+      "Salah: ada 12 selang tetapi 13 suku.",
+      "Salah: tiket pertama hanya dihitung sekali."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis pembulatan dan perbedaan banyak selang versus banyak suku dalam batas diskret.",
+    "signature": "tiket-batas-pembulatan"
+  },
+  {
+    "kode": 1581,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Papan skor menampilkan jumlah kumulatif S₁=4,S₂=11,S₃=21,S₄=34. Nara menyatakan perolehan tiap babak membentuk aritmetika, sedangkan Bima menyatakan jumlah kumulatifnya aritmetika. Kesimpulan yang didukung data adalah ...",
+    "opsi": [
+      "Hanya Nara benar untuk empat babak yang tercatat.",
+      "Hanya Bima benar.",
+      "Keduanya benar.",
+      "Keduanya salah karena semua beda harus 4."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Perolehan babak 4,7,10,13 memiliki beda 3; jumlah kumulatif memiliki beda 7,10,13 yang tidak tetap.",
+    "auditOpsi": [
+      "Benar: selisih kumulatif membentuk perolehan aritmetika.",
+      "Salah: beda kumulatif tidak tetap.",
+      "Salah: klaim Bima tidak benar.",
+      "Salah: beda perolehan 3 diperbolehkan."
+    ],
+    "level": "C4",
+    "alasanHots": "Memisahkan data kumulatif dari data per periode melalui selisih berurutan.",
+    "signature": "skor-kumulatif-versus-babak"
+  },
+  {
+    "kode": 1582,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Barisan 1,−2,4,−8,... mengikuti rasio −2. Seorang siswa menyatakan setiap suku berikutnya lebih besar karena nilai mutlaknya berlipat dua. Penolakan yang paling tepat adalah ...",
+    "opsi": [
+      "Klaim benar karena −8 lebih besar dari 4.",
+      "Klaim salah: dari 4 ke −8 nilainya turun walaupun nilai mutlak naik.",
+      "Klaim salah karena nilai mutlak −8 adalah −8.",
+      "Klaim benar hanya pada semua indeks genap."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Nilai mutlak dan urutan bilangan berbeda: |−8|=8>4, tetapi −8<4. Suku bernomor genap selalu negatif dan lebih kecil dari suku sebelumnya.",
+    "auditOpsi": [
+      "Salah: −8<4.",
+      "Benar: satu transisi menolak klaim selalu naik.",
+      "Salah: nilai mutlak −8 adalah 8.",
+      "Salah: menuju indeks genap justru turun dari positif ke negatif."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi argumen yang menyamakan pertumbuhan nilai mutlak dengan kenaikan nilai bertanda.",
+    "signature": "rasio-negatif-monotonisitas"
+  },
+  {
+    "kode": 1583,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Enam baris tanaman membentuk barisan aritmetika positif dengan total 90 tanaman. Baris pertama dan terakhir belum diketahui. Pilih semua kesimpulan yang pasti benar.",
+    "opsi": [
+      "Jumlah tanaman baris pertama dan keenam 30.",
+      "Jumlah tanaman baris kedua dan kelima 30.",
+      "Baris ketiga pasti 15 tanaman.",
+      "Memindahkan satu tanaman dari baris keenam ke pertama tidak mengubah total."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Tiga pasangan simetris memiliki jumlah sama 90/3=30. Tengah berada di antara baris ketiga dan keempat; baris ketiga tidak harus 15. Pemindahan mempertahankan total.",
+    "auditOpsi": [
+      "Benar: S₆=3(U₁+U₆)=90.",
+      "Benar: U₂+U₅=U₁+U₆.",
+      "Salah: contoh 10,12,14,16,18,20 memberi U₃=14.",
+      "Benar: perubahan total +1−1=0."
+    ],
+    "level": "C4",
+    "alasanHots": "Menarik invarian dari total tanpa menentukan semua suku dan membantah kepastian semu.",
+    "signature": "tanaman-invarian-pasangan"
+  },
+  {
+    "kode": 1584,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah kampanye mengirim 5 pesan hari pertama dan setiap hari berikutnya dua kali hari sebelumnya. Selama empat hari, pilih semua evaluasi yang benar.",
+    "opsi": [
+      "Menggunakan 4×40 untuk total akan menghitung seolah semua hari sama dengan hari terakhir.",
+      "Total 75 karena 5+10+20+40=75.",
+      "Selisih total hari keempat dan ketiga adalah 20 pesan.",
+      "Total empat hari lebih kecil daripada dua kali pesan hari keempat."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Total kumulatif hari ketiga 35 dan keempat 75, selisihnya 40. Total 75 lebih kecil daripada 80.",
+    "auditOpsi": [
+      "Benar: 160 bukan jumlah empat suku yang berbeda.",
+      "Benar: penjumlahan menghasilkan 75.",
+      "Salah: 75−35=40.",
+      "Benar: 75<2×40=80."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan beberapa model total dan membedakan pertambahan kumulatif dari suku sebelumnya.",
+    "signature": "pesan-kumulatif-geometri"
+  },
+  {
+    "kode": 1585,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Suatu barisan aritmetika memiliki beda bilangan bulat dan U₂=9. Petugas mensyaratkan semua empat suku pertama positif serta U₄<20. Pilih semua pilihan beda yang memenuhi kedua kendala.",
+    "opsi": [
+      "d=−4",
+      "d=0",
+      "d=5",
+      "d=6"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Dari U₂=9, empat suku adalah 9−d,9,9+d,9+2d. Untuk −4:13,9,5,1; 0:9,9,9,9; 5:4,9,14,19; 6:3,9,15,21 melanggar batas terakhir.",
+    "auditOpsi": [
+      "Benar: semua positif dan U₄=1<20.",
+      "Benar: semua 9 dan 9<20.",
+      "Benar: semua positif dan 19<20.",
+      "Salah: U₄=21 tidak kurang dari 20."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji kelayakan beberapa parameter terhadap kendala seluruh suku dan batas ujung.",
+    "signature": "beda-bulat-kelayakan-empat-suku"
+  },
+  {
+    "kode": 1586,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Seorang siswa hendak membuktikan 1+3+5+...+(2n−1)=n² untuk setiap n asli. Pilih semua bagian penalaran yang sah.",
+    "opsi": [
+      "Dari persegi (n−1)×(n−1), penambahan satu baris dan satu kolom tanpa menghitung sudut dua kali menambah 2n−1 titik.",
+      "Memeriksa n=1,2,3 saja sudah membuktikan semua n.",
+      "Selisih n²−(n−1)² sama dengan suku ganjil ke-n.",
+      "Jika luas persegi sebelumnya (n−1)², penambahan 2n−1 menghasilkan n²."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Lapisan tambahan memuat n+n−1=2n−1 titik. Identitas selisih kuadrat menjelaskan penambahan setiap tahap; beberapa contoh saja bukan bukti universal.",
+    "auditOpsi": [
+      "Benar: n+n−1=2n−1.",
+      "Salah: tiga kasus tidak mencakup semua bilangan asli.",
+      "Benar: pengembangan menghasilkan 2n−1.",
+      "Benar: (n−1)²+2n−1=n²."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kecukupan bukti umum, representasi geometris, dan keterbatasan verifikasi contoh.",
+    "signature": "ganjil-kuadrat-bukti-lapisan"
+  },
+  {
+    "kode": 1587,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dua usulan pola memiliki lima suku pertama sama: Aₙ=n+2 dan Bₙ=n+2+(n−1)(n−2)(n−3)(n−4)(n−5). Indeks n bilangan asli. Tentukan Benar atau Salah penilaian berikut.",
+    "opsi": [
+      "Kedua aturan menghasilkan 3,4,5,6,7 pada lima indeks pertama.",
+      "Kesamaan lima suku memaksa semua suku berikutnya sama.",
+      "Pada n=6, nilai B lebih besar 120 daripada A.",
+      "Tanpa aturan tambahan, lima suku awal tidak menjamin satu kelanjutan unik."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Untuk n=1 sampai 5 ada faktor nol. Pada n=6 hasil kali 5×4×3×2×1=120 sehingga kedua kelanjutan berbeda.",
+    "auditOpsi": [
+      "Benar: faktor nol menghilangkan tambahan.",
+      "Salah: n=6 memberi contoh tandingan.",
+      "Benar: selisihnya 120.",
+      "Benar: dua rumus eksplisit menghasilkan awalan sama namun kelanjutan berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji keunikan inferensi pola dengan dua aturan dan contoh tandingan eksplisit.",
+    "signature": "ketidakunikan-lima-awalan"
+  },
+  {
+    "kode": 1588,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Jumlah kursi dalam n baris pertama sebuah aula dinyatakan Sₙ=n(n+9), dengan S₀=0. Pengelola menganggap n(n+9) juga banyak kursi baris ke-n. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Banyak kursi baris ke-n harus diperoleh dari Sₙ−Sₙ₋₁.",
+      "Banyak kursi baris ketiga 36.",
+      "Banyak kursi per baris membentuk aritmetika dengan beda 2.",
+      "Menggunakan S₃ sebagai kursi baris ketiga menghitung ulang kursi dua baris sebelumnya."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Sₙ−Sₙ₋₁=2n+8. Baris ketiga 14, sedangkan S₃=36 mencakup tiga baris.",
+    "auditOpsi": [
+      "Benar: selisih dua jumlah berturut-turut menyisakan satu baris.",
+      "Salah: 36−22=14.",
+      "Benar: (2(n+1)+8)−(2n+8)=2.",
+      "Benar: 36=10+12+14."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis salah tafsir rumus kumulatif dan merekonstruksi suku dari selisih.",
+    "signature": "kursi-rumus-jumlah-rekonstruksi"
+  },
+  {
+    "kode": 1589,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Tiga tahap rakitan memakai 6,10,14 baut. Pembuat menyatakan setiap tahap berikut selalu menambah 4 baut. Ia ingin mencapai tepat 100 baut pada salah satu tahap. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Semua banyak baut yang mungkin bersisa 2 jika dibagi 4.",
+      "Tahap ke-24 memakai 98 baut.",
+      "100 baut dapat dicapai hanya dengan memperpanjang pola yang sama.",
+      "102 adalah banyak baut pertama yang melampaui 100."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Uₙ=6+4(n−1)=4n+2. Maka 98 pada n=24 dan 102 pada n=25; 100 bukan berbentuk 4n+2.",
+    "auditOpsi": [
+      "Benar: 4n+2 memiliki sisa 2.",
+      "Benar: 4×24+2=98.",
+      "Salah: persamaan 4n+2=100 memberi n=24,5.",
+      "Benar: setelah 98 langsung 102."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis ketercapaian target melalui sisa pembagian dan indeks bilangan asli.",
+    "signature": "baut-ketercapaian-sisa"
+  },
+  {
+    "kode": 1590,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Banyak ubin pada tahap n adalah Uₙ=3n+1. Perancang menggandakan setiap banyak ubin menjadi Vₙ=2Uₙ, lalu perancang lain menambahkan 2 ubin pada setiap tahap menjadi Wₙ=Uₙ+2. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Beda barisan V adalah 6.",
+      "Beda barisan W adalah 5.",
+      "Jumlah lima suku V dua kali jumlah lima suku U.",
+      "Jumlah lima suku W hanya lebih besar 2 daripada jumlah lima suku U."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Penggandaan menggandakan beda dan jumlah. Penambahan konstanta mempertahankan beda 3 tetapi menambah total lima suku sebanyak 10.",
+    "auditOpsi": [
+      "Benar: 2×3=6.",
+      "Salah: (Uₙ₊₁+2)−(Uₙ+2)=3.",
+      "Benar: penjumlahan bersifat distributif terhadap faktor 2.",
+      "Salah: kenaikan total 5×2=10."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan efek transformasi skala dan translasi terhadap beda serta jumlah deret.",
+    "signature": "transformasi-ubin-skala-translasi"
+  },
+  {
+    "kode": 1591,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sepuluh baris kursi membentuk aritmetika dengan beda bilangan bulat positif. Total 250 kursi dan baris terakhir paling banyak 43 kursi. Agar baris pertama sesedikit mungkin tanpa melanggar syarat, rancangan yang dipilih adalah ...",
+    "opsi": [
+      "Baris pertama 7, beda 4.",
+      "Baris pertama 2,5, beda 5.",
+      "Baris pertama 16, beda 2.",
+      "Baris pertama 11,5, beda 3."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Total memberi 2a+9d=50; baris akhir 25+4,5d≤43 sehingga d≤4. Agar a bulat, d genap. Terbesar d=4 memberi a=7, akhir 43; d=2 memberi a=16 yang tidak minimum.",
+    "auditOpsi": [
+      "Benar: total 5(14+36)=250 dan akhir 43, dengan a minimum.",
+      "Salah: pecahan kursi tidak sah dan akhir 47,5 melampaui 43.",
+      "Salah: layak tetapi a=16 lebih besar dari 7.",
+      "Salah: banyak kursi 11,5 tidak bulat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan total, batas ujung, integritas, dan optimasi untuk memilih rancangan diskret.",
+    "signature": "kursi-optimasi-integritas-total"
+  },
+  {
+    "kode": 1592,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tiga bilangan positif berurutan dalam barisan geometri berjumlah 26. Bilangan tengahnya 6. Seorang siswa hanya menemukan 2,6,18 lalu menyimpulkan rasionya pasti 3. Evaluasi paling lengkap adalah ...",
+    "opsi": [
+      "Kesimpulan benar karena rasio geometri selalu lebih dari 1.",
+      "Ada juga 18,6,2; tanpa syarat urutan naik, rasio dapat 3 atau 1/3.",
+      "Ada juga 10,6,10 karena jumlahnya 26.",
+      "Tidak ada barisan yang memenuhi karena 26 tidak habis dibagi 3."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jika ujung x dan z, x+z=20 dan xz=6²=36. Pasangan positifnya 2 dan 18, bisa dalam dua urutan.",
+    "auditOpsi": [
+      "Salah: rasio positif dapat kurang dari 1.",
+      "Benar: kedua urutan berjumlah 26 dan memiliki rasio tetap.",
+      "Salah: 6/10 berbeda dari 10/6.",
+      "Salah: jumlah geometri tidak wajib kelipatan banyak suku."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji kelengkapan solusi dengan invarian hasil kali serta ambiguitas urutan naik atau turun.",
+    "signature": "geometri-tiga-suku-kelengkapan"
+  },
+  {
+    "kode": 1593,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Pada barisan aritmetika sepanjang 9 suku, U₁=5 dan U₉=37. Satu suku dihapus lalu rata-rata delapan suku tersisa menjadi 22. Petugas menduga yang dihapus adalah suku tengah karena 'rata-rata dekat tengah'. Penilaian tepat adalah ...",
+    "opsi": [
+      "Benar, U₅=21 pasti dihapus.",
+      "Salah, yang dihapus 13 yaitu U₃; total awal 189 dan total sisa 176.",
+      "Salah, yang dihapus 22 karena sama dengan rata-rata sisa.",
+      "Data mustahil karena penghapusan selalu menurunkan rata-rata."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Rata-rata awal (5+37)/2=21, total 189. Total sisa 8×22=176; yang hilang 13. Beda 4, jadi 13 pada indeks 3.",
+    "auditOpsi": [
+      "Salah: menghapus 21 mempertahankan rata-rata 21.",
+      "Benar: 189−176=13=5+2×4.",
+      "Salah: 22 bahkan bukan suku barisan.",
+      "Salah: menghapus suku di bawah rata-rata menaikkan rata-rata."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi data hilang dari dua agregat dan mengevaluasi intuisi rata-rata yang keliru.",
+    "signature": "suku-hilang-rata-rata"
+  },
+  {
+    "kode": 1594,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Panitia membuat 8 paket hadiah. Banyak kupon per paket harus aritmetika dengan beda bulat positif, total 156 kupon, dan paket pertama sedikitnya 8 kupon. Paket terakhir diinginkan sebanyak mungkin. Pilihan optimal adalah ...",
+    "opsi": [
+      "Pertama 9, beda 3, terakhir 30.",
+      "Pertama 12,5, beda 2, terakhir 26,5.",
+      "Pertama 16, beda 1, terakhir 23.",
+      "Pertama 5,5, beda 4, terakhir 33,5."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Total 4(2a+7d)=156 memberi 2a+7d=39. Karena a bulat, d ganjil. a≥8 memberi d≤23/7, sehingga d=1 atau 3. Terakhir 19,5+3,5d maksimal pada d=3, yaitu 30.",
+    "auditOpsi": [
+      "Benar: 8(9+30)/2=156, a≥8, dan akhir maksimal.",
+      "Salah: kupon pecahan tidak sah.",
+      "Salah: layak tetapi akhir 23 lebih kecil dari 30.",
+      "Salah: a<8 dan kupon pecahan."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengoptimalkan ujung barisan di bawah kendala total, batas minimum, dan paritas parameter.",
+    "signature": "kupon-paket-optimasi-paritas"
+  },
+  {
+    "kode": 1595,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah mesin mencatat keluaran hari ke-n sebagai Uₙ=2n+3. Program menjumlahkan keluaran hari ke-4 sampai ke-12 dengan perintah matematis S₁₂−S₄, dengan Sₖ jumlah hari 1 sampai k. Diagnosis dan perbaikan yang benar adalah ...",
+    "opsi": [
+      "Sudah benar karena batas bawah selalu dikurangkan langsung.",
+      "Program melewatkan hari ke-4; seharusnya S₁₂−S₃, sehingga jumlah bertambah 11.",
+      "Program menghitung hari ke-4 dua kali; kurangi lagi 11.",
+      "Seharusnya U₁₂−U₄ karena yang diminta beberapa hari."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "S₁₂−S₄ menyisakan hari 5 sampai 12. Untuk interval inklusif 4 sampai 12, kurangi hanya hari 1 sampai 3; U₄=11 adalah yang terlewat.",
+    "auditOpsi": [
+      "Salah: pengurangan S₄ membuang hari ke-4 juga.",
+      "Benar: jumlah yang benar 171 sedangkan program 160, selisih 11.",
+      "Salah: hari ke-4 tidak dihitung sama sekali.",
+      "Salah: U₁₂−U₄=16 bukan total interval."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengaudit logika batas inklusif pada penjumlahan parsial dan menentukan koreksi program.",
+    "signature": "mesin-interval-inklusif-audit"
+  },
+  {
+    "kode": 1596,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Rencana A mengumpulkan 4,8,12,... benda per hari, sedangkan rencana B mengumpulkan 2,4,8,... benda per hari. Ketua menilai B unggul total sejak hari ketiga karena setoran hari ketiganya lebih besar daripada hari sebelumnya. Hari pertama total B benar-benar melampaui total A dan alasan penentunya adalah ...",
+    "opsi": [
+      "Hari ke-3, karena B₃>B₂.",
+      "Hari ke-4, karena setoran B hari ke-4 sama dengan A.",
+      "Hari ke-6, karena total B=126>84, sedangkan sampai hari ke-5 total B=62<60.",
+      "Hari ke-5, karena total B=62>60 dan pada hari 1–4 total B masih di bawah A."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Total A pada hari 1–5:4,12,24,40,60; total B:2,6,14,30,62. Perbandingan harus antartotal pada hari sama, bukan antarsetoran B.",
+    "auditOpsi": [
+      "Salah: total hari ketiga 14<24.",
+      "Salah: total hari keempat 30<40 walau setorannya sama-sama 16.",
+      "Salah: 62<60 adalah pernyataan salah dan B sudah unggul hari kelima.",
+      "Benar: peralihan pertama dari 30<40 menjadi 62>60 terjadi hari kelima."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kriteria keunggulan kumulatif dan membuktikan waktu peralihan pertama.",
+    "signature": "rencana-aditif-geometri-peralihan-total"
+  },
+  {
+    "kode": 1597,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Empat bilangan bulat positif berurutan dalam barisan aritmetika meningkat berjumlah 50. Dua bilangan tengah keduanya harus prima. Pilih semua pernyataan benar.",
+    "opsi": [
+      "Jika suku pertama a dan beda d, maka 2a+3d=25.",
+      "Bedanya harus ganjil.",
+      "Ada tepat dua barisan yang memenuhi seluruh syarat.",
+      "Barisan 8,11,14,17 memenuhi seluruh syarat karena jumlahnya 50."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Dari jumlah diperoleh 2a+3d=25, sehingga d ganjil dan a>0 memberi d=1,3,5,7. Kandidatnya (11,12,13,14),(8,11,14,17),(5,10,15,20),(2,9,16,23). Tidak ada pasangan tengah keduanya prima!",
+    "auditOpsi": [
+      "Benar: 4a+6d=50 setara persamaan itu.",
+      "Benar: 3d ganjil agar 25−3d genap.",
+      "Salah: tidak ada barisan dengan kedua tengah prima.",
+      "Salah: 14 bukan prima."
+    ],
+    "level": "C5",
+    "alasanHots": "Menggabungkan paritas, enumerasi lengkap, dan syarat primalitas untuk menguji keberadaan solusi.",
+    "signature": "empat-suku-prima-ketidakadaan"
+  },
+  {
+    "kode": 1598,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Sebuah pola titik dimulai U₁=2 dan pertambahannya memenuhi Uₙ₊₁−Uₙ=2n+1 untuk setiap n≥1. Seorang siswa menawarkan rumus Uₙ=n²+1. Pilih semua penilaian yang benar.",
+    "opsi": [
+      "Rumus cocok dengan nilai awal dan setiap pertambahan yang diwajibkan.",
+      "Rumus alternatif Uₙ=n²+n juga sah karena sama-sama bernilai 2 pada n=1.",
+      "Dari aturan pertambahan, U₄ harus 17, bukan 16.",
+      "Kecocokan nilai awal saja tidak cukup; beda rumus juga harus cocok untuk semua n."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "(n+1)²+1−(n²+1)=2n+1 dan U₁=2. Rumus n²+n memberi pertambahan 2n+2 sehingga gagal. U₄=17.",
+    "auditOpsi": [
+      "Benar: kedua syarat awal dan transisi terpenuhi.",
+      "Salah: beda alternatif 2n+2, bukan 2n+1.",
+      "Benar: 2+3+5+7=17.",
+      "Benar: dua rumus bernilai awal sama dapat berbeda sejak tahap kedua."
+    ],
+    "level": "C5",
+    "alasanHots": "Memvalidasi rumus eksplisit terhadap rekursi dan menolak pembuktian berdasarkan satu nilai awal.",
+    "signature": "rekursi-ganjil-validasi-rumus"
+  },
+  {
+    "kode": 1599,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Tiga bilangan bulat positif a,b,c sekaligus menjadi tiga suku berurutan suatu barisan aritmetika dan suatu barisan geometri, dalam urutan yang sama. Tentukan Benar atau Salah kesimpulan berikut.",
+    "opsi": [
+      "Syaratnya memberi a+c=2b dan ac=b².",
+      "Ketiga bilangan harus sama.",
+      "Contoh 2,4,8 memenuhi kedua jenis barisan.",
+      "Jika ditambahkan syarat a<c, tidak ada solusi."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "(a−c)²=(a+c)²−4ac=4b²−4b²=0, maka a=c dan b=a. Jadi hanya barisan konstan, bertentangan dengan a<c.",
+    "auditOpsi": [
+      "Benar: kedua identitas berasal dari beda dan rasio tetap.",
+      "Benar: kuadrat selisih ujung nol memaksa semua sama.",
+      "Salah: 4−2=2 tetapi 8−4=4.",
+      "Benar: solusi konstan tidak dapat memiliki a<c."
+    ],
+    "level": "C5",
+    "alasanHots": "Menganalisis kompatibilitas dua struktur melalui identitas aljabar untuk membuktikan ketidakmungkinan nonkonstan.",
+    "signature": "irisan-aritmetika-geometri-bukti"
+  },
+  {
+    "kode": 1600,
+    "topik": "Barisan dan deret",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Ada dua strategi penataan 12 rak. Strategi A menaruh 5,7,9,... buku per rak. Strategi B memindahkan 3 buku dari setiap rak bernomor 7–12 ke rak bernomor 1–6, masing-masing satu pasangan. Seorang petugas menyatakan hasil B tetap aritmetika karena total terjaga. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Total kedua strategi tetap 192 buku.",
+      "Pada B, rak keenam berisi 18 buku dan rak ketujuh 14 buku.",
+      "Total terjaga sudah cukup membuktikan beda antarsemua rak tetap.",
+      "Pada B, beda dari rak kelima ke keenam 2, tetapi dari keenam ke ketujuh −4, sehingga klaim petugas salah."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Total A=12(5+27)/2=192 dan pemindahan tidak mengubah total. B pada rak 6 ialah 15+3=18 dan rak 7 ialah 17−3=14, menimbulkan beda −4 di batas dua kelompok.",
+    "auditOpsi": [
+      "Benar: penambahan 18 dan pengurangan 18 saling meniadakan.",
+      "Benar: U₆+3=18 dan U₇−3=14.",
+      "Salah: jumlah merupakan invarian tetapi tidak menentukan semua selisih lokal.",
+      "Benar: rak 5=16 sehingga 18−16=2, sedangkan 14−18=−4."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan konservasi total dari pelestarian struktur barisan dengan menganalisis batas transformasi parsial.",
+    "signature": "rak-transfer-invarian-struktur"
+  }
+]

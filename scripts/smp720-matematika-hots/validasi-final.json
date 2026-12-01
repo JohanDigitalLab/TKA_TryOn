@@ -1,0 +1,752 @@
+{
+  "status": "LULUS VERIFIKASI TEKNIS DENGAN BATAS AUDIT",
+  "tanggal": "2026-12-01T02:22:15.978Z",
+  "output": "public/downloads/bank-soal-smp-matematika-hots-720-20261130.xlsx",
+  "questions": 720,
+  "options": 2880,
+  "codes": [
+    "AI-20261130-SMP-1241",
+    "AI-20261130-SMP-1960"
+  ],
+  "topics": 18,
+  "hots": 540,
+  "types": {
+    "PG": 432,
+    "PGK": 144,
+    "Kategori": 144
+  },
+  "difficulty": {
+    "Mudah": 180,
+    "Sedang": 360,
+    "Sulit": 180
+  },
+  "levels": {
+    "C2": 63,
+    "C3": 117,
+    "C4": 329,
+    "C5": 211
+  },
+  "distribution": [
+    {
+      "tema": "Bilangan",
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Estimasi",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Estimasi",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Bilangan",
+      "topik": "Estimasi",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Bentuk aljabar",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Bentuk aljabar",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Bentuk aljabar",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Persamaan dan pertidaksamaan linear",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Persamaan dan pertidaksamaan linear",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Persamaan dan pertidaksamaan linear",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Aljabar",
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Sudut dan garis",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Sudut dan garis",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Sudut dan garis",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Transformasi geometri",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Transformasi geometri",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Transformasi geometri",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Bangun ruang: jaring-jaring dan volume",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Bangun ruang: jaring-jaring dan volume",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Bangun ruang: jaring-jaring dan volume",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Keliling dan luas",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Keliling dan luas",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Geometri dan Pengukuran",
+      "topik": "Keliling dan luas",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Penyajian data",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Penyajian data",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Penyajian data",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Ukuran pemusatan dan penyebaran",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Ukuran pemusatan dan penyebaran",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Ukuran pemusatan dan penyebaran",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Peluang",
+      "difficulty": "Mudah",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Peluang",
+      "difficulty": "Sedang",
+      "total": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "tema": "Data dan Peluang",
+      "topik": "Peluang",
+      "difficulty": "Sulit",
+      "total": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    }
+  ],
+  "sources": [
+    {
+      "batch": "batch01",
+      "jumlah": 120,
+      "sha256": "7da80530378ae42d791c187b3154b48a6230d689c803dfb3e540c021d2bfc5cd",
+      "audit_sha256": "3f77ddce8694184408216bf5b539f0af7e93f26bd2dc802632b6ee464bc5d4da",
+      "status": "LULUS pemeriksaan struktur dan konsistensi; telaah pedagogis oleh penyusun",
+      "metode": {
+        "otomatis": "Parse JSON,skema,kode,urutan,rasio tipe,keunikan teks dan signature,kardinalitas kunci,kesesuaian label audit,rekalkulasi kasus terpilih.",
+        "matematis": "Penyusun menelaah 480 opsi saat penulisan dan koreksi; alasan spesifik tersimpan pada auditOpsi tiap soal. Tidak seluruh alasan teks diverifikasi oleh mesin.",
+        "hots": "Telaah penyusun terhadap keputusan,diagnosis kesalahan,kendala majemuk,relasi,atau evaluasi argumen pada 90 butir Sedang/Sulit. Label Bloom merupakan penilaian pedagogis, bukan hasil tes empiris.",
+        "orisinalitas": "Ditulis sebagai 120 objek literal,tanpa generator parameter dan tanpa membaca workbook lama atau math.mjs. Referensi untuk konsep, bukan menyalin soal. Tidak ada pembandingan dengan seluruh bank soal di internet."
+      },
+      "rekalkulasi_terpilih": 19
+    },
+    {
+      "batch": "batch02",
+      "jumlah": 120,
+      "sha256": "a412051449ccfcf6b26cb9e2e60ce04741cee074e8426ebc196a4fd04d1d89c3",
+      "audit_sha256": "564c3f8cdfbcf0ba881cd8622d0e3cf878f05767e743b56111a2ec92d41837f2",
+      "status": "LULUS",
+      "metode": {
+        "penulisan": "120 objek soal literal individual; tidak ada pembangkit soal atau variasi angka otomatis",
+        "telaah": "Keputusan matematis editorial 480 opsi dituangkan ke matriks literal independen; alasan per opsi dicatat lengkap.",
+        "otomatis": "Schema, kode, urutan, proporsi, domain kunci, level, keunikan teks/signature, matriks opsi dan pemeriksaan numerik saksi/batas.",
+        "batasan": "Pemeriksaan numerik adalah verifikasi saksi/batas, bukan pembuktian universal; bukti umum dinilai secara editorial dalam pembahasan dan audit opsi. Orisinalitas dinilai dari penulisan baru, bukan deteksi plagiarisme seluruh internet."
+      },
+      "rekalkulasi_terpilih": 32
+    },
+    {
+      "batch": "batch03",
+      "jumlah": 120,
+      "sha256": "24960b76aace52fe267f6515ba53586a15dfd10596a470f15696d2d9834d57de",
+      "audit_sha256": "56dafc63ca913e75fe07c36ef95278cf7a950fbb759ce810f50f5654d049557e",
+      "status": "LULUS",
+      "metode": "Validasi struktur dan distribusi; rekalkulasi independen per nomor melalui tiga modul pemeriksa; pencocokan 480 nilai kebenaran terhadap kunci dan audit opsi. Telaah tuntutan analisis/evaluasi dicatat per soal, bukan inferensi label otomatis.",
+      "rekalkulasi_terpilih": "lihat audit asal"
+    },
+    {
+      "batch": "batch04",
+      "jumlah": 120,
+      "sha256": "55fe72dbb617cd1e7eb09d42f8e1d50b1a7bb756f9aee18f993b1eabd10f8f9d",
+      "audit_sha256": "23b54e016fba5549f9e0a01b718a37eb6287b1cb1ce4ca2df9ff7644b95a3c2d",
+      "status": "LULUS pemeriksaan struktur, konsistensi opsi, dan rekalkulasi terlampir",
+      "metode": {
+        "penulisan": "120 objek literal individual,tanpa generator soal atau variasi parameter. Referensi diambil lebih dahulu melalui Node fetch.",
+        "otomatis": "Skema dibanding batch01,CSV,kode,urutan,distribusi,unik teks,empat opsi,kardinalitas,kunci dan label audit,rekalkulasi numerik terpilih dan bukti konseptual untuk sisanya.",
+        "matematika": "480 opsi ditelaah penyusun dengan alasan spesifik per opsi. Mesin memeriksa konsistensi label,tidak menafsirkan atau membuktikan semua teks opsi.",
+        "hots": "90 sedang/sulit ditelaah penyusun untuk diagnosis,evaluasi argumen,kecukupan data,kendala,optimasi,atau hubungan lintas konfigurasi. Label Bloom dan difficulty belum dikalibrasi empiris."
+      },
+      "rekalkulasi_terpilih": 93
+    },
+    {
+      "batch": "batch05",
+      "jumlah": 120,
+      "sha256": "60addea51699163b6aa1520518c651770a1bc11359d68f0c08b302749cd7fda5",
+      "audit_sha256": "d735f307ee3e0f04ad365e007843e929ddef945a4f0071b1865b0975e2f505d2",
+      "status": "LULUS",
+      "metode": {
+        "integrasi": "Penggabungan tiga array literal tanpa generator soal, template, atau variasi parameter.",
+        "otomatis": "Skema persis batch01, CSV, urutan kode/topik/difficulty, distribusi, keunikan normalisasi teks, empat opsi, alasan audit, 120 evidence, dan 480 truth independen dibandingkan kunci. Rekalkulasi/assertion pada ketiga modul dijalankan.",
+        "telaah": "Seluruh 120 pertanyaan, 480 opsi, pembahasan dan bukti dibaca; 90 C4/C5 ditelaah tuntutan analisis/evaluasinya. Evidence tidak dihitung dari kunci, tetapi pemetaan teks opsi ke truth ditulis penyusun."
+      },
+      "rekalkulasi_terpilih": "lihat audit asal"
+    },
+    {
+      "batch": "batch06",
+      "jumlah": 120,
+      "sha256": "ac4b50ebe1ea5ef29d07e5e967c9ad15c84b15f0e983a4122d6cfb08aceb4217",
+      "audit_sha256": "942425cd864679a81c251ee0e0233e8f8919fa51e1873f8625790fb4475507ad",
+      "status": "LULUS",
+      "metode": {
+        "penulisan": "120 objek individual literal; skrip integrasi hanya menggabungkan tiga array literal tanpa membuat soal atau variasi parameter.",
+        "rekalkulasi": "Tiga modul menjalankan predikat empat opsi dari data persoalan, enumerasi ruang sampel, batas kendala, contoh penyangkal, serta argumen konseptual; hasil dibandingkan kunci, bukan dihitung dari kunci.",
+        "cakupan": "120 soal dan 480 opsi; schema batch01, CSV16–18, kode1841–1960, urutan difficulty, distribusi60/20/20, keunikan dan 90 level C4/C5."
+      },
+      "rekalkulasi_terpilih": "lihat audit asal"
+    }
+  ],
+  "referenceRecords": 22,
+  "referenceHttpCounts": {
+    "200": 19,
+    "404": 3
+  },
+  "semantic": {
+    "pairsScanned": 258840,
+    "crossBatchPairsScanned": 216000,
+    "reviewed": 63,
+    "revisions": [
+      1525,
+      1783
+    ],
+    "finalCandidates": 57,
+    "evidence": "semantic-final.json"
+  },
+  "collision": {
+    "status": "TIDAK ADA BENTROK PADA METADATA YANG DIPERIKSA",
+    "metadata": [
+      {
+        "file": "docs/bank-soal-AI-20261130-validasi.json",
+        "sha256": "a32fb9ef469e0625603b24b96b0885b5b46f103bd9f271803fb15be811d0927f",
+        "codes": []
+      },
+      {
+        "file": "scripts/sd520-bahasa-indonesia/validation-final.json",
+        "sha256": "8b390fc22ec6e80ecf54b636fd5fee12e9659b5167e8697308910a9f58380544",
+        "codes": [
+          "AI-20261130-SD-1601",
+          "AI-20261130-SD-2120"
+        ]
+      },
+      {
+        "file": "scripts/sd520-bahasa-indonesia/baseline-workbooks.json",
+        "sha256": "228b5f0ef59e2055cb7c48352dcceefefda47cbfc1fc31c53ecb6cc4ab499ecd",
+        "codes": []
+      },
+      {
+        "file": "scripts/sd520-original/validation-workbook520-final.json",
+        "sha256": "818fa5ff15c32bd815e9b47cffe70fd36a49431b6724b6ef2e5fcbc78147f191",
+        "codes": [
+          "AI-20261130-SD-1081",
+          "AI-20261130-SD-1600",
+          "AI-20261130-SD-1274",
+          "AI-20261130-SD-1296",
+          "AI-20261130-SD-1311",
+          "AI-20261130-SD-1320",
+          "AI-20261130-SD-1337",
+          "AI-20261130-SD-1354",
+          "AI-20261130-SD-1356",
+          "AI-20261130-SD-1386",
+          "AI-20261130-SD-1413",
+          "AI-20261130-SD-1415",
+          "AI-20261130-SD-1418",
+          "AI-20261130-SD-1420",
+          "AI-20261130-SD-1424",
+          "AI-20261130-SD-1426",
+          "AI-20261130-SD-1429",
+          "AI-20261130-SD-1431",
+          "AI-20261130-SD-1432",
+          "AI-20261130-SD-1433",
+          "AI-20261130-SD-1437",
+          "AI-20261130-SD-1477",
+          "AI-20261130-SD-1478",
+          "AI-20261130-SD-1569",
+          "AI-20261130-SD-1585",
+          "AI-20261130-SD-1595",
+          "AI-20261130-SD-1228",
+          "AI-20261130-SD-1369",
+          "AI-20261130-SD-1583",
+          "AI-20261130-SD-1464",
+          "AI-20261130-SD-1597",
+          "AI-20261130-SD-1560",
+          "AI-20261130-SD-1353",
+          "AI-20261130-SD-1179",
+          "AI-20261130-SD-1428",
+          "AI-20261130-SD-1099"
+        ]
+      }
+    ],
+    "legacyRange": {
+      "source": "scripts/question-bank-20261130/build.mjs:104",
+      "namespace": "AI-20261130-SMP-",
+      "min": 1,
+      "max": 1240,
+      "method": "Pernyataan rentang generator dicocokkan jumlah SMP pada metadata validasi; tidak mengeksekusi generator atau mengimpor math.mjs."
+    },
+    "collisions": [],
+    "database": {
+      "checked": false,
+      "reason": "Tidak ada koneksi DB administratif yang digunakan; DB produksi, RLS, kode manual, dan sumber tak terdaftar tidak terverifikasi."
+    },
+    "oldWorkbookContentsRead": false
+  },
+  "roundtrip": {
+    "status": "LULUS",
+    "cells": 68409,
+    "sheets": [
+      {
+        "name": "SOAL",
+        "rows": 721,
+        "columns": 26,
+        "cells": 18746
+      },
+      {
+        "name": "PETUNJUK",
+        "rows": 10,
+        "columns": 2,
+        "cells": 20
+      },
+      {
+        "name": "REFERENSI",
+        "rows": 23,
+        "columns": 10,
+        "cells": 230
+      },
+      {
+        "name": "RINGKASAN",
+        "rows": 55,
+        "columns": 7,
+        "cells": 385
+      },
+      {
+        "name": "AUDIT_HOTS",
+        "rows": 2881,
+        "columns": 17,
+        "cells": 48977
+      },
+      {
+        "name": "VALIDASI",
+        "rows": 17,
+        "columns": 3,
+        "cells": 51
+      }
+    ],
+    "comparison": "Seluruh nama sheet, rentang, koordinat sel, tipe, nilai dan matriks semua baris/kolom; formula tidak ada. Tidak membandingkan style."
+  },
+  "http": {
+    "url": "http://localhost:3000/downloads/bank-soal-smp-matematika-hots-720-20261130.xlsx",
+    "status": 200,
+    "bytes": 1306799,
+    "sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+    "byteIdentical": true,
+    "serverRestarted": false
+  },
+  "bytes": 1306799,
+  "sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+  "limitations": [
+    "Audit penyusun berbantuan AI, bukan pengesahan guru/editor independen atau audit empiris.",
+    "Difficulty dan C4/C5 merupakan label desain; belum diuji ke peserta atau dikalibrasi psikometris.",
+    "Batch01/02/04 mengandung rekalkulasi terpilih; alasan 2880 opsi tidak berarti 2880 pembuktian independen.",
+    "Referensi adalah arsip bukti Node fetch batch bertanggal 2026-12-01, bukan fetch baru saat build. Status gagal tetap dicantumkan.",
+    "Bentrok kode hanya metadata lokal terdaftar; DB dan kode sumber luar belum diverifikasi.",
+    "Workbook enam sheet adalah bank pertukaran dengan tipe/nilai kompatibel domain aplikasi, bukan paket impor TQBS lengkap atau format v8.1. Impor langsung membutuhkan adapter/pemetaan subject_code/mapel_id dan RESPON_KUNCI; aplikasi tidak diubah."
+  ],
+  "appChanged": false
+}

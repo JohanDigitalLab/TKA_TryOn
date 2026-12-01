@@ -1,0 +1,1290 @@
+{
+  "topic": "Ide pokok dan simpulan",
+  "method": {
+    "read_complete": [
+      "TKA_TryOn/AGENTS.md",
+      "TKA_TryOn/docs/materi-topik.csv",
+      "final2-ide.json",
+      "finalaudit2-ide.json",
+      "group2-ide.json",
+      "audit2-ide.json",
+      "references2-ide.json"
+    ],
+    "curriculum": "CSV baris 50: SMP Kelas 9, Bahasa Indonesia, Menyimpulkan isi bacaan, Ide pokok dan simpulan.",
+    "independence": "Putusan berikut berasal dari pembacaan stimulus dan pengujian setiap alternatif, bukan penyalinan putusan audit. Verdict opsi menyatakan dukungan isi; catatan revisi review dibedakan dari benar-salah opsi.",
+    "limits": "Penilaian HOTS dan kesulitan bersifat editorial, bukan hasil psikometri. Internet tidak diakses ulang. Stimulus adalah teks fiktif asesmen, bukan laporan empiris. Group1 tidak dibaca; klaim duplikasi lintas group1 tidak diverifikasi ulang.",
+    "patch_convention": "Semua patch hanya usulan untuk final2-ide.json, tidak diterapkan. source_index 1-based; indeks field berkurung siku 0-based."
+  },
+  "individual": [
+    {
+      "source_index": 1,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Peran akar menahan lumpur dan melindungi ikan dinaungi ide peran lingkungan pesisir; kunci A dan seluruh review konsisten.",
+      "hots": "C2: generalisasi langsung dua fungsi eksplisit, bukan HOTS.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Menaungi penahan lumpur dan tempat berlindung ikan kecil."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Tempat berlindung tidak berarti ikan hanya hidup di mangrove."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Menahan lumpur bukan anjuran membuang lumpur."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Bertentangan dengan perlindungan tanaman yang sudah tumbuh."
+        }
+      ]
+    },
+    {
+      "source_index": 2,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kunci B merangkum perubahan latihan, bukan pengaruh nama hari; review konsisten.",
+      "hots": "C2: simpulan urutan tindakan sederhana.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Jumat mencatat kelancaran, bukan pembatalan."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Jeda ditandai Rabu, pembacaan Jumat menjadi lancar, dan latihan akan mengulang penandaan."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Penandaan naskah membantu pembacaan, bukan menghapus kebutuhan membacanya."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Hari menunjukkan kronologi; perubahan tindakan adalah bukti relevan."
+        }
+      ]
+    },
+    {
+      "source_index": 3,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kunci C mempertahankan tujuan papan informasi dan kebutuhan membersihkan pengumuman kedaluwarsa; review tepat.",
+      "hots": "C2: merangkum maksud surat yang langsung.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Informasi baru perlu terbaca, bukan semua pengumuman dihentikan."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Tidak ada usul mengganti papan dengan lemari."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Pembersihan pengumuman kedaluwarsa pada Jumat mengatasi tertutupnya pengumuman baru."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Penyimpanan tanpa batas mempertahankan kepadatan papan yang dikeluhkan."
+        }
+      ]
+    },
+    {
+      "source_index": 4,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kunci D mengikuti kondisi komponen payung; review tidak menambahkan alasan ekonomi atau lingkungan yang tidak diberikan.",
+      "hots": "C2: simpulan praktis eksplisit.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Kerangka lurus dan gagang kuat tidak mendukung membuang seluruh payung."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Kain dapat diganti tanpa mengganti semua bagian."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Kain robek tetap perlu ditangani, meski komponen lain kuat."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Perbaikan sesuai kain yang dapat diganti dan rangka serta gagang yang masih layak."
+        }
+      ]
+    },
+    {
+      "source_index": 5,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kunci A menangkap keberlanjutan usaha memahami halaman; review tepat, tanpa menyamakan usaha dengan kepastian berhasil.",
+      "hots": "C2: pemahaman ketekunan dari tindakan sederhana.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Halaman yang belum dipahami dibaca lagi keesokan pagi."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Membaca ulang menunjukkan usaha berlanjut, bukan menyerah."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Adanya halaman belum dipahami menolak pemahaman seketika seluruh bacaan."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Pergantian pagi bukan alasan mengabaikan bacaan; tokoh justru kembali membacanya."
+        }
+      ]
+    },
+    {
+      "source_index": 6,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kunci B menghubungkan penyimpanan bola dengan akses jalan; seluruh review sesuai tindakan dan hasil.",
+      "hots": "C2: merangkum hasil tindakan langsung.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Bola disimpan seusai bermain; lapangan tetap digunakan."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Bola masuk keranjang dan jalan ke pos ronda tidak terhalang lagi."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Yang dimasukkan keranjang adalah bola, bukan pos ronda."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Tidak ada larangan bermain bola; yang diatur penyimpanan setelah bermain."
+        }
+      ]
+    },
+    {
+      "source_index": 7,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A,C menangkap pendampingan keterampilan dan suasana aman sebagai dua gagasan berbeda; review konsisten.",
+      "hots": "C2: dua simpulan langsung; format multijawaban bukan HOTS.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Senior mendampingi cara pemula memegang jarum."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Pemula berani meminta bantuan, bukan dilarang bertanya."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Kesalahan dibahas tanpa ejekan lalu pemula mencoba kembali."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Pemula dan kesalahan simpul menolak klaim semua sudah mahir sejak awal."
+        }
+      ]
+    },
+    {
+      "source_index": 8,
+      "verdict": "LAYAK",
+      "alasan_semantik": "B,C,D memuat tiga prosedur yang berbeda, bukan alasan menolak semua makanan; review tepat.",
+      "hots": "C2: pemilihan gagasan tersurat.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Kemasan rusak dipisahkan untuk pemeriksaan, bukan seluruh sumbangan dibuang."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Label secara khusus mencatat waktu memasak."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Kemasan rusak diperiksa sebelum makanan dibagikan."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Catatan penerimaan disimpan agar asal dapat ditelusuri."
+        }
+      ]
+    },
+    {
+      "source_index": 9,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kategori A,B,C Sesuai dan D Tidak sesuai mengikuti fungsi pengurai; review lengkap dan konsisten.",
+      "hots": "C2: klasifikasi parafrasa eksplisit.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Sesuai",
+          "evidence": "Jamur disebut membantu penguraian sisa makhluk hidup."
+        },
+        {
+          "letter": "B",
+          "verdict": "Sesuai",
+          "evidence": "Hasil penguraian mengembalikan hara ke tanah."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Kalimat akhir menghubungkan jamur dengan daur materi."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Menghentikan seluruh penguraian membalik fungsi membantu penguraian."
+        }
+      ]
+    },
+    {
+      "source_index": 10,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Hanya B sesuai tujuan pemahaman istilah dalam diskusi; review tidak mengubah kegiatan menjadi hafalan bunyi.",
+      "hots": "C2: kesesuaian isi langsung.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Tidak sesuai",
+          "evidence": "Istilah berasal dari bacaan sains, bukan mengganti semua bacaan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Sesuai",
+          "evidence": "Arti dan contoh kalimat membantu memahami istilah yang didiskusikan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Tidak sesuai",
+          "evidence": "Kamus dipakai ketika diskusi, bukan menghentikan diskusi."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Tujuannya secara eksplisit tidak hanya menghafalkan bunyi."
+        }
+      ]
+    },
+    {
+      "source_index": 11,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kunci C mempertimbangkan perbedaan dusun serta penerimaan informasi versus kesempatan hadir; review tepat.",
+      "hots": "C4 didukung: menghubungkan variasi hasil dan waktu kerja untuk menolak atribusi satu faktor.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Warga siang mendengar pengumuman tetapi masih di sawah; perbedaan waktu esensial."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Kebutuhan waktu sesuai tidak membuktikan pengumuman dapat ditiadakan."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Kenaikan di dusun sesudah kerja kontras dengan warga siang yang masih bekerja."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Dua dusun tidak mewakili dusun siang dengan hasil berbeda."
+        }
+      ]
+    },
+    {
+      "source_index": 12,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A membedakan hasil penurunan, sebab, dan motivasi seluruh siswa; review menjaga ketiga batas itu.",
+      "hots": "C5 didukung: menguji klaim universal dengan perancu kebijakan dan contoh peminjam gelas.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Dua kebijakan berubah bersamaan dan sebagian meminjam gelas, bukan membawa botol sendiri."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Tidak ada pemisahan efek stasiun isi ulang dari penghentian penjualan."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Peminjaman gelas membuat jumlah gelas sekali pakai bukan ukuran identik pembawa botol."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Peminjaman tidak membatalkan penurunan sekali pakai yang sudah teramati."
+        }
+      ]
+    },
+    {
+      "source_index": 13,
+      "verdict": "LAYAK",
+      "alasan_semantik": "D merekonsiliasi penolakan seragam dengan bantuan pentas dan emosi pada peninggalan ibu; review sesuai bukti.",
+      "hots": "C4 didukung: integrasi tindakan dan motif, bukan penilaian dari satu tindakan saja.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Tujuan hanya menghentikan permintaan tidak dibuktikan oleh delapan selendang."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Setiap keputusan melampaui satu penolakan dan mengabaikan bantuan pentas."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Tangisan pada catatan ibu menunjukkan keterikatan belum hilang."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Peninggalan ibu bernilai pribadi sementara selendang mendukung pentas."
+        }
+      ]
+    },
+    {
+      "source_index": 14,
+      "verdict": "LAYAK_SEMANTIK_HOTS_BORDERLINE",
+      "alasan_semantik": "B tepat dan review konsisten, tetapi hampir memparafrasakan manfaat serta batas keselamatan yang sudah eksplisit dalam surat.",
+      "hots": "Borderline C2/C4: relasi bagian-keseluruhan relevan, tetapi stimulus sudah menyatakan kesimpulan. Tidak dihitung sebagai HOTS kukuh tanpa uji proses respons; tidak mengusulkan penggantian label semata.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Celah pasar adalah alasan inti menolak klaim aman dari rumah sampai sekolah."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Kenyamanan utara dan keharusan masuk arus kendaraan di pasar dirangkum bersama."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Penulis tetap mendukung pembangunan dan mengakui manfaat ruas utara."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Tidak ada ukuran keselamatan sebelum pembangunan untuk menyatakan penurunan."
+        }
+      ]
+    },
+    {
+      "source_index": 15,
+      "verdict": "LAYAK",
+      "alasan_semantik": "C menolak indikator kecepatan sebagai ukuran tunggal keberhasilan tanpa menghapus kemajuan waktu; review tepat.",
+      "hots": "C5 didukung: menilai kecukupan kriteria evaluasi evakuasi.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Tujuh menjadi empat menit tetap temuan, walau keberhasilan keseluruhan belum tercapai."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Membuka pintu mengatasi satu hambatan, bukan menjamin seluruh risiko teratasi."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Percepatan terjadi tetapi siswa pengguna kruk tertinggal akibat pintu terkunci."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Keselamatan peserta yang tertinggal tidak dapat dikeluarkan dari penilaian keberhasilan."
+        }
+      ]
+    },
+    {
+      "source_index": 16,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A membatasi preferensi panjang artikel karena saluran promosi berbeda; review tidak mengganti satu sebab pasti dengan sebab pasti lain.",
+      "hots": "C4 didukung: membedakan efek format dan distribusi.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Artikel panjang belum mendapat promosi alumni seperti artikel pendek."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Promosi dapat menambah jangkauan tanpa mengubah isi artikel."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Efek alumni belum diisolasi sehingga tidak menjelaskan seluruh kenaikan secara pasti."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Perbedaan promosi justru menghalangi kesimpulan preferensi dari jumlah pembaca."
+        }
+      ]
+    },
+    {
+      "source_index": 17,
+      "verdict": "LAYAK",
+      "alasan_semantik": "D memadukan citra ketidakhadiran dan kehangatan percakapan; review menghormati catatan bahwa ayah bekerja jauh.",
+      "hots": "C4 didukung: hubungan citra awal dan perubahan suasana akhir.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Tawa tidak membuktikan rindu selesai ketika ayah tetap jauh."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Menaruh dan menyimpan piring tidak berarti berhenti mengenang, terlebih komunikasi berlanjut."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Telepon tidak menghapus makna kursi kosong sebagai jarak fisik."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Kursi serta piring mengisyaratkan rindu; tawa dan nasi hangat mengisyaratkan kedekatan emosional."
+        }
+      ]
+    },
+    {
+      "source_index": 18,
+      "verdict": "LAYAK",
+      "alasan_semantik": "B mempertahankan kemajuan keterbacaan dan masalah posisi; review menguji dua kriteria penyajian, bukan keberhasilan tunggal.",
+      "hots": "C5 didukung: menilai klaim semua masalah selesai melalui indikator yang berbeda.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Huruf besar nyata membantu membaca, meski letak masih bermasalah."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Keterangan terbaca lebih mudah tetapi beberapa bagian benda tertutup label."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Melihat benda termasuk penyajian sehingga bukan masalah yang boleh diabaikan."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Memindah label tidak membuktikan seluruh kebutuhan pengunjung terpenuhi."
+        }
+      ]
+    },
+    {
+      "source_index": 19,
+      "verdict": "LAYAK_DENGAN_BATAS_TAFSIR",
+      "alasan_semantik": "A paling sesuai jika manfaat bagi bibit dimaknai manfaat retensi kelembapan, bukan hasil pertumbuhan yang telah terukur. Review konsisten dengan batas ini; tidak perlu menambah klaim keberhasilan pertumbuhan.",
+      "hots": "C4 didukung: memisahkan indikator kelembapan dan hasil bibit serta pembatas genangan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Lembap lebih lama teramati; bibit tergenang membusuk, sehingga kondisi air tidak semuanya aman."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Pembusukan di satu sudut bukan perbandingan pertumbuhan seluruh bedeng."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Tidak ada data pertumbuhan seluruh bibit di luar sudut."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Genangan relevan, tetapi sebab tunggal seluruh pembusukan belum dipisahkan dari faktor lain."
+        }
+      ]
+    },
+    {
+      "source_index": 20,
+      "verdict": "LAYAK",
+      "alasan_semantik": "D adalah rekonsiliasi yang mungkin menurut kronologi; review tidak mengubah kemungkinan perubahan fungsi menjadi kepastian.",
+      "hots": "C4 didukung: integrasi dua sumber beda masa.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Foto tidak selalu mengalahkan ingatan tentang masa yang berbeda."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Fungsi berbeda pada masa berbeda tidak harus bertentangan."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Foto lebih awal tidak membuktikan dua fungsi serentak."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Urutan foto lebih awal dan kenangan kemudian memungkinkan perubahan fungsi bangunan."
+        }
+      ]
+    },
+    {
+      "source_index": 21,
+      "verdict": "LAYAK",
+      "alasan_semantik": "B mengabstraksikan tiga tahap penggunaan aplikasi yang sama secara kontekstual; review tidak menjadikannya hukum universal.",
+      "hots": "C4 didukung: pola lintas tahap dan pembedaan keberadaan alat dari cara pemakaian.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Semua kegiatan diberi alarm justru diikuti bunyi yang diabaikan."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Saat tenggat penting diseleksi, lebih banyak alarm penting ditindaklanjuti dengan aplikasi tetap sama."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Tahap terakhir tetap menggunakan aplikasi untuk tenggat penting."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Tahap awal sudah membuat tugas lebih jarang terlupa."
+        }
+      ]
+    },
+    {
+      "source_index": 22,
+      "verdict": "LAYAK",
+      "alasan_semantik": "C paling kuat mengoreksi inferensi dari diam. Kekhawatiran berbeda menunjukkan suara belum lengkap, tanpa memastikan bahwa pengusul adalah semua peserta diam; review dibaca dalam batas tersebut.",
+      "hots": "C5 didukung: menilai asumsi keterwakilan dan membedakan usulan, orang, kekhawatiran, serta penolakan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Anonimitas tidak membuktikan seluruh usulan lebih benar atau dapat mengganti suara lisan."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Usulan bukan hitungan orang, tetapi perbedaan isi tetap menolak asumsi suara panggung sudah mewakili semuanya."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Saluran tambahan memunculkan kekhawatiran berbeda yang tidak terdengar sebelumnya."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Dua puluh usulan bukan dua puluh penolak, dan kekhawatiran tidak identik penolakan."
+        }
+      ]
+    },
+    {
+      "source_index": 23,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A,C menjaga status kemungkinan pengaruh rak serta keterbatasan inferensi selera; review konsisten.",
+      "hots": "C4 didukung: membedakan keterjangkauan dan preferensi isi melalui perubahan penempatan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Peminjaman koleksi jarang disentuh meningkat sesudah perpindahan posisi."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Sebelum perubahan pun posisi sudah berbeda sehingga angka awal bukan ukuran selera murni."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Belum ada perbandingan setara yang mengisolasi selera isi."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Pertukaran tanpa kesetaraan durasi dan pengendalian belum memisahkan seluruh faktor."
+        }
+      ]
+    },
+    {
+      "source_index": 24,
+      "verdict": "PERLU_REVISI_TERBATAS",
+      "alasan_semantik": "Maksud kunci A,C,D dapat dipertahankan, tetapi stimulus membuktikan keserentakan masuk bunyi, bukan perbaikan kecepatan atau kestabilan tempo. Opsi B,C,D dan pembahasan masih memakai konstruk tempo. Review sendiri menjelaskan keserentakan, sehingga penyelarasan istilah diperlukan.",
+      "hots": "C5 didukung setelah presisi istilah: menilai kesiapan dari keserentakan dan ekspresi yang hasilnya berbeda.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Bunyi masuk serentak tidak menggantikan penilaian penekanan yang masih datar."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH_PERLU_PRESISI_ISTILAH",
+          "evidence": "Penghayatan belum membaik menurut pendengar; perbaikan tempo juga bukan pengukuran yang diberikan."
+        },
+        {
+          "letter": "C",
+          "verdict": "MAKSUD_BENAR_PERLU_PRESISI_ISTILAH",
+          "evidence": "Ketidakutuhan didukung ekspresi belum berubah, tetapi kemajuan teramati adalah keserentakan, bukan tempo."
+        },
+        {
+          "letter": "D",
+          "verdict": "MAKSUD_BENAR_PERLU_PRESISI_ISTILAH",
+          "evidence": "Fokus ekspresi beralasan; kemajuan yang tidak boleh dihapus adalah keserentakan masuk bunyi."
+        }
+      ]
+    },
+    {
+      "source_index": 25,
+      "verdict": "LAYAK",
+      "alasan_semantik": "B,D menggabungkan ucapan ragu, persiapan, dan respons pada ibu; review membedakan minat dari selesainya masalah praktis.",
+      "hots": "C4 didukung: pola tindakan dan inferensi motif dengan pembatas tampaknya.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Jadwal, perhitungan biaya, dan surat yang segera dikeluarkan membentuk persiapan, bukan sekadar rasa ingin tahu."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Ucapan jauh tidak menghapus persiapan kemungkinan berangkat tiap malam."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Tawaran menemani pendaftaran tidak menyelesaikan biaya atau jarak secara faktual."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Setelah ibu menawarkan dukungan, Jalu segera menampakkan surat yang semula disimpan."
+        }
+      ]
+    },
+    {
+      "source_index": 26,
+      "verdict": "PERLU_REVISI_TERBATAS",
+      "alasan_semantik": "Kunci A,C,D tepat. Review B dan pembahasan terlalu memastikan orang terhambat akses hujan sebagai fakta, sedangkan alasan nonpengguna belum disurvei; revisi diperlukan pada penjelasan, bukan kunci.",
+      "hots": "C5 didukung: menilai cakupan sampel di bus dan membatasi indikasi sebab penurunan pengguna.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Sampel sudah di bus tidak mencakup pengalaman calon pengguna yang tidak jadi naik."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH_REVIEW_PERLU_REVISI",
+          "evidence": "Mayoritas responden bukan seluruh calon penumpang; alasan mereka yang tidak naik belum diketahui pasti."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Kenyamanan dalam layanan belum memastikan akses dari rumah ke titik pengumpan."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Penurunan saat hujan dan tiada peneduh memberi alasan pemeriksaan akses, bukan bukti sebab tunggal."
+        }
+      ]
+    },
+    {
+      "source_index": 27,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Kategori A,B,D Didukung dan C Tidak didukung membedakan ketertiban serta akses partisipasi; review tepat.",
+      "hots": "C4 didukung: mengaitkan dua indikator dan peran saluran pelengkap.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Didukung",
+          "evidence": "Selaan turun tetapi dua peserta terlambat antre akibat koneksi lambat."
+        },
+        {
+          "letter": "B",
+          "verdict": "Didukung",
+          "evidence": "Pendapat kedua peserta baru muncul melalui tulisan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Tidak didukung",
+          "evidence": "Suara tertunda membatasi inferensi pemerataan dari turunnya selaan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Didukung",
+          "evidence": "Angka selaan saja tidak menunjukkan hambatan sambungan yang dialami dua peserta."
+        }
+      ]
+    },
+    {
+      "source_index": 28,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Hanya C layak jika minat berarti respons membeli saat promosi, bukan motivasi lingkungan. Review menjaga batas penjualan versus pemakaian dan kebiasaan.",
+      "hots": "C5 didukung: evaluasi indikator perilaku, durasi bukti, dan insentif bersamaan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Tidak layak",
+          "evidence": "Pemakaian belum diamati dan perilaku setelah pameran tidak tersedia."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak layak",
+          "evidence": "Jenis tas tidak menghapus diskon sebagai penjelasan alternatif pembelian."
+        },
+        {
+          "letter": "C",
+          "verdict": "Layak",
+          "evidence": "Pembelian menunjukkan respons saat itu, tetapi belum penggunaan berulang jangka panjang."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak layak",
+          "evidence": "Hadiah belum diisolasi dari diskon dan ketertarikan pada barang."
+        }
+      ]
+    },
+    {
+      "source_index": 29,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A,C didukung dan B,D tidak; kehilangan sumber air dibaca sebagai kehilangan akses saat pembangunan, bukan bukti mata air lenyap permanen. Review tepat.",
+      "hots": "C4 didukung: mengintegrasikan manfaat, dampak, dan batas waktu catatan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Didukung",
+          "evidence": "Cepat sampai menunjukkan manfaat, mata air tertutup menunjukkan dampak pada sumber air warga."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak didukung",
+          "evidence": "Nenek sendiri mengakui cepat sampai; kegelisahan tidak menghapus manfaat akses."
+        },
+        {
+          "letter": "C",
+          "verdict": "Didukung",
+          "evidence": "Pertanyaan suara mata air memindahkan perhatian dari kecepatan ke dampak warga."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak didukung",
+          "evidence": "Selama pembangunan tidak menetapkan keadaan setelahnya."
+        }
+      ]
+    },
+    {
+      "source_index": 30,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A,B,C tepat dan D tidak tepat karena masalah arah tidak identik keterlihatan tanda; review konsisten dengan dua kelompok.",
+      "hots": "C5 didukung: menguji diagnosis universal melalui bukti tandingan dewasa dan sebab tinggi gambar.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Tepat",
+          "evidence": "Dewasa berhasil mengikuti panah yang sama, membantah salah arah untuk semua."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tepat",
+          "evidence": "Gambar terlalu tinggi berhubungan dengan jangkauan pandang anak."
+        },
+        {
+          "letter": "C",
+          "verdict": "Tepat",
+          "evidence": "Keberhasilan dewasa tidak dialami anak yang berhenti di gudang."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak tepat",
+          "evidence": "Tidak ada bukti membalik panah diperlukan; hambatan yang disebut tinggi gambar."
+        }
+      ]
+    },
+    {
+      "source_index": 31,
+      "verdict": "LAYAK",
+      "alasan_semantik": "B mempertahankan temuan fisik dan kunjungan tanpa menganggapnya kesejahteraan seluruh pedagang; review tepat.",
+      "hots": "C5 didukung: menilai indikator ekonomi serta cakupan pedagang yang pindah.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Sewa adalah biaya, bukan bukti pendapatan bersih turun tanpa data pembanding."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Lorong dan kunjungan membaik tetapi pendapatan awal tidak ada dan pedagang luar pagar luput."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Kunjungan bukan transaksi atau pendapatan bahkan bagi pedagang yang tetap di dalam."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Ketiadaan data pendapatan tidak membatalkan perubahan lorong yang diamati."
+        }
+      ]
+    },
+    {
+      "source_index": 32,
+      "verdict": "LAYAK",
+      "alasan_semantik": "D menjelaskan tiga ruang tindakan tanpa memperluas permintaan keluarga dari acara resmi menjadi semua pencatatan publik; review sesuai.",
+      "hots": "C4 didukung: integrasi konteks pembatas dan tindakan yang tampak berbeda.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Catatan sumber di perpustakaan merupakan jejak publik, bukan hanya foto pribadi."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Penyerahan arsip tidak dinyatakan sebagai acara resmi yang dilarang."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Diam punya konteks permintaan keluarga, bukan bukti pengingkaran yang mengalahkan foto dan arsip."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Tidak menyebut nama di acara, memasang foto, dan mengarsipkan sumber konsisten dengan penghormatan berbatas konteks."
+        }
+      ]
+    },
+    {
+      "source_index": 33,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A membatasi atribusi media dan perluasan jenis pemahaman sekaligus; review konsisten.",
+      "hots": "C5 didukung: evaluasi dua lompatan inferensi dari perancu dan cakupan hasil.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Video mendapat dua latihan tambahan dan hasil tugas penjelasan kedua kelas serupa."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Satu tugas serupa tidak membuktikan kedua media selalu setara."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Materi sama tidak menghapus perbedaan kesempatan latihan; kesamaan materi pun bukan fakta stimulus yang diberikan."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Perancu membatasi sebab, bukan membatalkan kenaikan kuis yang teramati."
+        }
+      ]
+    },
+    {
+      "source_index": 34,
+      "verdict": "LAYAK",
+      "alasan_semantik": "C menjelaskan pembalikan tamu dan rumah sebagai kritik tanggung jawab, bukan teori sebab tunggal banjir; review tepat.",
+      "hots": "C4 didukung: menghubungkan metafora awal dan pertanyaan akhir.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Pembuangan sisa dan pertanyaan siapa lebih dahulu masuk menjadikan perilaku manusia inti kritik."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Pertanyaan anak terkait perilaku awal sehingga tidak netral terhadap pembuangan sisa."
+        },
+        {
+          "letter": "C",
+          "verdict": "BENAR",
+          "evidence": "Manusia memasuki ruang sungai dengan limbah lalu menyalahkan air yang memasuki rumah."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Kritik moral puisi tidak mengisolasi semua penyebab banjir secara ilmiah."
+        }
+      ]
+    },
+    {
+      "source_index": 35,
+      "verdict": "LAYAK",
+      "alasan_semantik": "B membedakan kesinambungan lokasi, perubahan penggunaan air, dan bukti fungsi sosial terbaru; review tepat.",
+      "hots": "C4 didukung: sintesis tiga masa tanpa proyeksi balik rutinitas.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Pemakaian menurun tidak sama berhenti atau semua fungsi hilang."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "1985 kebutuhan air, 2005 penurunan, 2025 penggunaan saat gangguan dan pertemuan rutin mendukung peran yang berubah."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Pertemuan rutin 2025 tidak membuktikan rutinitas sosial sejak 1985."
+        },
+        {
+          "letter": "D",
+          "verdict": "SALAH",
+          "evidence": "Kembali memakai saat pipa rusak tidak membuktikan dominansi sepanjang empat puluh tahun."
+        }
+      ]
+    },
+    {
+      "source_index": 36,
+      "verdict": "LAYAK",
+      "alasan_semantik": "D memadukan manfaat anonimitas dan keselamatan pihak sasaran tuduhan; review tidak memaksakan pilihan tutup atau muat semua.",
+      "hots": "C5 didukung: penilaian keberhasilan dengan dua sasaran perlindungan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Jumlah kiriman tidak mengukur keamanan pihak yang dituduh meski yang takut hanya sebagian."
+        },
+        {
+          "letter": "B",
+          "verdict": "SALAH",
+          "evidence": "Pemeriksaan isi tidak harus menghilangkan kerahasiaan identitas pengirim."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Rasa takut tidak menghapus keberanian bercerita yang juga dilaporkan."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Penyaringan tuduhan menjawab risiko sambil mempertahankan ruang bercerita."
+        }
+      ]
+    },
+    {
+      "source_index": 37,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A,B,D membatasi total dan waktu generalisasi serta mempertimbangkan redistribusi pintu; review tepat.",
+      "hots": "C5 didukung: evaluasi kesetaraan cakupan hitung dan sampel waktu.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "BENAR",
+          "evidence": "Arus dipusatkan ke pintu utama tanpa hitungan seluruh pintu sebelum dan sesudah."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Wawancara hanya malam konser dan data hari biasa belum tersedia."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Cakupan hitung lama satu pintu dan baru semua arus tidak setara untuk inferensi jumlah total."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Penutupan pintu samping memberikan penjelasan alternatif kenaikan pintu utama."
+        }
+      ]
+    },
+    {
+      "source_index": 38,
+      "verdict": "LAYAK",
+      "alasan_semantik": "B,D membedakan kontribusi dan kehadiran tugas tunggal, tanpa menganggap kompos menjamin semua perawatan; review benar. Frasa usul memperluas pada review A dipahami sebagai penalaran rekomendasi, bukan kutipan usulan eksplisit stimulus final.",
+      "hots": "C4 didukung: menggabungkan dua daftar yang menghasilkan gambaran berbeda tentang orang sama.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "SALAH",
+          "evidence": "Kontribusi kompos tidak menghilangkan kebutuhan mencatat pelaksanaan penyiraman."
+        },
+        {
+          "letter": "B",
+          "verdict": "BENAR",
+          "evidence": "Nama yang absen menyiram muncul pada daftar penyiapan kompos pagi."
+        },
+        {
+          "letter": "C",
+          "verdict": "SALAH",
+          "evidence": "Kompos tidak membuktikan kecukupan air dan seluruh perawatan."
+        },
+        {
+          "letter": "D",
+          "verdict": "BENAR",
+          "evidence": "Dua jenis daftar menangkap kontribusi yang diabaikan tuduhan tidak peduli."
+        }
+      ]
+    },
+    {
+      "source_index": 39,
+      "verdict": "LAYAK",
+      "alasan_semantik": "A,B,D dapat dipertahankan dan C tidak, dengan pemisahan konsentrasi subjektif, nilai, perancu tidur, serta cakupan survei; review sesuai.",
+      "hots": "C5 didukung: evaluasi slogan universal melalui beberapa pembatas independen.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Dapat dipertahankan",
+          "evidence": "Peserta rutin juga lebih sering tidur cukup sehingga pengaruh belum terpisah."
+        },
+        {
+          "letter": "B",
+          "verdict": "Dapat dipertahankan",
+          "evidence": "Sebagian nilai tetap dan kelompok terlambat tidak disurvei."
+        },
+        {
+          "letter": "C",
+          "verdict": "Tidak dapat dipertahankan",
+          "evidence": "Pembagian formulir sebelum bel mengecualikan kelompok tertentu; keterwakilan seluruh siswa tidak terbukti."
+        },
+        {
+          "letter": "D",
+          "verdict": "Dapat dipertahankan",
+          "evidence": "Konsentrasi dirasakan peserta terbatas, bukan pengukuran nilai seluruh siswa."
+        }
+      ]
+    },
+    {
+      "source_index": 40,
+      "verdict": "LAYAK",
+      "alasan_semantik": "Hanya C didukung oleh lampu, log, dan surat bersama-sama; review final membatasi peringkat keandalan umum, berbeda dari distraktor draf lama.",
+      "hots": "C4 didukung: integrasi ucapan, tindakan, dan arsip tanpa memilih satu bukti yang nyaman.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Tidak didukung",
+          "evidence": "Cadangan saat gangguan dan permintaan pemeriksaan bukan mengganti satelit dalam pelayaran rutin."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak didukung",
+          "evidence": "Tidak ada dasar mengunggulkan ucapan sambil mengabaikan lampu, log, dan surat."
+        },
+        {
+          "letter": "C",
+          "verdict": "Didukung",
+          "evidence": "Menyalakan cadangan, catatan kegunaan badai, dan pemeriksaan menara mendukung cadangan terawat."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak didukung",
+          "evidence": "Dua kejadian tanpa frekuensi perjalanan dan pembanding kegagalan kedua sistem tidak membuktikan keandalan umum."
+        }
+      ]
+    }
+  ],
+  "patches": [
+    {
+      "source_index": 24,
+      "field": "options[1]",
+      "before": "Perbaikan tempo cukup untuk menyimpulkan peningkatan penghayatan meski pendengar belum menangkapnya.",
+      "after": "Perbaikan keserentakan masuk bunyi cukup untuk menyimpulkan peningkatan penghayatan meski pendengar belum menangkapnya.",
+      "reason": "Keserentakan masuk bukan sinonim tempo. Tetap distraktor salah karena ekspresi belum membaik."
+    },
+    {
+      "source_index": 24,
+      "field": "options[2]",
+      "before": "Perbaikan tempo belum cukup untuk menyatakan penampilan sudah utuh.",
+      "after": "Perbaikan keserentakan masuk bunyi belum cukup untuk menyatakan penampilan sudah utuh.",
+      "reason": "Premis opsi benar harus memakai indikator yang benar-benar diamati."
+    },
+    {
+      "source_index": 24,
+      "field": "options[3]",
+      "before": "Catatan mendukung latihan lanjutan pada ekspresi tanpa meniadakan kemajuan tempo.",
+      "after": "Catatan mendukung latihan lanjutan pada ekspresi tanpa meniadakan kemajuan keserentakan masuk bunyi.",
+      "reason": "Tidak ada pengukuran kecepatan atau kestabilan tempo dalam stimulus final."
+    },
+    {
+      "source_index": 24,
+      "field": "pembahasan",
+      "before": "Keserentakan membaik tetapi penekanan lagu belum berubah menurut pendengar. Laporan kesiapan perlu menimbang kedua hasil; latihan ekspresi dapat menanggapi kekurangan tanpa meniadakan kemajuan tempo.",
+      "after": "Keserentakan membaik tetapi penekanan lagu belum berubah menurut pendengar. Laporan kesiapan perlu menimbang kedua hasil; latihan ekspresi dapat menanggapi kekurangan tanpa meniadakan kemajuan keserentakan masuk bunyi.",
+      "reason": "Selaraskan konstruk penjelasan dengan bukti rekaman dan opsi yang diusulkan."
+    },
+    {
+      "source_index": 26,
+      "field": "option_review[1]",
+      "before": "Survei hanya di dalam bus; orang yang tidak jadi naik karena akses hujan tidak terwakili.",
+      "after": "Survei hanya mencakup orang yang sudah berada di bus, bukan pengalaman seluruh calon penumpang. Penurunan saat hujan dan jalan tanpa peneduh mengindikasikan kemungkinan hambatan akses, tetapi alasan tidak jadi naik belum dipastikan.",
+      "reason": "Ulasan lama mengubah indikasi akses menjadi sebab faktual padahal nonpengguna belum disurvei."
+    },
+    {
+      "source_index": 26,
+      "field": "pembahasan",
+      "before": "Responden sudah berhasil naik. Data mereka tidak mencakup calon penumpang yang terhambat akses tanpa peneduh, sehingga kenyamanan rute utuh belum terjamin.",
+      "after": "Responden sudah berada di bus sehingga hasil survei tidak mencakup pengalaman orang yang tidak jadi naik. Penurunan pengguna saat hujan dan akses tanpa peneduh memberi alasan memeriksa kemungkinan hambatan perjalanan dari rumah, bukan memastikan penyebab penurunan.",
+      "reason": "Pertahankan batas cakupan sampel tanpa memastikan alasan nonpengguna yang belum diteliti."
+    }
+  ],
+  "summary": {
+    "items_reviewed": 40,
+    "options_reviewed": 160,
+    "keys_reviewed": 40,
+    "option_reviews_reviewed": 160,
+    "no_required_semantic_patch": 38,
+    "limited_revision_items": [
+      24,
+      26
+    ],
+    "proposed_patches": 6,
+    "key_changes_proposed": 0,
+    "hots_claimed_by_source": 30,
+    "hots_supported_editorially": 29,
+    "hots_borderline": [
+      14
+    ],
+    "non_hots_C2": 10,
+    "conclusion": "Kunci tetap dapat dipertahankan sesuai maksud konstruksi, dengan presisi istilah soal 24 sebelum penerimaan penuh. Dua soal perlu revisi terbatas. Klaim 30 HOTS tidak diterima tanpa catatan: satu soal borderline. Kesulitan belum dikalibrasi empiris. Sumber tidak diedit dan patch tidak diterapkan."
+  },
+  "audit_mismatches": [
+    {
+      "source": "finalaudit2-ide.json",
+      "source_index": 24,
+      "type": "SEMANTIK_TERLEWAT",
+      "claim": "Layak editorial setelah revisi tanpa catatan konstruk.",
+      "finding": "Stimulus direkonstruksi menjadi keserentakan masuk bunyi, tetapi tempo tertinggal pada opsi B,C,D dan pembahasan. Review menjelaskan keserentakan, bukan bukti tempo."
+    },
+    {
+      "source": "finalaudit2-ide.json",
+      "source_index": 26,
+      "type": "BATAS_KAUSAL_TIDAK_KONSISTEN",
+      "claim": "Indikasi akses bukan kepastian sebab.",
+      "finding": "Review B dan pembahasan masih memastikan orang terhambat akses hujan, meski data hanya pola hujan, tiada peneduh, dan survei penumpang di bus."
+    },
+    {
+      "source": "finalaudit2-ide.json",
+      "source_index": 14,
+      "type": "HOTS_TERLALU_PASTI",
+      "claim": "C4/C5 substantif sesudah revisi isi.",
+      "finding": "Jawaban benar sangat dekat parafrasa dua sisi yang sudah eksplisit. Semantik lolos, tetapi HOTS borderline, bukan otomatis kuat karena distraktor diganti."
+    },
+    {
+      "source": "audit2-ide.json",
+      "source_index": 35,
+      "type": "BATAS_RIWAYAT",
+      "finding": "Nilai sesudah options[1] dapat diperiksa terhadap group2; nilai sebelum berasal dari draf tak tersedia. Jangan mengklaim draf sebelum terbukti dari pasangan group2-final2."
+    },
+    {
+      "source": "audit2-ide.json",
+      "source_index": 40,
+      "type": "BATAS_RIWAYAT",
+      "finding": "Nilai sesudah review D adalah versi group2. Final mengganti opsi menjadi peringkat keandalan dan menjelaskan dua sistem. Riwayat salah ketik sebelum tidak terbukti oleh versi draf terpisah; kata diperluas sendiri bukan bukti salah ketik."
+    },
+    {
+      "source": "references2-ide.json",
+      "type": "BATAS_VERIFIKASI_EKSTERNAL",
+      "finding": "HTTP200 dan artefak akses adalah klaim historis, tidak diverifikasi ulang sesi integrator. Artikel AKM memberi prinsip umum, bukan sumber faktual stimulus."
+    }
+  ],
+  "revision_verification": {
+    "method": "Perbandingan mesin seluruh field group2 terhadap final2; setiap sebelum/sesudah pada 133 revisi_nyata dicocokkan persis, disertai telaah semantik independen pada individual dan audit_mismatches.",
+    "expected_actual_field_changes": 133,
+    "expected_revised_items": 30,
+    "expected_stimulus_changes": [
+      16,
+      21,
+      24,
+      28,
+      38
+    ],
+    "expected_key_changes": 0,
+    "historical_limit": "Dua revisi dalam audit2 bukan riwayat perubahan group2 ke final2; nilai sebelum tidak dapat dibuktikan dari draf yang tidak tersedia.",
+    "machine_validation": {
+      "passed": true,
+      "individual_count": 40,
+      "source_indices_sequential_1_based": true,
+      "option_checks_count": 160,
+      "four_letters_ABCD_each": true,
+      "actual_field_changes": 133,
+      "revision_records_matched_before_and_after": 133,
+      "unlogged_changes": 0,
+      "duplicate_revision_records": 0,
+      "revised_items": 30,
+      "stimulus_changes": [
+        16,
+        21,
+        24,
+        28,
+        38
+      ],
+      "key_changes": 0,
+      "unique_exact_stimuli": 40,
+      "patches_with_exact_before": 6,
+      "historical_after_matches_group2": 2,
+      "historical_before_verified": false,
+      "source_sha256_before_report_finalization": {
+        "final2-ide.json": "066a840bd6206de0c51ccfd15823d0b99cfb55ea1f917e1041dd6a8aa9c93a0f",
+        "finalaudit2-ide.json": "97f5ac7ceda63142d7d8012be625a153a7f9e76f0b809ba450e99ba3555ff1e2",
+        "group2-ide.json": "c1431c48cb7c2cd851dc5dd60e4de7d65822417ca69e45ccd017cc70da9d592c",
+        "audit2-ide.json": "a951e1786d3d62c4791c4cbf886cc16a2a0920820c6252b425861ccc71ec40fa",
+        "references2-ide.json": "60e17898f3a6c1716c51a9cf16b8e1dda7837736498ec088edfa8c9dc547f0ac"
+      },
+      "hash_scope": "Hash diambil pada tahap finalisasi laporan, bukan baseline awal sesi; seluruh lima sumber tetap identik sebelum dan sesudah penulisan final laporan."
+    }
+  }
+}

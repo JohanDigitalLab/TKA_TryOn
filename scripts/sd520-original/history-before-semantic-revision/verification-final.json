@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "workbook_rows_compared": 520,
+  "audit_rows": 520,
+  "correction_rows": 27,
+  "fields": "Isi,opsi,kategori,kunci,pembahasan,clue,strategy,check",
+  "old_workbook_unchanged": true,
+  "http": {
+    "url": "http://localhost:3000/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+    "status": 200,
+    "bytes": 618550,
+    "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+    "byte_identical": true,
+    "server_restarted": false
+  }
+}

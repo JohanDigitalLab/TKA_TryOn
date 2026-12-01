@@ -1,0 +1,900 @@
+[
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Perpustakaan Pelangi membuka layanan peminjaman pada Senin sampai Kamis pukul 08.00–12.00. Pada Jumat, petugas hanya melayani pengembalian buku. Pengunjung diminta membawa kartu anggota saat meminjam.",
+    "pertanyaan": "Kapan layanan peminjaman buku dibuka?",
+    "options": [
+      "Senin sampai Kamis pukul 08.00–12.00.",
+      "Jumat pukul 08.00–12.00.",
+      "Senin sampai Jumat pukul 12.00–15.00.",
+      "Sabtu dan Minggu pukul 08.00–12.00."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Cari kalimat yang menyebut layanan peminjaman, bukan pengembalian.",
+    "pembahasan": "Layanan peminjaman secara jelas dijadwalkan Senin sampai Kamis pukul 08.00–12.00. Jumat dikhususkan untuk pengembalian.",
+    "strategy": "Tandai nama layanan, kemudian cocokkan hari dan jamnya sekaligus.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kelas VI mengadakan pameran kerajinan pada 18 Agustus di aula sekolah. Setiap kelompok menampilkan dua karya dari bahan bekas. Orang tua dapat mengunjungi pameran setelah pukul 09.00.",
+    "pertanyaan": "Di mana pameran kerajinan dilaksanakan?",
+    "options": [
+      "Di halaman sekolah.",
+      "Di ruang kelas VI.",
+      "Di aula sekolah.",
+      "Di perpustakaan sekolah."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan keterangan tempat setelah tanggal kegiatan.",
+    "pembahasan": "Teks menyebut pameran pada 18 Agustus bertempat di aula sekolah. Keterangan jumlah karya dan waktu kunjungan tidak mengubah tempat tersebut.",
+    "strategy": "Gunakan kata tanya di mana untuk mencari nama tempat yang tertulis.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada kegiatan kebun sekolah, Raka mencatat tinggi bibit cabai. Sinta menyiram tanaman, sedangkan Bima mencabut gulma. Setelah pekerjaan selesai, ketiganya mengembalikan alat ke gudang.",
+    "pertanyaan": "Siapa yang mencatat tinggi bibit cabai?",
+    "options": [
+      "Bima.",
+      "Sinta.",
+      "Ketiga siswa.",
+      "Raka."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Cari nama yang berada dalam kalimat tentang pencatatan tinggi bibit.",
+    "pembahasan": "Raka mendapat tugas mencatat tinggi bibit cabai. Sinta dan Bima memiliki tugas lain yang disebutkan secara terpisah.",
+    "strategy": "Pasangkan setiap nama dengan pekerjaan yang mengikutinya.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pengunjung rumah kupu-kupu tidak boleh menyentuh sayap kupu-kupu karena sayapnya mudah rusak. Mereka boleh mengambil foto tanpa lampu kilat. Pemandu akan menunjukkan tempat kupu-kupu mengisap nektar.",
+    "pertanyaan": "Mengapa pengunjung dilarang menyentuh sayap kupu-kupu?",
+    "options": [
+      "Karena kupu-kupu sedang difoto.",
+      "Karena sayap kupu-kupu mudah rusak.",
+      "Karena pemandu belum datang.",
+      "Karena nektar tidak tersedia."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Alasan larangan terdapat setelah kata karena.",
+    "pembahasan": "Alasan yang tertulis ialah sayap kupu-kupu mudah rusak. Foto, pemandu, dan nektar merupakan informasi lain, bukan alasan larangan.",
+    "strategy": "Cari hubungan larangan dan alasan yang dinyatakan dalam satu kalimat.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Peserta latihan membuat kompos diminta membawa daun kering dalam kantong kertas. Ember dan sarung tangan disediakan panitia. Latihan dimulai setelah pengarahan di teras balai warga.",
+    "pertanyaan": "Apa yang harus dibawa peserta?",
+    "options": [
+      "Daun kering dalam kantong kertas.",
+      "Ember besar berisi air.",
+      "Sarung tangan baru.",
+      "Pupuk cair dalam botol."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bedakan benda yang dibawa peserta dengan perlengkapan dari panitia.",
+    "pembahasan": "Daun kering dalam kantong kertas merupakan bawaan peserta. Ember dan sarung tangan sudah disediakan panitia.",
+    "strategy": "Cari ungkapan diminta membawa dan baca objek setelahnya.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Mobil baca singgah di Lapangan Kenari setiap Rabu sore. Minggu ini, petugas membawa buku tentang laut dan cerita petualangan. Anak-anak boleh membaca di tikar yang tersedia, tetapi buku tidak boleh dibawa pulang.",
+    "pertanyaan": "Buku tentang apa yang dibawa petugas minggu ini selain cerita petualangan?",
+    "options": [
+      "Pegunungan.",
+      "Permainan tradisional.",
+      "Laut.",
+      "Alat musik."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Temukan dua jenis bacaan yang disebut pada kalimat kedua.",
+    "pembahasan": "Petugas membawa buku tentang laut dan cerita petualangan. Karena pertanyaan mengecualikan cerita petualangan, jawabannya adalah laut.",
+    "strategy": "Baca pasangan informasi yang dihubungkan kata dan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Pojok daur ulang menerima koran bekas dan botol plastik bersih. Sisa makanan serta pecahan kaca tidak diterima. Penyerahan barang dilayani saat istirahat pertama.",
+    "pertanyaan": "Barang apa saja yang diterima pojok daur ulang? Pilih semua jawaban yang benar.",
+    "options": [
+      "Koran bekas.",
+      "Sisa makanan.",
+      "Pecahan kaca.",
+      "Botol plastik bersih."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "clue": "Perhatikan daftar sesudah kata menerima.",
+    "pembahasan": "Barang yang diterima ialah koran bekas dan botol plastik bersih. Sisa makanan serta pecahan kaca justru disebut tidak diterima.",
+    "strategy": "Pisahkan daftar barang yang diterima dari daftar yang ditolak.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Lomba mendongeng terbuka untuk siswa kelas V dan VI. Pendaftaran dilakukan kepada Bu Ratih sebelum 10 September. Peserta membawa naskah sendiri. Kostum tidak diwajibkan.",
+    "pertanyaan": "Pernyataan mana saja yang sesuai dengan pengumuman? Pilih semua jawaban yang benar.",
+    "options": [
+      "Lomba hanya untuk kelas VI.",
+      "Pendaftaran dilakukan kepada Bu Ratih.",
+      "Peserta membawa naskah sendiri.",
+      "Semua peserta wajib mengenakan kostum."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Periksa siapa penerima pendaftaran serta perlengkapan wajib.",
+    "pembahasan": "Bu Ratih menerima pendaftaran dan peserta membawa naskah sendiri. Lomba juga terbuka bagi kelas V, sedangkan kostum tidak wajib.",
+    "strategy": "Uji satu pernyataan terhadap satu kalimat sumber sebelum memilih.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Petugas UKS melayani pemeriksaan tinggi badan pada Selasa. Pemeriksaan dilakukan di ruang UKS mulai pukul 09.00. Siswa membawa buku catatan kesehatan masing-masing.",
+    "pertanyaan": "Tentukan apakah setiap pernyataan Sesuai atau Tidak sesuai dengan teks.",
+    "options": [
+      "Pemeriksaan dilakukan pada Rabu.",
+      "Pemeriksaan berlangsung di ruang UKS.",
+      "Pemeriksaan dimulai pukul 07.00.",
+      "Siswa tidak perlu membawa buku kesehatan."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan hari, tempat, waktu, dan bawaan secara terpisah.",
+    "pembahasan": "Hanya tempat pemeriksaan pada pilihan B yang sesuai. Hari yang benar Selasa, waktu mulai 09.00, dan buku catatan kesehatan harus dibawa.",
+    "strategy": "Cari satu bukti untuk tiap pernyataan, bukan memberi satu penilaian bagi seluruh daftar.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Di kelas memasak, kelompok Lani membuat salad buah. Mereka menggunakan pepaya, melon, dan semangka. Buah dicuci sebelum dipotong. Hasil salad dibagikan kepada anggota kelompok.",
+    "pertanyaan": "Kelompokkan setiap pernyataan sebagai Benar atau Salah berdasarkan bacaan.",
+    "options": [
+      "Kelompok Lani membuat salad buah.",
+      "Pepaya termasuk buah yang digunakan.",
+      "Buah dipotong sebelum dicuci.",
+      "Salad dibagikan kepada anggota kelompok."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "clue": "Perhatikan urutan mencuci dan memotong.",
+    "pembahasan": "Nama makanan, penggunaan pepaya, serta penerima salad dinyatakan dalam teks. Pernyataan C membalik urutan karena buah dicuci sebelum dipotong.",
+    "strategy": "Cek keterangan kegiatan dan urutannya langsung pada bacaan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Balai Bahasa Cilik menyediakan tiga menu pada laman sekolah. Menu Kamus Mini memuat arti kata, menu Cerita Suara berisi rekaman dongeng, dan menu Agenda menampilkan jadwal kegiatan. Untuk mendengarkan dongeng, siswa tidak perlu mengunduh berkas; rekaman dapat diputar langsung di laman.",
+    "pertanyaan": "Menu dan cara akses mana yang tepat untuk mendengarkan dongeng?",
+    "options": [
+      "Kamus Mini dengan mengunduh rekaman.",
+      "Agenda dengan memutar rekaman langsung.",
+      "Cerita Suara dengan mengunduh berkas wajib.",
+      "Cerita Suara dengan memutar rekaman langsung."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Gabungkan informasi fungsi menu dan cara memutar rekaman.",
+    "pembahasan": "Cerita Suara berisi rekaman dongeng dan rekaman dapat diputar langsung. Mengunduh berkas tidak diwajibkan.",
+    "strategy": "Temukan menu yang tepat, lalu uji cara akses pada pilihan yang sama.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada kunjungan museum, rombongan VI A masuk melalui pintu timur dan berkumpul di ruang keramik. Rombongan VI B masuk melalui pintu barat dan berkumpul di ruang tekstil. Kedua rombongan bertemu di taman museum setelah tur selesai.",
+    "pertanyaan": "Di mana rombongan VI B berkumpul sebelum mengikuti tur?",
+    "options": [
+      "Di ruang tekstil.",
+      "Di ruang keramik.",
+      "Di taman museum.",
+      "Di pintu timur."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Cari lokasi khusus VI B, bukan tempat pertemuan setelah tur.",
+    "pembahasan": "VI B berkumpul di ruang tekstil. Taman merupakan tempat pertemuan kedua rombongan setelah tur, sedangkan ruang keramik untuk VI A.",
+    "strategy": "Pasangkan rombongan, lokasi, dan tahap kegiatan agar tidak tertukar.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Latihan paduan suara biasanya berlangsung di ruang musik setiap Kamis pukul 14.00. Khusus pekan ini, ruang musik diperbaiki sehingga latihan dipindah ke aula. Hari dan jam latihan tidak berubah. Peserta diminta membawa map lagu berwarna biru.",
+    "pertanyaan": "Bagaimana jadwal dan tempat latihan paduan suara pekan ini?",
+    "options": [
+      "Rabu pukul 14.00 di aula.",
+      "Kamis pukul 14.00 di aula.",
+      "Kamis pukul 14.00 di ruang musik.",
+      "Kamis pukul 15.00 di aula."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perubahan hanya menyangkut tempat latihan.",
+    "pembahasan": "Hari Kamis dan pukul 14.00 tetap berlaku. Karena ruang musik diperbaiki, tempat latihan pekan ini adalah aula.",
+    "strategy": "Pisahkan unsur yang berubah dari unsur yang tetap.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bank sampah sekolah mencatat setoran pada dua hari. Pada Senin, kelas VI A menyerahkan kardus dan kelas VI B menyerahkan botol plastik. Pada Kamis, VI A menyerahkan koran dan VI B menyerahkan kaleng. Semua setoran harus bersih dan kering.",
+    "pertanyaan": "Barang apa yang diserahkan VI A pada Kamis?",
+    "options": [
+      "Kardus.",
+      "Botol plastik.",
+      "Koran.",
+      "Kaleng."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Temukan pasangan kelas VI A dan hari Kamis.",
+    "pembahasan": "Catatan Kamis menyatakan VI A menyerahkan koran. Kardus milik VI A pada Senin, sementara botol plastik dan kaleng diserahkan VI B.",
+    "strategy": "Gunakan kelas dan hari sebagai dua penanda pencarian.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Buku yang dipinjam dari Rak Jelajah boleh dibawa pulang selama lima hari. Majalah pada Rak Warta hanya boleh dibaca di ruang baca. Atlas pada Rak Peta dapat dipinjam guru untuk pembelajaran di kelas, tetapi tidak boleh dibawa pulang. Semua bahan dikembalikan melalui meja petugas.",
+    "pertanyaan": "Bahan bacaan apa yang boleh dibawa pulang oleh peminjam?",
+    "options": [
+      "Majalah pada Rak Warta.",
+      "Atlas pada Rak Peta.",
+      "Semua bahan di ruang baca.",
+      "Buku dari Rak Jelajah."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Cari aturan yang secara khusus mengizinkan membawa pulang.",
+    "pembahasan": "Hanya buku dari Rak Jelajah yang dinyatakan boleh dibawa pulang selama lima hari. Majalah dibaca di ruang baca dan atlas digunakan guru di kelas.",
+    "strategy": "Bandingkan izin lokasi penggunaan setiap jenis bahan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebelum merekam cerita keluarga, Naya meminta izin kepada neneknya. Nenek lalu menceritakan permainan masa kecil dalam bahasa daerah. Naya menuliskan arti kata yang belum dikenalnya setelah rekaman selesai. Rekaman itu disimpan untuk tugas bahasa, bukan disebarkan di media sosial.",
+    "pertanyaan": "Apa yang dilakukan Naya setelah rekaman selesai?",
+    "options": [
+      "Menuliskan arti kata yang belum dikenalnya.",
+      "Meminta izin sebelum merekam.",
+      "Mengunggah cerita ke media sosial.",
+      "Mengajak nenek memainkan permainan."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan kegiatan yang diikuti keterangan setelah rekaman selesai.",
+    "pembahasan": "Naya menuliskan arti kata yang belum dikenalnya setelah rekaman selesai. Meminta izin dilakukan sebelumnya dan rekaman tidak disebarkan di media sosial.",
+    "strategy": "Tandai kata sebelum dan setelah untuk membedakan tahap kegiatan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pusat informasi sekolah membuka meja layanan di dekat gerbang. Pertanyaan tentang jadwal ekstrakurikuler dilayani Pak Damar. Perubahan nomor telepon orang tua dicatat Bu Niken. Jika menemukan barang tertinggal, siswa diminta menyerahkannya kepada Pak Seno di pos keamanan, bukan ke meja layanan.",
+    "pertanyaan": "Kepada siapa siswa menyerahkan barang tertinggal?",
+    "options": [
+      "Pak Damar di meja layanan.",
+      "Pak Seno di pos keamanan.",
+      "Bu Niken di meja layanan.",
+      "Pak Seno di dekat rak ekstrakurikuler."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Cari petugas dan lokasi khusus untuk barang tertinggal.",
+    "pembahasan": "Barang tertinggal harus diserahkan kepada Pak Seno di pos keamanan. Meja layanan menangani jadwal ekstrakurikuler dan perubahan nomor telepon.",
+    "strategy": "Padankan jenis kebutuhan dengan nama petugas serta tempat layanannya.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kelompok Arum mengamati kolam sekolah pada pagi dan siang hari. Pada pagi hari mereka mencatat air jernih dan lima capung di tepi kolam. Pada siang hari air tetap jernih, tetapi capung tidak terlihat. Ikan kecil terlihat pada kedua waktu pengamatan.",
+    "pertanyaan": "Keadaan apa yang tercatat pada kedua waktu pengamatan?",
+    "options": [
+      "Lima capung berada di tepi kolam.",
+      "Air berubah keruh pada siang hari.",
+      "Air jernih dan ikan kecil terlihat.",
+      "Capung dan ikan kecil tidak terlihat."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Cari keadaan yang disebut tetap dan yang disebut terjadi pada kedua waktu.",
+    "pembahasan": "Air jernih pada pagi hari dan tetap jernih pada siang hari. Ikan kecil juga terlihat pada kedua waktu. Capung hanya terlihat pada pagi hari.",
+    "strategy": "Bandingkan catatan pagi dan siang untuk menemukan rincian yang sama.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Festival cerita desa memiliki dua panggung. Panggung Beringin menampilkan dongeng pukul 08.30 dan pembacaan puisi pukul 10.00. Panggung Cemara menampilkan pantun pukul 09.00 dan musik bambu pukul 10.30. Pengunjung yang ingin mengikuti pembacaan puisi diminta duduk sepuluh menit sebelum acara dimulai.",
+    "pertanyaan": "Pasangan tempat dan waktu mulai pembacaan puisi yang tepat adalah ....",
+    "options": [
+      "Panggung Cemara pukul 10.00.",
+      "Panggung Beringin pukul 09.50.",
+      "Panggung Cemara pukul 10.30.",
+      "Panggung Beringin pukul 10.00."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Bedakan waktu mulai acara dari waktu pengunjung diminta duduk.",
+    "pembahasan": "Pembacaan puisi dimulai pukul 10.00 di Panggung Beringin. Arahan duduk lebih awal tidak mengubah waktu mulai acara.",
+    "strategy": "Cari nama acara lalu ambil panggung dan waktu yang melekat padanya.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petunjuk membuat penanda buku: lipat kertas mengikuti garis putus-putus, tempelkan kedua ujungnya, lalu tulis nama pada sisi kosong. Hiasan daun kering ditambahkan setelah nama selesai ditulis. Lem perlu dibiarkan kering sebelum penanda buku digunakan.",
+    "pertanyaan": "Apa yang dilakukan tepat setelah kedua ujung kertas ditempelkan?",
+    "options": [
+      "Menulis nama pada sisi kosong.",
+      "Menambahkan hiasan daun kering.",
+      "Menggunakan penanda buku.",
+      "Melipat kertas mengikuti garis."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Ikuti urutan kata kerja pada petunjuk, terutama sesudah kata lalu.",
+    "pembahasan": "Sesudah kedua ujung ditempelkan, langkah berikutnya adalah menulis nama pada sisi kosong. Hiasan ditambahkan setelah penulisan nama selesai.",
+    "strategy": "Urutkan tindakan berdasarkan penghubung lalu, setelah, dan sebelum.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Surat kunjungan ke rumah pembibitan menyebut peserta harus memakai sepatu tertutup dan topi. Bekal makan siang dibawa dari rumah, sedangkan air minum isi ulang disediakan di lokasi. Peserta yang memiliki alergi tanaman diminta melapor kepada Bu Hana sebelum berangkat.",
+    "pertanyaan": "Kebutuhan apa yang disediakan di lokasi kunjungan?",
+    "options": [
+      "Sepatu tertutup.",
+      "Air minum isi ulang.",
+      "Bekal makan siang.",
+      "Topi untuk setiap peserta."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Bedakan perlengkapan pribadi dengan fasilitas yang disediakan.",
+    "pembahasan": "Air minum isi ulang dinyatakan disediakan di lokasi. Sepatu dan topi harus dipakai peserta, sedangkan bekal dibawa dari rumah.",
+    "strategy": "Cari kata disediakan dan cocokkan objeknya dengan pilihan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam laporan majalah dinding, Tim A menulis tentang penghematan listrik di kelas. Tim B mewawancarai penjaga sekolah tentang penggunaan air. Foto hasil kebun diambil Tim C. Ketiga bahan dikumpulkan kepada editor pada 6 Oktober, tetapi hanya tulisan Tim A yang disertai grafik pemakaian.",
+    "pertanyaan": "Tim mana yang menyertakan grafik dan apa topik tulisannya?",
+    "options": [
+      "Tim B tentang penggunaan air.",
+      "Tim C tentang hasil kebun.",
+      "Tim A tentang penghematan listrik.",
+      "Tim A tentang penggunaan air."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Hubungkan kalimat tentang grafik dengan pembagian topik pada awal teks.",
+    "pembahasan": "Hanya Tim A menyertakan grafik. Topik tulisan Tim A adalah penghematan listrik di kelas, bukan penggunaan air.",
+    "strategy": "Temukan pemilik grafik lalu telusuri topiknya di kalimat sebelumnya.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pelatihan penyiar cilik berlangsung dua sesi. Sesi pagi untuk kelas V membahas membaca berita. Sesi siang untuk kelas VI membahas wawancara. Semua peserta membawa alat tulis. Mikrofon disediakan panitia dan peserta tidak dipungut biaya.",
+    "pertanyaan": "Pernyataan mana saja yang sesuai dengan teks? Pilih semua jawaban yang benar.",
+    "options": [
+      "Kelas VI mengikuti sesi siang tentang wawancara.",
+      "Peserta wajib membawa mikrofon sendiri.",
+      "Semua peserta membawa alat tulis.",
+      "Pelatihan tidak dipungut biaya."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Cek kelompok peserta, bawaan, dan biaya secara terpisah.",
+    "pembahasan": "Kelas VI mengikuti sesi siang tentang wawancara. Semua peserta membawa alat tulis dan tidak dipungut biaya. Mikrofon sudah disediakan panitia.",
+    "strategy": "Buat pemeriksaan tersendiri untuk tiap ketentuan, tidak hanya jadwal sesi.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Di Kebun Rempah Lestari, jahe ditanam pada petak utara dan kunyit pada petak selatan. Kartu pengamatan diletakkan di pintu masuk. Pengunjung hanya boleh mencium aroma daun yang diberikan pemandu; mereka dilarang memetik tanaman sendiri.",
+    "pertanyaan": "Pernyataan mana saja yang sesuai dengan aturan dan penataan kebun? Pilih semua jawaban yang benar.",
+    "options": [
+      "Kunyit ditanam pada petak utara.",
+      "Kartu pengamatan diletakkan di pintu masuk.",
+      "Pengunjung boleh memetik daun sendiri.",
+      "Jahe ditanam pada petak utara."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Baca arah petak dan batas tindakan yang boleh dilakukan pengunjung.",
+    "pembahasan": "Kartu pengamatan berada di pintu masuk dan jahe ditanam pada petak utara, sehingga B dan D sesuai. Kunyit berada di selatan dan pengunjung dilarang memetik sendiri.",
+    "strategy": "Periksa lokasi dengan teliti lalu perhatikan larangan yang berlaku.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pekan berbagi buku menerima buku cerita dan buku pengetahuan yang masih utuh. Buku latihan yang sudah diisi tidak diterima. Penyumbang menyerahkan buku kepada pengurus kelas paling lambat 14 Mei. Pengurus kelas meneruskannya ke perpustakaan pada 15 Mei.",
+    "pertanyaan": "Informasi mana saja yang tercantum sesuai dalam teks? Pilih semua jawaban yang benar.",
+    "options": [
+      "Buku cerita yang masih utuh dapat disumbangkan.",
+      "Penyumbang menyerahkan buku langsung ke perpustakaan pada 15 Mei.",
+      "Buku latihan yang sudah diisi tidak diterima.",
+      "Batas penyerahan kepada pengurus kelas adalah 15 Mei."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Pisahkan jadwal penyumbang dari jadwal pengurus kelas.",
+    "pembahasan": "Buku cerita yang utuh diterima dan buku latihan yang sudah diisi ditolak. Penyumbang menyerahkan kepada pengurus kelas paling lambat 14 Mei, bukan langsung ke perpustakaan pada 15 Mei.",
+    "strategy": "Tandai siapa yang menyerahkan buku pada setiap tanggal.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Laporan piket Jumat mencatat bahwa Dina membersihkan papan tulis dan Edo merapikan rak. Sapu yang gagangnya longgar disisihkan untuk diperbaiki. Setelah membersihkan kelas, petugas menutup jendela, tetapi membiarkan ventilasi atas tetap terbuka.",
+    "pertanyaan": "Pernyataan mana saja yang sesuai dengan laporan? Pilih semua jawaban yang benar.",
+    "options": [
+      "Edo membersihkan papan tulis.",
+      "Sapu bergagang longgar disisihkan untuk diperbaiki.",
+      "Semua ventilasi ditutup setelah piket.",
+      "Jendela ditutup setelah kelas dibersihkan."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Perhatikan pembagian tugas dan perbedaan jendela dengan ventilasi atas.",
+    "pembahasan": "Sapu bergagang longgar disisihkan untuk diperbaiki dan jendela ditutup setelah pembersihan. Papan tulis dibersihkan Dina; ventilasi atas tetap terbuka.",
+    "strategy": "Cocokkan pelaku dan tindakan, lalu baca kata pengecualian tetapi.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pengumuman kelas fotografi: peserta menggunakan kamera tablet sekolah secara berpasangan. Pertemuan pertama berlangsung di taman untuk memotret bentuk daun. Pertemuan kedua berlangsung di kelas untuk memilih foto. Foto terpilih dicetak oleh guru.",
+    "pertanyaan": "Tentukan kategori Sesuai atau Tidak sesuai untuk setiap pernyataan.",
+    "options": [
+      "Tablet digunakan secara berpasangan.",
+      "Pertemuan pertama digunakan untuk memilih foto di kelas.",
+      "Bentuk daun dipotret di taman.",
+      "Peserta mencetak sendiri foto terpilih."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bedakan kegiatan pertemuan pertama dan kedua serta pelaku pencetakan.",
+    "pembahasan": "Penggunaan berpasangan dan pemotretan daun di taman sesuai. Memilih foto dilakukan pada pertemuan kedua; pencetakan dilakukan guru, bukan peserta.",
+    "strategy": "Beri tanda pada alat, urutan pertemuan, objek foto, dan pelaku.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bus perpustakaan keliling berhenti di Desa Sawo pada Selasa dan Desa Jati pada Kamis. Di kedua desa, layanan dimulai pukul 13.00. Peminjaman memerlukan kartu anggota; membaca di tempat tidak memerlukan kartu. Buku pinjaman dikembalikan pada kunjungan berikutnya.",
+    "pertanyaan": "Nilailah setiap pernyataan sebagai Benar atau Salah berdasarkan teks.",
+    "options": [
+      "Desa Jati dikunjungi pada Selasa.",
+      "Layanan di Desa Sawo dimulai pukul 08.00.",
+      "Membaca di tempat tidak memerlukan kartu anggota.",
+      "Buku pinjaman harus dikembalikan pada hari peminjaman."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Salah",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "clue": "Perhatikan perbedaan persyaratan meminjam dan membaca di tempat.",
+    "pembahasan": "Hanya pernyataan C benar. Desa Jati dikunjungi Kamis, layanan dimulai pukul 13.00, dan pengembalian dilakukan pada kunjungan berikutnya.",
+    "strategy": "Cek satu per satu jadwal desa, jam, persyaratan kartu, dan waktu pengembalian.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tim kesehatan mengadakan penyuluhan bekal seimbang untuk siswa kelas VI di ruang serbaguna. Siswa diminta membawa contoh bekal dalam wadah pakai ulang. Orang tua menerima ringkasan materi melalui grup kelas setelah kegiatan. Tidak ada penjualan makanan selama penyuluhan.",
+    "pertanyaan": "Kelompokkan pernyataan berikut sebagai Cocok atau Tidak cocok dengan bacaan.",
+    "options": [
+      "Penyuluhan ditujukan kepada siswa kelas VI.",
+      "Kegiatan berlangsung di ruang serbaguna.",
+      "Contoh bekal dibawa dalam wadah pakai ulang.",
+      "Makanan dijual selama penyuluhan."
+    ],
+    "categories": [
+      "Cocok",
+      "Tidak cocok"
+    ],
+    "answers": [
+      "Cocok",
+      "Cocok",
+      "Cocok",
+      "Tidak cocok"
+    ],
+    "clue": "Kalimat terakhir menyatakan ada atau tidaknya penjualan makanan.",
+    "pembahasan": "Sasaran kelas VI, tempat ruang serbaguna, dan wadah pakai ulang cocok dengan bacaan. Penjualan makanan justru dinyatakan tidak ada.",
+    "strategy": "Cari bukti tertulis untuk sasaran, tempat, perlengkapan, dan kegiatan tambahan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pada latihan tanggap gempa, bel pendek berbunyi tiga kali sebagai tanda berlindung di bawah meja. Bel panjang menjadi tanda keluar kelas mengikuti jalur evakuasi. Siswa berkumpul di lapangan dan ketua kelas melapor kepada guru. Tas ditinggalkan di kelas selama latihan.",
+    "pertanyaan": "Tentukan apakah setiap pernyataan Sesuai atau Tidak sesuai dengan petunjuk.",
+    "options": [
+      "Bel pendek tiga kali menjadi tanda berlindung di bawah meja.",
+      "Bel panjang menjadi tanda mengambil tas.",
+      "Tempat berkumpul adalah lapangan.",
+      "Ketua kelas melapor kepada petugas kantin."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Cocokkan setiap bunyi bel dengan tindakan yang ditentukan.",
+    "pembahasan": "Bel pendek tiga kali untuk berlindung dan lapangan menjadi tempat berkumpul. Bel panjang untuk keluar melalui jalur evakuasi, sedangkan laporan disampaikan kepada guru.",
+    "strategy": "Pisahkan tanda bunyi, tindakan, tempat berkumpul, dan penerima laporan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pengumuman awal: lokakarya komik Sabtu terdiri atas sesi tokoh pukul 08.00 di Studio A dan sesi latar pukul 10.00 di Studio B. Peserta membawa pensil dan kertas gambar.\nPembaruan panitia: karena perbaikan lampu, hanya sesi latar dipindah ke perpustakaan. Waktu kedua sesi tidak berubah. Kertas gambar untuk sesi latar disediakan panitia, tetapi peserta tetap membawa pensil. Ketentuan sesi tokoh tetap mengikuti pengumuman awal.",
+    "pertanyaan": "Manakah informasi lengkap yang tepat bagi peserta sesi latar setelah pembaruan?",
+    "options": [
+      "Pukul 08.00 di perpustakaan; membawa pensil saja.",
+      "Pukul 10.00 di Studio B; membawa pensil dan kertas.",
+      "Pukul 10.00 di perpustakaan; membawa pensil, kertas disediakan.",
+      "Pukul 10.00 di Studio A; membawa kertas, pensil disediakan."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Terapkan pembaruan hanya pada sesi latar, lalu pertahankan waktunya.",
+    "pembahasan": "Sesi latar tetap pukul 10.00, tetapi tempatnya menjadi perpustakaan. Untuk sesi itu kertas disediakan panitia dan peserta tetap membawa pensil.",
+    "strategy": "Gabungkan waktu dari pengumuman awal dengan tempat serta perlengkapan dari pembaruan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panduan pameran sains: kelompok air mendaftar ulang di meja utara dan menata karya di ruang 1. Kelompok energi mendaftar ulang di meja selatan dan menata karya di ruang 2. Semua kelompok membawa kartu peserta.\nCatatan teknis: ruang 2 digunakan rapat sehingga karya kelompok energi dialihkan ke aula. Lokasi daftar ulang tetap. Kelompok energi yang memakai alat listrik wajib menyerahkan daftar alat di meja daftar ulang; kelompok tanpa alat listrik cukup menunjukkan kartu peserta.",
+    "pertanyaan": "Kelompok energi yang memakai alat listrik harus mengikuti ketentuan mana?",
+    "options": [
+      "Daftar ulang di meja selatan dengan kartu dan daftar alat, lalu menata karya di aula.",
+      "Daftar ulang di meja utara dengan kartu dan daftar alat, lalu menata karya di aula.",
+      "Daftar ulang di meja selatan dengan kartu saja, lalu menata karya di ruang 2.",
+      "Daftar ulang di meja selatan tanpa kartu, lalu menata karya di ruang 1."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Lokasi daftar ulang tidak berubah, tetapi ruang penataan kelompok energi berubah.",
+    "pembahasan": "Kelompok energi tetap daftar ulang di meja selatan dan semua kelompok membawa kartu. Pengguna alat listrik juga menyerahkan daftar alat. Karya kelompok energi kini ditata di aula.",
+    "strategy": "Gabungkan aturan umum, aturan kelompok energi, dan syarat khusus pengguna listrik.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Agenda tur kebun: rombongan Anggrek masuk gerbang timur pukul 08.00, lalu mengikuti pengamatan anggrek bersama Bu Lilis. Rombongan Pakis masuk gerbang barat pukul 08.30, lalu mengikuti pengamatan pakis bersama Pak Arga. Kedua rombongan bertemu di gazebo pukul 10.00.\nPesan pagi: jalan gerbang barat tergenang sehingga rombongan Pakis diminta masuk melalui gerbang timur. Waktu masuk dan pemandu tidak berubah. Pertemuan di gazebo diundur menjadi pukul 10.30.",
+    "pertanyaan": "Rincian mana yang berlaku bagi rombongan Pakis berdasarkan kedua informasi?",
+    "options": [
+      "Gerbang timur pukul 08.00, dipandu Bu Lilis, bertemu pukul 10.30.",
+      "Gerbang timur pukul 08.30, dipandu Pak Arga, bertemu pukul 10.30.",
+      "Gerbang barat pukul 08.30, dipandu Pak Arga, bertemu pukul 10.00.",
+      "Gerbang timur pukul 08.30, dipandu Bu Lilis, bertemu pukul 10.00."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Pisahkan perubahan gerbang dan waktu pertemuan dari waktu masuk serta pemandu yang tetap.",
+    "pembahasan": "Rombongan Pakis berpindah ke gerbang timur, tetap masuk pukul 08.30 dan dipandu Pak Arga. Pertemuan bersama menjadi pukul 10.30.",
+    "strategy": "Baca ulang empat rincian rombongan Pakis dan terapkan hanya perubahan yang diumumkan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petunjuk pengiriman karya: puisi dikirim dalam berkas teks kepada Bu Reni paling lambat 20 Juli. Poster dikirim sebagai foto kepada Pak Yusuf paling lambat 22 Juli. Nama dan kelas dicantumkan pada semua karya.\nRalat: batas pengiriman puisi diperpanjang sampai 23 Juli, tetapi penerima dan formatnya tetap. Poster tetap mengikuti petunjuk awal. Peserta yang mengirim kedua jenis karya harus mengirimkannya secara terpisah sesuai penerima masing-masing.",
+    "pertanyaan": "Bagaimana cara mengirim kedua jenis karya yang sesuai petunjuk terbaru?",
+    "options": [
+      "Puisi dan poster kepada Bu Reni sebagai foto paling lambat 23 Juli.",
+      "Puisi kepada Pak Yusuf pada 23 Juli dan poster kepada Bu Reni pada 22 Juli.",
+      "Puisi berupa teks kepada Bu Reni paling lambat 20 Juli dan poster kepada Pak Yusuf paling lambat 23 Juli.",
+      "Puisi berupa teks kepada Bu Reni paling lambat 23 Juli dan poster berupa foto kepada Pak Yusuf paling lambat 22 Juli."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Ralat hanya mengubah batas puisi; aturan poster tetap.",
+    "pembahasan": "Puisi dikirim berupa teks kepada Bu Reni paling lambat 23 Juli. Poster tetap berupa foto kepada Pak Yusuf paling lambat 22 Juli. Keduanya dikirim terpisah dan masing-masing mencantumkan nama serta kelas.",
+    "strategy": "Buat pasangan jenis karya, format, penerima, dan batas terbaru untuk kedua pengiriman.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Aturan kunjungan pusat arsip: ruang foto terbuka untuk semua peserta dengan pendamping. Ruang naskah hanya terbuka untuk peserta kelas VI yang telah menyerahkan formulir izin. Tas disimpan di loker; buku catatan boleh dibawa.\nCatatan rombongan: Dito dan Maya kelas VI, sedangkan Wulan kelas V. Dito dan Wulan telah menyerahkan formulir, tetapi Maya belum. Pak Harun menjadi pendamping ketiganya. Ketiganya sudah menyimpan tas di loker.",
+    "pertanyaan": "Peserta mana yang memenuhi syarat masuk ruang naskah, dan barang apa yang boleh dibawanya?",
+    "options": [
+      "Dito, dengan buku catatan.",
+      "Maya, dengan tas dari loker.",
+      "Wulan, dengan buku catatan.",
+      "Dito dan Maya, dengan tas masing-masing."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Ruang naskah mensyaratkan kelas VI sekaligus penyerahan formulir.",
+    "pembahasan": "Dito merupakan siswa kelas VI yang telah menyerahkan formulir, sehingga memenuhi kedua syarat. Maya belum menyerahkan formulir dan Wulan masih kelas V. Buku catatan boleh dibawa, tetapi tas tetap di loker.",
+    "strategy": "Uji kedua syarat untuk setiap nama, lalu cocokkan aturan barang bawaan.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pengumuman lomba baca: peserta nomor 1–12 tampil di ruang Meranti mulai pukul 08.00. Peserta nomor 13–24 tampil di ruang Jati mulai pukul 09.00. Semua peserta hadir tiga puluh menit sebelum waktu tampil kelompoknya.\nInformasi tambahan: ruang Jati dipakai pemeriksaan kesehatan sehingga kelompok nomor 13–24 dialihkan ke ruang Kenanga. Waktu tampil dan ketentuan hadir tidak berubah. Nomor 1–12 tetap di Meranti. Sari mendapat nomor 18.",
+    "pertanyaan": "Di mana Sari tampil dan pukul berapa ia harus hadir?",
+    "options": [
+      "Ruang Jati; pukul 08.30.",
+      "Ruang Meranti; pukul 07.30.",
+      "Ruang Kenanga; pukul 08.30.",
+      "Ruang Kenanga; pukul 09.00."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Tentukan kelompok nomor Sari, perbarui ruangnya, lalu terapkan ketentuan hadir.",
+    "pembahasan": "Nomor 18 termasuk kelompok 13–24 yang tampil pukul 09.00 dan dipindah ke Kenanga. Sesuai ketentuan hadir tiga puluh menit sebelumnya, Sari harus hadir pukul 08.30.",
+    "strategy": "Lacak nomor ke kelompok, kelompok ke ruang terbaru, dan waktu tampil ke waktu hadir.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan?"
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Pengumuman festival bahasa: peserta mendongeng mengumpulkan naskah kepada Bu Wati pada Senin dan tampil di aula pada Rabu pukul 09.00. Peserta pantun mengumpulkan teks kepada Pak Rudi pada Selasa dan tampil di taman pada Rabu pukul 10.00. Semua peserta membawa kartu peserta.\nPembaruan: penampilan pantun dipindah ke aula karena taman direnovasi. Jam penampilan serta jadwal pengumpulan tidak berubah. Peserta mendongeng membawa satu benda peraga, sedangkan peserta pantun tidak diwajibkan membawa peraga.",
+    "pertanyaan": "Informasi mana saja yang benar setelah pembaruan? Pilih semua jawaban yang benar.",
+    "options": [
+      "Teks pantun dikumpulkan kepada Pak Rudi pada Selasa.",
+      "Pantun ditampilkan di aula pada Rabu pukul 10.00.",
+      "Semua peserta kini wajib membawa satu benda peraga.",
+      "Peserta mendongeng tetap membawa kartu peserta dan satu benda peraga."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "clue": "Pemindahan tempat pantun tidak mengubah jam, pengumpulan, atau kewajiban kartu.",
+    "pembahasan": "Pengumpulan pantun tetap Selasa kepada Pak Rudi dan penampilannya kini di aula pukul 10.00 pada Rabu. Kartu tetap wajib bagi semua peserta; satu benda peraga hanya wajib untuk peserta mendongeng.",
+    "strategy": "Pisahkan aturan umum, aturan masing-masing cabang, dan perubahan lokasi.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Petunjuk survei sungai: Tim Hulu mengamati jembatan batu pukul 07.00 bersama Bu Intan; Tim Hilir mengamati dermaga pukul 08.00 bersama Pak Beni. Semua tim membawa lembar pengamatan dan menggunakan sarung tangan yang disediakan sekolah.\nPesan koordinator: karena dermaga diperbaiki, Tim Hilir mengamati tepi taman air pada waktu semula, tetap bersama Pak Beni. Sarung tangan sekolah hanya dibagikan di pos kumpul. Anggota Tim Hulu berkumpul di pos utara dan Tim Hilir di pos selatan sebelum menuju lokasi.",
+    "pertanyaan": "Pernyataan mana saja yang sesuai dengan kedua teks? Pilih semua jawaban yang benar.",
+    "options": [
+      "Tim Hilir mengamati dermaga pukul 08.00 bersama Pak Beni.",
+      "Tim Hulu berkumpul di pos utara dan membawa lembar pengamatan.",
+      "Tim Hilir mengamati tepi taman air pukul 08.00 bersama Pak Beni.",
+      "Anggota kedua tim membawa sarung tangan sendiri dari rumah."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Perubahan Tim Hilir mengenai lokasi pengamatan, bukan jam atau pendamping.",
+    "pembahasan": "Tim Hulu berkumpul di pos utara dan semua tim membawa lembar pengamatan. Tim Hilir kini ke tepi taman air pukul 08.00 bersama Pak Beni. Sarung tangan disediakan sekolah dan dibagikan di pos kumpul.",
+    "strategy": "Padankan pos kumpul dengan tim serta bedakan lokasi lama dan lokasi pengganti.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Panduan kelas keramik: kelompok Pagi membentuk mangkuk di ruang tanah liat pukul 08.00 bersama Bu Sela. Kelompok Siang mengecat karya di ruang warna pukul 13.00 bersama Pak Toni. Semua peserta membawa celemek; kuas disediakan untuk kegiatan mengecat.\nPemberitahuan baru: ruang warna dibersihkan sehingga kegiatan kelompok Siang dipindah ke teras tertutup. Jam dan pengajar tetap. Khusus kelompok Pagi, celemek dipinjamkan sekolah sehingga mereka tidak perlu membawanya. Ketentuan celemek kelompok Siang tidak berubah.",
+    "pertanyaan": "Tentukan kategori Sesuai atau Tidak sesuai untuk setiap pernyataan berdasarkan panduan terbaru.",
+    "options": [
+      "Kelompok Siang mengecat di teras tertutup pukul 13.00 bersama Pak Toni.",
+      "Kelompok Pagi wajib membawa celemek sendiri.",
+      "Kelompok Siang tidak perlu membawa celemek karena semua peserta kini mendapat pinjaman.",
+      "Kelompok Siang harus membawa kuas sendiri."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Peminjaman celemek hanya berlaku bagi kelompok Pagi; pemindahan ruang hanya untuk kelompok Siang.",
+    "pembahasan": "A sesuai karena lokasi kelompok Siang berubah tetapi jam dan pengajar tetap. B salah karena celemek Pagi dipinjamkan. C salah karena Siang tetap membawa celemek. D salah karena kuas disediakan.",
+    "strategy": "Terapkan setiap pembaruan hanya kepada kelompok yang disebut, lalu pertahankan aturan lain.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Informasi tersurat",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Agenda jelajah sejarah: kelompok A mengunjungi rumah tua pukul 08.00 dengan pemandu Bu Mira. Kelompok B mengunjungi menara pukul 09.00 dengan pemandu Pak Danu. Kedua kelompok berkumpul di pendopo pukul 10.30 untuk diskusi. Peserta membawa buku catatan; lembar peta dibagikan pemandu.\nRalat lapangan: menara ditutup sementara, sehingga kelompok B mengunjungi galeri dengan waktu dan pemandu semula. Diskusi bersama dipindah ke balai desa, tetap pukul 10.30. Kunjungan kelompok A serta ketentuan buku catatan dan peta tidak berubah.",
+    "pertanyaan": "Kelompokkan setiap pernyataan sebagai Benar atau Salah berdasarkan agenda dan ralat.",
+    "options": [
+      "Kelompok B mengunjungi galeri pukul 09.00 bersama Pak Danu.",
+      "Diskusi kedua kelompok berlangsung di balai desa pukul 10.30.",
+      "Peserta membawa buku catatan dan menerima lembar peta dari pemandu.",
+      "Kelompok A dialihkan ke galeri bersama Bu Mira pukul 08.00."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "clue": "Tentukan rincian yang diralat dan rincian yang secara tegas tetap berlaku.",
+    "pembahasan": "Kelompok B pindah ke galeri tetapi tetap pukul 09.00 bersama Pak Danu. Diskusi berpindah ke balai desa pukul 10.30. Buku catatan dibawa peserta dan peta dibagikan pemandu. Kelompok A tetap mengunjungi rumah tua.",
+    "strategy": "Gabungkan informasi awal dengan ralat untuk kunjungan, diskusi, dan perlengkapan secara terpisah.",
+    "check": "Apakah setiap pilihanmu didukung rincian yang tertulis, tanpa menukar pelaku, waktu, tempat, atau ketentuan? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  }
+]

@@ -1,0 +1,901 @@
+[
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petunjuk membuat penanda buku: (1) Siapkan karton berbentuk persegi panjang. (2) Gambarlah pola pada karton. (3) Warnai pola itu. (4) Tunggu warna mengering, lalu gunakan penanda buku.",
+    "pertanyaan": "Apa yang dilakukan tepat setelah menggambar pola?",
+    "options": [
+      "Menyiapkan karton.",
+      "Mewarnai pola.",
+      "Menggunakan penanda buku.",
+      "Menunggu warna mengering."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Temukan langkah menggambar, lalu baca langkah sesudahnya.",
+    "pembahasan": "Menggambar tercantum pada langkah kedua. Langkah ketiga ialah mewarnai pola.",
+    "strategy": "Cari tindakan yang ditanyakan dan geser satu langkah ke depan.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebelum makan bekal, Nala mencuci tangan. Ia membasahi tangan, menggosoknya dengan sabun, membilas hingga bersih, kemudian mengeringkannya dengan lap bersih.",
+    "pertanyaan": "Tindakan paling akhir dalam urutan mencuci tangan tersebut adalah ....",
+    "options": [
+      "menggosok tangan dengan sabun",
+      "membasahi tangan",
+      "membilas tangan",
+      "mengeringkan tangan"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan tindakan setelah kata kemudian.",
+    "pembahasan": "Mengeringkan tangan disebut setelah membilas dan menjadi tindakan terakhir.",
+    "strategy": "Ikuti urutan tindakan dari awal sampai akhir.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kartu petunjuk peminjaman buku memuat langkah berikut: (1) Pilih buku dari rak. (2) Bawa buku dan kartu anggota ke meja petugas. (3) Petugas mencatat peminjaman. (4) Bawa pulang buku setelah pencatatan selesai.",
+    "pertanyaan": "Langkah yang harus dilakukan sebelum petugas mencatat peminjaman adalah ....",
+    "options": [
+      "membawa buku dan kartu anggota ke meja petugas",
+      "membawa pulang buku tanpa menemui petugas",
+      "mengembalikan buku ke rak semula",
+      "meminta petugas menutup perpustakaan"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Baca langkah yang mendahului pencatatan.",
+    "pembahasan": "Petugas dapat mencatat peminjaman setelah buku dan kartu anggota dibawa ke mejanya.",
+    "strategy": "Cocokkan hubungan sebelum dengan posisi langkah.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rabu pagi, kelas VI memilih cerita untuk dibacakan. Kamis, mereka membagi peran. Jumat, mereka berlatih sesuai peran. Sabtu, mereka tampil di aula.",
+    "pertanyaan": "Kegiatan yang dilakukan tepat sehari setelah pembagian peran adalah ....",
+    "options": [
+      "memilih cerita",
+      "tampil di aula",
+      "berlatih sesuai peran",
+      "membagi peran kembali"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Temukan hari pembagian peran, lalu hari berikutnya.",
+    "pembahasan": "Peran dibagi Kamis. Hari sesudahnya, Jumat, digunakan untuk berlatih.",
+    "strategy": "Hubungkan penanda hari dengan kegiatannya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk menanam biji kacang, Luki mengikuti empat tahap: memasukkan tanah ke pot, membuat lubang kecil pada tanah, meletakkan biji ke lubang, lalu menutup lubang dengan tanah tipis.",
+    "pertanyaan": "Mengapa membuat lubang harus dilakukan sebelum meletakkan biji menurut petunjuk?",
+    "options": [
+      "Agar pot tidak perlu diisi tanah.",
+      "Agar biji tidak perlu ditutup lagi.",
+      "Agar tanah berubah menjadi biji.",
+      "Agar tersedia tempat untuk meletakkan biji."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan tempat biji harus diletakkan.",
+    "pembahasan": "Biji diletakkan ke dalam lubang. Karena itu, lubang perlu tersedia lebih dahulu.",
+    "strategy": "Cari benda atau tempat yang dibutuhkan tindakan berikutnya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petunjuk memasang sampul buku: ukur buku, potong kertas sampul sesuai ukuran, lipat kertas pada tepi buku, lalu rekatkan lipatannya. Semua langkah dilakukan berurutan.",
+    "pertanyaan": "Urutan yang sesuai petunjuk adalah ....",
+    "options": [
+      "ukur–potong–lipat–rekatkan",
+      "potong–ukur–rekatkan–lipat",
+      "lipat–potong–ukur–rekatkan",
+      "ukur–rekatkan–potong–lipat"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Pertahankan urutan empat kata kerja dalam petunjuk.",
+    "pembahasan": "Ukuran diketahui sebelum kertas dipotong; setelah itu kertas dilipat dan lipatannya direkatkan.",
+    "strategy": "Bandingkan setiap posisi tindakan, bukan hanya tindakan awal.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Petunjuk membuat es jeruk: cuci jeruk, belah jeruk dengan bantuan orang dewasa, peras airnya ke gelas, tambahkan air minum, lalu masukkan es.",
+    "pertanyaan": "Pilih semua pernyataan yang sesuai dengan urutan petunjuk.",
+    "options": [
+      "Jeruk dicuci sebelum dibelah.",
+      "Es dimasukkan sebelum jeruk diperas.",
+      "Air minum ditambahkan setelah jeruk diperas.",
+      "Jeruk dibelah setelah es dimasukkan."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Uji setiap pernyataan dengan urutan dari mencuci sampai memasukkan es.",
+    "pembahasan": "Mencuci mendahului membelah. Memeras mendahului penambahan air. Es dimasukkan terakhir, bukan sebelum memeras atau membelah.",
+    "strategy": "Periksa hubungan sebelum dan setelah pada setiap opsi secara terpisah.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Pengumuman piket berbunyi: singkirkan benda dari meja, lap permukaan meja, tunggu sampai kering, kemudian tata kembali benda-benda itu.",
+    "pertanyaan": "Tindakan apa saja yang dilakukan sebelum menata kembali benda? Pilih semua jawaban benar.",
+    "options": [
+      "Menyingkirkan benda dari meja.",
+      "Mengelap permukaan meja.",
+      "Menunggu permukaan meja kering.",
+      "Menata benda sebelum mengelap meja."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "clue": "Periksa setiap tindakan berdasarkan tahap yang diperlukan dalam petunjuk.",
+    "pembahasan": "Benda dipindahkan agar meja dapat dilap. Sesudah dilap, meja ditunggu kering sebelum benda dikembalikan.",
+    "strategy": "Tandai batas tindakan yang disebut dalam pertanyaan.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Urutan mengirim kartu pos dalam kegiatan kelas: tulis pesan, tulis alamat penerima, tempel perangko, kemudian serahkan kartu kepada petugas pos.",
+    "pertanyaan": "Kelompokkan setiap pernyataan berdasarkan kesesuaiannya dengan petunjuk.",
+    "options": [
+      "Pesan ditulis sebelum alamat penerima.",
+      "Perangko ditempel sebelum pesan ditulis.",
+      "Kartu diserahkan sebelum alamat ditulis.",
+      "Menempel perangko adalah langkah pertama."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan posisi setiap kegiatan dalam urutan.",
+    "pembahasan": "Menulis pesan mendahului penulisan alamat. Perangko ditempel pada tahap ketiga dan penyerahan dilakukan terakhir.",
+    "strategy": "Nilai setiap pernyataan tanpa mengubah urutan aslinya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dina menyiapkan tas sesuai daftar: masukkan buku pelajaran, masukkan tempat pensil, letakkan botol minum di kantong samping, lalu tutup tas.",
+    "pertanyaan": "Tentukan apakah pernyataan berikut benar atau salah menurut daftar tersebut.",
+    "options": [
+      "Buku dimasukkan sebelum tempat pensil.",
+      "Botol minum diletakkan sebelum tas ditutup.",
+      "Menutup tas dilakukan paling akhir.",
+      "Tempat pensil dimasukkan setelah tas ditutup."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "clue": "Perhatikan bahwa menutup tas berada di ujung urutan.",
+    "pembahasan": "Buku masuk pertama, disusul tempat pensil dan botol minum. Tas ditutup setelah seluruh barang ditempatkan.",
+    "strategy": "Susun empat tindakan secara mental lalu uji tiap pernyataan.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kartu kegiatan membuat cap daun tercecer. P: Tekan daun pada kertas dengan sisi bercat menghadap ke bawah. Q: Oleskan cat pada satu sisi daun. R: Angkat daun perlahan agar hasil cap tidak bergeser. S: Pilih daun dan bersihkan permukaannya. Cat hanya boleh dioleskan pada daun yang sudah bersih.",
+    "pertanyaan": "Urutan kartu yang tepat adalah ....",
+    "options": [
+      "Q–S–P–R",
+      "S–P–Q–R",
+      "S–Q–P–R",
+      "P–R–S–Q"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Daun harus bersih sebelum dicat dan harus dicat sebelum ditekan.",
+    "pembahasan": "S menyiapkan daun bersih, Q memberinya cat, P memindahkan cat ke kertas, dan R mengangkat daun.",
+    "strategy": "Temukan syarat hasil dari satu langkah yang dibutuhkan langkah berikutnya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk mengunggah tugas pada komputer sekolah, Rafi harus membuka halaman kelas, memilih tugas yang dituju, menekan tombol Lampirkan, memilih berkas, lalu menekan Kirim setelah nama berkas terlihat. Rafi sudah menekan Lampirkan, tetapi belum memilih berkas.",
+    "pertanyaan": "Apa tindakan berikutnya yang sesuai petunjuk?",
+    "options": [
+      "Menekan Kirim sekarang.",
+      "Memilih berkas tugas.",
+      "Membuka halaman kelas dari awal.",
+      "Menutup halaman tugas."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Cari posisi Rafi sekarang, bukan awal seluruh prosedur.",
+    "pembahasan": "Setelah menekan Lampirkan, Rafi perlu memilih berkas. Tombol Kirim baru ditekan setelah nama berkas terlihat.",
+    "strategy": "Bedakan langkah yang sudah selesai dan langkah yang belum dilakukan.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panitia membuat poster: susun isi, periksa ejaan, cetak, kemudian tempel. Guru menambahkan satu aturan: mintalah persetujuan wali kelas sesudah pemeriksaan ejaan dan sebelum pencetakan.",
+    "pertanyaan": "Urutan setelah aturan tambahan diterapkan ialah ....",
+    "options": [
+      "susun isi–minta persetujuan–periksa ejaan–cetak–tempel",
+      "susun isi–periksa ejaan–cetak–minta persetujuan–tempel",
+      "periksa ejaan–susun isi–minta persetujuan–cetak–tempel",
+      "susun isi–periksa ejaan–minta persetujuan–cetak–tempel"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Sisipkan langkah baru tanpa menukar langkah lama.",
+    "pembahasan": "Persetujuan harus berada di antara pemeriksaan ejaan dan pencetakan. Langkah lama tetap berurutan.",
+    "strategy": "Cari dua batas penyisipan dalam revisi.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Saat mendaftarkan peserta klub, petugas memeriksa formulir. Jika tanda tangan orang tua belum ada, formulir dikembalikan untuk dilengkapi. Jika sudah ada, petugas langsung mencatat nama peserta. Formulir Ayu belum ditandatangani orang tuanya.",
+    "pertanyaan": "Apa yang harus dilakukan petugas terhadap formulir Ayu?",
+    "options": [
+      "Mengembalikannya agar tanda tangan dilengkapi.",
+      "Mencatat nama Ayu tanpa meminta kelengkapan.",
+      "Membuang formulir Ayu.",
+      "Meminta Ayu langsung mengikuti klub tanpa pemeriksaan."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Pilih cabang yang sesuai dengan keadaan tanda tangan.",
+    "pembahasan": "Formulir Ayu memenuhi kondisi belum ada tanda tangan, sehingga harus dikembalikan untuk dilengkapi.",
+    "strategy": "Tentukan kondisi terlebih dahulu, lalu ikuti tindakannya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan perjalanan kelompok: sebelum tiba di kebun bibit, mereka singgah di balai warga. Sesudah keluar dari kebun bibit, mereka menuju bank sampah. Kunjungan berakhir di perpustakaan setelah kegiatan di bank sampah selesai.",
+    "pertanyaan": "Urutan tempat yang dikunjungi adalah ....",
+    "options": [
+      "kebun bibit–balai warga–bank sampah–perpustakaan",
+      "balai warga–bank sampah–kebun bibit–perpustakaan",
+      "balai warga–kebun bibit–bank sampah–perpustakaan",
+      "perpustakaan–balai warga–kebun bibit–bank sampah"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Rangkai hubungan sebelum, sesudah, dan berakhir.",
+    "pembahasan": "Balai warga mendahului kebun bibit. Bank sampah menyusul kebun bibit, dan perpustakaan menjadi tujuan akhir.",
+    "strategy": "Buat rantai tempat berdasarkan penanda waktu.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petunjuk menata koleksi biji: pisahkan biji menurut jenis, masukkan setiap jenis ke kantong berbeda, tulis nama jenis pada label, kemudian tempelkan label pada kantong yang sesuai. Tama sudah memisahkan biji dan memasukkannya ke kantong.",
+    "pertanyaan": "Dua tindakan berikutnya, secara berurutan, adalah ....",
+    "options": [
+      "menempel label lalu menulis nama jenis",
+      "menulis nama jenis pada label lalu menempel label",
+      "memisahkan biji lagi lalu menempel label kosong",
+      "menyatukan semua biji lalu menulis label"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Dua tahap pertama sudah selesai.",
+    "pembahasan": "Tahap yang tersisa adalah menulis nama jenis pada label dan kemudian menempelkannya pada kantong yang sesuai.",
+    "strategy": "Coret langkah yang sudah dikerjakan lalu pertahankan urutan sisanya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam percobaan bayangan, siswa harus memasang layar, meletakkan benda di depan layar, menyalakan senter ke arah benda, dan mencatat bentuk bayangan. Lampu kelas dimatikan tepat sebelum senter dinyalakan.",
+    "pertanyaan": "Di antara dua kegiatan apa langkah mematikan lampu harus ditempatkan?",
+    "options": [
+      "Memasang layar dan meletakkan benda.",
+      "Menyalakan senter dan mencatat bayangan.",
+      "Mencatat bayangan dan memasang layar.",
+      "Meletakkan benda dan menyalakan senter."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan keterangan tepat sebelum senter dinyalakan.",
+    "pembahasan": "Langkah sebelum menyalakan senter adalah meletakkan benda. Mematikan lampu disisipkan di antara keduanya.",
+    "strategy": "Tentukan langkah sasaran dan pendahulunya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Prosedur mengembalikan alat olahraga: kumpulkan alat, hitung jumlahnya, laporkan hasil hitungan kepada guru. Jika jumlahnya cocok dengan daftar, simpan alat di lemari. Jika tidak cocok, cari alat yang kurang sebelum menghitung ulang. Kelompok B sudah melapor dan jumlahnya kurang satu.",
+    "pertanyaan": "Langkah selanjutnya bagi kelompok B adalah ....",
+    "options": [
+      "Mencari alat yang kurang.",
+      "Menyimpan alat di lemari.",
+      "Mengubah jumlah pada daftar.",
+      "Mengakhiri kegiatan tanpa mencari."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Gunakan cabang jumlah tidak cocok.",
+    "pembahasan": "Karena jumlah kurang satu, kelompok B perlu mencari alat yang kurang sebelum melakukan penghitungan ulang.",
+    "strategy": "Cocokkan hasil pemeriksaan dengan cabang tindak lanjutnya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan pembuatan majalah dinding: naskah dikumpulkan pada Senin. Penyuntingan dilakukan sehari sesudahnya. Setelah penyuntingan selesai, ilustrasi dipilih pada Rabu. Pemasangan dilakukan pada hari berikutnya.",
+    "pertanyaan": "Kegiatan yang berada di antara pengumpulan naskah dan pemilihan ilustrasi adalah ....",
+    "options": [
+      "pemasangan majalah dinding",
+      "pembagian majalah ke rumah",
+      "penyuntingan naskah",
+      "pengumpulan naskah kedua"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Cari kegiatan sesudah Senin tetapi sebelum Rabu.",
+    "pembahasan": "Penyuntingan dilakukan Selasa, di antara pengumpulan naskah pada Senin dan pemilihan ilustrasi pada Rabu.",
+    "strategy": "Susun garis waktu singkat dari penanda hari.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petunjuk membuat hiasan jendela: potong pola, lubangi bagian atasnya, masukkan tali ke lubang, lalu ikat kedua ujung tali. Sari sudah memotong pola, tetapi langsung mencoba memasukkan tali. Tali tidak dapat dipasang karena pola belum berlubang.",
+    "pertanyaan": "Perbaikan langkah yang tepat adalah ....",
+    "options": [
+      "Mengikat tali sebelum membuat lubang.",
+      "Melubangi bagian atas pola sebelum memasukkan tali.",
+      "Mengulang pemotongan tanpa melubangi pola.",
+      "Membatalkan langkah memasukkan tali dan langsung menggantung pola."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Cari tahap yang terlewat antara memotong dan memasukkan tali.",
+    "pembahasan": "Sari melewatkan tahap melubangi pola. Ia perlu membuat lubang agar tali dapat dimasukkan sesuai petunjuk.",
+    "strategy": "Temukan prasyarat yang belum dikerjakan.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di laman informasi sekolah, siswa diminta membuka menu Kegiatan, memilih bulan, membuka judul pengumuman, membaca syarat, lalu mengisi formulir. Bima sudah membuka judul pengumuman dan hendak langsung mengisi formulir.",
+    "pertanyaan": "Tindakan yang perlu disisipkan sebelum Bima mengisi formulir adalah ....",
+    "options": [
+      "membuka menu Kegiatan sekali lagi",
+      "memilih bulan yang berbeda",
+      "menutup judul pengumuman",
+      "membaca syarat pada pengumuman"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Periksa tahap di antara membuka judul dan mengisi formulir.",
+    "pembahasan": "Membaca syarat berada setelah membuka judul dan sebelum pengisian formulir. Bima belum melakukan tahap itu.",
+    "strategy": "Lacak kemajuan pembaca di dalam alur navigasi.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petugas menyusun kotak donasi dengan aturan: pemeriksaan isi dilakukan setelah kotak dibuka; pencatatan jumlah dilakukan setelah pemeriksaan selesai; kotak disegel setelah jumlah dicatat. Pembukaan kotak adalah kegiatan pertama.",
+    "pertanyaan": "Urutan yang memenuhi seluruh aturan adalah ....",
+    "options": [
+      "buka–periksa–catat–segel",
+      "buka–catat–periksa–segel",
+      "periksa–buka–segel–catat",
+      "buka–periksa–segel–catat"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Rangkai setiap kegiatan dengan syarat sebelumnya.",
+    "pembahasan": "Kotak dibuka dahulu, lalu isinya diperiksa. Hasil pemeriksaan dicatat sebelum kotak disegel.",
+    "strategy": "Gabungkan tiga hubungan setelah menjadi satu rantai.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Untuk menyiapkan pameran foto, panitia memilih foto, menulis keterangan untuk foto terpilih, memasang foto beserta keterangannya, lalu mengundang kelas lain. Semua tahap wajib mengikuti urutan itu.",
+    "pertanyaan": "Pilih semua pernyataan yang sesuai.",
+    "options": [
+      "Undangan dibagikan sebelum foto dipilih.",
+      "Keterangan ditulis setelah foto dipilih.",
+      "Foto dipasang sebelum kelas lain diundang.",
+      "Keterangan baru ditulis setelah pameran dikunjungi."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Periksa apakah kegiatan yang disebut lebih dahulu memang mendahului pasangannya.",
+    "pembahasan": "Pemilihan foto mendahului penulisan keterangan. Pemasangan foto dan keterangan mendahului undangan.",
+    "strategy": "Uji tiap pasangan kegiatan dengan rantai empat tahap.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Kelompok peneliti kecil mencatat prosedur: tandai lokasi pengamatan, amati semut selama waktu yang ditentukan, catat temuan, lalu bandingkan catatan antarkelompok. Dodi sudah menandai lokasi, tetapi belum mulai mengamati.",
+    "pertanyaan": "Pilih semua tindakan yang masih harus dilakukan Dodi sesuai urutan tersebut.",
+    "options": [
+      "Menandai lokasi untuk pertama kali.",
+      "Mengamati semut.",
+      "Mencatat temuan pengamatan.",
+      "Membandingkan catatan antarkelompok."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "clue": "Pisahkan tahap yang sudah selesai dari tahap yang masih perlu dilakukan.",
+    "pembahasan": "Penandaan telah selesai. Dodi masih perlu mengamati, mencatat hasilnya, dan membandingkan catatan.",
+    "strategy": "Tentukan titik kemajuan sebelum memilih seluruh tahap tersisa.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Petunjuk membuat rekaman puisi: baca naskah, tandai jeda, berlatih membaca, lalu rekam. Jika hasil rekaman terdengar terlalu pelan, atur kembali jarak mulut ke mikrofon, kemudian rekam ulang. Hasil rekaman Seno terlalu pelan.",
+    "pertanyaan": "Pilih semua tindakan yang diperintahkan untuk menindaklanjuti hasil rekaman Seno.",
+    "options": [
+      "Mengatur kembali jarak mulut ke mikrofon.",
+      "Langsung menyerahkan rekaman yang terlalu pelan.",
+      "Merekam ulang setelah jarak diatur.",
+      "Menghapus naskah puisi agar suara lebih keras."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Ikuti cabang khusus hasil rekaman terlalu pelan.",
+    "pembahasan": "Tindak lanjutnya terdiri atas pengaturan jarak dan perekaman ulang. Penyerahan atau penghapusan naskah bukan perintah pada cabang tersebut.",
+    "strategy": "Bedakan tahap awal dengan tindak lanjut kondisi tertentu.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Jadwal persiapan pentas menyatakan latihan gerak dilakukan setelah pemilihan lagu, tetapi sebelum latihan gabungan. Pemeriksaan kostum dilakukan setelah latihan gabungan. Penampilan di panggung berlangsung setelah pemeriksaan kostum.",
+    "pertanyaan": "Kegiatan mana saja yang pasti berlangsung sebelum pemeriksaan kostum? Pilih semua jawaban benar.",
+    "options": [
+      "Pemilihan lagu.",
+      "Latihan gerak.",
+      "Latihan gabungan.",
+      "Penampilan di panggung."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "clue": "Rangkai hubungan waktu, termasuk hubungan yang tidak berdampingan.",
+    "pembahasan": "Pemilihan lagu mendahului latihan gerak, lalu latihan gabungan. Ketiganya mendahului pemeriksaan kostum, sedangkan penampilan menyusulnya.",
+    "strategy": "Gunakan hubungan berantai untuk menentukan semua pendahulu.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dalam latihan evakuasi, murid mendengar aba-aba, berbaris di depan kelas, berjalan melalui jalur bertanda, kemudian berkumpul di lapangan. Guru menghitung murid hanya setelah semuanya berkumpul.",
+    "pertanyaan": "Nilai setiap pernyataan berdasarkan urutan latihan.",
+    "options": [
+      "Murid berbaris setelah mendengar aba-aba.",
+      "Penghitungan dilakukan sebelum murid melewati jalur bertanda.",
+      "Berkumpul di lapangan mendahului penghitungan.",
+      "Berjalan melalui jalur bertanda dilakukan sebelum berbaris."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Tambahkan penghitungan pada ujung urutan, bukan di tengah perjalanan.",
+    "pembahasan": "Aba-aba diikuti berbaris, berjalan, berkumpul, dan penghitungan. Pernyataan pertama serta ketiga mempertahankan urutan itu.",
+    "strategy": "Susun lima tahap, lalu bandingkan setiap pasangan kegiatan.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Aturan pengumpulan karya: tulis nama pada karya, serahkan kepada ketua kelompok, lalu ketua memeriksa kelengkapan nama. Karya tanpa nama dikembalikan kepada pemilik untuk diberi nama; karya bernama dimasukkan ke map.",
+    "pertanyaan": "Tentukan apakah pernyataan berikut mengikuti aturan atau melanggar aturan.",
+    "options": [
+      "Ketua memasukkan karya tanpa nama ke map sebelum mengembalikannya.",
+      "Karya bernama dimasukkan ke map setelah diperiksa.",
+      "Pemilik menyerahkan karya sebelum menuliskan nama meskipun belum pernah diperiksa.",
+      "Ketua mengembalikan semua karya, termasuk yang lengkap namanya."
+    ],
+    "categories": [
+      "Mengikuti",
+      "Melanggar"
+    ],
+    "answers": [
+      "Melanggar",
+      "Mengikuti",
+      "Melanggar",
+      "Melanggar"
+    ],
+    "clue": "Bedakan urutan penyerahan awal dan tindak lanjut hasil pemeriksaan.",
+    "pembahasan": "Penyerahan awal harus didahului penulisan nama. Setelah diperiksa, karya bernama masuk map, sedangkan karya tanpa nama dikembalikan.",
+    "strategy": "Periksa urutan awal dan cabang kelengkapan secara terpisah.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Urutan membuat daftar pertanyaan wawancara: tentukan topik, susun pertanyaan sesuai topik, minta masukan guru, kemudian perbaiki pertanyaan berdasarkan masukan. Wawancara baru dilakukan setelah perbaikan selesai.",
+    "pertanyaan": "Kelompokkan pernyataan berikut sebagai benar atau salah.",
+    "options": [
+      "Topik ditentukan sebelum pertanyaan disusun.",
+      "Masukan guru diminta sebelum pertanyaan diperbaiki.",
+      "Wawancara dilakukan sesudah perbaikan.",
+      "Pertanyaan disusun setelah wawancara selesai."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "clue": "Masukkan pelaksanaan wawancara sesudah empat tahap persiapan.",
+    "pembahasan": "Topik menjadi dasar pertanyaan, masukan mendasari perbaikan, dan perbaikan harus selesai sebelum wawancara.",
+    "strategy": "Hubungkan setiap hasil persiapan dengan langkah yang memakainya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Petunjuk pengeringan lukisan: letakkan lukisan di rak, tunggu beberapa waktu, periksa dengan menyentuh bagian tepi yang diberi cat uji. Jika cat uji masih lengket, lanjutkan pengeringan. Jika tidak lengket, masukkan lukisan ke map.",
+    "pertanyaan": "Tentukan kesesuaian tindakan berikut dengan petunjuk.",
+    "options": [
+      "Memasukkan lukisan ke map ketika cat uji masih lengket.",
+      "Memeriksa cat uji setelah lukisan diletakkan di rak dan ditunggu beberapa waktu.",
+      "Melanjutkan pengeringan saat cat uji masih lengket.",
+      "Memasukkan lukisan ke map sebelum pemeriksaan cat uji."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Tidak sesuai",
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Hasil pemeriksaan menentukan apakah pengeringan dilanjutkan atau lukisan disimpan.",
+    "pembahasan": "Pemeriksaan berada setelah waktu pengeringan. Cat lengket memerlukan pengeringan lanjutan, sedangkan penyimpanan memerlukan hasil tidak lengket.",
+    "strategy": "Nilai tindakan berdasarkan kondisi yang menyertainya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panitia menyiapkan denah bazar. Aturan awal: ukur ruang, gambar denah, beri nomor stan, cetak denah, lalu bagikan. Revisi pertama mewajibkan pemeriksaan jalur keluar setelah penomoran dan sebelum pencetakan. Revisi kedua menyatakan: jika jalur keluar terhalang, ubah letak stan lalu ulangi penomoran dan pemeriksaan; pencetakan hanya boleh setelah jalur dinyatakan bebas. Denah sudah diperiksa dan jalur keluar ternyata terhalang.",
+    "pertanyaan": "Urutan lanjutan yang memenuhi seluruh revisi, jika pemeriksaan berikutnya menyatakan jalur bebas, adalah ....",
+    "options": [
+      "ubah letak stan–periksa jalur–cetak–beri nomor–bagikan",
+      "ubah letak stan–beri nomor ulang–periksa jalur–cetak–bagikan",
+      "beri nomor ulang–cetak–ubah letak stan–periksa jalur–bagikan",
+      "ubah letak stan–beri nomor ulang–bagikan–periksa jalur–cetak"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Sesudah perubahan letak, telusuri kembali tahap penomoran dan pemeriksaan sebelum pencetakan.",
+    "pembahasan": "Jalur terhalang memicu perubahan letak stan, lalu penomoran ulang dan pemeriksaan ulang. Setelah bebas, denah dicetak sebelum dibagikan.",
+    "strategy": "Gabungkan urutan dasar dengan kewajiban pengulangan pada cabang gagal.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk mengirim rekaman cerita, siswa mula-mula merekam, memeriksa suara, kemudian mengunggah. Aturan tambahan: tulis judul setelah suara dinyatakan jelas; judul harus selesai sebelum unggah. Jika suara tidak jelas, perbaiki posisi mikrofon, rekam ulang, dan periksa lagi. Mira sudah memperbaiki mikrofon karena rekaman pertamanya tidak jelas, tetapi belum merekam ulang.",
+    "pertanyaan": "Apa rangkaian berikutnya jika hasil pemeriksaan kedua menyatakan suara jelas?",
+    "options": [
+      "tulis judul–unggah–rekam ulang–periksa suara",
+      "periksa suara lama–tulis judul–unggah",
+      "rekam ulang–tulis judul–unggah–periksa suara",
+      "rekam ulang–periksa suara–tulis judul–unggah"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Judul bergantung pada hasil pemeriksaan rekaman baru, bukan sekadar perbaikan mikrofon.",
+    "pembahasan": "Perbaikan mikrofon belum menghasilkan rekaman baru. Mira harus merekam ulang dan memeriksanya. Setelah jelas, ia menulis judul dan mengunggah.",
+    "strategy": "Bedakan perbaikan alat, pembaruan hasil, dan pengesahan hasil.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Perakitan kotak pajang memakai aturan berikut. Alas harus selesai sebelum dinding dipasang. Dinding dipasang sebelum tutup dicoba. Label boleh dibuat kapan saja sesudah alas selesai, tetapi baru ditempel setelah tutup berhasil dicoba. Petugas sudah menyelesaikan alas dan membuat label; dinding belum dipasang. Tidak ada langkah yang perlu diulang jika percobaan tutup berhasil.",
+    "pertanyaan": "Urutan pekerjaan yang tersisa adalah ....",
+    "options": [
+      "pasang dinding–coba tutup–tempel label",
+      "tempel label–pasang dinding–coba tutup",
+      "coba tutup–pasang dinding–tempel label",
+      "buat label lagi–tempel label–coba tutup"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Pembuatan label sudah selesai, tetapi penempelannya masih menunggu percobaan tutup.",
+    "pembahasan": "Pekerjaan yang tersisa membentuk rantai: pemasangan dinding, percobaan tutup, lalu penempelan label. Pembuatan label tidak perlu diulang.",
+    "strategy": "Pisahkan pekerjaan yang dapat disiapkan lebih awal dari pekerjaan yang menunggu prasyarat.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sekolah menyiapkan pengumuman kunjungan. Draf jadwal dibuat sebelum konfirmasi tempat. Setelah konfirmasi, jika tempat tersedia, guru langsung mengesahkan jadwal; jika tidak tersedia, panitia memilih tempat pengganti dan meminta konfirmasi baru sebelum pengesahan. Pengumuman hanya boleh dikirim setelah pengesahan. Tempat pertama tidak tersedia, sedangkan tempat pengganti yang sudah dipilih belum dikonfirmasi.",
+    "pertanyaan": "Tindakan berikutnya beserta alasannya yang tepat adalah ....",
+    "options": [
+      "Mengirim pengumuman karena tempat pengganti sudah dipilih.",
+      "Mengesahkan jadwal karena konfirmasi tempat pertama sudah dilakukan.",
+      "Meminta konfirmasi tempat pengganti karena pengesahan memerlukan kepastian tempat itu tersedia.",
+      "Membuat draf awal lagi karena semua tahap harus selalu dimulai ulang."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Konfirmasi gagal pada tempat pertama tidak menggantikan konfirmasi tempat baru.",
+    "pembahasan": "Tempat pengganti baru dipilih. Panitia perlu meminta konfirmasi tempat itu sebelum guru dapat mengesahkan jadwal dan pengumuman dikirim.",
+    "strategy": "Lacak syarat yang belum terpenuhi pada cabang penggantian.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lomba membaca semula memakai urutan daftar peserta–undian nomor–cetak daftar tampil–bagikan daftar. Revisi A: nama peserta diperiksa tepat sebelum undian. Revisi B: setelah undian, jika ada nama ganda, hapus pendaftaran gandanya, periksa nama lagi, lalu ulangi undian sebelum mencetak. Daftar hasil undian pertama memuat nama ganda. Setelah pendaftaran ganda dihapus, pemeriksaan berikutnya tidak menemukan masalah.",
+    "pertanyaan": "Urutan lanjutan yang benar sesudah penghapusan pendaftaran ganda adalah ....",
+    "options": [
+      "cetak daftar–periksa nama–undi ulang–bagikan",
+      "periksa nama–undi ulang–cetak daftar–bagikan",
+      "undi ulang–periksa nama–bagikan–cetak daftar",
+      "periksa nama–cetak daftar–bagikan–undi ulang"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Pemeriksaan harus tetap tepat sebelum undian, termasuk undian ulang.",
+    "pembahasan": "Penghapusan diikuti pemeriksaan nama. Karena hasilnya baik, undian diulang; barulah daftar tampil dicetak dan dibagikan.",
+    "strategy": "Terapkan revisi pada putaran pengulangan, bukan hanya putaran awal.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tim membuat petunjuk permainan. Naskah aturan ditulis, lalu diuji oleh kelompok lain. Jika penguji belum memahami aturan, naskah diperjelas dan diuji kembali. Setelah penguji memahami aturan, guru memeriksa keamanan. Jika ada bagian tidak aman, bagian itu diganti dan naskah kembali diuji pemahamannya sebelum pemeriksaan keamanan ulang. Pencetakan hanya dilakukan setelah lolos kedua pemeriksaan pada naskah terbaru. Guru menemukan bagian tidak aman, dan tim sudah menggantinya.",
+    "pertanyaan": "Langkah selanjutnya yang wajib dilakukan tim adalah ....",
+    "options": [
+      "Mencetak karena naskah sebelumnya sudah dipahami.",
+      "Memeriksa keamanan ulang tanpa menguji pemahaman.",
+      "Mengirim naskah lama ke percetakan.",
+      "Menguji pemahaman terhadap naskah yang sudah diubah."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Kelulusan naskah lama tidak otomatis berlaku pada naskah yang berubah.",
+    "pembahasan": "Penggantian bagian tidak aman mengubah naskah. Aturan mewajibkan uji pemahaman atas versi baru sebelum pemeriksaan keamanan ulang dan pencetakan.",
+    "strategy": "Periksa apakah revisi membatalkan hasil pengujian versi sebelumnya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut?"
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Tim menyiapkan brosur wisata sekolah. Mereka memeriksa data tempat, menyusun draf, lalu meminta persetujuan guru. Revisi: peta harus diperiksa setelah draf selesai tetapi sebelum persetujuan. Jika ada kesalahan peta, perbaiki peta dan periksa ulang; persetujuan hanya boleh diminta setelah peta benar. Draf sudah selesai dan pemeriksaan menemukan peta salah.",
+    "pertanyaan": "Pilih semua pernyataan yang pasti benar untuk melanjutkan pekerjaan.",
+    "options": [
+      "Peta harus diperbaiki sebelum diperiksa ulang.",
+      "Persetujuan boleh diminta saat peta masih salah karena draf sudah selesai.",
+      "Setelah peta dinyatakan benar, permintaan persetujuan dapat dilakukan.",
+      "Pemeriksaan data tempat harus diulang walaupun kesalahan hanya pada peta dan tidak ada perintah mengulangnya."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Sisipan pemeriksaan peta menjadi syarat persetujuan, tetapi tidak otomatis mengulang semua tahap.",
+    "pembahasan": "Kesalahan peta memicu perbaikan dan pemeriksaan ulang. Begitu peta benar, persetujuan boleh diminta. Aturan tidak mewajibkan pemeriksaan data tempat dari awal.",
+    "strategy": "Pisahkan kewajiban eksplisit pada cabang perbaikan dari pengulangan yang tidak diperintahkan.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Siswa membuat buku resep kelas. Resep dipilih, diuji, lalu disunting. Jika uji resep gagal, resep diperbaiki dan diuji ulang sebelum disunting. Aturan tambahan: foto diambil hanya setelah uji berhasil, boleh sebelum atau sesudah penyuntingan. Tata letak dibuat setelah foto tersedia dan penyuntingan selesai. Resep sudah lolos uji, tetapi belum difoto dan belum disunting.",
+    "pertanyaan": "Pilih semua rencana yang memenuhi seluruh syarat tanpa menambah pengulangan yang tidak diperlukan.",
+    "options": [
+      "Foto–tata letak–sunting.",
+      "Sunting–tata letak–foto.",
+      "Foto–sunting–tata letak.",
+      "Sunting–foto–tata letak."
+    ],
+    "categories": [],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "clue": "Foto dan penyuntingan boleh bertukar posisi, tetapi tata letak menunggu keduanya.",
+    "pembahasan": "Uji sudah berhasil sehingga foto dan penyuntingan dapat dikerjakan dalam salah satu urutan. Tata letak harus menjadi tahap terakhir setelah keduanya selesai.",
+    "strategy": "Cari dua prasyarat yang bertemu pada satu langkah akhir.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Panitia menyusun panduan kunjungan museum. Mula-mula rute dibuat, lalu durasi perjalanan dihitung, kemudian izin diminta. Revisi mewajibkan pengecekan akses kursi roda setelah penghitungan durasi dan sebelum izin. Jika akses tidak memadai, rute diubah, durasi dihitung ulang, lalu akses dicek lagi. Izin hanya boleh diminta jika akses memadai. Akses rute awal tidak memadai dan rute sudah diubah, tetapi durasi baru belum dihitung.",
+    "pertanyaan": "Nilai setiap usulan tindak lanjut berdasarkan aturan terbaru.",
+    "options": [
+      "Menghitung ulang durasi, mengecek akses, lalu meminta izin jika akses memadai.",
+      "Memakai durasi lama dan langsung meminta izin karena rute sudah diubah.",
+      "Mengecek akses lalu meminta izin tanpa menghitung ulang durasi.",
+      "Meminta izin lebih dahulu, kemudian menghitung ulang durasi dan mengecek akses."
+    ],
+    "categories": [
+      "Memenuhi",
+      "Tidak memenuhi"
+    ],
+    "answers": [
+      "Memenuhi",
+      "Tidak memenuhi",
+      "Tidak memenuhi",
+      "Tidak memenuhi"
+    ],
+    "clue": "Perubahan rute mewajibkan perhitungan dan pengecekan ulang sebelum gerbang izin.",
+    "pembahasan": "Setelah rute berubah, durasi baru harus dihitung sebelum akses dicek lagi. Permintaan izin tetap bergantung pada hasil akses yang memadai.",
+    "strategy": "Lacak dampak perubahan pada semua pemeriksaan turunannya.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Urutan dan langkah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tim menyiapkan kuis untuk pameran. Tulis pertanyaan, uji pada teman, lalu cetak jika semua pertanyaan dipahami. Jika ada pertanyaan membingungkan, revisi pertanyaan itu dan uji ulang. Tambahan aturan: setelah seluruh pertanyaan dipahami, guru harus memeriksa kunci; kunci yang salah diperbaiki dan diperiksa ulang sebelum cetak. Tim sudah menyelesaikan revisi pertanyaan, tetapi belum menguji versi revisi.",
+    "pertanyaan": "Tentukan benar atau salahnya setiap pernyataan tentang kelanjutan prosedur.",
+    "options": [
+      "Versi revisi harus diuji sebelum pemeriksaan kunci oleh guru.",
+      "Jika versi revisi dipahami, langkah berikutnya ialah pemeriksaan kunci oleh guru.",
+      "Kuis boleh dicetak langsung setelah uji pemahaman berhasil tanpa pemeriksaan kunci.",
+      "Jika guru menemukan kunci salah, perbaikan dan pemeriksaan kunci ulang harus mendahului cetak."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "clue": "Ada dua gerbang berbeda: pemahaman pertanyaan dan ketepatan kunci.",
+    "pembahasan": "Revisi pertanyaan memerlukan uji ulang. Keberhasilan uji membuka pemeriksaan kunci, bukan langsung pencetakan. Kesalahan kunci perlu diperbaiki dan diperiksa ulang sebelum cetak.",
+    "strategy": "Jaga urutan dua jenis pemeriksaan dan terapkan cabang perbaikan pada jenis yang bermasalah.",
+    "check": "Apakah pilihanmu mempertahankan urutan, prasyarat, serta cabang kondisi yang berlaku pada tahap tersebut? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  }
+]

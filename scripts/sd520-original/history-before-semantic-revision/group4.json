@@ -1,0 +1,3610 @@
+[
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kartu memiliki empat sisi sama panjang dan empat sudut siku-siku.",
+    "pertanyaan": "Nama paling khusus untuk bentuk kartu itu adalah ....",
+    "options": [
+      "Persegi",
+      "Segitiga",
+      "Lingkaran",
+      "Trapesium dengan tepat sepasang sisi sejajar"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Empat sisi sama panjang bersama empat sudut siku-siku merupakan ciri persegi.",
+    "clue": "Gunakan kedua ciri sekaligus.",
+    "strategy": "Identifikasi dari sifat",
+    "check": "Persegi memenuhi kedua syarat; tiga pilihan lain tidak."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Model rangka kubus mempunyai 8 titik sudut. Setiap rusuknya dibuat dari satu batang utuh.",
+    "pertanyaan": "Berapa batang yang diperlukan untuk seluruh rusuk?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Ada 4 rusuk pada bagian atas, 4 pada bagian bawah, dan 4 penghubung, total 12.",
+    "clue": "Kelompokkan rusuk atas, bawah, dan tegak.",
+    "strategy": "Menghitung kerangka",
+    "check": "4+4+4=12."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Benda padat mempunyai dua sisi datar berbentuk lingkaran yang sejajar dan sama besar serta satu sisi lengkung.",
+    "pertanyaan": "Bangun ruang apakah itu?",
+    "options": [
+      "Bola",
+      "Kerucut",
+      "Kubus",
+      "Tabung"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Tabung memiliki dua lingkaran sebagai alas dan tutup serta satu selimut lengkung.",
+    "clue": "Perhatikan banyak alas berbentuk lingkaran.",
+    "strategy": "Mengenali permukaan",
+    "check": "Bola tanpa sisi datar; kerucut hanya satu alas lingkaran."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah segitiga memiliki panjang sisi 5 cm, 5 cm, dan 8 cm.",
+    "pertanyaan": "Menurut kesamaan panjang sisinya, segitiga ini termasuk ....",
+    "options": [
+      "Sama sisi",
+      "Sama kaki",
+      "Sembarang",
+      "Bukan segitiga"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Dua sisi panjangnya sama sehingga segitiga tersebut sama kaki. Ketiga sisi dapat membentuk segitiga karena 5+5>8.",
+    "clue": "Hitung banyak sisi yang sama panjang.",
+    "strategy": "Klasifikasi segitiga",
+    "check": "5=5 dan 8 berbeda; 10>8."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah balok padat panjangnya 7 cm, lebarnya 4 cm, dan tingginya 3 cm. Balok dilihat tepat dari atas.",
+    "pertanyaan": "Bentuk dan ukuran tampaknya adalah ....",
+    "options": [
+      "Persegi 4 cm × 4 cm",
+      "Persegi panjang 7 cm × 3 cm",
+      "Persegi panjang 7 cm × 4 cm",
+      "Segitiga dengan alas 7 cm"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Tampak atas memperlihatkan panjang dan lebar, bukan tinggi.",
+    "clue": "Dimensi tegak tidak muncul dalam tampak atas.",
+    "strategy": "Proyeksi ortogonal",
+    "check": "Bidang atas balok berukuran 7×4 cm."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bola, kubus, tabung, dan kerucut diletakkan di meja. Yang dicari adalah benda tanpa rusuk dan tanpa titik sudut.",
+    "pertanyaan": "Benda manakah yang sesuai?",
+    "options": [
+      "Bola",
+      "Kubus",
+      "Tabung",
+      "Kerucut"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Bola memiliki permukaan lengkung utuh tanpa rusuk maupun titik sudut. Tabung mempunyai rusuk lengkung dan kerucut mempunyai puncak.",
+    "clue": "Jangan menyamakan tidak memiliki rusuk lurus dengan tidak memiliki rusuk sama sekali.",
+    "strategy": "Eliminasi sifat benda",
+    "check": "Bola: 0 rusuk, 0 titik sudut."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Dalam klasifikasi ini, persegi panjang adalah segiempat dengan empat sudut siku-siku; belah ketupat adalah segiempat dengan empat sisi sama panjang. Sebuah ubin berbentuk persegi.",
+    "pertanyaan": "Pilih semua kelompok yang memuat ubin tersebut.",
+    "options": [
+      "Persegi panjang",
+      "Belah ketupat",
+      "Segitiga",
+      "Segiempat"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Persegi memenuhi definisi persegi panjang dan belah ketupat, serta memiliki empat sisi sehingga termasuk segiempat.",
+    "clue": "Satu bangun dapat masuk beberapa kelompok.",
+    "strategy": "Klasifikasi inklusif",
+    "check": "A benar; B benar; C salah; D benar."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah prisma segitiga mempunyai dua alas segitiga dan tiga sisi tegak persegi panjang.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Jumlah sisinya 5",
+      "Jumlah titik sudutnya 6",
+      "Jumlah rusuknya 6",
+      "Semua sisinya segitiga"
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Sisinya 2+3=5. Dua segitiga menyumbang 6 titik sudut. Rusuknya 3+3+3=9.",
+    "clue": "Pisahkan sisi, titik sudut, dan rusuk.",
+    "strategy": "Inventaris unsur prisma",
+    "check": "F=5; V=6; E=9; 6−9+5=2."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Kubus memiliki enam sisi persegi, delapan titik sudut, dan dua belas rusuk yang sama panjang.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Semua sisi kubus sama bentuk dan ukuran",
+      "Kubus memiliki enam titik sudut",
+      "Semua rusuk kubus sama panjang",
+      "Sisi kubus berbentuk lingkaran"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Sisi kubus kongruen dan rusuknya sama panjang. Titik sudutnya delapan, dan sisinya persegi, bukan lingkaran.",
+    "clue": "Cocokkan dengan sifat yang tersedia.",
+    "strategy": "Memeriksa unsur kubus",
+    "check": "Urutan B,S,B,S; tepat dua pernyataan benar."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Lingkaran adalah bangun datar. Kerucut mempunyai satu alas lingkaran, satu sisi lengkung, dan satu titik puncak.",
+    "pertanyaan": "Nilai setiap pernyataan berikut.",
+    "options": [
+      "Lingkaran merupakan bangun ruang",
+      "Kerucut memiliki satu titik puncak",
+      "Alas kerucut berupa persegi",
+      "Kerucut mempunyai sisi lengkung"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Lingkaran berdimensi dua. Kerucut memiliki puncak dan sisi lengkung, dengan alas lingkaran.",
+    "clue": "Bedakan lingkaran dan benda yang beralas lingkaran.",
+    "strategy": "Membedakan dimensi",
+    "check": "Urutan S,B,S,B."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Enam persegi satuan membentuk jaring: A(0,0), B(1,0), C(2,0), D(3,0), E(1,1), F(1,−1). Persegi yang koordinatnya berselisih satu mendatar atau tegak berbagi satu rusuk. Jaring dilipat menjadi kubus.",
+    "pertanyaan": "Sisi yang berhadapan dengan B adalah ....",
+    "options": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Empat persegi A-B-C-D melingkari kubus. B berhadapan dengan D; A berhadapan dengan C; E dengan F.",
+    "clue": "Bayangkan baris empat persegi menjadi sabuk kubus.",
+    "strategy": "Melipat jaring koordinat",
+    "check": "Pasangan berhadapan: A-C, B-D, E-F."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Karton tabung tertutup dibuat dari satu persegi panjang sebagai selimut serta dua lingkaran kongruen sebagai alas dan tutup.",
+    "pertanyaan": "Bagian manakah yang dapat dihilangkan agar menjadi tabung tanpa tutup tetapi tetap beralas?",
+    "options": [
+      "Selimut persegi panjang",
+      "Kedua lingkaran",
+      "Separuh selimut",
+      "Satu lingkaran"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Tabung terbuka di atas masih memerlukan selimut dan satu lingkaran alas. Karena itu satu lingkaran tutup dihilangkan.",
+    "clue": "Pertahankan bagian yang menahan isi dari bawah.",
+    "strategy": "Konstruksi dari jaring",
+    "check": "Tersisa satu persegi panjang dan satu lingkaran."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga tumpukan kubus satuan berjajar dari kiri ke kanan dengan tinggi 2, 4, dan 1 kubus. Semua tumpukan hanya sedalam satu kubus, tanpa kubus tersembunyi.",
+    "pertanyaan": "Berapa persegi satuan yang tampak pada tampak depan?",
+    "options": [
+      "4",
+      "7",
+      "3",
+      "8"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Tampak depan mempunyai kolom setinggi 2, 4, dan 1. Jumlah perseginya 7.",
+    "clue": "Jumlahkan tinggi tiap kolom.",
+    "strategy": "Membaca siluet susunan",
+    "check": "2+4+1=7."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Raka menyatakan, 'Setiap persegi panjang adalah persegi.' Persegi panjang didefinisikan memiliki empat sudut siku-siku; persegi juga harus memiliki empat sisi sama panjang.",
+    "pertanyaan": "Contoh manakah yang membantah pernyataan Raka?",
+    "options": [
+      "Persegi panjang 6 cm × 4 cm",
+      "Persegi 5 cm × 5 cm",
+      "Segitiga sama sisi",
+      "Lingkaran berjari-jari 3 cm"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Persegi panjang 6×4 memiliki empat sudut siku-siku, tetapi tidak semua sisinya sama panjang sehingga bukan persegi.",
+    "clue": "Cari anggota kelompok pertama yang bukan anggota kelompok kedua.",
+    "strategy": "Contoh penyangkal",
+    "check": "6≠4; memenuhi persegi panjang, gagal syarat persegi."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah limas beralas segiempat mempunyai satu puncak di luar bidang alas. Setiap sisi alas dihubungkan ke puncak menjadi sisi segitiga.",
+    "pertanyaan": "Berapa jumlah seluruh sisinya?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "5"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Ada satu sisi alas dan empat sisi tegak berbentuk segitiga, jadi lima sisi.",
+    "clue": "Alas juga dihitung sebagai sisi.",
+    "strategy": "Menghubungkan alas dan sisi tegak",
+    "check": "1+4=5."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah persegi dilipat tepat sepanjang salah satu diagonalnya, sehingga kedua bagian saling menutup.",
+    "pertanyaan": "Bentuk setiap bagian sebelum ditumpuk adalah ....",
+    "options": [
+      "Segitiga sama sisi",
+      "Segitiga siku-siku sama kaki",
+      "Persegi panjang",
+      "Segitiga dengan tiga sisi berbeda"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Dua sisi persegi yang berdekatan sama panjang dan membentuk sudut siku-siku. Diagonal menjadi sisi ketiga segitiga.",
+    "clue": "Perhatikan sudut dan dua sisi pada pojok persegi.",
+    "strategy": "Dekomposisi melalui diagonal",
+    "check": "Kaki segitiga sama panjang dan bersudut 90°."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Model rangka prisma segilima memiliki dua alas segilima. Lima pasang titik yang bersesuaian pada kedua alas dihubungkan oleh rusuk tegak.",
+    "pertanyaan": "Berapa rusuk seluruhnya?",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dua alas menyumbang 10 rusuk dan penghubung menyumbang 5, total 15.",
+    "clue": "Hitung dua keliling alas dan penghubungnya.",
+    "strategy": "Struktur rangka prisma",
+    "check": "5+5+5=15."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah segiempat mempunyai dua pasang sisi berhadapan sejajar dan semua sudutnya siku-siku. Tidak diberikan informasi bahwa semua sisi sama panjang.",
+    "pertanyaan": "Kesimpulan yang pasti benar adalah ....",
+    "options": [
+      "Bangun itu persegi panjang",
+      "Bangun itu pasti persegi",
+      "Bangun itu tidak mungkin persegi",
+      "Bangun itu segitiga"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Empat sudut siku-siku memastikan persegi panjang. Persegi mungkin, tetapi tidak wajib karena panjang sisi belum diketahui.",
+    "clue": "Bedakan pasti dengan mungkin.",
+    "strategy": "Kecukupan sifat",
+    "check": "Persegi dan persegi panjang tidak persegi sama-sama memenuhi data."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu kubus besar dirangkai dari 2 × 2 × 2 kubus kecil. Kemudian tepat satu kubus kecil pada sebuah pojok diambil.",
+    "pertanyaan": "Berapa kubus kecil yang masih ada?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "4"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Susunan awal terdiri atas delapan kubus kecil. Mengambil satu menyisakan tujuh.",
+    "clue": "Hitung lapisan awal, lalu kurangi yang diambil.",
+    "strategy": "Dekomposisi ruang",
+    "check": "2×2×2−1=7."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah balok mempunyai panjang 8 cm, lebar 5 cm, dan tinggi 3 cm. Akan dipilih pasangan sisi yang saling berhadapan.",
+    "pertanyaan": "Pasangan ukuran mana yang mungkin untuk dua sisi berhadapan itu?",
+    "options": [
+      "8×5 dan 8×3",
+      "8×3 dan 5×3",
+      "8×5 dan 5×3",
+      "5×3 dan 5×3"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Dua sisi berhadapan pada balok selalu kongruen. Hanya pasangan 5×3 dan 5×3 yang memenuhi.",
+    "clue": "Sisi berhadapan sama bentuk dan ukuran.",
+    "strategy": "Pasangan sisi kongruen",
+    "check": "Ukuran sisi balok berpasangan: 8×5, 8×3, 5×3."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah segitiga mempunyai dua sisi 3 cm dan 7 cm. Panjang sisi ketiga harus lebih besar daripada selisih keduanya dan lebih kecil daripada jumlah keduanya.",
+    "pertanyaan": "Manakah panjang sisi ketiga yang dapat digunakan?",
+    "options": [
+      "4 cm",
+      "8 cm",
+      "10 cm",
+      "11 cm"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Sisi ketiga harus memenuhi 4<x<10. Hanya 8 yang berada dalam batas tersebut.",
+    "clue": "Batas tidak boleh disamai.",
+    "strategy": "Syarat konstruksi segitiga",
+    "check": "7−3=4; 7+3=10; 4<8<10."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kerucut tegak berdiri pada alas lingkarannya. Dilihat tepat dari atas dengan arah pandang sejajar sumbu kerucut.",
+    "pertanyaan": "Batas luar tampak atasnya berbentuk ....",
+    "options": [
+      "Segitiga",
+      "Persegi",
+      "Lingkaran",
+      "Setengah lingkaran"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dari atas, selimut kerucut menutupi wilayah alas dan batas luarnya mengikuti lingkaran alas.",
+    "clue": "Jangan gunakan tampak samping.",
+    "strategy": "Membedakan arah pandang",
+    "check": "Proyeksi kerucut sepanjang sumbu berbatas lingkaran."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Jajar genjang didefinisikan sebagai segiempat dengan dua pasang sisi berhadapan sejajar. Belah ketupat mempunyai empat sisi sama panjang. Persegi mempunyai empat sisi sama panjang dan empat sudut siku-siku.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Setiap persegi merupakan jajar genjang",
+      "Setiap persegi merupakan belah ketupat",
+      "Setiap jajar genjang merupakan persegi",
+      "Setiap belah ketupat harus memiliki sudut siku-siku"
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Persegi memiliki sisi berhadapan sejajar dan empat sisi sama panjang. Jajar genjang maupun belah ketupat tidak wajib bersudut siku-siku.",
+    "clue": "Uji arah kata setiap.",
+    "strategy": "Hirarki segiempat",
+    "check": "A dan B inklusi benar; C dan D dapat dibantah belah ketupat bersudut 60° dan 120°."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Enam persegi membentuk jaring kubus: P(0,0), Q(1,0), R(2,0), S(3,0), T(1,1), U(1,−1). Koordinat bertetangga mendatar atau tegak berarti berbagi rusuk.",
+    "pertanyaan": "Pilih semua pasangan sisi berhadapan setelah dilipat.",
+    "options": [
+      "P dan R",
+      "Q dan S",
+      "T dan U",
+      "P dan Q"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Baris P-Q-R-S menjadi sabuk dengan pasangan P-R dan Q-S. T dan U menjadi penutup yang berlawanan. P dan Q tetap bertetangga.",
+    "clue": "Pisahkan sabuk dan kedua penutup.",
+    "strategy": "Orientasi jaring kubus",
+    "check": "Tiga pasangan berhadapan berbeda mencakup keenam sisi."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua kubus identik direkatkan pada satu sisi penuh, tanpa saling menembus. Setiap kubus semula memiliki enam bidang persegi luar.",
+    "pertanyaan": "Pilih semua pernyataan yang benar mengenai gabungannya.",
+    "options": [
+      "Ada 10 bidang persegi satuan yang terbuka",
+      "Bentuk luarnya merupakan balok",
+      "Ada 12 bidang persegi satuan yang terbuka",
+      "Bentuk luarnya merupakan kubus"
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Dua bidang pertemuan menjadi bagian dalam, sehingga 12−2=10 bidang persegi satuan terbuka. Dimensi gabungan 2s,s,s membentuk balok, bukan kubus.",
+    "clue": "Bedakan bidang persegi satuan dan sisi balok yang dapat memanjang.",
+    "strategy": "Menelusuri bidang pertemuan",
+    "check": "2×6−2=10; dimensi 2s×s×s."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah limas beralas segitiga memiliki alas ABC dan puncak T yang tidak sebidang dengan ABC.",
+    "pertanyaan": "Pilih semua ruas yang merupakan rusuk limas.",
+    "options": [
+      "AB",
+      "AT",
+      "CT",
+      "Ruas dari A ke titik tengah BC"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "AB adalah rusuk alas; AT dan CT adalah rusuk tegak. Ruas menuju titik tengah BC berada pada sisi alas tetapi bukan batas rusuknya.",
+    "clue": "Rusuk merupakan pertemuan dua sisi.",
+    "strategy": "Membedakan rusuk dan garis dalam sisi",
+    "check": "Rusuk lengkap: AB,BC,CA,AT,BT,CT."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Empat tumpukan kubus berada pada petak lantai: kiri-depan tinggi 1, kanan-depan tinggi 3, kiri-belakang tinggi 2, kanan-belakang tinggi 1. Tidak ada celah di dalam tumpukan. Tampak depan menggabungkan baris depan dan belakang dengan mengambil tinggi terbesar per kolom.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Jumlah kubus adalah 7",
+      "Tampak atas menutupi 3 petak",
+      "Tinggi kolom kiri pada tampak depan adalah 2",
+      "Tinggi kolom kanan pada tampak depan adalah 4"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Total 1+3+2+1=7. Keempat petak terisi. Tinggi tampak depan adalah maksimum(1,2)=2 dan maksimum(3,1)=3, bukan jumlah.",
+    "clue": "Tumpukan di belakang dapat tertutup oleh yang di depan.",
+    "strategy": "Proyeksi susunan berlapis",
+    "check": "Total 7; alas 4; siluet depan [2,3]."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah persegi panjang dipotong sepanjang satu diagonalnya. Kedua potongan kemudian dipisahkan tanpa diubah ukurannya.",
+    "pertanyaan": "Tentukan kebenaran pernyataan.",
+    "options": [
+      "Setiap potongan berbentuk segitiga siku-siku",
+      "Kedua potongan selalu segitiga sama sisi",
+      "Kedua potongan kongruen",
+      "Setiap potongan memiliki empat sisi"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Diagonal membagi persegi panjang menjadi dua segitiga siku-siku kongruen. Segitiga memiliki tiga sisi, dan tidak mungkin sekaligus siku-siku dan sama sisi.",
+    "clue": "Telusuri batas tiap potongan.",
+    "strategy": "Memeriksa hasil pemotongan",
+    "check": "Kedua segitiga berkaki panjang dan lebar persegi panjang."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Prisma segiempat mempunyai dua alas segiempat kongruen dan empat sisi tegak. Limas segiempat mempunyai satu alas segiempat dan empat sisi tegak segitiga.",
+    "pertanyaan": "Nilai perbandingan berikut.",
+    "options": [
+      "Kedua bangun memiliki jumlah sisi yang sama",
+      "Prisma memiliki 8 titik sudut",
+      "Limas memiliki 8 rusuk",
+      "Prisma memiliki satu titik puncak tempat semua sisi tegak bertemu"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Prisma mempunyai 6 sisi, 8 titik sudut, dan 12 rusuk. Limas mempunyai 5 sisi, 5 titik sudut, dan 8 rusuk. Puncak tunggal adalah ciri limas.",
+    "clue": "Hitung unsur dari alas sebelum membandingkan.",
+    "strategy": "Perbandingan prisma dan limas",
+    "check": "Prisma (F,V,E)=(6,8,12); limas=(5,5,8)."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Trapesium dalam soal ini memiliki tepat satu pasang sisi sejajar. Jajar genjang memiliki dua pasang sisi berhadapan sejajar.",
+    "pertanyaan": "Nilai setiap pernyataan sesuai definisi tersebut.",
+    "options": [
+      "Persegi termasuk trapesium menurut definisi ini",
+      "Persegi termasuk jajar genjang",
+      "Segiempat dengan tepat satu pasang sisi sejajar termasuk jajar genjang",
+      "Persegi panjang termasuk jajar genjang"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Persegi dan persegi panjang memiliki dua pasang sisi sejajar, sehingga termasuk jajar genjang tetapi tidak memenuhi definisi trapesium yang diberikan.",
+    "clue": "Kata tepat membatasi jumlah pasangan.",
+    "strategy": "Klasifikasi dengan definisi eksplisit",
+    "check": "S,B,S,B; tidak memakai definisi trapesium inklusif."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di lantai 2×2 petak terdapat tumpukan kubus utuh tanpa celah. Tinggi tampak depan untuk kolom kiri dan kanan berturut-turut 3 dan 2. Tinggi tampak kanan untuk baris depan dan belakang berturut-turut 3 dan 1. Tinggi tampak berarti maksimum tinggi tumpukan pada baris atau kolom terkait; petak boleh kosong.",
+    "pertanyaan": "Berapa jumlah kubus paling sedikit yang mungkin?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Tinggi 3 harus di kiri-depan karena baris belakang dibatasi 1 dan kolom kanan dibatasi 2. Tinggi 2 harus di kanan-depan. Baris belakang memerlukan sedikitnya satu tumpukan tinggi 1. Total minimum 3+2+1=6.",
+    "clue": "Tempatkan tinggi terbesar dengan memakai kedua batas pandangan.",
+    "strategy": "Optimasi rekonstruksi tampak",
+    "check": "Susunan depan [3,2], belakang [1,0] memenuhi; batas bawah 3+2+1=6."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Enam persegi berlabel terletak pada koordinat A(0,0), B(1,0), C(2,0), D(1,1), E(1,2), F(1,−1). Sisi yang bertetangga mendatar atau tegak disambungkan, lalu dilipat menjadi kubus.",
+    "pertanyaan": "Sisi manakah yang berhadapan dengan B?",
+    "options": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "D menjadi sisi di samping B. E terlipat sekali lagi melewati D sehingga berada berhadapan dengan B. Pasangan lain adalah A-C dan D-F.",
+    "clue": "Ikuti dua lipatan berturut-turut pada jalur B-D-E.",
+    "strategy": "Pelacakan normal sisi",
+    "check": "Pasangan berhadapan B-E, A-C, D-F."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kubus padat dipotong oleh bidang yang melalui tiga titik tengah rusuk yang bertemu pada satu pojok. Potongan pojok dipisahkan.",
+    "pertanyaan": "Bentuk bidang potong pada kubus adalah ....",
+    "options": [
+      "Segitiga sama sisi",
+      "Segitiga siku-siku",
+      "Persegi",
+      "Segilima"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Ketiga sisi bidang potong masing-masing merupakan diagonal pada persegi kecil dengan kaki setengah rusuk kubus yang sama panjang. Ketiganya sama panjang sehingga membentuk segitiga sama sisi.",
+    "clue": "Bandingkan tiga ruas pada tiga sisi kubus yang bertemu.",
+    "strategy": "Penampang pojok kubus",
+    "check": "Setiap sisi penampang adalah diagonal segitiga siku-siku berkaki s/2 dan s/2; ketiganya sama."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Enam persegi disusun sebagai persegi panjang penuh berukuran 2 petak × 3 petak. Setiap batas antarpetak tetap tersambung. Tidak boleh memotong sambungan tambahan.",
+    "pertanyaan": "Mengapa susunan ini bukan jaring-jaring kubus?",
+    "options": [
+      "Kubus memerlukan delapan persegi",
+      "Ukuran semua persegi seharusnya berbeda",
+      "Ada titik dalam susunan tempat empat persegi bertemu, padahal pada satu titik sudut kubus hanya tiga sisi bertemu",
+      "Jaring kubus tidak boleh mempunyai sisi sejajar"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Pada simpul dalam kisi 2×3, empat sudut persegi tetap bertemu karena sambungannya tidak dipotong. Kubus hanya mempertemukan tiga sisi di setiap titik sudut sehingga susunan tidak dapat dilipat menjadi batas kubus tanpa tumpang tindih atau pemotongan.",
+    "clue": "Periksa pertemuan empat petak di bagian dalam.",
+    "strategy": "Diagnosis jaring tidak valid",
+    "check": "4×90°=360° pada simpul kisi; sudut sisi di pojok kubus berjumlah 3×90°=270°."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Model prisma memiliki 18 rusuk. Pada prisma beralas segi-n, terdapat n rusuk pada setiap alas dan n rusuk penghubung.",
+    "pertanyaan": "Berapa jumlah sisi model tersebut?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "12"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah rusuk 3n=18 memberi n=6. Prisma segienam memiliki dua alas dan enam sisi tegak, total delapan sisi.",
+    "clue": "Cari bentuk alas dahulu.",
+    "strategy": "Balik hubungan unsur prisma",
+    "check": "n=18/3=6; F=n+2=8; V=12; 12−18+8=2."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kubus 3×3×3 kubus satuan dicat pada seluruh permukaan luarnya sebelum diuraikan. Kubus satuan di pusat setiap sisi mendapat cat pada tepat satu bidang; kubus pada rusuk atau pojok mendapat lebih banyak bidang bercat.",
+    "pertanyaan": "Berapa kubus satuan yang tepat satu bidangnya bercat?",
+    "options": [
+      "8",
+      "12",
+      "9",
+      "6"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Pada tiap sisi 3×3, hanya petak tengah yang bukan petak rusuk atau pojok. Ada enam sisi sehingga enam kubus mendapat tepat satu bidang bercat.",
+    "clue": "Abaikan baris tepi pada setiap sisi.",
+    "strategy": "Klasifikasi posisi dalam kubus",
+    "check": "6×(3−2)²=6; pemeriksaan total 8 pojok+12 rusuk+6 pusat sisi+1 inti=27."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua bangun datar disebut kongruen bila dapat saling menutup tepat melalui geser, putar, atau balik. Dua persegi panjang masing-masing berukuran 3×8 cm dan 8×3 cm diletakkan dengan sisi yang disebut pertama mendatar dan sisi kedua tegak pada bidang yang sama. Sebuah persegi berukuran 6×6 cm juga tersedia.",
+    "pertanyaan": "Pilih semua kesimpulan yang benar.",
+    "options": [
+      "Kedua persegi panjang kongruen",
+      "Rotasi seperempat putaran dapat menyelaraskan arah panjang kedua persegi panjang",
+      "Persegi kongruen dengan salah satu persegi panjang",
+      "Luas sama saja selalu cukup untuk memastikan kongruen"
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Urutan penulisan ukuran tidak mengubah bentuk. Rotasi 90° menyelaraskan ukuran. Persegi 6×6 tidak sesuai, dan luas sama tidak menjamin bentuk serta ukuran sisi sama.",
+    "clue": "Kongruen membandingkan seluruh bentuk, bukan hanya luas.",
+    "strategy": "Transformasi dan kongruensi",
+    "check": "Persegi panjang memiliki sisi 3,8; persegi sisi 6. Contoh luas sama tidak kongruen: 2×12 dan 3×8."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Bayangan benda pada layar dibuat oleh sinar sejajar. Dalam semua pengamatan pada soal ini, layar tegak lurus arah sinar. Tabung yang digunakan adalah tabung lingkaran tegak, dengan sumbu tegak lurus alasnya. Sebuah bola dan tabung dapat disinari dari arah berbeda.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Bayangan bola selalu berbatas lingkaran pada layar yang tegak lurus sinar",
+      "Bayangan tabung dari arah sejajar sumbunya berbatas lingkaran",
+      "Bayangan tabung dari arah tegak lurus sumbunya selalu segitiga",
+      "Bayangan lingkaran memastikan bendanya pasti bola"
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Bola memberi proyeksi lingkaran dari semua arah. Tabung memberi lingkaran sepanjang sumbunya dan persegi panjang dari samping. Karena tabung juga bisa memberi lingkaran, bentuk bayangan itu tidak memastikan bola.",
+    "clue": "Satu bayangan dapat berasal dari benda berbeda.",
+    "strategy": "Batas inferensi dari bayangan",
+    "check": "A,B benar; proyeksi samping tabung persegi panjang membantah C; tabung membantah D."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah persegi juga termasuk persegi panjang dan belah ketupat. Sebuah belah ketupat R memiliki sudut 60° dan 120°. Persegi panjang P berukuran 4×7 cm.",
+    "pertanyaan": "Nilai klaim berikut.",
+    "options": [
+      "R bukan persegi karena tidak bersudut siku-siku",
+      "P merupakan belah ketupat",
+      "Setiap persegi memenuhi dua kelompok yang disebutkan",
+      "Tidak ada persegi panjang yang merupakan belah ketupat"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "R tidak memenuhi sudut persegi, dan P tidak memiliki empat sisi sama panjang. Persegi merupakan irisan kelompok persegi panjang dan belah ketupat, sehingga klaim terakhir salah.",
+    "clue": "Gunakan persegi sebagai contoh anggota dua kelompok.",
+    "strategy": "Irisan klasifikasi segiempat",
+    "check": "R: bukan persegi; P: bukan belah ketupat; irisan kedua kelompok adalah persegi."
+  },
+  {
+    "topic": "Bangun datar dan bangun ruang",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tumpukan kubus pada kisi 2×2 mempunyai tinggi: depan-kiri 2, depan-kanan 1, belakang-kiri 2, belakang-kanan 3. Tidak ada celah. Tampak depan memakai maksimum per kolom kiri-kanan; tampak kanan memakai maksimum per baris depan-belakang.",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "Jumlah kubus sama dengan jumlah petak tampak atas",
+      "Tampak depan memiliki tinggi 2 dan 3",
+      "Tampak kanan memiliki tinggi 2 dan 3",
+      "Tinggi tumpukan belakang-kanan dapat dikurangi menjadi 2 tanpa mengubah kedua tampak"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jumlah kubus 8 sedangkan tampak atas 4 petak. Maksimum per kolom adalah 2 dan 3; per baris juga 2 dan 3. Mengurangi satu-satunya tumpukan tinggi 3 menghilangkan tinggi 3 pada kedua tampak.",
+    "clue": "Siluet memakai maksimum, bukan jumlah.",
+    "strategy": "Konsistensi dua proyeksi",
+    "check": "2+1+2+3=8; depan [2,3]; kanan [2,3]; setelah pengurangan keduanya [2,2]."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah sudut berukuran 35°. Sudut lancip lebih kecil dari 90° dan lebih besar dari 0°.",
+    "pertanyaan": "Jenis sudut tersebut adalah ....",
+    "options": [
+      "Lancip",
+      "Siku-siku",
+      "Tumpul",
+      "Lurus"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "35° berada di antara 0° dan 90°, sehingga lancip.",
+    "clue": "Bandingkan dengan 90°.",
+    "strategy": "Klasifikasi ukuran",
+    "check": "0<35<90."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jarum panjang jam menunjuk 12 dan jarum pendek menunjuk 3 tepat pada pukul 03.00. Satu putaran jam terdiri atas 12 sela sama besar.",
+    "pertanyaan": "Berapa sudut terkecil antara kedua jarum?",
+    "options": [
+      "30°",
+      "60°",
+      "90°",
+      "180°"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Tiga sela masing-masing 30° menghasilkan 90°.",
+    "clue": "Satu sela bernilai 360° dibagi 12.",
+    "strategy": "Membaca sudut jam",
+    "check": "3×(360/12)=90."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Robot menghadap utara, lalu berputar seperempat putaran searah jarum jam. Urutan arah searah jarum jam adalah utara, timur, selatan, barat.",
+    "pertanyaan": "Ke mana robot menghadap sekarang?",
+    "options": [
+      "Utara",
+      "Timur",
+      "Selatan",
+      "Barat"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Seperempat putaran searah jarum jam dari utara menuju timur.",
+    "clue": "Maju satu arah pada urutan yang diberikan.",
+    "strategy": "Orientasi putaran",
+    "check": "Utara+90° searah jam=timur."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua sinar berlawanan bertemu pada satu pangkal dan membentuk satu garis lurus.",
+    "pertanyaan": "Berapa besar sudut lurus tersebut?",
+    "options": [
+      "45°",
+      "90°",
+      "360°",
+      "180°"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut lurus adalah setengah putaran, yaitu 180°.",
+    "clue": "Satu putaran penuh 360°.",
+    "strategy": "Makna sudut lurus",
+    "check": "360/2=180."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sudut P berukuran 110° dan sudut Q berukuran 70°.",
+    "pertanyaan": "Berapa selisih besar kedua sudut?",
+    "options": [
+      "40°",
+      "70°",
+      "180°",
+      "30°"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Selisih ukuran dihitung dengan pengurangan 110°−70°=40°.",
+    "clue": "Selisih bukan jumlah.",
+    "strategy": "Membandingkan sudut",
+    "check": "110−70=40."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu roda berputar tepat satu putaran penuh lalu berhenti pada arah awal.",
+    "pertanyaan": "Berapa besar putarannya?",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Satu putaran penuh bernilai 360°.",
+    "clue": "Kembali ke arah awal setelah satu putaran.",
+    "strategy": "Satuan putaran",
+    "check": "1 putaran=360°."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sudut lancip berada di antara 0° dan 90°. Sudut tumpul berada di antara 90° dan 180°.",
+    "pertanyaan": "Pilih semua sudut tumpul.",
+    "options": [
+      "95°",
+      "135°",
+      "90°",
+      "180°"
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "95° dan 135° berada dalam batas tumpul. 90° adalah siku-siku dan 180° adalah lurus.",
+    "clue": "Kedua batas tidak termasuk.",
+    "strategy": "Seleksi berdasarkan interval",
+    "check": "90<95<180; 90<135<180."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah tanda panah diputar dari arah awal. Seperempat putaran bernilai 90° dan setengah putaran bernilai 180°.",
+    "pertanyaan": "Pilih semua pasangan yang sesuai.",
+    "options": [
+      "Seperempat putaran — 90°",
+      "Setengah putaran — 180°",
+      "Satu putaran — 180°",
+      "Tiga perempat putaran — 270°"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Satu putaran adalah 360°. Pecahannya menghasilkan 90°, 180°, dan 270°.",
+    "clue": "Kalikan pecahan putaran dengan 360°.",
+    "strategy": "Konversi putaran",
+    "check": "360/4=90; 360/2=180; 3×360/4=270."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Empat kartu bertuliskan ukuran sudut: K=45°, L=90°, M=120°, N=180°.",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "K adalah sudut lancip",
+      "L adalah sudut tumpul",
+      "M adalah sudut tumpul",
+      "N adalah satu putaran penuh"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "45° lancip, 90° siku-siku, 120° tumpul, dan 180° setengah putaran.",
+    "clue": "Gunakan 90° dan 180° sebagai patokan.",
+    "strategy": "Memeriksa klasifikasi",
+    "check": "B,S,B,S."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Jarum jam memiliki 12 sela sama besar dalam satu putaran 360°. Pada pukul tepat, jarum menit menunjuk 12.",
+    "pertanyaan": "Nilai pernyataan berikut tentang sudut terkecil jarum.",
+    "options": [
+      "Pukul 06.00 membentuk 90°",
+      "Pukul 12.00 membentuk 0°",
+      "Pukul 03.00 membentuk 180°",
+      "Pukul 09.00 membentuk 90°"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Pukul 6 membentuk 180°, pukul 12 kedua jarum berhimpit, pukul 3 dan 9 membentuk 90°.",
+    "clue": "Pilih sudut yang lebih kecil dari dua sudut di pusat jam.",
+    "strategy": "Membandingkan posisi jarum",
+    "check": "06:180;12:0;03:90;09:90."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "A, O, dan B terletak segaris dengan O di antara A dan B. Sinar OC membagi sudut AOB. Sudut AOC=65°.",
+    "pertanyaan": "Berapa besar sudut COB?",
+    "options": [
+      "25°",
+      "115°",
+      "65°",
+      "125°"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Kedua sudut berpelurus sehingga jumlahnya 180°. Sudut COB=180°−65°=115°.",
+    "clue": "Gunakan jumlah sudut lurus.",
+    "strategy": "Sudut berpelurus",
+    "check": "65+115=180."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua sinar membentuk sudut siku-siku. Sinar ketiga di dalamnya membagi sudut itu menjadi 28° dan x°.",
+    "pertanyaan": "Nilai x adalah ....",
+    "options": [
+      "152°",
+      "72°",
+      "118°",
+      "62°"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah kedua bagian 90°, jadi x=90−28=62°.",
+    "clue": "Seluruh sudut adalah siku-siku.",
+    "strategy": "Sudut berpenyiku",
+    "check": "28+62=90."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua garis lurus berpotongan di O. Salah satu sudutnya 47°. Sudut x tepat berhadapan dengannya, bukan bersebelahan.",
+    "pertanyaan": "Berapa besar x?",
+    "options": [
+      "47°",
+      "133°",
+      "43°",
+      "94°"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut bertolak belakang pada dua garis berpotongan sama besar.",
+    "clue": "Berhadapan berbeda dengan berpelurus.",
+    "strategy": "Sudut bertolak belakang",
+    "check": "x=47°; sudut sebelahnya 133°."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah segitiga mempunyai dua sudut 55° dan 65°. Jumlah sudut dalam segitiga 180°.",
+    "pertanyaan": "Berapa sudut ketiganya?",
+    "options": [
+      "120°",
+      "70°",
+      "60°",
+      "80°"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut ketiga 180−55−65=60°.",
+    "clue": "Kurangi jumlah dua sudut dari 180°.",
+    "strategy": "Jumlah sudut segitiga",
+    "check": "55+65+60=180."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Segitiga sama kaki memiliki dua sudut alas sama besar. Sudut puncaknya 40°.",
+    "pertanyaan": "Berapa besar setiap sudut alasnya?",
+    "options": [
+      "40°",
+      "70°",
+      "140°",
+      "80°"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Sisa sudut 180−40=140° dibagi sama menjadi 70° untuk setiap sudut alas.",
+    "clue": "Sisa sudut dibagi menjadi dua bagian sama.",
+    "strategy": "Simetri sudut segitiga",
+    "check": "40+70+70=180."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah segiempat mempunyai tiga sudut 90°, 85°, dan 110°. Jumlah sudut dalam segiempat 360°.",
+    "pertanyaan": "Berapa sudut keempat?",
+    "options": [
+      "65°",
+      "85°",
+      "95°",
+      "75°"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah tiga sudut 285°. Sudut terakhir 360−285=75°.",
+    "clue": "Jangan memakai jumlah sudut segitiga.",
+    "strategy": "Jumlah sudut segiempat",
+    "check": "90+85+110+75=360."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Robot menghadap timur. Ia berputar 90° berlawanan arah jarum jam, lalu 180° searah jarum jam. Urutan searah jarum jam: utara, timur, selatan, barat.",
+    "pertanyaan": "Ke arah mana robot akhirnya menghadap?",
+    "options": [
+      "Utara",
+      "Timur",
+      "Selatan",
+      "Barat"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dari timur berputar 90° berlawanan jam menjadi utara. Dari utara berputar 180° menjadi selatan.",
+    "clue": "Kerjakan putaran satu per satu.",
+    "strategy": "Komposisi putaran",
+    "check": "Timur→utara→selatan; putaran bersih 90° searah jam."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada pukul 02.30, jarum menit menunjuk angka 6. Jarum pendek bergerak terus dengan kecepatan 30° per jam dari angka 12.",
+    "pertanyaan": "Berapa sudut terkecil antara kedua jarum?",
+    "options": [
+      "105°",
+      "120°",
+      "90°",
+      "75°"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jarum pendek berada 2,5×30=75° dari 12. Jarum menit berada 180°. Selisihnya 105°.",
+    "clue": "Jarum pendek tidak tetap di angka 2 pada menit ke-30.",
+    "strategy": "Posisi jarum kontinu",
+    "check": "180−(2×30+30×0,5)=105."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pangkal busur derajat diletakkan tepat. Sinar awal mengarah ke kanan dan berada pada 0° skala dalam. Sinar kedua melewati tanda yang bertuliskan 50° pada skala dalam dan 130° pada skala luar.",
+    "pertanyaan": "Besar sudut yang dibaca dengan benar adalah ....",
+    "options": [
+      "180°",
+      "130°",
+      "80°",
+      "50°"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Pembacaan harus mengikuti skala yang nolnya berimpit dengan sinar awal, yaitu skala dalam 50°.",
+    "clue": "Mulai dari nol pada sinar awal.",
+    "strategy": "Diagnosis dua skala busur",
+    "check": "Skala dalam: awal 0°, akhir 50°, selisih 50°."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga sudut tak bertumpang tindih mengelilingi satu titik: 100°, 145°, dan x°. Ketiganya menutup satu putaran penuh.",
+    "pertanyaan": "Berapa nilai x?",
+    "options": [
+      "65°",
+      "115°",
+      "125°",
+      "245°"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut satu titik berjumlah 360°, sehingga x=360−100−145=115°.",
+    "clue": "Satu titik penuh bukan sudut lurus.",
+    "strategy": "Sudut satu putaran",
+    "check": "100+145+115=360."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua garis sejajar dipotong sebuah garis. Sudut P di perpotongan pertama dan Q di perpotongan kedua berada pada posisi sehadap. P=72°.",
+    "pertanyaan": "Berapa nilai Q?",
+    "options": [
+      "18°",
+      "108°",
+      "72°",
+      "144°"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut sehadap pada dua garis sejajar sama besar, sehingga Q=72°.",
+    "clue": "Posisi sehadap dan kesejajaran adalah informasi kunci.",
+    "strategy": "Sudut garis sejajar",
+    "check": "Q=P=72°."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tali dipasang sepanjang sinar OA. Tali kedua OB membentuk sudut kecil 80° terhadap OA. Yang ditanyakan adalah sudut refleks dari OA ke OB melalui jalan yang lebih panjang.",
+    "pertanyaan": "Berapa sudut refleks itu?",
+    "options": [
+      "280°",
+      "100°",
+      "260°",
+      "80°"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut refleks melengkapi 80° menjadi satu putaran, yaitu 360−80=280°.",
+    "clue": "Gunakan jalan yang lebih panjang mengelilingi titik.",
+    "strategy": "Komplemen satu putaran",
+    "check": "80+280=360; 180<280<360."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sudut P dan Q berpelurus, P=125°. Sudut R bertolak belakang dengan P pada dua garis yang sama.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Q=55°",
+      "R=125°",
+      "Q=125°",
+      "P+Q=180°"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Q=180−125=55°. R sama besar dengan P karena bertolak belakang. Jumlah P dan Q 180°.",
+    "clue": "Gunakan hubungan sesuai posisi sudut.",
+    "strategy": "Dua hubungan sudut",
+    "check": "125+55=180; R=P=125."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Jumlah sudut dalam segitiga adalah 180° dan setiap sudut harus lebih besar dari 0°.",
+    "pertanyaan": "Pilih semua daftar yang dapat menjadi tiga sudut segitiga.",
+    "options": [
+      "90°, 45°, 45°",
+      "100°, 50°, 30°",
+      "90°, 60°, 40°",
+      "0°, 90°, 90°"
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "A dan B mempunyai tiga sudut positif dengan jumlah 180°. C berjumlah 190°, sedangkan D mengandung 0° sehingga degenerat.",
+    "clue": "Periksa jumlah dan syarat positif.",
+    "strategy": "Uji kelayakan sudut",
+    "check": "A=180; B=180; C=190; D gagal positif."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Panah mula-mula menghadap utara. Arah searah jarum jam berurutan utara, timur, selatan, barat.",
+    "pertanyaan": "Pilih semua putaran yang membuat panah akhirnya menghadap barat.",
+    "options": [
+      "90° berlawanan arah jarum jam",
+      "270° searah jarum jam",
+      "180° searah jarum jam",
+      "450° berlawanan arah jarum jam"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "90° berlawanan jam dan 270° searah jam sama-sama menuju barat. 450° berlawanan jam setara 90° berlawanan jam setelah satu putaran penuh. 180° menuju selatan.",
+    "clue": "Putaran penuh tidak mengubah arah akhir.",
+    "strategy": "Kesetaraan arah putaran",
+    "check": "−90≡270≡−450 modulo 360; 180 berbeda."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah garis membentuk dua sudut bersebelahan dengan sinar pembagi. Besarnya x° dan 2x°. Keduanya menutup sudut lurus.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "x=60",
+      "Sudut yang lebih besar adalah 120°",
+      "Kedua sudut sama besar",
+      "Sudut yang lebih kecil adalah lancip"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "x+2x=180 memberi x=60. Kedua sudut adalah 60° dan 120°, jadi sudut kecil lancip dan tidak sama besar.",
+    "clue": "Gabungkan tiga bagian x.",
+    "strategy": "Perbandingan sudut berpelurus",
+    "check": "3x=180; x=60; 2x=120."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Segitiga ABC siku-siku di A dan sudut B=32°. Jumlah sudut segitiga 180°.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Sudut C=58°",
+      "Sudut B dan C berjumlah 180°",
+      "Sudut C lancip",
+      "Segitiga ABC memiliki dua sudut siku-siku"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "C=180−90−32=58°. B+C=90°, dan hanya A yang siku-siku.",
+    "clue": "Dua sudut bukan siku-siku saling melengkapi 90°.",
+    "strategy": "Sudut segitiga siku-siku",
+    "check": "90+32+58=180; 32+58=90."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua garis berpotongan menghasilkan empat sudut yang berurutan mengelilingi titik: A, B, C, D. A=68°.",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "B=68°",
+      "C=68°",
+      "D=112°",
+      "A+C=180°"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "C bertolak belakang dengan A sehingga 68°. B dan D berpelurus dengan A sehingga 112°. A+C=136°.",
+    "clue": "Sudut selang-seling di sekitar titik adalah pasangan bertolak belakang.",
+    "strategy": "Pola empat sudut",
+    "check": "[68,112,68,112]; jumlah 360."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pada pukul 04.00, satu sela angka jam 30°. Dua jarum membentuk sudut kecil dan sudut refleks.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Sudut kecilnya 120°",
+      "Sudut refleksnya 240°",
+      "Sudut kecilnya lancip",
+      "Kedua sudut berjumlah 180°"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Empat sela menghasilkan 120°, termasuk tumpul. Sudut lain 360−120=240°. Keduanya berjumlah satu putaran.",
+    "clue": "Dua jalur antara jarum melengkapi 360°.",
+    "strategy": "Sudut kecil dan refleks jam",
+    "check": "4×30=120; 360−120=240."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sudut 84° dibagi oleh sinar tepat di tengah menjadi dua sudut sama besar. Kedua kaki sudut kemudian diperpanjang tanpa mengubah arah.",
+    "pertanyaan": "Nilai pernyataan berikut.",
+    "options": [
+      "Setiap bagian besarnya 42°",
+      "Setiap bagian besarnya 168°",
+      "Memperpanjang kaki memperbesar sudut",
+      "Sudut awal tetap 84° setelah kaki diperpanjang"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Pembagian dua memberi 42°. Sudut ditentukan arah kaki, bukan panjang garis yang digambar.",
+    "clue": "Panjang kaki dan besar bukaan adalah hal berbeda.",
+    "strategy": "Pembagi sudut dan invariansi",
+    "check": "84/2=42; arah tidak berubah sehingga bukaan tetap."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada pukul 05.20, jarum menit bergerak 6° setiap menit dari angka 12. Jarum jam bergerak 30° setiap jam dan 0,5° setiap menit.",
+    "pertanyaan": "Berapa sudut terkecil antara kedua jarum?",
+    "options": [
+      "30°",
+      "50°",
+      "40°",
+      "160°"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Jarum menit di 120°. Jarum jam di 150+10=160°. Selisihnya 40°.",
+    "clue": "Tambahkan gerak jarum pendek selama 20 menit.",
+    "strategy": "Dua gerak sudut kontinu",
+    "check": "|5×30+20×0,5−20×6|=40."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Segitiga ABC sama kaki dengan AB=AC. Sisi BC diperpanjang melewati C ke D. Sudut luar ACD=130°.",
+    "pertanyaan": "Berapa sudut BAC?",
+    "options": [
+      "80°",
+      "50°",
+      "65°",
+      "100°"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut dalam C=180−130=50°. Karena AB=AC, sudut B juga 50°. Sudut A=180−100=80°.",
+    "clue": "Cari sudut dalam di C sebelum memakai kesamaan sudut alas.",
+    "strategy": "Sudut luar dan sama kaki",
+    "check": "C=B=50; A=80; 50+130=180."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sudut A dan B berpelurus. A lebih besar 24° daripada dua kali B.",
+    "pertanyaan": "Berapa besar sudut A?",
+    "options": [
+      "52°",
+      "104°",
+      "156°",
+      "128°"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "A=2B+24 dan A+B=180, sehingga 3B=156 dan B=52°. Maka A=128°.",
+    "clue": "Terjemahkan lebih besar daripada dua kali menjadi 2B+24.",
+    "strategy": "Balik hubungan sudut",
+    "check": "128+52=180; 128=2×52+24."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dari titik O, sinar OA, OB, OC, dan OD berurutan berlawanan arah jarum jam. OA dan OD berlawanan. Sudut AOB=2x°, BOC=3x°, dan COD=40°; ketiganya tidak bertumpang tindih.",
+    "pertanyaan": "Berapa besar sudut BOD pada setengah putaran tersebut?",
+    "options": [
+      "84°",
+      "124°",
+      "140°",
+      "56°"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "2x+3x+40=180 sehingga x=28. BOD=3x+40=84+40=124°.",
+    "clue": "Cari x dengan seluruh sudut lurus, lalu jumlahkan bagian yang diminta.",
+    "strategy": "Rantai sudut pada garis",
+    "check": "56+84+40=180; 84+40=124."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Segiempat memiliki sudut 80°, 100°, x°, dan y°. Diketahui x=2y. Jumlah sudutnya 360°.",
+    "pertanyaan": "Berapa selisih sudut x dan y?",
+    "options": [
+      "30°",
+      "90°",
+      "60°",
+      "120°"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "x+y=180. Karena x=2y, y=60° dan x=120°. Selisihnya 60°.",
+    "clue": "Dua sudut yang sudah diketahui menghabiskan setengah jumlah total.",
+    "strategy": "Perbandingan dengan sisa jumlah",
+    "check": "80+100+120+60=360; 120−60=60."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah segitiga memiliki tiga sudut berupa bilangan bulat derajat, semuanya lancip. Sudut terbesarnya hendak dibuat sebesar mungkin. Setiap sudut lancip kurang dari 90°.",
+    "pertanyaan": "Berapa besar maksimum sudut terbesarnya?",
+    "options": [
+      "89°",
+      "90°",
+      "88°",
+      "91°"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Bilangan bulat terbesar di bawah 90 adalah 89. Nilai ini dapat tercapai, misalnya dengan sudut 45°,46°,89° yang berjumlah 180° dan semuanya lancip.",
+    "clue": "Buktikan batas sekaligus contoh yang mencapainya.",
+    "strategy": "Batas dan konstruksi sudut",
+    "check": "Maksimum ≤89; 45+46+89=180 memberi pencapaian."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua garis sejajar dipotong satu garis transversal. Salah satu sudutnya 64°. Di setiap perpotongan, sudut bersebelahan berjumlah 180° dan sudut bertolak belakang sama besar.",
+    "pertanyaan": "Pilih semua kesimpulan yang benar.",
+    "options": [
+      "Semua delapan sudut berukuran 64° atau 116°",
+      "Ada empat sudut 64°",
+      "Sudut tumpulnya berukuran 126°",
+      "Jumlah satu sudut lancip dan satu sudut tumpul adalah 180°"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sudut lain dalam pasangan lurus adalah 116°. Kesejajaran mengulang pola di perpotongan kedua, sehingga masing-masing ukuran muncul empat kali. 64+116=180°.",
+    "clue": "Bangun pola empat sudut, lalu salin ke garis sejajar.",
+    "strategy": "Pola transversal lengkap",
+    "check": "180−64=116; 4×64+4×116=720 untuk dua titik."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Suatu segitiga memiliki sudut 2x°, 3x°, dan 4x°. Jumlah sudutnya 180°.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "x=20",
+      "Sudut terbesarnya 80°",
+      "Segitiga itu tumpul",
+      "Sudut terkecil dan terbesar berselisih 40°"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "9x=180 sehingga x=20. Sudutnya 40°,60°,80°; semuanya lancip dan selisih ekstremnya 40°.",
+    "clue": "Jumlahkan koefisien sebelum mengklasifikasikan.",
+    "strategy": "Rasio tiga sudut",
+    "check": "40+60+80=180; 80−40=40."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Di antara pukul 08.00 dan 08.30, jarum menit bergerak dari 0° ke 180° searah jarum jam dari angka 12. Jarum jam bergerak dari 240° ke 255°. Keduanya bergerak dengan kecepatan tetap.",
+    "pertanyaan": "Nilai setiap klaim tentang sudut terkecil.",
+    "options": [
+      "Pada 08.00 sudut terkecilnya 120°",
+      "Pada 08.30 sudut terkecilnya 75°",
+      "Sudut terkecil selalu berkurang sepanjang setengah jam itu",
+      "Pada 08.30 jarum jam masih tepat di angka 8"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Pada awal, sudut kecil 360−240=120°. Pada akhir 255−180=75°. Namun selisih besar awal menurun dari 240° menuju 180° terlebih dahulu, sehingga sudut kecil justru naik hingga 180° sebelum turun. Jarum jam sudah melewati angka 8.",
+    "clue": "Sudut terkecil dapat berganti sisi ketika selisih melewati 180°.",
+    "strategy": "Diagnosis perubahan sudut jam",
+    "check": "Selisih=240−5,5t; saat t=0: kecil120; t=10:175; t=30:75."
+  },
+  {
+    "topic": "Sudut",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah segitiga mempunyai sudut 50°, x°, dan y°, dengan x dan y bilangan bulat positif. Maka x+y=130°.",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "x dan y harus sama besar",
+      "Segitiga dapat siku-siku",
+      "Segitiga dapat tumpul",
+      "x dapat bernilai 130°"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Contoh x=60,y=70 membantah harus sama. x=90,y=40 memberi siku-siku; x=100,y=30 memberi tumpul. x=130 membuat y=0, melanggar sudut positif.",
+    "clue": "Uji kemungkinan dengan contoh dan cek sudut sisa.",
+    "strategy": "Argumen kemungkinan dan batas",
+    "check": "50+90+40=180; 50+100+30=180; x≤129."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel buku dipinjam:\nSenin | 12\nSelasa | 18\nRabu | 15",
+    "pertanyaan": "Pada hari apa buku paling banyak dipinjam?",
+    "options": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Ketiganya sama"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Bilangan terbesar pada tabel adalah 18, yaitu Selasa.",
+    "clue": "Bandingkan semua isi kolom jumlah.",
+    "strategy": "Membaca nilai maksimum",
+    "check": "18>15>12."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Piktogram bibit: setiap ● mewakili 4 bibit.\nCabai: ●●●\nTomat: ●●\nTerung: ●●●●",
+    "pertanyaan": "Berapa bibit tomat?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Dua simbol masing-masing mewakili empat bibit, jadi 8.",
+    "clue": "Baca nilai satu simbol.",
+    "strategy": "Menggunakan legenda piktogram",
+    "check": "2×4=8."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram batang teks penjualan roti. Setiap # bernilai 1 roti.\nKeju: #####\nCokelat: ########\nPisang: ######",
+    "pertanyaan": "Berapa selisih penjualan cokelat dan keju?",
+    "options": [
+      "3 roti",
+      "5 roti",
+      "8 roti",
+      "13 roti"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Cokelat 8 dan keju 5, sehingga selisihnya 3 roti.",
+    "clue": "Selisih berarti banyaknya kelebihan.",
+    "strategy": "Membandingkan batang teks",
+    "check": "8−5=3."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel peserta klub:\nMusik | 9\nSains | 7\nLukis | 4\nSetiap anak hanya masuk satu klub.",
+    "pertanyaan": "Berapa seluruh peserta?",
+    "options": [
+      "16",
+      "11",
+      "20",
+      "24"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah peserta adalah 9+7+4=20, tanpa anak dihitung ganda.",
+    "clue": "Jumlahkan semua baris.",
+    "strategy": "Agregasi kategori terpisah",
+    "check": "9+7+4=20."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram garis teks suhu pukul 06, 09, dan 12 berturut-turut 22°C → 25°C → 29°C.",
+    "pertanyaan": "Berapa kenaikan suhu dari pukul 06 ke pukul 12?",
+    "options": [
+      "3°C",
+      "4°C",
+      "51°C",
+      "7°C"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Suhu akhir dikurangi suhu awal menghasilkan 29−22=7°C.",
+    "clue": "Gunakan dua waktu yang diminta.",
+    "strategy": "Perubahan nilai ujung",
+    "check": "29−22=7."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel frekuensi ukuran sepatu:\nUkuran 34 | 3 siswa\nUkuran 35 | 8 siswa\nUkuran 36 | 5 siswa",
+    "pertanyaan": "Berapa siswa berukuran sepatu 36?",
+    "options": [
+      "3 siswa",
+      "5 siswa",
+      "8 siswa",
+      "36 siswa"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Baris ukuran 36 menunjukkan frekuensi 5 siswa, bukan 36 siswa.",
+    "clue": "Bedakan nilai ukuran dan jumlah pemakainya.",
+    "strategy": "Membaca baris frekuensi",
+    "check": "f(36)=5."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel pengunjung: pagi 24 orang, siang 18 orang, sore 30 orang.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Sore paling ramai",
+      "Siang paling sedikit",
+      "Pagi lebih ramai daripada sore",
+      "Pagi dan siang berjumlah 42 orang"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "30 terbesar, 18 terkecil, dan 24+18=42. Pagi tidak melebihi sore.",
+    "clue": "Periksa perbandingan dan jumlah secara terpisah.",
+    "strategy": "Membaca beberapa informasi",
+    "check": "30>24>18;24+18=42."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Piktogram hasil panen: satu ★ bernilai 5 kg.\nA: ★★\nB: ★★★\nC: ★",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Panen A 10 kg",
+      "Panen B 3 kg",
+      "Panen C 5 kg",
+      "Panen A dan C 15 kg"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "A=10, B=15, C=5 kg. Gabungan A dan C=15 kg.",
+    "clue": "Ubah jumlah simbol menjadi kilogram dahulu.",
+    "strategy": "Dekode dan gabung piktogram",
+    "check": "[2,3,1]×5=[10,15,5]."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel minuman terjual: air 16 botol, susu 12 botol, jus 8 botol.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Air paling banyak terjual",
+      "Jus lebih banyak daripada susu",
+      "Susu dan jus berjumlah 20 botol",
+      "Total penjualan 28 botol"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Air tertinggi; jus lebih sedikit dari susu. Susu+jus=20 dan total=36 botol.",
+    "clue": "Jangan melewatkan satu kategori saat mencari total.",
+    "strategy": "Verifikasi klaim tabel",
+    "check": "16>12>8;12+8=20;16+12+8=36."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Data tinggi tanaman pada minggu 1 sampai 4: 5 cm → 8 cm → 8 cm → 12 cm.",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "Tinggi turun pada minggu 3",
+      "Minggu 2 dan 3 sama tinggi",
+      "Pertambahan minggu 3 ke 4 adalah 3 cm",
+      "Tinggi minggu 4 adalah 12 cm"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Minggu 3 tetap 8 cm. Pertambahan berikutnya 12−8=4 cm, dan tinggi akhir 12 cm.",
+    "clue": "Datar berarti tetap, bukan turun.",
+    "strategy": "Membaca tren garis",
+    "check": "Selisih berturut-turut [3,0,4]."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel tiket:\nHari | Dewasa | Anak\nSabtu | 28 | 17\nMinggu | 35 | 24",
+    "pertanyaan": "Berapa total tiket anak selama dua hari?",
+    "options": [
+      "63",
+      "45",
+      "59",
+      "41"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Gunakan hanya kolom anak: 17+24=41 tiket.",
+    "clue": "Pastikan kolom sesuai kategori pertanyaan.",
+    "strategy": "Agregasi kolom tabel ganda",
+    "check": "17+24=41."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Piktogram sumbangan: ●=6 buku dan ◐=3 buku.\nKelas A: ●●◐\nKelas B: ●●●\nKelas C: ●◐",
+    "pertanyaan": "Berapa total buku sumbangan?",
+    "options": [
+      "36",
+      "42",
+      "45",
+      "48"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "A=15, B=18, C=9, sehingga total 42 buku.",
+    "clue": "Simbol setengah sudah mempunyai nilai yang diberikan.",
+    "strategy": "Piktogram simbol pecahan",
+    "check": "15+18+9=42."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram lingkaran kegiatan 80 siswa: olahraga 50%, seni 25%, membaca 15%, sisanya sains. Setiap siswa memilih satu kegiatan.",
+    "pertanyaan": "Berapa siswa memilih sains?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "20"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Persentase sains=100−50−25−15=10%. Sepuluh persen dari 80 adalah 8.",
+    "clue": "Cari persentase yang belum tercantum.",
+    "strategy": "Bagian sisa diagram lingkaran",
+    "check": "0,10×80=8;40+20+12+8=80."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram garis jumlah pembaca: Januari 40 → Februari 55 → Maret 50 → April 70.",
+    "pertanyaan": "Pada pasangan bulan berurutan mana kenaikan terbesar terjadi?",
+    "options": [
+      "Januari–Februari",
+      "Februari–Maret",
+      "Maret–April",
+      "Semua sama"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Perubahannya +15, −5, dan +20. Kenaikan terbesar +20 terjadi Maret–April.",
+    "clue": "Bandingkan kenaikan, bukan tinggi akhir saja.",
+    "strategy": "Membaca selisih berurutan",
+    "check": "55−40=15;50−55=−5;70−50=20."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel stok dan terjual:\nPensil | stok 45 | terjual 28\nPulpen | stok 32 | terjual 19\nPenghapus | stok 25 | terjual 16\nTidak ada penambahan atau kehilangan barang.",
+    "pertanyaan": "Barang mana memiliki sisa paling banyak?",
+    "options": [
+      "Pulpen",
+      "Penghapus",
+      "Semua sama",
+      "Pensil"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sisa pensil 17, pulpen 13, dan penghapus 9. Pensil paling banyak.",
+    "clue": "Hitung stok dikurangi penjualan setiap barang.",
+    "strategy": "Kolom turunan tabel",
+    "check": "45−28=17;32−19=13;25−16=9."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel warna pilihan 40 anak: merah 12, biru 16, hijau 8, kuning 4. Setiap anak memilih satu warna.",
+    "pertanyaan": "Berapa persen anak memilih biru?",
+    "options": [
+      "16%",
+      "40%",
+      "25%",
+      "60%"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Bagian biru=16/40=0,4=40%.",
+    "clue": "Gunakan total anak sebagai penyebut.",
+    "strategy": "Frekuensi menjadi persentase",
+    "check": "16/40×100=40."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram batang teks memperlihatkan nilai akhir dengan sumbu mulai dari 50, bukan 0. Batang A berakhir di 60 dan B berakhir di 70.",
+    "pertanyaan": "Pernyataan perbandingan nilai yang benar adalah ....",
+    "options": [
+      "Nilai B dua kali nilai A",
+      "Nilai B tiga kali nilai A",
+      "Nilai B lebih besar 10 daripada A",
+      "Nilai A setengah nilai B"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Nilai dibaca pada ujung batang, yaitu 60 dan 70. Selisihnya 10. Panjang gambar di atas 50 bukan nilai total.",
+    "clue": "Perhatikan titik awal sumbu yang dipotong.",
+    "strategy": "Diagnosis sumbu terpotong",
+    "check": "70−60=10;70/60=7/6, bukan 2."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel perjalanan:\nBus P: berangkat 07.10, tiba 08.00\nBus Q: berangkat 07.25, tiba 08.10\nBus R: berangkat 07.40, tiba 08.35\nSemua waktu pada hari yang sama.",
+    "pertanyaan": "Bus mana memiliki waktu perjalanan paling singkat?",
+    "options": [
+      "Bus Q",
+      "Bus P",
+      "Bus R",
+      "Semua sama"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Lama perjalanan P=50 menit, Q=45 menit, R=55 menit. Q tersingkat.",
+    "clue": "Waktu tiba paling awal belum tentu durasi tersingkat.",
+    "strategy": "Membandingkan interval dalam tabel",
+    "check": "P50;Q45;R55; minimum45."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel nilai ulangan:\nNilai 6 | 4 siswa\nNilai 7 | 7 siswa\nNilai 8 | 6 siswa\nNilai 9 | 3 siswa",
+    "pertanyaan": "Berapa siswa mendapat nilai sekurang-kurangnya 8?",
+    "options": [
+      "6",
+      "17",
+      "3",
+      "9"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sekurang-kurangnya 8 berarti 8 atau 9. Jumlahnya 6+3=9 siswa.",
+    "clue": "Nilai batas ikut dihitung.",
+    "strategy": "Frekuensi ambang inklusif",
+    "check": "f(8)+f(9)=6+3=9."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel pemilih ketua: A=18 suara, B=15 suara, C=x suara. Total suara sah 50 dan setiap suara hanya untuk satu calon.",
+    "pertanyaan": "Berapa nilai x?",
+    "options": [
+      "15",
+      "17",
+      "18",
+      "33"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Suara C adalah sisa total, yaitu 50−18−15=17.",
+    "clue": "Gunakan total untuk melengkapi sel hilang.",
+    "strategy": "Balik jumlah tabel",
+    "check": "18+15+17=50."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram lingkaran hobi 72 anak: sektor musik 120°, olahraga 150°, dan menggambar 90°. Semua pilihan saling terpisah.",
+    "pertanyaan": "Berapa anak yang memilih musik?",
+    "options": [
+      "24",
+      "30",
+      "18",
+      "36"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Musik menempati 120/360=1/3 lingkaran. Sepertiga dari 72 adalah 24.",
+    "clue": "Bandingkan sudut sektor dengan satu putaran.",
+    "strategy": "Sudut sektor menjadi jumlah",
+    "check": "72×120/360=24;24+30+18=72."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel hasil dua regu:\nPutaran | Regu A | Regu B\n1 | 14 | 18\n2 | 21 | 16\n3 | 17 | 20",
+    "pertanyaan": "Berapa selisih total skor kedua regu?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Total A=52 dan B=54, selisih 2 poin.",
+    "clue": "Jumlahkan skor per regu sebelum membandingkan.",
+    "strategy": "Agregasi tabel perbandingan",
+    "check": "14+21+17=52;18+16+20=54;54−52=2."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel pengumpulan sampah:\nKertas: Senin 12 kg, Selasa 18 kg\nPlastik: Senin 10 kg, Selasa 8 kg",
+    "pertanyaan": "Pilih semua kesimpulan yang benar.",
+    "options": [
+      "Kertas meningkat 6 kg",
+      "Plastik meningkat 2 kg",
+      "Total Selasa 26 kg",
+      "Total Senin lebih besar daripada Selasa"
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Kertas naik 6, plastik turun 2. Total Senin 22 dan Selasa 26, sehingga Selasa lebih besar.",
+    "clue": "Pisahkan perubahan kategori dan total harian.",
+    "strategy": "Perbandingan lintas baris dan kolom",
+    "check": "18−12=6;8−10=−2;18+8=26;12+10=22."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Piktogram kunjungan: satu ■=10 orang dan satu ▨=5 orang.\nMuseum: ■■■▨\nKebun: ■■\nAkuarium: ■■▨",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Museum dikunjungi 35 orang",
+      "Akuarium dikunjungi 25 orang",
+      "Total ketiga tempat 80 orang",
+      "Kebun lebih ramai daripada akuarium"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Museum 35, kebun 20, akuarium 25. Total 80 dan kebun lebih sepi daripada akuarium.",
+    "clue": "Hitung setengah simbol dengan nilai 5.",
+    "strategy": "Interpretasi piktogram gabungan",
+    "check": "35+20+25=80;20<25."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel kehadiran:\nKelas A: 30 terdaftar, 27 hadir\nKelas B: 25 terdaftar, 23 hadir\nKelas C: 20 terdaftar, 18 hadir",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kelas A memiliki 3 siswa tidak hadir",
+      "Kelas B memiliki 2 siswa tidak hadir",
+      "Jumlah tidak hadir seluruhnya 7 siswa",
+      "Jumlah hadir seluruhnya 75 siswa"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Tidak hadir A=3, B=2, C=2 sehingga total 7. Yang hadir 27+23+18=68, bukan 75.",
+    "clue": "Jumlah terdaftar berbeda dari jumlah hadir.",
+    "strategy": "Melengkapi selisih tabel kehadiran",
+    "check": "30+25+20=75;27+23+18=68;75−68=7."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Data penjualan harian: Senin 20, Selasa 25, Rabu 25, Kamis 15, Jumat 30 barang.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Tidak ada perubahan dari Selasa ke Rabu",
+      "Penurunan terbesar terjadi dari Rabu ke Kamis",
+      "Jumat memiliki penjualan tertinggi",
+      "Penjualan selalu meningkat"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Selasa dan Rabu sama. Satu-satunya penurunan adalah 10 pada Rabu–Kamis. Jumat 30 tertinggi. Adanya penurunan membantah selalu meningkat.",
+    "clue": "Amati setiap pasangan hari berurutan.",
+    "strategy": "Membaca bentuk tren",
+    "check": "Perubahan [5,0,−10,15]; maksimum nilai30."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel kendaraan yang lewat: sepeda 12, motor 30, mobil 18. Satu kendaraan masuk tepat satu kategori.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Jumlah kendaraan 60",
+      "Motor merupakan setengah dari total",
+      "Mobil lebih sedikit daripada sepeda",
+      "Sepeda merupakan 30% dari total"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Total 60. Motor 30/60=50%, mobil 18>12, dan sepeda 12/60=20%.",
+    "clue": "Gunakan total sebagai dasar persentase.",
+    "strategy": "Frekuensi dan proporsi",
+    "check": "12+30+18=60;30/60=0,5;12/60=0,2."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel buku:\nRak A: cerita 14, ilmu 6\nRak B: cerita 9, ilmu 11",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "Rak A berisi 20 buku",
+      "Rak B berisi 18 buku",
+      "Buku cerita seluruhnya 23",
+      "Buku ilmu seluruhnya 19"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Masing-masing rak berisi 20. Cerita=14+9=23 dan ilmu=6+11=17.",
+    "clue": "Jumlah baris untuk rak, jumlah kolom untuk jenis.",
+    "strategy": "Dua arah penjumlahan tabel",
+    "check": "14+6=20;9+11=20;14+9=23;6+11=17."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Diagram lingkaran hasil survei: jalan kaki 25%, sepeda 35%, bus 40%. Ada 60 responden dan setiap responden memilih satu cara berangkat.",
+    "pertanyaan": "Nilai klaim berikut.",
+    "options": [
+      "Pemakai bus 40 orang",
+      "Pejalan kaki 15 orang",
+      "Pemakai sepeda 21 orang",
+      "Pejalan kaki lebih banyak daripada pemakai bus"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jumlah masing-masing adalah 15,21,24. Angka persentase 40 bukan jumlah pemakai bus.",
+    "clue": "Kalikan persentase dengan 60.",
+    "strategy": "Menghindari persentase sebagai frekuensi",
+    "check": "0,25×60=15;0,35×60=21;0,40×60=24."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Diagram garis persediaan air pada akhir hari: Senin 100 L, Selasa 80 L, Rabu 90 L, Kamis 60 L. Data hanya menunjukkan persediaan akhir, bukan air masuk atau keluar secara terpisah.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Persediaan Selasa turun 20 L dari Senin",
+      "Air yang dipakai Selasa pasti tepat 20 L",
+      "Persediaan naik 10 L pada Rabu dibanding Selasa",
+      "Persediaan Kamis lebih tinggi daripada Rabu"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Perubahan persediaan adalah −20,+10,−30 L. Pemakaian tepat tidak diketahui karena mungkin juga ada air masuk.",
+    "clue": "Perubahan bersih tidak selalu sama dengan pemakaian.",
+    "strategy": "Batas kesimpulan diagram",
+    "check": "80−100=−20;90−80=10;60−90=−30; arus masuk tidak tersedia."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel peserta yang boleh mengikuti dua klub:\nHanya sains | 14\nHanya seni | 9\nKeduanya | 6\nTidak keduanya | 3\nKeempat baris tidak saling tumpang tindih.",
+    "pertanyaan": "Berapa peserta yang mengikuti klub sains?",
+    "options": [
+      "14",
+      "20",
+      "23",
+      "29"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Peserta sains mencakup hanya sains dan keduanya, sehingga 14+6=20. Baris keduanya tidak boleh diabaikan.",
+    "clue": "Mengikuti sains tidak berarti hanya sains.",
+    "strategy": "Membaca tabel irisan",
+    "check": "Sains=14+6=20; total32."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Piktogram donasi: kelas P menampilkan 3 simbol penuh; kelas Q menampilkan 2 simbol penuh dan 1 simbol setengah. Total donasi kedua kelas 66 buku. Semua simbol penuh bernilai sama; simbol setengah bernilai separuhnya.",
+    "pertanyaan": "Berapa buku yang diwakili satu simbol penuh?",
+    "options": [
+      "6",
+      "10",
+      "11",
+      "12"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Total simbol setara 3+2,5=5,5. Nilai satu simbol adalah 66/5,5=12 buku.",
+    "clue": "Gabungkan simbol menjadi banyak simbol penuh ekuivalen.",
+    "strategy": "Balik legenda piktogram",
+    "check": "3×12+2,5×12=36+30=66."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel hasil tes:\nKelas A | 18 lulus dari 20 peserta\nKelas B | 24 lulus dari 30 peserta\nKelas C | 14 lulus dari 16 peserta",
+    "pertanyaan": "Kelas mana memiliki persentase kelulusan tertinggi?",
+    "options": [
+      "Kelas A",
+      "Kelas B",
+      "Kelas C",
+      "Ketiganya sama"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Persentase A=90%, B=80%, C=87,5%. Jumlah lulus terbesar tidak sama dengan persentase terbesar.",
+    "clue": "Bandingkan rasio lulus terhadap peserta.",
+    "strategy": "Normalisasi perbandingan tabel",
+    "check": "18/20=0,9;24/30=0,8;14/16=0,875."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel tiket dua pertunjukan:\nPagi: anak 24, dewasa 16\nSore: anak 18, dewasa 22\nHarga tiket anak Rp5.000 dan dewasa Rp8.000. Semua tiket dibayar penuh.",
+    "pertanyaan": "Berapa selisih pendapatan sore dan pagi?",
+    "options": [
+      "Rp0",
+      "Rp30.000",
+      "Rp18.000",
+      "Rp48.000"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Pendapatan pagi 24×5.000+16×8.000=248.000. Sore 18×5.000+22×8.000=266.000. Selisih 18.000.",
+    "clue": "Jumlah penonton sama belum tentu pendapatannya sama.",
+    "strategy": "Pembobotan frekuensi dengan harga",
+    "check": "266000−248000=18000; perubahan −6 anak+6 dewasa memberi 6×3000=18000."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel jumlah paket:\nGudang A: pagi x, sore 18, total 45\nGudang B: pagi 16, sore y, total 40\nTidak ada paket yang dicatat dua kali.",
+    "pertanyaan": "Berapa total paket pada pagi hari?",
+    "options": [
+      "40",
+      "43",
+      "45",
+      "51"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "x=45−18=27. Total pagi x+16=43. Nilai y tidak diperlukan untuk pertanyaan, tetapi y=24.",
+    "clue": "Lengkapi sel yang diperlukan dari jumlah barisnya.",
+    "strategy": "Rekonstruksi tabel sebagian",
+    "check": "27+18=45;16+24=40;pagi27+16=43;sore42;total85."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram lingkaran pilihan 120 siswa mula-mula: A 40%, B 35%, C 25%. Kemudian 12 siswa pindah pilihan dari A ke C; tidak ada perpindahan lain dan jumlah siswa tetap.",
+    "pertanyaan": "Berapa besar sudut sektor C setelah perpindahan?",
+    "options": [
+      "90°",
+      "108°",
+      "120°",
+      "126°"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "C mula-mula 30 siswa, lalu menjadi 42. Sudut barunya 42/120×360=126°.",
+    "clue": "Ubah persentase menjadi jumlah sebelum memindahkan siswa.",
+    "strategy": "Memperbarui diagram lingkaran",
+    "check": "C=0,25×120+12=42;42×3=126; sektor A108+B126+C126=360."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel pengiriman:\nSenin: dikirim 40, tepat waktu 36\nSelasa: dikirim 50, tepat waktu 44\nRabu: dikirim 30, tepat waktu 27\nSetiap kiriman yang tidak tepat waktu dinyatakan terlambat.",
+    "pertanyaan": "Pilih semua kesimpulan yang benar.",
+    "options": [
+      "Total kiriman terlambat 13",
+      "Persentase tepat waktu Senin dan Rabu sama",
+      "Selasa memiliki persentase tepat waktu tertinggi",
+      "Selasa memiliki jumlah tepat waktu terbesar"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Terlambat 4+6+3=13. Senin dan Rabu 90%, Selasa 88%. Selasa jumlah tepat waktunya terbesar, yaitu 44.",
+    "clue": "Pisahkan ukuran jumlah dan persentase.",
+    "strategy": "Jumlah versus keberhasilan relatif",
+    "check": "36/40=27/30=0,9;44/50=0,88;120−107=13."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel kunjungan perpustakaan mencatat kunjungan, bukan orang unik: Senin 35, Selasa 40, Rabu 25. Orang yang sama boleh berkunjung beberapa hari, tetapi paling banyak sekali setiap hari.",
+    "pertanyaan": "Pilih semua pernyataan yang pasti benar.",
+    "options": [
+      "Total kunjungan 100",
+      "Jumlah orang unik pasti 100",
+      "Jumlah orang unik sedikitnya 40",
+      "Jumlah orang unik paling banyak 100"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Kunjungan total 100. Karena Selasa ada 40 kunjungan dari orang berbeda pada hari itu, orang unik sedikitnya 40. Batas atas 100 tercapai bila tidak ada pengunjung berulang. Jumlah tepat tidak diketahui.",
+    "clue": "Satu orang dapat muncul pada beberapa baris hari.",
+    "strategy": "Batas jumlah individu unik",
+    "check": "40≤orang unik≤35+40+25=100; batas bawah tercapai bila pengunjung Senin dan Rabu bagian dari 40 orang Selasa."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel survei:\nKelompok X: suka produk 18 dari 20 responden\nKelompok Y: suka produk 24 dari 40 responden\nTidak ada responden yang masuk dua kelompok.",
+    "pertanyaan": "Nilai klaim berikut.",
+    "options": [
+      "Proporsi penyuka pada X lebih besar daripada Y",
+      "Jumlah penyuka pada Y lebih besar daripada X",
+      "Proporsi gabungan adalah rata-rata sederhana 90% dan 60%, yaitu 75%",
+      "Semua 60 responden menyukai produk"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "X=90%, Y=60%, tetapi Y memiliki 24 penyuka versus X 18. Proporsi gabungan 42/60=70%, bukan 75%, karena ukuran kelompok berbeda.",
+    "clue": "Untuk gabungan, jumlahkan pembilang dan penyebut.",
+    "strategy": "Diagnosis agregasi persentase",
+    "check": "18+24=42;20+40=60;42/60=70%."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel saldo akhir celengan: hari 1 Rp20.000, hari 2 Rp25.000, hari 3 Rp22.000. Pada hari 2 dan 3 uang dapat ditambah atau diambil. Tidak ada informasi terpisah tentang jumlah masuk dan keluar.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Pada hari 2 uang masuk pasti tepat Rp5.000",
+      "Perubahan bersih hari 1 ke hari 2 adalah +Rp5.000",
+      "Pada hari 3 tidak mungkin ada uang masuk",
+      "Saldo akhir hari 3 lebih besar Rp2.000 daripada hari 1"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Perubahan bersih diketahui, tetapi aliran masuk dan keluar tidak dapat dipastikan. Hari 3 bisa menerima uang sekaligus mengambil lebih banyak. Saldo akhir 22.000−20.000=2.000 lebih besar dari awal.",
+    "clue": "Bedakan perubahan saldo dan transaksi masuk.",
+    "strategy": "Batas informasi tabel saldo",
+    "check": "25000−20000=5000;22000−25000=−3000;22000−20000=2000."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jumlah buku yang dibaca tiga anak adalah 4, 6, dan 8 buku.",
+    "pertanyaan": "Berapa rata-rata buku yang dibaca?",
+    "options": [
+      "6 buku",
+      "8 buku",
+      "9 buku",
+      "18 buku"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah 18 dibagi tiga anak menghasilkan 6 buku.",
+    "clue": "Bagi jumlah data dengan banyak data.",
+    "strategy": "Rata-rata langsung",
+    "check": "(4+6+8)/3=6."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data panjang pita yang sudah diurutkan: 3, 5, 7, 9, 12 cm.",
+    "pertanyaan": "Berapa median data itu?",
+    "options": [
+      "5 cm",
+      "9 cm",
+      "7 cm",
+      "12 cm"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Lima data memiliki nilai tengah pada urutan ketiga, yaitu 7 cm.",
+    "clue": "Cari posisi tengah, bukan jumlah tengah.",
+    "strategy": "Median banyak data ganjil",
+    "check": "Posisi (5+1)/2=3; data ke-3=7."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data ukuran kaus: S, M, M, L, M, S.",
+    "pertanyaan": "Apa modus ukuran kaus?",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "Tidak ada"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "M muncul tiga kali, S dua kali, dan L sekali. Modus adalah M.",
+    "clue": "Modus adalah kategori paling sering muncul.",
+    "strategy": "Modus data kategori",
+    "check": "f(S)=2;f(M)=3;f(L)=1."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Empat nilai sudah terurut: 4, 6, 8, 10.",
+    "pertanyaan": "Berapa mediannya?",
+    "options": [
+      "6",
+      "8",
+      "14",
+      "7"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Untuk empat data, median adalah rata-rata data kedua dan ketiga: (6+8)/2=7.",
+    "clue": "Banyak data genap mempunyai dua nilai tengah.",
+    "strategy": "Median banyak data genap",
+    "check": "(6+8)/2=7."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lima kotak berisi total 35 kelereng. Rata-rata adalah jumlah seluruh kelereng dibagi banyak kotak.",
+    "pertanyaan": "Berapa rata-rata isi tiap kotak?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "35"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "35 kelereng dibagi 5 kotak menghasilkan rata-rata 7 kelereng.",
+    "clue": "Isi setiap kotak tidak harus sama agar rata-ratanya dapat dihitung.",
+    "strategy": "Rata-rata dari total",
+    "check": "35/5=7."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data skor: 2, 4, 4, 5, 7. Modus adalah nilai yang paling sering muncul.",
+    "pertanyaan": "Nilai berapa yang menjadi modus?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "7"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Nilai 4 muncul dua kali, sedangkan semua nilai lain sekali.",
+    "clue": "Hitung frekuensi, bukan nilai terbesar.",
+    "strategy": "Modus numerik",
+    "check": "f(4)=2>f(2)=f(5)=f(7)=1."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Data terurut: 2, 3, 3, 4, 8.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Median 3",
+      "Modus 3",
+      "Rata-rata 4",
+      "Rata-rata 8"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Nilai ketiga 3 dan nilai paling sering 3. Jumlah data 20 sehingga rata-ratanya 4.",
+    "clue": "Ketiga ukuran pemusatan dapat berbeda.",
+    "strategy": "Membedakan tiga ukuran",
+    "check": "sum20;n5;mean4;median3;mode3."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Empat anak masing-masing membawa 6, 6, 6, dan 6 pensil.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Rata-rata 6",
+      "Median 6",
+      "Modus 6",
+      "Jumlah seluruh pensil 6"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Karena semua data sama, ketiga ukuran bernilai 6. Jumlah seluruh pensil 24.",
+    "clue": "Bedakan total dan rata-rata.",
+    "strategy": "Data konstan",
+    "check": "sum24;mean24/4=6;median(6+6)/2=6;mode6."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Data terurut: 1, 2, 2, 3, 7.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Median data adalah 2",
+      "Modus data adalah 7",
+      "Jumlah seluruh nilai data adalah 15",
+      "Rata-rata data adalah 5"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Median dan modus 2. Total 15 sehingga rata-rata 3, bukan 5.",
+    "clue": "Nilai paling besar belum tentu modus.",
+    "strategy": "Verifikasi ringkasan data",
+    "check": "1+2+2+3+7=15;15/5=3."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Data waktu tunggu terurut: 4, 6, 8, 10 menit.",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "Median adalah 6 menit",
+      "Rata-rata adalah 7 menit",
+      "Median adalah 7 menit",
+      "Jumlah waktu tunggu adalah 7 menit"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Rata-rata 28/4=7, median (6+8)/2=7, dan total 28 menit.",
+    "clue": "Median genap perlu merata-ratakan dua nilai tengah.",
+    "strategy": "Rata-rata dan median genap",
+    "check": "sum28;mean7;median7."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data tinggi bibit belum terurut: 12, 7, 10, 15, 8 cm.",
+    "pertanyaan": "Berapa median tinggi bibit?",
+    "options": [
+      "7 cm",
+      "8 cm",
+      "12 cm",
+      "10 cm"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Urutannya 7,8,10,12,15. Nilai tengah adalah 10 cm.",
+    "clue": "Urutkan sebelum mencari posisi tengah.",
+    "strategy": "Pengurutan untuk median",
+    "check": "sorted=[7,8,10,12,15];median10."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rata-rata nilai empat kuis adalah 8. Tiga nilai yang diketahui adalah 7, 9, dan 8.",
+    "pertanyaan": "Berapa nilai kuis yang belum diketahui?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Total empat nilai 4×8=32. Tiga nilai berjumlah 24, jadi nilai sisanya 8.",
+    "clue": "Kembalikan rata-rata menjadi total.",
+    "strategy": "Balik rata-rata satu nilai hilang",
+    "check": "4×8−(7+9+8)=8."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel banyak saudara:\n0 saudara | 2 anak\n1 saudara | 5 anak\n2 saudara | 3 anak",
+    "pertanyaan": "Berapa rata-rata banyak saudara?",
+    "options": [
+      "1,1",
+      "1,5",
+      "2",
+      "3,3"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah saudara tertimbang 0×2+1×5+2×3=11 untuk 10 anak. Rata-ratanya 1,1.",
+    "clue": "Frekuensi menjadi pengali setiap nilai.",
+    "strategy": "Rata-rata tabel frekuensi",
+    "check": "11/(2+5+3)=1,1."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel skor: skor 5 muncul 2 kali, skor 6 muncul 3 kali, skor 8 muncul 4 kali, skor 9 muncul 1 kali.",
+    "pertanyaan": "Berapa median skor?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "7,5"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Ada 10 data. Data ke-5 adalah 6 dan ke-6 adalah 8 sehingga median (6+8)/2=7.",
+    "clue": "Gunakan frekuensi kumulatif untuk menemukan posisi tengah.",
+    "strategy": "Median tabel frekuensi genap",
+    "check": "Posisi 1–2:5;3–5:6;6–9:8;10:9;median7."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data penjualan lima hari: 8, 10, 9, 11, 12 barang. Pada pencatatan ulang, angka 8 ternyata seharusnya 18.",
+    "pertanyaan": "Berapa rata-rata setelah diperbaiki?",
+    "options": [
+      "10",
+      "11",
+      "14",
+      "12"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah awal 50. Perbaikan menambah total 10 menjadi 60. Rata-rata baru 60/5=12.",
+    "clue": "Ganti satu angka, jangan menambah satu hari.",
+    "strategy": "Koreksi rata-rata",
+    "check": "(18+10+9+11+12)/5=60/5=12."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rata-rata berat 6 tas adalah 3 kg. Sebuah tas baru seberat 10 kg ditambahkan.",
+    "pertanyaan": "Berapa rata-rata berat 7 tas tersebut?",
+    "options": [
+      "3,5 kg",
+      "4 kg",
+      "6,5 kg",
+      "7 kg"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Total awal 6×3=18 kg. Setelah ditambah 10 kg, total 28 kg untuk 7 tas, sehingga rata-rata 4 kg.",
+    "clue": "Banyak data juga bertambah satu.",
+    "strategy": "Rata-rata setelah penambahan",
+    "check": "(6×3+10)/7=4."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data terurut: 4, 5, 5, 7, 9. Nilai terbesar 9 diganti menjadi 19.",
+    "pertanyaan": "Ukuran pemusatan mana yang berubah?",
+    "options": [
+      "Hanya median",
+      "Hanya modus",
+      "Hanya rata-rata",
+      "Ketiganya"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Nilai tengah tetap 5 dan nilai terbanyak tetap 5. Jumlah bertambah 10 sehingga rata-rata naik 2.",
+    "clue": "Periksa posisi, frekuensi, dan total secara terpisah.",
+    "strategy": "Dampak nilai ekstrem",
+    "check": "Mean30/5=6 menjadi40/5=8;median5;mode5."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data nilai: 6, 6, 7, 8, 8, 9. Modus adalah semua nilai yang memiliki frekuensi tertinggi.",
+    "pertanyaan": "Apa modus data tersebut?",
+    "options": [
+      "6 dan 8",
+      "7 saja",
+      "8 saja",
+      "Tidak ada karena ada dua nilai seri"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "6 dan 8 masing-masing muncul dua kali, paling banyak. Keduanya merupakan modus.",
+    "clue": "Modus tidak harus tunggal.",
+    "strategy": "Data bimodal",
+    "check": "f6=f8=2;f7=f9=1."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data terurut: 3, 5, x, 9, 11. Mediannya 7.",
+    "pertanyaan": "Berapa nilai x?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Lima data memiliki median pada posisi ketiga, yang ditempati x. Jadi x=7.",
+    "clue": "Informasi sudah terurut menentukan posisi x.",
+    "strategy": "Balik median ganjil",
+    "check": "[3,5,7,9,11] berurutan dan nilai ketiga7."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Empat kelompok masing-masing berisi sama banyak siswa. Rata-rata skor kelompok berturut-turut 60, 70, 80, dan 90.",
+    "pertanyaan": "Berapa rata-rata skor seluruh siswa?",
+    "options": [
+      "70",
+      "75",
+      "80",
+      "300"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Karena ukuran kelompok sama, rata-rata gabungan sama dengan rata-rata empat rata-rata: 300/4=75.",
+    "clue": "Kesamaan banyak anggota memungkinkan bobot sama.",
+    "strategy": "Gabungan kelompok sama besar",
+    "check": "(60+70+80+90)/4=75."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lima anak mempunyai rata-rata 12 stiker. Anak yang membawa 8 stiker pulang, sehingga tersisa empat anak.",
+    "pertanyaan": "Berapa rata-rata stiker anak yang masih ada?",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "15"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Total awal 60. Setelah 8 diambil, tersisa 52 untuk 4 anak. Rata-rata 13.",
+    "clue": "Kurangi total dan banyak anak secara bersamaan.",
+    "strategy": "Rata-rata setelah pengurangan anggota",
+    "check": "(5×12−8)/4=13."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data berat paket: 2, 3, 4, 5, 6 kg. Semua paket diberi tambahan kemasan tepat 1 kg per paket.",
+    "pertanyaan": "Berapa median berat setelah dikemas?",
+    "options": [
+      "5 kg",
+      "4 kg",
+      "6 kg",
+      "9 kg"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Data baru 3,4,5,6,7 sehingga nilai tengah 5 kg. Penambahan seragam menaikkan median sebesar tambahan tersebut.",
+    "clue": "Urutan data tidak berubah.",
+    "strategy": "Translasi semua data",
+    "check": "Median awal4;median baru4+1=5."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Data jumlah apel: 2, 4, 4, 6, 9.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Rata-rata 5",
+      "Median 4",
+      "Modus 4",
+      "Rata-rata harus merupakan salah satu nilai data"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah 25 sehingga rata-rata 5, yang justru tidak tercantum di data. Nilai tengah dan paling sering sama-sama 4.",
+    "clue": "Rata-rata boleh tidak muncul dalam daftar asli.",
+    "strategy": "Perbedaan ukuran pemusatan",
+    "check": "sum25;n5;mean5;median4;mode4."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Data terurut: 1, 3, 3, 5, 8. Setiap nilai dikalikan 2.",
+    "pertanyaan": "Pilih semua pernyataan yang benar tentang data baru.",
+    "options": [
+      "Median 6",
+      "Modus 6",
+      "Rata-rata 8",
+      "Banyak data menjadi 10"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Data baru 2,6,6,10,16, dengan total 40 dan banyak data tetap 5. Median dan modus 6, rata-rata 8.",
+    "clue": "Mengalikan nilai tidak menggandakan jumlah entri.",
+    "strategy": "Skala seragam data",
+    "check": "[1,3,3,5,8]×2=[2,6,6,10,16];40/5=8."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel nilai: 5 muncul 1 kali, 6 muncul 2 kali, 7 muncul 4 kali, 8 muncul 2 kali.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Banyak data 9",
+      "Median 7",
+      "Modus 7",
+      "Jumlah seluruh nilai data 28"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Frekuensi total 9, posisi kelima berada pada nilai 7 yang juga paling sering muncul. Jumlah tertimbang 5+12+28+16=61.",
+    "clue": "Jumlah nilai membutuhkan perkalian nilai dengan frekuensi.",
+    "strategy": "Ringkasan tabel frekuensi",
+    "check": "n=1+2+4+2=9;sum61;posisi4–7 bernilai7."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Lima data mempunyai rata-rata 10. Nilai baru yang ditambahkan adalah 16.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Jumlah lima data awal 50",
+      "Jumlah enam data 66",
+      "Rata-rata baru 11",
+      "Median baru pasti 11"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Total awal 5×10=50, total baru 66, rata-rata 11. Median tidak bisa ditentukan tanpa nilai asli.",
+    "clue": "Rata-rata saja tidak menentukan susunan data.",
+    "strategy": "Informasi yang cukup dari rata-rata",
+    "check": "66/6=11; contoh awal[10,10,10,10,10] memberi median baru10, bukan11."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Data terurut: 2, 4, 6, 8, 10. Satu nilai 6 ditambahkan.",
+    "pertanyaan": "Nilai setiap pernyataan tentang data baru.",
+    "options": [
+      "Rata-rata tetap 6",
+      "Median tetap 6",
+      "Banyak data tetap 5",
+      "Modus data baru 10"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Data baru 2,4,6,6,8,10. Total 36 dan n=6, median dari 6 dan 6, serta modus 6.",
+    "clue": "Sisipkan nilai ke posisi urutnya.",
+    "strategy": "Menambah nilai pusat",
+    "check": "36/6=6;median(6+6)/2=6;mode6."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Data warna favorit: merah, biru, biru, hijau, merah, biru. Warna tidak memiliki urutan numerik.",
+    "pertanyaan": "Tentukan Benar atau Salah.",
+    "options": [
+      "Modusnya biru",
+      "Rata-rata warna dapat dihitung dengan menjumlahkan nama warna",
+      "Biru dipilih tiga kali",
+      "Median warna harus hijau karena disebut di tengah daftar"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Biru muncul tiga kali sehingga menjadi modus. Data nominal warna tidak memiliki rata-rata numerik atau median berdasarkan urutan nama dalam daftar.",
+    "clue": "Tidak semua ukuran pemusatan sesuai untuk data kategori.",
+    "strategy": "Kesesuaian ukuran dengan jenis data",
+    "check": "f(biru)=3;merah2;hijau1; kategori tanpa urutan tidak memiliki median."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Data gaji harian dalam ribu rupiah: 50, 50, 50, 50, 300.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Rata-rata adalah 50 ribu rupiah",
+      "Median adalah 50 ribu rupiah",
+      "Modus adalah 50 ribu rupiah",
+      "Semua pekerja menerima gaji sebesar rata-rata"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jumlah 500 dan rata-rata 100. Median serta modus 50. Tidak seorang pun dalam daftar menerima tepat 100.",
+    "clue": "Satu nilai besar dapat menarik rata-rata menjauhi kebanyakan data.",
+    "strategy": "Interpretasi rata-rata dengan pencilan",
+    "check": "(4×50+300)/5=100;median50;mode50."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua kelompok memiliki total nilai sama, yaitu 120. Kelompok A terdiri atas 4 siswa dan B terdiri atas 6 siswa.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Rata-rata A adalah 30",
+      "Rata-rata B adalah 30",
+      "Rata-rata kedua kelompok pasti sama karena total sama",
+      "Rata-rata gabungan 24"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Rata-rata A=120/4=30 dan B=120/6=20. Total gabungan 240 untuk 10 siswa memberi rata-rata 24. Total sama tidak menjamin rata-rata sama ketika banyak anggota berbeda.",
+    "clue": "Jumlah total gabungan harus mencakup kedua kelompok.",
+    "strategy": "Total sama dengan penyebut berbeda",
+    "check": "A=30; B=20; gabungan=240/10=24; urutan Benar,Salah,Salah,Benar."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kelompok A terdiri atas 8 siswa dengan rata-rata nilai 75. Kelompok B terdiri atas 12 siswa dengan rata-rata nilai 85.",
+    "pertanyaan": "Berapa rata-rata nilai gabungan?",
+    "options": [
+      "80",
+      "82",
+      "81",
+      "83"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Total nilai 8×75+12×85=600+1.020=1.620 untuk 20 siswa. Rata-rata 81.",
+    "clue": "Ukuran kelompok berbeda memerlukan pembobotan.",
+    "strategy": "Rata-rata gabungan tertimbang",
+    "check": "1620/20=81."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data terurut: 2, 4, 6, x, 12, 15. Median data adalah 8 dan urutan ini benar.",
+    "pertanyaan": "Berapa rata-rata seluruh data?",
+    "options": [
+      "49/6",
+      "8",
+      "9",
+      "10"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Median (6+x)/2=8 memberi x=10. Jumlah data 49, maka rata-rata 49/6.",
+    "clue": "Gunakan median untuk menemukan x, baru hitung rata-rata.",
+    "strategy": "Balik median lalu rata-rata",
+    "check": "x=16−6=10;2+4+6+10+12+15=49;mean49/6."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lima nilai bilangan bulat berada antara 0 dan 10, termasuk batasnya. Rata-ratanya 8 dan empat nilai pertama berjumlah 31.",
+    "pertanyaan": "Berapa nilai kelima?",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "9"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Total kelima nilai 40, sehingga nilai terakhir 40−31=9. Nilai ini memenuhi batas.",
+    "clue": "Total target berasal dari banyak data dikali rata-rata.",
+    "strategy": "Nilai hilang dengan batas",
+    "check": "5×8−31=9;0≤9≤10; contoh empat nilai[7,8,8,8]."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rata-rata empat nilai ulangan Dita adalah 72. Ia ingin rata-rata lima ulangannya sedikitnya 76. Nilai ulangan kelima berupa bilangan bulat 0 sampai 100.",
+    "pertanyaan": "Berapa nilai minimum ulangan kelima yang diperlukan?",
+    "options": [
+      "76",
+      "92",
+      "88",
+      "96"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Total awal 288. Target total minimal 5×76=380, sehingga nilai kelima minimal 380−288=92.",
+    "clue": "Sedikitnya berarti total baru boleh sama dengan atau melebihi target.",
+    "strategy": "Batas minimum target rata-rata",
+    "check": "(288+92)/5=76; nilai91 memberi75,8;92≤100."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data awal 4, 5, 5, 7, 9. Satu bilangan bulat x dari 0 sampai 10 ditambahkan. Diinginkan modus tunggal data baru adalah 5 dan median data baru adalah 6.",
+    "pertanyaan": "Di antara pilihan berikut, nilai x yang memenuhi kedua syarat adalah ....",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Di antara pilihan yang tersedia, x=8 memberi urutan 4,5,5,7,8,9, median (5+7)/2=6 dan modus tunggal 5. x=7 atau 9 menciptakan modus seri, sedangkan x=5 memberi median 5. Dalam seluruh domain bilangan bulat 0 sampai 10, x=10 juga memenuhi, tetapi tidak tersedia sebagai pilihan.",
+    "clue": "Uji syarat median dan modus sekaligus.",
+    "strategy": "Rekonstruksi dengan dua syarat",
+    "check": "Solusi seluruh domain x∈{8,10}; solusi di antara opsi hanya C (x=8). x=7 atau9 membuat modus seri, x=5 median5."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tujuh nilai bilangan bulat terurut adalah 2, 3, 4, 6, a, b, 10 dengan 6≤a≤b≤10. Rata-ratanya 6.",
+    "pertanyaan": "Berapa nilai a paling kecil yang mungkin?",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Total target 42; nilai tetap berjumlah 25 sehingga a+b=17. Karena b≤10, a≥7. Pilihan a=7,b=10 memenuhi urutan dan total.",
+    "clue": "Batas atas b memberi batas bawah a.",
+    "strategy": "Optimasi data dari rata-rata",
+    "check": "42−25=17;a≥17−10=7;[2,3,4,6,7,10,10] total42."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Data terurut: 1, 2, 2, 4, 6. Satu nilai terbesar 6 diganti bilangan T dengan T>6.",
+    "pertanyaan": "Pilih semua kesimpulan yang selalu benar.",
+    "options": [
+      "Rata-rata bertambah",
+      "Median tetap 2",
+      "Modus tetap 2",
+      "Rata-rata selalu sama dengan T"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Total bertambah T−6 sehingga rata-rata naik. Nilai urutan ketiga tetap 2 dan frekuensi tertinggi tetap milik 2. Rata-rata bukan nilai maksimum T karena ada nilai lain yang lebih kecil.",
+    "clue": "Urutan dan frekuensi tidak berubah oleh penggantian ini.",
+    "strategy": "Argumen pengaruh pencilan",
+    "check": "Mean=(9+T)/5;selisih dari mean awal3 adalah(T−6)/5>0;median2;mode2."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Empat nilai bilangan bulat terurut p≤q≤r≤s memiliki median 6 dan rata-rata 7. Semua nilai berada pada rentang 0 sampai 10.",
+    "pertanyaan": "Pilih semua pernyataan yang pasti benar.",
+    "options": [
+      "q+r=12",
+      "p+s=16",
+      "p≥6",
+      "s=9"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Median memberi q+r=12 dan rata-rata memberi total 28, jadi p+s=16. Karena s≤10, p≥6. Urutan memberi q≥p≥6 dan r≥q, sehingga q=r=p=6 dan s=10.",
+    "clue": "Gabungkan jumlah pasangan luar dengan batas nilai terbesar.",
+    "strategy": "Batas dan konsistensi urutan",
+    "check": "Satu-satunya data [6,6,6,10]; q+r=12; p+s=16; p=6; s=10 sehingga D salah."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Rata-rata tiga bilangan adalah 10. Dua di antaranya 4 dan 8, sehingga bilangan ketiga dapat ditentukan.",
+    "pertanyaan": "Nilai setiap pernyataan.",
+    "options": [
+      "Bilangan ketiga adalah 18",
+      "Median ketiga bilangan adalah 10",
+      "Jumlah ketiga bilangan adalah 30",
+      "Ketiga bilangan harus sama besar karena rata-ratanya 10"
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Total 30 memberi bilangan ketiga 18. Urutan 4,8,18 memiliki median 8 dan tidak semua anggotanya sama dengan rata-rata.",
+    "clue": "Rata-rata bukan syarat semua data sama.",
+    "strategy": "Diagnosis makna rata-rata",
+    "check": "4+8+18=30;30/3=10;median8."
+  },
+  {
+    "topic": "Rata-rata, median, dan modus",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Lima bilangan bulat positif terurut memiliki median 7 dan rata-rata 7. Tidak ada syarat tentang modusnya.",
+    "pertanyaan": "Nilai klaim berikut.",
+    "options": [
+      "Semua bilangannya pasti 7",
+      "Jumlah kelima bilangan 35",
+      "Modusnya pasti tunggal dan bernilai 7",
+      "Bilangan terbesar dapat bernilai 19"
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jumlah kelima bilangan pasti 35. Contoh terurut 1,1,7,7,19 memenuhi median dan rata-rata 7, tetapi tidak semua bilangannya 7 dan modusnya tidak tunggal karena 1 dan 7 masing-masing muncul dua kali. Contoh itu juga membuktikan nilai terbesar dapat 19.",
+    "clue": "Saat membangun contoh, pertahankan urutan dan posisi median.",
+    "strategy": "Batas maksimum dengan median tetap",
+    "check": "1+1+7+7+19=35; median=7; mean=7; modus=1 dan 7; maksimum terbesar=35−(1+1+7+7)=19."
+  }
+]

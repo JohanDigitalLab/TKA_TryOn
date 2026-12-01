@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "scope": "Referensi bentuk soal dan evaluasi kecukupan bukti; bukan sumber stimulus atau jawaban paket.",
+  "local_read": [
+    "AGENTS.md",
+    "docs/materi-topik.csv baris 56",
+    "scripts/smp520-bahasa-indonesia-hots/group1.json",
+    "scripts/smp520-bahasa-indonesia-hots/group2.json",
+    "scripts/smp520-bahasa-indonesia-hots/group3.json"
+  ],
+  "csv_row56": "SMP,Kelas 9,Bahasa Indonesia,Menilai dan menanggapi,Kesesuaian judul dan isi,Kurikulum Merdeka 2026",
+  "sources": [
+    {
+      "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "accessed_at": "2026-12-01T07:17:47.474Z",
+      "http_status": 200,
+      "http_status_text": "",
+      "content_type": "application/json; charset=UTF-8",
+      "title": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+      "excerpt": "Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungki",
+      "read_evidence": "Contoh meminta penilaian slogan tentang makan ikan; pembahasannya membatasi klaim karena informasi manfaat tidak membuktikan ikan sebagai satu-satunya faktor. Juga terbaca contoh kategori fakta/opini dan pembahasan dukungan data.",
+      "utilization": "Prinsip mengevaluasi keluasan klaim terhadap bukti diterapkan secara mandiri pada judul, misalnya sebab tunggal, kepastian universal, status keputusan, dan keterwakilan fokus. Bentuk kategori mengikuti schema lokal, bukan menyalin tabel situs.",
+      "not_reused": "Tidak memakai ikan, slogan, tanah liat, stimulus, opsi, jawaban, atau pembahasan sumber sebagai isi soal."
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Akses awal sebelum penulisan berhasil; pengambilan ulang ini menyimpan HTTP dan cuplikan secara terstruktur setelah penulisan. Waktu di sini adalah waktu pengambilan ulang, bukan direkayasa sebagai akses awal.",
+    "Hanya satu endpoint internet diakses; bukan telaah seluruh bank soal daring.",
+    "Isi HTML dibaca sebagai teks. Gambar atau infografik sumber tidak diinspeksi secara visual.",
+    "Tidak dilakukan penelusuran plagiarisme global; klaim orisinalitas berarti penulisan baru tanpa menyalin konten sumber yang dibaca."
+  ]
+}

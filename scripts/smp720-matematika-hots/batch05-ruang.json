@@ -1,0 +1,1122 @@
+[
+  {
+    "kode": 1761,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Kubus memiliki rusuk 5 cm. Volumenya adalah ...",
+    "opsi": [
+      "25 cm³",
+      "75 cm³",
+      "125 cm³",
+      "150 cm³"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Volume kubus = 5³ = 125 cm³.",
+    "auditOpsi": [
+      "Salah: 25 adalah luas satu sisi.",
+      "Salah: 75 bukan 5³.",
+      "Benar: 5 × 5 × 5 = 125.",
+      "Salah: 150 adalah luas permukaan dalam cm²."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan rumus volume kubus.",
+    "signature": "ruang-kubus-rusuk-lima"
+  },
+  {
+    "kode": 1762,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Balok berukuran 8 cm × 3 cm × 4 cm mempunyai volume ...",
+    "opsi": [
+      "96 cm³",
+      "48 cm³",
+      "32 cm³",
+      "15 cm³"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "8 × 3 × 4 = 96 cm³.",
+    "auditOpsi": [
+      "Benar: ketiga dimensi dikalikan.",
+      "Salah: 48 hanya setengah volume.",
+      "Salah: 32 mengabaikan lebar 3.",
+      "Salah: 15 merupakan jumlah dimensi."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi ukuran balok.",
+    "signature": "ruang-balok-delapan-tiga-empat"
+  },
+  {
+    "kode": 1763,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Prisma tegak mempunyai alas segitiga siku-siku dengan kaki 6 cm dan 8 cm serta tinggi prisma 10 cm. Volumenya ...",
+    "opsi": [
+      "480 cm³",
+      "240 cm³",
+      "140 cm³",
+      "80 cm³"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Luas alas = 6 × 8 / 2 = 24; volume = 24 × 10 = 240 cm³.",
+    "auditOpsi": [
+      "Salah: tidak membagi luas segitiga dengan dua.",
+      "Benar: 24 × 10 = 240.",
+      "Salah: menjumlahkan kaki bukan menghitung luas alas.",
+      "Salah: 8 × 10 mengabaikan luas segitiga."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menggunakan luas alas dan tinggi.",
+    "signature": "ruang-prisma-segitiga-dasar"
+  },
+  {
+    "kode": 1764,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Limas beralas persegi sisi 6 cm memiliki tinggi tegak lurus alas 9 cm. Volumenya ...",
+    "opsi": [
+      "324 cm³",
+      "162 cm³",
+      "54 cm³",
+      "108 cm³"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Volume = (1/3) × 36 × 9 = 108 cm³.",
+    "auditOpsi": [
+      "Salah: 324 adalah volume prisma pembanding.",
+      "Salah: memakai faktor 1/2.",
+      "Salah: 6 × 9 belum menggunakan luas alas.",
+      "Benar: sepertiga 324 adalah 108."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rumus limas langsung.",
+    "signature": "ruang-limas-persegi-dasar"
+  },
+  {
+    "kode": 1765,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Tabung berjari-jari 7 cm dan tinggi 5 cm. Gunakan π = 22/7. Volumenya ...",
+    "opsi": [
+      "770 cm³",
+      "220 cm³",
+      "154 cm³",
+      "385 cm³"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "(22/7) × 49 × 5 = 770 cm³.",
+    "auditOpsi": [
+      "Benar: luas alas 154 dikali 5.",
+      "Salah: 220 memakai keliling alas kali tinggi.",
+      "Salah: 154 baru luas alas.",
+      "Salah: 385 adalah setengah volume."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi rumus tabung.",
+    "signature": "ruang-tabung-tujuh-lima"
+  },
+  {
+    "kode": 1766,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Jaring-jaring tertutup sebuah prisma segilima tegak terdiri atas ...",
+    "opsi": [
+      "1 segilima dan 5 persegi panjang",
+      "2 segilima dan 5 persegi panjang",
+      "2 segilima dan 6 persegi panjang",
+      "5 segitiga dan 1 segilima"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dua alas kongruen dan lima sisi tegak membentuk prisma segilima.",
+    "auditOpsi": [
+      "Salah: satu alas penutup kurang.",
+      "Benar: dua alas dan lima sisi tegak.",
+      "Salah: jumlah sisi tegak seharusnya lima.",
+      "Salah: ini susunan sisi limas segilima."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali sisi prisma.",
+    "signature": "ruang-prisma-segilima-jumlah-sisi"
+  },
+  {
+    "kode": 1767,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua bangun yang volumenya 64 cm³ berdasarkan ukuran yang diberikan.",
+    "opsi": [
+      "Kubus rusuk 4 cm.",
+      "Balok 8 cm × 4 cm × 2 cm.",
+      "Limas dengan luas alas 16 cm² dan tinggi 4 cm.",
+      "Prisma dengan luas alas 8 cm² dan tinggi 8 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Volume berturut-turut 64, 64, 64/3, dan 64 cm³.",
+    "auditOpsi": [
+      "Benar: 4³ = 64.",
+      "Benar: 8 × 4 × 2 = 64.",
+      "Salah: limas memerlukan faktor 1/3.",
+      "Benar: 8 × 8 = 64."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; membandingkan hasil rumus langsung.",
+    "signature": "ruang-empat-volume-enamempat"
+  },
+  {
+    "kode": 1768,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua pernyataan benar tentang jaring-jaring bangun tertutup.",
+    "opsi": [
+      "Kubus tersusun dari enam persegi kongruen.",
+      "Tabung tersusun dari dua lingkaran kongruen dan satu persegi panjang.",
+      "Kerucut tersusun dari dua lingkaran dan satu segitiga.",
+      "Limas segiempat mempunyai empat sisi tegak segitiga."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Selimut kerucut berupa juring lingkaran, bukan segitiga, dan alasnya satu lingkaran.",
+    "auditOpsi": [
+      "Benar: kubus memiliki enam sisi persegi sama ukuran.",
+      "Benar: persegi panjang membentuk selimut tabung.",
+      "Salah: kerucut memerlukan satu lingkaran dan satu juring.",
+      "Benar: setiap rusuk alas segiempat menjadi alas satu segitiga."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; identifikasi komponen jaring-jaring.",
+    "signature": "ruang-komponen-jaring-beragam"
+  },
+  {
+    "kode": 1769,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Balok berukuran 10 cm × 5 cm × 4 cm. Tentukan Benar atau Salah setiap pernyataan.",
+    "opsi": [
+      "Volumenya 200 cm³.",
+      "Luas alas 10 cm × 5 cm adalah 50 cm².",
+      "Volumenya 0,2 liter.",
+      "Volumenya 200 liter."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Volume 200 cm³; 1 liter = 1000 cm³ sehingga 200 cm³ = 0,2 liter.",
+    "auditOpsi": [
+      "Benar: 10 × 5 × 4 = 200.",
+      "Benar: 10 × 5 = 50.",
+      "Benar: 200/1000 = 0,2.",
+      "Salah: faktor konversi 1000 diabaikan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; perhitungan dasar dan konversi.",
+    "signature": "ruang-balok-konversi-liter"
+  },
+  {
+    "kode": 1770,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Kerucut mempunyai jari-jari 3 cm dan tinggi tegak 4 cm. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Luas alasnya 9π cm².",
+      "Volumenya 36π cm³.",
+      "Volumenya 12π cm³.",
+      "Garis pelukisnya 5 cm."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Volume = 9π × 4/3 = 12π dan garis pelukis = √(9+16) = 5.",
+    "auditOpsi": [
+      "Benar: π × 3² = 9π.",
+      "Salah: 36π adalah volume tabung pembanding.",
+      "Benar: sepertiga 36π = 12π.",
+      "Benar: segitiga radius-tinggi-pelukis siku-siku."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan rumus dasar kerucut.",
+    "signature": "ruang-kerucut-tiga-empat-lima"
+  },
+  {
+    "kode": 1771,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah jaring kubus terdiri atas persegi satuan berpusat A(0,0), B(1,0), C(2,0), D(3,0), E(1,1), F(1,−1). Dua persegi berbagi engsel hanya jika pusatnya berjarak 1 horizontal atau vertikal. Setelah dilipat, sisi yang berhadapan dengan E adalah ...",
+    "opsi": [
+      "A",
+      "C",
+      "D",
+      "F"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "A-B-C-D menjadi sabuk empat sisi; E dan F menutup dua ujung berlawanan pada B.",
+    "auditOpsi": [
+      "Salah: A bertetangga dengan E setelah dilipat.",
+      "Salah: C juga bertetangga dengan E.",
+      "Salah: D adalah sisi sabuk yang tetap bertetangga dengan E.",
+      "Benar: E dan F menutup arah normal berlawanan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menelusuri perubahan ketetanggaan bidang menjadi pasangan normal berlawanan, bukan mengandalkan jarak pada kertas.",
+    "signature": "ruang-net-sabuk-lawan-penutup"
+  },
+  {
+    "kode": 1772,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Enam persegi satuan berpusat (0,0),(1,0),(2,0),(0,1),(1,1),(2,1) membentuk persegi panjang 3 × 2. Engsel adalah semua sisi bersama. Siswa menyebutnya jaring kubus karena ada enam persegi. Evaluasi yang tepat ...",
+    "opsi": [
+      "Benar; jumlah enam selalu cukup.",
+      "Salah; blok 2 × 2 memaksa empat sudut sisi bertemu, tidak sesuai sudut kubus.",
+      "Salah; kubus harus memiliki delapan sisi.",
+      "Benar; luas enam satuan membuktikan dapat dilipat."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Di simpul tengah blok 2 × 2 terdapat empat sudut siku-siku berjumlah 360°, sedangkan simpul kubus hanya tiga sudut sisi. Tanpa memotong engsel, susunan ini tidak menutup menjadi kubus.",
+    "auditOpsi": [
+      "Salah: jumlah sisi perlu tetapi tidak cukup.",
+      "Benar: hambatan lokal empat sudut menjelaskan kegagalan lipatan.",
+      "Salah: delapan adalah jumlah titik sudut, bukan sisi.",
+      "Salah: kesamaan luas tidak menjamin keterlipatan."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji kecukupan syarat jumlah sisi dengan bukti geometris lokal yang membantah klaim.",
+    "signature": "ruang-net-dua-kali-tiga-kontra"
+  },
+  {
+    "kode": 1773,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Jaring prisma segitiga tegak dibuat dari tiga persegi panjang 5 × 12, 12 × 12, dan 13 × 12 cm, yang dirangkai pada sisi panjang 12 cm menjadi sabuk. Dua tutup segitiga harus dipilih. Pilihan yang menjamin tepat adalah ...",
+    "opsi": [
+      "Dua segitiga bersisi 5, 12, 13 cm.",
+      "Dua segitiga berluas 30 cm², berapa pun panjang sisinya.",
+      "Dua segitiga bersisi 5, 5, 12 cm.",
+      "Satu segitiga bersisi 5, 12, 13 cm saja."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tepi sabuk pada tiap ujung berturut-turut 5,12,13; tutup harus kongruen dengan segitiga bersisi tersebut.",
+    "auditOpsi": [
+      "Benar: ketiga tepi tutup cocok dengan tepi sabuk.",
+      "Salah: luas sama tidak menjamin panjang tepi cocok.",
+      "Salah: 5+5 < 12 sehingga segitiga itu tidak ada.",
+      "Salah: ujung kedua akan terbuka."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kecocokan panjang tepi, keberadaan segitiga, dan kecukupan dua penutup.",
+    "signature": "ruang-prisma-kecocokan-sabuk"
+  },
+  {
+    "kode": 1774,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Lembar persegi panjang 12 cm × 18 cm digulung menjadi selimut tabung tanpa tumpang tindih. Pilihan I menjadikan 12 cm sebagai keliling alas; pilihan II menjadikan 18 cm sebagai keliling. Kedua tabung diberi alas. Mana berkapasitas lebih besar?",
+    "opsi": [
+      "I, karena lebih tinggi.",
+      "Keduanya sama karena luas selimut sama.",
+      "II, dengan volume 3/2 kali I.",
+      "II, dengan volume 9/4 kali I."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "V = K²h/(4π). Rasio II/I = (18² × 12)/(12² × 18) = 3/2.",
+    "auditOpsi": [
+      "Salah: pengaruh radius kuadrat mengalahkan penurunan tinggi.",
+      "Salah: luas selimut tetap tidak berarti volume tetap.",
+      "Benar: rasio kapasitas 1,5.",
+      "Salah: 9/4 mengabaikan rasio tinggi 2/3."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan dua strategi penggulungan dengan kendala luas bahan sama dan dua dimensi berubah bersamaan.",
+    "signature": "ruang-tabung-gulung-dua-orientasi"
+  },
+  {
+    "kode": 1775,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua limas memiliki luas alas sama. Limas P memiliki tinggi tegak 12 cm. Pada limas Q, seorang siswa hanya mengukur satu rusuk sepanjang 12 cm yang tidak tegak lurus bidang alas lalu menyimpulkan volume Q sama dengan P. Penilaian tepat ...",
+    "opsi": [
+      "Pasti benar karena semua panjang 12 dapat menjadi tinggi.",
+      "Pasti salah: tinggi tegak Q kurang dari 12 cm untuk limas tak degenerat.",
+      "Pasti benar jika jumlah sisi kedua alas sama.",
+      "Tidak dapat dibandingkan karena rumus volume limas tidak memakai tinggi."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Rusuk yang diukur tidak tegak lurus bidang alas, sehingga komponen horizontalnya positif. Jika panjang komponen itu d>0, tinggi Q=√(144−d²)<12. Dengan luas alas sama, volume Q lebih kecil daripada P.",
+    "auditOpsi": [
+      "Salah: tinggi wajib tegak lurus bidang alas.",
+      "Benar: komponen tegak lebih pendek daripada rusuk miring.",
+      "Salah: jumlah sisi alas tidak menghilangkan komponen horizontal rusuk miring.",
+      "Salah: V = luas alas × tinggi tegak / 3."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi salah identifikasi tinggi dan membuktikan arah ketaksamaan volume tanpa mengetahui tinggi Q secara tepat.",
+    "signature": "ruang-limas-rusuk-miring-bukan-tinggi"
+  },
+  {
+    "kode": 1776,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Akuarium beralas 30 cm × 20 cm berisi air setinggi 10 cm. Sebuah balok padat 10 cm × 10 cm × 6 cm diletakkan di dasar, seluruhnya terendam. Tidak ada air tumpah. Siswa mengaku air naik 6 cm karena tinggi balok 6 cm. Koreksi tepat ...",
+    "opsi": [
+      "Air naik 1 cm karena volume terdesak dibagi luas alas akuarium.",
+      "Air naik 6 cm karena balok ada di dasar.",
+      "Air turun 1 cm karena ruang untuk air berkurang.",
+      "Air tetap karena balok seluruhnya terendam."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Balok mendesak 600 cm³. Kenaikan permukaan = 600/(30 × 20) = 1 cm; tinggi akhir 11 cm.",
+    "auditOpsi": [
+      "Benar: kenaikan ditentukan volume, bukan tinggi benda saja.",
+      "Salah: tinggi benda tidak sama dengan kenaikan seluruh permukaan.",
+      "Salah: volume air tetap sehingga permukaannya justru naik.",
+      "Salah: benda terendam tetap mengambil ruang 600 cm³."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoreksi model kenaikan air dengan konservasi volume dan memeriksa syarat keterendaman.",
+    "signature": "ruang-perpindahan-air-balok"
+  },
+  {
+    "kode": 1777,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah kemasan balok bervolume 120 cm³ memiliki panjang, lebar, tinggi berupa bilangan bulat positif. Alasnya persegi dan tinggi minimal 4 cm. Pilihan dimensi yang memakai luas permukaan tertutup paling kecil adalah ...",
+    "opsi": [
+      "1 × 1 × 120 cm",
+      "2 × 2 × 30 cm",
+      "5 × 5 × 4,8 cm",
+      "Tidak ada; alas persegi mustahil untuk volume 120."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jika sisi alas a bulat, a² membagi 120. Hanya a = 1 atau 2; tinggi 120 atau 30. Luasnya 482 dan 248 cm². Pilihan sisi 5 memberi tinggi bukan bulat.",
+    "auditOpsi": [
+      "Salah: memenuhi syarat tetapi luas 482 lebih besar.",
+      "Benar: luas 2 × 4 + 4 × 2 × 30 = 248 cm² minimum di himpunan layak.",
+      "Salah: 4,8 tidak bulat.",
+      "Salah: pilihan 1 dan 2 merupakan contoh layak."
+    ],
+    "level": "C5",
+    "alasanHots": "Menyaring kandidat melalui keterbagian kuadrat sebelum mengoptimalkan luas permukaan.",
+    "signature": "ruang-optimasi-alas-persegi-bulat"
+  },
+  {
+    "kode": 1778,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah benda gabungan terdiri atas tabung radius 3 cm tinggi 8 cm dan kerucut radius 3 cm tinggi 4 cm yang menempel tepat pada salah satu alas tabung, tanpa tumpang tindih interior. Siswa menghitung V = π × 3² × (8+4). Kesalahan utamanya ...",
+    "opsi": [
+      "Seharusnya kedua volume dikurangkan.",
+      "Radius kerucut harus menjadi diameter tabung.",
+      "Tinggi kerucut perlu diberi faktor 1/3 dalam penjumlahan volume.",
+      "Volume tabung juga harus dibagi tiga."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "V = 72π + 12π = 84π cm³. Menyatukan tinggi tanpa faktor 1/3 memperlakukan kerucut sebagai tabung.",
+    "auditOpsi": [
+      "Salah: interior tidak bertumpuk, sehingga volume dijumlahkan.",
+      "Salah: radius kedua bangun sudah sama.",
+      "Benar: kontribusi kerucut 9π × 4/3.",
+      "Salah: tabung tetap memakai luas alas kali tinggi."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi model komposisi dua bangun yang berbagi alas tetapi memiliki faktor volume berbeda.",
+    "signature": "ruang-gabungan-tabung-kerucut-koreksi"
+  },
+  {
+    "kode": 1779,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah prisma tegak mempunyai alas trapesium. Diketahui panjang sisi sejajar 6 cm dan 10 cm serta tinggi prisma 15 cm. Data tambahan mana yang cukup untuk menentukan volumenya secara tunggal?",
+    "opsi": [
+      "Satu sisi miring trapesium panjangnya 5 cm, tanpa keterangan lain.",
+      "Keliling trapesium 26 cm, tanpa keterangan lain.",
+      "Jarak tegak lurus antara kedua sisi sejajar 4 cm.",
+      "Jumlah titik sudut prisma delapan."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Luas trapesium = 8d, sehingga perlu jarak d. Satu kaki atau jumlah dua kaki tidak secara umum menentukan d tanpa informasi bentuk tambahan.",
+    "auditOpsi": [
+      "Salah: kemiringan kaki 5 cm dapat berubah dan menghasilkan jarak berbeda.",
+      "Salah: jumlah kaki 10 cm masih memungkinkan berbagai pergeseran dan tinggi.",
+      "Benar: luas alas 32 cm² dan volume 480 cm³.",
+      "Salah: jumlah titik sudut hanya mengidentifikasi struktur prisma."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kecukupan data geometris dan membedakan panjang sisi dari jarak tegak lurus yang diperlukan.",
+    "signature": "ruang-prisma-trapesium-kecukupan"
+  },
+  {
+    "kode": 1780,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Bola logam radius 3 cm dilebur tanpa kehilangan bahan menjadi kerucut-kerucut radius 1 cm tinggi 3 cm. Siswa menyatakan diperoleh 12 kerucut karena rasio radius 3 dan faktor 4 dari rumus bola. Evaluasi yang tepat ...",
+    "opsi": [
+      "Benar; faktor radius selalu linear.",
+      "Salah; hanya 9 kerucut karena membandingkan luas lingkaran.",
+      "Salah; diperoleh 36 kerucut karena volume bola 36π dan tiap kerucut π.",
+      "Salah; diperoleh 108 kerucut karena volume bola 108π."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Volume bola = 4π × 27/3 = 36π; volume satu kerucut = π × 1² × 3/3 = π. Jumlah = 36.",
+    "auditOpsi": [
+      "Salah: radius bola muncul berpangkat tiga.",
+      "Salah: luas bukan besaran yang kekal saat peleburan.",
+      "Benar: rasio volume memberikan 36 benda utuh.",
+      "Salah: 108π mengabaikan pembagi tiga pada bola."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi strategi perbandingan lintas bangun dengan memilih volume sebagai besaran kekal.",
+    "signature": "ruang-lebur-bola-ke-kerucut"
+  },
+  {
+    "kode": 1781,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tabung P berjari-jari r dan tinggi h. Tabung Q berjari-jari 2r. Agar Q berkapasitas sama dengan P, perubahan tinggi yang tepat dan alasannya adalah ...",
+    "opsi": [
+      "h/2, karena radius dua kali.",
+      "h/4, karena luas alas menjadi empat kali.",
+      "2h, karena tinggi mengikuti radius.",
+      "h, karena bentuk keduanya tabung."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kapasitas tetap mensyaratkan 4πr² × tinggi Q = πr²h; tinggi Q = h/4.",
+    "auditOpsi": [
+      "Salah: h/2 masih menghasilkan volume dua kali.",
+      "Benar: kenaikan luas alas dikompensasi tinggi seperempat.",
+      "Salah: 2h menghasilkan volume delapan kali.",
+      "Salah: tinggi tetap menghasilkan volume empat kali."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kompensasi perubahan dua dimensi di bawah kendala volume tetap, bukan penskalaan sebangun.",
+    "signature": "ruang-tabung-kompensasi-radius-tinggi"
+  },
+  {
+    "kode": 1782,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Jaring selimut kerucut berupa juring berjari-jari 10 cm dengan sudut pusat 216°. Siswa memilih lingkaran penutup berjari-jari 10 cm karena sama dengan radius juring. Penutup yang benar dan alasannya ...",
+    "opsi": [
+      "Radius 10 cm; semua radius harus sama.",
+      "Radius 6 cm; keliling alas harus sama dengan panjang busur juring.",
+      "Radius 4 cm; gunakan bagian sudut yang hilang.",
+      "Radius 8 cm; tinggi kerucut selalu menjadi radius alas."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Busur = (216/360) × 20π = 12π. Maka 2πr = 12π dan r = 6 cm; 10 cm adalah garis pelukis.",
+    "auditOpsi": [
+      "Salah: menyamakan garis pelukis dengan radius alas.",
+      "Benar: panjang tepi yang disambung harus sama.",
+      "Salah: busur yang digunakan bukan komplemennya.",
+      "Salah: 8 adalah tinggi √(100−36), bukan radius alas."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis kesalahan identifikasi ukuran pada jaring kerucut melalui kendala kecocokan tepi lengkung.",
+    "signature": "ruang-juring-kerucut-penutup"
+  },
+  {
+    "kode": 1783,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Wadah balok berukuran dalam 20 cm × 15 cm × 10 cm mula-mula kosong. Air diisikan menggunakan gelas berisi tepat 250 mL setiap tuang. Abaikan ketebalan wadah dan tumpahan sebelum penuh. Pilih semua analisis yang benar.",
+    "opsi": [
+      "Dua belas gelas mengisi wadah tepat penuh.",
+      "Setelah delapan gelas, kedalaman air adalah 20/3 cm.",
+      "Tuangan ketiga belas akan meluapkan 250 mL air.",
+      "Sepuluh gelas menghasilkan kedalaman air 10 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Kapasitas 20×15×10=3000 cm³=3000 mL. Dua belas gelas tepat penuh. Delapan gelas berisi 2000 cm³ dengan tinggi 2000/300=20/3 cm. Setelah penuh, satu gelas tambahan meluap seluruhnya. Sepuluh gelas hanya setinggi 2500/300=25/3 cm.",
+    "auditOpsi": [
+      "Benar: 12×250=3000 mL sama dengan kapasitas.",
+      "Benar: 8×250/(20×15)=20/3 cm.",
+      "Benar: wadah telah penuh pada gelas ke-12, sehingga tambahan 250 mL meluap.",
+      "Salah: 2500/300=25/3 cm, belum mencapai 10 cm."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan volume, konversi mL ke cm³, kedalaman, dan kondisi batas kapasitas untuk mengevaluasi empat klaim.",
+    "signature": "ruang-kapasitas-gelas-kedalaman-luapan"
+  },
+  {
+    "kode": 1784,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah kubus besar rusuk 12 cm akan dipotong menjadi kubus kecil kongruen tanpa sisa bahan dan tanpa celah, rusuk kecil sejajar rusuk besar. Perencana menganggap kesamaan total volume saja cukup, walaupun rusuk kecil tidak membagi 12. Pilih semua evaluasi rencana yang benar.",
+    "opsi": [
+      "27 kubus kecil rusuk 4 cm memenuhi jumlah posisi pada ketiga arah.",
+      "64 kubus kecil rusuk 3 cm memenuhi jumlah posisi pada ketiga arah.",
+      "216 kubus kecil rusuk 2 cm mustahil karena jumlahnya melebihi 12².",
+      "Rencana 8 kubus kecil rusuk 6 cm layak, tetapi rusuk 5 cm tidak dapat menutup setiap arah sepanjang 12 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Rusuk sejajar memerlukan 12/s bulat dan jumlah (12/s)³. Rusuk 4,3,2,6 memberi jumlah 27,64,216,8. Batas 12² tidak relevan untuk susunan tiga dimensi; rusuk 5 gagal syarat pembagian panjang.",
+    "auditOpsi": [
+      "Benar: tiga posisi pada tiap arah memberi 27.",
+      "Benar: empat posisi pada tiap arah memberi 64.",
+      "Salah: enam posisi pada tiap arah justru menghasilkan 216 kubus yang layak.",
+      "Benar: 12/6=2 bulat, sedangkan 12/5 tidak bulat."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi klaim kecukupan volume dan batas jumlah dua dimensi dengan syarat keterbagian panjang pada susunan tiga dimensi.",
+    "signature": "ruang-potong-kubus-kelayakan"
+  },
+  {
+    "kode": 1785,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Prisma P dan limas L memiliki alas sama luas 24 cm². Tinggi P adalah 6 cm. Siswa mengklaim bahwa menyamakan tinggi adalah syarat perlu dan cukup untuk menyamakan volume kedua bangun. Pilih semua evaluasi bersyarat yang benar.",
+    "opsi": [
+      "Jika tinggi L = 18 cm, volume keduanya sama.",
+      "Jika tinggi L = 6 cm, volume L sepertiga P.",
+      "Jika volume L sama dengan P, tinggi L harus 2 cm.",
+      "Jika tinggi L = 12 cm, volume L kurang dari P."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Volume P = 144; volume L = 8t. Kesamaan memerlukan t = 18, sedangkan t = 12 memberi 96.",
+    "auditOpsi": [
+      "Benar: 8 × 18 = 144.",
+      "Benar: 48 = 144/3.",
+      "Salah: t = 2 memberi 16, bukan 144.",
+      "Benar: 96 < 144."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji klaim syarat perlu dan cukup kesamaan tinggi menggunakan implikasi dan contoh penyangkal, lalu menentukan kompensasi tinggi lintas keluarga bangun.",
+    "signature": "ruang-prisma-limas-implikasi"
+  },
+  {
+    "kode": 1786,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Bak balok berukuran dalam 40 cm × 30 cm × 25 cm berisi 24 liter air. Batu padat bervolume 7 liter akan dimasukkan dan seluruhnya terendam. Pilih semua analisis benar, dengan 1 liter = 1000 cm³.",
+    "opsi": [
+      "Sisa ruang sebelum batu masuk adalah 6 liter.",
+      "Jika batu terendam seluruhnya, tepat 1 liter air tumpah.",
+      "Tidak ada air tumpah karena volume batu kurang dari volume air.",
+      "Setelah batu terendam dan luapan berhenti, air yang tersisa 23 liter."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Kapasitas 30 liter; air+batu 31 liter. Satu liter meluap dan tersisa 23 liter air bersama batu 7 liter.",
+    "auditOpsi": [
+      "Benar: 30−24 = 6 liter.",
+      "Benar: kelebihan isi 31−30 = 1 liter.",
+      "Salah: pembanding yang relevan adalah ruang kosong, bukan volume air.",
+      "Benar: 24−1 = 23 liter."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis batas kapasitas dan memisahkan volume air, benda, serta luapan dalam konservasi ruang.",
+    "signature": "ruang-bak-batu-luapan"
+  },
+  {
+    "kode": 1787,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dua balok P berukuran 2 × 3 × 12 cm dan Q berukuran 3 × 4 × 6 cm dibandingkan untuk kemasan tertutup. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Keduanya mempunyai volume sama.",
+      "Karena volume sama, luas jaring-jaring keduanya pasti sama.",
+      "Q memerlukan bahan lebih sedikit daripada P jika tanpa lidah perekat.",
+      "P memiliki luas permukaan 132 cm²."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Kedua volume 72. Luas P = 2(6+24+36)=132; Q = 2(12+18+24)=108 cm².",
+    "auditOpsi": [
+      "Benar: 2 × 3 × 12 = 3 × 4 × 6 = 72.",
+      "Salah: 132 berbeda dari 108.",
+      "Benar: Q menghemat 24 cm² bahan.",
+      "Benar: jumlah tiga pasangan sisi adalah 132."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji klaim volume sama mengimplikasikan kebutuhan bahan sama dengan membandingkan dua desain kemasan.",
+    "signature": "ruang-kemasan-volume-sama-luas-beda"
+  },
+  {
+    "kode": 1788,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Selimut tabung dibuat dari persegi panjang 20π cm × 7 cm. Sisi 20π cm harus menjadi keliling alas, tanpa celah dan tumpang tindih. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Dua lingkaran radius 10 cm cocok menjadi penutup.",
+      "Dua lingkaran diameter 10 cm juga cocok karena bentuknya sama.",
+      "Kapasitas tabung yang terbentuk 700π cm³.",
+      "Mengubah sisi keliling menjadi 7 cm tetap menghasilkan volume sama."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Keliling 20π memberi radius 10 dan tinggi 7, volume 700π. Orientasi terbalik memberi radius 7/(2π), tinggi 20π, volume 245 cm³.",
+    "auditOpsi": [
+      "Benar: 2π × 10 = 20π.",
+      "Salah: diameter 10 menghasilkan keliling 10π, terlalu pendek.",
+      "Benar: π × 100 × 7 = 700π.",
+      "Salah: orientasi terbalik menghasilkan 245, bukan 700π."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis batas kecocokan penutup dan efek orientasi jaring pada kapasitas, bukan sekadar kesamaan bentuk.",
+    "signature": "ruang-tabung-net-kecocokan-orientasi"
+  },
+  {
+    "kode": 1789,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Kerucut dan tabung mempunyai radius alas sama dan tinggi sama. Keduanya digunakan sebagai takaran penuh tanpa kehilangan cairan. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Tiga takaran kerucut tepat mengisi satu tabung.",
+      "Dua takaran kerucut mengisi 2/3 kapasitas tabung.",
+      "Jika radius keduanya digandakan tanpa mengubah tinggi, rasio volume kerucut terhadap tabung menjadi 2/3.",
+      "Kesamaan luas alas saja, tanpa kesamaan tinggi, belum menjamin rasio volume 1 : 3."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Rasio umum Vkerucut/Vtabung = hkerucut/(3htabung) ketika radius sama. Jika tinggi sama rasio 1/3, juga setelah radius bersama digandakan.",
+    "auditOpsi": [
+      "Benar: 3 × (Ah/3) = Ah.",
+      "Benar: dua kerucut = 2Ah/3.",
+      "Salah: kedua volume sama-sama dikali empat sehingga rasio tetap 1/3.",
+      "Benar: tinggi kerucut tiga kali tabung justru memberi volume sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai ketahanan rasio volume terhadap perubahan serentak serta kecukupan syarat kesamaan alas dan tinggi.",
+    "signature": "ruang-takaran-kerucut-tabung-syarat"
+  },
+  {
+    "kode": 1790,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Limas persegi beraturan mempunyai alas sisi 10 cm dan tinggi segitiga sisi tegak (apotema) 13 cm. Siswa memakai 13 sebagai tinggi volume. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Tinggi tegak limas adalah 12 cm.",
+      "Volume limas adalah 1300/3 cm³.",
+      "Volume limas adalah 400 cm³.",
+      "Rumus siswa melebihkan volume sebesar 100/3 cm³."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Kaki tinggi di pusat persegi; jarak ke titik tengah sisi 5. Tinggi = √(13²−5²)=12; volume 100 × 12/3 = 400, bukan 1300/3.",
+    "auditOpsi": [
+      "Benar: 169−25 = 144.",
+      "Salah: 13 adalah apotema, bukan tinggi tegak.",
+      "Benar: luas alas 100 dikali tinggi 12 dibagi tiga.",
+      "Benar: 1300/3−400 = 100/3."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kesalahan pemilihan tinggi dari jaring limas dan mengukur bias volume melalui segitiga ruang yang tepat.",
+    "signature": "ruang-limas-apotema-koreksi"
+  },
+  {
+    "kode": 1791,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Kotak tanpa tutup dibuat dari karton 20 cm × 16 cm dengan memotong persegi sisi x pada keempat sudut lalu melipat sisi. Tersedia pilihan x = 1, 2, 3, atau 4 cm. Untuk memaksimalkan volume di antara pilihan itu, pilih ...",
+    "opsi": [
+      "x = 1 karena alas paling besar.",
+      "x = 2 karena luas alas dan tinggi seimbang secara visual.",
+      "x = 3 karena volumenya 420 cm³, lebih besar daripada ketiga kandidat lain.",
+      "x = 4 karena tinggi paling besar."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "V = x(20−2x)(16−2x). Volume kandidat berturut-turut 252,384,420,384 cm³; maksimum pada x=3.",
+    "auditOpsi": [
+      "Salah: alas terbesar tidak mengompensasi tinggi 1, volume 252.",
+      "Salah: volume 384 masih kurang dari 420.",
+      "Benar: pemeriksaan semua kandidat layak membuktikan maksimum diskret.",
+      "Salah: penyusutan alas membuat volume hanya 384."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoptimalkan desain jaring di bawah pilihan diskret dengan tiga dimensi yang saling bergantung dan menolak heuristik satu dimensi.",
+    "signature": "ruang-kotak-potong-optimasi-diskret"
+  },
+  {
+    "kode": 1792,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Empat persegi satuan berpusat A(0,0), B(1,0), C(2,0), D(3,0) disambung menjadi sabuk calon kubus. Ditambahkan E(1,1). Engsel hanya pada sisi bersama. Posisi pusat F manakah yang menghasilkan jaring kubus tanpa sisi bertumpuk setelah dilipat?",
+    "opsi": [
+      "(0,1)",
+      "(2,1)",
+      "(1,−1)",
+      "(4,0)"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "E menjadi penutup atas. Posisi (1,−1) menutup bawah. (0,1) atau (2,1) bersama E membentuk blok 2 × 2 dan konflik lipatan; (4,0) mengulang sisi sabuk pertama.",
+    "auditOpsi": [
+      "Salah: blok A,B,E,F berukuran 2 × 2 tidak dapat menutup kubus.",
+      "Salah: blok B,C,E,F menimbulkan konflik engsel.",
+      "Benar: dua penutup berada pada sisi berlawanan sabuk.",
+      "Salah: strip lima persegi mengulang satu normal sisi dan menyisakan satu penutup."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih perbaikan konstruksi jaring dengan menguji konflik engsel dan tumpang tindih normal untuk empat kandidat.",
+    "signature": "ruang-net-perbaikan-posisi-f"
+  },
+  {
+    "kode": 1793,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah kerucut berjari-jari 6 cm dan tinggi 8 cm akan dibuat dari juring sebagai selimut. Desain P memakai juring radius 10 cm sudut 216°, Q radius 8 cm sudut 270°, R radius 10 cm sudut 180°. Desain mana tepat, tanpa celah atau tumpang tindih?",
+    "opsi": [
+      "P saja.",
+      "Q saja karena busurnya 12π cm.",
+      "P dan Q karena panjang busurnya sama.",
+      "R saja karena setengah lingkaran selalu menjadi kerucut."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Garis pelukis wajib √(36+64)=10 dan busur wajib 12π. P memenuhi keduanya. Q memiliki busur benar tetapi garis pelukis 8; R berbusur 10π.",
+    "auditOpsi": [
+      "Benar: P memenuhi dua kendala independen.",
+      "Salah: kecocokan busur saja tidak menjamin tinggi 8.",
+      "Salah: Q menghasilkan tinggi √(64−36)=√28, bukan 8.",
+      "Salah: R memberi radius alas 5, bukan 6."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kecukupan dua kendala geometri jaring kerucut dan membantah kandidat yang hanya memenuhi satu kendala.",
+    "signature": "ruang-kerucut-dua-kendala-desain"
+  },
+  {
+    "kode": 1794,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tangki memiliki bagian bawah berupa kerucut terbalik tinggi 6 cm dan radius atas 3 cm, disambung tabung radius 3 cm tinggi 10 cm. Mula-mula kosong. Air dituangkan sebanyak 36π cm³. Tinggi air diukur dari ujung kerucut adalah ...",
+    "opsi": [
+      "4 cm, dengan membagi semua volume oleh 9π.",
+      "8 cm, karena kerucut penuh memuat 18π lalu sisa mengisi 2 cm tabung.",
+      "10 cm, karena menjumlahkan 6 dan 36/9.",
+      "12 cm, karena volume kerucut 54π."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kerucut penuh = 9π × 6/3 = 18π. Sisa 18π di tabung menaikkan air 2 cm; tinggi total 8 cm.",
+    "auditOpsi": [
+      "Salah: luas penampang bawah tidak tetap 9π.",
+      "Benar: pemisahan tahap pengisian menghormati perubahan bentuk penampang.",
+      "Salah: 36π tidak seluruhnya masuk ke bagian tabung.",
+      "Salah: 54π mengabaikan faktor 1/3 dan melebihi air yang dituang."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pengisian bertahap pada tangki gabungan, menentukan ambang pergantian model sebelum menghitung tinggi.",
+    "signature": "ruang-tangki-kerucut-tabung-tahap"
+  },
+  {
+    "kode": 1795,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Prisma tegak beralas segitiga siku-siku mempunyai luas alas 30 cm² dan tinggi prisma 10 cm. Untuk menentukan secara tunggal luas seluruh jaring-jaringnya, data tambahan mana cukup?",
+    "opsi": [
+      "Volume prisma 300 cm³.",
+      "Jumlah dua kaki siku-siku 17 cm.",
+      "Salah satu sudut alas 90°.",
+      "Jumlah sisi prisma lima."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jika kaki a,b maka ab=60. Dengan a+b=17, hipotenusa √(17²−120)=13, keliling 30. Luas jaring = 60+30 × 10=360 cm². Data lain sudah tersirat dan tidak menentukan keliling.",
+    "auditOpsi": [
+      "Salah: volume sudah ditentukan luas alas dan tinggi, tidak memberi keliling.",
+      "Benar: jumlah dan hasil kali kaki menentukan hipotenusa serta keliling.",
+      "Salah: sifat siku-siku sudah diketahui.",
+      "Salah: jumlah sisi sama untuk semua prisma segitiga, tidak menentukan ukuran."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kecukupan data untuk luas jaring dari volume, memulihkan keliling melalui hubungan jumlah dan hasil kali kaki.",
+    "signature": "ruang-prisma-kecukupan-keliling"
+  },
+  {
+    "kode": 1796,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua bola padat kongruen radius 3 cm dimasukkan ke tabung terbuka radius dalam 3 cm dan tinggi 12 cm, tersusun vertikal serta tepat menyinggung alas, satu sama lain, dan bidang bibir tabung. Tabung kemudian diisi air sampai bibir. Abaikan ketebalan dinding. Volume air yang diperlukan ...",
+    "opsi": [
+      "108π cm³ karena volume tabung tidak berubah.",
+      "72π cm³ karena dua bola memuat sebanyak itu.",
+      "36π cm³ karena ruang air adalah volume tabung dikurangi volume kedua bola.",
+      "0 cm³ karena bola tepat menyentuh semua pembatas."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Tabung = π × 9 × 12=108π. Dua bola = 2 × (4π × 27/3)=72π. Sisa 36π. Singgungan tidak berarti mengisi semua ruang.",
+    "auditOpsi": [
+      "Salah: mengabaikan ruang yang ditempati bola.",
+      "Salah: ini volume padatan, bukan ruang air.",
+      "Benar: selisih volume memberikan ruang kosong terhubung yang dapat diisi air.",
+      "Salah: masih ada ruang di sekitar bola walaupun diameter cocok."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis konfigurasi singgungan untuk memastikan keterwadahan, lalu membedakan volume pembungkus dari volume isi dan rongga.",
+    "signature": "ruang-dua-bola-tabung-rongga"
+  },
+  {
+    "kode": 1797,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Sebuah kubus rusuk 6 cm dilubangi tembus oleh saluran berbentuk prisma persegi 2 cm × 2 cm. Sumbu saluran melewati pusat dua sisi berhadapan dan tegak lurus keduanya. Pilih semua analisis benar.",
+    "opsi": [
+      "Volume bahan tersisa 192 cm³.",
+      "Luas permukaan bahan tersisa, termasuk dinding saluran, 256 cm².",
+      "Luas permukaan berkurang 8 cm² saja karena ada dua bukaan.",
+      "Volume yang dibuang 24 cm³, bukan 8 cm³."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Volume lubang = 2 × 2 × 6=24; sisa 216−24=192. Luas = 216−2 × 4+4 × 2 × 6=256 cm².",
+    "auditOpsi": [
+      "Benar: 216−24 = 192.",
+      "Benar: bukaan mengurangi 8, dinding baru menambah 48.",
+      "Salah: mengabaikan empat dinding saluran seluas 48.",
+      "Benar: lubang memanjang 6 cm, bukan kubus rusuk 2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pengurangan volume sekaligus perubahan topologi permukaan; membedakan bukaan yang hilang dari dinding baru.",
+    "signature": "ruang-kubus-lubang-tembus"
+  },
+  {
+    "kode": 1798,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Prisma tegak memiliki alas persegi panjang 3 × 4 cm dan tinggi 12 cm. Limas beralas sama juga tersedia. Pilih semua klaim yang benar disertai syaratnya.",
+    "opsi": [
+      "Limas tinggi 36 cm memiliki volume sama dengan prisma.",
+      "Limas tinggi 12 cm memiliki volume sepertiga prisma, di mana pun proyeksi puncaknya pada bidang alas.",
+      "Jika volume limas 144 cm³, garis pelukis salah satu sisi tegak pasti 36 cm.",
+      "Memindahkan puncak limas sejajar bidang alas tanpa mengubah tingginya mempertahankan volume."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Prisma 144 cm³; limas V=4h. Volume hanya bergantung pada luas alas dan jarak tegak puncak ke bidang alas, bukan lokasi proyeksi atau garis pelukis.",
+    "auditOpsi": [
+      "Benar: 4 × 36 = 144.",
+      "Benar: tinggi 12 memberi 48 untuk semua letak proyeksi puncak.",
+      "Salah: 36 adalah tinggi tegak; garis pelukis bergantung pada letak puncak dan sisi yang dipilih.",
+      "Benar: luas alas dan tinggi tegak tetap."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi invariansi volume limas terhadap pergeseran puncak dan membedakan data tinggi yang teridentifikasi dari garis pelukis yang tidak.",
+    "signature": "ruang-limas-geser-puncak-invarian"
+  },
+  {
+    "kode": 1799,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Kemasan balok tertutup harus bervolume 64 cm³ dengan ukuran rusuk bilangan bulat positif. Urutan ukuran tidak membedakan kemasan. Tentukan Benar atau Salah untuk evaluasi desain berikut.",
+    "opsi": [
+      "Kemasan 4 × 4 × 4 cm memakai luas bahan 96 cm².",
+      "Kemasan 2 × 4 × 8 cm memakai luas bahan sama karena volumenya juga 64 cm³.",
+      "Di antara semua balok yang memenuhi syarat, kubus 4 × 4 × 4 meminimalkan luas bahan.",
+      "Balok 1 × 8 × 8 memakai luas bahan 160 cm²."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Luas tiga kandidat 96,112,160. Untuk semua a,b,c positif dengan abc=64, ab+bc+ca ≥ 3∛((abc)²)=48, sehingga luas ≥96; kesamaan hanya a=b=c=4.",
+    "auditOpsi": [
+      "Benar: enam sisi seluas 16 memberi 96.",
+      "Salah: 2(8+16+32)=112, bukan 96.",
+      "Benar: batas bawah 96 dicapai kubus yang memenuhi syarat bilangan bulat.",
+      "Benar: 2(8+8+64)=160."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi optimalitas global kemasan, bukan hanya membandingkan dua contoh; pembuktian batas bawah menutup kemungkinan kandidat lain lebih baik.",
+    "signature": "ruang-balok-optimasi-global-enamempat"
+  },
+  {
+    "kode": 1800,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Jaring limas persegi beraturan terdiri atas persegi sisi 6 cm dan empat segitiga sama kaki kongruen dengan alas 6 cm serta tinggi segitiga 5 cm. Segitiga dilekatkan pada masing-masing sisi persegi dan dilipat tanpa tumpang tindih. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Tinggi tegak limas 4 cm, bukan 5 cm.",
+      "Volume limas 60 cm³ karena tinggi pada jaring 5 cm.",
+      "Luas seluruh jaring 96 cm².",
+      "Menggandakan semua ukuran jaring menghasilkan volume delapan kali semula."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Apotema 5, setengah sisi alas 3, sehingga tinggi tegak 4. Volume 36 × 4/3=48. Luas jaring 36+4 × (6 × 5/2)=96. Skala dua mengalikan volume dengan 2³.",
+    "auditOpsi": [
+      "Benar: √(25−9)=4.",
+      "Salah: 60 memakai apotema sebagai tinggi; volume benar 48.",
+      "Benar: alas 36 ditambah empat segitiga total 60.",
+      "Benar: luas alas dikali empat dan tinggi dikali dua."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi konsistensi informasi jaring dengan tinggi ruang dan efek penskalaan tiga dimensi, serta membantah penggunaan tinggi segitiga sebagai tinggi limas.",
+    "signature": "ruang-limas-net-tinggi-skala"
+  }
+]

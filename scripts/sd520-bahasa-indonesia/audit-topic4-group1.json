@@ -1,0 +1,1082 @@
+[
+  {
+    "index": 1,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Menyiapkan karton dilakukan sebelum menggambar."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Mewarnai pola merupakan langkah ketiga, tepat setelah menggambar."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Penanda digunakan setelah warna kering, bukan langsung setelah menggambar."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Menunggu kering dilakukan setelah pola diwarnai."
+      }
+    ],
+    "reasoning": "Menggambar tercantum pada langkah kedua. Langkah ketiga ialah mewarnai pola. Urutan eksplisit 1–4; hanya B tepat sesudah menggambar.",
+    "corrections": []
+  },
+  {
+    "index": 2,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Menggosok dengan sabun masih diikuti pembilasan dan pengeringan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Membasahi tangan merupakan tindakan pertama."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Membilas masih diikuti mengeringkan tangan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "Mengeringkan tangan disebut terakhir."
+      }
+    ],
+    "reasoning": "Mengeringkan tangan disebut setelah membilas dan menjadi tindakan terakhir. Jawaban mengikuti teks, bukan tambahan kebiasaan di luar teks.",
+    "corrections": []
+  },
+  {
+    "index": 3,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Membawa buku dan kartu merupakan langkah kedua sebelum pencatatan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Buku baru boleh dibawa pulang setelah pencatatan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Mengembalikan ke rak tidak termasuk alur peminjaman itu."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Menutup perpustakaan tidak tercantum dalam petunjuk."
+      }
+    ],
+    "reasoning": "Petugas dapat mencatat peminjaman setelah buku dan kartu anggota dibawa ke mejanya. Opsi A satu-satunya langkah pendahulu yang tercantum.",
+    "corrections": []
+  },
+  {
+    "index": 4,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Memilih cerita berlangsung Rabu, sebelum pembagian peran."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Tampil berlangsung Sabtu, bukan sehari setelah Kamis."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Berlatih berlangsung Jumat, sehari setelah pembagian peran."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Pembagian peran kembali tidak disebutkan."
+      }
+    ],
+    "reasoning": "Peran dibagi Kamis. Hari sesudahnya, Jumat, digunakan untuk berlatih. Kronologi harian tegas dan tidak memerlukan pengetahuan luar.",
+    "corrections": []
+  },
+  {
+    "index": 5,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Tanah tetap harus dimasukkan sebagai tahap pertama."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Penutupan lubang tetap menjadi tahap terakhir."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Petunjuk tidak menyatakan tanah berubah menjadi biji."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "Lubang menjadi tempat biji sehingga harus dibuat lebih dahulu."
+      }
+    ],
+    "reasoning": "Biji diletakkan ke dalam lubang. Karena itu, lubang perlu tersedia lebih dahulu. Ketergantungan sederhana dinyatakan langsung dalam prosedur.",
+    "corrections": []
+  },
+  {
+    "index": 6,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "A menempatkan ukur, potong, lipat, dan rekatkan sesuai teks."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "B memotong sebelum mengukur dan merekatkan sebelum melipat."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "C melipat sebelum kertas diukur dan dipotong."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "D merekatkan sebelum lipatan dibuat."
+      }
+    ],
+    "reasoning": "Ukuran diketahui sebelum kertas dipotong; setelah itu kertas dilipat dan lipatannya direkatkan. Hanya A mempertahankan keempat posisi.",
+    "corrections": []
+  },
+  {
+    "index": 7,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Mencuci merupakan langkah pertama, membelah langkah kedua."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Es baru dimasukkan sesudah pemerasan dan penambahan air."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Air minum ditambahkan tepat setelah pemerasan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Membelah dilakukan jauh sebelum es dimasukkan."
+      }
+    ],
+    "reasoning": "Mencuci mendahului membelah. Memeras mendahului penambahan air. Es dimasukkan terakhir, bukan sebelum memeras atau membelah. Kunci jamak A dan C; dua pengecoh membalik urutan.",
+    "corrections": []
+  },
+  {
+    "index": 8,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Menyingkirkan benda dilakukan pertama, sebelum penataan kembali."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Mengelap merupakan tahap kedua sebelum menata benda."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Menunggu kering merupakan tahap ketiga sebelum penataan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Menata sebelum mengelap bertentangan dengan urutan pengumuman."
+      }
+    ],
+    "reasoning": "Benda dipindahkan agar meja dapat dilap. Sesudah dilap, meja ditunggu kering sebelum benda dikembalikan. Tiga opsi benar tercantum eksplisit; D justru membalik petunjuk.",
+    "corrections": []
+  },
+  {
+    "index": 9,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reasoning": "Pesan memang ditulis pada tahap pertama sebelum alamat."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reasoning": "Perangko ditempel sesudah pesan dan alamat ditulis."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reasoning": "Penyerahan dilakukan setelah penulisan alamat."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reasoning": "Langkah pertama adalah menulis pesan, bukan menempel perangko."
+      }
+    ],
+    "reasoning": "Menulis pesan mendahului penulisan alamat. Perangko ditempel pada tahap ketiga dan penyerahan dilakukan terakhir. Pola kategori 1/3, empat pernyataan memiliki acuan eksplisit.",
+    "corrections": []
+  },
+  {
+    "index": 10,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Buku mendahului tempat pensil dalam daftar."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Botol ditempatkan pada tahap ketiga sebelum tas ditutup."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Menutup tas adalah tahap keempat sekaligus terakhir."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Tempat pensil dimasukkan pada tahap kedua, bukan setelah penutupan."
+      }
+    ],
+    "reasoning": "Buku masuk pertama, disusul tempat pensil dan botol minum. Tas ditutup setelah seluruh barang ditempatkan. Pola kategori 3/1 dan urutan dinyatakan langsung.",
+    "corrections": []
+  },
+  {
+    "index": 11,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Q mendahului pembersihan sehingga melanggar syarat daun bersih."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "P menggunakan sisi bercat sebelum Q memberi cat."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "C memenuhi persiapan, pengecatan, penekanan, dan pengangkatan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "P dilakukan ketika daun belum dipilih, dibersihkan, atau dicat."
+      }
+    ],
+    "reasoning": "S menyiapkan daun bersih, Q memberinya cat, P memindahkan cat ke kertas, dan R mengangkat daun. Syarat bersih dan sisi bercat menetapkan urutan tunggal.",
+    "corrections": []
+  },
+  {
+    "index": 12,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Kirim belum boleh ditekan karena berkas belum dipilih."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Memilih berkas tepat mengikuti tombol Lampirkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Halaman kelas sudah dibuka sebelum mencapai Lampirkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Menutup halaman tidak termasuk langkah pengiriman."
+      }
+    ],
+    "reasoning": "Setelah menekan Lampirkan, Rafi perlu memilih berkas. Tombol Kirim baru ditekan setelah nama berkas terlihat. Kondisi kemajuan dinyatakan jelas; tidak perlu mengulang langkah.",
+    "corrections": []
+  },
+  {
+    "index": 13,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Persetujuan diminta sebelum pemeriksaan ejaan, bertentangan dengan tambahan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Persetujuan diminta sesudah pencetakan, terlalu terlambat."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Pemeriksaan ejaan dipindah sebelum penyusunan isi."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "D menyisipkan persetujuan tepat di antara pemeriksaan dan pencetakan."
+      }
+    ],
+    "reasoning": "Persetujuan harus berada di antara pemeriksaan ejaan dan pencetakan. Langkah lama tetap berurutan. Satu revisi posisi dengan batas sebelum dan sesudah yang tegas.",
+    "corrections": []
+  },
+  {
+    "index": 14,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Pengembalian untuk melengkapi tanda tangan sesuai cabang yang berlaku."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Pencatatan langsung hanya berlaku jika tanda tangan sudah ada."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Pembuangan formulir tidak diperintahkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Langsung ikut klub mengabaikan pemeriksaan dan kelengkapan."
+      }
+    ],
+    "reasoning": "Formulir Ayu memenuhi kondisi belum ada tanda tangan, sehingga harus dikembalikan untuk dilengkapi. Cabang kondisi saling terpisah; tidak ada sanksi tambahan.",
+    "corrections": []
+  },
+  {
+    "index": 15,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Balai warga seharusnya sebelum kebun bibit."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Bank sampah seharusnya setelah kebun bibit."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "C memenuhi ketiga hubungan waktu dalam catatan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Perpustakaan adalah akhir kunjungan, bukan awal."
+      }
+    ],
+    "reasoning": "Balai warga mendahului kebun bibit. Bank sampah menyusul kebun bibit, dan perpustakaan menjadi tujuan akhir. Rantai kronologi lengkap tanpa kemungkinan pertukaran.",
+    "corrections": []
+  },
+  {
+    "index": 16,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "A membalik dua langkah terakhir."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "B menyebut tahap ketiga lalu keempat dengan benar."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "C mengulang tahap pertama dan memakai label kosong."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "D merusak pemisahan jenis yang sudah dilakukan."
+      }
+    ],
+    "reasoning": "Tahap yang tersisa adalah menulis nama jenis pada label dan kemudian menempelkannya pada kantong yang sesuai. Tidak ada kebutuhan mengulang pemilahan; label harus ditulis sebelum ditempel menurut teks.",
+    "corrections": []
+  },
+  {
+    "index": 17,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Posisi ini masih diselingi peletakan benda sebelum senter dinyalakan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Posisi ini mematikan lampu setelah senter dinyalakan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Posisi ini berada setelah pencatatan, bukan sebelum penyalaan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "D menempatkan pemadaman tepat sebelum menyalakan senter."
+      }
+    ],
+    "reasoning": "Langkah sebelum menyalakan senter adalah meletakkan benda. Mematikan lampu disisipkan di antara keduanya. Kata tepat membuat lokasi sisipan tunggal.",
+    "corrections": []
+  },
+  {
+    "index": 18,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Pencarian merupakan tindak lanjut jumlah tidak cocok."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Penyimpanan hanya diperbolehkan ketika jumlah cocok."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Mengubah daftar tidak diperintahkan dan tidak menyelesaikan kekurangan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Mengakhiri kegiatan mengabaikan kewajiban mencari alat."
+      }
+    ],
+    "reasoning": "Karena jumlah kurang satu, kelompok B perlu mencari alat yang kurang sebelum melakukan penghitungan ulang. Kondisi kekurangan mengarah ke pencarian, bukan penyimpanan.",
+    "corrections": []
+  },
+  {
+    "index": 19,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Pemasangan dilakukan setelah pemilihan ilustrasi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Pembagian ke rumah tidak disebutkan dalam laporan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Penyuntingan berada pada Selasa, di antara dua kegiatan yang ditanyakan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Tidak ada pengumpulan naskah kedua dalam laporan."
+      }
+    ],
+    "reasoning": "Penyuntingan dilakukan Selasa, di antara pengumpulan naskah pada Senin dan pemilihan ilustrasi pada Rabu. Kegiatan antara bersifat tunggal dalam laporan.",
+    "corrections": []
+  },
+  {
+    "index": 20,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Mengikat sebelum membuat lubang tidak menyediakan jalan bagi tali."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Membuat lubang memulihkan tahap kedua yang terlewat."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Pemotongan ulang tidak menggantikan langkah melubangi."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Menggantung tanpa tali tidak mengikuti prosedur yang diberikan."
+      }
+    ],
+    "reasoning": "Sari melewatkan tahap melubangi pola. Ia perlu membuat lubang agar tali dapat dimasukkan sesuai petunjuk. Perbaikan langsung menyasar langkah terlewat, tanpa mengubah prosedur.",
+    "corrections": []
+  },
+  {
+    "index": 21,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Menu Kegiatan sudah dilewati sehingga tidak perlu dibuka ulang."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Mengganti bulan bukan tahap antara membuka judul dan mengisi formulir."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Menutup judul tidak tercantum dalam prosedur."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "Membaca syarat merupakan langkah yang terlewat sebelum mengisi formulir."
+      }
+    ],
+    "reasoning": "Membaca syarat berada setelah membuka judul dan sebelum pengisian formulir. Bima belum melakukan tahap itu. Konteks layanan informasi orisinal; bukan salinan navigasi referensi.",
+    "corrections": []
+  },
+  {
+    "index": 22,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "A memenuhi pembukaan, pemeriksaan, pencatatan, kemudian penyegelan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "B mencatat sebelum pemeriksaan selesai."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "C memeriksa sebelum kotak dibuka dan menyegel sebelum pencatatan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "D menyegel kotak sebelum jumlah dicatat."
+      }
+    ],
+    "reasoning": "Kotak dibuka dahulu, lalu isinya diperiksa. Hasil pemeriksaan dicatat sebelum kotak disegel. Semua kegiatan membentuk urutan total yang tegas.",
+    "corrections": []
+  },
+  {
+    "index": 23,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Undangan merupakan tahap terakhir, bukan sebelum pemilihan foto."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Penulisan keterangan mengikuti pemilihan foto."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Pemasangan dilakukan pada tahap ketiga sebelum undangan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Keterangan harus tersedia sebelum pemasangan, bukan setelah kunjungan."
+      }
+    ],
+    "reasoning": "Pemilihan foto mendahului penulisan keterangan. Pemasangan foto dan keterangan mendahului undangan. B dan C benar; A dan D menggeser undangan atau keterangan melewati batas.",
+    "corrections": []
+  },
+  {
+    "index": 24,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Penandaan pertama sudah dilakukan sehingga bukan pekerjaan tersisa."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Pengamatan belum dimulai dan merupakan tahap berikutnya."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Pencatatan harus dilakukan sesudah pengamatan nanti."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "Perbandingan catatan masih perlu dilakukan setelah pencatatan."
+      }
+    ],
+    "reasoning": "Penandaan telah selesai. Dodi masih perlu mengamati, mencatat hasilnya, dan membandingkan catatan. Tiga jawaban benar; opsi A secara eksplisit menyebut tahap yang telah dilakukan.",
+    "corrections": []
+  },
+  {
+    "index": 25,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Pengaturan jarak adalah tindakan pertama ketika rekaman terlalu pelan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Penyerahan langsung melewati perbaikan yang diwajibkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Perekaman ulang dilakukan setelah jarak disesuaikan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Menghapus naskah tidak ada dalam petunjuk dan bukan perbaikan yang diminta."
+      }
+    ],
+    "reasoning": "Tindak lanjutnya terdiri atas pengaturan jarak dan perekaman ulang. Penyerahan atau penghapusan naskah bukan perintah pada cabang tersebut. Kunci A dan C mengacu pada dua tindakan cabang yang berlaku.",
+    "corrections": []
+  },
+  {
+    "index": 26,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Pemilihan lagu mendahului gerak dan gabungan sehingga juga mendahului pemeriksaan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Latihan gerak berlangsung sebelum latihan gabungan yang mendahului pemeriksaan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Latihan gabungan disebut langsung sebelum pemeriksaan kostum."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Penampilan berlangsung setelah pemeriksaan kostum."
+      }
+    ],
+    "reasoning": "Pemilihan lagu mendahului latihan gerak, lalu latihan gabungan. Ketiganya mendahului pemeriksaan kostum, sedangkan penampilan menyusulnya. Tiga kegiatan pasti mendahului pemeriksaan melalui rantai waktu.",
+    "corrections": []
+  },
+  {
+    "index": 27,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reasoning": "Berbaris memang dilakukan sesudah aba-aba."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reasoning": "Penghitungan baru dilakukan sesudah perjalanan dan semua murid berkumpul."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reasoning": "Semua murid harus berkumpul sebelum guru menghitung."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reasoning": "Berbaris mendahului berjalan melalui jalur bertanda."
+      }
+    ],
+    "reasoning": "Aba-aba diikuti berbaris, berjalan, berkumpul, dan penghitungan. Pernyataan pertama serta ketiga mempertahankan urutan itu. Pola kategori 2/2; hanya urutan latihan dalam stimulus yang dinilai.",
+    "corrections": []
+  },
+  {
+    "index": 28,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Melanggar",
+        "reasoning": "Karya tanpa nama harus dikembalikan, bukan dimasukkan ke map."
+      },
+      {
+        "option": "B",
+        "verdict": "Mengikuti",
+        "reasoning": "Karya bernama masuk map setelah pemeriksaan sesuai cabang lengkap."
+      },
+      {
+        "option": "C",
+        "verdict": "Melanggar",
+        "reasoning": "Penyerahan awal sebelum penulisan nama melanggar tahap pertama."
+      },
+      {
+        "option": "D",
+        "verdict": "Melanggar",
+        "reasoning": "Karya bernama tidak dikembalikan, melainkan dimasukkan ke map."
+      }
+    ],
+    "reasoning": "Penyerahan awal harus didahului penulisan nama. Setelah diperiksa, karya bernama masuk map, sedangkan karya tanpa nama dikembalikan. Pola kategori 1/3; aturan awal tetap berlaku walau ada cabang perbaikan.",
+    "corrections": []
+  },
+  {
+    "index": 29,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Penentuan topik merupakan tahap awal sebelum penyusunan pertanyaan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Masukan guru diperoleh agar dapat digunakan dalam perbaikan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Wawancara diizinkan setelah perbaikan selesai."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Penyusunan pertanyaan mendahului wawancara, bukan sesudahnya."
+      }
+    ],
+    "reasoning": "Topik menjadi dasar pertanyaan, masukan mendasari perbaikan, dan perbaikan harus selesai sebelum wawancara. Pola kategori 3/1 dengan pendahulu yang eksplisit.",
+    "corrections": []
+  },
+  {
+    "index": 30,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reasoning": "Cat lengket mengharuskan pengeringan lanjutan, bukan penyimpanan."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reasoning": "Pemeriksaan dilakukan setelah peletakan di rak dan waktu pengeringan."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reasoning": "Pengeringan lanjutan tepat untuk hasil cat masih lengket."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reasoning": "Tanpa pemeriksaan, syarat penyimpanan belum dipastikan."
+      }
+    ],
+    "reasoning": "Pemeriksaan berada setelah waktu pengeringan. Cat lengket memerlukan pengeringan lanjutan, sedangkan penyimpanan memerlukan hasil tidak lengket. Pola kategori 2/2; kering harus dipastikan lewat pemeriksaan.",
+    "corrections": []
+  },
+  {
+    "index": 31,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Penomoran ulang diletakkan setelah pencetakan dan pemeriksaan, padahal harus sebelum keduanya."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "B memenuhi perubahan, pengulangan penomoran, pemeriksaan bebas, pencetakan, dan pembagian."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "C mencetak sebelum perubahan dan pemeriksaan bebas."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "D membagikan denah sebelum pemeriksaan dan pencetakan."
+      }
+    ],
+    "reasoning": "Jalur terhalang memicu perubahan letak stan, lalu penomoran ulang dan pemeriksaan ulang. Setelah bebas, denah dicetak sebelum dibagikan. Dua revisi dipadukan; B satu-satunya mempertahankan semua dependensi.",
+    "corrections": []
+  },
+  {
+    "index": 32,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "A menulis judul dan mengunggah sebelum rekaman pengganti diperiksa."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "B hanya memeriksa rekaman lama dan melewati perekaman ulang yang diwajibkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "C memberi judul dan mengunggah sebelum pemeriksaan suara baru."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "D menuntaskan pengulangan, pemeriksaan berhasil, penulisan judul, lalu pengunggahan."
+      }
+    ],
+    "reasoning": "Perbaikan mikrofon belum menghasilkan rekaman baru. Mira harus merekam ulang dan memeriksanya. Setelah jelas, ia menulis judul dan mengunggah. Titik kemajuan dan hasil cabang berikutnya disebut jelas; tidak ada pemeriksaan yang dapat dilewati.",
+    "corrections": []
+  },
+  {
+    "index": 33,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "A memenuhi dinding sebelum percobaan dan percobaan sebelum penempelan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "B menempel label sebelum tutup berhasil dicoba."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "C mencoba tutup sebelum dinding dipasang."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "D mengulang label yang sudah jadi, melewati dinding, dan menempel sebelum percobaan."
+      }
+    ],
+    "reasoning": "Pekerjaan yang tersisa membentuk rantai: pemasangan dinding, percobaan tutup, lalu penempelan label. Pembuatan label tidak perlu diulang. Dependensi bercabang menyatu pada penempelan; status kerja menghasilkan satu urutan sisa.",
+    "corrections": []
+  },
+  {
+    "index": 34,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Pemilihan saja belum memenuhi konfirmasi dan pengesahan sebelum pengiriman."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Konfirmasi tempat pertama menghasilkan ketidaktersediaan sehingga bukan dasar pengesahan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "C menuntaskan syarat yang masih tertunda untuk tempat pengganti."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Tidak ada aturan mengulang pembuatan draf ketika tempat diganti."
+      }
+    ],
+    "reasoning": "Tempat pengganti baru dipilih. Panitia perlu meminta konfirmasi tempat itu sebelum guru dapat mengesahkan jadwal dan pengumuman dikirim. Inferensi membedakan konfirmasi pernah dilakukan dengan konfirmasi berhasil untuk pilihan aktual.",
+    "corrections": []
+  },
+  {
+    "index": 35,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "A mencetak sebelum pemeriksaan dan pengundian ulang."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "B mempertahankan pemeriksaan tepat sebelum undian ulang dan pencetakan sebelum pembagian."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "C menaruh pemeriksaan setelah undian ulang serta membagikan sebelum mencetak."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "D mencetak dan membagikan sebelum hasil undian ulang tersedia."
+      }
+    ],
+    "reasoning": "Penghapusan diikuti pemeriksaan nama. Karena hasilnya baik, undian diulang; barulah daftar tampil dicetak dan dibagikan. Pengulangan memiliki prasyarat yang sama; hasil pemeriksaan kedua telah ditentukan.",
+    "corrections": []
+  },
+  {
+    "index": 36,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "Pemahaman naskah lama tidak memenuhi syarat kedua pemeriksaan pada versi terbaru."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Pemeriksaan keamanan ulang harus didahului uji pemahaman ulang."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Naskah lama masih memuat bagian tidak aman dan bukan versi yang harus dicetak."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "D mengikuti pengujian ulang pemahaman yang diwajibkan setelah penggantian bagian."
+      }
+    ],
+    "reasoning": "Penggantian bagian tidak aman mengubah naskah. Aturan mewajibkan uji pemahaman atas versi baru sebelum pemeriksaan keamanan ulang dan pencetakan. Dependensi versi terbaru dan dua gerbang pemeriksaan menjadi inti inferensi.",
+    "corrections": []
+  },
+  {
+    "index": 37,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Perbaikan harus mendahului pemeriksaan ulang sesuai cabang kesalahan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "Persetujuan terhalang sampai peta dinyatakan benar."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "Peta benar memenuhi syarat tambahan sebelum permintaan persetujuan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reasoning": "Aturan hanya memerintahkan perbaikan dan pemeriksaan ulang peta, bukan pengulangan data tempat."
+      }
+    ],
+    "reasoning": "Kesalahan peta memicu perbaikan dan pemeriksaan ulang. Begitu peta benar, persetujuan boleh diminta. Aturan tidak mewajibkan pemeriksaan data tempat dari awal. Kunci A dan C; tidak mengasumsikan tindakan tambahan yang tak diwajibkan.",
+    "corrections": []
+  },
+  {
+    "index": 38,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reasoning": "A membuat tata letak sebelum penyuntingan selesai."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reasoning": "B membuat tata letak sebelum foto tersedia."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reasoning": "C menuntaskan foto dan penyuntingan sebelum tata letak."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "D menuntaskan penyuntingan dan foto sebelum tata letak; pertukaran keduanya diizinkan."
+      }
+    ],
+    "reasoning": "Uji sudah berhasil sehingga foto dan penyuntingan dapat dikerjakan dalam salah satu urutan. Tata letak harus menjadi tahap terakhir setelah keduanya selesai. Dua urutan sah sengaja ditampung dalam MA; tidak mengklaim urutan tunggal untuk langkah bebas.",
+    "corrections": []
+  },
+  {
+    "index": 39,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Memenuhi",
+        "reasoning": "A menghitung durasi baru sebelum pengecekan serta menahan izin hingga akses memadai."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak memenuhi",
+        "reasoning": "B melewati penghitungan dan pengecekan ulang yang diwajibkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak memenuhi",
+        "reasoning": "C melewati penghitungan durasi baru sebelum pengecekan akses."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak memenuhi",
+        "reasoning": "D meminta izin sebelum seluruh syarat baru dipenuhi."
+      }
+    ],
+    "reasoning": "Setelah rute berubah, durasi baru harus dihitung sebelum akses dicek lagi. Permintaan izin tetap bergantung pada hasil akses yang memadai. Pola kategori 1/3; satu usulan memenuhi urutan ulang dan syarat hasil.",
+    "corrections": []
+  },
+  {
+    "index": 40,
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reasoning": "Pemeriksaan kunci baru dilakukan setelah seluruh pertanyaan versi terbaru dipahami."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reasoning": "Uji berhasil memenuhi syarat untuk beralih ke pemeriksaan kunci."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reasoning": "Pencetakan tetap harus menunggu pemeriksaan kunci sesuai tambahan aturan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reasoning": "Cabang kunci salah secara eksplisit mewajibkan perbaikan dan pemeriksaan ulang sebelum cetak."
+      }
+    ],
+    "reasoning": "Revisi pertanyaan memerlukan uji ulang. Keberhasilan uji membuka pemeriksaan kunci, bukan langsung pencetakan. Kesalahan kunci perlu diperbaiki dan diperiksa ulang sebelum cetak. Pola kategori 3/1; kedua jenis pemeriksaan tidak dipertukarkan.",
+    "corrections": []
+  }
+]

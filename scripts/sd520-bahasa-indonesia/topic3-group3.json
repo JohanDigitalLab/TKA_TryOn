@@ -1,0 +1,901 @@
+[
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan rekaan perpustakaan: Pada Selasa, Mira mengembalikan dua buku cerita. Petugas mencatat pengembalian itu di buku layanan. Mira berkata bahwa membaca cerita petualangan paling mengasyikkan.",
+    "pertanyaan": "Kalimat manakah yang merupakan fakta sesuai catatan?",
+    "options": [
+      "Mira mengembalikan dua buku cerita pada Selasa.",
+      "Cerita petualangan paling mengasyikkan.",
+      "Semua anak sebaiknya memilih cerita petualangan.",
+      "Perpustakaan itu tempat paling nyaman."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Cari peristiwa yang dicatat, bukan kesukaan atau saran.",
+    "pembahasan": "A sesuai catatan pengembalian. B berisi kesukaan Mira. C merupakan saran, sedangkan D merupakan penilaian kenyamanan tanpa ukuran bersama.",
+    "strategy": "Pisahkan catatan tindakan dari kata penilaian dan anjuran.",
+    "check": "Jumlah buku dan hari pada A sama dengan stimulus."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam cerita rekaan, kelas VI membuat kebun kecil di belakang kelas. Ada enam pot cabai di rak bambu. Niko memandang rak itu lalu berkata, ‘Kebun ini paling indah di sekolah kita.’",
+    "pertanyaan": "Bagian manakah yang berupa opini? Nilailah isi kalimatnya, bukan fakta bahwa Niko berbicara.",
+    "options": [
+      "Kebun berada di belakang kelas.",
+      "Ada enam pot cabai.",
+      "Kebun ini paling indah di sekolah kita.",
+      "Pot cabai diletakkan di rak bambu."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Penilaian keindahan dapat berbeda antarpengamat.",
+    "pembahasan": "C menilai keindahan dengan kata paling indah. A, B, dan D menyatakan keadaan yang dapat diperiksa dan disebutkan dalam cerita.",
+    "strategy": "Tentukan apakah isi kalimat melaporkan keadaan atau memberikan penilaian.",
+    "check": "Kutipan opini tetap dinilai sebagai opini pada tingkat isi."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pengumuman rekaan: Latihan paduan suara dimulai pukul 13.00 di ruang musik. Peserta membawa botol minum sendiri. Pada bagian bawah, panitia menulis, ‘Bernyanyi bersama adalah kegiatan paling menyenangkan.’",
+    "pertanyaan": "Mengapa kalimat terakhir termasuk opini?",
+    "options": [
+      "Kalimat itu menyebut waktu yang pasti.",
+      "Kalimat itu memuat penilaian kesenangan yang dapat berbeda bagi tiap orang.",
+      "Kalimat itu dicetak di bagian bawah pengumuman.",
+      "Kalimat itu menyebut tempat latihan yang dapat diperiksa."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Letak kalimat tidak menentukan fakta atau opini.",
+    "pembahasan": "B tepat karena paling menyenangkan merupakan penilaian pribadi. A dan D tidak sesuai isi kalimat terakhir; C hanya menjelaskan letaknya.",
+    "strategy": "Perhatikan makna, bukan posisi tulisan.",
+    "check": "Alasan harus menjelaskan sifat penilaian dalam kalimat."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan rekaan piket: Sinta menyapu lantai, Banu menghapus papan tulis, dan Oki merapikan delapan kursi. Setelah selesai, Sinta menilai bahwa pembagian tugas hari itu sangat adil.",
+    "pertanyaan": "Pernyataan manakah yang berupa fakta yang dilaporkan?",
+    "options": [
+      "Pembagian tugas itu sangat adil.",
+      "Tugas menyapu selalu paling ringan.",
+      "Piket bersama lebih menyenangkan daripada bermain.",
+      "Oki merapikan delapan kursi."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Tindakan dan jumlah dapat diperiksa melalui laporan.",
+    "pembahasan": "D melaporkan tindakan Oki beserta jumlah kursi. A menilai keadilan, B menilai beban tugas secara mutlak, dan C membandingkan kesenangan.",
+    "strategy": "Cari tindakan konkret dengan rincian yang tercatat.",
+    "check": "Jangan menganggap kata sangat sebagai satu-satunya tanda; periksa juga maknanya."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam adegan rekaan, Rani membawa bekal nasi dan telur. Ia makan bersama Tia di teras kelas. Tia berkata, ‘Menurutku, bekal buatan rumah lebih lezat daripada makanan kantin.’",
+    "pertanyaan": "Kalimat manakah menyatakan opini tentang rasa?",
+    "options": [
+      "Rani membawa nasi dan telur.",
+      "Bekal buatan rumah lebih lezat daripada makanan kantin.",
+      "Rani makan bersama Tia.",
+      "Mereka makan di teras kelas."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Fokus pada isi penilaian rasa, bukan peristiwa percakapan.",
+    "pembahasan": "B memuat selera tentang kelezatan. A, C, dan D merupakan rincian kejadian dalam adegan.",
+    "strategy": "Bedakan kesukaan seseorang dari benda, tempat, dan tindakan yang dilaporkan.",
+    "check": "Yang dinilai adalah perbandingan rasa dalam ucapan Tia."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan rekaan prakarya: Kelompok Lala membuat layang-layang dari kertas bekas. Mereka memakai dua bilah bambu. Lala menyarankan agar karya itu dipajang di dekat pintu kelas.",
+    "pertanyaan": "Manakah fakta tentang bahan karya tersebut?",
+    "options": [
+      "Layang-layang dibuat dari kertas bekas.",
+      "Karya itu sebaiknya dipajang dekat pintu.",
+      "Layang-layang tersebut paling menarik.",
+      "Semua karya dari kertas bekas pasti indah."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bahan yang digunakan berbeda dari saran tempat memajang.",
+    "pembahasan": "A menyebut bahan yang dinyatakan dalam catatan. B adalah saran. C dan D memberikan penilaian keindahan, bukan rincian bahan.",
+    "strategy": "Cocokkan informasi konkret dengan pertanyaan tentang bahan.",
+    "check": "Jawaban tidak bergantung pada selera terhadap hasil karya."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Catatan rekaan pos barang temuan: Sebuah penggaris ditemukan di bawah bangku. Damar menyerahkannya kepada wali kelas saat istirahat. Damar merasa bahwa mengembalikan barang adalah tindakan paling membanggakan.",
+    "pertanyaan": "Pilih semua fakta yang dinyatakan dalam catatan.",
+    "options": [
+      "Penggaris ditemukan di bawah bangku.",
+      "Mengembalikan barang adalah tindakan paling membanggakan.",
+      "Damar menyerahkan penggaris kepada wali kelas.",
+      "Damar menyerahkannya saat istirahat."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Ada lebih dari satu rincian kejadian yang dapat diperiksa.",
+    "pembahasan": "A menyebut lokasi temuan, C menyebut tindakan dan penerima, D menyebut waktu. B adalah penilaian kebanggaan; isi penilaian itu tidak berubah menjadi fakta hanya karena diucapkan tokoh.",
+    "strategy": "Periksa setiap opsi secara terpisah terhadap catatan.",
+    "check": "Tiga pilihan melaporkan kejadian; satu menilai perasaan bangga."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Dalam cerita rekaan, ruang baca baru mempunyai dua jendela dan karpet hijau. Ina berkata, ‘Ruangan ini paling nyaman.’ Jodi menambahkan, ‘Sebaiknya kita membaca di sini setiap sore.’",
+    "pertanyaan": "Pilih semua opini dengan menilai isi pernyataan, bukan fakta bahwa tokoh mengucapkannya.",
+    "options": [
+      "Ruang baca mempunyai dua jendela.",
+      "Ruangan ini paling nyaman.",
+      "Sebaiknya kita membaca di sini setiap sore.",
+      "Karpet ruang baca berwarna hijau."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Penilaian kenyamanan dan saran sama-sama dapat menjadi opini.",
+    "pembahasan": "B menilai kenyamanan; C menyarankan kegiatan. A dan D menyebut ciri ruangan yang dapat diperiksa.",
+    "strategy": "Tandai penilaian dan anjuran, lalu bedakan dari ciri benda.",
+    "check": "Warna karpet dan jumlah jendela bukan persoalan selera dalam cerita."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Catatan rekaan pertunjukan boneka: Pentas berlangsung di aula. Tiga siswa memainkan boneka dari kain. Penonton bernama Seli menilai ceritanya paling lucu. Nilailah isi setiap pernyataan berikut, bukan fakta adanya ucapan Seli.",
+    "pertanyaan": "Kelompokkan setiap pernyataan sebagai Fakta atau Opini sesuai bacaan.",
+    "options": [
+      "Pentas berlangsung di aula.",
+      "Tiga siswa memainkan boneka.",
+      "Boneka terbuat dari kain.",
+      "Cerita pentas itu paling lucu."
+    ],
+    "categories": [
+      "Fakta",
+      "Opini"
+    ],
+    "answers": [
+      "Fakta",
+      "Fakta",
+      "Fakta",
+      "Opini"
+    ],
+    "clue": "Tiga rincian dapat dicek; satu merupakan penilaian kelucuan.",
+    "pembahasan": "A, B, dan C menyatakan tempat, jumlah pemain, dan bahan boneka. D menilai kelucuan yang dapat berbeda menurut penonton.",
+    "strategy": "Pisahkan rincian pentas dari tanggapan penonton.",
+    "check": "Pola tiga fakta dan satu opini sesuai isi, bukan aturan tetap."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dalam adegan rekaan, Wira memotret kupu-kupu di taman sekolah. Ia menulis tiga tanggapan di album: ‘Sayapnya sangat menawan’, ‘Foto ini paling bagus’, dan ‘Sebaiknya album ini dipajang’. Nilailah isi tanggapan itu.",
+    "pertanyaan": "Tentukan kategori setiap pernyataan berdasarkan adegan.",
+    "options": [
+      "Sayap kupu-kupu sangat menawan.",
+      "Foto Wira paling bagus.",
+      "Wira memotret kupu-kupu di taman sekolah.",
+      "Sebaiknya album Wira dipajang."
+    ],
+    "categories": [
+      "Fakta",
+      "Opini"
+    ],
+    "answers": [
+      "Opini",
+      "Opini",
+      "Fakta",
+      "Opini"
+    ],
+    "clue": "Saran dan penilaian berbeda dari tindakan memotret.",
+    "pembahasan": "A menilai daya tarik sayap, B menilai mutu foto, D memberikan saran. C melaporkan tindakan dengan tempat yang disebutkan.",
+    "strategy": "Cari peristiwa nyata dalam dunia cerita, kemudian pisahkan tanggapannya.",
+    "check": "Tiga opini tidak dibenarkan hanya oleh kenyataan bahwa Wira menuliskannya."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Berita kelas rekaan menyebut bahwa 18 siswa menyerahkan tugas sebelum Jumat. Penulis ingin menutup berita dengan kalimat, ‘Kelas kami paling disiplin di seluruh kota.’ Tidak ada data kelas lain dalam berita itu.",
+    "pertanyaan": "Penutup manakah paling tepat agar berita berakhir dengan fakta yang didukung bacaan?",
+    "options": [
+      "Tak ada kelas lain yang dapat menyamai kami.",
+      "Seluruh siswa di kota ini kurang disiplin.",
+      "Sebanyak 18 siswa menyerahkan tugas sebelum Jumat.",
+      "Kelas kami layak disebut kelas terhebat."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Batasi penutup pada informasi yang benar-benar tersedia.",
+    "pembahasan": "C mengulang fakta terdukung. A dan B membuat perbandingan yang tidak didukung data kelas lain. D merupakan penilaian kehebatan. Klaim perbandingan A dan B bukan otomatis opini hanya karena belum terbukti.",
+    "strategy": "Uji dukungan data dan hindari memperluas cakupan berita.",
+    "check": "Fakta tentang 18 siswa tidak membuktikan peringkat kedisiplinan sekota."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan rekaan bengkel seni: Empat kelompok mengirim rancangan poster. Juri memilih poster Kelompok Cemara berdasarkan keterbacaan huruf. Dalam wawancara, seorang pengunjung berkata, ‘Poster Cemara paling cantik.’",
+    "pertanyaan": "Jika yang dinilai hanya isi ucapan pengunjung, bagaimana kedudukannya?",
+    "options": [
+      "Opini, sebab paling cantik adalah penilaian keindahan.",
+      "Fakta, sebab juri telah memilih poster tersebut.",
+      "Fakta, sebab ucapan itu tercantum dalam wawancara.",
+      "Klaim jumlah peserta yang perlu dihitung ulang."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Kriteria pilihan juri tidak sama dengan selera pengunjung.",
+    "pembahasan": "A tepat. Keputusan juri tentang keterbacaan tidak membuktikan penilaian kecantikan pengunjung. Pencatatan ucapan hanya membuktikan adanya ucapan, bukan mengubah isi penilaian menjadi fakta. D salah mengenali isi ucapan.",
+    "strategy": "Tetapkan unit yang dinilai dan bedakan dua kriteria penilaian.",
+    "check": "Isi kutipan, bukan peristiwa wawancara, menjadi sasaran soal."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam rapat rekaan, Luki menyatakan, ‘Sekolah kita memiliki 90 sepeda.’ Notulen hanya memuat ucapan itu; belum ada pendataan sepeda. Sari menyatakan, ‘Bersepeda lebih menyenangkan daripada berjalan kaki.’",
+    "pertanyaan": "Penjelasan manakah paling tepat tentang isi dua ucapan tersebut?",
+    "options": [
+      "Keduanya fakta karena disampaikan dalam rapat.",
+      "Ucapan Luki otomatis opini karena belum didata.",
+      "Ucapan Sari fakta karena membandingkan dua kegiatan.",
+      "Ucapan Luki berupa klaim faktual yang perlu diverifikasi; ucapan Sari berupa opini kesenangan."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Klaim yang dapat dihitung tidak otomatis menjadi opini ketika buktinya belum ada.",
+    "pembahasan": "D membedakan sifat klaim dan dukungan bukti. Jumlah sepeda dapat diperiksa, tetapi angka 90 belum terkonfirmasi. Kesenangan bersepeda merupakan penilaian selera. A, B, dan C mencampuradukkan jenis pernyataan dengan cara penyampaiannya.",
+    "strategy": "Tanyakan apakah isi dapat diuji, lalu tanyakan apakah bukti pengujiannya tersedia.",
+    "check": "Belum terbukti tidak sama dengan opini."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan rekaan latihan drama mencatat bahwa kelompok tampil selama tujuh menit. Setelah menonton, Reka berkata, ‘Pementasan itu terlalu singkat.’ Bima berkata, ‘Pementasan berlangsung tujuh menit.’",
+    "pertanyaan": "Mengapa isi ucapan Reka berbeda dari isi ucapan Bima?",
+    "options": [
+      "Reka menyebut angka, sedangkan Bima menyebut perasaan.",
+      "Reka menilai kecukupan durasi, sedangkan Bima menyatakan durasi yang tercatat.",
+      "Setiap ucapan penonton pasti merupakan opini.",
+      "Kata pementasan membuat kedua ucapan menjadi fakta."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Durasi terukur berbeda dari penilaian apakah durasi itu cukup.",
+    "pembahasan": "B tepat: terlalu singkat merupakan penilaian, tujuh menit merupakan ukuran yang dicatat. A membalik isi kedua ucapan. C dan D menggunakan aturan keliru tentang pembicara dan kata tertentu.",
+    "strategy": "Bedakan ukuran waktu dari penilaian terhadap ukuran itu.",
+    "check": "Angka durasi tidak membuktikan bahwa pementasan terlalu singkat bagi semua orang."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Draf rekaan majalah dinding berbunyi, ‘Pada Kamis, 12 anggota klub membersihkan kolam. Mereka mengangkat dua kantong sampah. Kegiatan itu tentu merupakan kegiatan terbaik sepanjang tahun.’ Editor meminta satu kalimat opini dihapus.",
+    "pertanyaan": "Bagian manakah yang harus dihapus sesuai permintaan editor?",
+    "options": [
+      "Pada Kamis.",
+      "Dua belas anggota klub membersihkan kolam.",
+      "Mereka mengangkat dua kantong sampah.",
+      "Kegiatan itu tentu merupakan kegiatan terbaik sepanjang tahun."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Kata tentu tidak membuat penilaian terbaik menjadi fakta.",
+    "pembahasan": "D memberikan penilaian terbaik tanpa kriteria bersama. A merupakan keterangan waktu, B tindakan dan jumlah anggota, C hasil kegiatan yang dicatat.",
+    "strategy": "Periksa fungsi tiap bagian: waktu, tindakan, hasil, atau evaluasi.",
+    "check": "Keyakinan penulis bukan ukuran kebenaran objektif."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan rekaan kantin mencatat 25 gelas minuman jahe terjual pada Senin. Penjual mengatakan, ‘Minuman jahe kami paling nikmat.’ Tidak ada uji selera atau data penjualan kantin lain.",
+    "pertanyaan": "Pernyataan manakah membedakan fakta dan opini secara tepat?",
+    "options": [
+      "Jumlah 25 gelas terjual merupakan fakta tercatat; paling nikmat merupakan opini rasa.",
+      "Jumlah penjualan membuktikan semua pembeli menyukai rasanya.",
+      "Paling nikmat menjadi fakta karena diucapkan penjual.",
+      "Tidak adanya data kantin lain membuktikan minuman itu tidak nikmat."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Penjualan dan kesukaan pembeli bukan hal yang sama.",
+    "pembahasan": "A sesuai fungsi kedua pernyataan. B menyimpulkan selera semua pembeli dari transaksi. C menyamakan pengucapan dengan kebenaran isi. D menganggap ketiadaan data sebagai bukti penilaian rasa yang berlawanan.",
+    "strategy": "Pisahkan angka transaksi, penilaian rasa, dan dugaan tentang pelanggan.",
+    "check": "Data penjualan tidak cukup untuk simpulan selera universal."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam surat rekaan, ketua kelas menulis, ‘Tersedia tiga sapu di lemari alat. Dua sapu bergagang pendek. Menurut saya, kelas perlu membeli sapu bergagang panjang agar lebih nyaman digunakan.’",
+    "pertanyaan": "Bagian manakah berupa usulan, bukan laporan keadaan alat?",
+    "options": [
+      "Tersedia tiga sapu.",
+      "Kelas perlu membeli sapu bergagang panjang agar lebih nyaman digunakan.",
+      "Sapu berada di lemari alat.",
+      "Dua sapu bergagang pendek."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Usulan mengarah pada tindakan yang dianjurkan.",
+    "pembahasan": "B menyarankan pembelian dengan alasan kenyamanan. A, C, dan D melaporkan jumlah, lokasi, dan ciri alat yang tersedia.",
+    "strategy": "Bedakan keadaan sekarang dari tindakan yang disarankan untuk berikutnya.",
+    "check": "Saran pembelian tidak menjadi fakta hanya karena didahului data alat."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam percakapan rekaan, Nara berkata, ‘Kolam sekolah kedalamannya 80 sentimeter.’ Ia belum mengukur dan tidak menunjukkan catatan pengukuran. Dito menjawab, ‘Kolam itu tampak paling menenangkan.’",
+    "pertanyaan": "Tanggapan manakah paling teliti terhadap klaim kedalaman kolam?",
+    "options": [
+      "Klaim itu pasti benar karena memakai angka.",
+      "Klaim itu opini sebab Nara tidak membawa alat ukur.",
+      "Klaim itu dapat diuji melalui pengukuran, tetapi belum didukung bukti dalam percakapan.",
+      "Klaim itu pasti salah karena berbeda dari penilaian Dito."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Pisahkan dapat diuji, sudah terbukti, dan pasti benar.",
+    "pembahasan": "C tepat. Kedalaman merupakan besaran yang bisa diukur, tetapi angka 80 belum terverifikasi. A terlalu percaya angka, B menyamakan ketiadaan bukti dengan opini, D menghubungkan dua isi yang berbeda.",
+    "strategy": "Tentukan bukti yang diperlukan untuk menguji klaim faktual.",
+    "check": "Tidak ada dasar untuk memastikan benar atau salahnya angka 80 dari percakapan saja."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan rekaan lomba membaca nyaring menyebut bahwa peserta nomor 4 membaca tanpa melewatkan baris. Seorang teman menulis, ‘Suaranya paling merdu.’ Panitia tidak melakukan penilaian kemerduan suara.",
+    "pertanyaan": "Kalimat manakah tepat untuk laporan yang hanya memuat fakta berdasarkan catatan?",
+    "options": [
+      "Peserta nomor 4 pasti bersuara paling merdu.",
+      "Semua peserta lain membaca dengan buruk.",
+      "Peserta nomor 4 seharusnya langsung menjadi juara.",
+      "Peserta nomor 4 membaca tanpa melewatkan baris."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Jangan menambahkan peringkat atau penilaian yang tidak dicatat.",
+    "pembahasan": "D sesuai catatan tindakan membaca. A mengangkat opini kemerduan menjadi kepastian. B membuat generalisasi mutu peserta lain. C merupakan anjuran hasil lomba.",
+    "strategy": "Pilih laporan perilaku yang diamati, bukan pujian atau rekomendasi.",
+    "check": "Tidak melewatkan baris tidak sendirian menentukan juara."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam jurnal rekaan, Faris menulis, ‘Aku tiba di sekolah pukul 06.40. Aku menyerahkan dompet temuan kepada guru. Bagiku, berkata jujur kadang terasa sulit, tetapi sangat melegakan.’",
+    "pertanyaan": "Bagian manakah yang merupakan penilaian pribadi Faris, bukan rincian waktu atau tindakan?",
+    "options": [
+      "Faris tiba di sekolah.",
+      "Berkata jujur kadang terasa sulit, tetapi sangat melegakan.",
+      "Faris tiba pukul 06.40.",
+      "Faris menyerahkan dompet temuan kepada guru."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Sasaran soal adalah isi tanggapan tentang pengalaman, bukan fakta penulis merasakannya.",
+    "pembahasan": "B menilai pengalaman berkata jujur dari sudut pandang Faris. A dan C melaporkan kedatangan, D melaporkan penyerahan barang. Kejujuran sebagai nilai tidak membuat seluruh tanggapan subjektif berubah menjadi fakta umum.",
+    "strategy": "Pisahkan pengalaman yang dinilai dari kejadian yang dilaporkan dalam jurnal.",
+    "check": "Unit penilaian adalah isi kalimat tentang sulit dan melegakan."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Brosur rekaan lokakarya menyebut kegiatan dimulai pukul 09.00 dan setiap peserta mendapat satu lembar kain. Pada judul tertulis, ‘Lokakarya paling seru untuk semua anak!’",
+    "pertanyaan": "Perbaikan manakah mengganti judul bernada opini dengan informasi faktual dari brosur?",
+    "options": [
+      "Lokakarya pasti membuat setiap anak bahagia.",
+      "Kegiatan yang wajib disukai semua anak.",
+      "Lokakarya dimulai pukul 09.00.",
+      "Pilihan terbaik bagi keluarga hebat."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Judul faktual dapat memakai waktu yang tercantum.",
+    "pembahasan": "C memuat jadwal yang tersedia. A menjamin perasaan setiap anak, B memaksakan kesukaan, D memuji pilihan tanpa kriteria. Ketiganya tidak mengganti judul dengan fakta tercatat.",
+    "strategy": "Ambil rincian terverifikasi dalam teks, bukan menambahkan slogan baru.",
+    "check": "Kata semua pada promosi tidak didukung pengukuran pengalaman setiap anak."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan rekaan observasi taman menyebut seekor burung hinggap di pagar selama dua menit. Dalam kolom tanggapan, Risa menulis, ‘Burung itu pasti bahagia karena taman kita indah.’ Tidak ada pengamatan lain tentang keadaan burung.",
+    "pertanyaan": "Tanggapan manakah paling tepat terhadap isi kolom tanggapan Risa?",
+    "options": [
+      "Kata pasti sudah cukup membuktikan keadaan burung.",
+      "Taman indah merupakan ukuran jumlah burung.",
+      "Hinggap dua menit membuktikan sebab kebahagiaan burung.",
+      "Keindahan merupakan penilaian; keadaan bahagia dan penyebabnya belum terbukti oleh pengamatan itu."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Satu kalimat dapat mencampurkan penilaian dan dugaan faktual.",
+    "pembahasan": "D memisahkan penilaian keindahan dari dugaan keadaan serta sebab kebahagiaan. A menjadikan kepastian bahasa sebagai bukti. B menyamakan keindahan dengan jumlah. C menarik sebab dari satu tindakan tanpa bukti cukup.",
+    "strategy": "Uraikan kalimat campuran sebelum menilai tiap bagiannya.",
+    "check": "Klaim tentang keadaan burung yang belum terbukti tidak otomatis seluruhnya opini selera."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Catatan rekaan bazar mencatat 14 tas kain terjual dari meja kelas VI. Harga tiap tas Rp8.000. Ketua kelas berkata, ‘Desain kita paling keren.’ Ia juga mengusulkan bazar diadakan lagi bulan depan.",
+    "pertanyaan": "Pilih semua pernyataan yang merupakan fakta yang didukung catatan, bukan penilaian atau usulan.",
+    "options": [
+      "Empat belas tas kain terjual dari meja kelas VI.",
+      "Desain tas kelas VI paling keren.",
+      "Harga tiap tas Rp8.000.",
+      "Bazar sebaiknya diadakan lagi bulan depan."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Bedakan rincian transaksi dari promosi dan rencana yang dianjurkan.",
+    "pembahasan": "A sesuai jumlah penjualan dan C sesuai harga. B berisi penilaian desain; D berisi usulan waktu kegiatan berikutnya.",
+    "strategy": "Tandai informasi transaksi yang dinyatakan langsung.",
+    "check": "Harga dan jumlah terjual tidak membuktikan desain paling keren."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Dalam rancangan rekaan ulasan buku, Ema menulis bahwa buku berisi 64 halaman dan memiliki delapan ilustrasi. Ia menambahkan, ‘Akhir ceritanya terlalu terburu-buru. Buku ini sebaiknya dibaca bersama teman.’",
+    "pertanyaan": "Pilih semua bagian yang berisi opini dalam ulasan, dengan menilai isi kalimatnya.",
+    "options": [
+      "Buku berisi 64 halaman.",
+      "Akhir ceritanya terlalu terburu-buru.",
+      "Buku memiliki delapan ilustrasi.",
+      "Buku ini sebaiknya dibaca bersama teman."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Evaluasi alur dan anjuran cara membaca berbeda dari hitungan fisik buku.",
+    "pembahasan": "B menilai kecepatan penuturan akhir cerita, D menyarankan cara membaca. A dan C merupakan jumlah yang dapat diperiksa pada buku dan dinyatakan dalam rancangan.",
+    "strategy": "Pisahkan deskripsi fisik dari tanggapan pembaca.",
+    "check": "Penilaian alur tidak disamakan dengan jumlah halaman."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pada rapat rekaan, Tono berkata, ‘Bus kunjungan mempunyai 40 kursi.’ Belum tersedia foto atau daftar kursi. Uli berkata, ‘Perjalanan dengan bus paling menyenangkan.’ Guru meminta panitia memeriksa rincian kendaraan sebelum memesan.",
+    "pertanyaan": "Pilih semua penilaian yang tepat terhadap informasi rapat.",
+    "options": [
+      "Jumlah 40 kursi adalah klaim faktual yang masih perlu diverifikasi.",
+      "Tidak adanya daftar kursi membuat angka 40 otomatis menjadi opini.",
+      "Isi ucapan Uli adalah opini tentang kesenangan perjalanan.",
+      "Panitia dapat meminta daftar kursi untuk memeriksa ucapan Tono."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Jenis klaim dan kekuatan buktinya perlu diperiksa secara terpisah.",
+    "pembahasan": "A tepat karena kapasitas dapat diperiksa. C tepat karena kesenangan merupakan selera. D menawarkan bukti yang relevan. B keliru: belum terverifikasi tidak sama dengan opini.",
+    "strategy": "Kenali jenis isi ucapan, kemudian pilih cara pemeriksaannya.",
+    "check": "Daftar kursi membantu memverifikasi kapasitas, bukan menguji kesenangan Uli."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Notula rekaan kerja bakti mencatat 16 peserta hadir dan pekerjaan selesai pukul 10.15. Seorang peserta berpendapat, ‘Kelompok kami paling kompak.’ Tidak ada catatan kegiatan kelompok lain atau ukuran kekompakan.",
+    "pertanyaan": "Pilih semua kalimat yang dapat masuk ringkasan faktual berdasarkan notula tersebut.",
+    "options": [
+      "Kelompok itu paling kompak di antara semua kelompok.",
+      "Kerja bakti selesai pukul 10.15.",
+      "Enam belas peserta menghadiri kerja bakti.",
+      "Semua peserta pasti ingin mengulang kegiatan yang sama."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Gunakan catatan kehadiran dan waktu, bukan pujian atau dugaan keinginan.",
+    "pembahasan": "B dan C didukung notula. A berisi penilaian kekompakan tanpa ukuran dan perbandingan. D mengklaim keinginan semua peserta tanpa data; klaim batin yang belum terbukti itu tidak otomatis menjadi fakta.",
+    "strategy": "Periksa dukungan untuk setiap rincian sebelum memasukkannya ke ringkasan.",
+    "check": "Kehadiran tidak sama dengan keinginan mengikuti kegiatan lagi."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dalam laporan rekaan pameran keramik, terdapat sembilan mangkuk di meja tengah. Setiap mangkuk diberi label nama pembuat. Seorang tamu menilai susunannya sangat anggun dan menyarankan pencahayaan dibuat lebih lembut. Nilailah isi pernyataan, bukan peristiwa tamu berbicara.",
+    "pertanyaan": "Kelompokkan pernyataan sebagai Fakta atau Opini berdasarkan laporan.",
+    "options": [
+      "Ada sembilan mangkuk di meja tengah.",
+      "Susunan mangkuk sangat anggun.",
+      "Mangkuk diberi label nama pembuat.",
+      "Pencahayaan sebaiknya dibuat lebih lembut."
+    ],
+    "categories": [
+      "Fakta",
+      "Opini"
+    ],
+    "answers": [
+      "Fakta",
+      "Opini",
+      "Fakta",
+      "Opini"
+    ],
+    "clue": "Penataan yang bisa dilihat berbeda dari penilaian atas keanggunannya.",
+    "pembahasan": "A dan C merupakan jumlah, tempat, serta pelabelan yang dilaporkan. B menilai keanggunan. D menyarankan perubahan pencahayaan.",
+    "strategy": "Pisahkan keadaan pameran dari evaluasi dan usulan pengunjung.",
+    "check": "D berupa saran, bukan laporan bahwa pencahayaan sudah diubah."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dalam catatan rekaan kegiatan radio sekolah, siaran dimulai pukul 07.20. Dua penyiar membacakan tiga berita kelas. Pendengar bernama Olin menilai bahwa siaran tersebut terlalu ramai. Yang dinilai pada opsi adalah isi masing-masing kalimat.",
+    "pertanyaan": "Tentukan Fakta atau Opini untuk setiap pernyataan sesuai catatan.",
+    "options": [
+      "Siaran tersebut terlalu ramai.",
+      "Siaran dimulai pukul 07.20.",
+      "Dua penyiar bertugas membacakan berita.",
+      "Ada tiga berita kelas yang dibacakan."
+    ],
+    "categories": [
+      "Fakta",
+      "Opini"
+    ],
+    "answers": [
+      "Opini",
+      "Fakta",
+      "Fakta",
+      "Fakta"
+    ],
+    "clue": "Terlalu ramai menilai keadaan; waktu dan jumlah dicatat secara khusus.",
+    "pembahasan": "A merupakan evaluasi Olin terhadap keramaian tanpa ukuran bersama. B, C, dan D sesuai jadwal serta jumlah penyiar dan berita dalam catatan.",
+    "strategy": "Cari unsur evaluatif dan bandingkan dengan rincian terukur.",
+    "check": "Ramai sebagai penilaian dalam konteks ini bukan ukuran kebisingan dalam satuan tertentu."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dalam ulasan rekaan sepatu panggung, penulis mencatat bahwa sepatu memiliki tali merah. Ia menilai bentuknya paling bergaya, warnanya terlalu mencolok, dan menyarankan penari memilih model lain. Nilailah isi penilaian dan saran, bukan fakta penulis menuliskannya.",
+    "pertanyaan": "Kelompokkan setiap pernyataan sebagai Fakta atau Opini menurut ulasan.",
+    "options": [
+      "Bentuk sepatu paling bergaya.",
+      "Sepatu memiliki tali merah.",
+      "Warna sepatu terlalu mencolok.",
+      "Penari sebaiknya memilih model lain."
+    ],
+    "categories": [
+      "Fakta",
+      "Opini"
+    ],
+    "answers": [
+      "Opini",
+      "Fakta",
+      "Opini",
+      "Opini"
+    ],
+    "clue": "Warna yang disebut berbeda dari penilaian bahwa warna itu berlebihan.",
+    "pembahasan": "A mengevaluasi gaya, C menilai kadar kecolokan, dan D memberikan saran. B menyebut ciri tali yang dapat diperiksa pada sepatu.",
+    "strategy": "Bedakan deskripsi warna dari penilaian kepantasan warna.",
+    "check": "Tidak semua kalimat yang menyebut warna otomatis fakta."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dalam notula rekaan klub sains, Lia menyebut panjang lorong sekolah 32 meter. Notula tidak menyertakan hasil pengukuran. Lia juga menyebut suhu ruang 27 derajat Celsius tanpa catatan alat. Kedua angka dapat diuji, tetapi belum terverifikasi dari notula.",
+    "pertanyaan": "Kelompokkan klaim berdasarkan dukungan bukti yang tersedia: Didukung berarti sesuai isi notula; Belum didukung berarti memerlukan bukti tambahan. Ini bukan pengelompokan fakta dan opini.",
+    "options": [
+      "Lorong sekolah benar-benar telah terbukti sepanjang 32 meter.",
+      "Notula memuat ucapan Lia tentang panjang lorong.",
+      "Suhu ruang telah terkonfirmasi 27 derajat Celsius.",
+      "Notula tidak menyertakan hasil pengukuran panjang lorong."
+    ],
+    "categories": [
+      "Didukung",
+      "Belum didukung"
+    ],
+    "answers": [
+      "Belum didukung",
+      "Didukung",
+      "Belum didukung",
+      "Didukung"
+    ],
+    "clue": "Bukti adanya ucapan tidak sama dengan bukti kebenaran angka dalam ucapan.",
+    "pembahasan": "A dan C belum didukung karena tidak ada hasil pengukuran yang memverifikasi angka. B dan D sesuai informasi eksplisit tentang notula. Angka yang belum terverifikasi tetap berupa klaim faktual, bukan otomatis opini.",
+    "strategy": "Periksa apakah sasaran klaim adalah isi dunia atau isi dokumen.",
+    "check": "Kategori mengukur dukungan bukti, bukan menamai semua klaim yang belum terbukti sebagai opini."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data simulasi program antre: Pada Senin, petugas mengamati satu antrean kantin selama 15 menit dan mencatat dua kejadian menyerobot. Pada Selasa, setelah garis antre dipasang, petugas mengamati antrean yang sama selama 15 menit dan tidak mencatat penyerobotan. Jumlah pembeli dan petugas penjaga tidak dicatat. Ketua kelas berkata, ‘Garis ini pasti satu-satunya penyebab anak menjadi tertib.’",
+    "pertanyaan": "Penilaian manakah paling tepat terhadap data dan simpulan ketua kelas?",
+    "options": [
+      "Dua pengamatan membuktikan semua siswa selalu tertib setelah ada garis.",
+      "Garis antre pasti tidak bermanfaat karena jumlah pembeli tidak dicatat.",
+      "Kejadian tercatat turun pada dua pengamatan itu, tetapi penyebab tunggal dan keadaan semua hari belum dapat dipastikan.",
+      "Tidak ada informasi faktual karena simpulan ketua kelas terlalu kuat."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Gabungkan dua catatan, tetapi jangan melampaui waktu dan keadaan yang diamati.",
+    "pembahasan": "C sesuai perbandingan catatan sekaligus membatasi sebab dan cakupan. A memperluas dua pengamatan menjadi semua siswa dan semua waktu. B mengubah keterbatasan data menjadi kepastian tidak bermanfaat. D menghapus fakta pengamatan hanya karena simpulannya berlebihan.",
+    "strategy": "Pisahkan perubahan yang tercatat, dugaan penyebab, dan generalisasi lintas waktu.",
+    "check": "Belum terbukti sebagai penyebab tunggal tidak berarti garis terbukti tidak berpengaruh."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data simulasi rak buku: Pada pekan pertama, 20 buku dipinjam dari satu rak. Pada pekan kedua, setelah rak diberi gambar, 29 buku dipinjam. Pekan kedua juga bertepatan dengan tugas membuat ringkasan bacaan. Petugas berkata, ‘Rak bergambar paling memikat dan pasti menyebabkan kenaikan peminjaman.’",
+    "pertanyaan": "Bagaimana seharusnya isi ucapan petugas dinilai?",
+    "options": [
+      "Paling memikat adalah penilaian; kenaikan tercatat, tetapi penyebab kenaikan belum dapat dipastikan karena ada tugas ringkasan.",
+      "Seluruh ucapan adalah fakta sebab disampaikan petugas perpustakaan.",
+      "Kenaikan peminjaman membuktikan gambar merupakan satu-satunya penyebab.",
+      "Adanya tugas ringkasan membuktikan gambar sama sekali tidak berpengaruh."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Pisahkan penilaian daya tarik dari klaim sebab yang memerlukan bukti tambahan.",
+    "pembahasan": "A mengintegrasikan angka peminjaman dan kegiatan lain. B menjadikan jabatan pembicara jaminan kebenaran. C mengabaikan tugas ringkasan. D juga terlalu pasti karena faktor lain belum membuktikan pengaruh gambar nol.",
+    "strategy": "Uraikan ucapan campuran dan cari kemungkinan penjelasan lain dari data.",
+    "check": "Klaim sebab yang belum cukup bukti bukan sekadar opini selera; paling memikat memang evaluatif."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data simulasi uji poster: Sepuluh siswa sukarelawan melihat poster A dan B. Tujuh memilih A sebagai lebih mudah dibaca. Mereka semua anggota klub menggambar. Seorang penulis menyimpulkan, ‘Poster A adalah yang terbaik bagi seluruh siswa sekolah.’ Tidak ada penilaian aspek selain keterbacaan.",
+    "pertanyaan": "Simpulan pengganti manakah paling sesuai bukti dan batasnya?",
+    "options": [
+      "Semua siswa sekolah akan memilih poster A untuk setiap keperluan.",
+      "Tujuh dari sepuluh sukarelawan klub menggambar memilih A lebih mudah dibaca; data itu belum menentukan poster terbaik bagi seluruh siswa.",
+      "Poster B terbukti sulit dibaca oleh setiap anak.",
+      "Pemilihan A oleh tujuh siswa hanyalah opini sehingga jumlah pemilih tidak dapat menjadi fakta."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Hasil tanggapan dapat dicatat sebagai fakta, tetapi cakupan responden dan kriterianya terbatas.",
+    "pembahasan": "B menyebut hasil serta dua batas: kelompok sukarelawan tertentu dan hanya satu kriteria. A memperluas populasi serta tujuan. C tidak mengikuti hasil pilihan. D gagal membedakan isi pendapat responden dari fakta jumlah yang memilih.",
+    "strategy": "Bedakan fakta hasil survei, penilaian responden, populasi, dan kriteria.",
+    "check": "Lebih mudah dibaca menurut responden tidak identik dengan terbaik pada semua aspek."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua dokumen rekaan tentang pentas kelas tersedia. Jadwal mencantumkan mulai pukul 08.00. Catatan penjaga pintu menyebut acara mulai pukul 08.12 karena listrik padam. Ulasan tamu berbunyi, ‘Pentas itu luar biasa dan paling tepat waktu.’ Tidak ada data pentas lain.",
+    "pertanyaan": "Penilaian manakah paling cermat dengan menggabungkan kedua dokumen dan ulasan?",
+    "options": [
+      "Jadwal membuktikan acara benar-benar dimulai pukul 08.00.",
+      "Semua isi ulasan pasti fakta karena ada catatan penjaga.",
+      "Keterlambatan membuktikan pentas tidak mungkin disukai tamu.",
+      "Jadwal berbeda dari waktu mulai yang dicatat; luar biasa adalah penilaian, sedangkan perbandingan ketepatan waktu dengan pentas lain belum didukung."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Bedakan rencana, catatan pelaksanaan, penilaian mutu, dan klaim perbandingan.",
+    "pembahasan": "D menggabungkan sumber sesuai fungsinya. A menyamakan jadwal dan pelaksanaan. B menganggap seluruh ulasan terverifikasi oleh catatan yang justru menunjukkan selisih waktu. C menyimpulkan selera tamu dari keterlambatan. Paling tepat waktu, jika dimaksudkan sebagai peringkat waktu, memerlukan data pembanding.",
+    "strategy": "Tentukan apa yang dapat dibuktikan oleh masing-masing dokumen sebelum menilai ulasan.",
+    "check": "Satu kejadian terlambat tidak menetapkan peringkat antarpentas atau meniadakan kesukaan tamu."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data simulasi kotak kejujuran: Pada tiga hari pengamatan, catatan menunjukkan 30 barang diambil dan uang yang masuk sesuai seluruh harga barang itu. Catatan tidak memuat nama pengambil atau kejadian di luar tiga hari. Penulis laporan menambahkan, ‘Setiap siswa sekolah ini pasti selalu jujur.’",
+    "pertanyaan": "Kalimat manakah mempertahankan fakta tanpa melampaui bukti?",
+    "options": [
+      "Semua siswa telah terbukti jujur dalam setiap keadaan.",
+      "Selama tiga hari yang dicatat, uang yang masuk sesuai harga 30 barang yang diambil; kejujuran setiap siswa pada waktu lain belum dapat disimpulkan.",
+      "Tidak adanya nama membuktikan uang itu pasti berasal dari guru.",
+      "Kecocokan uang hanyalah opini karena nilai kejujuran tidak dapat dihitung."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Catatan transaksi tidak sama dengan penilaian watak semua individu sepanjang waktu.",
+    "pembahasan": "B memadukan kecocokan transaksi dengan batas waktu dan identitas. A menggeneralisasi perilaku setiap siswa. C mengisi kekosongan data dengan dugaan pasti. D menolak fakta transaksi karena mencampurkannya dengan penilaian karakter.",
+    "strategy": "Batasi simpulan pada unit yang dicatat, bukan sifat seluruh orang.",
+    "check": "Data mendukung kecocokan pembayaran, bukan kepastian watak setiap individu."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Data simulasi pameran karya: Tabel kehadiran memuat 60 pengunjung. Buku komentar berisi 15 tulisan, semuanya bernada pujian. Tidak semua pengunjung diminta menulis. Panitia berkata, ‘Pameran ini paling mengagumkan dan semua pengunjung puas.’",
+    "pertanyaan": "Evaluasi manakah paling tepat atas isi pernyataan panitia?",
+    "options": [
+      "Lima belas pujian membuktikan kepuasan seluruh 60 pengunjung.",
+      "Empat puluh lima pengunjung yang tidak menulis pasti kecewa.",
+      "Paling mengagumkan adalah penilaian; seluruh komentar yang tercatat memuji, tetapi kepuasan semua pengunjung belum diketahui.",
+      "Karena ada opini, jumlah pengunjung juga tidak dapat dijadikan informasi faktual."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Ketiadaan komentar bukan bukti puas maupun kecewa.",
+    "pembahasan": "C mengintegrasikan jumlah kehadiran, cakupan komentar, dan sifat pujian. A menyamakan penulis komentar dengan semua pengunjung. B menafsirkan diam sebagai kekecewaan pasti. D menghapus data kehadiran karena ada unsur opini dalam ucapan lain.",
+    "strategy": "Pisahkan isi evaluatif, data respons, dan kelompok yang belum memberikan respons.",
+    "check": "Klaim semua puas perlu bukti tambahan; belum didukung tidak otomatis berarti salah."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Data simulasi pemilahan sampah: Selama dua pagi sebelum poster dipasang, petugas menemukan 12 dan 10 benda salah tempat. Dua pagi sesudahnya ditemukan 5 dan 4. Pada dua pagi terakhir guru juga mendampingi murid di tempat sampah. Tidak ada pengamatan siang. Kepala regu menilai poster itu paling hebat dan penyebab tunggal perbaikan.",
+    "pertanyaan": "Pilih semua evaluasi yang didukung data dan batas simpulan yang tepat.",
+    "options": [
+      "Jumlah benda salah tempat lebih rendah pada kedua pagi sesudah pemasangan daripada kedua pagi sebelumnya.",
+      "Data ini belum memisahkan pengaruh poster dari pendampingan guru.",
+      "Paling hebat adalah penilaian; hasil pagi ini tidak cukup untuk menyatakan keadaan siang selalu sama.",
+      "Poster telah terbukti menjadi satu-satunya penyebab perbaikan sepanjang hari."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "clue": "Periksa perubahan angka, faktor yang berubah bersamaan, dan batas waktu pengamatan.",
+    "pembahasan": "A benar menurut keempat catatan. B benar karena poster dan pendampingan hadir bersama. C tepat membedakan opini dan batas waktu. D melampaui bukti sebab sekaligus bukti waktu.",
+    "strategy": "Uji setiap simpulan terhadap angka, kemungkinan penyebab lain, dan cakupan pengamatan.",
+    "check": "Penurunan teramati tidak sendiri membuktikan sebab tunggal atau keberlanjutan sepanjang hari."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua sumber rekaan tentang lokakarya anyaman tersedia. Daftar hadir memuat 24 nama, tetapi dua nama dicoret dengan keterangan tidak datang. Laporan fasilitator mencatat 22 peserta menyelesaikan satu anyaman. Lima peserta yang diwawancarai menyebut kegiatan itu paling menyenangkan. Tidak ada tanggapan 17 peserta lainnya.",
+    "pertanyaan": "Pilih semua pernyataan yang cermat berdasarkan gabungan sumber.",
+    "options": [
+      "Sebanyak 24 peserta terbukti hadir dan menyelesaikan anyaman.",
+      "Gabungan daftar hadir yang telah dikoreksi dan laporan fasilitator mendukung bahwa 22 peserta hadir dan menyelesaikan satu anyaman.",
+      "Isi penilaian paling menyenangkan tetap opini; lima wawancara belum membuktikan penilaian semua peserta sama.",
+      "Tujuh belas peserta lainnya pasti tidak menyukai kegiatan itu."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Perhitungkan koreksi daftar dan jangan memberi pendapat kepada orang yang belum diwawancarai.",
+    "pembahasan": "B menggabungkan 24 nama dikurangi dua yang tidak hadir dengan catatan 22 peserta menyelesaikan anyaman; informasi kehadiran dan penyelesaian berasal dari sumber berbeda. C membedakan fakta adanya lima tanggapan dari isi opini dan batas respondennya. A mengabaikan pencoretan. D menganggap tidak diwawancarai sebagai bukti ketidaksukaan.",
+    "strategy": "Rekonsiliasi dua dokumen, lalu batasi simpulan tanggapan pada responden yang tersedia.",
+    "check": "Tidak ada informasi yang membuktikan kesukaan atau ketidaksukaan 17 peserta lain."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Data simulasi peneduh halaman: Termometer di bawah peneduh menunjukkan 29 derajat Celsius, sedangkan di area terbuka 33 derajat Celsius pada pukul 12.00 hari yang sama. Kedua alat sudah diperiksa dan dipakai dengan prosedur sama. Belum ada pengukuran pada hari lain. Seorang murid menyebut peneduh itu paling nyaman. Kategori berikut menilai dukungan bukti, bukan sekadar fakta atau opini.",
+    "pertanyaan": "Tentukan Didukung atau Belum didukung untuk tiap simpulan berdasarkan seluruh informasi.",
+    "options": [
+      "Pada pengukuran itu, area bawah peneduh bersuhu lebih rendah daripada area terbuka.",
+      "Bawah peneduh pasti lebih dingin pada setiap jam dan setiap hari.",
+      "Data suhu itu membuktikan peneduh paling nyaman bagi semua murid.",
+      "Informasi yang diberikan belum memuat hasil pengukuran pada hari lain."
+    ],
+    "categories": [
+      "Didukung",
+      "Belum didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Belum didukung",
+      "Belum didukung",
+      "Didukung"
+    ],
+    "clue": "Angka suhu mendukung perbandingan saat itu, bukan semua waktu atau selera seluruh murid.",
+    "pembahasan": "A didukung perbandingan 29 dan 33 pada waktu sama; D sesuai batas data yang dinyatakan. B melampaui satu pengukuran. C mengubah ukuran suhu menjadi bukti penilaian kenyamanan universal. Isi paling nyaman merupakan opini, sedangkan klaim semua waktu memerlukan data tambahan.",
+    "strategy": "Bandingkan hasil alat, cakupan waktu, dan jenis penilaian yang hendak disimpulkan.",
+    "check": "Belum didukung pada B tidak berarti B otomatis opini atau pasti salah."
+  },
+  {
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sumber rekaan tentang pentas bayangan: Catatan panitia menyebut 18 pemain hadir. Dua bagian rekaman yang berurutan tanpa jeda atau tumpang tindih berdurasi 12 menit dan 13 menit serta mencakup seluruh pentas. Rekaman memperlihatkan delapan adegan, sesuai daftar acara. Seorang penonton berkata, ‘Pentas ini paling memukau.’ Tidak ada data pembanding mutu pentas lain. Pada opsi pujian, nilailah isi pujian, bukan fakta adanya ucapan penonton.",
+    "pertanyaan": "Kelompokkan sebagai Fakta terdukung atau Opini. Gunakan gabungan catatan dan rekaman tanpa memperluas simpulan ke mutu pentas lain.",
+    "options": [
+      "Pentas itu paling memukau.",
+      "Sebanyak 18 pemain hadir menurut catatan panitia.",
+      "Durasi seluruh pentas adalah 25 menit berdasarkan gabungan dua bagian rekaman.",
+      "Pentas memuat delapan adegan, didukung rekaman dan daftar acara."
+    ],
+    "categories": [
+      "Fakta terdukung",
+      "Opini"
+    ],
+    "answers": [
+      "Opini",
+      "Fakta terdukung",
+      "Fakta terdukung",
+      "Fakta terdukung"
+    ],
+    "clue": "Gabungkan durasi dan cocokkan jumlah adegan; bukti pelaksanaan tidak menentukan penilaian mutu tertinggi.",
+    "pembahasan": "A merupakan opini daya pukau, bukan fakta mutu. B didukung catatan kehadiran. C diperoleh dari 12 ditambah 13 menit karena rekaman berurutan, lengkap, tanpa jeda atau tumpang tindih. D didukung kecocokan rekaman dan daftar acara. Bukti pelaksanaan tidak cukup untuk menetapkan peringkat mutu antarpentas.",
+    "strategy": "Integrasikan dua durasi dan dua sumber jumlah adegan, lalu batasi simpulan sesuai jenis bukti.",
+    "check": "Fakta bahwa penonton mengucapkan pujian tidak mengubah isi pujian menjadi fakta terdukung."
+  }
+]

@@ -1,0 +1,1984 @@
+{
+  "status": "LULUS_TEKNIS_DENGAN_BATAS_AUDIT",
+  "questions": 520,
+  "options": 2080,
+  "codes": [
+    "AI-20261130-SMP-1961",
+    "AI-20261130-SMP-2480"
+  ],
+  "distribution": [
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Makna kata dan istilah",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Makna kata dan istilah",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Makna kata dan istilah",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Tokoh dan perasaan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Tokoh dan perasaan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Tokoh dan perasaan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Amanat dan nilai",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Amanat dan nilai",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Amanat dan nilai",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Fakta dan opini",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Fakta dan opini",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Fakta dan opini",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Kesesuaian judul dan isi",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Kesesuaian judul dan isi",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Kesesuaian judul dan isi",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Membandingkan teks",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Membandingkan teks",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Membandingkan teks",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Menerapkan isi bacaan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Menerapkan isi bacaan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Menerapkan isi bacaan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    }
+  ],
+  "types": {
+    "PG_TUNGGAL": 312,
+    "PGK_MA": 104,
+    "PGK_KATEGORI": 104
+  },
+  "difficulty": {
+    "MUDAH": 130,
+    "SEDANG": 260,
+    "SULIT": 130
+  },
+  "levels": {
+    "C2": 105,
+    "C3": 25,
+    "C4": 163,
+    "C5": 227
+  },
+  "hots": 390,
+  "non_hots": 130,
+  "revisionDiff": [
+    {
+      "group": 1,
+      "claimed": 41,
+      "measured": 41,
+      "matchesClaim": true,
+      "changes": [
+        {
+          "item": 4,
+          "fields": [
+            "pertanyaan",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 8,
+          "fields": [
+            "stimulus",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 13,
+          "fields": [
+            "stimulus",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 14,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 16,
+          "fields": [
+            "stimulus",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 20,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 21,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 24,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 27,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 29,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 51,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 52,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 53,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 55,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 57,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 58,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 59,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 61,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 62,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 63,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 64,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 66,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 69,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 95,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 97,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 100,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 101,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 103,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 107,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 109,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 112,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 116,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 118,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 132,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 134,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 137,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 141,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 142,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 146,
+          "fields": [
+            "stimulus"
+          ]
+        },
+        {
+          "item": 147,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 148,
+          "fields": [
+            "options"
+          ]
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "claimed": 14,
+      "measured": 15,
+      "matchesClaim": false,
+      "changes": [
+        {
+          "item": 18,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 20,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 54,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 57,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 60,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 65,
+          "fields": [
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 69,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 76,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 77,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 104,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 112,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 113,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 117,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 118,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 120,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        }
+      ],
+      "explanation": "Selisih grup 2: butir lokal 65/global 225 mengoreksi pembahasan dari klaim tindakan menyapu berulang yang tidak didukung stimulus menjadi tafsir terbatas menyapu lantai yang sudah bersih. Audit sumber menandainya metadata; build menghitung koreksi bukti pembahasan sebagai substantif. Karena itu 14 perubahan butir lain + 1 koreksi pembahasan = 15."
+    },
+    {
+      "group": 3,
+      "claimed": 68,
+      "measured": 68,
+      "matchesClaim": true,
+      "changes": [
+        {
+          "item": 14,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 17,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 20,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 21,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 22,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 27,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 30,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 38,
+          "fields": [
+            "stimulus",
+            "options"
+          ]
+        },
+        {
+          "item": 51,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 52,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 53,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 54,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 55,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 56,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 57,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 58,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 59,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 60,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 61,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 62,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 63,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 64,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 65,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 66,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 67,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 68,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 69,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 70,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 71,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 72,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 73,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 74,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 75,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 76,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 77,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 78,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 79,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 80,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 91,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 92,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 93,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 94,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 95,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 96,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 97,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 98,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 99,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 100,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 101,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 102,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 103,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 104,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 105,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 106,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 107,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 108,
+          "fields": [
+            "stimulus",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 109,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 110,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 111,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 112,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 113,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 114,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 115,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 116,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 117,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 118,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 119,
+          "fields": [
+            "options"
+          ]
+        },
+        {
+          "item": 120,
+          "fields": [
+            "options"
+          ]
+        }
+      ]
+    },
+    {
+      "group": 4,
+      "claimed": 35,
+      "measured": 35,
+      "matchesClaim": true,
+      "changes": [
+        {
+          "item": 12,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 15,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 16,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 17,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 18,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 20,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 21,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 22,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 25,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 27,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 28,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 35,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 52,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 55,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 56,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 57,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 60,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 61,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 62,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 68,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 69,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 70,
+          "fields": [
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 80,
+          "fields": [
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 93,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 96,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 99,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 100,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 103,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 105,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 109,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 110,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 114,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 117,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 118,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        },
+        {
+          "item": 119,
+          "fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "pembahasan"
+          ]
+        }
+      ]
+    }
+  ],
+  "applied": [
+    {
+      "id": "SMP-11",
+      "candidate": "C1",
+      "source_file": "final-review1.json",
+      "source_item": 11,
+      "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+      "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+      "question_code": "AI-20261130-SMP-1971"
+    },
+    {
+      "id": "SMP-127",
+      "candidate": "C5",
+      "source_file": "final-review1.json",
+      "source_item": 127,
+      "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+      "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+      "question_code": "AI-20261130-SMP-2087"
+    },
+    {
+      "id": "SMP-130",
+      "candidate": "C6",
+      "source_file": "final-review1.json",
+      "source_item": 130,
+      "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+      "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+      "question_code": "AI-20261130-SMP-2090"
+    },
+    {
+      "id": "SMP-324",
+      "candidate": "C7",
+      "source_file": "final-review3.json",
+      "source_item": 44,
+      "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+      "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+      "question_code": "AI-20261130-SMP-2284"
+    },
+    {
+      "id": "SMP-501",
+      "candidate": "C16",
+      "source_file": "final-review4.json",
+      "source_item": 101,
+      "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+      "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+      "question_code": "AI-20261130-SMP-2461"
+    }
+  ],
+  "sourceValues": 50720,
+  "provenance": [
+    {
+      "file": "group1.json",
+      "bytes": 304234,
+      "sha256": "cd4fe64851b6ad60666f649612c911556a0b0822099c871eddea4eb3440080ef"
+    },
+    {
+      "file": "final-review1.json",
+      "bytes": 577164,
+      "sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79"
+    },
+    {
+      "file": "audit1.json",
+      "bytes": 353638,
+      "sha256": "cfbbfe44d47095c00c153b71543859fea2d5843b46f7012a4370e1c5bb0816a6"
+    },
+    {
+      "file": "references1.json",
+      "bytes": 2092,
+      "sha256": "797ab321401690d434533f3e4b270b4594b36c0aacbfe91622c652657dd947d7"
+    },
+    {
+      "file": "group2.json",
+      "bytes": 282351,
+      "sha256": "3994f94e4b72f9e69205987818d655687af423ca271a28bceebcfae69dbce092"
+    },
+    {
+      "file": "final-review2.json",
+      "bytes": 593521,
+      "sha256": "02679710725b96d777dff306789c0eb07a1b684be286f88d5dbc9db74cdbe5a3"
+    },
+    {
+      "file": "audit2.json",
+      "bytes": 4522526,
+      "sha256": "d5c9107d461d33aab9675dd5f3e80c19512374b82b84cc5a795b70f36a9e9532"
+    },
+    {
+      "file": "references2.json",
+      "bytes": 15973,
+      "sha256": "489f8a5096e669ce8185f63b5fc0c744d11a14958b4addec0a0b1ae6c1c09bdc"
+    },
+    {
+      "file": "group3.json",
+      "bytes": 231229,
+      "sha256": "75e7a8231d43a8d185cb076e7c278cce020eb43245ff0ceb9882361a95700173"
+    },
+    {
+      "file": "final-review3.json",
+      "bytes": 870545,
+      "sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839"
+    },
+    {
+      "file": "audit3.json",
+      "bytes": 603681,
+      "sha256": "9b84cda5caafcadfa068e0d293802288b4e577b6f1b905b0102aa27cdcd25dc0"
+    },
+    {
+      "file": "references3.json",
+      "bytes": 20043,
+      "sha256": "e0a89fcf660635dc00998dbc2629d2cb582b3a147441738c3ffbda966802e69b"
+    },
+    {
+      "file": "group4.json",
+      "bytes": 226827,
+      "sha256": "f263ad13fbdbae4dcd1099b8b66ad50d14e5e78b804d80671c63e05569329171"
+    },
+    {
+      "file": "final-review4.json",
+      "bytes": 827910,
+      "sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5"
+    },
+    {
+      "file": "audit4.json",
+      "bytes": 609910,
+      "sha256": "7b3f813707d21241506d91c133bec661f2fa4767e3a8ded177fb6fc7ba84ea07"
+    },
+    {
+      "file": "references4.json",
+      "bytes": 15074,
+      "sha256": "a2472ad37caf160debdfcabacc1658cb138295f7394177daa9b4ca04a261779b"
+    },
+    {
+      "file": "existing-workbooks-snapshot.json",
+      "bytes": 2010,
+      "sha256": "b6f77fe5bdd44d272da9101907126948ec9c264197179076d41ddcbbe44bd9b8"
+    },
+    {
+      "file": "integration-overrides-final.json",
+      "bytes": 33923,
+      "sha256": "91264dd0991b3b4842c5d69946748b33fb411692fa240d4001a68007b5ce24ba"
+    },
+    {
+      "file": "reference-access-final.json",
+      "bytes": 87590,
+      "sha256": "a498bf807b1f65a2a2421e2de5f75146b336ea084d71c9b329b9feccca755306"
+    }
+  ],
+  "infrastructureRead": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 688,
+      "sha256": "d273860cb120cdc0c127d565b196d6846274ad3933d5848932659c2a0b193898"
+    },
+    {
+      "file": "docs/materi-topik.csv",
+      "bytes": 5245,
+      "sha256": "736b0cfd356c0ae7e1f7c0c3c1ab9da7ba172d13c5234450b3620493d4913d51"
+    },
+    {
+      "file": "scripts/sd520-bahasa-indonesia/build-final.mjs",
+      "bytes": 14843,
+      "sha256": "316de0d876bbe31841e3c5badd939e9472b7deed2a336078b5965956d99e0c60"
+    },
+    {
+      "file": "scripts/smp720-matematika-hots/build-final.mjs",
+      "bytes": 19631,
+      "sha256": "172bd5fcfef8cb19380bd9e7de2fb3d5c7f7ffa83236c7139ae9fc9b03c11a05"
+    },
+    {
+      "file": "src/lib/import/spreadsheet.js",
+      "bytes": 3586,
+      "sha256": "f06a5963528e3ed50f06da1973308a8e7e923e9c21b85891158c43a0f13f212f"
+    }
+  ],
+  "collisions": [],
+  "existing_before": [
+    {
+      "file": "public/downloads/bank-soal-AI-20261130-2280-soal.xlsx",
+      "bytes": 4035123,
+      "sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+      "unchanged": true,
+      "code_occurrences_scanned": 13682
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+      "bytes": 1226709,
+      "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+      "unchanged": true,
+      "code_occurrences_scanned": 1040
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+      "bytes": 649249,
+      "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+      "unchanged": true,
+      "code_occurrences_scanned": 1302
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+      "bytes": 320288,
+      "sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+      "unchanged": true,
+      "code_occurrences_scanned": 520
+    },
+    {
+      "file": "public/downloads/bank-soal-smp-matematika-hots-720-20261130.xlsx",
+      "bytes": 1306799,
+      "sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+      "unchanged": true,
+      "code_occurrences_scanned": 3602
+    },
+    {
+      "file": "public/downloads/soal-sd6-bilangan-operasi-40-20261130.xlsx",
+      "bytes": 41967,
+      "sha256": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989",
+      "unchanged": true,
+      "code_occurrences_scanned": 80
+    },
+    {
+      "file": "scripts/sd520-original/history-before-semantic-revision/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+      "bytes": 618550,
+      "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+      "unchanged": true,
+      "code_occurrences_scanned": 1158
+    },
+    {
+      "file": "bank-soal-tka-20261130.xlsx",
+      "bytes": 1489541,
+      "sha256": "579bb0d267cc65fb7bb80881af0191de295b17da44c91150c3ee2b75e536d80c",
+      "unchanged": true,
+      "code_occurrences_scanned": 1240
+    }
+  ],
+  "existing_after": [
+    {
+      "file": "public/downloads/bank-soal-AI-20261130-2280-soal.xlsx",
+      "bytes": 4035123,
+      "sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+      "bytes": 1226709,
+      "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+      "bytes": 649249,
+      "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+      "bytes": 320288,
+      "sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-smp-matematika-hots-720-20261130.xlsx",
+      "bytes": 1306799,
+      "sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/soal-sd6-bilangan-operasi-40-20261130.xlsx",
+      "bytes": 41967,
+      "sha256": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/sd520-original/history-before-semantic-revision/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+      "bytes": 618550,
+      "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+      "unchanged": true
+    },
+    {
+      "file": "bank-soal-tka-20261130.xlsx",
+      "bytes": 1489541,
+      "sha256": "579bb0d267cc65fb7bb80881af0191de295b17da44c91150c3ee2b75e536d80c",
+      "unchanged": true
+    }
+  ],
+  "source_unchanged": true,
+  "roundtrip": {
+    "all_sheets": true,
+    "cells": 32124,
+    "sheets": [
+      {
+        "name": "SOAL",
+        "rows": 521,
+        "columns": 25,
+        "populated_cells": 13025
+      },
+      {
+        "name": "PETUNJUK",
+        "rows": 8,
+        "columns": 2,
+        "populated_cells": 16
+      },
+      {
+        "name": "REFERENSI",
+        "rows": 5,
+        "columns": 10,
+        "populated_cells": 50
+      },
+      {
+        "name": "RINGKASAN",
+        "rows": 40,
+        "columns": 7,
+        "populated_cells": 280
+      },
+      {
+        "name": "AUDIT_HOTS",
+        "rows": 2081,
+        "columns": 9,
+        "populated_cells": 18729
+      },
+      {
+        "name": "VALIDASI",
+        "rows": 12,
+        "columns": 2,
+        "populated_cells": 24
+      }
+    ],
+    "comparison": "Nama/rentang/koordinat/tipe/nilai/matriks seluruh sel; tanpa formula; bukan style"
+  },
+  "importer_limits_passed": true,
+  "checks": [
+    {
+      "name": "node-check",
+      "exit": 0,
+      "log": "node-check-final.log",
+      "sha256": "461937b10680055dab9c2b4baa1d297ea55a9c5d0610679936fc583dd2357b32"
+    },
+    {
+      "name": "lint",
+      "exit": 0,
+      "log": "lint-final.log",
+      "sha256": "728c85217bafd4bc32ae4936b41f8a9f5a2205016fad642109168c64e4b709a4"
+    }
+  ],
+  "limitations": [
+    "Audit dan telaah berbantuan AI, bukan pengesahan guru.",
+    "Kesulitan, estimasi waktu dan level kognitif editorial; belum diuji empiris/psikometrik.",
+    "PUBLISHED diminta pengguna sebagai metadata workbook; belum diimpor ke DB.",
+    "130 butir non-HOTS dipertahankan dan diberi level jujur; bukan 520 butir seluruhnya HOTS.",
+    "Keunikan literal bukan jaminan bebas parafrasa; audit semantik terbatas pada kandidat tersimpan, tidak mengklaim seluruh mekanisme inferensi unik.",
+    "Referensi hanya format/penalaran; akses gagal tetap dicatat. Bukan validasi resmi kisi-kisi TKA.",
+    "Enam sheet merupakan artefak bank, bukan template impor TQBS/v8.1 lengkap; memerlukan adapter. App, DB, dan server tidak diubah."
+  ]
+}

@@ -1,0 +1,1186 @@
+[
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Saku Ibu\nPagi masih mengantuk di kaca,\nibu menjahit seragamku yang robek.\nDi saku ia selipkan pesan:\n'Belajarlah, jangan malu bertanya.'\nKubawa hangat tangannya sampai kelas.",
+    "pertanyaan": "Makna 'hangat tangannya' yang dibawa aku sampai kelas adalah ...",
+    "options": [
+      "Kasih sayang ibu yang tetap dirasakan aku.",
+      "Panas setrika yang membakar saku seragam.",
+      "Tangan ibu yang dimasukkan ke dalam tas.",
+      "Cuaca kelas yang lebih panas daripada rumah."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Hubungkan kegiatan menjahit dengan pesan ibu.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memahami ungkapan kasih sayang dalam konteks langsung.",
+    "pembahasan": "Jahitan dan pesan belajar memperlihatkan perhatian ibu. Kehangatan merujuk pada kasih yang diingat aku, bukan suhu benda.",
+    "option_review": [
+      "Perhatian berupa jahitan dan pesan mendukung makna kasih sayang.",
+      "Setrika dan luka bakar tidak muncul dalam puisi.",
+      "Tangan tidak dibawa secara fisik; aku membawa kesan perhatian.",
+      "Tidak ada perbandingan suhu rumah dan kelas."
+    ],
+    "telaah_hots": "Pemaknaan dibantu konteks perhatian yang jelas; tidak ada penafsiran bersaing yang perlu dievaluasi. C2 tepat."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Perahu Lipatan\nPerahu kertasku menabrak batu,\nujungnya koyak di parit kecil.\nKuangkat, kulipat lembar yang baru;\nkecewa singgah, bukan tinggal.\nSore ini aku mencoba lagi.",
+    "pertanyaan": "Isi puisi tersebut paling tepat disimpulkan sebagai ...",
+    "options": [
+      "Aku menyalahkan batu atas semua kegagalannya.",
+      "Aku kembali mencoba setelah mengalami kegagalan.",
+      "Aku berhenti bermain karena tidak memiliki kertas.",
+      "Aku berhasil membuat perahu yang tidak mungkin rusak."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Perhatikan tindakan setelah perahu koyak.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; merangkum tindakan mencoba kembali yang disampaikan jelas.",
+    "pembahasan": "Aku mengakui kecewa, lalu melipat lembar baru dan mencoba lagi. Puisi menonjolkan ketekunan setelah kegagalan.",
+    "option_review": [
+      "Batu disebut sebagai rintangan, tetapi tidak ada tindakan menyalahkan.",
+      "Melipat lembar baru dan mencoba lagi mendukung simpulan ini.",
+      "Lembar baru tersedia dan aku tidak berhenti.",
+      "Puisi tidak menjamin perahu berikutnya kebal kerusakan."
+    ],
+    "telaah_hots": "Simpulan mengikuti urutan eksplisit perahu koyak lalu mencoba lagi. Ini pemahaman C2, bukan analisis alternatif."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Wajah Keran\nKeran di ujung halaman menangis,\nsetetes jatuh meski tak dipakai.\nKupanggil penjaga, kubawa kunci;\nsetelah ulirnya rapat kembali,\nbak menampung air, bukan pemborosan.",
+    "pertanyaan": "Ungkapan 'keran ... menangis' menggambarkan keadaan ...",
+    "options": [
+      "penjaga yang sedih melihat halaman.",
+      "bak yang sengaja dikosongkan.",
+      "keran bocor sehingga air terus menetes.",
+      "air yang berubah menjadi air mata manusia."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Baca larik tentang tetesan dan ulir.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memaknai personifikasi dengan petunjuk langsung.",
+    "pembahasan": "Tetesan saat keran tidak dipakai dan perbaikan ulir menjelaskan bahwa keran bocor. Menangis merupakan penggambaran kias.",
+    "option_review": [
+      "Yang digambarkan menangis ialah keran, bukan penjaga.",
+      "Bak justru digunakan menampung air.",
+      "Tetesan dan ulir yang dirapatkan menunjukkan kebocoran.",
+      "Puisi tidak menyatakan perubahan zat menjadi air mata."
+    ],
+    "telaah_hots": "Petunjuk kebocoran tersedia secara langsung; soal tidak diklaim sebagai HOTS hanya karena menggunakan personifikasi."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Pita Suara\nNamaku dipanggil dari panggung,\nlututku dua daun diterpa angin.\nKertas di tangan ikut bergetar;\nkutarik napas, kubaca baris pertama,\nlalu suaraku menemukan jalan.",
+    "pertanyaan": "Perasaan aku sebelum mulai membaca ditunjukkan sebagai ...",
+    "options": [
+      "marah karena namanya salah disebut.",
+      "bosan karena sudah sering tampil.",
+      "iri kepada pembaca sebelumnya.",
+      "gugup ketika akan tampil di panggung."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Perhatikan lutut dan kertas yang bergetar.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memahami tanda kegugupan yang lazim dan langsung.",
+    "pembahasan": "Perbandingan lutut dengan daun tertiup angin, kertas bergetar, serta tarikan napas menunjukkan kegugupan menjelang membaca.",
+    "option_review": [
+      "Tidak disebut kesalahan penyebutan nama atau kemarahan.",
+      "Getaran menjelang tampil bukan petunjuk kebosanan.",
+      "Tidak ada pembaca lain yang menjadi sasaran iri.",
+      "Getaran dan usaha mengatur napas mendukung perasaan gugup."
+    ],
+    "telaah_hots": "Siswa menghubungkan tanda tubuh dengan perasaan yang jelas. Operasinya C2 tanpa penilaian terhadap klaim kompleks."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Jarak di Meja\nSejak pertengkaran saat piket,\nmeja kami dipisah gunung diam.\nHari ini ia meminjam penghapus;\nkuulurkan bersama senyum kecil.\nPercakapan pertama pun menuruni lereng.",
+    "pertanyaan": "'Gunung diam' dalam puisi melambangkan ...",
+    "options": [
+      "jarak hubungan karena keduanya tidak saling berbicara.",
+      "gunung sungguhan yang tumbuh di antara meja.",
+      "tumpukan tugas yang belum selesai dikerjakan.",
+      "suara pertengkaran yang semakin keras."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Perhatikan peristiwa sebelum dan sesudah peminjaman penghapus.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memahami lambang jarak komunikasi dengan konteks eksplisit.",
+    "pembahasan": "Pertengkaran menyebabkan diam di antara dua teman. Peminjaman penghapus dan senyum mulai membuka percakapan, sehingga gunung melambangkan penghalang hubungan.",
+    "option_review": [
+      "Diam setelah pertengkaran menunjukkan renggangnya komunikasi.",
+      "Meja kelas tidak benar-benar dipisahkan gunung.",
+      "Tidak ada keterangan tugas menumpuk.",
+      "Kata diam berlawanan dengan suara yang semakin keras."
+    ],
+    "telaah_hots": "Penghalang komunikasi langsung diterangkan oleh pertengkaran dan percakapan pertama. Soal ini C2."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Tanda pada Kalender\nTanggal kepulangan kakak kulingkari,\nhari-hari merayap seperti siput.\nKupasang kembali fotonya yang miring,\nkusiapkan cangkir kesukaannya.\nRindu membuat sore terasa panjang.",
+    "pertanyaan": "Mengapa hari-hari digambarkan 'merayap seperti siput'?",
+    "options": [
+      "Kakak pulang dengan membawa siput.",
+      "Penanti merasakan waktu berjalan lambat karena rindu.",
+      "Kalender di rumah tidak memiliki angka tanggal.",
+      "Aku ingin menunda kepulangan kakak."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Hubungkan perbandingan waktu dengan larik terakhir.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; menafsirkan perbandingan sederhana yang dijelaskan larik penutup.",
+    "pembahasan": "Persiapan cangkir dan lingkaran tanggal menunjukkan penantian. Kerinduan membuat waktu terasa lambat seperti gerak siput.",
+    "option_review": [
+      "Siput digunakan sebagai pembanding kecepatan waktu, bukan bawaan kakak.",
+      "Larik terakhir secara jelas menghubungkan rindu dengan sore yang panjang.",
+      "Tanggal kepulangan justru dapat dilingkari pada kalender.",
+      "Persiapan menyambut menunjukkan harapan kakak segera pulang."
+    ],
+    "telaah_hots": "Menjelaskan perbandingan ini cukup dengan memahami penantian dan rindu; tidak memerlukan evaluasi bukti bersaing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Biji di Pot Retak\nPot retak itu masih kupakai,\nretaknya kutambal dengan tanah liat.\nKutanam biji, kusiram tiap pagi;\ntunas kecil mengangkat topi tanah.\nHalaman sempit mendapat hijau pertama.",
+    "pertanyaan": "Pilih semua pernyataan yang sesuai dengan isi puisi.",
+    "options": [
+      "Aku merawat tanaman secara rutin.",
+      "Pot yang retak langsung dibuang oleh aku.",
+      "Tunas yang muncul digambarkan seolah dapat mengangkat topi.",
+      "Halaman sudah penuh pohon besar sejak awal."
+    ],
+    "kunci": "A,C",
+    "categories": [],
+    "clue": "Bedakan tindakan yang disebut dengan keadaan yang tidak diceritakan.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memahami tindakan dan ungkapan sederhana dalam satu puisi.",
+    "pembahasan": "Penyiraman tiap pagi membuktikan perawatan. Tunas mengangkat topi tanah merupakan ungkapan kias bagi tunas yang menembus permukaan tanah.",
+    "option_review": [
+      "Kusiram tiap pagi menyatakan perawatan rutin.",
+      "Pot ditambal dan masih dipakai, bukan dibuang.",
+      "Tindakan mengangkat topi diberikan kepada tunas.",
+      "Hijau pertama tidak mendukung keadaan sudah penuh pohon besar."
+    ],
+    "telaah_hots": "Dua jawaban benar diperoleh dari pemahaman langsung terhadap tindakan dan kias yang sederhana; level C2."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Payung di Gerbang\nHujan menjahit halaman dengan benang air.\nAku menepi, tak membawa payung.\nTemanku membuka payung merah:\n'Mari, jalan kita searah.'\nSeparuh bahunya basah, langkah kami tetap bersama.",
+    "pertanyaan": "Pilih semua pemahaman yang sesuai dengan puisi tersebut.",
+    "options": [
+      "Aku tidak membawa payung ketika hujan.",
+      "Benang air merupakan gambaran kias bagi hujan.",
+      "Teman bersedia berbagi perlindungan meski ikut basah.",
+      "Teman membiarkan aku berjalan sendirian tanpa perlindungan."
+    ],
+    "kunci": "A,B,C",
+    "categories": [],
+    "clue": "Perhatikan ajakan teman dan keadaan bahunya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; mengenali situasi dan makna ungkapan dalam konteks jelas.",
+    "pembahasan": "Aku menyatakan tidak membawa payung. Benang air menggambarkan garis-garis hujan, sedangkan ajakan dan bahu basah menunjukkan kesediaan berbagi.",
+    "option_review": [
+      "Tak membawa payung tertulis dalam larik kedua.",
+      "Hujan dilukiskan sebagai benang yang menjahit halaman.",
+      "Ajakan berjalan bersama dan bahu basah menunjukkan berbagi.",
+      "Langkah kami tetap bersama membantah keadaan ditinggalkan."
+    ],
+    "telaah_hots": "Tiga pernyataan mengikuti informasi dan kias yang langsung terbaca, sehingga tidak diberi label HOTS."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Setelah Latihan\nSepatu kami mengunyah debu lapangan,\nmengejar bola hingga peluit berbunyi.\nLelah menggantung di kedua bahu;\nnamun kami menata bola kembali,\nlalu pulang setelah gerbang dikunci.",
+    "pertanyaan": "Kategorikan setiap pernyataan sebagai Sesuai atau Tidak sesuai dengan puisi.",
+    "options": [
+      "Sepatu mengunyah debu berarti para pemain bergerak di lapangan berdebu.",
+      "Pemain meninggalkan bola berserakan ketika pulang.",
+      "Tidak ada rasa lelah setelah latihan.",
+      "Gerbang sudah dikunci sebelum latihan dimulai."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Tidak sesuai",
+      "C": "Tidak sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Baca urutan berakhirnya latihan dan penataan bola.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memeriksa pemahaman kias dan peristiwa yang disampaikan langsung.",
+    "pembahasan": "Sepatu mengunyah debu menggambarkan gerak di lapangan. Bola ditata, lelah disebut, dan gerbang dikunci menjelang mereka pulang.",
+    "option_review": [
+      "Gerak mengejar bola di lapangan mendukung makna kias ini.",
+      "Menata bola kembali berlawanan dengan membiarkannya berserakan.",
+      "Lelah menggantung secara jelas menunjukkan kelelahan.",
+      "Penguncian muncul sesudah latihan, bukan sebelum mulai."
+    ],
+    "telaah_hots": "Klasifikasi 1:3 ini memeriksa pemahaman langsung. Format kategori tidak dengan sendirinya menjadikan soal HOTS."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Jendela Nenek\nNenek membuka jendela sebelum menyulam,\ncahaya menari di kain putih.\nAku duduk belajar menyilang benang;\njarumku tersesat, nenek membimbing,\nsampai sehelai daun terbentuk perlahan.",
+    "pertanyaan": "Tentukan apakah pemahaman berikut Sesuai atau Tidak sesuai.",
+    "options": [
+      "Aku sedang belajar menyulam bersama nenek.",
+      "Cahaya menari merupakan ungkapan kias.",
+      "Nenek membantu ketika aku kesulitan.",
+      "Jarum benar-benar berjalan meninggalkan rumah."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Sesuai",
+      "C": "Sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Maknai jarum tersesat melalui kegiatan belajar menyulam.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; mengerti kegiatan dan ungkapan yang konteksnya sederhana.",
+    "pembahasan": "Aku belajar menyulam, mendapat bimbingan saat salah mengarahkan jarum, dan akhirnya membuat bentuk daun. Cahaya menari bukan gerak manusia sungguhan.",
+    "option_review": [
+      "Belajar menyilang benang dilakukan di dekat nenek yang menyulam.",
+      "Menari menghidupkan gambaran cahaya pada kain.",
+      "Nenek membimbing sesudah jarumku tersesat.",
+      "Tersesat menunjuk kesulitan menyulam, bukan jarum pergi dari rumah."
+    ],
+    "telaah_hots": "Kategori 3:1 didasarkan pada pemahaman eksplisit serta makna kias kontekstual; tetap C2."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Jam di Dinding Pos\nJam pos ronda terus berlari,\ntetapi daftar jaga berhenti di dua nama.\nSaat rapat, semua menyebut kampung milik bersama;\nsaat malam, dua kursi saja yang hangat.\nAku menempel jadwal baru dengan kolom persetujuan,\nbukan sekadar daftar nama yang kupilih sendiri.",
+    "pertanyaan": "Seorang pembaca menyimpulkan bahwa puisi hanya memuji dua penjaga yang rajin. Penilaian paling kuat terhadap simpulan itu adalah ...",
+    "options": [
+      "Tepat, sebab jam berlari membuktikan semua warga sudah berjaga.",
+      "Kurang lengkap, sebab kontras ucapan bersama dengan dua kursi mengarah pada perlunya tanggung jawab yang disepakati.",
+      "Keliru, sebab dua penjaga pasti ingin menguasai kampung.",
+      "Tepat, sebab kolom persetujuan tidak berkaitan dengan masalah jaga."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Hubungkan perbedaan ucapan dan tindakan dengan bentuk jadwal baru.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menguji kecukupan tafsir pujian dengan mengintegrasikan ironi partisipasi dan solusi persetujuan.",
+    "pembahasan": "Dua kursi hangat berlawanan dengan pengakuan milik bersama. Kolom persetujuan menandai usaha membagi tanggung jawab melalui kesediaan, sehingga pujian kepada dua penjaga saja belum mencakup gerak puisi.",
+    "option_review": [
+      "Jam berlari menunjukkan waktu berjalan, bukan kehadiran semua warga.",
+      "Mencakup kontras rapat-malam dan fungsi persetujuan pada penutup.",
+      "Tidak ada bukti motif menguasai kampung pada kedua penjaga.",
+      "Persetujuan justru menjawab ketimpangan partisipasi yang ditampilkan."
+    ],
+    "telaah_hots": "Siswa harus menguji tafsir parsial terhadap tiga bagian: slogan kebersamaan, kehadiran terbatas, dan cara membentuk jadwal. Analisis hubungan ini substantif C4."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Pagar Kebun\nPagar baru berdiri setinggi dada,\nbukan untuk mengusir langkah tetangga.\nKemarin kambing memakan bibit cabai;\nhari ini pintu kecil tetap tak kukunci.\nDi sisinya kutulis: silakan masuk,\ntolong tutup kembali agar tunas sempat tumbuh.",
+    "pertanyaan": "Tafsir 'pagar berarti penolakan terhadap semua orang' diuji dengan keseluruhan puisi. Bukti mana paling menentukan untuk menolaknya?",
+    "options": [
+      "Tinggi pagar hanya setinggi dada sehingga tidak mungkin bermakna apa pun.",
+      "Bibit cabai pernah dimakan kambing sehingga tetangga pasti bersalah.",
+      "Pintu tidak dikunci dan ada undangan masuk dengan syarat menjaga tunas.",
+      "Pagar baru dibangun sehingga hubungan tetangga pasti makin buruk."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Cari tindakan yang menjelaskan siapa atau apa yang dibatasi.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Membandingkan lambang penolakan dengan bukti akses terbuka dan tujuan perlindungan.",
+    "pembahasan": "Puisi membedakan membatasi gangguan terhadap bibit dari menolak tetangga. Pintu terbuka dan undangan bersyarat menjadi bukti langsung bahwa batas dapat melindungi tanpa memutus hubungan.",
+    "option_review": [
+      "Tinggi pagar tidak meniadakan kemungkinan makna simbolis.",
+      "Kambing pemakan bibit tidak membuktikan kesalahan tetangga.",
+      "Dua bukti akses terbuka membantah penolakan total sekaligus menjelaskan batas.",
+      "Kebaruan pagar tidak membuktikan memburuknya hubungan."
+    ],
+    "telaah_hots": "Jawaban memerlukan pemilihan bukti pembantah yang relevan, bukan sekadar menyebut pagar sebagai simbol. Siswa membedakan batas terhadap gangguan dan terhadap manusia."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Foto yang Diputar\nDi layar, senyum kami selebar lapangan;\ndi luar bingkai, kursi Raka masih kosong.\nIa menjaga ibunya di rumah sakit,\nsementara komentar menyebutnya tak setia kawan.\nKupasang foto kedua: kami mengantar catatan,\nagar sebuah bingkai tak menjadi hakim seluruh hari.",
+    "pertanyaan": "Pilihan tindakan yang paling tepat memindahkan makna 'bingkai tak menjadi hakim seluruh hari' ke situasi lain ialah ...",
+    "options": [
+      "Memastikan konteks keterlambatan teman sebelum menyebutnya tidak disiplin dari satu foto gerbang.",
+      "Menghapus seluruh foto kegiatan agar tidak ada orang yang dapat menilai apa pun.",
+      "Menyimpulkan teman malas dari satu tangkapan layar tanpa bertanya.",
+      "Menganggap semua teman yang absen pasti sedang menjaga orang sakit."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Terapkan kehati-hatian terhadap bukti terbatas, bukan rincian rumah sakitnya.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mentransfer hubungan antara potongan bukti dan putusan ke konteks keterlambatan, sambil menolak generalisasi baru.",
+    "pembahasan": "Foto pertama tidak memuat alasan ketidakhadiran Raka. Maknanya bukan melarang penilaian, melainkan memeriksa konteks sebelum menghakimi; tindakan A mempertahankan prinsip tersebut.",
+    "option_review": [
+      "Pemeriksaan konteks menghindari putusan dari satu potongan informasi.",
+      "Puisi menambah foto berkonteks, bukan melarang seluruh dokumentasi.",
+      "Putusan dari satu tangkapan layar mengulangi kesalahan komentar.",
+      "Satu alasan Raka tidak boleh digeneralisasi kepada semua yang absen."
+    ],
+    "telaah_hots": "Siswa menyarikan relasi bukti terbatas-putusannya lalu menguji penerapannya. Transfer memerlukan analisis prinsip, bukan menyalin pesan literal."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Lampu Bengkel\nLampu bengkel menyala sampai larut,\nbukan karena ayah membenci tidur.\nTiga pesanan menunggu sebelum pasar,\ntetapi tangannya mulai salah memasang baut.\nKubuka buku pesanan: yang bisa ditunda,\nmari kita kabari pemiliknya.",
+    "pertanyaan": "Apakah penutup melemahkan gambaran ayah sebagai pekerja bertanggung jawab?",
+    "options": [
+      "Ya, tanggung jawab selalu berarti bekerja tanpa tidur.",
+      "Ya, memberi kabar sama dengan membatalkan semua pekerjaan.",
+      "Tidak, sebab semua pesanan terbukti telah selesai.",
+      "Tidak, penjadwalan terbuka menjawab risiko kesalahan tanpa mengabaikan pemilik pesanan."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Timbang hubungan kelelahan, kesalahan, dan komunikasi.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menilai dua bentuk tanggung jawab berdasarkan risiko dan tindakan penutup.",
+    "pembahasan": "Kesalahan baut menunjukkan batas tenaga. Mengabari pemilik untuk pesanan yang bisa ditunda menjaga tanggung jawab melalui komunikasi, bukan pengabaian.",
+    "option_review": [
+      "Kerja tanpa tidur justru terkait kesalahan baut.",
+      "Penundaan terbatas dengan kabar bukan pembatalan semua pesanan.",
+      "Tidak dinyatakan bahwa semua pesanan selesai.",
+      "Menggabungkan bukti risiko dengan solusi penjadwalan yang terbuka."
+    ],
+    "telaah_hots": "Evaluasi memerlukan penimbangan ketekunan terhadap keselamatan kerja dan kewajiban komunikasi; bukan sekadar memaknai lampu."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Peta Tanpa Jembatan\nPeta hadiah itu berwarna indah,\nsungai digambar seperti pita biru.\nNamun jembatan yang runtuh masih utuh di kertas.\nKami menandai tanggal di sudutnya,\nlalu bertanya kepada warga sebelum menyeberang.",
+    "pertanyaan": "Simpulan 'keindahan peta menjamin keamanan perjalanan' sebaiknya dinilai bagaimana?",
+    "options": [
+      "Ditolak karena semua peta berwarna selalu menyesatkan.",
+      "Diterima karena pita biru berarti sungai dangkal.",
+      "Ditolak karena gambaran lama perlu diperiksa terhadap keadaan jembatan sekarang.",
+      "Diterima karena bertanya kepada warga menghilangkan kebutuhan melihat jalan."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Bedakan tampilan menarik dari kemutakhiran informasi.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menguji klaim jaminan dengan pertentangan representasi dan kenyataan.",
+    "pembahasan": "Jembatan utuh hanya pada peta, sedangkan kenyataannya runtuh. Tanggal dan pertanyaan kepada warga mengarah pada verifikasi informasi, bukan penolakan semua peta.",
+    "option_review": [
+      "Satu peta tidak mutakhir tidak membuktikan semua peta berwarna menyesatkan.",
+      "Pita biru menggambarkan bentuk sungai, bukan kedalamannya.",
+      "Menggunakan kontradiksi jembatan kertas dan jembatan nyata sebagai bukti relevan.",
+      "Bertanya menambah pemeriksaan, bukan menghapus perhatian terhadap jalan."
+    ],
+    "telaah_hots": "Analisis memisahkan kualitas estetis dari keandalan informasi dengan menggunakan kontradiksi spesifik dalam puisi."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Akar Dua Pohon\nDua pohon di halaman berlainan jenis,\nyang satu berbunga saat yang lain menggugurkan daun.\nDulu kusiram keduanya menurut satu kalender;\ndaun yang menguning menegur tanganku.\nKini kuraba tanah masing-masing\nsebelum membagi air.",
+    "pertanyaan": "Program kelas mana paling sejalan dengan perubahan cara merawat dalam puisi?",
+    "options": [
+      "Memberi latihan tambahan menurut kesulitan tiap siswa setelah memeriksa pekerjaannya.",
+      "Memberi semua siswa tugas berbeda secara acak tanpa pemeriksaan.",
+      "Menyamakan jumlah bantuan meskipun kebutuhan siswa terbukti berbeda.",
+      "Menghentikan bantuan kepada siswa yang hasilnya belum meningkat."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Pertahankan hubungan pemeriksaan kebutuhan dan pembagian bantuan.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mentransfer kritik keseragaman menuju bantuan berbasis bukti kebutuhan.",
+    "pembahasan": "Perubahan bukan sekadar memberi perlakuan berbeda, melainkan memeriksa tanah masing-masing sebelum menyiram. Pemeriksaan pekerjaan sebelum latihan tambahan mempertahankan relasi itu.",
+    "option_review": [
+      "Pemeriksaan kesulitan berpadanan dengan meraba tanah sebelum membagi air.",
+      "Keacakan tidak memiliki dasar kebutuhan seperti tanah masing-masing.",
+      "Keseragaman kalender justru menjadi cara lama yang dikoreksi.",
+      "Puisi mengubah cara merawat, bukan menghentikan perawatan."
+    ],
+    "telaah_hots": "Siswa harus mempertahankan struktur alasan saat berpindah dari tanaman ke pembelajaran; jawaban bukan penggantian kata air menjadi bantuan semata."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Tepuk di Aula\nTepuk tangan bergulung setelah pidatoku,\ntetapi seorang kawan menunggu di pintu.\n'Angka dalam contohmu tertukar,' katanya pelan.\nKuperiksa catatan, ia benar;\nbesok kukirim koreksi kepada peserta.\nTepuk tetap kusimpan, salah tak kusembunyikan.",
+    "pertanyaan": "Tafsir manakah paling mampu menjelaskan mengapa puisi mempertahankan tepuk tangan sekaligus koreksi?",
+    "options": [
+      "Pujian membuktikan semua isi pidato benar.",
+      "Koreksi membuat semua penghargaan harus ditolak.",
+      "Kawan ingin merusak keberhasilan pembicara.",
+      "Penghargaan dapat diterima tanpa menjadikannya alasan menutup kesalahan."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Jangan memilih tafsir yang menghapus salah satu tindakan penutup.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mengintegrasikan dua sikap yang tampak berlawanan dan menolak tafsir ekstrem.",
+    "pembahasan": "Aku memeriksa lalu memperbaiki angka, tetapi tetap menyimpan penghargaan. Keduanya menunjukkan penerimaan pujian yang tidak membebaskan isi dari pemeriksaan.",
+    "option_review": [
+      "Angka tertukar membantah bahwa tepuk menjamin kebenaran.",
+      "Tepuk tetap disimpan sehingga penghargaan tidak ditolak total.",
+      "Koreksi terbukti benar setelah catatan diperiksa; niat merusak tidak didukung.",
+      "Mencakup penerimaan tepuk dan pengiriman koreksi sekaligus."
+    ],
+    "telaah_hots": "Menyelesaikan ketegangan antara apresiasi dan akuntabilitas membutuhkan sintesis bukti dua tindakan, bukan pelabelan perasaan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Surat di Laci\nSurat ayah kusimpan dalam laci,\ntintanya pudar, pesannya masih mengetuk.\n'Dengarkan orang sebelum memutuskan.'\nKetika adik dituduh memecahkan gelas,\nkutunda marah dan kutanya semua yang hadir;\nternyata kucing menyenggolnya dari jendela.",
+    "pertanyaan": "Seorang pembaca menyebut surat itu sekadar barang kenangan yang tidak memengaruhi tindakan. Bagian mana paling kuat membantahnya?",
+    "options": [
+      "Tinta memudar sehingga surat pasti sudah lama disimpan.",
+      "Penundaan marah dan pemeriksaan saksi menjalankan pesan mendengarkan sebelum memutuskan.",
+      "Laci menjadi tempat penyimpanan benda berharga.",
+      "Kucing berada di dekat jendela ketika gelas pecah."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Cari jembatan antara isi surat dan keputusan aku.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Memilih bukti hubungan pengaruh pesan dan tindakan untuk menguji tafsir benda kenangan.",
+    "pembahasan": "Surat berpengaruh karena prinsipnya dijalankan: aku tidak langsung menghukum adik, melainkan mendengar pihak yang hadir. Hasil penyelidikan memperlihatkan pentingnya tindakan itu.",
+    "option_review": [
+      "Usia surat tidak membuktikan pengaruhnya pada keputusan.",
+      "Kesamaan prinsip surat dan prosedur aku membantah klaim tidak berpengaruh.",
+      "Nilai tempat penyimpanan tidak menunjukkan penerapan pesan.",
+      "Kucing menjelaskan penyebab gelas pecah, tetapi bukan hubungan surat dengan tindakan."
+    ],
+    "telaah_hots": "Siswa menyeleksi bukti kausal yang relevan di antara rincian benar tetapi kurang menentukan. Ini analisis fungsi lambang surat."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Jalan Memutar\nJalan pintas memanggil dari tepi sawah,\nnamun papan rapuh menutup paritnya.\nTemanku berkata: cepat belum tentu sampai.\nKami mengambil jalan desa yang lebih panjang,\nmembawa obat tetap kering\nke rumah nenek sebelum jadwal minum.",
+    "pertanyaan": "Judul ulasan mana paling tepat mewakili alasan pilihan jalan, tanpa melebihkan isi puisi?",
+    "options": [
+      "Semua Jalan Pintas Selalu Membahayakan Siapa Saja.",
+      "Kecepatan Tidak Pernah Diperlukan dalam Pengantaran Obat.",
+      "Memilih Rute Aman agar Tujuan Tepat Waktu Tercapai.",
+      "Keberuntungan Menyelamatkan Obat yang Terjatuh ke Parit."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Timbang keamanan rute bersama batas waktu tujuan.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi generalisasi dalam judul berdasarkan alasan dan hasil perjalanan.",
+    "pembahasan": "Jalan panjang dipilih karena papan rapuh, tetapi obat tetap sampai sebelum jadwal. Puisi tidak menolak kecepatan secara mutlak atau menyatakan semua jalan pintas berbahaya.",
+    "option_review": [
+      "Semua jalan pintas melampaui satu kondisi papan rapuh.",
+      "Batas jadwal minum menunjukkan waktu tetap penting.",
+      "Mengakomodasi alasan aman dan keberhasilan memenuhi jadwal.",
+      "Obat tetap kering dan tidak diceritakan jatuh ke parit."
+    ],
+    "telaah_hots": "Penilaian judul menuntut batas generalisasi serta penggabungan keamanan dan ketepatan waktu, bukan sekadar memilih kata yang muncul."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Kursi Pendengar\nDalam rapat, suaraku biasa menjadi sungai deras.\nHari ini kuberi jeda selepas bertanya;\nNina yang lama diam membuka catatannya.\nUsulnya menyelamatkan biaya panggung.\nAku tetap menyampaikan rencana lampu,\ntetapi tidak lagi memenuhi seluruh ruangan.",
+    "pertanyaan": "Apakah perubahan aku berarti ia kehilangan keberanian berpendapat?",
+    "options": [
+      "Tidak; ia tetap berpendapat sambil memberi ruang yang memungkinkan usul Nina terdengar.",
+      "Ya; setiap jeda menandakan tidak mempunyai gagasan.",
+      "Tidak; ia sudah menyerahkan seluruh keputusan kepada Nina.",
+      "Ya; penghematan biaya membuktikan rencana lampunya salah."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Perhatikan tindakan aku setelah Nina mengusulkan sesuatu.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menguji tafsir kehilangan keberanian melalui bukti partisipasi yang tetap ada dan perubahan pembagian ruang.",
+    "pembahasan": "Aku masih menyampaikan rencana lampu. Yang berubah adalah dominasi, bukan keberanian; jeda membuka kesempatan munculnya usul Nina.",
+    "option_review": [
+      "Memakai bukti rencana lampu serta dampak jeda secara bersamaan.",
+      "Jeda diberikan sengaja setelah bertanya, bukan bukti ketiadaan gagasan.",
+      "Aku tetap mengemukakan rencana sehingga tidak menyerahkan seluruh keputusan.",
+      "Hubungan penghematan dan kesalahan rencana lampu tidak dinyatakan."
+    ],
+    "telaah_hots": "Siswa membedakan berkurangnya dominasi dari hilangnya partisipasi melalui kontras awal dan akhir puisi."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Kaca Etalase\nPiala berkilau di balik kaca,\nnamun foto tim kuberi tempat di sebelahnya.\nPada dasar piala tertulis namaku,\ndi ingatan ada pengumpan, penjaga, pelatih.\nSaat ditanya rahasia kemenangan,\nkusebut mereka sebelum menyebut golku.",
+    "pertanyaan": "Tafsir 'aku menyangkal sumbangannya sendiri' kurang kuat karena ...",
+    "options": [
+      "piala yang berkilau pasti dimenangkan sendirian.",
+      "foto tim membuktikan semua anggota mencetak gol sama banyak.",
+      "nama pada piala membuat peran orang lain tidak penting.",
+      "aku tetap mengakui golnya, tetapi menempatkannya dalam rangkaian kontribusi tim."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Cermati kata sebelum pada larik terakhir.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis urutan pengakuan untuk membedakan kerendahan hati dan penyangkalan diri.",
+    "pembahasan": "Golku tetap disebut, hanya sesudah kontribusi orang lain. Foto dan daftar peran memperluas pengakuan atas kemenangan tanpa menghapus peran aku.",
+    "option_review": [
+      "Kilau piala tidak membuktikan kemenangan tanpa tim.",
+      "Foto bersama tidak menunjukkan jumlah gol tiap orang.",
+      "Pengumpan, penjaga, dan pelatih justru diberi tempat dalam ingatan.",
+      "Kata sebelum menunjukkan urutan pengakuan, bukan penghapusan gol sendiri."
+    ],
+    "telaah_hots": "Analisis diperlukan untuk membedakan dua tafsir yang berdekatan: pengakuan kolektif dan pengingkaran prestasi pribadi."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Papan Pengumuman Air\nKertas larangan memenuhi dinding: hemat air.\nDi bawahnya keran terus mengucurkan janji yang bocor.\nKami melaporkan sambungan rusak,\nlalu membagi giliran memeriksa meter.\nTulisan tetap di sana,\nkini ditemani angka pemakaian yang menurun.",
+    "pertanyaan": "Apa hubungan paling tepat antara kritik terhadap slogan dan penutup puisi?",
+    "options": [
+      "Penutup membuktikan semua tulisan larangan harus dilepas.",
+      "Penutup melengkapi ajakan dengan perbaikan dan pemantauan yang hasilnya dapat diperiksa.",
+      "Penutup menunjukkan angka meter lebih indah daripada puisi.",
+      "Penutup menyatakan pemakaian air turun hanya karena dinding penuh tulisan."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Pisahkan keberadaan pesan dari tindakan yang membuatnya efektif.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mengaitkan ironi janji bocor dengan tindakan dan indikator hasil, sambil menolak sebab tunggal tanpa bukti.",
+    "pembahasan": "Tulisan tetap dipertahankan. Perubahan terletak pada perbaikan sambungan dan pemeriksaan meter sehingga ajakan memperoleh dukungan tindakan serta ukuran hasil.",
+    "option_review": [
+      "Tulisan tetap di sana membantah usul menghapus semua larangan.",
+      "Memadukan laporan kerusakan, giliran pemeriksaan, dan penurunan angka.",
+      "Keindahan angka tidak menjadi persoalan puisi.",
+      "Teks menampilkan tindakan tambahan, bukan bukti slogan sebagai satu-satunya sebab."
+    ],
+    "telaah_hots": "Siswa menganalisis fungsi penutup sebagai jawaban atas kritik awal dan membedakan korelasi naratif dari klaim sebab tunggal."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Jaring di Pantai\nKami menarik jaring dari pasir,\nbukan untuk menangkap ikan hari ini.\nPlastik terjerat di antara simpulnya;\nkami memilah, mencatat asal yang terbaca.\nFoto bersih kuambil setelah karung ditimbang,\nbesok kami menemui penjual bungkus sekali pakai.",
+    "pertanyaan": "Pilih semua simpulan yang kuat tentang hubungan jaring, foto, dan rencana esok.",
+    "options": [
+      "Jaring dialihkan fungsinya untuk menangani sampah, bukan mencari hasil tangkap.",
+      "Foto bersih membuktikan seluruh sumber sampah laut sudah berhenti.",
+      "Penimbangan dan pertemuan dengan penjual memperluas kegiatan dari tampilan bersih ke penanganan sumber.",
+      "Rencana bertemu penjual menunjukkan pemilahan hari ini tidak berguna."
+    ],
+    "kunci": "A,C",
+    "categories": [],
+    "clue": "Bedakan hasil satu kegiatan dari penyelesaian seluruh masalah.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menilai cakupan simpulan dan hubungan tindakan sesaat dengan penelusuran sumber.",
+    "pembahasan": "Jaring digunakan mengumpulkan plastik. Catatan asal dan rencana menemui penjual melampaui dokumentasi kebersihan, tetapi tidak membuktikan semua sumber berhenti.",
+    "option_review": [
+      "Larik bukan untuk menangkap ikan menjelaskan perubahan fungsi.",
+      "Satu foto tidak menunjukkan berhentinya seluruh sumber sampah.",
+      "Berat karung dan tindak lanjut ke penjual mendukung penanganan lebih dari tampilan.",
+      "Tindak lanjut melengkapi pemilahan, bukan meniadakan kegunaannya."
+    ],
+    "telaah_hots": "Dua pilihan benar membutuhkan integrasi tujuan alat, bukti kerja, dan tindak lanjut; dua pengecoh menguji lompatan generalisasi serta dikotomi palsu."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Nada Ketiga\nBiola baru yang mahal mengilap di pangkuanku,\nnamun nada ketiga masih sumbang.\nGuru tidak menyalahkan kayunya;\nia memintaku mendengar rekaman latihan.\nKutandai tekanan jari yang terlalu keras,\nlalu kuulang perlahan sebelum membeli senar lagi.",
+    "pertanyaan": "Pilih semua penilaian yang didukung mengenai tafsir 'alat mahal otomatis menghasilkan permainan baik'.",
+    "options": [
+      "Nada sumbang pada biola baru menjadi bukti bahwa tampilan alat bukan jaminan hasil.",
+      "Pemeriksaan rekaman mengarahkan perbaikan pada cara bermain yang dapat diamati.",
+      "Menunda pembelian senar masuk akal karena ditemukan masalah tekanan jari.",
+      "Puisi membuktikan kualitas alat tidak pernah berpengaruh dalam keadaan apa pun."
+    ],
+    "kunci": "A,B,C",
+    "categories": [],
+    "clue": "Tolak jaminan otomatis tanpa beralih ke penolakan alat secara mutlak.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi klaim otomatis melalui bukti kegagalan, diagnosis, dan batas generalisasi.",
+    "pembahasan": "Biola mengilap tidak mencegah nada sumbang. Rekaman menunjukkan tekanan jari yang perlu diperbaiki, sehingga mencoba perbaikan teknik lebih beralasan daripada langsung membeli senar; kualitas alat secara umum tidak diputuskan.",
+    "option_review": [
+      "Kontras mengilap dan sumbang membantah jaminan dari penampilan alat.",
+      "Rekaman menjadi dasar mengamati kesalahan teknik.",
+      "Tekanan jari yang ditemukan memberi alasan mencoba koreksi sebelum belanja.",
+      "Tidak ada perbandingan semua alat atau seluruh keadaan yang mendukung kata tidak pernah."
+    ],
+    "telaah_hots": "Evaluasi mengharuskan membedakan bantahan atas kepastian otomatis dari klaim ekstrem bahwa alat sama sekali tidak relevan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Pintu Ruang Baca\nPintu terbuka dari pagi sampai sore,\ntetapi Dini berhenti di anak tangga.\nKursi rodanya tak dapat menaiki undakan.\nKami memasang papan landai yang diuji kuat,\nlalu memindahkan rak agar lorong cukup lebar.\nBarulah kata selamat datang sampai kepadanya.",
+    "pertanyaan": "Pilih semua penerapan yang mempertahankan kritik puisi terhadap sambutan yang hanya simbolis.",
+    "options": [
+      "Mengumumkan lomba terbuka tetapi menolak memeriksa hambatan pendaftaran.",
+      "Menyediakan formulir ramah pembaca layar serta menguji penggunaannya bersama calon peserta.",
+      "Memperbesar tulisan selamat datang sambil membiarkan akses utama terhalang.",
+      "Memeriksa jalur masuk dan ruang bergerak sebelum menyatakan fasilitas dapat dipakai semua pengunjung."
+    ],
+    "kunci": "B,D",
+    "categories": [],
+    "clue": "Cari tindakan yang membuat akses benar-benar dapat digunakan.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mentransfer perbedaan undangan simbolis dan akses fungsional ke dua layanan berbeda.",
+    "pembahasan": "Pintu terbuka tidak cukup ketika ada undakan dan lorong sempit. Penerapan yang sesuai harus menguji dan mengatasi hambatan nyata, seperti formulir aksesibel dan jalur yang dapat dipakai.",
+    "option_review": [
+      "Pengumuman tanpa pemeriksaan hambatan mengulangi masalah pintu terbuka.",
+      "Pengujian pembaca layar berpadanan dengan uji kekuatan papan dan kegunaan akses.",
+      "Tulisan besar tidak menghilangkan halangan seperti undakan.",
+      "Pemeriksaan jalan dan ruang mempertahankan fokus pada penggunaan nyata."
+    ],
+    "telaah_hots": "Pemilihan menuntut pemetaan hambatan fisik ke akses layanan dan pembeda tindakan nyata versus perubahan penampilan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Benang yang Putus\nKain kerja kelompok robek di tengah,\nmasing-masing menunjuk gunting orang lain.\nLalu kami bentangkan sisa potongan;\nternyata pola kami berbeda sejak awal.\nKami menyepakati ukuran sebelum menjahit ulang,\ndan menyisakan satu contoh di meja bersama.",
+    "pertanyaan": "Pilih semua pembacaan yang menjelaskan fungsi bentangan potongan dan contoh bersama.",
+    "options": [
+      "Bentangan potongan menyediakan bukti untuk mengoreksi tuduhan yang hanya saling menunjuk.",
+      "Perbedaan pola menunjukkan masalah koordinasi yang tak cukup diselesaikan dengan mencari pemilik gunting.",
+      "Contoh bersama menjadi acuan agar kesepakatan ukuran dapat diperiksa selama bekerja.",
+      "Menjahit ulang membuktikan tidak seorang pun perlu bertanggung jawab atas proses sebelumnya."
+    ],
+    "kunci": "A,B,C",
+    "categories": [],
+    "clue": "Perhatikan pergeseran dari saling menuduh menuju acuan yang bisa dilihat.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menghubungkan perubahan diagnosis dengan solusi koordinasi dan pengujian acuan.",
+    "pembahasan": "Potongan memperlihatkan pola yang berbeda, sehingga tuduhan gunting saja tidak memadai. Kesepakatan ukuran dan contoh bersama memperbaiki koordinasi; perbaikan tidak menghapus tanggung jawab.",
+    "option_review": [
+      "Bukti potongan mengalihkan pembahasan dari tuduhan tanpa pemeriksaan.",
+      "Pola berbeda sejak awal menunjukkan sumber masalah pada ketidakselarasan rencana.",
+      "Contoh di meja memungkinkan ukuran hasil dibandingkan dengan acuan.",
+      "Tidak ada pernyataan pembebasan tanggung jawab atas proses lama."
+    ],
+    "telaah_hots": "Siswa menganalisis hubungan bukti material, diagnosis alternatif, dan rancangan perbaikan, bukan hanya memahami kain sebagai lambang kerja sama."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Bayang Menara\nMenara kota membentangkan bayang panjang,\norang memotretnya sebagai tanda kemajuan.\nDi gang belakang, ibu mengantre air bersih.\nAku tidak meminta menara diruntuhkan;\nkutulis gang itu pada peta rapat anggaran,\nagar tinggi bangunan tak menjadi satu-satunya ukuran.",
+    "pertanyaan": "Kategorikan tafsir berikut sebagai Didukung atau Tidak didukung oleh hubungan antarbagian puisi.",
+    "options": [
+      "Puisi mempermasalahkan ukuran kemajuan yang mengabaikan kebutuhan dasar.",
+      "Aku mengusulkan agar kebutuhan gang masuk pembahasan anggaran.",
+      "Aku menuntut semua bangunan tinggi diruntuhkan.",
+      "Foto menara cukup membuktikan kebutuhan air semua warga terpenuhi."
+    ],
+    "kunci": {
+      "A": "Didukung",
+      "B": "Didukung",
+      "C": "Tidak didukung",
+      "D": "Tidak didukung"
+    },
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Bandingkan gambaran menara dengan antrean, lalu baca bentuk usul aku.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menguji empat tafsir melalui kontras kemegahan, kebutuhan dasar, dan usul anggaran.",
+    "pembahasan": "Menara dan antrean memperlihatkan ketimpangan ukuran kemajuan. Aku memasukkan gang ke peta rapat, bukan menyerukan peruntuhan atau menganggap foto sebagai bukti kesejahteraan menyeluruh.",
+    "option_review": [
+      "Kontras menara dan antrean serta satu-satunya ukuran mendukung kritik ini.",
+      "Peta rapat anggaran memberi saluran konkret bagi kebutuhan gang.",
+      "Larik tidak meminta menara diruntuhkan secara langsung membantahnya.",
+      "Antrean air menjadi bukti tandingan terhadap kecukupan foto."
+    ],
+    "telaah_hots": "Klasifikasi 2:2 memerlukan pembatasan kritik: menambah ukuran kebutuhan dasar berbeda dari menolak seluruh pembangunan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Sepatu Warisan\nSepatu kakak seperti kapal yang pernah jauh,\nsolnya aus, talinya masih kuat.\nKupakai setelah tukang menambal bagian bawah;\nbukan karena semua yang lama pasti baik.\nKuperiksa pijakannya di halaman,\nbaru kubawa berlari ke sekolah.",
+    "pertanyaan": "Nilai setiap simpulan sebagai Beralasan atau Tidak beralasan berdasarkan cara aku mengambil keputusan.",
+    "options": [
+      "Aku menerima barang lama setelah menilai dan memperbaiki kelayakannya.",
+      "Kias kapal membuktikan sepatu pernah dibawa melintasi samudra.",
+      "Penambalan menjamin sepatu aman dipakai selamanya tanpa pemeriksaan lagi.",
+      "Puisi menganjurkan menolak semua barang baru karena barang lama selalu lebih kuat."
+    ],
+    "kunci": {
+      "A": "Beralasan",
+      "B": "Tidak beralasan",
+      "C": "Tidak beralasan",
+      "D": "Tidak beralasan"
+    },
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Periksa syarat penggunaan sepatu; hindari mengubah keputusan bersyarat menjadi hukum mutlak.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Membedakan keputusan berbasis kondisi dari pembacaan literal dan generalisasi berlebihan.",
+    "pembahasan": "Sol diperbaiki dan pijakan diuji sebelum sepatu dipakai. Puisi secara eksplisit menolak anggapan semua yang lama baik; kapal adalah kias pengalaman pemakaian, bukan riwayat pelayaran.",
+    "option_review": [
+      "Urutan pemeriksaan, penambalan, dan uji pijakan mendukung penerimaan bersyarat.",
+      "Seperti kapal merupakan perbandingan, tidak memberi data perjalanan laut.",
+      "Satu penambalan tidak menjadi jaminan untuk selamanya.",
+      "Bukan karena semua yang lama pasti baik menolak generalisasi itu."
+    ],
+    "telaah_hots": "Kategori 1:3 menguji kemampuan membedakan bukti kelayakan terbatas dari jaminan universal dan fakta literal yang tidak disediakan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Suara dari Belakang\nDi kelas, papan tulis adalah matahari,\nnamun hurufnya kabur dari bangku belakang.\nSebelum menyebut Edo malas menyalin,\nguru memintanya membaca dari dekat.\nIa lancar; esok tempat duduk diubah\ndan orang tuanya diajak memeriksa penglihatan.",
+    "pertanyaan": "Kategorikan penilaian berikut sebagai Kuat atau Lemah berdasarkan bukti puisi.",
+    "options": [
+      "Kelancaran membaca dari dekat melemahkan dugaan bahwa tidak menyalin semata-mata karena malas.",
+      "Perubahan tempat duduk merupakan respons sementara terhadap hambatan yang terlihat.",
+      "Ajakan pemeriksaan menunjukkan guru belum menganggap penyebab medis sudah pasti.",
+      "Kias matahari membuktikan cahaya kelas adalah satu-satunya penyebab masalah Edo."
+    ],
+    "kunci": {
+      "A": "Kuat",
+      "B": "Kuat",
+      "C": "Kuat",
+      "D": "Lemah"
+    },
+    "categories": [
+      "Kuat",
+      "Lemah"
+    ],
+    "clue": "Bedakan bukti dugaan alternatif dari kepastian diagnosis.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi kekuatan dugaan dan batas kepastian berdasarkan perbandingan kemampuan dari dua jarak.",
+    "pembahasan": "Edo lancar dari dekat sehingga tuduhan malas melemah. Tempat duduk disesuaikan sambil mengundang pemeriksaan; puisi tidak memastikan penyebab medis ataupun pencahayaan tunggal.",
+    "option_review": [
+      "Perubahan kelancaran menurut jarak menjadi bukti alternatif terhadap kemalasan.",
+      "Penyesuaian posisi menjawab kesulitan melihat yang diperlihatkan.",
+      "Pemeriksaan yang masih direncanakan menunjukkan perlunya konfirmasi lebih lanjut.",
+      "Matahari merupakan pusat perhatian secara kias, bukan hasil pengukuran penyebab."
+    ],
+    "telaah_hots": "Kategori 3:1 menuntut evaluasi dugaan dengan bukti pembanding serta pembedaan antara respons praktis dan diagnosis pasti."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Pasar Pagi Kembali\nPasar bangun dari tidur banjirnya,\nlapak dicuci, harga ditulis ulang.\nPedagang tersenyum pada pembeli pertama,\nnamun garis lumpur masih tinggal di dinding.\nDi sela transaksi mereka menyusun jalur evakuasi;\npulih bukan berarti lupa air pernah setinggi dada.",
+    "pertanyaan": "Tentukan apakah tafsir berikut Memadai atau Tidak memadai untuk menjelaskan pemulihan dalam puisi.",
+    "options": [
+      "Pulih mencakup kembalinya kegiatan sekaligus persiapan menghadapi risiko.",
+      "Senyum pedagang berarti seluruh kerugian pasti telah terganti.",
+      "Garis lumpur dan jalur evakuasi menjaga ingatan bencana agar memandu tindakan.",
+      "Pasar bangun berarti para pedagang baru pertama kali mengenal perdagangan."
+    ],
+    "kunci": {
+      "A": "Memadai",
+      "B": "Tidak memadai",
+      "C": "Memadai",
+      "D": "Tidak memadai"
+    },
+    "categories": [
+      "Memadai",
+      "Tidak memadai"
+    ],
+    "clue": "Hubungkan pembukaan lapak dengan kegiatan di sela transaksi.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis pemulihan sebagai proses berlapis dan menguji kesimpulan berlebihan dari simbol senyum.",
+    "pembahasan": "Transaksi kembali berlangsung, tetapi jejak banjir tidak dihapus dari ingatan. Jalur evakuasi mengubah ingatan menjadi kesiapsiagaan; senyum tidak memuat data pelunasan kerugian.",
+    "option_review": [
+      "Menggabungkan perdagangan yang kembali dan penyusunan jalur evakuasi.",
+      "Ekspresi senyum tidak membuktikan keadaan seluruh kerugian.",
+      "Jejak di dinding berhubungan dengan tindakan kesiapsiagaan yang direncanakan.",
+      "Bangun dari tidur banjirnya menunjuk kegiatan yang terhenti lalu pulih, bukan awal pengetahuan berdagang."
+    ],
+    "telaah_hots": "Kategori 2:2 membutuhkan hubungan lintas larik dan pengujian apakah suatu tanda emosional cukup untuk simpulan ekonomi."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Dua Termometer\nTermometer di beranda berkata: udara sejuk.\nDi kamar seng, adik mengipas lehernya.\nPaman mengusulkan menambah selimut untuk semua,\nsebab angka beranda turun sejak hujan.\nAku membawa alat kedua ke kamar,\nmencatat panas di tempat adik tidur.\nAngka tak berdusta, tetapi tempat bertanya menentukan cerita.",
+    "pertanyaan": "Ulasan mana paling kuat menilai penolakan aku terhadap usul paman?",
+    "options": [
+      "Aku menolak semua pengukuran karena perasaan selalu lebih benar daripada angka.",
+      "Aku menguji keterwakilan pengukuran sebelum kebijakan seragam diterapkan pada ruang yang kondisinya berbeda.",
+      "Aku membuktikan termometer pertama rusak karena adik merasa panas.",
+      "Aku pasti ingin memenangkan perdebatan karena membawa alat lebih banyak."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bedakan kesalahan alat dari ketidaksesuaian lokasi pengukuran dengan sasaran keputusan.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi hubungan representasi data, perbedaan kondisi, dan kelayakan kebijakan dengan menolak diagnosis kerusakan tanpa bukti.",
+    "pembahasan": "Alat pertama tidak dituduh berdusta. Masalahnya data beranda dipakai untuk semua ruang, padahal kamar seng mungkin berbeda. Pengukuran kedua menguji kecocokan dasar kebijakan dengan keadaan adik.",
+    "option_review": [
+      "Aku tetap menggunakan alat kedua, sehingga tidak menolak semua pengukuran.",
+      "Mengintegrasikan perbedaan ruang, usul seragam, dan pemeriksaan lokasi sasaran.",
+      "Perbedaan lokasi dapat menjelaskan hasil tanpa menyatakan alat rusak.",
+      "Motif memenangkan perdebatan tidak diberikan dalam puisi."
+    ],
+    "telaah_hots": "Penalaran berlapis memisahkan validitas angka dari keterwakilan datanya, kemudian menilai penerapan kebijakan; tafsir tidak dapat dijawab dengan parafrasa satu larik."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Nama pada Batu\nNama penyumbang diukir besar pada taman,\nnama penyiram tidak muat di batu.\nSaat kemarau, rumput tetap hijau\nkarena Sari datang membawa air tiap subuh.\nAku tidak menghapus nama pemberi tanah;\nkutambahkan catatan perawatan di papan,\nagar asal taman dan hidupnya tidak saling meniadakan.",
+    "pertanyaan": "Dua ulasan bersaing: I, puisi menuntut penghargaan hanya bagi pekerja harian; II, puisi memperluas penghargaan tanpa menghapus sumbangan awal. Putusan paling tepat adalah ...",
+    "options": [
+      "I lebih kuat karena nama penyiram tidak diukir pada batu.",
+      "Keduanya sama kuat karena semua bentuk sumbangan dipastikan sama besarnya.",
+      "II lebih kuat karena nama awal dipertahankan sambil kerja perawatan dibuat terlihat.",
+      "Keduanya ditolak karena puisi hanya membicarakan teknik mengukir batu."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Periksa apakah tindakan penutup mengganti atau menambah bentuk pengakuan.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengadili dua tafsir dengan bukti tindakan dan membedakan perluasan pengakuan dari pembalikan eksklusivitas.",
+    "pembahasan": "Aku secara tegas tidak menghapus nama pemberi tanah. Catatan perawatan ditambahkan agar penciptaan taman dan keberlangsungannya sama-sama terlihat, tanpa menetapkan nilai kontribusi identik.",
+    "option_review": [
+      "Ketidakhadiran nama Sari memulai kritik, tetapi tindakan akhir tidak menghapus penyumbang.",
+      "Pengakuan keduanya tidak berarti besarnya sumbangan telah diukur sama.",
+      "Memakai bukti mempertahankan nama dan menambah catatan untuk memilih tafsir II.",
+      "Tindakan mencatat perawatan dan rumput saat kemarau melampaui soal teknik ukiran."
+    ],
+    "telaah_hots": "Siswa harus menimbang dua tafsir yang tampak berakar pada ketimpangan pengakuan dan memutuskan berdasarkan koreksi yang tidak eksklusif."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Akuarium Prestasi\nNilai tertinggi dipajang seperti ikan berkilau,\nsemua mata mendekat ke kaca.\nDi buku tugas, ada jawaban yang kusalin\ndari teman yang tak kusebut namanya.\nKupuji diriku sampai wajahku memantul,\nlalu kututup pajangan dan menemui guru;\naku ingin angka berikutnya sanggup berenang tanpa pinjaman.",
+    "pertanyaan": "Bukti mana paling menentukan bahwa penutup mengarah pada pemulihan kejujuran, bukan sekadar rasa rendah diri terhadap nilai?",
+    "options": [
+      "Aku mengakui jawaban salinan dalam narasi, menemui guru, dan menginginkan capaian berikutnya tanpa pinjaman.",
+      "Nilai tertinggi dipajang sehingga aku pasti paling pandai di semua bidang.",
+      "Wajah memantul di kaca sehingga tidak ada orang lain yang melihat pajangan.",
+      "Pajangan ditutup sehingga nilai sebelumnya otomatis tidak pernah tercatat."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Cari rangkaian asal masalah, tindakan menghadapi masalah, dan arah perubahan.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C4",
+    "bukti_hots": "Membedakan penyesalan etis dari penilaian diri rendah melalui rangkaian pengakuan, tindakan, dan orientasi prestasi.",
+    "pembahasan": "Masalahnya bukan kemampuan yang pasti rendah, melainkan nilai yang mengandung jawaban salinan. Menemui guru dan menghendaki prestasi tanpa pinjaman menunjukkan arah memperbaiki kejujuran, meski hasil pertemuan dan koreksi nilai resmi belum dinyatakan.",
+    "option_review": [
+      "Menghubungkan bukti pelanggaran, tindakan menemui guru, dan tujuan capaian mandiri.",
+      "Satu nilai tidak membuktikan keunggulan di semua bidang, apalagi ada salinan.",
+      "Pantulan wajah tidak membuktikan tidak adanya penonton lain.",
+      "Menutup pajangan tidak sama dengan menghapus catatan nilai."
+    ],
+    "telaah_hots": "Analisis harus memilih rangkaian bukti yang membedakan dua penjelasan psikologis dan menjaga batas: niat perbaikan belum berarti nilai telah resmi dikoreksi."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Jembatan Kata\nKami membangun jembatan dari dua bahasa,\nnenek menyebut benih, cucu menyebut data.\nGrafik hujan dibentangkan di samping cerita musim;\nsatu tanggal bertentangan, kami cek buku tani.\nCatatan menunjukkan ingatan nenek bergeser sepekan,\nnamun letak tanah becek cocok dengan petanya.\nJembatan itu tidak meminta satu tepi hilang.",
+    "pertanyaan": "Jika sebuah kelompok hendak menerapkan prinsip penafsiran puisi ini dalam proyek sejarah kampung, rancangan mana paling tepat?",
+    "options": [
+      "Menerima semua cerita lisan tanpa pemeriksaan agar narasumber merasa dihormati.",
+      "Mengganti seluruh cerita warga dengan tabel karena satu tanggal ingatan pernah keliru.",
+      "Menggabungkan sumber hanya ketika semuanya sepakat, lalu membuang semua pertentangan.",
+      "Membandingkan kesaksian dan arsip, memeriksa selisih tertentu, serta mempertahankan rincian masing-masing yang terbukti berguna."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Pertahankan keterbukaan terhadap dua sumber sekaligus pemeriksaan klaim tertentu.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mentransfer integrasi kritis dua pengetahuan sambil menolak penghormatan tanpa uji maupun penolakan menyeluruh.",
+    "pembahasan": "Tanggal diuji lalu dikoreksi, sedangkan informasi letak tanah tetap dipakai. Prinsipnya menguji klaim per rincian, bukan memenangkan satu jenis sumber atau menyembunyikan pertentangan.",
+    "option_review": [
+      "Penghormatan tidak menggantikan pemeriksaan tanggal yang dilakukan dalam puisi.",
+      "Kesalahan satu tanggal tidak menghapus ketepatan informasi tanah.",
+      "Pertentangan justru mendorong pemeriksaan buku tani, bukan dibuang.",
+      "Mempertahankan integrasi sumber dan verifikasi spesifik sesuai jembatan dua tepi."
+    ],
+    "telaah_hots": "Evaluasi rancangan baru membutuhkan pemetaan sikap epistemik terhadap sumber, cara menangani kontradiksi, dan batas penolakan suatu kesaksian."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Ruang Tunggu Hujan\nKami berteduh di halte yang bocor sebelah,\naku menggeser tas agar orang tua bisa duduk.\nSeseorang memotret dan menulis: kota ini sudah ramah.\nDi luar gambar, ia tetap kesulitan naik bus\nkarena anak tangganya tinggi.\nAku membantu tangannya, lalu menulis kepada pengelola:\nkebaikan di bangku jangan berhenti sebagai atap bagi pujian.",
+    "pertanyaan": "Mengapa tafsir 'puisi meremehkan pertolongan pribadi karena hanya perubahan sistem yang berguna' tidak memadai?",
+    "options": [
+      "Karena foto sudah cukup membuktikan seluruh kota ramah.",
+      "Karena aku tetap memberi kursi dan bantuan, lalu menambah tuntutan perbaikan akses yang belum terjawab.",
+      "Karena menulis kepada pengelola menjamin bus langsung berubah.",
+      "Karena kesulitan naik bus membuktikan orang tua menolak pertolongan."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Perhatikan apakah respons struktural menggantikan atau melanjutkan bantuan langsung.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi dikotomi pertolongan pribadi dan perubahan layanan melalui urutan tindakan serta keterbatasan representasi foto.",
+    "pembahasan": "Bantuan langsung dilakukan dan tetap bernilai, tetapi foto tidak boleh menyembunyikan hambatan naik bus. Surat pengelola memperluas kepedulian tanpa menghapus pertolongan pribadi atau menjamin hasil seketika.",
+    "option_review": [
+      "Anak tangga tinggi di luar gambar membantah kesimpulan kota sudah ramah secara menyeluruh.",
+      "Rangkaian memberi kursi, membantu tangan, dan mengirim surat menunjukkan hubungan pelengkap.",
+      "Pengiriman surat belum memberi bukti perubahan bus.",
+      "Kesulitan berasal dari tangga tinggi, bukan penolakan bantuan."
+    ],
+    "telaah_hots": "Penilaian memerlukan penyelesaian dikotomi palsu, analisis bingkai foto, serta pembatasan klaim hasil advokasi yang belum terjadi."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Puisi asli: Dua Kebun Sepulang Hujan\nKebun A: Hujan pertama mengetuk atap,\nkami menanam semua benih dalam satu pagi.\nFoto hijau kami kirim sebelum kemarau;\nbulan berikutnya selang rusak, kebun ditinggalkan.\nKebun B: Kami menanam separuh petak dahulu,\nmenyimpan air dan membagi jadwal perawatan.\nSaat kemarau, daun tak serimbun foto A,\nnamun panen kecil datang tiap pekan.",
+    "pertanyaan": "Ulasan yang paling adil membandingkan keberhasilan dua kebun adalah ...",
+    "options": [
+      "A pasti lebih berhasil karena foto awalnya lebih rimbun.",
+      "B membuktikan penanaman banyak benih selalu keliru di semua tempat.",
+      "A menunjukkan keberhasilan tampilan awal, sedangkan B memberi bukti keberlangsungan hasil; keduanya tidak boleh dinilai hanya dari satu foto.",
+      "A dan B tidak dapat dibandingkan dalam hal apa pun karena jumlah petaknya berbeda."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Pisahkan ukuran tampilan awal dari keberlangsungan hasil dan hindari hukum universal.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi dua rangkaian bukti dengan indikator keberhasilan dan jangka waktu yang berbeda.",
+    "pembahasan": "A rimbun pada foto awal tetapi kemudian ditinggalkan. B lebih terbatas namun menghasilkan panen berkala. Perbandingan yang adil menyatakan jenis keberhasilan dan rentang waktu, bukan menghapus bukti awal A atau menggeneralisasi cara B.",
+    "option_review": [
+      "Foto awal mengabaikan kerusakan selang dan ditinggalkannya A.",
+      "Satu perbandingan tidak membuktikan larangan universal menanam banyak benih.",
+      "Mengakui bukti awal A dan bukti kesinambungan B sambil membatasi indikator.",
+      "Perbedaan petak menuntut kehati-hatian, tetapi tidak menghalangi perbandingan keberlangsungan yang diceritakan."
+    ],
+    "telaah_hots": "Siswa menimbang indikator, waktu pengamatan, dan batas generalisasi sekaligus; bukan hanya memilih kebun yang digambarkan positif."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Arsip yang Berlubang\nBuku kampung menyebut jembatan selesai bulan Mei,\nfoto Juni masih memperlihatkan papan sementara.\nKakek ingat peresmian setelah panen,\ntetapi tak lagi ingat tanggalnya.\nKami tidak menambal lubang dengan angka tebakan;\nkutulis: Mei tercatat, penyelesaian perlu diperiksa,\nsambil mencari berita dan kuitansi bahan terakhir.",
+    "pertanyaan": "Pilih semua keputusan editorial yang paling dapat dipertanggungjawabkan berdasarkan sikap puisi.",
+    "options": [
+      "Menampilkan perbedaan bukti dengan status kepastian yang dibatasi, bukan memilih tanggal hanya agar cerita rapi.",
+      "Menelusuri apakah selesai pada arsip berarti peresmian atau penyelesaian fisik sebelum menyimpulkan arsip palsu.",
+      "Menetapkan Juni sebagai tanggal selesai yang pasti karena ada foto papan sementara.",
+      "Menghapus kesaksian kakek seluruhnya karena ia tidak mengingat tanggal."
+    ],
+    "kunci": "A,B",
+    "categories": [],
+    "clue": "Bedakan pertentangan yang perlu diteliti dari kepastian bahwa salah satu sumber palsu.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi pengelolaan ketidakpastian, kemungkinan beda definisi selesai, dan kecukupan bukti untuk penetapan tanggal.",
+    "pembahasan": "Puisi menjaga catatan Mei sambil menandai kebutuhan verifikasi. Foto Juni belum menetapkan tanggal selesai, dan ketidakjelasan bisa berkaitan dengan arti selesai. Kesaksian kakek tetap dapat ditelusuri, bukan langsung dihapus.",
+    "option_review": [
+      "Penanda perlu diperiksa dan pencarian dokumen mempertahankan transparansi ketidakpastian.",
+      "Pemeriksaan arti selesai merupakan hipotesis investigasi, bukan klaim bahwa beda definisi sudah terbukti.",
+      "Papan sementara pada Juni tidak menentukan hari atau bulan penyelesaian final secara pasti.",
+      "Lupa tanggal membatasi ketepatan, tetapi tidak otomatis meniadakan informasi peresmian setelah panen."
+    ],
+    "telaah_hots": "Siswa mengadili pilihan editorial terhadap bukti yang belum selaras dan harus membedakan usulan pemeriksaan dari kesimpulan fakta."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Puisi asli: Mahkota di Lapangan\nKapten diberi mahkota dari sorak,\nlalu ia mengira lapangan milik suaranya.\nDua umpan baik terlewat karena perintahnya sendiri.\nSaat jeda, ia meminta rekaman diputar,\nmengakui keputusan yang menutup ruang teman,\nnamun tetap membagi tugas untuk babak kedua.\nMahkota kutaruh di bangku, tanggung jawab kubawa masuk.",
+    "pertanyaan": "Pilih semua penilaian yang paling kuat terhadap perubahan kepemimpinan kapten.",
+    "options": [
+      "Menaruh mahkota di bangku tidak sama dengan meninggalkan peran, sebab ia tetap membagi tugas.",
+      "Rekaman dan pengakuan kesalahan memberi dasar konkret bagi koreksi dominasi, bukan sekadar perubahan citra.",
+      "Puisi membedakan status yang dipuja dari tanggung jawab yang tetap dijalankan.",
+      "Pengakuan kesalahan membuktikan seluruh perintah kapten sebelum jeda pasti merugikan."
+    ],
+    "kunci": "A,B,C",
+    "categories": [],
+    "clue": "Bedakan penolakan pemujaan dari pelepasan tanggung jawab dan hindari memperluas dua kesalahan menjadi semuanya.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menimbang tafsir pelepasan kuasa, koreksi berbukti, dan kelanjutan peran sekaligus membatasi generalisasi kesalahan.",
+    "pembahasan": "Kapten meninggalkan lambang pemujaan, bukan tugas mengatur. Rekaman menunjukkan keputusan yang menghilangkan dua peluang, lalu diakui; tidak ada bukti semua perintah sebelumnya salah.",
+    "option_review": [
+      "Pembagian tugas sesudah jeda membantah tafsir berhenti memimpin.",
+      "Rekaman dan pengakuan keputusan tertentu menjadi bukti perbaikan yang lebih dari simbol.",
+      "Kontras mahkota di bangku dan tanggung jawab dibawa masuk menyatakan pembedaan ini.",
+      "Dua umpan terlewat tidak membuktikan kerugian dari seluruh perintah."
+    ],
+    "telaah_hots": "Evaluasi harus menghubungkan lambang, bukti permainan, dan keberlanjutan tugas; klaim total tentang kegagalan sengaja diuji sebagai simpulan berlebihan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Sunyi Dua Rumah\nRumah pertama: televisi dipadamkan,\nsemua duduk mendengar anak bercerita.\nSunyi menjadi mangkuk yang menampung suaranya.\nRumah kedua: pertanyaan anak dibiarkan di meja,\norang dewasa berpaling pada layar masing-masing.\nSunyi menjadi pintu tanpa gagang.\nKeduanya tak gaduh, tetapi hanya satu menyediakan jalan masuk.",
+    "pertanyaan": "Kategorikan simpulan perbandingan sebagai Dapat dipertahankan atau Tidak dapat dipertahankan.",
+    "options": [
+      "Arti sunyi ditentukan juga oleh hubungan dan respons, bukan oleh ketiadaan bunyi semata.",
+      "Mangkuk dan pintu tanpa gagang menggambarkan fungsi yang bertentangan: menampung cerita dan menghalangi hubungan.",
+      "Rumah kedua pasti memiliki tingkat kebisingan lebih tinggi berdasarkan hasil pengukuran suara.",
+      "Semua penggunaan televisi selalu membuat anak diabaikan menurut puisi."
+    ],
+    "kunci": {
+      "A": "Dapat dipertahankan",
+      "B": "Dapat dipertahankan",
+      "C": "Tidak dapat dipertahankan",
+      "D": "Tidak dapat dipertahankan"
+    },
+    "categories": [
+      "Dapat dipertahankan",
+      "Tidak dapat dipertahankan"
+    ],
+    "clue": "Bandingkan respons orang dewasa, bukan hanya kata sunyi pada kedua bagian.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis perubahan nilai simbol sama dalam dua konteks dan membatasi inferensi akustik serta universal.",
+    "pembahasan": "Rumah pertama memberi ruang cerita, rumah kedua mengabaikan pertanyaan. Dua kias menunjukkan sunyi yang menerima dan yang menutup; tidak tersedia ukuran desibel atau hukum tentang semua televisi.",
+    "option_review": [
+      "Ketiadaan gaduh sama, tetapi respons berbeda sehingga nilai sunyi berbeda.",
+      "Mangkuk menampung suara sedangkan pintu tanpa gagang menutup jalan hubungan.",
+      "Tidak ada data pengukuran, bahkan keduanya dinyatakan tak gaduh.",
+      "Kasus dua rumah tidak membuktikan semua penggunaan televisi selalu berakibat sama."
+    ],
+    "telaah_hots": "Kategori 2:2 menuntut analisis relasional atas simbol yang identik secara kata namun berlawanan fungsi; bukan identifikasi jenis majas."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi asli: Tanggul dan Kebun Hilir\nTanggul baru membuat rumah kami kering,\nkami bersorak ketika hujan kedua datang.\nNamun air berbelok ke kebun di hilir,\npetani menunjukkan jejaknya pada peta saluran.\nKami tidak langsung membongkar tanggul;\nkami meminta pemeriksaan aliran bersama,\nagar selamat di sini tak dibayar tenggelam di sana.",
+    "pertanyaan": "Nilai usul pembacaan berikut sebagai Selaras atau Tidak selaras dengan penalaran puisi.",
+    "options": [
+      "Keberhasilan lokal perlu dinilai bersama kemungkinan pemindahan risiko kepada pihak lain.",
+      "Jejak air dan peta saluran cukup untuk menetapkan tanpa pemeriksaan bahwa setiap tanggul selalu berbahaya.",
+      "Permintaan pemeriksaan menunjukkan kehati-hatian sebelum menentukan tindakan teknis terhadap tanggul.",
+      "Puisi menginginkan perlindungan yang mempertimbangkan rumah warga dan kebun petani, bukan kemenangan satu pihak saja."
+    ],
+    "kunci": {
+      "A": "Selaras",
+      "B": "Tidak selaras",
+      "C": "Selaras",
+      "D": "Selaras"
+    },
+    "categories": [
+      "Selaras",
+      "Tidak selaras"
+    ],
+    "clue": "Bedakan alasan untuk menyelidiki dampak dari kepastian untuk memilih tindakan teknis.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi keberhasilan, distribusi risiko, dan kehati-hatian keputusan di bawah bukti dampak yang masih diperiksa.",
+    "pembahasan": "Rumah kering tidak menutup persoalan air di hilir. Peta dan jejak mendorong pemeriksaan bersama, bukan putusan universal atau pembongkaran seketika. Penutup menuntut perlindungan yang tidak memindahkan kerugian.",
+    "option_review": [
+      "Kontras rumah kering dan kebun tergenang memperluas ukuran keberhasilan.",
+      "Bukti satu aliran tidak membuktikan bahaya semua tanggul; puisi masih meminta pemeriksaan.",
+      "Tidak langsung membongkar serta meminta pemeriksaan menunjukkan penundaan putusan teknis.",
+      "Larik selamat di sini tak dibayar tenggelam di sana menyatakan pertimbangan lintas pihak."
+    ],
+    "telaah_hots": "Kategori 3:1 mengharuskan evaluasi dampak lintas pihak dan tingkat kepastian bukti sebelum keputusan, bukan sekadar menyimpulkan pentingnya kerja sama."
+  }
+]

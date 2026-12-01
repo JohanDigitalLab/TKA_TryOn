@@ -1,0 +1,1314 @@
+{
+  "audit_date": "2026-12-01",
+  "started_at": "2026-12-01T11:19:34.612Z",
+  "completed_at": "2026-12-01T11:19:35.472Z",
+  "scope": "Audit akses referensi SMP520 saja; build utama terpisah.",
+  "local_inputs": [
+    {
+      "file": "audit1.json",
+      "sha256": "cfbbfe44d47095c00c153b71543859fea2d5843b46f7012a4370e1c5bb0816a6",
+      "bytes": 353638,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit2-amanat.json",
+      "sha256": "60011926b87d5b5c5015d7772ddaed0056f4e42a83ee0554affead872e9c70a9",
+      "bytes": 82046,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit2-ide.json",
+      "sha256": "a951e1786d3d62c4791c4cbf886cc16a2a0920820c6252b425861ccc71ec40fa",
+      "bytes": 78568,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit2-tokoh.json",
+      "sha256": "5719f8350d194366aba25f6deca6fa05e15ad48cb6fc15469a812b120bf2d085",
+      "bytes": 89795,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit2.json",
+      "sha256": "d5c9107d461d33aab9675dd5f3e80c19512374b82b84cc5a795b70f36a9e9532",
+      "bytes": 4522526,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit3-fakta.json",
+      "sha256": "f36e1409223d8492c595150ccd51148f61c0a9b5a5f353fa7832324aafa7456d",
+      "bytes": 93526,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit3-puisi.json",
+      "sha256": "4eefbbfff7bbf2d19afae5b8fa3bd238d09ff596bee30f7df0b5e27455ab4b7c",
+      "bytes": 90331,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit3-sebab.json",
+      "sha256": "460ac725e1ecc6260760f71a579bb39d64d5ae5ca0851d1e0c0f5e609cf898f7",
+      "bytes": 98366,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit3.json",
+      "sha256": "9b84cda5caafcadfa068e0d293802288b4e577b6f1b905b0102aa27cdcd25dc0",
+      "bytes": 603681,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit4-banding.json",
+      "sha256": "0030729dc0ce1dfdc74ce2c20c1bd284f88ed7d27ddafbaff5df267ff2a6231e",
+      "bytes": 79332,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit4-judul.json",
+      "sha256": "d3d4d53a7dc547e1f0a4110efb79d39adf8e6c395798773c9dba75b24fa8e65d",
+      "bytes": 18662,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit4-terap.json",
+      "sha256": "db622084c127b5fc4f66dfaeb63017befe391af450ce21a778313cd1443a00c9",
+      "bytes": 67294,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "audit4.json",
+      "sha256": "7b3f813707d21241506d91c133bec661f2fa4767e3a8ded177fb6fc7ba84ea07",
+      "bytes": 609910,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review1.json",
+      "sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+      "bytes": 577164,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review2-amanat.json",
+      "sha256": "11ba0646b18746e2f5b997b0934c16f774f80b2d8de2fdfeb1e4ed6ce09cb924",
+      "bytes": 228793,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review2-ide.json",
+      "sha256": "5f9b1679a5e69212abd2fe9e9e684068fc97d03e822d9e039f7d61cab9363b50",
+      "bytes": 171750,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review2-tokoh.json",
+      "sha256": "c4bd75b88a30836885c86464d28850609bf46f9eaaac8dfae40ca6fe2f45b3d3",
+      "bytes": 183128,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review2.json",
+      "sha256": "02679710725b96d777dff306789c0eb07a1b684be286f88d5dbc9db74cdbe5a3",
+      "bytes": 593521,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review3-fakta.json",
+      "sha256": "63f0d3526355a3117a6dba69221832d2b3a2fd06ede93a89c95cecbb10819541",
+      "bytes": 295597,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review3-puisi.json",
+      "sha256": "80718389bf0c0fb80923b34c350f997efe504e89efbcc110b87a8860de646243",
+      "bytes": 358558,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review3-sebab.json",
+      "sha256": "7f9c82d42515d8a7743116a14f38b9476dc6180ae7429219bfca74bba245d06a",
+      "bytes": 208599,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review3.json",
+      "sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839",
+      "bytes": 870545,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review4-banding.json",
+      "sha256": "ec865b66efcd29cc93fdf1f9216106d3ea2e9f8f030ac3d864480e4eecca232b",
+      "bytes": 233570,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review4-judul.json",
+      "sha256": "07229977778358a4f89ae38379140e76910cff46b21545dc98ef547b847da658",
+      "bytes": 226780,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review4-terap.json",
+      "sha256": "b1a88cba4211fd70f38b1c27ff3f5c67b3c304e2afbd00de0d5f87663794609e",
+      "bytes": 249880,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "final-review4.json",
+      "sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5",
+      "bytes": 827910,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "part1-audit.json",
+      "sha256": "49de7c74f6e3de7c9ffae162a336927cd412521258e5604187f3ba959b604069",
+      "bytes": 17781,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "part2-audit.json",
+      "sha256": "df6102866b97d081c798c7a7298be85e383e15e4140ff273c8ff30a5ead68b51",
+      "bytes": 21542,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "part3-audit.json",
+      "sha256": "1edde7c29b3021ab5fca8ef4d3015b75e26d88ed5c0c1ba1d0144ba5674febff",
+      "bytes": 24241,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "part4-audit.json",
+      "sha256": "ffa37fc2d6a042f42963271da7d3f3f28100525381a61257ac23f0be2e6eb976",
+      "bytes": 24773,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references1.json",
+      "sha256": "797ab321401690d434533f3e4b270b4594b36c0aacbfe91622c652657dd947d7",
+      "bytes": 2092,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references2-amanat.json",
+      "sha256": "0b5b5a6304dd4e3452784c6badb044555cbb8af994ac66ecf8d0f862c23888c4",
+      "bytes": 2612,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references2-ide.json",
+      "sha256": "60e17898f3a6c1716c51a9cf16b8e1dda7837736498ec088edfa8c9dc547f0ac",
+      "bytes": 3675,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references2-tokoh.json",
+      "sha256": "b4cc7aa84452afe0872f592b9367f8cb6cb76f416e2b7e01e58dcec2052a44b2",
+      "bytes": 2994,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references2.json",
+      "sha256": "489f8a5096e669ce8185f63b5fc0c744d11a14958b4addec0a0b1ae6c1c09bdc",
+      "bytes": 15973,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references3-fakta.json",
+      "sha256": "a9e1f99270ba03d3040e41134630e702bbcd6b7bc3ae3897a5940c55feb28b18",
+      "bytes": 5307,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references3-puisi.json",
+      "sha256": "a22ce5cde897bca725d95e209891f74bd87e94165dda8a4abed1f1ecfd3e8715",
+      "bytes": 4250,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references3-sebab.json",
+      "sha256": "4bd6c149c1df760c9366d8c180e05bcad5e7b5df4860a5c9f9ed27533dd7d003",
+      "bytes": 3493,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references3.json",
+      "sha256": "e0a89fcf660635dc00998dbc2629d2cb582b3a147441738c3ffbda966802e69b",
+      "bytes": 20043,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references4-banding.json",
+      "sha256": "e764aeb87877b7fa0a3ecdc9b672a48c6ee6b11609959924e5f6bcd423712193",
+      "bytes": 3694,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references4-judul.json",
+      "sha256": "3b2e51b52919e9bb828b35552e51507c45968eece8a43d2653d3e75bd630943c",
+      "bytes": 3505,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references4-terap.json",
+      "sha256": "805c78ac9d752fc05f218e6ea452a2979b32d942375f305d4aba4c6fc05c16e9",
+      "bytes": 4612,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "references4.json",
+      "sha256": "a2472ad37caf160debdfcabacc1658cb138295f7394177daa9b4ca04a261779b",
+      "bytes": 15074,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    },
+    {
+      "file": "web3-access.json",
+      "sha256": "a709226460fbd5de6f67864c8c907c99e989098348cff57b37ce4d393fae0b25",
+      "bytes": 53298,
+      "read_mode": "Seluruh berkas diparsing; klaim referensi dan batas audit ditelaah, bukan audit ulang seluruh soal."
+    }
+  ],
+  "results": [
+    {
+      "id": "01",
+      "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "provenance": [
+        {
+          "file": "audit2.json",
+          "pointer": "/embedded_sources/ide/references2/internet/0/url_akses"
+        },
+        {
+          "file": "audit2.json",
+          "pointer": "/embedded_sources/tokoh/references2/internet/0/url"
+        },
+        {
+          "file": "audit2.json",
+          "pointer": "/embedded_sources/amanat/references2/sources/0/url"
+        },
+        {
+          "file": "part1-audit.json",
+          "pointer": "/referensi/sumber_digunakan"
+        },
+        {
+          "file": "references1.json",
+          "pointer": "/0/access_url"
+        },
+        {
+          "file": "references2-amanat.json",
+          "pointer": "/sources/0/url"
+        },
+        {
+          "file": "references2-ide.json",
+          "pointer": "/internet/0/url_akses"
+        },
+        {
+          "file": "references2-tokoh.json",
+          "pointer": "/internet/0/url"
+        },
+        {
+          "file": "references2.json",
+          "pointer": "/provenance/0/url"
+        },
+        {
+          "file": "references2.json",
+          "pointer": "/embedded_sources/ide/references2/internet/0/url_akses"
+        },
+        {
+          "file": "references2.json",
+          "pointer": "/embedded_sources/tokoh/references2/internet/0/url"
+        },
+        {
+          "file": "references2.json",
+          "pointer": "/embedded_sources/amanat/references2/sources/0/url"
+        },
+        {
+          "file": "references3-fakta.json",
+          "pointer": "/references/0/url_diambil"
+        },
+        {
+          "file": "references3-puisi.json",
+          "pointer": "/sumber_internet/0/url_diminta"
+        },
+        {
+          "file": "references3-sebab.json",
+          "pointer": "/references/0/url_diambil"
+        },
+        {
+          "file": "references3.json",
+          "pointer": "/parent/url"
+        },
+        {
+          "file": "references3.json",
+          "pointer": "/catatan_penyusun/sebab/rekaman_asli/references/0/url_diambil"
+        },
+        {
+          "file": "references3.json",
+          "pointer": "/catatan_penyusun/puisi/rekaman_asli/sumber_internet/0/url_diminta"
+        },
+        {
+          "file": "references3.json",
+          "pointer": "/catatan_penyusun/fakta/rekaman_asli/references/0/url_diambil"
+        },
+        {
+          "file": "references4-banding.json",
+          "pointer": "/akses_internet/0/url_diminta"
+        },
+        {
+          "file": "references4-judul.json",
+          "pointer": "/sources/0/url"
+        },
+        {
+          "file": "references4-terap.json",
+          "pointer": "/internet/0/url"
+        },
+        {
+          "file": "references4.json",
+          "pointer": "/sumber_unik/0"
+        },
+        {
+          "file": "references4.json",
+          "pointer": "/rekaman_penyusun/0/rekaman_asli/sources/0/url"
+        },
+        {
+          "file": "references4.json",
+          "pointer": "/rekaman_penyusun/1/rekaman_asli/akses_internet/0/url_diminta"
+        },
+        {
+          "file": "references4.json",
+          "pointer": "/rekaman_penyusun/2/rekaman_asli/internet/0/url"
+        },
+        {
+          "file": "web3-access.json",
+          "pointer": "/url"
+        }
+      ],
+      "requested_at": "2026-12-01T11:19:34.613Z",
+      "method": "Node fetch GET, redirect follow, timeout 45 detik; tanpa bypass TLS",
+      "http_status": 200,
+      "success": true,
+      "examples_read": false,
+      "status_text": "",
+      "final_url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "redirected": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-headers": "Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type",
+        "access-control-expose-headers": "X-WP-Total, X-WP-TotalPages, Link",
+        "allow": "GET",
+        "cache-control": "max-age=0",
+        "content-encoding": "br",
+        "content-length": "9002",
+        "content-type": "application/json; charset=UTF-8",
+        "date": "Tue, 01 Dec 2026 11:19:35 GMT",
+        "eo-cache-status": "HIT",
+        "eo-log-uuid": "65510143466658433",
+        "link": "<https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi>; rel=\"alternate\"; type=text/html",
+        "server": "envoy",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-envoy-upstream-service-time": "70",
+        "x-powered-by": "PHP/8.2.35",
+        "x-robots-tag": "noindex"
+      },
+      "body": {
+        "artifact": "reference-evidence-final/01-body.json",
+        "bytes": 48820,
+        "sha256": "36755b9b9105330c079c360849bb56c6cf6fda40fb505f359760f86860849693"
+      },
+      "post_id": 2842,
+      "title": "Contoh Soal AKM Numerasi & Literasi di Asesmen Nasional 2024",
+      "extracted_text": {
+        "artifact": "reference-evidence-final/01-text.txt",
+        "sha256": "c3aa34069c3142f3177b3afd70a1738c7c4c8e9390ff20df36b567d0393368f7",
+        "characters": 12541
+      },
+      "candidate_passages": [
+        {
+          "needle": "Manakah pernyataan yang merupakan fakta",
+          "offset": 8255,
+          "text": "a Jawabannya 2. Teks Informasi (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia. Pernyataan Jawaban Tingkat konsumsi ikan di Indonesia jauh lebih rendah dari negara tetangga. Fakta Opini Pendistribusian ikan tidak berjalan baik. Fakta Opini Pengolahan maupun pengawetan ikan masih tertinggal. Fakta Opini Potensi ikan di Indonesia hampir mencapai 10 juta ton. Fakta Opini Jawaban: Fakta adalah hal yang merupakan kenyataan atau sesuatu yang benar-benar terjadi, sedangkan opini adalah pendapat, pikiran, atau pendirian. Pernyataan Jawaban Tingkat konsumsi ikan di Indonesia jauh lebih rendah dari negara tetangga. Fakta Opini Pendistribusian ikan tidak berjalan baik. Fakta Opini Pengolahan maupun pengawetan ikan masih tertinggal. Fakta Opini Potensi ikan di Indonesia hampir mencapai 10 juta ton. Fakta Opini Pernyataan 1 dan 4 merupakan fakta karena disertai data-data berupa tingkat konsumsi ikan selama dua tahun dan potensi sumber daya ikan. Pernyataan 2 dan 3 merupakan opini karena keduanya adalah pendapat pribadi penulis tentang penyebab rendahnya konsumsi ikan di Indonesia. Pada teks, tidak terdapat data yang mendukung kedua pernyataan tersebut. 3. Teks Informasi (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Pilih pada satu pilihan jawaban kemudian tuliskan alasanmu di dalam kotak jawaban! Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat d"
+        },
+        {
+          "needle": "Si gadis kecil adalah",
+          "offset": 11089,
+          "text": "n tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum 2021’, 13 Oktober 2020 [daring]. Tautan: https://www.kompas.com/edu/read/2020/10/13/092828771/kemendikbud-ini-ragam-jenis-soal-asesmen-kompetensi-minimum-2021?page=all (Diakses: 22 Oktober 2020)"
+        },
+        {
+          "needle": "Seorang pengamat nutrisi",
+          "offset": 9589,
+          "text": "ok. Kemendikbud) Pilih pada satu pilihan jawaban kemudian tuliskan alasanmu di dalam kotak jawaban! Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca "
+        },
+        {
+          "needle": "Mengapa segumpal tanah liat",
+          "offset": 10346,
+          "text": "i sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum"
+        },
+        {
+          "needle": "Si anak laki-laki telah",
+          "offset": 10749,
+          "text": "aktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum 2021’, 13 Oktober 2020 [daring]. Tautan: https://www.kompas.com/edu/read/2020/10/13/092828771/kemendikbud-ini-ragam-jenis-soal-asesmen-kompetensi-minimum-2021?page=all (Diakses: 22 Oktober 2020)"
+        },
+        {
+          "needle": "Waktu dekomposisi popok",
+          "offset": 1431,
+          "text": " (Sumber: dok. Kemendikbud) Sampah anorganik lebih lama terurai dibandingkan dengan sampah organik. Waktu dekomposisi popok sekali pakai lebih lama dari plastik, namun kurang dari kulit sintetis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai? 100 tahun 250 tahun 375 tahun 475 tahun 575 tahun Jawaban: Perhatikan data pada diagram batang di atas! Waktu dekomposisi sampah plastik adalah 400 tahun. Jika diketahui waktu dekomposisi popok sekali pakai lebih lama dari plastik, maka waktu dekomposisi popok akan lebih dari 400 tahun. Waktu dekomposisi sampah kulit sintetis adalah 500 tahun. Jika diketahui waktu dekomposisi popok sekali pakai kurang dari kulit sintetis, maka waktu dekomposisi popok akan kurang dari 500 tahun. Jadi, waktu dekomposisi popok berkisar antara 400 tahun sampai 500 tahun. Perhatikan pilihan jawaban di atas. Nilai yang berkisar di interval 400 dan 500 adalah pilihan D, yaitu 475 tahun. Jadi, jawaban yang tepat adalah D. 2. Aplikasi Konsep (Sumber: dok. Kemendikbud) Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut? Perhatikan jenis material sampah di kedua diagram! Perhatikan satuan unit waktu dekomposisi! Perhatikan tinggi diagram batang setiap jenis material sampah! Perhatikan titik nol dari sumbu diagram! Jawaban: Berdasarkan tabel di atas, diketahui bahwa waktu dekomposisi kertas tisu adalah 5 minggu dan waktu dekomposisi kantong kertas adalah 8 minggu. Jadi, selisih waktu dekomposisi pada diagram A adalah 3 minggu. Kemudian diketahui bahwa waktu dekomposisi kulit jeruk adalah 5 bulan dan waktu dekomposisi sisa apel adalah 2 bulan. Jadi, selisih waktu dekomposisi pada diagram B adalah 3 bulan. Jika diperhatikan, satuan unit waktu dekomposisi pada diagram A tidak sama dengan diagram B. Dengan demikian, koreksi yang benar dari guru tersebut adalah: Perhatikan satuan unit waktu dekomposisi! Jadi, jawaban yang tepat adalah B. 3. Penalaran Konsep (Sumber: dok. Kemendikb"
+        }
+      ],
+      "completed_at": "2026-12-01T11:19:35.037Z",
+      "request_artifact": "reference-evidence-final/01-request.json",
+      "request_sha256": "994c5fc6cb13f6def1717f80aab1be6ecaa833ea6c6729abdfebf1f7a33e24f2"
+    },
+    {
+      "id": "02",
+      "url": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+      "provenance": [
+        {
+          "file": "audit2.json",
+          "pointer": "/embedded_sources/ide/references2/internet/0/url_artikel"
+        },
+        {
+          "file": "references1.json",
+          "pointer": "/0/url"
+        },
+        {
+          "file": "references2-ide.json",
+          "pointer": "/internet/0/url_artikel"
+        },
+        {
+          "file": "references2.json",
+          "pointer": "/embedded_sources/ide/references2/internet/0/url_artikel"
+        },
+        {
+          "file": "references3-fakta.json",
+          "pointer": "/references/0/url_artikel_dari_respons"
+        },
+        {
+          "file": "references3-puisi.json",
+          "pointer": "/sumber_internet/0/tautan_artikel_dari_respons"
+        },
+        {
+          "file": "references3-sebab.json",
+          "pointer": "/references/0/url_artikel_dari_respons"
+        },
+        {
+          "file": "references3.json",
+          "pointer": "/catatan_penyusun/sebab/rekaman_asli/references/0/url_artikel_dari_respons"
+        },
+        {
+          "file": "references3.json",
+          "pointer": "/catatan_penyusun/puisi/rekaman_asli/sumber_internet/0/tautan_artikel_dari_respons"
+        },
+        {
+          "file": "references3.json",
+          "pointer": "/catatan_penyusun/fakta/rekaman_asli/references/0/url_artikel_dari_respons"
+        },
+        {
+          "file": "references4-banding.json",
+          "pointer": "/akses_internet/0/url_artikel"
+        },
+        {
+          "file": "references4.json",
+          "pointer": "/rekaman_penyusun/1/rekaman_asli/akses_internet/0/url_artikel"
+        }
+      ],
+      "requested_at": "2026-12-01T11:19:34.692Z",
+      "method": "Node fetch GET, redirect follow, timeout 45 detik; tanpa bypass TLS",
+      "http_status": 200,
+      "success": true,
+      "examples_read": false,
+      "status_text": "",
+      "final_url": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+      "redirected": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=0",
+        "content-encoding": "gzip",
+        "content-length": "24370",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Tue, 01 Dec 2026 11:19:35 GMT",
+        "eo-cache-status": "HIT",
+        "eo-log-uuid": "7722298702261288189",
+        "link": "<https://www.ruangguru.com/blog/wp-json/>; rel=\"https://api.w.org/\", <https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.ruangguru.com/blog/?p=2842>; rel=shortlink",
+        "server": "envoy",
+        "vary": "Accept-Encoding",
+        "x-envoy-upstream-service-time": "494",
+        "x-pingback": "https://www.ruangguru.com/blog/xmlrpc.php",
+        "x-powered-by": "PHP/8.2.35"
+      },
+      "body": {
+        "artifact": "reference-evidence-final/02-body.html",
+        "bytes": 139119,
+        "sha256": "6526166e32a1cae0bee1810a475e6c4aec5fe672e790f3c7d2b25d0791324049"
+      },
+      "extracted_text": {
+        "artifact": "reference-evidence-final/02-text.txt",
+        "sha256": "59462edaa0679ba82d96537ddb29508488a6502e8ab3462085e712e3b8bd0371",
+        "characters": 15629
+      },
+      "candidate_passages": [
+        {
+          "needle": "Manakah pernyataan yang merupakan fakta",
+          "offset": 9618,
+          "text": "a Jawabannya 2. Teks Informasi (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia. Pernyataan Jawaban Tingkat konsumsi ikan di Indonesia jauh lebih rendah dari negara tetangga. Fakta Opini Pendistribusian ikan tidak berjalan baik. Fakta Opini Pengolahan maupun pengawetan ikan masih tertinggal. Fakta Opini Potensi ikan di Indonesia hampir mencapai 10 juta ton. Fakta Opini Jawaban: Fakta adalah hal yang merupakan kenyataan atau sesuatu yang benar-benar terjadi, sedangkan opini adalah pendapat, pikiran, atau pendirian. Pernyataan Jawaban Tingkat konsumsi ikan di Indonesia jauh lebih rendah dari negara tetangga. Fakta Opini Pendistribusian ikan tidak berjalan baik. Fakta Opini Pengolahan maupun pengawetan ikan masih tertinggal. Fakta Opini Potensi ikan di Indonesia hampir mencapai 10 juta ton. Fakta Opini Pernyataan 1 dan 4 merupakan fakta karena disertai data-data berupa tingkat konsumsi ikan selama dua tahun dan potensi sumber daya ikan. Pernyataan 2 dan 3 merupakan opini karena keduanya adalah pendapat pribadi penulis tentang penyebab rendahnya konsumsi ikan di Indonesia. Pada teks, tidak terdapat data yang mendukung kedua pernyataan tersebut. 3. Teks Informasi (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Pilih pada satu pilihan jawaban kemudian tuliskan alasanmu di dalam kotak jawaban! Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat d"
+        },
+        {
+          "needle": "Si gadis kecil adalah",
+          "offset": 12452,
+          "text": "n tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum 2021’, 13 Oktober 2020 [daring]. Tautan: https://www.kompas.com/edu/read/2020/10/13/092828771/kemendikbud-ini-ragam-jenis-soal-asesmen-kompetensi-minimum-2021?page=all (Diakses: 22 Oktober 2020) Konsep Pelajaran Shabrina Alfari Content Writer and Content Performance at Ruangguru. Hope my writing finds you well and help you learn a thing or two! :D Bagikan artikel ini: Artikel Terbaru Belajar Present Perfect Tense, Kegunaan, dan Contoh Kalimatnya | Bahasa Inggris Kelas 9 Fakta Tentang HIV/AIDS beserta Gejala & Penyebabnya Tahapan Pengikhtisaran Akuntansi pada Perusahaan Jasa | Ekonomi Kelas 12 Penggunaan Tanda Baca, Fungsi, dan Contohnya, Lengkap! Macam Pola Indirect Speech dan Contoh Kalimatnya | Bahasa Inggris Kelas 12 Artikel Lain"
+        },
+        {
+          "needle": "Seorang pengamat nutrisi",
+          "offset": 10952,
+          "text": "ok. Kemendikbud) Pilih pada satu pilihan jawaban kemudian tuliskan alasanmu di dalam kotak jawaban! Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca "
+        },
+        {
+          "needle": "Mengapa segumpal tanah liat",
+          "offset": 11709,
+          "text": "i sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum"
+        },
+        {
+          "needle": "Si anak laki-laki telah",
+          "offset": 12112,
+          "text": "aktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum 2021’, 13 Oktober 2020 [daring]. Tautan: https://www.kompas.com/edu/read/2020/10/13/092828771/kemendikbud-ini-ragam-jenis-soal-asesmen-kompetensi-minimum-2021?page=all (Diakses: 22 Oktober 2020) Konsep Pelajaran Shabrina Alfari Content Writer and Content Performance at Ruangguru. Hope my writing finds you well and help you learn a thing or two! :D Bagikan artikel ini: Artikel Terbaru Belajar Present"
+        },
+        {
+          "needle": "Waktu dekomposisi popok",
+          "offset": 2794,
+          "text": " (Sumber: dok. Kemendikbud) Sampah anorganik lebih lama terurai dibandingkan dengan sampah organik. Waktu dekomposisi popok sekali pakai lebih lama dari plastik, namun kurang dari kulit sintetis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai? 100 tahun 250 tahun 375 tahun 475 tahun 575 tahun Jawaban: Perhatikan data pada diagram batang di atas! Waktu dekomposisi sampah plastik adalah 400 tahun. Jika diketahui waktu dekomposisi popok sekali pakai lebih lama dari plastik, maka waktu dekomposisi popok akan lebih dari 400 tahun. Waktu dekomposisi sampah kulit sintetis adalah 500 tahun. Jika diketahui waktu dekomposisi popok sekali pakai kurang dari kulit sintetis, maka waktu dekomposisi popok akan kurang dari 500 tahun. Jadi, waktu dekomposisi popok berkisar antara 400 tahun sampai 500 tahun. Perhatikan pilihan jawaban di atas. Nilai yang berkisar di interval 400 dan 500 adalah pilihan D, yaitu 475 tahun. Jadi, jawaban yang tepat adalah D. 2. Aplikasi Konsep (Sumber: dok. Kemendikbud) Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut? Perhatikan jenis material sampah di kedua diagram! Perhatikan satuan unit waktu dekomposisi! Perhatikan tinggi diagram batang setiap jenis material sampah! Perhatikan titik nol dari sumbu diagram! Jawaban: Berdasarkan tabel di atas, diketahui bahwa waktu dekomposisi kertas tisu adalah 5 minggu dan waktu dekomposisi kantong kertas adalah 8 minggu. Jadi, selisih waktu dekomposisi pada diagram A adalah 3 minggu. Kemudian diketahui bahwa waktu dekomposisi kulit jeruk adalah 5 bulan dan waktu dekomposisi sisa apel adalah 2 bulan. Jadi, selisih waktu dekomposisi pada diagram B adalah 3 bulan. Jika diperhatikan, satuan unit waktu dekomposisi pada diagram A tidak sama dengan diagram B. Dengan demikian, koreksi yang benar dari guru tersebut adalah: Perhatikan satuan unit waktu dekomposisi! Jadi, jawaban yang tepat adalah B. 3. Penalaran Konsep (Sumber: dok. Kemendikb"
+        }
+      ],
+      "completed_at": "2026-12-01T11:19:35.061Z",
+      "request_artifact": "reference-evidence-final/02-request.json",
+      "request_sha256": "f8ca6e1986dac82c2d39b749f2b20786bc8fcce16d72f3b945badae5b320bf5c"
+    },
+    {
+      "id": "03",
+      "url": "https://www.ruangguru.com/blog/contoh-soal-akm-literasi-smp",
+      "provenance": [
+        {
+          "file": "references1.json",
+          "pointer": "/1/url"
+        }
+      ],
+      "requested_at": "2026-12-01T11:19:34.692Z",
+      "method": "Node fetch GET, redirect follow, timeout 45 detik; tanpa bypass TLS",
+      "http_status": 404,
+      "success": false,
+      "examples_read": false,
+      "status_text": "",
+      "final_url": "https://www.ruangguru.com/blog/contoh-soal-akm-literasi-smp",
+      "redirected": false,
+      "headers": {
+        "cache-control": "max-age=0",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Tue, 01 Dec 2026 11:19:35 GMT",
+        "eo-cache-status": "MISS",
+        "eo-log-uuid": "10224187078014458247",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "link": "<https://www.ruangguru.com/blog/wp-json/>; rel=\"https://api.w.org/\"",
+        "server": "envoy",
+        "x-envoy-upstream-service-time": "48",
+        "x-powered-by": "PHP/8.2.35"
+      },
+      "body": {
+        "artifact": "reference-evidence-final/03-body.html",
+        "bytes": 74426,
+        "sha256": "f7607a57ad6428d9e48a9448254cfde2746cbce7e8560cf4d51afc468e7639ac"
+      },
+      "extracted_text": {
+        "artifact": "reference-evidence-final/03-text.txt",
+        "sha256": "d9a681d0754d96d18c7acafc21633010016d0c1a44a533c3ff11b938cb3d2743",
+        "characters": 2134
+      },
+      "candidate_passages": [],
+      "completed_at": "2026-12-01T11:19:35.288Z",
+      "request_artifact": "reference-evidence-final/03-request.json",
+      "request_sha256": "82c846f2a69e4379971dfd829a4330a647a311436a474c4f630b293123242c0e"
+    },
+    {
+      "id": "04",
+      "url": "https://www.ruangguru.com/blog/contoh-soal-akm-smp",
+      "provenance": [
+        {
+          "file": "references1.json",
+          "pointer": "/2/url"
+        }
+      ],
+      "requested_at": "2026-12-01T11:19:34.693Z",
+      "method": "Node fetch GET, redirect follow, timeout 45 detik; tanpa bypass TLS",
+      "http_status": 404,
+      "success": false,
+      "examples_read": false,
+      "status_text": "",
+      "final_url": "https://www.ruangguru.com/blog/contoh-soal-akm-smp",
+      "redirected": false,
+      "headers": {
+        "cache-control": "max-age=0",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Tue, 01 Dec 2026 11:19:35 GMT",
+        "eo-cache-status": "MISS",
+        "eo-log-uuid": "12102180709567801752",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "link": "<https://www.ruangguru.com/blog/wp-json/>; rel=\"https://api.w.org/\"",
+        "server": "envoy",
+        "x-envoy-upstream-service-time": "51",
+        "x-powered-by": "PHP/8.2.35"
+      },
+      "body": {
+        "artifact": "reference-evidence-final/04-body.html",
+        "bytes": 74426,
+        "sha256": "f7607a57ad6428d9e48a9448254cfde2746cbce7e8560cf4d51afc468e7639ac"
+      },
+      "extracted_text": {
+        "artifact": "reference-evidence-final/04-text.txt",
+        "sha256": "d9a681d0754d96d18c7acafc21633010016d0c1a44a533c3ff11b938cb3d2743",
+        "characters": 2134
+      },
+      "candidate_passages": [],
+      "completed_at": "2026-12-01T11:19:35.398Z",
+      "request_artifact": "reference-evidence-final/04-request.json",
+      "request_sha256": "aa1c15f5d984d82f167fc6a57a6078e55d27f51239a6424537f6bfe081067362"
+    }
+  ],
+  "integrity": [
+    {
+      "file": "assemble-final-review3.cjs",
+      "before_sha256": "baa18c23e949f4968efab410953e25be897dc89b658856f2440f4692587fc608",
+      "after_sha256": "baa18c23e949f4968efab410953e25be897dc89b658856f2440f4692587fc608",
+      "unchanged": true
+    },
+    {
+      "file": "assemble-final-review4.cjs",
+      "before_sha256": "cc46934e958da59f711731bdbac311385f12ab34dcdf69ee739062b6a131dbb2",
+      "after_sha256": "cc46934e958da59f711731bdbac311385f12ab34dcdf69ee739062b6a131dbb2",
+      "unchanged": true
+    },
+    {
+      "file": "audit1.json",
+      "before_sha256": "cfbbfe44d47095c00c153b71543859fea2d5843b46f7012a4370e1c5bb0816a6",
+      "after_sha256": "cfbbfe44d47095c00c153b71543859fea2d5843b46f7012a4370e1c5bb0816a6",
+      "unchanged": true
+    },
+    {
+      "file": "audit2-amanat.json",
+      "before_sha256": "60011926b87d5b5c5015d7772ddaed0056f4e42a83ee0554affead872e9c70a9",
+      "after_sha256": "60011926b87d5b5c5015d7772ddaed0056f4e42a83ee0554affead872e9c70a9",
+      "unchanged": true
+    },
+    {
+      "file": "audit2-ide.json",
+      "before_sha256": "a951e1786d3d62c4791c4cbf886cc16a2a0920820c6252b425861ccc71ec40fa",
+      "after_sha256": "a951e1786d3d62c4791c4cbf886cc16a2a0920820c6252b425861ccc71ec40fa",
+      "unchanged": true
+    },
+    {
+      "file": "audit2-tokoh.json",
+      "before_sha256": "5719f8350d194366aba25f6deca6fa05e15ad48cb6fc15469a812b120bf2d085",
+      "after_sha256": "5719f8350d194366aba25f6deca6fa05e15ad48cb6fc15469a812b120bf2d085",
+      "unchanged": true
+    },
+    {
+      "file": "audit2.json",
+      "before_sha256": "d5c9107d461d33aab9675dd5f3e80c19512374b82b84cc5a795b70f36a9e9532",
+      "after_sha256": "d5c9107d461d33aab9675dd5f3e80c19512374b82b84cc5a795b70f36a9e9532",
+      "unchanged": true
+    },
+    {
+      "file": "audit3-fakta.json",
+      "before_sha256": "f36e1409223d8492c595150ccd51148f61c0a9b5a5f353fa7832324aafa7456d",
+      "after_sha256": "f36e1409223d8492c595150ccd51148f61c0a9b5a5f353fa7832324aafa7456d",
+      "unchanged": true
+    },
+    {
+      "file": "audit3-puisi.json",
+      "before_sha256": "4eefbbfff7bbf2d19afae5b8fa3bd238d09ff596bee30f7df0b5e27455ab4b7c",
+      "after_sha256": "4eefbbfff7bbf2d19afae5b8fa3bd238d09ff596bee30f7df0b5e27455ab4b7c",
+      "unchanged": true
+    },
+    {
+      "file": "audit3-sebab.json",
+      "before_sha256": "460ac725e1ecc6260760f71a579bb39d64d5ae5ca0851d1e0c0f5e609cf898f7",
+      "after_sha256": "460ac725e1ecc6260760f71a579bb39d64d5ae5ca0851d1e0c0f5e609cf898f7",
+      "unchanged": true
+    },
+    {
+      "file": "audit3.json",
+      "before_sha256": "9b84cda5caafcadfa068e0d293802288b4e577b6f1b905b0102aa27cdcd25dc0",
+      "after_sha256": "9b84cda5caafcadfa068e0d293802288b4e577b6f1b905b0102aa27cdcd25dc0",
+      "unchanged": true
+    },
+    {
+      "file": "audit4-banding.json",
+      "before_sha256": "0030729dc0ce1dfdc74ce2c20c1bd284f88ed7d27ddafbaff5df267ff2a6231e",
+      "after_sha256": "0030729dc0ce1dfdc74ce2c20c1bd284f88ed7d27ddafbaff5df267ff2a6231e",
+      "unchanged": true
+    },
+    {
+      "file": "audit4-judul.json",
+      "before_sha256": "d3d4d53a7dc547e1f0a4110efb79d39adf8e6c395798773c9dba75b24fa8e65d",
+      "after_sha256": "d3d4d53a7dc547e1f0a4110efb79d39adf8e6c395798773c9dba75b24fa8e65d",
+      "unchanged": true
+    },
+    {
+      "file": "audit4-terap.json",
+      "before_sha256": "db622084c127b5fc4f66dfaeb63017befe391af450ce21a778313cd1443a00c9",
+      "after_sha256": "db622084c127b5fc4f66dfaeb63017befe391af450ce21a778313cd1443a00c9",
+      "unchanged": true
+    },
+    {
+      "file": "audit4.json",
+      "before_sha256": "7b3f813707d21241506d91c133bec661f2fa4767e3a8ded177fb6fc7ba84ea07",
+      "after_sha256": "7b3f813707d21241506d91c133bec661f2fa4767e3a8ded177fb6fc7ba84ea07",
+      "unchanged": true
+    },
+    {
+      "file": "build-final-review3-fakta-20261201-zoo.cjs",
+      "before_sha256": "5a7774c2dd15ba3cc3e479ad67f3de33ca9a0988ae0ffc73c408e4592ed7edbe",
+      "after_sha256": "5a7774c2dd15ba3cc3e479ad67f3de33ca9a0988ae0ffc73c408e4592ed7edbe",
+      "unchanged": true
+    },
+    {
+      "file": "build-final-review3-puisi-20261201-final.cjs",
+      "before_sha256": "5398d63850929b073e4aa2c09b7953650afea85c0a26dbc5b57d29daefd56c86",
+      "after_sha256": "5398d63850929b073e4aa2c09b7953650afea85c0a26dbc5b57d29daefd56c86",
+      "unchanged": true
+    },
+    {
+      "file": "build-final-review3-sebab-20261201.cjs",
+      "before_sha256": "e5259e7b51ac838dc2e375c48d57a281b2ddb6652c70b7ab8ed5caacf5e7be97",
+      "after_sha256": "e5259e7b51ac838dc2e375c48d57a281b2ddb6652c70b7ab8ed5caacf5e7be97",
+      "unchanged": true
+    },
+    {
+      "file": "build-final-review4-banding.cjs",
+      "before_sha256": "5d57693d7fec05bff54c9fb400de9bb4915ea16d1ff2265fe34ec8ada6cece6d",
+      "after_sha256": "5d57693d7fec05bff54c9fb400de9bb4915ea16d1ff2265fe34ec8ada6cece6d",
+      "unchanged": true
+    },
+    {
+      "file": "build-final-review4-judul.cjs",
+      "before_sha256": "cbd5f1d340ff3f42181f13be2c4d0db38ae569dcc1d14a982bdb7de011d55767",
+      "after_sha256": "cbd5f1d340ff3f42181f13be2c4d0db38ae569dcc1d14a982bdb7de011d55767",
+      "unchanged": true
+    },
+    {
+      "file": "build-final-review4-terap.cjs",
+      "before_sha256": "3c1587b62dc5e3482e15ffa5ec76ba5521189a8bfa7774237b122048e75c4a31",
+      "after_sha256": "3c1587b62dc5e3482e15ffa5ec76ba5521189a8bfa7774237b122048e75c4a31",
+      "unchanged": true
+    },
+    {
+      "file": "existing-workbooks-snapshot.json",
+      "before_sha256": "b6f77fe5bdd44d272da9101907126948ec9c264197179076d41ddcbbe44bd9b8",
+      "after_sha256": "b6f77fe5bdd44d272da9101907126948ec9c264197179076d41ddcbbe44bd9b8",
+      "unchanged": true
+    },
+    {
+      "file": "final-review1.json",
+      "before_sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+      "after_sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+      "unchanged": true
+    },
+    {
+      "file": "final-review2-amanat.json",
+      "before_sha256": "11ba0646b18746e2f5b997b0934c16f774f80b2d8de2fdfeb1e4ed6ce09cb924",
+      "after_sha256": "11ba0646b18746e2f5b997b0934c16f774f80b2d8de2fdfeb1e4ed6ce09cb924",
+      "unchanged": true
+    },
+    {
+      "file": "final-review2-ide.json",
+      "before_sha256": "5f9b1679a5e69212abd2fe9e9e684068fc97d03e822d9e039f7d61cab9363b50",
+      "after_sha256": "5f9b1679a5e69212abd2fe9e9e684068fc97d03e822d9e039f7d61cab9363b50",
+      "unchanged": true
+    },
+    {
+      "file": "final-review2-tokoh.json",
+      "before_sha256": "c4bd75b88a30836885c86464d28850609bf46f9eaaac8dfae40ca6fe2f45b3d3",
+      "after_sha256": "c4bd75b88a30836885c86464d28850609bf46f9eaaac8dfae40ca6fe2f45b3d3",
+      "unchanged": true
+    },
+    {
+      "file": "final-review2.json",
+      "before_sha256": "02679710725b96d777dff306789c0eb07a1b684be286f88d5dbc9db74cdbe5a3",
+      "after_sha256": "02679710725b96d777dff306789c0eb07a1b684be286f88d5dbc9db74cdbe5a3",
+      "unchanged": true
+    },
+    {
+      "file": "final-review3-fakta.json",
+      "before_sha256": "63f0d3526355a3117a6dba69221832d2b3a2fd06ede93a89c95cecbb10819541",
+      "after_sha256": "63f0d3526355a3117a6dba69221832d2b3a2fd06ede93a89c95cecbb10819541",
+      "unchanged": true
+    },
+    {
+      "file": "final-review3-puisi.json",
+      "before_sha256": "80718389bf0c0fb80923b34c350f997efe504e89efbcc110b87a8860de646243",
+      "after_sha256": "80718389bf0c0fb80923b34c350f997efe504e89efbcc110b87a8860de646243",
+      "unchanged": true
+    },
+    {
+      "file": "final-review3-sebab.json",
+      "before_sha256": "7f9c82d42515d8a7743116a14f38b9476dc6180ae7429219bfca74bba245d06a",
+      "after_sha256": "7f9c82d42515d8a7743116a14f38b9476dc6180ae7429219bfca74bba245d06a",
+      "unchanged": true
+    },
+    {
+      "file": "final-review3.json",
+      "before_sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839",
+      "after_sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839",
+      "unchanged": true
+    },
+    {
+      "file": "final-review4-banding.json",
+      "before_sha256": "ec865b66efcd29cc93fdf1f9216106d3ea2e9f8f030ac3d864480e4eecca232b",
+      "after_sha256": "ec865b66efcd29cc93fdf1f9216106d3ea2e9f8f030ac3d864480e4eecca232b",
+      "unchanged": true
+    },
+    {
+      "file": "final-review4-judul.json",
+      "before_sha256": "07229977778358a4f89ae38379140e76910cff46b21545dc98ef547b847da658",
+      "after_sha256": "07229977778358a4f89ae38379140e76910cff46b21545dc98ef547b847da658",
+      "unchanged": true
+    },
+    {
+      "file": "final-review4-terap.json",
+      "before_sha256": "b1a88cba4211fd70f38b1c27ff3f5c67b3c304e2afbd00de0d5f87663794609e",
+      "after_sha256": "b1a88cba4211fd70f38b1c27ff3f5c67b3c304e2afbd00de0d5f87663794609e",
+      "unchanged": true
+    },
+    {
+      "file": "final-review4.json",
+      "before_sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5",
+      "after_sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5",
+      "unchanged": true
+    },
+    {
+      "file": "final2-amanat.json",
+      "before_sha256": "2046fd8d1ed812386fcd1494426cf23688439661593ef903e939d1bad2e7c763",
+      "after_sha256": "2046fd8d1ed812386fcd1494426cf23688439661593ef903e939d1bad2e7c763",
+      "unchanged": true
+    },
+    {
+      "file": "final2-ide.json",
+      "before_sha256": "066a840bd6206de0c51ccfd15823d0b99cfb55ea1f917e1041dd6a8aa9c93a0f",
+      "after_sha256": "066a840bd6206de0c51ccfd15823d0b99cfb55ea1f917e1041dd6a8aa9c93a0f",
+      "unchanged": true
+    },
+    {
+      "file": "final2-tokoh.json",
+      "before_sha256": "6fdb1e4160cb96bdfa2a55927fcd886a977bde5873583fb23223e51a745cd9ff",
+      "after_sha256": "6fdb1e4160cb96bdfa2a55927fcd886a977bde5873583fb23223e51a745cd9ff",
+      "unchanged": true
+    },
+    {
+      "file": "finalaudit2-amanat.json",
+      "before_sha256": "a4746935bd0ff1a1dce251ba22af430e7d5666394fada4f95ac76f521648d8d5",
+      "after_sha256": "a4746935bd0ff1a1dce251ba22af430e7d5666394fada4f95ac76f521648d8d5",
+      "unchanged": true
+    },
+    {
+      "file": "finalaudit2-ide.json",
+      "before_sha256": "97f5ac7ceda63142d7d8012be625a153a7f9e76f0b809ba450e99ba3555ff1e2",
+      "after_sha256": "97f5ac7ceda63142d7d8012be625a153a7f9e76f0b809ba450e99ba3555ff1e2",
+      "unchanged": true
+    },
+    {
+      "file": "finalaudit2-tokoh.json",
+      "before_sha256": "e9be578fcc3ba5a9b30a21bc5e01e5bfefacc5eff43fb9ebae496c0f956762c3",
+      "after_sha256": "e9be578fcc3ba5a9b30a21bc5e01e5bfefacc5eff43fb9ebae496c0f956762c3",
+      "unchanged": true
+    },
+    {
+      "file": "group1.json",
+      "before_sha256": "cd4fe64851b6ad60666f649612c911556a0b0822099c871eddea4eb3440080ef",
+      "after_sha256": "cd4fe64851b6ad60666f649612c911556a0b0822099c871eddea4eb3440080ef",
+      "unchanged": true
+    },
+    {
+      "file": "group2-amanat.json",
+      "before_sha256": "7cda56806d51f5000504717a22e54bc6187a7b72d0fcd221293c514fa07fb116",
+      "after_sha256": "7cda56806d51f5000504717a22e54bc6187a7b72d0fcd221293c514fa07fb116",
+      "unchanged": true
+    },
+    {
+      "file": "group2-ide.json",
+      "before_sha256": "c1431c48cb7c2cd851dc5dd60e4de7d65822417ca69e45ccd017cc70da9d592c",
+      "after_sha256": "c1431c48cb7c2cd851dc5dd60e4de7d65822417ca69e45ccd017cc70da9d592c",
+      "unchanged": true
+    },
+    {
+      "file": "group2-tokoh.json",
+      "before_sha256": "bbf73bc85276896cf7d64bcf8b6b9a1713dac5d25c9c6550adb866d03d833305",
+      "after_sha256": "bbf73bc85276896cf7d64bcf8b6b9a1713dac5d25c9c6550adb866d03d833305",
+      "unchanged": true
+    },
+    {
+      "file": "group2.json",
+      "before_sha256": "3994f94e4b72f9e69205987818d655687af423ca271a28bceebcfae69dbce092",
+      "after_sha256": "3994f94e4b72f9e69205987818d655687af423ca271a28bceebcfae69dbce092",
+      "unchanged": true
+    },
+    {
+      "file": "group3.json",
+      "before_sha256": "75e7a8231d43a8d185cb076e7c278cce020eb43245ff0ceb9882361a95700173",
+      "after_sha256": "75e7a8231d43a8d185cb076e7c278cce020eb43245ff0ceb9882361a95700173",
+      "unchanged": true
+    },
+    {
+      "file": "group4.json",
+      "before_sha256": "f263ad13fbdbae4dcd1099b8b66ad50d14e5e78b804d80671c63e05569329171",
+      "after_sha256": "f263ad13fbdbae4dcd1099b8b66ad50d14e5e78b804d80671c63e05569329171",
+      "unchanged": true
+    },
+    {
+      "file": "integrate-final.cjs",
+      "before_sha256": "8e4c58fb8e2ef1e0c753ed8bfc62eca962f2e04430d71106d6d685d2c3fa8604",
+      "after_sha256": "8e4c58fb8e2ef1e0c753ed8bfc62eca962f2e04430d71106d6d685d2c3fa8604",
+      "unchanged": true
+    },
+    {
+      "file": "integrate-group2-final.cjs",
+      "before_sha256": "977d1596756b278303d52fde10cb5c3c43d2da8cc3266e0693828f1a27b2e19f",
+      "after_sha256": "977d1596756b278303d52fde10cb5c3c43d2da8cc3266e0693828f1a27b2e19f",
+      "unchanged": true
+    },
+    {
+      "file": "integrate-group3-final.cjs",
+      "before_sha256": "a2f151cd7c4e7ca5f14c8acb1f3b6232a3955cd835d7fe9a89d324b7bebec175",
+      "after_sha256": "a2f151cd7c4e7ca5f14c8acb1f3b6232a3955cd835d7fe9a89d324b7bebec175",
+      "unchanged": true
+    },
+    {
+      "file": "integrate-group4-final.cjs",
+      "before_sha256": "81b494e413af5a5d7cf46486a6741df113110d971506543eb078041a036e03d4",
+      "after_sha256": "81b494e413af5a5d7cf46486a6741df113110d971506543eb078041a036e03d4",
+      "unchanged": true
+    },
+    {
+      "file": "integrator-review2-amanat.json",
+      "before_sha256": "c0fe6e1824c39772d70f4414b7b6b059d816c96a0328c1e39570bc5fb7e5a431",
+      "after_sha256": "c0fe6e1824c39772d70f4414b7b6b059d816c96a0328c1e39570bc5fb7e5a431",
+      "unchanged": true
+    },
+    {
+      "file": "integrator-review2-ide.json",
+      "before_sha256": "3a1cedb2fd038058466e2b72a37d890d277440f94e5cd76e8e6b69827a2436db",
+      "after_sha256": "3a1cedb2fd038058466e2b72a37d890d277440f94e5cd76e8e6b69827a2436db",
+      "unchanged": true
+    },
+    {
+      "file": "integrator-review2-tokoh.json",
+      "before_sha256": "fa06fa3ba89a999cafb080b0e03039bdc6916f0b89c74336ce6fe950535a2b73",
+      "after_sha256": "fa06fa3ba89a999cafb080b0e03039bdc6916f0b89c74336ce6fe950535a2b73",
+      "unchanged": true
+    },
+    {
+      "file": "part1-audit.json",
+      "before_sha256": "49de7c74f6e3de7c9ffae162a336927cd412521258e5604187f3ba959b604069",
+      "after_sha256": "49de7c74f6e3de7c9ffae162a336927cd412521258e5604187f3ba959b604069",
+      "unchanged": true
+    },
+    {
+      "file": "part1.json",
+      "before_sha256": "ee205985b94f29646bc57cb6063255bfc9538c8aa7e016541fb8d1bece27242e",
+      "after_sha256": "ee205985b94f29646bc57cb6063255bfc9538c8aa7e016541fb8d1bece27242e",
+      "unchanged": true
+    },
+    {
+      "file": "part2-audit.json",
+      "before_sha256": "df6102866b97d081c798c7a7298be85e383e15e4140ff273c8ff30a5ead68b51",
+      "after_sha256": "df6102866b97d081c798c7a7298be85e383e15e4140ff273c8ff30a5ead68b51",
+      "unchanged": true
+    },
+    {
+      "file": "part2.json",
+      "before_sha256": "d73233e9fff466d861f6272230b7d639c3a77194224f61aa17a63b03d7556031",
+      "after_sha256": "d73233e9fff466d861f6272230b7d639c3a77194224f61aa17a63b03d7556031",
+      "unchanged": true
+    },
+    {
+      "file": "part3-audit.json",
+      "before_sha256": "1edde7c29b3021ab5fca8ef4d3015b75e26d88ed5c0c1ba1d0144ba5674febff",
+      "after_sha256": "1edde7c29b3021ab5fca8ef4d3015b75e26d88ed5c0c1ba1d0144ba5674febff",
+      "unchanged": true
+    },
+    {
+      "file": "part3-fakta.json",
+      "before_sha256": "12ae5a6e6525044a65ccaf7e818614d46d5fb573037d5600022c5b67f8ff7f1c",
+      "after_sha256": "12ae5a6e6525044a65ccaf7e818614d46d5fb573037d5600022c5b67f8ff7f1c",
+      "unchanged": true
+    },
+    {
+      "file": "part3-puisi.json",
+      "before_sha256": "4b03ece4759e92c00e292dcce625e5ddfc429123fdb96feb4ab431101e15f2dd",
+      "after_sha256": "4b03ece4759e92c00e292dcce625e5ddfc429123fdb96feb4ab431101e15f2dd",
+      "unchanged": true
+    },
+    {
+      "file": "part3-sebab.json",
+      "before_sha256": "7acdc0a3f91afb4a6e8360d45046456a5ffb87e2e195d4995c04a09e278006ba",
+      "after_sha256": "7acdc0a3f91afb4a6e8360d45046456a5ffb87e2e195d4995c04a09e278006ba",
+      "unchanged": true
+    },
+    {
+      "file": "part3.json",
+      "before_sha256": "b01de17fb76faa1aad82bdd7be0cde84719f7e9f78f9a21247ae9103a4bf74ea",
+      "after_sha256": "b01de17fb76faa1aad82bdd7be0cde84719f7e9f78f9a21247ae9103a4bf74ea",
+      "unchanged": true
+    },
+    {
+      "file": "part4-audit.json",
+      "before_sha256": "ffa37fc2d6a042f42963271da7d3f3f28100525381a61257ac23f0be2e6eb976",
+      "after_sha256": "ffa37fc2d6a042f42963271da7d3f3f28100525381a61257ac23f0be2e6eb976",
+      "unchanged": true
+    },
+    {
+      "file": "part4-banding.json",
+      "before_sha256": "a1ae4caf0646751c784f568ac7c4023931253c6230da17211afaf8796d9736d5",
+      "after_sha256": "a1ae4caf0646751c784f568ac7c4023931253c6230da17211afaf8796d9736d5",
+      "unchanged": true
+    },
+    {
+      "file": "part4-judul.json",
+      "before_sha256": "edc7943ad53139d0466b32acb9b2e2950ad814b955a017aca3956007988d2ad3",
+      "after_sha256": "edc7943ad53139d0466b32acb9b2e2950ad814b955a017aca3956007988d2ad3",
+      "unchanged": true
+    },
+    {
+      "file": "part4-terap.json",
+      "before_sha256": "e98527ae48e08b828c6d3b4303330086de221899ba34cdcd6f60181425d66c3a",
+      "after_sha256": "e98527ae48e08b828c6d3b4303330086de221899ba34cdcd6f60181425d66c3a",
+      "unchanged": true
+    },
+    {
+      "file": "part4.json",
+      "before_sha256": "c747e100c39c1bd1ffd7576795fa4f4e42887fd458198c06f6ae882034d74ee5",
+      "after_sha256": "c747e100c39c1bd1ffd7576795fa4f4e42887fd458198c06f6ae882034d74ee5",
+      "unchanged": true
+    },
+    {
+      "file": "references1.json",
+      "before_sha256": "797ab321401690d434533f3e4b270b4594b36c0aacbfe91622c652657dd947d7",
+      "after_sha256": "797ab321401690d434533f3e4b270b4594b36c0aacbfe91622c652657dd947d7",
+      "unchanged": true
+    },
+    {
+      "file": "references2-amanat.json",
+      "before_sha256": "0b5b5a6304dd4e3452784c6badb044555cbb8af994ac66ecf8d0f862c23888c4",
+      "after_sha256": "0b5b5a6304dd4e3452784c6badb044555cbb8af994ac66ecf8d0f862c23888c4",
+      "unchanged": true
+    },
+    {
+      "file": "references2-ide.json",
+      "before_sha256": "60e17898f3a6c1716c51a9cf16b8e1dda7837736498ec088edfa8c9dc547f0ac",
+      "after_sha256": "60e17898f3a6c1716c51a9cf16b8e1dda7837736498ec088edfa8c9dc547f0ac",
+      "unchanged": true
+    },
+    {
+      "file": "references2-tokoh.json",
+      "before_sha256": "b4cc7aa84452afe0872f592b9367f8cb6cb76f416e2b7e01e58dcec2052a44b2",
+      "after_sha256": "b4cc7aa84452afe0872f592b9367f8cb6cb76f416e2b7e01e58dcec2052a44b2",
+      "unchanged": true
+    },
+    {
+      "file": "references2.json",
+      "before_sha256": "489f8a5096e669ce8185f63b5fc0c744d11a14958b4addec0a0b1ae6c1c09bdc",
+      "after_sha256": "489f8a5096e669ce8185f63b5fc0c744d11a14958b4addec0a0b1ae6c1c09bdc",
+      "unchanged": true
+    },
+    {
+      "file": "references3-fakta.json",
+      "before_sha256": "a9e1f99270ba03d3040e41134630e702bbcd6b7bc3ae3897a5940c55feb28b18",
+      "after_sha256": "a9e1f99270ba03d3040e41134630e702bbcd6b7bc3ae3897a5940c55feb28b18",
+      "unchanged": true
+    },
+    {
+      "file": "references3-puisi.json",
+      "before_sha256": "a22ce5cde897bca725d95e209891f74bd87e94165dda8a4abed1f1ecfd3e8715",
+      "after_sha256": "a22ce5cde897bca725d95e209891f74bd87e94165dda8a4abed1f1ecfd3e8715",
+      "unchanged": true
+    },
+    {
+      "file": "references3-sebab.json",
+      "before_sha256": "4bd6c149c1df760c9366d8c180e05bcad5e7b5df4860a5c9f9ed27533dd7d003",
+      "after_sha256": "4bd6c149c1df760c9366d8c180e05bcad5e7b5df4860a5c9f9ed27533dd7d003",
+      "unchanged": true
+    },
+    {
+      "file": "references3.json",
+      "before_sha256": "e0a89fcf660635dc00998dbc2629d2cb582b3a147441738c3ffbda966802e69b",
+      "after_sha256": "e0a89fcf660635dc00998dbc2629d2cb582b3a147441738c3ffbda966802e69b",
+      "unchanged": true
+    },
+    {
+      "file": "references4-banding.json",
+      "before_sha256": "e764aeb87877b7fa0a3ecdc9b672a48c6ee6b11609959924e5f6bcd423712193",
+      "after_sha256": "e764aeb87877b7fa0a3ecdc9b672a48c6ee6b11609959924e5f6bcd423712193",
+      "unchanged": true
+    },
+    {
+      "file": "references4-judul.json",
+      "before_sha256": "3b2e51b52919e9bb828b35552e51507c45968eece8a43d2653d3e75bd630943c",
+      "after_sha256": "3b2e51b52919e9bb828b35552e51507c45968eece8a43d2653d3e75bd630943c",
+      "unchanged": true
+    },
+    {
+      "file": "references4-terap.json",
+      "before_sha256": "805c78ac9d752fc05f218e6ea452a2979b32d942375f305d4aba4c6fc05c16e9",
+      "after_sha256": "805c78ac9d752fc05f218e6ea452a2979b32d942375f305d4aba4c6fc05c16e9",
+      "unchanged": true
+    },
+    {
+      "file": "references4.json",
+      "before_sha256": "a2472ad37caf160debdfcabacc1658cb138295f7394177daa9b4ca04a261779b",
+      "after_sha256": "a2472ad37caf160debdfcabacc1658cb138295f7394177daa9b4ca04a261779b",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partA.cjs",
+      "before_sha256": "d20fbe8a41acecb79d17e89a843907b8f64340ea0ce9a59d2e8786008d2d971e",
+      "after_sha256": "d20fbe8a41acecb79d17e89a843907b8f64340ea0ce9a59d2e8786008d2d971e",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partA.json",
+      "before_sha256": "503f264af68cdba1adf2ce53d350f8c40e65446734791a3f2f2ce5ab1f936029",
+      "after_sha256": "503f264af68cdba1adf2ce53d350f8c40e65446734791a3f2f2ce5ab1f936029",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partB.cjs",
+      "before_sha256": "f89ec5af97eef4562b6d7a24b1311d0169cb70ab166b68ce67ae1572639594f8",
+      "after_sha256": "f89ec5af97eef4562b6d7a24b1311d0169cb70ab166b68ce67ae1572639594f8",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partB.json",
+      "before_sha256": "6494799f3b79c7878ee12faa8a3df2d660404edc9ada9fed24200a1351fad832",
+      "after_sha256": "6494799f3b79c7878ee12faa8a3df2d660404edc9ada9fed24200a1351fad832",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partC.cjs",
+      "before_sha256": "9557a0779a544b74ece233c1e49afa5aca90a20f4689c9873585b88db600617d",
+      "after_sha256": "9557a0779a544b74ece233c1e49afa5aca90a20f4689c9873585b88db600617d",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partC.json",
+      "before_sha256": "f19d569832fc30f3a6029e7d7b35929e62895e675b9dcecce98bf6a8ca31d19d",
+      "after_sha256": "f19d569832fc30f3a6029e7d7b35929e62895e675b9dcecce98bf6a8ca31d19d",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partD.cjs",
+      "before_sha256": "9c3b9aae6469b5bcb5c3a7774833157e353617b51f7c35a4c5671d9a6ae1897e",
+      "after_sha256": "9c3b9aae6469b5bcb5c3a7774833157e353617b51f7c35a4c5671d9a6ae1897e",
+      "unchanged": true
+    },
+    {
+      "file": "review1-partD.json",
+      "before_sha256": "1104e35c8e8cb9653c635e724492a89b7cbefe773235fbacf9ede140f4a94f4f",
+      "after_sha256": "1104e35c8e8cb9653c635e724492a89b7cbefe773235fbacf9ede140f4a94f4f",
+      "unchanged": true
+    },
+    {
+      "file": "semantic-audit-candidates.json",
+      "before_sha256": "bff0f1310ad341d15a176fcea7b8a933ada34a4b0f28f8e48c92fd59d644bc3d",
+      "after_sha256": "bff0f1310ad341d15a176fcea7b8a933ada34a4b0f28f8e48c92fd59d644bc3d",
+      "unchanged": true
+    },
+    {
+      "file": "semantic-audit-decisions.json",
+      "before_sha256": "4e6df184f74339763b049a175f13dc561614b6086a8b97be893080878d6858d0",
+      "after_sha256": "4e6df184f74339763b049a175f13dc561614b6086a8b97be893080878d6858d0",
+      "unchanged": true
+    },
+    {
+      "file": "semantic-audit-finalize.cjs",
+      "before_sha256": "af7e13401bca7661d115eef14dd48a7af457c16391e10069f3930a19e2f210ce",
+      "after_sha256": "af7e13401bca7661d115eef14dd48a7af457c16391e10069f3930a19e2f210ce",
+      "unchanged": true
+    },
+    {
+      "file": "semantic-audit-manual.json",
+      "before_sha256": "b0913d81fe767753e929c8c7311138299c77588ba998890e211652f5dccb864d",
+      "after_sha256": "b0913d81fe767753e929c8c7311138299c77588ba998890e211652f5dccb864d",
+      "unchanged": true
+    },
+    {
+      "file": "semantic-audit-scan.cjs",
+      "before_sha256": "135fc5247c3b4f2dc1eb51b3e2129d6414386b85ca44d0143fa23d818c930acf",
+      "after_sha256": "135fc5247c3b4f2dc1eb51b3e2129d6414386b85ca44d0143fa23d818c930acf",
+      "unchanged": true
+    },
+    {
+      "file": "web3-access.json",
+      "before_sha256": "a709226460fbd5de6f67864c8c907c99e989098348cff57b37ce4d393fae0b25",
+      "after_sha256": "a709226460fbd5de6f67864c8c907c99e989098348cff57b37ce4d393fae0b25",
+      "unchanged": true
+    },
+    {
+      "file": "../../AGENTS.md",
+      "before_sha256": "d273860cb120cdc0c127d565b196d6846274ad3933d5848932659c2a0b193898",
+      "after_sha256": "d273860cb120cdc0c127d565b196d6846274ad3933d5848932659c2a0b193898",
+      "unchanged": true
+    },
+    {
+      "file": "../../docs/materi-topik.csv",
+      "before_sha256": "736b0cfd356c0ae7e1f7c0c3c1ab9da7ba172d13c5234450b3620493d4913d51",
+      "after_sha256": "736b0cfd356c0ae7e1f7c0c3c1ab9da7ba172d13c5234450b3620493d4913d51",
+      "unchanged": true
+    },
+    {
+      "file": "../../bank-soal-tka-20261130.xlsx",
+      "before_sha256": "579bb0d267cc65fb7bb80881af0191de295b17da44c91150c3ee2b75e536d80c",
+      "after_sha256": "579bb0d267cc65fb7bb80881af0191de295b17da44c91150c3ee2b75e536d80c",
+      "unchanged": true
+    },
+    {
+      "file": "../../public/downloads/bank-soal-AI-20261130-2280-soal.xlsx",
+      "before_sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+      "after_sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+      "unchanged": true
+    },
+    {
+      "file": "../../public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+      "before_sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+      "after_sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+      "unchanged": true
+    },
+    {
+      "file": "../../public/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+      "before_sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+      "after_sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+      "unchanged": true
+    },
+    {
+      "file": "../../public/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+      "before_sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+      "after_sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+      "unchanged": true
+    },
+    {
+      "file": "../../public/downloads/bank-soal-smp-matematika-hots-720-20261130.xlsx",
+      "before_sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+      "after_sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+      "unchanged": true
+    },
+    {
+      "file": "../../public/downloads/soal-sd6-bilangan-operasi-40-20261130.xlsx",
+      "before_sha256": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989",
+      "after_sha256": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989",
+      "unchanged": true
+    }
+  ],
+  "limitations": [
+    "Akses baru tidak membuktikan akses sebelum penulisan historis.",
+    "Gambar dan sumber primer yang ditautkan belum diunduh/dibaca.",
+    "examples_read tetap false sampai pembacaan isi aktual oleh reviewer."
+  ],
+  "operational_failures": [
+    "Satu perintah inventaris awal gagal karena quoting cmd.exe (> was unexpected at this time); bukan kegagalan jaringan."
+  ]
+}

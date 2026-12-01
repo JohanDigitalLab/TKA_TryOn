@@ -1,0 +1,4650 @@
+{
+  "tanggalAudit": "2026-12-01T02:22:14.989Z",
+  "file": "batch02.json",
+  "sha256": "a412051449ccfcf6b26cb9e2e60ce04741cee074e8426ebc196a4fd04d1d89c3",
+  "status": "LULUS",
+  "jumlahSoal": 120,
+  "jumlahOpsi": 480,
+  "hotsSedangSulit": 90,
+  "distribusi": {
+    "Estimasi": {
+      "Mudah": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "total": 20,
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Bentuk aljabar": {
+      "Mudah": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "total": 20,
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Persamaan dan pertidaksamaan linear": {
+      "Mudah": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "total": 20,
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    }
+  },
+  "metodologi": {
+    "penulisan": "120 objek soal literal individual; tidak ada pembangkit soal atau variasi angka otomatis",
+    "telaah": "Keputusan matematis editorial 480 opsi dituangkan ke matriks literal independen; alasan per opsi dicatat lengkap.",
+    "otomatis": "Schema, kode, urutan, proporsi, domain kunci, level, keunikan teks/signature, matriks opsi dan pemeriksaan numerik saksi/batas.",
+    "batasan": "Pemeriksaan numerik adalah verifikasi saksi/batas, bukan pembuktian universal; bukti umum dinilai secara editorial dalam pembahasan dan audit opsi. Orisinalitas dinilai dari penulisan baru, bukan deteksi plagiarisme seluruh internet."
+  },
+  "pemeriksaanNumerik": [
+    {
+      "uji": "1371 batas atas anggaran",
+      "lulus": true
+    },
+    {
+      "uji": "1373 galat produk simetris",
+      "lulus": true
+    },
+    {
+      "uji": "1375 tepung tidak cukup",
+      "lulus": true
+    },
+    {
+      "uji": "1381 luas dan batas bawah tidak memadai",
+      "lulus": true
+    },
+    {
+      "uji": "1386 galat relatif maksimum",
+      "lulus": true
+    },
+    {
+      "uji": "1392 dua kantong tidak menjamin",
+      "lulus": true
+    },
+    {
+      "uji": "1393 saksi rasio gagal",
+      "lulus": true
+    },
+    {
+      "uji": "1394 batas tercapai dengan 25 biaya ,50 dan total pembulatan 1000",
+      "lulus": true
+    },
+    {
+      "uji": "1396 batas biaya",
+      "lulus": true
+    },
+    {
+      "uji": "1398 potongan robust dan mustahil",
+      "lulus": true
+    },
+    {
+      "uji": "1400 rasio dan galat",
+      "lulus": true
+    },
+    {
+      "uji": "1414 model kursi",
+      "lulus": true
+    },
+    {
+      "uji": "1415 diskon perbarang",
+      "lulus": true
+    },
+    {
+      "uji": "1420 selisih biaya tetap",
+      "lulus": true
+    },
+    {
+      "uji": "1427 selisih tidak pernah hilang",
+      "lulus": true
+    },
+    {
+      "uji": "1429 pembatalan domain",
+      "lulus": true
+    },
+    {
+      "uji": "1432 parameter dua titik",
+      "lulus": true
+    },
+    {
+      "uji": "1433 selisih luas tetap",
+      "lulus": true
+    },
+    {
+      "uji": "1434 selisih rasional",
+      "lulus": true
+    },
+    {
+      "uji": "1435 maksimum produk",
+      "lulus": true
+    },
+    {
+      "uji": "1436 sisa tiga kuadrat",
+      "lulus": true
+    },
+    {
+      "uji": "1440 dua ekstrem",
+      "lulus": true
+    },
+    {
+      "uji": "1452 sepeda maksimum",
+      "lulus": true
+    },
+    {
+      "uji": "1455 lift maksimum",
+      "lulus": true
+    },
+    {
+      "uji": "1459 rata-rata bobot",
+      "lulus": true
+    },
+    {
+      "uji": "1462 cadangan tangki",
+      "lulus": true
+    },
+    {
+      "uji": "1471 subsidi cadangan",
+      "lulus": true
+    },
+    {
+      "uji": "1473 skor minimum bulat",
+      "lulus": true
+    },
+    {
+      "uji": "1475 robust beban",
+      "lulus": true
+    },
+    {
+      "uji": "1476 cadangan baterai",
+      "lulus": true
+    },
+    {
+      "uji": "1478 laba kapasitas",
+      "lulus": true
+    },
+    {
+      "uji": "1480 kendala aktif",
+      "lulus": true
+    }
+  ],
+  "kesalahan": [],
+  "telaahPerSoal": [
+    {
+      "kode": 1361,
+      "level": "C2",
+      "signature": "estimasi-ratusan-7846",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "7.800",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: jarak ke 7.800 adalah 46."
+        },
+        {
+          "opsi": "B",
+          "teks": "7.900",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: jarak ke 7.900 adalah 54, lebih jauh."
+        },
+        {
+          "opsi": "C",
+          "teks": "8.000",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 8.000 adalah pembulatan ribuan."
+        },
+        {
+          "opsi": "D",
+          "teks": "7.840",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 7.840 bukan kelipatan seratus."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; menerapkan aturan pembulatan langsung."
+    },
+    {
+      "kode": 1362,
+      "level": "C3",
+      "signature": "estimasi-produk-puluhan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "6.000",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 200 × 30 = 6.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "6.200",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 6.200 memakai 31 tanpa pembulatan."
+        },
+        {
+          "opsi": "C",
+          "teks": "5.700",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 198 tidak dibulatkan menjadi 190."
+        },
+        {
+          "opsi": "D",
+          "teks": "600",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kehilangan satu faktor sepuluh."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; pembulatan dan perkalian langsung."
+    },
+    {
+      "kode": 1363,
+      "level": "C2",
+      "signature": "estimasi-akar70",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "6 dan 7",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kuadratnya 36 dan 49, keduanya di bawah 70."
+        },
+        {
+          "opsi": "B",
+          "teks": "7 dan 8",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 70 lebih besar daripada 8²."
+        },
+        {
+          "opsi": "C",
+          "teks": "8 dan 9",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 8² < 70 < 9²."
+        },
+        {
+          "opsi": "D",
+          "teks": "9 dan 10",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 9² sudah melebihi 70."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; membatasi akar dengan kuadrat terdekat."
+    },
+    {
+      "kode": 1364,
+      "level": "C3",
+      "signature": "estimasi-penghapus-ribuan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Rp16.000",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: Rp4.950 lebih dekat Rp5.000 daripada Rp4.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "Rp19.000",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: bukan hasil 4 × Rp5.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "Rp20.000",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 4 × Rp5.000 = Rp20.000."
+        },
+        {
+          "opsi": "D",
+          "teks": "Rp24.000",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: memakai taksiran Rp6.000 yang tidak terdekat."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; taksiran harga langsung."
+    },
+    {
+      "kode": 1365,
+      "level": "C3",
+      "signature": "estimasi-bagi-kompatibel",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "3",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 19,8 × 3 hanya 59,4."
+        },
+        {
+          "opsi": "B",
+          "teks": "30",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 600 ÷ 20 = 30."
+        },
+        {
+          "opsi": "C",
+          "teks": "300",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 19,8 × 300 = 5.940."
+        },
+        {
+          "opsi": "D",
+          "teks": "60",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 19,8 × 60 = 1.188, hampir dua kali pembilang."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; memakai bilangan kompatibel."
+    },
+    {
+      "kode": 1366,
+      "level": "C2",
+      "signature": "estimasi-dua-desimal",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "12,74 m",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ini pemotongan, bukan pembulatan."
+        },
+        {
+          "opsi": "B",
+          "teks": "12,75 m",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 12,746 lebih dekat ke 12,75."
+        },
+        {
+          "opsi": "C",
+          "teks": "12,70 m",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ketelitian dua desimal tidak menghapus angka perseratus begitu saja."
+        },
+        {
+          "opsi": "D",
+          "teks": "12,80 m",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 12,80 berjarak 0,054, bukan terdekat."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; aturan pembulatan desimal."
+    },
+    {
+      "kode": 1367,
+      "level": "C3",
+      "signature": "estimasi-operasi-ratusan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "382 + 614 ≈ 1.000",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 400+600=1.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "749 − 218 ≈ 500",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 700−200=500."
+        },
+        {
+          "opsi": "C",
+          "teks": "251 + 351 ≈ 600",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 300+400=700, bukan 600."
+        },
+        {
+          "opsi": "D",
+          "teks": "891 − 149 ≈ 800",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 900−100=800."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; pembulatan tiap suku secara langsung."
+    },
+    {
+      "kode": 1368,
+      "level": "C2",
+      "signature": "estimasi-prapeta63",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "6,26",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: perseratus 6 menaikkan 6,2 ke 6,3."
+        },
+        {
+          "opsi": "B",
+          "teks": "6,34",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: perseratus 4 mempertahankan 6,3."
+        },
+        {
+          "opsi": "C",
+          "teks": "6,35",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 6,35 dibulatkan menjadi 6,4."
+        },
+        {
+          "opsi": "D",
+          "teks": "6,24",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 6,24 dibulatkan menjadi 6,2."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; mengenali hasil pembulatan."
+    },
+    {
+      "kode": 1369,
+      "level": "C2",
+      "signature": "estimasi-aturan-campuran",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "2.450 ke ratusan terdekat menjadi 2.500.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: tepat di tengah, sehingga naik ke 2.500."
+        },
+        {
+          "opsi": "B",
+          "teks": "8,04 ke satu desimal menjadi 8,1.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 8,04 menjadi 8,0."
+        },
+        {
+          "opsi": "C",
+          "teks": "99 ke puluhan terdekat menjadi 100.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 99 berjarak 1 dari 100."
+        },
+        {
+          "opsi": "D",
+          "teks": "0,678 ke dua desimal menjadi 0,68.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: angka 8 menaikkan perseratus 7 menjadi 8."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; memeriksa aturan pembulatan."
+    },
+    {
+      "kode": 1370,
+      "level": "C3",
+      "signature": "estimasi-luas-dasar",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Panjang ditaksir 20 cm.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 19,7 lebih dekat 20."
+        },
+        {
+          "opsi": "B",
+          "teks": "Lebar ditaksir 10 cm.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 10,2 lebih dekat 10."
+        },
+        {
+          "opsi": "C",
+          "teks": "Luas taksiran 200 cm².",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 20×10=200."
+        },
+        {
+          "opsi": "D",
+          "teks": "Luas taksiran pasti sama dengan luas sebenarnya.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 19,7×10,2=200,94, tidak sama dengan 200."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; pembulatan ukuran langsung."
+    },
+    {
+      "kode": 1371,
+      "level": "C4",
+      "signature": "estimasi-anggaran-batasatas",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Naikkan harga ke Rp20.000; 23 × Rp20.000 = Rp460.000 adalah batas atas.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 19.700<20.000, sehingga total asli<460.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "Turunkan harga ke Rp19.000; total di bawah anggaran pasti cukup.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas bawah di bawah anggaran tidak membatasi total dari atas."
+        },
+        {
+          "opsi": "C",
+          "teks": "Bulatkan jumlah kotak turun ke 20 lalu kalikan harga asli.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: mengurangi jumlah kotak memberi batas bawah, bukan jaminan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Karena harga dekat Rp20.000, total tepat Rp460.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kedekatan tidak memberi persamaan; selisih total 23×300."
+        }
+      ],
+      "alasanHots": "Menganalisis arah galat untuk memilih bukti kecukupan anggaran, bukan sekadar menaksir total."
+    },
+    {
+      "kode": 1372,
+      "level": "C4",
+      "signature": "estimasi-kurir-rentang",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pasti aman karena 15×2=30.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 2 kg bukan batas atas."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pasti berlebih karena ada batas 2,1 kg.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: semua paket 1,8 kg menghasilkan 27 kg."
+        },
+        {
+          "opsi": "C",
+          "teks": "Belum dapat dipastikan; total dapat 27 hingga 31,5 kg.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 15×1,8=27 dan 15×2,1=31,5."
+        },
+        {
+          "opsi": "D",
+          "teks": "Pasti tepat 30 kg karena 2 kg adalah taksiran.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: rentang tidak menentukan berat tunggal."
+        }
+      ],
+      "alasanHots": "Menganalisis ketidakpastian kumulatif dan membedakan kemungkinan dari jaminan."
+    },
+    {
+      "kode": 1373,
+      "level": "C4",
+      "signature": "estimasi-produk-simetri",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tim I tepat karena galat faktor saling menghapus sempurna.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: masih ada suku −1 pada produk."
+        },
+        {
+          "opsi": "B",
+          "teks": "Tim I berlebih 1; tim II kurang 49, jadi Tim I lebih teliti.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: galat mutlaknya 1 dan 49."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tim II berlebih 49, jadi Tim II lebih teliti.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 2.450 di bawah 2.499."
+        },
+        {
+          "opsi": "D",
+          "teks": "Keduanya mempunyai galat sama karena hanya mengubah faktor satu satuan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: perubahan faktor berdampak dikalikan faktor lainnya."
+        }
+      ],
+      "alasanHots": "Membandingkan dua strategi melalui struktur galat produk."
+    },
+    {
+      "kode": 1374,
+      "level": "C4",
+      "signature": "estimasi-jalan-pergipulang",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Benar karena pembulatan tidak mengubah panjang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: nilai yang ditampilkan sudah kehilangan ketelitian."
+        },
+        {
+          "opsi": "B",
+          "teks": "Salah; jarak satu arah pasti 12,5 km.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 12,5 justru dibulatkan ke 13."
+        },
+        {
+          "opsi": "C",
+          "teks": "Salah; jarak pergi-pulang dapat dari 23 km sampai kurang dari 25 km.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: interval asli digandakan, bukan dianggap satu angka."
+        },
+        {
+          "opsi": "D",
+          "teks": "Salah; jarak pergi-pulang selalu kurang dari 24 km.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: d=12,2 menghasilkan 24,4 km."
+        }
+      ],
+      "alasanHots": "Merekonstruksi interval prapembulatan dan menguji kepastian simpulan."
+    },
+    {
+      "kode": 1375,
+      "level": "C4",
+      "signature": "estimasi-tepung-kesalahan-gabungan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Dua pembulatan berlawanan pasti saling meniadakan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: galat tidak otomatis sama besar."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kesimpulan cukup tidak sah; 10 loyang sudah memakai 4,8 kg dan sisa 0,2 kg kurang untuk satu loyang.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: setelah 10 loyang tersisa 0,2<0,48."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pasti cukup sebab 0,48<0,5.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: argumen mengabaikan loyang ke-11."
+        },
+        {
+          "opsi": "D",
+          "teks": "Tidak cukup hanya karena setiap pembulatan harus selalu turun.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembulatan naik boleh dipakai untuk batas atas; masalahnya arah gabungan."
+        }
+      ],
+      "alasanHots": "Mendiagnosis strategi pembulatan campuran dengan kendala persediaan."
+    },
+    {
+      "kode": 1376,
+      "level": "C4",
+      "signature": "estimasi-sensor-ambang",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pasti tidak bahaya karena 37,8<38.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: suhu 38,05 masih cocok dengan tampilan dan galat."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pasti bahaya karena batas atas 38,1.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: suhu 37,6 juga mungkin."
+        },
+        {
+          "opsi": "C",
+          "teks": "Belum pasti; suhu sebenarnya 37,5–38,1 °C melintasi ambang.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 37,8±0,3 memberi 37,5 hingga 38,1."
+        },
+        {
+          "opsi": "D",
+          "teks": "Suhu sebenarnya hanya dapat 37,5 atau 38,1 °C.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: suhu di dalam interval juga mungkin."
+        }
+      ],
+      "alasanHots": "Menilai keputusan berbasis ambang dengan ketidakpastian pengukuran."
+    },
+    {
+      "kode": 1377,
+      "level": "C4",
+      "signature": "estimasi-produk-buktibawah",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "317>300 dan 28>27 sehingga produknya>8.100.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kedua faktor asli lebih besar daripada faktor batas bawah."
+        },
+        {
+          "opsi": "B",
+          "teks": "317<400 dan 28<30 sehingga produknya<12.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas atas 12.000 tidak membuktikan melewati 8.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "317>300 dan 28<30 sehingga produknya>9.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: satu faktor naik dan satu turun tidak menentukan arah produk."
+        },
+        {
+          "opsi": "D",
+          "teks": "317 dibulatkan 300, maka produk asli sama dengan 8.400.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembulatan tidak memberi persamaan tepat."
+        }
+      ],
+      "alasanHots": "Memilih pembatas perkalian yang relevan untuk membuktikan ketaksamaan."
+    },
+    {
+      "kode": 1378,
+      "level": "C4",
+      "signature": "estimasi-minibus-minimal",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Taksiran itu membuktikan tepat 10 minibus minimal.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 10 memang cukup tetapi belum minimal."
+        },
+        {
+          "opsi": "B",
+          "teks": "Taksiran terlalu konservatif; 6 minibus hanya 84 kursi dan 7 memberi 98, jadi minimal 7.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 84<96≤98."
+        },
+        {
+          "opsi": "C",
+          "teks": "Cukup 6 karena 96÷14 dekat 6.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: enam kendaraan kekurangan 12 kursi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Cukup 5 karena kedua bilangan boleh dibulatkan turun.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: lima hanya memberi 70 kursi."
+        }
+      ],
+      "alasanHots": "Membedakan taksiran aman dari solusi integer minimal dengan bukti kapasitas."
+    },
+    {
+      "kode": 1379,
+      "level": "C4",
+      "signature": "estimasi-pita-urutan-pasti",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Q tepat 1 cm lebih panjang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: P=20,4 dan Q=20,6 memberi selisih 0,2."
+        },
+        {
+          "opsi": "B",
+          "teks": "Q lebih panjang daripada P, tetapi selisihnya tidak harus 1 cm.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: P<20,5≤Q."
+        },
+        {
+          "opsi": "C",
+          "teks": "P mungkin lebih panjang daripada Q.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: interval kedua selalu di atas interval pertama."
+        },
+        {
+          "opsi": "D",
+          "teks": "P dan Q mungkin sama panjang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas 20,5 tidak termasuk interval P."
+        }
+      ],
+      "alasanHots": "Membandingkan interval setengah terbuka, bukan mengurangkan angka tampilan saja."
+    },
+    {
+      "kode": 1380,
+      "level": "C4",
+      "signature": "estimasi-persetujuan-rasio",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "49≈50 sehingga tepat 60%, maka klaim salah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: nilai taksiran tidak sama dengan proporsi asli."
+        },
+        {
+          "opsi": "B",
+          "teks": "60% dari 50 adalah 30; penyebut asli lebih kecil sehingga 30/49>60%.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: arah perubahan penyebut membuktikan klaim."
+        },
+        {
+          "opsi": "C",
+          "teks": "30<49 sehingga persentasenya pasti di bawah 60%.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 30<49 hanya membuktikan kurang dari 100%."
+        },
+        {
+          "opsi": "D",
+          "teks": "Semua pembulatan persentase selalu memberi batas bawah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: arah pembulatan bergantung pada perubahan pembilang dan penyebut."
+        }
+      ],
+      "alasanHots": "Menganalisis arah galat rasio untuk menilai klaim persentase."
+    },
+    {
+      "kode": 1381,
+      "level": "C5",
+      "signature": "estimasi-cat-bukti-tidakcukup",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pasti cukup karena 205 dekat 209.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kedekatan tidak menjamin kecukupan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pasti kurang sebab luas asli>18,8×10,9=204,92 saja.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas bawah 204,92 masih di bawah 205 dan tidak cukup membuktikan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Belum terbukti dari batas 209; perlu batas bawah yang melebihi 205 atau perhitungan lebih teliti.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: jenis batas harus cocok dengan klaim kekurangan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Pasti cukup karena pembulatan kedua sisi ke atas selalu memperkecil luas.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: menaikkan dua faktor positif menaikkan produk."
+        }
+      ],
+      "alasanHots": "Mengevaluasi kecukupan sebuah bukti batas, bukan hanya jawaban numeriknya."
+    },
+    {
+      "kode": 1382,
+      "level": "C4",
+      "signature": "estimasi-akumulasi-galat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Galat total paling besar 8 cm karena semua galat bisa searah.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kemungkinan semua galat +0,2 mencapai +8."
+        },
+        {
+          "opsi": "B",
+          "teks": "Galat total selalu nol karena galat saling meniadakan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: tidak ada jaminan arah galat berlawanan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Galat total tepat 8 cm untuk semua pengukuran.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: galat bisa nol atau nilai lain dalam batas."
+        },
+        {
+          "opsi": "D",
+          "teks": "Galat total paling besar 0,005 cm karena dibagi 40.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: yang dihitung jumlah, bukan rata-rata; bahkan rata-rata berbatas 0,2."
+        }
+      ],
+      "alasanHots": "Menganalisis akumulasi galat terburuk dan menolak asumsi pembatalan tanpa dasar."
+    },
+    {
+      "kode": 1383,
+      "level": "C4",
+      "signature": "estimasi-duatahap-target",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Waktu total minimal 45 menit.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 18+27=45."
+        },
+        {
+          "opsi": "B",
+          "teks": "Waktu total maksimal 53 menit.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 22+31=53."
+        },
+        {
+          "opsi": "C",
+          "teks": "Target pasti tercapai karena titik tengah total 49 menit.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: titik tengah bukan batas atas."
+        },
+        {
+          "opsi": "D",
+          "teks": "Target mungkin tercapai, tetapi tidak terjamin.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: total 45 memenuhi, total 53 tidak."
+        }
+      ],
+      "alasanHots": "Menggabungkan interval waktu dan memisahkan kemungkinan dari kepastian target."
+    },
+    {
+      "kode": 1384,
+      "level": "C4",
+      "signature": "estimasi-harga-prapembulatan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "p minimal Rp7.500.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 7.500 adalah batas bawah prapembulatan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Total pembelian kurang dari Rp102.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 12p<12×8.500."
+        },
+        {
+          "opsi": "C",
+          "teks": "Total pasti Rp96.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: p=7.600 memberi Rp91.200."
+        },
+        {
+          "opsi": "D",
+          "teks": "Galat total terhadap Rp96.000 paling besar Rp6.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: tiap harga berselisih paling besar 500, dikali 12."
+        }
+      ],
+      "alasanHots": "Menurunkan batas total dan galat dari informasi harga yang dibulatkan."
+    },
+    {
+      "kode": 1385,
+      "level": "C5",
+      "signature": "estimasi-produk-rantai-bukti",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "68<70 dan 39<40, maka produk<70×40=2.800.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: perkalian positif mempertahankan arah batas."
+        },
+        {
+          "opsi": "B",
+          "teks": "68>60 dan 39>30, maka produk>1.800, sehingga pasti<2.800.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: bilangan lebih besar dari 1.800 bisa juga melebihi 2.800."
+        },
+        {
+          "opsi": "C",
+          "teks": "68×39<68×40=2.720<2.800.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: menaikkan 39 ke 40 memberi batas atas 2.720."
+        },
+        {
+          "opsi": "D",
+          "teks": "68×39<70×39<70×40=2.800.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kedua langkah menaikkan produk secara ketat."
+        }
+      ],
+      "alasanHots": "Mengevaluasi beberapa rantai pembuktian dan mendeteksi inferensi dari batas yang salah arah."
+    },
+    {
+      "kode": 1386,
+      "level": "C4",
+      "signature": "estimasi-galat-relatif",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Galat mutlak taksiran paling besar 1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: jarak ke titik tengah maksimal 1."
+        },
+        {
+          "opsi": "B",
+          "teks": "Galat relatif terhadap x paling besar 1/19.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pembilang≤1 dan penyebut≥19."
+        },
+        {
+          "opsi": "C",
+          "teks": "Galat relatif pasti 5%.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=20 memberi galat 0%."
+        },
+        {
+          "opsi": "D",
+          "teks": "Taksiran dapat lebih besar maupun lebih kecil daripada nilai asli.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: x=19 memberi taksiran berlebih dan x=21 memberi kekurangan."
+        }
+      ],
+      "alasanHots": "Membedakan galat absolut, relatif, dan arah galat pada satu interval."
+    },
+    {
+      "kode": 1387,
+      "level": "C4",
+      "signature": "estimasi-persegi-propagasi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kelilingnya dapat 38 cm.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: s=9,5 memberi keliling 38."
+        },
+        {
+          "opsi": "B",
+          "teks": "Luasnya pasti 100 cm².",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: s=9,5 memberi luas 90,25."
+        },
+        {
+          "opsi": "C",
+          "teks": "Luas sebenarnya kurang dari 110,25 cm².",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: s positif dan s<10,5 sehingga s²<110,25."
+        },
+        {
+          "opsi": "D",
+          "teks": "Galat luas terhadap 100 cm² pasti sama dengan empat kali galat sisi.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: s=9,5 memberi galat sisi 0,5 tetapi galat luas 9,75, bukan 2."
+        }
+      ],
+      "alasanHots": "Menganalisis dampak ketidakpastian ukuran pada keliling dan luas yang bersifat berbeda."
+    },
+    {
+      "kode": 1388,
+      "level": "C4",
+      "signature": "estimasi-tangki-luapan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Volume masuk minimal 464 L.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 8×58=464."
+        },
+        {
+          "opsi": "B",
+          "teks": "Tangki pasti tidak meluap.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 8×64=512>500."
+        },
+        {
+          "opsi": "C",
+          "teks": "Debit tetap 64 L/menit dapat menyebabkan luapan.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kelebihan masuk 12 L jika debit maksimum terus berlangsung."
+        },
+        {
+          "opsi": "D",
+          "teks": "Memakai titik tengah 61 L/menit membuktikan semua keadaan aman.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 488 L hanya satu skenario, bukan batas atas."
+        }
+      ],
+      "alasanHots": "Menguji keselamatan terhadap rentang debit dan membantah jaminan berdasarkan titik tengah."
+    },
+    {
+      "kode": 1389,
+      "level": "C4",
+      "signature": "estimasi-galat-bertanda-jumlah",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Suku pertama dinaikkan 0,2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 48−47,8=0,2."
+        },
+        {
+          "opsi": "B",
+          "teks": "Suku kedua diturunkan 0,3.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 52,3−52=0,3."
+        },
+        {
+          "opsi": "C",
+          "teks": "Total taksiran lebih besar daripada jumlah asli.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: jumlah asli 100,1 melebihi taksiran 100."
+        },
+        {
+          "opsi": "D",
+          "teks": "Galat total dapat ditemukan dari 0,2−0,3 tanpa menjumlahkan dua bilangan asli.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: galat penjumlahan adalah jumlah galat bertanda."
+        }
+      ],
+      "alasanHots": "Melacak galat bertanda untuk menilai arah dan besar kesalahan strategi."
+    },
+    {
+      "kode": 1390,
+      "level": "C4",
+      "signature": "estimasi-pengunjung-pendapatan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah sebenarnya dapat 3.500 orang.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3.500 dibulatkan naik menjadi 4.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pendapatan pasti Rp40.000.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: n=3.500 memberi Rp35.000.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pendapatan kurang dari Rp45.000.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: n<4.500 sehingga 10.000n<45.000.000."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jumlah 4.500 orang sesuai dengan laporan itu.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 4.500 dibulatkan menjadi 5.000."
+        }
+      ],
+      "alasanHots": "Menghubungkan interval pembulatan dengan kendala bilangan bulat dan pendapatan."
+    },
+    {
+      "kode": 1391,
+      "level": "C5",
+      "signature": "estimasi-rute-kecepatan-terburuk",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Terjamin sebab 100÷50=2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: titik tengah tidak mewakili kasus terburuk."
+        },
+        {
+          "opsi": "B",
+          "teks": "Tidak terjamin; skenario 101÷48>2, meskipun beberapa skenario seperti 99÷52<2 memenuhi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 101>96 memberi 101/48>2; 99<104 memberi 99/52<2."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pasti terlambat karena batas atas waktu melebihi 2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas atas berlebih tidak berarti semua waktu berlebih."
+        },
+        {
+          "opsi": "D",
+          "teks": "Terjamin karena jarak maksimum dibagi kecepatan maksimum kurang dari 2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 101/52 bukan batas atas waktu."
+        }
+      ],
+      "alasanHots": "Mengevaluasi jaminan waktu dari dua ketidakpastian dengan pengaruh berlawanan pada rasio."
+    },
+    {
+      "kode": 1392,
+      "level": "C5",
+      "signature": "estimasi-pupuk-robust-minimal",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "1, karena luas tampilan 200 m² dibagi 105 kurang dari 2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: satu hanya menutup 105, bahkan luas minimum 19,5×9,5=185,25."
+        },
+        {
+          "opsi": "B",
+          "teks": "2, karena dua kantong menutup 210 m².",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: contoh luas 212,16 melampaui 210."
+        },
+        {
+          "opsi": "C",
+          "teks": "3, sebab luas mungkin melebihi 210 m² meskipun selalu kurang dari 215,25 m².",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: tiga cukup dan contoh di atas membuktikan dua tidak menjamin."
+        },
+        {
+          "opsi": "D",
+          "teks": "4, sebab masing-masing sisi memiliki dua kemungkinan pembulatan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: empat cukup tetapi bukan minimal; jumlah kasus pembulatan tidak menentukan kantong."
+        }
+      ],
+      "alasanHots": "Menggabungkan batas produk, contoh penyangkal, dan pembuktian minimalitas keputusan robust."
+    },
+    {
+      "kode": 1393,
+      "level": "C5",
+      "signature": "estimasi-mesin-rasio-independen",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Terjamin karena titik tengah 100/50=2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: titik tengah tidak memberi minimum rasio."
+        },
+        {
+          "opsi": "B",
+          "teks": "Terjamin karena 98/49=2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 49 adalah penyebut minimum, bukan maksimum."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak terjamin; A=98 dan B=51 merupakan contoh penyangkal yang sah.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 98<2×51=102."
+        },
+        {
+          "opsi": "D",
+          "teks": "Selalu gagal karena 102/49>2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 102/49>2 justru contoh yang memenuhi."
+        }
+      ],
+      "alasanHots": "Menguji klaim universal pada rasio interval independen menggunakan pasangan ekstrem yang benar."
+    },
+    {
+      "kode": 1394,
+      "level": "C5",
+      "signature": "estimasi-tagihan-batas-tajam",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Rp0,50",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: Rp0,50 hanya batas untuk satu biaya."
+        },
+        {
+          "opsi": "B",
+          "teks": "Rp5",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 25 galat searah 0,5 menghasilkan 12,5."
+        },
+        {
+          "opsi": "C",
+          "teks": "Rp12,50",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: ketaksamaan segitiga memberi 12,5 dan semua pecahan ,50 dapat mencapainya."
+        },
+        {
+          "opsi": "D",
+          "teks": "Rp25",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 25 memang batas aman tetapi bukan yang paling kecil dari pilihan."
+        }
+      ],
+      "alasanHots": "Menentukan ketajaman batas galat agregat dengan konstruksi kasus ekstrem, bukan asumsi pembatalan."
+    },
+    {
+      "kode": 1395,
+      "level": "C5",
+      "signature": "estimasi-pembulatan-pengurangan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pernyataan pasti benar sebab pembulatan selalu komutatif dengan pengurangan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: operasi pembulatan dan pengurangan tidak selalu saling tukar."
+        },
+        {
+          "opsi": "B",
+          "teks": "Ambil a=8,4 dan b=2,6; selisih 5,8 dibulatkan menjadi 6, padahal laporan tetap 8 dan 3.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kedua data memenuhi laporan, tetapi hasil pembulatan selisih bukan 5."
+        },
+        {
+          "opsi": "C",
+          "teks": "Ambil a=8 dan b=3; selisih 5 membuktikan klaim salah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: contoh itu justru memenuhi klaim dan bukan penyangkal."
+        },
+        {
+          "opsi": "D",
+          "teks": "Selisih pasti negatif karena ada galat pembulatan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a≥7,5 dan b<3,5 menjamin selisih>4."
+        }
+      ],
+      "alasanHots": "Memilih contoh penyangkal valid untuk sifat operasi pembulatan yang keliru."
+    },
+    {
+      "kode": 1396,
+      "level": "C5",
+      "signature": "estimasi-biaya-waktu-batas-terbuka",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tidak, karena waktu bisa tepat 2,1 jam.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 2,1 tidak dibulatkan menjadi 2,0."
+        },
+        {
+          "opsi": "B",
+          "teks": "Ya, karena waktu asli kurang dari 2,05 jam, sehingga biaya kurang dari Rp164.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: dana sama dengan supremum biaya dan semua biaya aktual di bawahnya."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak, karena biaya minimum Rp168.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: minimum 1,95×80.000=156.000."
+        },
+        {
+          "opsi": "D",
+          "teks": "Ya, karena biaya pasti tepat Rp160.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: t=2,04 memberi Rp163.200, bukan Rp160.000."
+        }
+      ],
+      "alasanHots": "Menilai jaminan anggaran dengan batas interval terbuka dan biaya proporsional."
+    },
+    {
+      "kode": 1397,
+      "level": "C5",
+      "signature": "estimasi-rasio-bukti-setara",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Karena 2×499=998<1.001, rasio asli lebih dari 2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pembagian oleh 499 positif mempertahankan arah."
+        },
+        {
+          "opsi": "B",
+          "teks": "Karena 1.001/500>1.000/500=2 dan 499<500, rasio asli lebih dari 2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: rasio asli>1.001/500>2."
+        },
+        {
+          "opsi": "C",
+          "teks": "Karena 1.001≈1.000 dan 499≈500, rasio asli pasti tepat 2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembulatan menghilangkan sisa 3 terhadap dua kali penyebut."
+        },
+        {
+          "opsi": "D",
+          "teks": "Selisih rasio asli terhadap 2 adalah 3/499, jadi positif.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 1.001/499−2=(1.001−998)/499."
+        }
+      ],
+      "alasanHots": "Mengevaluasi tiga bentuk bukti rasio dan membedakannya dari kesamaan semu akibat pembulatan."
+    },
+    {
+      "kode": 1398,
+      "level": "C5",
+      "signature": "estimasi-kawat-robust-layak",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Sembilan bagian selalu dapat dibuat untuk setiap panjang yang diizinkan.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: bahkan sembilan potong terpanjang hanya 9,18 m."
+        },
+        {
+          "opsi": "B",
+          "teks": "Sepuluh bagian selalu dapat dibuat.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: sepuluh potong 1,02 m membutuhkan 10,2 m."
+        },
+        {
+          "opsi": "C",
+          "teks": "Sebelas bagian mustahil dibuat.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: sebelas potong terpendek pun melebihi 10 m."
+        },
+        {
+          "opsi": "D",
+          "teks": "Sepuluh bagian mungkin dibuat.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: sepuluh potong 1 m tepat memakai 10 m."
+        }
+      ],
+      "alasanHots": "Membedakan keputusan robust, layak, dan mustahil melalui batas kebutuhan serta integritas jumlah potongan."
+    },
+    {
+      "kode": 1399,
+      "level": "C5",
+      "signature": "estimasi-duaharga-implikasi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "|p−q| pasti kurang dari Rp1.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: rentang lebarnya 1.000 dengan ujung atas tidak termasuk."
+        },
+        {
+          "opsi": "B",
+          "teks": "p/q pasti sama dengan 1.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: p=9.500,q=10.000 memberi rasio 0,95."
+        },
+        {
+          "opsi": "C",
+          "teks": "p+q selalu kurang dari Rp21.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: masing-masing kurang dari 10.500."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika p+q=Rp20.000 maka p=q.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 9.600+10.400=20.000 tetapi kedua harga berbeda."
+        }
+      ],
+      "alasanHots": "Menilai beberapa klaim universal dan implikasi balik menggunakan batas terbuka serta contoh penyangkal."
+    },
+    {
+      "kode": 1400,
+      "level": "C5",
+      "signature": "estimasi-rasio-infimum-galat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Rasio minimum yang mungkin adalah 3,95/2,05.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: v=2,05 tidak diizinkan sehingga batas bawah hanya infimum, tidak tercapai."
+        },
+        {
+          "opsi": "B",
+          "teks": "Semua rasio sebenarnya lebih besar daripada 3,95/2,05.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: u≥3,95 dan v<2,05 membuat rasio ketat lebih besar daripada batas itu."
+        },
+        {
+          "opsi": "C",
+          "teks": "Rasio sebenarnya bisa kurang dari 2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: u=3,96,v=2,04 memberi u<2v."
+        },
+        {
+          "opsi": "D",
+          "teks": "Galat absolut rasio terhadap 2 selalu kurang dari 0,1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3,95>1,9×2,05 dan 4,05<2,1×1,95, sehingga 1,9<u/v<2,1."
+        }
+      ],
+      "alasanHots": "Menganalisis ekstrem rasio setengah terbuka, ketercapaian batas, dan jaminan galat sekaligus."
+    },
+    {
+      "kode": 1401,
+      "level": "C2",
+      "signature": "aljabar-gabung-linear",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "4x+5",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (7−3)x+5=4x+5."
+        },
+        {
+          "opsi": "B",
+          "teks": "9x",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta 5 tidak sejenis dengan x."
+        },
+        {
+          "opsi": "C",
+          "teks": "4x²+5",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pengurangan tidak menaikkan pangkat x."
+        },
+        {
+          "opsi": "D",
+          "teks": "10x",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta tidak boleh digabung ke koefisien x."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; penggabungan suku sejenis langsung."
+    },
+    {
+      "kode": 1402,
+      "level": "C2",
+      "signature": "aljabar-koefisien-negatif",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "4",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 4 adalah koefisien x."
+        },
+        {
+          "opsi": "B",
+          "teks": "6",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: tanda negatif merupakan bagian koefisien."
+        },
+        {
+          "opsi": "C",
+          "teks": "−6",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: −6y=(−6)×y."
+        },
+        {
+          "opsi": "D",
+          "teks": "9",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 9 adalah konstanta."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; identifikasi koefisien."
+    },
+    {
+      "kode": 1403,
+      "level": "C3",
+      "signature": "aljabar-distribusi-dasar",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "6a−5",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: −5 juga harus dikali 3."
+        },
+        {
+          "opsi": "B",
+          "teks": "6a−15",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3×2a−3×5=6a−15."
+        },
+        {
+          "opsi": "C",
+          "teks": "5a−15",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3×2a=6a, bukan 5a."
+        },
+        {
+          "opsi": "D",
+          "teks": "6a+15",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: hasil kali positif dan negatif tetap negatif."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; distribusi langsung."
+    },
+    {
+      "kode": 1404,
+      "level": "C3",
+      "signature": "aljabar-substitusi-kuadrat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "−22",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kuadrat bilangan negatif bernilai positif."
+        },
+        {
+          "opsi": "B",
+          "teks": "8",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: mengalikan p dengan 2 sebelum menguadratkan tidak mengikuti bentuk."
+        },
+        {
+          "opsi": "C",
+          "teks": "14",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 18−4=14."
+        },
+        {
+          "opsi": "D",
+          "teks": "32",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: (2p)²−q=32 berbeda dari 2p²−q."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; substitusi nilai langsung."
+    },
+    {
+      "kode": 1405,
+      "level": "C3",
+      "signature": "aljabar-faktorpersekutuan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "6(2m+3)",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 6×2m+6×3=12m+18."
+        },
+        {
+          "opsi": "B",
+          "teks": "6(2m+18)",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta hasil pengembangan 108."
+        },
+        {
+          "opsi": "C",
+          "teks": "3(4m+18)",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta hasil pengembangan 54."
+        },
+        {
+          "opsi": "D",
+          "teks": "12(m+6)",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta hasil pengembangan 72."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; mengeluarkan faktor persekutuan."
+    },
+    {
+      "kode": 1406,
+      "level": "C3",
+      "signature": "aljabar-model-bukupena",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "3+b+2.000",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: tiga buku berarti tiga kali harga, bukan b+3."
+        },
+        {
+          "opsi": "B",
+          "teks": "3b+2.000",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: total 3b+2.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "2.003b",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: Rp2.000 bukan koefisien harga buku."
+        },
+        {
+          "opsi": "D",
+          "teks": "3(b+2.000)",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: bentuk itu membeli tiga pena."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; menerjemahkan model biaya sederhana."
+    },
+    {
+      "kode": 1407,
+      "level": "C2",
+      "signature": "aljabar-sejenis-abkuadrat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "−3ab²",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: variabel a berpangkat 1 dan b berpangkat 2."
+        },
+        {
+          "opsi": "B",
+          "teks": "5a²b",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pangkat a dan b tertukar."
+        },
+        {
+          "opsi": "C",
+          "teks": "ab²/2",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: koefisiennya 1/2 dengan bagian ab²."
+        },
+        {
+          "opsi": "D",
+          "teks": "7ab",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: b berpangkat 1, bukan 2."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; mengenali suku sejenis."
+    },
+    {
+      "kode": 1408,
+      "level": "C3",
+      "signature": "aljabar-identik-distribusi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "3t+8",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: koefisien t adalah 4−1=3."
+        },
+        {
+          "opsi": "B",
+          "teks": "4t+8−t",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: ini bentuk setelah distribusi."
+        },
+        {
+          "opsi": "C",
+          "teks": "3(t+8)",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta hasil distribusi 24, bukan 8."
+        },
+        {
+          "opsi": "D",
+          "teks": "3t+2",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta 2 harus dikali 4 menjadi 8."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; menyederhanakan bentuk langsung."
+    },
+    {
+      "kode": 1409,
+      "level": "C2",
+      "signature": "aljabar-komponen-polinom",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Terdapat tiga suku.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: ada tiga bagian yang dijumlahkan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Konstantanya 7.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 7 tidak memuat variabel."
+        },
+        {
+          "opsi": "C",
+          "teks": "Koefisien x adalah 5.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: koefisien x adalah −5."
+        },
+        {
+          "opsi": "D",
+          "teks": "Derajat bentuk ini adalah 2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: suku 2x² menentukan derajat 2."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; membaca komponen bentuk aljabar."
+    },
+    {
+      "kode": 1410,
+      "level": "C3",
+      "signature": "aljabar-substitusi-duavariabel",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "x+y=5.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2+3=5."
+        },
+        {
+          "opsi": "B",
+          "teks": "xy=6.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2×3=6."
+        },
+        {
+          "opsi": "C",
+          "teks": "x²+y²=25.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x²+y²=13; 25 adalah (x+y)²."
+        },
+        {
+          "opsi": "D",
+          "teks": "2(x+y)=10.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2×5=10."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; substitusi langsung."
+    },
+    {
+      "kode": 1411,
+      "level": "C4",
+      "signature": "aljabar-diagnosis-sukutaksejenis",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Ambil x=1; kedua bentuk bernilai 8, maka selalu sama.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kesamaan pada satu nilai tidak membuktikan identitas."
+        },
+        {
+          "opsi": "B",
+          "teks": "Suku 3 tidak sejenis dengan 5x; pada x=0 bentuk asli 3 tetapi usulan 0.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: konsep suku sejenis dan contoh x=0 sama-sama membantah."
+        },
+        {
+          "opsi": "C",
+          "teks": "Semua penjumlahan aljabar dilarang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 5x+3x boleh menjadi 8x."
+        },
+        {
+          "opsi": "D",
+          "teks": "5x+3 seharusnya 15x karena variabel harus dikalikan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: penjumlahan tidak berubah menjadi perkalian."
+        }
+      ],
+      "alasanHots": "Mendiagnosis penggabungan suku tak sejenis dan memilih contoh penyangkal."
+    },
+    {
+      "kode": 1412,
+      "level": "C4",
+      "signature": "aljabar-paketdata-selisih",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "A+B=17.000+5.000g karena jumlah menentukan paket termurah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: jumlah tidak menentukan tanda perbedaan A dan B."
+        },
+        {
+          "opsi": "B",
+          "teks": "A−B=7.000−1.000g; selisih turun Rp1.000 tiap tambahan GB.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (12.000−5.000)+(2.000−3.000)g."
+        },
+        {
+          "opsi": "C",
+          "teks": "A−B=7.000+1.000g; A selalu makin mahal relatif B.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: koefisien selisih seharusnya −1.000."
+        },
+        {
+          "opsi": "D",
+          "teks": "A/B=7.000/1.000 karena konstanta dan koefisien boleh dibagi terpisah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: rasio jumlah tidak sama dengan rasio selisih komponennya."
+        }
+      ],
+      "alasanHots": "Memilih representasi selisih dan menafsirkan komponennya untuk strategi perbandingan biaya."
+    },
+    {
+      "kode": 1413,
+      "level": "C4",
+      "signature": "aljabar-diagnosis-distribusi-negatif",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Koefisien x salah; harus 6x−8.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: (−2)(3x)=−6x sudah benar."
+        },
+        {
+          "opsi": "B",
+          "teks": "Perkalian (−2)(−4) salah; seharusnya +8 sehingga hasil −6x+8.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (−2)(−4)=8."
+        },
+        {
+          "opsi": "C",
+          "teks": "Kedua tanda harus negatif karena faktor luar negatif.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: tanda faktor dalam ikut menentukan hasil."
+        },
+        {
+          "opsi": "D",
+          "teks": "Distribusi tidak boleh dilakukan pada pengurangan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: distribusi berlaku pada penjumlahan maupun pengurangan."
+        }
+      ],
+      "alasanHots": "Melokalisasi kesalahan tanda pada langkah distribusi, bukan sekadar menghitung ekspresi."
+    },
+    {
+      "kode": 1414,
+      "level": "C4",
+      "signature": "aljabar-mejaberderet-struktur",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "4n",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: mengabaikan sisi yang saling menempel."
+        },
+        {
+          "opsi": "B",
+          "teks": "2n+2",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: model menurunkan dua kursi per sambungan."
+        },
+        {
+          "opsi": "C",
+          "teks": "3n−1",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: cocok untuk n=3 tetapi memberi 11 saat n=4."
+        },
+        {
+          "opsi": "D",
+          "teks": "n+5",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: cocok untuk n=3 tetapi memberi 9 saat n=4."
+        }
+      ],
+      "alasanHots": "Membangun bentuk umum dari struktur sambungan dan menolak kecocokan satu data saja."
+    },
+    {
+      "kode": 1415,
+      "level": "C4",
+      "signature": "aljabar-diskon-perbarang",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Benar karena diskon cukup ditulis satu kali.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ini model diskon satu transaksi, bukan tiap barang."
+        },
+        {
+          "opsi": "B",
+          "teks": "Seharusnya 3(x−5.000)=3x−15.000 karena diskon berlaku per barang.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: tiga harga setelah diskon dijumlahkan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Seharusnya x−15.000 karena hanya diskonnya yang dikalikan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: harga tiga barang tetap 3x."
+        },
+        {
+          "opsi": "D",
+          "teks": "Seharusnya 3x+15.000 karena tanda kurung menambah biaya.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: diskon mengurangi, bukan menambah."
+        }
+      ],
+      "alasanHots": "Mengevaluasi kecocokan model aljabar dengan lingkup diskon per unit."
+    },
+    {
+      "kode": 1416,
+      "level": "C4",
+      "signature": "aljabar-kuadrat-sukusilang",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pada x=0 kedua ruas 9, jadi klaim selalu benar.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: satu titik cocok tidak cukup membuktikan semua x."
+        },
+        {
+          "opsi": "B",
+          "teks": "Perkalian (x+3)(x+3) memunculkan dua suku 3x sehingga selisih ruas 6x.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: dua hasil kali silang masing-masing 3x."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pangkat dua selalu boleh dibagikan pada penjumlahan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: aturan itu berlaku untuk perkalian, bukan penjumlahan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Klaim salah hanya karena konstanta 9 seharusnya 6.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3²=9 sudah benar; yang hilang adalah 6x."
+        }
+      ],
+      "alasanHots": "Menganalisis sumber suku silang dan membedakan identitas dari kesamaan khusus."
+    },
+    {
+      "kode": 1417,
+      "level": "C4",
+      "signature": "aljabar-paritas-produkberurutan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Benar pada x=2 dan x=3, jadi berlaku umum.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: beberapa contoh tidak membuktikan klaim universal."
+        },
+        {
+          "opsi": "B",
+          "teks": "x²−x=x(x−1), produk dua bilangan berurutan yang salah satunya genap.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: salah satu dari x dan x−1 pasti kelipatan 2."
+        },
+        {
+          "opsi": "C",
+          "teks": "x² dan x selalu genap secara terpisah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=3 memberi x dan x² keduanya ganjil."
+        },
+        {
+          "opsi": "D",
+          "teks": "Semua hasil pengurangan dua bilangan bulat selalu genap.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3−2=1 adalah penyangkal."
+        }
+      ],
+      "alasanHots": "Memilih bukti umum berbasis pemfaktoran dan paritas, bukan uji angka terbatas."
+    },
+    {
+      "kode": 1418,
+      "level": "C4",
+      "signature": "aljabar-keliling-setengah",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Ia hanya menghitung panjang+lebar; keliling seharusnya 2(2x+3)=4x+6.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2[(x+5)+(x−2)]=4x+6."
+        },
+        {
+          "opsi": "B",
+          "teks": "Ia salah mengurangkan 5 dan 2; keliling seharusnya 2x+7.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 5+(−2)=3 sudah benar."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak salah, keliling selalu jumlah dua sisi berdekatan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: dua sisi lainnya belum dihitung."
+        },
+        {
+          "opsi": "D",
+          "teks": "Keliling seharusnya (x+5)(x−2).",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: hasil kali sisi adalah luas."
+        }
+      ],
+      "alasanHots": "Menganalisis kesalahan model geometri dan mengenali kuantitas yang sebenarnya dihitung."
+    },
+    {
+      "kode": 1419,
+      "level": "C4",
+      "signature": "aljabar-pecahan-faktorversussuku",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Keduanya benar karena x boleh dicoret di mana saja.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pencoretan bukan operasi terhadap satu suku saja."
+        },
+        {
+          "opsi": "B",
+          "teks": "Hanya Tika benar; pembatalan memerlukan faktor x pada seluruh pembilang.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: faktor persekutuan seluruh pembilang dapat dibatalkan untuk x≠0."
+        },
+        {
+          "opsi": "C",
+          "teks": "Hanya Rino benar karena konstanta tidak terpengaruh pembagian.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3 juga dibagi x."
+        },
+        {
+          "opsi": "D",
+          "teks": "Keduanya salah karena bentuk pecahan tidak dapat disederhanakan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: bentuk pertama sah difaktorkan dan disederhanakan."
+        }
+      ],
+      "alasanHots": "Membandingkan syarat pembatalan faktor dengan pencoretan pada penjumlahan."
+    },
+    {
+      "kode": 1420,
+      "level": "C4",
+      "signature": "aljabar-pagar-selisih-invarian",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "P lebih mahal 2 juta, karena P−Q=2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 7x+8−(7x+6)=2."
+        },
+        {
+          "opsi": "B",
+          "teks": "Q lebih mahal 2 juta, karena 8−6=2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta P yang lebih tinggi, bukan Q."
+        },
+        {
+          "opsi": "C",
+          "teks": "Biaya sama saat x besar karena suku tetap dapat diabaikan dalam persamaan tepat.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: selisih tetap 2 meski relatif kecil pada x besar."
+        },
+        {
+          "opsi": "D",
+          "teks": "P−Q=x+2 sehingga selisih bergantung x.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: suku 7x habis seluruhnya."
+        }
+      ],
+      "alasanHots": "Menganalisis invariansi selisih biaya melalui kesamaan koefisien variabel."
+    },
+    {
+      "kode": 1421,
+      "level": "C4",
+      "signature": "aljabar-identitas-parameter",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pilih x=0 saja; itu menentukan a dan b sekaligus.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=0 hanya memberi 6=3b dan tidak memuat a."
+        },
+        {
+          "opsi": "B",
+          "teks": "Samakan koefisien x dan konstanta sehingga a=6 dan b=2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kedua komponen bentuk linear harus cocok."
+        },
+        {
+          "opsi": "C",
+          "teks": "Ambil a=3 dan b=6 karena angka luar tidak didistribusikan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: distribusi mengalikan 2x dan b dengan 3."
+        },
+        {
+          "opsi": "D",
+          "teks": "Karena ada dua parameter, tidak mungkin ada identitas.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a=6,b=2 memberi identitas yang sah."
+        }
+      ],
+      "alasanHots": "Menilai syarat identitas dan kecukupan informasi untuk membandingkan koefisien."
+    },
+    {
+      "kode": 1422,
+      "level": "C4",
+      "signature": "aljabar-mosaik-kelompok",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Keduanya identik karena sama-sama memuat 3n.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: konstanta 2 dan 3 berbeda."
+        },
+        {
+          "opsi": "B",
+          "teks": "M benar; N menghitung satu ubin tambahan karena kelompok merah hanya n.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: N−M=1 sesuai kelebihan pada kelompok merah."
+        },
+        {
+          "opsi": "C",
+          "teks": "N benar; semua kelompok pasti sama besar.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: informasi menyebut kelompok merah n, bukan n+1."
+        },
+        {
+          "opsi": "D",
+          "teks": "M lebih besar dari N sebesar 1.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: M−N=−1, bukan +1."
+        }
+      ],
+      "alasanHots": "Mencocokkan komponen model dengan struktur kelompok dan melacak kelebihan hitung."
+    },
+    {
+      "kode": 1423,
+      "level": "C4",
+      "signature": "aljabar-bukti-identitas-langkah",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Distribusi memberi 2x+8+3x−3.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2×4=8 dan 3×(−1)=−3."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penggabungan suku memberi 5x+5.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2x+3x=5x dan 8−3=5."
+        },
+        {
+          "opsi": "C",
+          "teks": "Cukup menguji x=1 untuk membuktikan semua x.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kecocokan satu nilai masih bisa terjadi untuk bentuk berbeda."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kesamaan koefisien dan konstanta kedua bentuk linear membuktikan identitas.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: dua bentuk linear dengan koefisien dan konstanta sama identik."
+        }
+      ],
+      "alasanHots": "Memilah bukti simbolik yang umum dari pengujian contoh yang tidak mencukupi."
+    },
+    {
+      "kode": 1424,
+      "level": "C4",
+      "signature": "aljabar-paritas-4nplus2",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Nilainya selalu genap karena 4n+2=2(2n+1).",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2n+1 bilangan bulat, sehingga faktor 2 menjamin genap."
+        },
+        {
+          "opsi": "B",
+          "teks": "Nilainya tidak pernah kelipatan 4.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: sisa pembagian 4 adalah 2."
+        },
+        {
+          "opsi": "C",
+          "teks": "Nilainya selalu positif.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: n=−1 memberi −2."
+        },
+        {
+          "opsi": "D",
+          "teks": "Setengah nilainya selalu ganjil.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (4n+2)/2=2n+1 ganjil."
+        }
+      ],
+      "alasanHots": "Menurunkan sifat umum dari struktur faktor dan menguji klaim tanda dengan domain bulat."
+    },
+    {
+      "kode": 1425,
+      "level": "C4",
+      "signature": "aljabar-kuadrat-kondisi-valid",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Selisih ruas kiri dan kanan adalah 2ab.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: suku silang total 2ab."
+        },
+        {
+          "opsi": "B",
+          "teks": "Persamaan benar jika a=0 atau b=0.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: salah satu nol membuat 2ab=0."
+        },
+        {
+          "opsi": "C",
+          "teks": "Persamaan benar untuk semua a=b.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a=b=1 memberi 4≠2."
+        },
+        {
+          "opsi": "D",
+          "teks": "a=b=1 merupakan contoh penyangkal.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: ruas kiri 4 dan kanan 2."
+        }
+      ],
+      "alasanHots": "Membedakan identitas universal, kondisi khusus benar, dan contoh penyangkal."
+    },
+    {
+      "kode": 1426,
+      "level": "C4",
+      "signature": "aljabar-rombongan-biayatetap",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Menambah satu siswa menaikkan biaya Rp15.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: T(n+1)−T(n)=15.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "Dua pengantar harus menambah Rp30.000 pada model.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pengantar dinyatakan gratis."
+        },
+        {
+          "opsi": "C",
+          "teks": "Menggabungkan dua rombongan dengan total siswa sama dapat menghemat Rp50.000 biaya tetap.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 100.000 biaya tetap menjadi 50.000."
+        },
+        {
+          "opsi": "D",
+          "teks": "Biaya rata-rata per siswa adalah 15.000+50.000/n untuk n>0.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: membagi seluruh total dengan n memberi bentuk tersebut."
+        }
+      ],
+      "alasanHots": "Menganalisis biaya marginal, penggabungan kelompok, dan rata-rata dari satu model berbiaya tetap."
+    },
+    {
+      "kode": 1427,
+      "level": "C4",
+      "signature": "aljabar-kurung-selisihkonstan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tanda negatif di depan kurung harus mengubah kedua tanda di dalamnya.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: −(2x−5)=−2x+5."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pengurangan koefisien x menjadi 4x sudah benar.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 6−2=4."
+        },
+        {
+          "opsi": "C",
+          "teks": "Konstanta hasil yang benar adalah +5.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: mengurangkan −5 memberi +5."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kesalahan Nisa hilang untuk suatu nilai x tertentu.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: (4x+5)−(4x−5)=10 untuk semua x."
+        }
+      ],
+      "alasanHots": "Melokalisasi kesalahan dan membuktikan apakah perbedaan dapat hilang pada nilai khusus."
+    },
+    {
+      "kode": 1428,
+      "level": "C4",
+      "signature": "aljabar-persegi-strip",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Luas baru adalah x²+4x+4.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pengembangan kuadrat memberi tiga suku."
+        },
+        {
+          "opsi": "B",
+          "teks": "Tambahan luas selalu 4 cm² jika x dalam cm.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ada tambahan 4x selain 4."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tambahan luas dapat dimodelkan sebagai dua strip berluas 2x dan satu sudut berluas 4.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2x+2x+4=4x+4."
+        },
+        {
+          "opsi": "D",
+          "teks": "Tambahan luas bertambah ketika x bertambah.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: koefisien perubahan terhadap x adalah 4 positif."
+        }
+      ],
+      "alasanHots": "Menghubungkan pengembangan simbolik dengan dekomposisi geometris dan pola pertumbuhan."
+    },
+    {
+      "kode": 1429,
+      "level": "C4",
+      "signature": "aljabar-domain-selisihkuadrat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "F dapat disederhanakan menjadi x+2 pada domain asal.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: faktor x−2 dapat dibatalkan untuk x≠2."
+        },
+        {
+          "opsi": "B",
+          "teks": "F semula terdefinisi di x=2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: penyebut nol di x=2."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pemfaktoran pembilang yang relevan adalah (x−2)(x+2).",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: selisih kuadrat x²−2²."
+        },
+        {
+          "opsi": "D",
+          "teks": "Setelah penyederhanaan, pembatas x≠2 tetap diperlukan jika menyatakan fungsi yang sama.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: tanpa pembatas, bentuk baru memiliki satu nilai domain tambahan."
+        }
+      ],
+      "alasanHots": "Menganalisis kesetaraan bentuk beserta domain, bukan hanya pencoretan faktor."
+    },
+    {
+      "kode": 1430,
+      "level": "C4",
+      "signature": "aljabar-duamodel-selisih",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "P−Q=a−b.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (3−2)a+(2−3)b=a−b."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jika a=b maka P=Q.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: a−b=0."
+        },
+        {
+          "opsi": "C",
+          "teks": "P selalu lebih besar daripada Q karena koefisien a pada P lebih besar.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a=0,b=1 memberi P=2<Q=3."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika a bertambah 1 dan b tetap, selisih P−Q bertambah 1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (a+1−b)−(a−b)=1."
+        }
+      ],
+      "alasanHots": "Menganalisis pengaruh dua variabel dan kondisi kesamaan melalui selisih simbolik."
+    },
+    {
+      "kode": 1431,
+      "level": "C5",
+      "signature": "aljabar-program-bukti-universal",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tiga uji selalu cukup untuk program apa pun.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: bentuk lain bisa cocok di tiga titik tetapi berbeda di titik lain."
+        },
+        {
+          "opsi": "B",
+          "teks": "Selisih kuadrat memberi P=[(x+1)−x][(x+1)+x]=2x+1 secara identik.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: faktor pertama 1 dan kedua 2x+1 untuk setiap real."
+        },
+        {
+          "opsi": "C",
+          "teks": "Karena x selalu positif dalam semua pengujian, klaim semua real terbukti.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: uji positif tidak mencakup seluruh real."
+        },
+        {
+          "opsi": "D",
+          "teks": "Karena kedua program memiliki banyak simbol yang sama.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kemiripan simbol tidak membuktikan kesamaan fungsi."
+        }
+      ],
+      "alasanHots": "Mengevaluasi kekuatan pengujian empiris dibanding bukti identitas melalui struktur selisih kuadrat."
+    },
+    {
+      "kode": 1432,
+      "level": "C5",
+      "signature": "aljabar-linear-duatitik-cukup",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Klaim sah karena x=0 menentukan b=3, lalu x=2 menentukan a=2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: b=3 dan 2a+3=7 memberi a=2."
+        },
+        {
+          "opsi": "B",
+          "teks": "Klaim salah karena berapa pun banyak titik tidak pernah membuktikan kesamaan bentuk linear.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: dua titik berbeda cukup untuk bentuk linear."
+        },
+        {
+          "opsi": "C",
+          "teks": "Klaim sah untuk semua bentuk, termasuk bentuk kuadrat atau kubik, hanya dari dua titik.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: tambahan x(x−2) tidak mengubah dua titik itu tetapi mengubah fungsi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Hanya b diketahui; a tidak dapat ditentukan dari x=2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: dengan b diketahui, persamaan pada x=2 menentukan a."
+        }
+      ],
+      "alasanHots": "Menilai kecukupan bukti dengan memperhatikan kelas bentuk yang dibatasi, bukan aturan uji titik secara mutlak."
+    },
+    {
+      "kode": 1433,
+      "level": "C5",
+      "signature": "aljabar-taman-kompensasi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Benar karena keliling kedua bangun sama.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: keduanya berkeliling 4x, namun luas berbeda."
+        },
+        {
+          "opsi": "B",
+          "teks": "Salah; (x+4)(x−4)=x²−16 sehingga luas taman selalu kurang 16 satuan luas.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: identitas selisih kuadrat memberi kekurangan tetap 16."
+        },
+        {
+          "opsi": "C",
+          "teks": "Salah; luas taman lebih besar 16 karena 4² positif.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: hasil kali 4×(−4) negatif."
+        },
+        {
+          "opsi": "D",
+          "teks": "Selisih luas bergantung pada 8x.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: +4x dan −4x saling menghapus."
+        }
+      ],
+      "alasanHots": "Mengevaluasi argumen kompensasi ukuran dan membedakan invariansi keliling dari perubahan luas."
+    },
+    {
+      "kode": 1434,
+      "level": "C5",
+      "signature": "aljabar-rasional-bukti-urutan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pembilang A lebih besar, jadi pasti benar tanpa memeriksa penyebut.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: perbandingan pembilang saja umumnya tidak cukup jika penyebut berbeda."
+        },
+        {
+          "opsi": "B",
+          "teks": "A−B=((x+1)²−x²)/(x(x+1))=(2x+1)/(x(x+1))>0.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2x+1>0 dan x(x+1)>0."
+        },
+        {
+          "opsi": "C",
+          "teks": "A−B=1 karena semua x boleh dicoret pada penjumlahan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: misalnya x=1 memberi selisih 3/2, bukan 1."
+        },
+        {
+          "opsi": "D",
+          "teks": "Cukup menguji x=1 sebab semua x positif mempunyai nilai sama.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: nilai rasio berubah terhadap x dan satu uji tidak membuktikan seluruh domain."
+        }
+      ],
+      "alasanHots": "Memilih pembuktian urutan ekspresi rasional yang memperhitungkan tanda penyebut dan domain."
+    },
+    {
+      "kode": 1435,
+      "level": "C5",
+      "signature": "aljabar-produk-jumlahtetap",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Produk selalu 25 karena perubahan saling menghapus.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: t=1 memberi produk 24."
+        },
+        {
+          "opsi": "B",
+          "teks": "Produk paling besar 25 karena (5+t)(5−t)=25−t²≤25.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: t²≥0 dan t=0 mencapai 25."
+        },
+        {
+          "opsi": "C",
+          "teks": "Produk paling kecil 25 karena t²≥0.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pengurangan kuadrat memberi batas atas, bukan bawah."
+        },
+        {
+          "opsi": "D",
+          "teks": "Produk selalu positif karena jumlah kedua bilangan positif.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: t=6 memberi 11×(−1)=−11."
+        }
+      ],
+      "alasanHots": "Menilai klaim optimasi melalui representasi simetris dan sifat kuadrat nonnegatif."
+    },
+    {
+      "kode": 1436,
+      "level": "C5",
+      "signature": "aljabar-tigaberurutan-sisa",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Karena ada tiga bilangan, jumlah kuadratnya pasti kelipatan 3.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: n=1 memberi 0²+1²+2²=5, bukan kelipatan 3."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah kuadratnya 3n²+2, sehingga sisanya 2 untuk setiap n bulat.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3n² kelipatan 3 dan tambahan 2 menentukan sisa."
+        },
+        {
+          "opsi": "C",
+          "teks": "Jumlah kuadratnya 3n², karena −1 dan +1 hilang termasuk kuadratnya.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: dua konstanta +1 berasal dari kuadrat dan tidak saling menghapus."
+        },
+        {
+          "opsi": "D",
+          "teks": "Uji n=1 sudah membuktikan seluruh bilangan bulat.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: satu contoh hanya mengonfirmasi satu n."
+        }
+      ],
+      "alasanHots": "Mengevaluasi pembuktian sifat sisa pembagian melalui pengembangan umum dan pembatalan suku silang."
+    },
+    {
+      "kode": 1437,
+      "level": "C5",
+      "signature": "aljabar-kuadratlengkap-minimum",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "D≥3 untuk semua x karena kuadrat tidak negatif.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (x−2)²≥0."
+        },
+        {
+          "opsi": "B",
+          "teks": "D=3 hanya jika x=2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kuadrat nol tepat saat x−2=0."
+        },
+        {
+          "opsi": "C",
+          "teks": "D>3 untuk semua x karena ada tambahan 3.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=2 memberi tepat 3."
+        },
+        {
+          "opsi": "D",
+          "teks": "Bentuk x²−4x+7 memiliki nilai minimum yang sama karena identik dengan D.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pengembangan (x−2)²+3=x²−4x+7."
+        }
+      ],
+      "alasanHots": "Menilai batas minimum, kasus kesamaan, dan representasi ekuivalen melalui kuadrat lengkap."
+    },
+    {
+      "kode": 1438,
+      "level": "C5",
+      "signature": "aljabar-selisihkuadrat-implikasi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jika a+b=0 maka a²=b².",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: faktor a+b nol membuat selisih kuadrat nol."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jika a²=b² maka a=b atau a=−b.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (a−b)(a+b)=0 memberi dua kemungkinan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Jika a²=b² maka a=b saja.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a=1,b=−1 memberi kuadrat sama tetapi bilangan berbeda."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika a>b>0 maka a²>b² karena kedua faktor a−b dan a+b positif.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: hasil kali dua faktor positif adalah positif."
+        }
+      ],
+      "alasanHots": "Mengevaluasi implikasi dan implikasi balik serta syarat tanda dari identitas faktor."
+    },
+    {
+      "kode": 1439,
+      "level": "C5",
+      "signature": "aljabar-fungsi-lubang-domain",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "F dan G bernilai sama untuk setiap x≠1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: x²−1=(x−1)(x+1) dan faktor dapat dibatalkan di luar 1."
+        },
+        {
+          "opsi": "B",
+          "teks": "F dan G mempunyai domain yang sama tanpa pembatas tambahan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: domain F mengecualikan 1, domain G tidak."
+        },
+        {
+          "opsi": "C",
+          "teks": "Mengisi nilai F(1)=2 adalah perluasan fungsi, bukan hasil evaluasi pecahan asal.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pecahan asal di 1 menghasilkan 0/0 yang tidak terdefinisi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Uji x=0 saja cukup membuktikan kesamaan pada seluruh domain asal tanpa menggunakan struktur bentuk.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: satu data tidak membuktikan identitas rasional tanpa argumen tambahan."
+        }
+      ],
+      "alasanHots": "Mengevaluasi kesetaraan fungsi, domain, dan status perluasan setelah penyederhanaan."
+    },
+    {
+      "kode": 1440,
+      "level": "C5",
+      "signature": "aljabar-jumlahtetap-duaekstrem",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "a²+b²=72+2t².",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: suku +12t dan −12t saling menghapus."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah kuadrat minimal 72 dan tercapai saat a=b.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2t²≥0 dan t=0 setara a=b=6."
+        },
+        {
+          "opsi": "C",
+          "teks": "Jika a dan b berbeda, jumlah kuadrat masih dapat tepat 72.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a≠b berarti t≠0 sehingga 2t²>0."
+        },
+        {
+          "opsi": "D",
+          "teks": "Syarat jumlah tetap saja menjamin hasil kali ab tidak melebihi 36.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: ab=36−t²≤36 untuk seluruh real t."
+        }
+      ],
+      "alasanHots": "Menganalisis dua ekstrem terkait di bawah kendala jumlah tetap dan syarat tercapainya kesamaan."
+    },
+    {
+      "kode": 1441,
+      "level": "C3",
+      "signature": "linear-persamaan-dasar",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "5",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3×5+5=20."
+        },
+        {
+          "opsi": "B",
+          "teks": "15",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3×15+5=50."
+        },
+        {
+          "opsi": "C",
+          "teks": "25/3",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3×25/3+5=30."
+        },
+        {
+          "opsi": "D",
+          "teks": "−5",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3×(−5)+5=−10."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; penyelesaian persamaan langsung."
+    },
+    {
+      "kode": 1442,
+      "level": "C3",
+      "signature": "linear-pertidaksamaan-positif",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "x<4",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2x<8 setara x<4."
+        },
+        {
+          "opsi": "B",
+          "teks": "x>4",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembagian positif tidak membalik tanda."
+        },
+        {
+          "opsi": "C",
+          "teks": "x<3",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ruas kanan setelah tambah 1 adalah 8, bukan 6."
+        },
+        {
+          "opsi": "D",
+          "teks": "x≤4",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=4 memberi 7<7 yang salah."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; transformasi pertidaksamaan langsung."
+    },
+    {
+      "kode": 1443,
+      "level": "C3",
+      "signature": "linear-pertidaksamaan-negatif",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "x≥−3",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: tanda wajib dibalik saat dibagi negatif."
+        },
+        {
+          "opsi": "B",
+          "teks": "x≤−3",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: −4x≥12 setara x≤−3."
+        },
+        {
+          "opsi": "C",
+          "teks": "x≤3",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas hasil bagi adalah −3, bukan 3."
+        },
+        {
+          "opsi": "D",
+          "teks": "x≥3",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=3 memberi −12≥12 yang salah."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; aturan pembagian negatif."
+    },
+    {
+      "kode": 1444,
+      "level": "C2",
+      "signature": "linear-model-kalimat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "2(x−7)=11",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ini dua kali selisih bilangan dengan 7."
+        },
+        {
+          "opsi": "B",
+          "teks": "2x−7=11",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: urutan operasi sesuai kalimat."
+        },
+        {
+          "opsi": "C",
+          "teks": "x/2−7=11",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x/2 berarti setengah bilangan."
+        },
+        {
+          "opsi": "D",
+          "teks": "2x+7=11",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: kalimat menyebut dikurangi, bukan ditambah."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; menerjemahkan kalimat langsung."
+    },
+    {
+      "kode": 1445,
+      "level": "C3",
+      "signature": "linear-persamaan-sepertiga",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "4/3",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 4 harus dikali 3, bukan dibagi 3."
+        },
+        {
+          "opsi": "B",
+          "teks": "8",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 8/3+2 tidak sama dengan 6."
+        },
+        {
+          "opsi": "C",
+          "teks": "12",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 12/3+2=6."
+        },
+        {
+          "opsi": "D",
+          "teks": "24",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 24/3+2=10."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; persamaan pecahan sederhana."
+    },
+    {
+      "kode": 1446,
+      "level": "C2",
+      "signature": "linear-garisbilangan-terbuka",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "x≥2",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ≥ memasukkan titik 2."
+        },
+        {
+          "opsi": "B",
+          "teks": "x≤2",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: ≤ mengarsir ke kiri dan memasukkan 2."
+        },
+        {
+          "opsi": "C",
+          "teks": "x>2",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: tepat menunjukkan lebih dari 2 tanpa 2."
+        },
+        {
+          "opsi": "D",
+          "teks": "x<2",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: < mengarsir ke kiri."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; membaca representasi garis bilangan."
+    },
+    {
+      "kode": 1447,
+      "level": "C3",
+      "signature": "linear-uji-solusi-batas",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "−1",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3(−1)+2=−1≤11."
+        },
+        {
+          "opsi": "B",
+          "teks": "3",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3×3+2=11."
+        },
+        {
+          "opsi": "C",
+          "teks": "4",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3×4+2=14>11."
+        },
+        {
+          "opsi": "D",
+          "teks": "0",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 3×0+2=2≤11."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; memeriksa keanggotaan solusi."
+    },
+    {
+      "kode": 1448,
+      "level": "C3",
+      "signature": "linear-persamaan-solusiempat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "x+5=9",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 4+5=9."
+        },
+        {
+          "opsi": "B",
+          "teks": "2x−1=7",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2×4−1=7."
+        },
+        {
+          "opsi": "C",
+          "teks": "3x=15",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 3×4=12, bukan 15."
+        },
+        {
+          "opsi": "D",
+          "teks": "10−x=6",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 10−4=6."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; substitusi solusi langsung."
+    },
+    {
+      "kode": 1449,
+      "level": "C3",
+      "signature": "linear-kategori-persamaan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "x−8=1 mempunyai solusi x=9.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 9−8=1."
+        },
+        {
+          "opsi": "B",
+          "teks": "5x=0 mempunyai solusi x=0.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 5×0=0."
+        },
+        {
+          "opsi": "C",
+          "teks": "x+4=4 mempunyai solusi x=4.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 4+4=8, sedangkan solusi yang tepat 0."
+        },
+        {
+          "opsi": "D",
+          "teks": "−x=6 mempunyai solusi x=−6.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: −(−6)=6."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; penyelesaian satu langkah."
+    },
+    {
+      "kode": 1450,
+      "level": "C2",
+      "signature": "linear-kategori-interval",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "−2 termasuk solusi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kesamaan diizinkan oleh ≥."
+        },
+        {
+          "opsi": "B",
+          "teks": "−3 termasuk solusi.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: −3<−2."
+        },
+        {
+          "opsi": "C",
+          "teks": "0 termasuk solusi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 0>−2."
+        },
+        {
+          "opsi": "D",
+          "teks": "Semua bilangan positif termasuk solusi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: setiap bilangan positif lebih besar dari −2."
+        }
+      ],
+      "alasanHots": "Bukan HOTS; mengenali himpunan solusi."
+    },
+    {
+      "kode": 1451,
+      "level": "C4",
+      "signature": "linear-diagnosis-tandabalik",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pembagian −3 harus membalik tanda, sehingga x>−4; x=0 menjadi uji penyangkal jawaban Bayu.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 0<12 benar dan 0<−4 salah."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jawaban Bayu benar karena pembagian tidak pernah mengubah tanda.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: operasi bagi negatif membalik ketaksamaan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Seharusnya x>4 karena tanda negatif di ruas kanan dihapus.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 12/(−3)=−4."
+        },
+        {
+          "opsi": "D",
+          "teks": "Tidak ada solusi karena koefisien x negatif.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=0 adalah salah satu solusi."
+        }
+      ],
+      "alasanHots": "Mendiagnosis kesalahan transformasi dan memvalidasi koreksi memakai contoh penyangkal."
+    },
+    {
+      "kode": 1452,
+      "level": "C4",
+      "signature": "linear-sepeda-biayatetap",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Abaikan biaya awal; 6 jam pasti cukup.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 6 jam berbiaya Rp60.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "Maksimal 4 jam, sebab 12.000+4×8.000=44.000 tetapi 5 jam menjadi 52.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: empat layak, lima tidak; biaya bertambah terhadap jam."
+        },
+        {
+          "opsi": "C",
+          "teks": "Maksimal 5 jam karena selisih Rp2.000 boleh diabaikan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: anggaran adalah batas pasti, bukan taksiran."
+        },
+        {
+          "opsi": "D",
+          "teks": "Maksimal 3 jam karena semua hasil bagi harus dikurangi dua.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: empat jam terbukti masih layak."
+        }
+      ],
+      "alasanHots": "Menganalisis biaya tetap yang diabaikan dan membuktikan optimalitas integer terhadap anggaran."
+    },
+    {
+      "kode": 1453,
+      "level": "C4",
+      "signature": "linear-identitas-semua-solusi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Benar karena ruas akhir nol.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: nol pada kedua ruas bukan penetapan nilai x."
+        },
+        {
+          "opsi": "B",
+          "teks": "Semua x real adalah solusi karena kedua ruas identik; 0=0 tidak membatasi x.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: distribusi kiri tepat sama dengan kanan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak ada solusi karena x menghilang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=1 memberi −4=−4, sehingga setidaknya ada solusi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Hanya x=2 yang membuat tanda kurung nol.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=3 memberi 4=4 juga."
+        }
+      ],
+      "alasanHots": "Menganalisis makna persamaan identitas dan kesalahan interpretasi hasil eliminasi variabel."
+    },
+    {
+      "kode": 1454,
+      "level": "C4",
+      "signature": "linear-kontradiksi-selisih",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "x=3 karena 9−6=3.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=3 memberi 12≠15."
+        },
+        {
+          "opsi": "B",
+          "teks": "Semua x real karena koefisien x sama.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: koefisien sama tetapi konstanta berbeda menimbulkan kontradiksi."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak ada solusi karena selisih kedua ruas selalu −3.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (2x+6)−(2x+9)=−3 untuk seluruh x."
+        },
+        {
+          "opsi": "D",
+          "teks": "x=0 karena variabel hilang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: x=0 memberi 6≠9."
+        }
+      ],
+      "alasanHots": "Membedakan kontradiksi dari identitas melalui invariansi selisih ruas."
+    },
+    {
+      "kode": 1455,
+      "level": "C4",
+      "signature": "linear-lift-kapasitasgabungan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Enam kotak aman karena orang dan kotak dihitung terpisah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: enam kotak memberi 360+108=468 kg."
+        },
+        {
+          "opsi": "B",
+          "teks": "Maksimal 5 kotak; sisa kapasitas 90 kg, dan kotak keenam melampaui batas.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 5×18=90 dan total tepat 450."
+        },
+        {
+          "opsi": "C",
+          "teks": "Maksimal 4 kotak karena batas paling banyak tidak mengizinkan tepat 450.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 'paling banyak' memasukkan batas 450."
+        },
+        {
+          "opsi": "D",
+          "teks": "Tidak ada kotak yang boleh masuk karena lima orang sudah 450 kg.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 5×72=360, bukan 450."
+        }
+      ],
+      "alasanHots": "Menganalisis model kapasitas gabungan dan makna batas inklusif untuk keputusan integer."
+    },
+    {
+      "kode": 1456,
+      "level": "C4",
+      "signature": "linear-usia-ujunginterval",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "12<u≤15, sehingga usia yang diterima 13,14,15.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kedua ujung dan domain bulat ditafsirkan sesuai syarat."
+        },
+        {
+          "opsi": "B",
+          "teks": "12≤u≤15, sehingga usia 12 tetap diterima.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: memasukkan batas bawah yang dilarang."
+        },
+        {
+          "opsi": "C",
+          "teks": "12<u<15, sehingga usia 15 ditolak.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: mengecualikan batas atas yang diizinkan."
+        },
+        {
+          "opsi": "D",
+          "teks": "u≥12 saja karena batas atas tidak penting.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: usia 16 akan diterima padahal melanggar batas atas."
+        }
+      ],
+      "alasanHots": "Menganalisis kesalahan model batas ganda dan konsekuensinya pada peserta yang diterima."
+    },
+    {
+      "kode": 1457,
+      "level": "C4",
+      "signature": "linear-tarif-titikimpas",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pilih A untuk k≤6; pada 6 kg kedua tarif sama.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: selisih A−B=2.000k−12.000≤0 saat k≤6."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pilih A untuk k≥6 sebab biaya awalnya lebih rendah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: untuk k=7, A=38.000>B=36.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "A selalu lebih murah karena 10.000<22.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: mengabaikan biaya tambahan per kg."
+        },
+        {
+          "opsi": "D",
+          "teks": "B selalu lebih murah karena 2.000<4.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: untuk k=1, A=14.000<B=24.000."
+        }
+      ],
+      "alasanHots": "Menganalisis trade-off biaya tetap dan laju untuk membentuk aturan pemilihan tarif."
+    },
+    {
+      "kode": 1458,
+      "level": "C4",
+      "signature": "linear-validitas-kurangvariabel",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Nia benar; operasi yang memuat variabel selalu tidak sah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: operasi simetris dengan 3x sah."
+        },
+        {
+          "opsi": "B",
+          "teks": "Edo benar; mengurangi kedua ruas dengan ekspresi yang sama mempertahankan kesamaan untuk setiap calon x.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (5x+2)−3x=(3x+10)−3x."
+        },
+        {
+          "opsi": "C",
+          "teks": "Edo benar hanya jika x positif.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pengurangan tetap sah untuk x nol atau negatif."
+        },
+        {
+          "opsi": "D",
+          "teks": "Persamaan harus dibagi x terlebih dahulu, meskipun x bisa nol.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembagian x perlu x≠0 dan tidak wajib dilakukan."
+        }
+      ],
+      "alasanHots": "Mengevaluasi validitas transformasi simbolik dan syarat operasinya, bukan hanya menyelesaikan x."
+    },
+    {
+      "kode": 1459,
+      "level": "C4",
+      "signature": "linear-nilai-ratarata-bobot",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Model itu memberi bobot sama pada rata-rata empat nilai dan satu nilai; seharusnya (4×72+s)/5≥75.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: bobot empat nilai lama harus dipertahankan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Model benar karena hanya ada dua jenis data.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: jumlah kelompok bukan jumlah data."
+        },
+        {
+          "opsi": "C",
+          "teks": "Seharusnya (72+s)/5≥75 karena angka 72 sudah total.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 72 adalah rata-rata, bukan total."
+        },
+        {
+          "opsi": "D",
+          "teks": "Target mustahil karena semua nilai lama kurang dari 75 secara individual.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: rata-rata 72 tidak menentukan masing-masing nilai dan s=87 memenuhi target."
+        }
+      ],
+      "alasanHots": "Mendiagnosis kesalahan pembobotan rata-rata dalam model pertidaksamaan target."
+    },
+    {
+      "kode": 1460,
+      "level": "C4",
+      "signature": "linear-strategi-tanpabaginegatif",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tambahkan 2x+6 ke kedua ruas sehingga 6≤2x, lalu x≥3.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: langkah ekuivalen hanya memakai penambahan dan pembagian positif."
+        },
+        {
+          "opsi": "B",
+          "teks": "Hilangkan kedua tanda negatif tanpa membalik ≤ sehingga x≤3.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: menegatifkan kedua ruas harus membalik tanda."
+        },
+        {
+          "opsi": "C",
+          "teks": "Ganti ≤ dengan = karena ruas negatif.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pertidaksamaan tidak boleh dipersempit menjadi hanya batas."
+        },
+        {
+          "opsi": "D",
+          "teks": "Bagi dengan 2 saja dan hilangkan tanda negatif x.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembagian 2 memberi −x≤−3, bukan x≤3."
+        }
+      ],
+      "alasanHots": "Menganalisis strategi alternatif ekuivalen untuk menghindari sumber kesalahan tanda."
+    },
+    {
+      "kode": 1461,
+      "level": "C4",
+      "signature": "linear-lingkup-pembagian",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Saat membagi kedua ruas dengan 2, seluruh ruas kiri harus dibagi sehingga x+4=9.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: operasi diterapkan ke keseluruhan dua ruas."
+        },
+        {
+          "opsi": "B",
+          "teks": "Konstanta 8 tidak boleh pernah dibagi karena bukan variabel.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: setiap suku dalam jumlah ikut dibagi."
+        },
+        {
+          "opsi": "C",
+          "teks": "Ruas kanan tidak boleh dibagi karena 2 berada di kiri.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: untuk ekuivalensi, ruas kanan juga dibagi menjadi 9."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jawaban tetap benar karena semua persamaan boleh mengubah satu suku saja.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: usulan memberi x=1, yang tidak memenuhi persamaan asal."
+        }
+      ],
+      "alasanHots": "Melacak lingkup operasi pembagian dalam transformasi persamaan dan menguji dampaknya."
+    },
+    {
+      "kode": 1462,
+      "level": "C4",
+      "signature": "linear-tangki-cadangan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Maksimal 9 menit, sebab 140−12t≥32 memberi t≤9.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 140−108=32 dan kesamaan diperbolehkan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Maksimal 10 menit karena 10<11.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: setelah 10 menit cadangan di bawah 32."
+        },
+        {
+          "opsi": "C",
+          "teks": "Maksimal 11 menit karena tangki belum kosong.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: belum kosong bukan syarat yang cukup."
+        },
+        {
+          "opsi": "D",
+          "teks": "Harus berhenti saat 8 menit karena tepat 32 L dilarang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: larangan berlaku untuk volume kurang dari 32, bukan sama dengan 32."
+        }
+      ],
+      "alasanHots": "Menganalisis kendala cadangan yang diabaikan dan membedakannya dari kendala tangki kosong."
+    },
+    {
+      "kode": 1463,
+      "level": "C4",
+      "signature": "linear-tiket-anggaran-optimal",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Model 15.000+12.000x≤90.000 sesuai kendala.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: total tidak boleh melebihi anggaran."
+        },
+        {
+          "opsi": "B",
+          "teks": "Enam tiket layak karena total Rp87.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 15.000+72.000=87.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tujuh tiket layak karena hanya harga tiketnya Rp84.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: Rp84.000 belum memasukkan Rp15.000."
+        },
+        {
+          "opsi": "D",
+          "teks": "Enam adalah maksimum karena tujuh memerlukan Rp99.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 99.000>90.000 dan enam masih layak."
+        }
+      ],
+      "alasanHots": "Mengevaluasi model dan bukti optimalitas integer dengan biaya tetap."
+    },
+    {
+      "kode": 1464,
+      "level": "C4",
+      "signature": "linear-pertidaksamaan-identitas",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Penyederhanaan menghasilkan −6≤1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kurangi 3x pada kedua ruas."
+        },
+        {
+          "opsi": "B",
+          "teks": "Semua x real memenuhi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: −6≤1 benar tanpa syarat x."
+        },
+        {
+          "opsi": "C",
+          "teks": "Hanya x≤7/3 yang memenuhi.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas x itu tidak berasal dari transformasi ekuivalen."
+        },
+        {
+          "opsi": "D",
+          "teks": "Menghilangnya x tidak selalu berarti tidak ada solusi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kasus ini justru memiliki seluruh real sebagai solusi."
+        }
+      ],
+      "alasanHots": "Menafsirkan hasil eliminasi variabel dan menilai generalisasi keliru mengenai himpunan solusi."
+    },
+    {
+      "kode": 1465,
+      "level": "C4",
+      "signature": "linear-duastrategi-batasketat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tambahkan x−2 pada kedua ruas sehingga 3>x.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 5−x+x−2>2+x−2 memberi 3>x."
+        },
+        {
+          "opsi": "B",
+          "teks": "Dari −x>−3, kalikan −1 dan balik tanda menjadi x<3.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: perkalian negatif membalik arah."
+        },
+        {
+          "opsi": "C",
+          "teks": "Dari −x>−3, kalikan −1 tanpa membalik tanda sehingga x>3.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: tanda harus dibalik."
+        },
+        {
+          "opsi": "D",
+          "teks": "x=3 tidak termasuk karena menghasilkan 2>2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2>2 adalah salah."
+        }
+      ],
+      "alasanHots": "Membandingkan strategi transformasi dan memverifikasi sifat titik batas."
+    },
+    {
+      "kode": 1466,
+      "level": "C4",
+      "signature": "linear-irisan-integer",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Syarat pertama setara n>4.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2n>8 sehingga n>4."
+        },
+        {
+          "opsi": "B",
+          "teks": "Syarat kedua setara n≤7.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pembagian 3 positif mempertahankan ≤."
+        },
+        {
+          "opsi": "C",
+          "teks": "n=4 diterima karena dekat dengan batas.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 2×4+1=9 tidak lebih dari 9."
+        },
+        {
+          "opsi": "D",
+          "teks": "Nilai yang diizinkan tepat 5,6,7.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: hanya tiga bilangan bulat berada pada irisan."
+        }
+      ],
+      "alasanHots": "Menggabungkan dua kendala dan domain diskret, bukan memperlakukan masing-masing secara terpisah."
+    },
+    {
+      "kode": 1467,
+      "level": "C4",
+      "signature": "linear-kantin-sisaminimum",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Modelnya 7.000+6.000r≤37.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: sisa minimal mengurangi batas belanja."
+        },
+        {
+          "opsi": "B",
+          "teks": "Lima roti memenuhi semua syarat.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: belanja 7.000+30.000=37.000 dan sisa 3.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "Enam roti memenuhi karena 36.000≤40.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: perbandingan itu mengabaikan minuman dan cadangan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengabaikan sisa uang dapat menghasilkan keputusan yang melanggar syarat.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: batas belanja yang benar 37.000, bukan 40.000."
+        }
+      ],
+      "alasanHots": "Menganalisis beberapa komponen pengeluaran dan kendala sisa uang dalam satu keputusan."
+    },
+    {
+      "kode": 1468,
+      "level": "C4",
+      "signature": "linear-duapersamaan-identitas-kontradiksi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Persamaan pertama mempunyai semua x real sebagai solusi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: identitas setelah distribusi."
+        },
+        {
+          "opsi": "B",
+          "teks": "Persamaan kedua tidak mempunyai solusi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: persamaan kedua menyatakan 4=6."
+        },
+        {
+          "opsi": "C",
+          "teks": "Kedua persamaan memiliki solusi sama karena koefisien x sama.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: yang pertama seluruh real, kedua himpunan kosong."
+        },
+        {
+          "opsi": "D",
+          "teks": "Pada persamaan kedua, selisih ruas kiri dan kanan selalu −2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 6x+4−(6x+6)=−2."
+        }
+      ],
+      "alasanHots": "Membandingkan struktur identitas dan kontradiksi serta mengkritik kriteria koefisien yang tidak lengkap."
+    },
+    {
+      "kode": 1469,
+      "level": "C4",
+      "signature": "linear-pecahan-lingkup-kali",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Konstanta 3 di ruas kiri juga harus dikalikan 2.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 2(x/2+3)=x+6."
+        },
+        {
+          "opsi": "B",
+          "teks": "Persamaan yang benar setelah pengalian adalah x+6=14.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: ruas kanan 2×7=14."
+        },
+        {
+          "opsi": "C",
+          "teks": "Usulan siswa menghasilkan x=11, yang memenuhi persamaan asal.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 11/2+3=8,5≠7."
+        },
+        {
+          "opsi": "D",
+          "teks": "Perbaikan menghasilkan x=8 dan dapat diverifikasi melalui substitusi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 8/2+3=7."
+        }
+      ],
+      "alasanHots": "Mendiagnosis lingkup operasi dan menggunakan verifikasi independen untuk menilai hasil."
+    },
+    {
+      "kode": 1470,
+      "level": "C4",
+      "signature": "linear-laba-impas-ketat",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Laba dapat ditulis 10.000q−100.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pendapatan dikurangi seluruh biaya."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pada q=10 usaha tepat impas.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 100.000−100.000=0."
+        },
+        {
+          "opsi": "C",
+          "teks": "Agar laba positif cukup q≥10.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: q=10 memberi nol, bukan positif."
+        },
+        {
+          "opsi": "D",
+          "teks": "Minimal 11 produk harus terjual agar laba positif.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: q=11 memberi laba 10.000 dan q≤10 tidak positif."
+        }
+      ],
+      "alasanHots": "Membedakan impas dari laba ketat dan menerjemahkannya ke batas integer minimum."
+    },
+    {
+      "kode": 1471,
+      "level": "C5",
+      "signature": "linear-panitia-subsidi-cadangan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "16; biaya bersih 60.000+13.000×16=268.000, sedangkan 17 peserta memerlukan 281.000 melebihi batas belanja 268.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 208.000/13.000=16 dan peserta berikutnya melanggar cadangan."
+        },
+        {
+          "opsi": "B",
+          "teks": "18; cukup memakai 300.000/18.000 lalu menambah sponsor.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: mengabaikan biaya tetap serta sisa uang."
+        },
+        {
+          "opsi": "C",
+          "teks": "20; sponsor menghapus seluruh biaya tetap.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: bantuan per peserta tidak menghapus biaya tetap."
+        },
+        {
+          "opsi": "D",
+          "teks": "13; biaya sponsor harus ditambahkan menjadi Rp23.000 per peserta.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: sponsor mengurangi, bukan menambah biaya; 16 peserta terbukti layak."
+        }
+      ],
+      "alasanHots": "Mengintegrasikan subsidi per unit, biaya tetap, cadangan, dan bukti optimalitas integer."
+    },
+    {
+      "kode": 1472,
+      "level": "C5",
+      "signature": "linear-parameter-klasifikasi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jika a≠3 hanya x=2; jika a=3 semua x real.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pemisahan kasus mencakup seluruh nilai parameter."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jika a=3 tidak ada solusi; selain itu semua x real.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a=3 membuat kedua ruas identik, bukan kontradiksi."
+        },
+        {
+          "opsi": "C",
+          "teks": "Untuk setiap a hanya x=2.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pada a=3, x=0 juga memenuhi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika a=0 tidak ada solusi karena faktor kiri nol.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: a=0 memberi 0=3x−6 dengan solusi x=2."
+        }
+      ],
+      "alasanHots": "Mengklasifikasikan perubahan himpunan solusi berdasarkan koefisien parameter yang dapat nol."
+    },
+    {
+      "kode": 1473,
+      "level": "C5",
+      "signature": "linear-rapor-bobot-ambang",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "s=79 cukup karena 0,4×68+0,6×79=74,6 dibulatkan otomatis menjadi 75 meski tidak ada aturan pembulatan.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembulatan tidak dinyatakan dan 74,6<75."
+        },
+        {
+          "opsi": "B",
+          "teks": "Untuk skor ujian bulat minimal 80; syarat tepat adalah 27,2+0,6s≥75, sehingga s≥79⅔.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (75−27,2)/0,6=79⅔, lalu syarat integer memberi 80."
+        },
+        {
+          "opsi": "C",
+          "teks": "Minimal 82 karena tiga tugas harus masing-masing dihitung 40%.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: bobot 40% tidak diterapkan tiga kali; 80 sudah menghasilkan 75,2."
+        },
+        {
+          "opsi": "D",
+          "teks": "Lulus mustahil karena rata-rata tugas di bawah 75.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: s=80 memenuhi dan berada dalam 0–100."
+        }
+      ],
+      "alasanHots": "Mengevaluasi model pembobotan, ambang ketat data asli, dan pembulatan solusi integer tanpa mengada-adakan aturan."
+    },
+    {
+      "kode": 1474,
+      "level": "C5",
+      "signature": "linear-kebijakan-kemasan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Selalu A karena biaya per unit lebih rendah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pada n=30, A=240.000>B=220.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "Selalu B karena biaya tetap lebih rendah.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pada n=60, A=360.000<B=400.000."
+        },
+        {
+          "opsi": "C",
+          "teks": "B untuk 30≤n<40, sama pada n=40, A untuk 40<n≤60.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: selisih positif di bawah 40, nol di 40, negatif di atas 40."
+        },
+        {
+          "opsi": "D",
+          "teks": "A untuk n<40 dan B untuk n>40.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: arah pilihan berlawanan dengan tanda selisih."
+        }
+      ],
+      "alasanHots": "Merancang kebijakan keputusan lengkap dari perubahan tanda selisih dan batas produksi."
+    },
+    {
+      "kode": 1475,
+      "level": "C5",
+      "signature": "linear-jembatan-robust",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "12, memakai bobot minimum peserta.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 12 set dengan peserta terberat memberi 480 kg."
+        },
+        {
+          "opsi": "B",
+          "teks": "8, memakai batas terburuk 4×75+15k≤420 dan menunjukkan 9 set gagal saat semua peserta 75 kg.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: delapan menutup semua kasus, sembilan memiliki contoh melanggar."
+        },
+        {
+          "opsi": "C",
+          "teks": "10, memakai bobot tengah 67,5 kg.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: titik tengah tidak menjamin bobot maksimum."
+        },
+        {
+          "opsi": "D",
+          "teks": "7, karena beban tepat 420 kg selalu dilarang.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: batas 420 diizinkan; delapan terbukti aman."
+        }
+      ],
+      "alasanHots": "Membentuk pertidaksamaan robust dan membuktikan maksimalitas melalui skenario ekstrem yang sah."
+    },
+    {
+      "kode": 1476,
+      "level": "C5",
+      "signature": "linear-baterai-aktivasi",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "12 jam tetap aman karena aktivasi tidak terkait waktu.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: setelah 12 jam tersisa 7 unit, kurang dari 16."
+        },
+        {
+          "opsi": "B",
+          "teks": "Maksimal 10 jam; 100−9−7h≥16 memberi h≤75/7, dan 11 jam menyisakan 14 unit.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 10 jam menyisakan 21, 11 jam menyisakan 14."
+        },
+        {
+          "opsi": "C",
+          "teks": "Maksimal 9 jam karena cadangan dan aktivasi harus dikurangkan dari jumlah jam.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: unit energi tidak boleh langsung dikurangi dari jam; 10 jam masih aman."
+        },
+        {
+          "opsi": "D",
+          "teks": "Maksimal 11 jam karena 75/7 dibulatkan ke terdekat.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembulatan terdekat dapat melanggar pertidaksamaan kapasitas."
+        }
+      ],
+      "alasanHots": "Mengevaluasi pengabaian konsumsi tetap, konsistensi satuan, dan arah pembulatan keputusan diskret."
+    },
+    {
+      "kode": 1477,
+      "level": "C5",
+      "signature": "linear-parameter-pembagi-nol",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jika m≠2, satu-satunya solusi x=1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: pembagian oleh koefisien tidak nol memberi 1."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jika m=2, semua x real memenuhi.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 0=0 berlaku untuk seluruh x."
+        },
+        {
+          "opsi": "C",
+          "teks": "Membagi kedua ruas dengan m−2 tanpa pemisahan kasus membuktikan x=1 untuk semua m.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: pembagi nol saat m=2 membuat langkah tidak sah dan membuang solusi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Tidak ada nilai m yang menyebabkan himpunan solusi kosong.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: x=1 selalu memenuhi, apa pun m."
+        }
+      ],
+      "alasanHots": "Mengevaluasi pembagian parameter dan mengklasifikasikan semua kasus tanpa kehilangan solusi."
+    },
+    {
+      "kode": 1478,
+      "level": "C5",
+      "signature": "linear-laba-kapasitas-kelayakan",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kendala laba adalah 5.000q−80.000≥45.000.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: (14.000−9.000)q−80.000≥45.000."
+        },
+        {
+          "opsi": "B",
+          "teks": "Nilai q yang memenuhi seluruh syarat adalah bilangan bulat 25 sampai 30.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 125.000/5.000=25 dan q≤30."
+        },
+        {
+          "opsi": "C",
+          "teks": "q=24 cukup karena pendapatan sudah melebihi biaya tetap.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: laba q=24 hanya Rp40.000, di bawah target."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika kapasitas diturunkan menjadi 24, target mustahil tercapai.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: q≥25 dan q≤24 tidak memiliki irisan."
+        }
+      ],
+      "alasanHots": "Mengintegrasikan model laba, target minimum, dan kapasitas untuk menilai kelayakan serta perubahan kendala."
+    },
+    {
+      "kode": 1479,
+      "level": "C5",
+      "signature": "linear-parameter-tigakasus-tanda",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jika a>1 maka solusinya x≤1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: a−1 positif sehingga arah tetap."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jika a<1 maka solusinya x≥1.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: a−1 negatif sehingga arah berbalik."
+        },
+        {
+          "opsi": "C",
+          "teks": "Jika a=1 maka tidak ada solusi karena koefisien x nol.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: 0≤0 benar untuk semua x real."
+        },
+        {
+          "opsi": "D",
+          "teks": "x=1 memenuhi untuk setiap nilai a.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: kedua ruas menjadi a−1 sehingga kesamaan berlaku."
+        }
+      ],
+      "alasanHots": "Mengklasifikasikan solusi pertidaksamaan parameter menurut tanda koefisien dan kasus degenerat."
+    },
+    {
+      "kode": 1480,
+      "level": "C5",
+      "signature": "linear-perpustakaan-kendalaaktif",
+      "jenisTelaah": "Telaah editorial matematis per opsi; pemeriksaan otomatis konsistensi terhadap matriks keputusan independen",
+      "opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kendala anggaran memberi n≤13.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: 91.000/7.000=13."
+        },
+        {
+          "opsi": "B",
+          "teks": "Gabungan kendala memberi maksimal 12 kotak.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: irisan n≤13 dan n≤12 adalah n≤12 untuk n nonnegatif."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tiga belas kotak memenuhi seluruh kendala karena menghabiskan tepat Rp116.000.",
+          "hasilTelaah": "Salah",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Salah: anggaran terpenuhi tetapi kapasitas kurir 12 dilanggar."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika kapasitas kurir dinaikkan menjadi 15, maksimum yang layak menjadi 13 kotak.",
+          "hasilTelaah": "Benar",
+          "sesuaiKunci": true,
+          "alasanMatematis": "Benar: irisan batas 13 dan 15 memberi 13, dan 14 memerlukan 123.000 melebihi batas belanja."
+        }
+      ],
+      "alasanHots": "Menilai kelayakan multikendala dan perubahan kendala aktif, bukan hanya menghitung batas tunggal."
+    }
+  ]
+}

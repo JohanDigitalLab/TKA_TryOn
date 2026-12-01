@@ -1,0 +1,2609 @@
+{
+  "questions": [
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "PENGUMUMAN LOKET FESTIVAL BACA\nLayanan | Waktu | Meja\nPenukaran tiket | 08.00–09.30 | Utara\nPeminjaman alat dengar | 09.00–12.00 | Timur\nPengambilan sertifikat | 13.00–14.00 | Selatan\nCatatan: Semua waktu adalah WIB pada Sabtu yang sama.",
+      "pertanyaan": "Nisa ingin mengambil sertifikat pada waktu yang tercantum. Informasi mana yang harus ia ikuti?",
+      "options": [
+        "Pukul 09.15 di meja Utara.",
+        "Pukul 13.30 di meja Selatan.",
+        "Pukul 11.00 di meja Timur.",
+        "Pukul 12.30 di meja Selatan."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Cocokkan jenis layanan dengan kolom waktu dan meja pada baris yang sama.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS: menemukan pasangan waktu dan tempat yang tertulis langsung dalam tabel.",
+      "pembahasan": "Sertifikat dilayani pukul 13.00–14.00 di meja Selatan. Pukul 13.30 berada dalam rentang itu.",
+      "option_review": [
+        "A: 09.15/Utara milik tiket, bukan sertifikat.",
+        "B: 13.30 berada dalam 13.00–14.00 dan meja Selatan sesuai.",
+        "C: 11.00/Timur adalah layanan alat dengar.",
+        "D: 12.30 mendahului awal layanan sertifikat."
+      ],
+      "telaah_hots": "Jam sertifikat 13.00–14.00 dan meja Selatan cukup dicocokkan langsung; C2 non-HOTS layak untuk mudah."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "DIAGRAM PIKTOGRAM USULAN RUBRIK MAJALAH KELAS\nLegenda: setiap ● mewakili 2 usulan; satu siswa mengirim satu usulan.\nCerpen: ●●●\nWawancara: ●●●●●\nKomik: ●●●●\nPuisi: ●●",
+      "pertanyaan": "Rubrik manakah yang memperoleh usulan terbanyak?",
+      "options": [
+        "Cerpen.",
+        "Komik.",
+        "Puisi.",
+        "Wawancara."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Bandingkan jumlah lambang; semua lambang memiliki nilai yang sama.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS: mengenali kategori dengan simbol terbanyak menggunakan satu legenda.",
+      "pembahasan": "Wawancara memiliki lima lambang, lebih banyak daripada rubrik lain. Lima lambang berarti sepuluh usulan.",
+      "option_review": [
+        "A: Cerpen hanya 3 simbol atau 6 usulan.",
+        "B: Komik 4 simbol atau 8 usulan, di bawah Wawancara.",
+        "C: Puisi 2 simbol atau 4 usulan, paling sedikit.",
+        "D: Wawancara 5 simbol atau 10 usulan, maksimum."
+      ],
+      "telaah_hots": "Lima simbol Wawancara mengungguli empat, tiga, dan dua simbol; memilih maksimum ini pemahaman literal, bukan HOTS."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "KATALOG MINI PAMERAN ARSIP\nBenda | Tahun pembuatan | Letak\nSurat undangan | 1978 | Lemari A\nPeta kampung | 1965 | Lemari C\nFoto jembatan | 1982 | Lemari B\nPoster pasar | 1971 | Lemari D\nKeterangan: Tahun adalah tahun pembuatan benda, bukan tahun benda diterima museum.",
+      "pertanyaan": "Di mana pengunjung dapat menemukan benda dengan tahun pembuatan paling awal?",
+      "options": [
+        "Lemari C.",
+        "Lemari A.",
+        "Lemari D.",
+        "Lemari B."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Temukan tahun paling kecil, lalu baca letak pada baris itu.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C3",
+      "bukti_hots": "Non-HOTS: menerapkan urutan tahun dan membaca lokasi tanpa mengevaluasi bukti.",
+      "pembahasan": "Tahun paling awal adalah 1965 pada peta kampung. Letaknya di Lemari C.",
+      "option_review": [
+        "A: Peta 1965 berada di C dan paling tua.",
+        "B: Surat 1978 di A lebih baru daripada peta.",
+        "C: Poster 1971 di D bukan tahun paling awal.",
+        "D: Foto 1982 di B justru paling baru."
+      ],
+      "telaah_hots": "Mencari 1965 lalu Lemari C hanya penerapan urutan tahun; dua langkah rutin tidak menjadi C4."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "PETA ALUR PENGIRIMAN TULISAN\nNaskah diterima → Pemeriksaan kelengkapan\nJika lengkap → Penyuntingan → Persetujuan penulis → Terbit\nJika belum lengkap → Dikembalikan kepada penulis → Naskah dilengkapi → Pemeriksaan kelengkapan\nLegenda: panah menunjukkan urutan proses, bukan lama pengerjaan.",
+      "pertanyaan": "Menurut alur, apa tahap tepat setelah penyuntingan?",
+      "options": [
+        "Naskah diterima.",
+        "Terbit.",
+        "Persetujuan penulis.",
+        "Pemeriksaan kelengkapan."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Ikuti satu panah yang keluar dari tahap penyuntingan.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS: membaca urutan eksplisit pada diagram alir.",
+      "pembahasan": "Panah dari penyuntingan mengarah ke persetujuan penulis. Penerbitan berlangsung sesudah persetujuan itu.",
+      "option_review": [
+        "A: Penerimaan adalah awal, bukan sesudah penyuntingan.",
+        "B: Terbit masih didahului persetujuan.",
+        "C: Persetujuan penulis merupakan tujuan panah langsung.",
+        "D: Pemeriksaan mendahului penyuntingan."
+      ],
+      "telaah_hots": "Satu panah Penyuntingan ke Persetujuan penulis dapat dibaca tanpa rekonstruksi cabang; C2 sesuai."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "JADWAL MOBIL PERPUSTAKAAN KELILING\nHari | Lokasi | Jam layanan WIB\nSelasa | Balai Melati | 09.00–11.00\nRabu | Lapangan Kenari | 13.00–15.00\nJumat | Pos Anggrek | 09.00–11.00\nSabtu | Taman Jati | 15.00–17.00\nCatatan: Pengembalian buku dapat dilakukan di semua lokasi selama jam layanan.",
+      "pertanyaan": "Damar hanya dapat mengembalikan buku pada Rabu pukul 14.00. Lokasi mana yang sesuai?",
+      "options": [
+        "Balai Melati.",
+        "Lapangan Kenari.",
+        "Pos Anggrek.",
+        "Taman Jati."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Cari baris Rabu dan periksa apakah pukul 14.00 termasuk jam layanan.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C3",
+      "bukti_hots": "Non-HOTS: menerapkan jadwal eksplisit pada kebutuhan waktu tokoh.",
+      "pembahasan": "Pada Rabu mobil berada di Lapangan Kenari pukul 13.00–15.00. Pukul 14.00 termasuk rentang tersebut.",
+      "option_review": [
+        "A: Melati tercatat Selasa.",
+        "B: Kenari melayani Rabu 13.00–15.00, mencakup 14.00.",
+        "C: Anggrek tercatat Jumat.",
+        "D: Jati tercatat Sabtu."
+      ],
+      "telaah_hots": "Rabu pukul 14.00 dicocokkan dengan interval 13.00–15.00; C3 rutin diperbolehkan pada mudah."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "DIAGRAM BATANG TEKS KOLEKSI AUDIO CERITA\nSatuan: judul; setiap █ = 5 judul.\nPetualangan | ████\nKeluarga | ██\nHumor | ███\nLegenda daerah | █████\nKeterangan: Diagram hanya memuat judul yang sudah dapat dipinjam.",
+      "pertanyaan": "Informasi mana yang sesuai dengan batang Humor?",
+      "options": [
+        "Tersedia 3 judul humor.",
+        "Tersedia 10 judul humor.",
+        "Tersedia 20 judul humor.",
+        "Tersedia 15 judul humor."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Gunakan nilai setiap blok dalam legenda, bukan hanya jumlah blok.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C3",
+      "bukti_hots": "Non-HOTS: menggunakan skala diagram yang langsung dinyatakan.",
+      "pembahasan": "Batang Humor terdiri atas tiga blok. Setiap blok bernilai lima judul sehingga tersedia lima belas judul humor.",
+      "option_review": [
+        "A: 3 adalah jumlah blok, bukan judul.",
+        "B: 10 setara 2 blok Keluarga.",
+        "C: 20 setara 4 blok Petualangan.",
+        "D: 3 × 5 menghasilkan 15 judul Humor."
+      ],
+      "telaah_hots": "Tiga blok Humor dikalikan lima judul per blok; ini penggunaan legenda C3, bukan analisis."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "DAFTAR BARANG TEMUAN DI RUANG TATA USAHA\nBarang | Lokasi ditemukan | Hari ditemukan\nBotol biru | Kantin | Senin\nPayung hitam | Gerbang | Selasa\nKotak pensil | Kantin | Rabu\nTopi putih | Lapangan | Senin\nCatatan: Daftar mencatat lokasi penemuan, bukan lokasi barang disimpan sekarang.",
+      "pertanyaan": "Pilih semua barang yang ditemukan di kantin.",
+      "options": [
+        "Botol biru.",
+        "Payung hitam.",
+        "Kotak pensil.",
+        "Topi putih."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Baca kolom lokasi ditemukan untuk setiap barang.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS: mengambil dua informasi lokasi yang tertulis langsung.",
+      "pembahasan": "Botol biru dan kotak pensil sama-sama tercatat ditemukan di kantin. Dua barang lain ditemukan di gerbang dan lapangan.",
+      "option_review": [
+        "A: Botol biru ditemukan di Kantin pada Senin.",
+        "B: Payung ditemukan di Gerbang.",
+        "C: Kotak pensil ditemukan di Kantin pada Rabu.",
+        "D: Topi ditemukan di Lapangan."
+      ],
+      "telaah_hots": "Dua baris berlokasi Kantin ditemukan langsung; format jawaban jamak tidak mengubah C2 menjadi HOTS."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "MENU SUDUT BACA AKHIR PEKAN\nKegiatan | Sasaran | Biaya\nDongeng pagi | Usia 6–9 tahun | Gratis\nBaca puisi | Semua usia | Gratis\nKelas sampul | Usia 12–15 tahun | Rp10.000\nTukar buku | Semua usia | Gratis\nKeterangan: Gratis berarti tidak ada biaya pendaftaran kegiatan.",
+      "pertanyaan": "Pilih semua kegiatan yang tidak mengenakan biaya pendaftaran.",
+      "options": [
+        "Kelas sampul.",
+        "Dongeng pagi.",
+        "Baca puisi.",
+        "Tukar buku."
+      ],
+      "kunci": "B,C,D",
+      "categories": [],
+      "clue": "Fokus pada kolom biaya, bukan pada sasaran usia.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS: mengenali tiga entri dengan biaya gratis.",
+      "pembahasan": "Dongeng pagi, baca puisi, dan tukar buku bertanda Gratis. Kelas sampul memiliki biaya Rp10.000.",
+      "option_review": [
+        "A: Kelas sampul berbiaya Rp10.000.",
+        "B: Dongeng pagi bertanda Gratis.",
+        "C: Baca puisi bertanda Gratis, itulah bukti biaya yang relevan.",
+        "D: Tukar buku bertanda Gratis."
+      ],
+      "telaah_hots": "Kolom Gratis menyajikan ketiga jawaban secara eksplisit; usia tidak perlu dianalisis untuk tugas biaya."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "PAPAN RUTE WISATA SEJARAH\nRute | Titik awal | Titik akhir | Lama berjalan\nMerah | Alun-alun | Benteng | 25 menit\nBiru | Museum | Pelabuhan | 40 menit\nHijau | Stasiun | Alun-alun | 15 menit\nKeterangan: Lama berjalan tidak termasuk waktu berhenti.",
+      "pertanyaan": "Tentukan apakah setiap pernyataan sesuai atau tidak sesuai dengan papan rute.",
+      "options": [
+        "Rute Merah berakhir di Benteng.",
+        "Rute Biru dimulai di Museum.",
+        "Rute Hijau memerlukan 15 menit berjalan.",
+        "Rute Merah dimulai di Pelabuhan."
+      ],
+      "kunci": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "categories": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "clue": "Cocokkan nama rute dengan kolom yang disebut dalam setiap pernyataan.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS: memeriksa kecocokan pernyataan dengan sel tabel.",
+      "pembahasan": "Tiga pernyataan pertama menyalin hubungan yang tepat. Rute Merah dimulai di Alun-alun, bukan Pelabuhan.",
+      "option_review": [
+        "A: Merah berakhir di Benteng.",
+        "B: Biru berawal di Museum.",
+        "C: Hijau mencantumkan 15 menit berjalan tanpa berhenti.",
+        "D: Merah berawal di Alun-alun; Pelabuhan akhir Biru."
+      ],
+      "telaah_hots": "Empat pernyataan cukup dicocokkan dengan sel titik awal, akhir, dan durasi; non-HOTS C2 tetap tepat."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "KALENDER PEMELIHARAAN TAMAN SEKOLAH\nHari | Pekerjaan | Penanggung jawab\nSenin | Menyiram bibit | Kelompok A\nRabu | Mengganti label tanaman | Kelompok B\nJumat | Membersihkan jalur | Kelompok C\nCatatan: Pekerjaan pada tabel dilakukan setelah pelajaran terakhir.",
+      "pertanyaan": "Kelompokkan informasi berikut sebagai benar atau salah berdasarkan kalender.",
+      "options": [
+        "Kelompok A mengganti label tanaman.",
+        "Jalur dibersihkan pada Rabu.",
+        "Kelompok B bertugas pada Rabu.",
+        "Semua pekerjaan dilakukan sebelum pelajaran pertama."
+      ],
+      "kunci": {
+        "A": "Salah",
+        "B": "Salah",
+        "C": "Benar",
+        "D": "Salah"
+      },
+      "categories": [
+        "Benar",
+        "Salah"
+      ],
+      "clue": "Periksa pasangan hari, pekerjaan, penanggung jawab, serta catatan waktu.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS: mengidentifikasi kecocokan fakta dan catatan yang eksplisit.",
+      "pembahasan": "Hanya tugas Kelompok B pada Rabu yang tepat. Kelompok A menyiram, jalur dibersihkan Jumat, dan semua pekerjaan dilakukan setelah pelajaran terakhir.",
+      "option_review": [
+        "A: A menyiram bibit, sedangkan label tugas B.",
+        "B: Jalur dibersihkan Jumat, bukan Rabu.",
+        "C: B tercantum pada baris Rabu.",
+        "D: Catatan menyatakan setelah pelajaran terakhir, bukan sebelum pertama."
+      ],
+      "telaah_hots": "Kalender dan catatan sesudah pelajaran terakhir memberikan bukti literal untuk semua kategori; C2 non-HOTS."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "RINGKASAN SURVEI PENGUNJUNG PERPUSTAKAAN\nWaktu pengisian | Responden | Memilih tambahan jam malam\nSenin pagi | 30 orang | 24 orang\nKamis pagi | 20 orang | 16 orang\nCatatan metode: Formulir hanya dibagikan kepada pengunjung dewasa yang hadir pada dua pagi tersebut; tiap orang mengisi sekali.\nDraf berita: 'Mayoritas seluruh warga kelurahan menginginkan perpustakaan buka malam.'",
+      "pertanyaan": "Revisi manakah yang paling menjaga batas informasi survei?",
+      "options": [
+        "Mayoritas warga, termasuk yang tidak pernah berkunjung, meminta jam malam.",
+        "Seluruh pengunjung dewasa perpustakaan telah menyetujui jam malam.",
+        "Mayoritas responden dewasa pada dua pagi pengambilan data memilih tambahan jam malam.",
+        "Warga yang datang sore menolak tambahan jam malam."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Bedakan kelompok yang benar-benar mengisi formulir dari seluruh kelompok yang disebut berita.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi generalisasi dengan menghubungkan jumlah pemilih dan batas perekrutan responden.",
+      "pembahasan": "Pilihan tambahan jam malam dominan di kedua sesi, tetapi sampelnya hanya pengunjung dewasa pada dua pagi. C mempertahankan temuan sekaligus membatasi cakupan.",
+      "option_review": [
+        "A: Tidak ada responden bukan pengunjung yang dapat mewakili klaim ini.",
+        "B: 40 dari 50 bukan seluruh responden, apalagi seluruh pengunjung dewasa.",
+        "C: 24 + 16 dari 30 + 20 adalah mayoritas responden dua pagi itu.",
+        "D: Tidak ada sesi sore dalam metode."
+      ],
+      "telaah_hots": "Dukungan 40 dari 50 responden harus dibaca bersama perekrutan hanya dewasa dua pagi; penilaian cakupan warga memerlukan evaluasi C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "INFOGRAFIK PEMINJAMAN EDISI CETAK\nJudul pada draf: 'Peminjaman bulan kedua melonjak dua kali lipat!'\nAngka tercetak: April 80 transaksi; Mei 90 transaksi.\nSpesifikasi gambar: sumbu tegak dimulai pada 70 transaksi; batang April menjulang 10 satuan dari dasar gambar, batang Mei 20 satuan. Kedua batang sama lebar.\nCatatan: Satu transaksi adalah satu peminjaman; pencatatan kedua bulan memakai aturan sama.",
+      "pertanyaan": "Tanggapan penyunting yang paling tepat terhadap draf itu adalah …",
+      "options": [
+        "Judul menyesatkan karena tinggi tampak dua kali berasal dari dasar 70, bukan jumlah transaksi dua kali.",
+        "Judul tepat karena semua batang yang tingginya dua kali selalu menunjukkan jumlah dua kali.",
+        "Angka Mei harus diubah menjadi 160 agar sesuai dengan gambar.",
+        "Peminjaman tidak dapat dibandingkan sama sekali karena sumbu tidak dimulai dari nol."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Pisahkan tinggi batang yang terlihat dari angka total yang dicantumkan.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menilai klaim visual dengan membandingkan titik awal sumbu dan angka absolut, bukan sekadar menghitung kenaikan.",
+      "pembahasan": "Angka 80 dan 90 tidak menunjukkan pelipatan dua. Tinggi bagian batang yang terlihat menjadi 10 dan 20 karena sumbu dimulai pada 70. Data tetap dapat dibandingkan dengan membaca angka atau skala secara cermat.",
+      "option_review": [
+        "A: Bagian tampak 10 dan 20 berbeda dari total 80 dan 90.",
+        "B: Rasio tinggi tampak tidak sama dengan rasio total bila dasar 70.",
+        "C: Angka 160 tidak berasal dari pencatatan dan tidak boleh menggantikan 90.",
+        "D: Angka berlabel masih memungkinkan perbandingan walaupun sumbu dipotong."
+      ],
+      "telaah_hots": "Hubungan judul dua kali, angka 80/90, dan dasar sumbu 70 harus diuji bersama; C5 representasi, bukan hitung selisih semata."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "LAPORAN KELAS MENULIS ULASAN\nKelas | Peserta dinilai | Ulasan memenuhi rubrik\nIX A | 32 | 24\nIX B | 16 | 14\nCatatan: Jumlah memenuhi rubrik adalah banyak siswa, bukan skor rata-rata. Rubrik kedua kelas sama.\nKomentar panitia: 'Mutu ulasan IX A pasti lebih baik sebab jumlah yang memenuhi rubrik lebih besar.'",
+      "pertanyaan": "Kritik mana yang paling relevan untuk komentar panitia?",
+      "options": [
+        "Komentar pasti benar sebab kelas yang lebih besar selalu menghasilkan tulisan lebih bermutu.",
+        "IX B pasti memiliki skor rata-rata lebih tinggi karena pesertanya lebih sedikit.",
+        "Rubrik kedua kelas harus berbeda karena jumlah kelulusannya berbeda.",
+        "Jumlah peserta berbeda; jumlah yang memenuhi rubrik saja belum membuktikan mutu keseluruhan IX A lebih baik."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Periksa apa yang diukur tabel dan apakah ukuran kelompok sebanding.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi kecukupan indikator mutu dengan membedakan jumlah berhasil, ukuran kelas, dan skor kualitas yang tidak disajikan.",
+      "pembahasan": "IX A memiliki lebih banyak siswa dinilai. Jumlah keberhasilan mentah tidak cukup untuk menetapkan mutu keseluruhan; tabel juga tidak memberikan skor rata-rata. D mengkritik inferensi tanpa membuat klaim baru yang berlebihan.",
+      "option_review": [
+        "A: Besar kelas tidak menentukan mutu tulisan.",
+        "B: Tidak ada skor rata-rata; lebih sedikit peserta tidak membuktikan skor tinggi.",
+        "C: Catatan justru menetapkan rubrik sama.",
+        "D: 24/32 = 75% dan 14/16 = 87,5%; jumlah mentah bukan bukti mutu keseluruhan A lebih baik."
+      ],
+      "telaah_hots": "Jumlah 24 melawan 14 perlu dikritik dengan penyebut 32/16 serta ketiadaan skor mutu; C5 kecukupan indikator."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "CATATAN REDAKSI PODCAST SEKOLAH\nEpisode | Putar hingga akhir | Tanggal terbit\nMengenal kebun | 120 akun | 1 Agustus\nKisah penjaga malam | 80 akun | 8 Agustus\nDialog alumni | 50 akun | 14 Agustus\nCatatan: Semua angka diambil 15 Agustus. Satu akun dihitung sekali per episode. Tidak tersedia data alasan berhenti atau penilaian pendengar.\nUsulan: 'Hapus Dialog alumni karena angka ini membuktikan isinya paling membosankan.'",
+      "pertanyaan": "Alasan terkuat untuk menunda usulan tersebut ialah …",
+      "options": [
+        "Episode terbaru pasti akan menjadi yang paling populer setelah satu hari lagi.",
+        "Lama kesempatan didengar berbeda dan angka selesai mendengar tidak menjelaskan alasan pendengar.",
+        "Satu akun pasti mewakili beberapa pendengar sehingga semua angka harus dibuang.",
+        "Semua episode memiliki isi sama karena diterbitkan oleh redaksi yang sama."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Hubungkan tanggal terbit dengan tanggal pencatatan, lalu periksa apakah ada data tentang alasan pendengar.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengkritik inferensi kualitas isi dari jendela pengamatan yang tidak setara dan indikator perilaku yang terbatas.",
+      "pembahasan": "Dialog alumni baru terbit sehari sebelum pencatatan, sedangkan episode lain memiliki waktu lebih panjang. Selain itu, angka selesai mendengar tidak membuktikan kebosanan. B menilai dua keterbatasan bukti yang nyata.",
+      "option_review": [
+        "A: Tidak ada pola pertumbuhan yang menjamin episode terbaru menyusul.",
+        "B: Dialog alumni baru satu hari; angka tuntas tidak mencatat alasan berhenti.",
+        "C: Aturan satu akun per episode sah untuk unit akun, bukan alasan membuang seluruh tabel.",
+        "D: Penerbit sama tidak menyatakan isi episode identik."
+      ],
+      "telaah_hots": "Tanggal 1, 8, 14 Agustus pada pengambilan 15 Agustus menimbulkan paparan berbeda; alasan kebosanan juga tidak diukur. Dua batas ini mendukung C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "ALUR PEMINJAMAN KAMERA KLUB\nPermohonan → Cek jadwal → Jika tersedia, cek surat izin → Jika sesuai, serahkan kamera.\nJika jadwal bentrok, pilih waktu lain lalu cek jadwal kembali. Surat izin harus mencantumkan tanggal dan jam pemakaian yang dipilih. Perubahan waktu tidak memerlukan surat baru apabila masih berada dalam rentang izin.\nKasus: Izin Raka berlaku Sabtu pukul 08.00–12.00. Permintaan awal pukul 09.00–10.00 bentrok. Pengurus menawarkan pukul 11.00–12.00 atau 13.00–14.00. Keduanya belum diperiksa terhadap pesanan baru. Pengurus ingin langsung menyerahkan kamera pukul 11.00 karena surat Raka sudah lengkap.",
+      "pertanyaan": "Tindakan mana paling sesuai dengan hubungan jadwal dan ruang lingkup izin pada alur?",
+      "options": [
+        "Pilih 11.00–12.00 dan langsung serahkan karena masih dalam rentang izin.",
+        "Pilih 13.00–14.00 dan cukup cek jadwal karena tanggalnya tidak berubah.",
+        "Pilih 11.00–12.00, cek jadwal kembali, lalu cocokkan izin sebelum menyerahkan.",
+        "Pilih 11.00–12.00 dan wajib meminta surat baru sebelum memeriksa jadwal."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Perubahan pilihan waktu memengaruhi pemeriksaan jadwal dan dapat memengaruhi cakupan izin dengan cara berbeda.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Merekonstruksi konsekuensi perubahan waktu pada cabang pemeriksaan serta membedakan validitas izin dari ketersediaan kamera.",
+      "pembahasan": "Waktu 11.00–12.00 masih tercakup izin 08.00–12.00 sehingga surat baru tidak diwajibkan. Namun tawaran bukan hasil pemeriksaan terhadap pesanan baru: cek jadwal harus diulang, kemudian izin dicocokkan. Waktu 13.00–14.00 berada di luar izin.",
+      "option_review": [
+        "A: 11.00 tercakup izin tetapi tawaran belum membuktikan jadwal tersedia.",
+        "B: 13.00–14.00 di luar izin walaupun hari sama.",
+        "C: 11.00–12.00 tercakup izin; cek jadwal ulang dan pencocokan izin memenuhi dua gerbang.",
+        "D: Aturan tidak mewajibkan surat baru bila waktu masih tercakup."
+      ],
+      "telaah_hots": "Versi semula terlalu dekat catatan dua pemeriksaan. Versi final menuntut pelacakan perubahan jadwal dan ruang lingkup izin untuk memilih tindakan; C4 substantif."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "REKAP KONSULTASI RUANG REMAJA\nBulan | Tatap muka | Daring\nJanuari | 20 sesi | 10 sesi\nFebruari | 15 sesi | 25 sesi\nCatatan: Tabel menghitung sesi. Satu remaja boleh mengikuti beberapa sesi dan kedua jenis layanan.\nDraf simpulan: 'Pada Februari ada 40 remaja berbeda yang memperoleh konsultasi.'",
+      "pertanyaan": "Perbaikan simpulan yang paling dapat dipertanggungjawabkan adalah …",
+      "options": [
+        "Pada Februari tercatat 40 sesi konsultasi; jumlah remaja berbeda tidak diketahui dari tabel ini.",
+        "Pada Februari tepat 25 remaja menerima konsultasi karena daring lebih banyak.",
+        "Pada Februari semua remaja menggunakan kedua jenis konsultasi.",
+        "Pada Februari jumlah remaja berbeda pasti sama dengan Januari."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Perhatikan unit hitung dan kemungkinan satu orang muncul dalam beberapa sesi.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi perubahan unit dari sesi menjadi orang dan membatasi klaim ketika pengulangan individu dimungkinkan.",
+      "pembahasan": "Jumlah sesi Februari adalah 40, tetapi satu remaja dapat terhitung berkali-kali. Karena tidak ada data identitas unik, jumlah remaja berbeda tidak dapat ditentukan.",
+      "option_review": [
+        "A: 15 + 25 = 40 sesi, sedangkan identitas unik tidak dicatat.",
+        "B: 25 adalah sesi daring, bukan orang dan bukan keseluruhan layanan.",
+        "C: Boleh menggunakan kedua jenis tidak berarti semua melakukannya.",
+        "D: Januari 30 sesi dan Februari 40 sesi tidak menetapkan jumlah individu masing-masing."
+      ],
+      "telaah_hots": "Jumlah 40 sesi bukan 40 individu karena sesi dapat berulang dan lintas layanan; menilai koreksi unit merupakan C5 meski aritmetikanya ringan."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "PENDATAAN BACAAN AKSESIBEL\nKatalog pusat, diperbarui Senin:\nJudul | Teks besar | Audio | Braille\nJejak Sungai | Ada | Ada | —\nRumah Angin | Ada | — | Ada\nLangit Sore | — | Ada | —\nLegenda: — berarti cabang belum melaporkan format tersebut. Ada berarti sedikitnya satu cabang telah melaporkannya.\nInventaris Cabang Timur, diperiksa Selasa: Langit Sore tersedia dalam teks besar dan audio; Braille tidak ada di Cabang Timur. Cabang lain belum diperiksa ulang.\nDraf pusat: Langit Sore hanya tersedia dalam audio di seluruh jaringan.",
+      "pertanyaan": "Revisi mana memadukan kedua sumber tanpa memperluas hasil inventaris satu cabang?",
+      "options": [
+        "Langit Sore tersedia dalam teks besar dan audio di seluruh cabang; Braille tidak tersedia di jaringan.",
+        "Langit Sore tersedia dalam audio saja sampai semua cabang menyelesaikan pelaporan pusat.",
+        "Langit Sore tersedia dalam teks besar, audio, dan Braille karena tanda — bukan bukti ketiadaan.",
+        "Langit Sore tersedia dalam teks besar dan audio di Cabang Timur; ketiadaan Braille baru terverifikasi di cabang itu."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Bandingkan tanggal pembaruan, arti tanda, dan cakupan lokasi dari masing-masing sumber.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi cakupan dan kemutakhiran dua sumber yang tampak bertentangan, bukan sekadar mengganti simbol dengan legenda.",
+      "pembahasan": "Inventaris Selasa memberi bukti positif teks besar dan audio di Timur meskipun katalog Senin belum memuat laporan teks besar. Braille hanya diperiksa tidak ada di Timur; kondisi cabang lain belum diketahui. D mempertahankan lokasi dan batas bukti.",
+      "option_review": [
+        "A: Data Timur tidak mewakili seluruh cabang.",
+        "B: Belum terlapor di pusat tidak membatalkan bukti inventaris Timur.",
+        "C: Belum dilaporkan tidak berarti tersedia; Braille Timur justru tidak ada.",
+        "D: Bukti Selasa memverifikasi dua format di Timur dan hanya ketiadaan Braille lokal."
+      ],
+      "telaah_hots": "Versi semula hampir menyalin legenda belum didata. Versi final menguji pertentangan cakupan katalog pusat dan inventaris lokal untuk memperbaiki informasi akses; C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "LAPORAN PENYALURAN BULETIN DESA\nDusun | Eksemplar dikirim | Rumah tangga terdaftar\nUtara | 80 | 80\nSelatan | 60 | 60\nCatatan kurir: Angka kirim mencatat buletin yang diturunkan di pos dusun. Belum ada pencatatan pembagian dari pos ke rumah.\nJudul usulan: 'Seluruh rumah tangga sudah menerima buletin.'",
+      "pertanyaan": "Mengapa judul usulan belum layak dipakai?",
+      "options": [
+        "Jumlah rumah tangga pasti salah karena sama dengan jumlah eksemplar.",
+        "Kesamaan jumlah kiriman dan rumah tangga tidak membuktikan distribusi terakhir sudah sampai ke setiap rumah.",
+        "Pengiriman ke pos membuktikan semua warga sudah membaca isi buletin.",
+        "Buletin hanya dapat diterima jika jumlah kiriman lebih banyak daripada rumah tangga."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Periksa titik terakhir yang benar-benar dicatat oleh kurir.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi kesenjangan antara indikator keluaran pengiriman dan klaim penerimaan akhir.",
+      "pembahasan": "Tabel menunjukkan jumlah yang sampai di pos, bukan penerima di rumah. Walaupun jumlahnya cocok, bukti distribusi tahap akhir tetap diperlukan untuk menyatakan semua rumah tangga menerima.",
+      "option_review": [
+        "A: Kesamaan dua kolom tidak menjadi bukti kesalahan pencatatan.",
+        "B: Penurunan di pos belum mencatat serah terima ke masing-masing rumah.",
+        "C: Diterima di pos tidak membuktikan penerimaan rumah, apalagi membaca.",
+        "D: Distribusi satu eksemplar per rumah tidak memerlukan jumlah berlebih."
+      ],
+      "telaah_hots": "Kesamaan 80/80 dan 60/60 harus dinilai terhadap titik pencatatan pos, bukan rumah; evaluasi rantai bukti C5 tetap nyata."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "DIAGRAM PILIHAN TEMA PENTAS\nLegenda: setiap █ = 5 suara.\nKomedi | ████ (20)\nMisteri | ███ (15)\nSejarah | ██ (10)\nCatatan: Tiap peserta memilih satu tema. Bagan memuat 45 suara peserta klub drama, bukan seluruh siswa sekolah.\nKalimat calon ketua: 'Komedi didukung sebagian besar siswa sekolah.'",
+      "pertanyaan": "Kalimat pengganti mana yang paling akurat?",
+      "options": [
+        "Komedi dipilih lebih dari separuh peserta klub drama.",
+        "Sejarah tidak disukai satu pun siswa di luar klub drama.",
+        "Komedi memperoleh suara paling banyak di antara tiga tema pada pemungutan suara klub drama.",
+        "Seluruh siswa sekolah memilih salah satu dari tiga tema itu."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Suara terbanyak belum tentu lebih dari separuh, dan peserta klub bukan seluruh sekolah.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi dua batas klaim sekaligus: pluralitas versus mayoritas dan sampel klub versus populasi sekolah.",
+      "pembahasan": "Komedi memiliki suara terbanyak, tetapi 20 dari 45 bukan lebih dari separuh. Data juga terbatas pada peserta klub. C menjaga kedua batas tersebut.",
+      "option_review": [
+        "A: Separuh 45 adalah 22,5; 20 belum mayoritas.",
+        "B: Siswa luar klub tidak tercakup data.",
+        "C: 20 mengungguli 15 dan 10 dalam pemungutan suara klub.",
+        "D: Catatan membatasi 45 suara pada peserta klub."
+      ],
+      "telaah_hots": "Komedi paling banyak tetapi 20/45 kurang dari separuh, dan klub bukan sekolah; dua batas makna kuantitas dan populasi perlu dievaluasi."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "LAYANAN PENDAFTARAN KURSUS\nTahap | Aturan umum\nFormulir awal | Daring\nVerifikasi identitas | Hadir di kantor\nPilihan kelas | Daring\nKetiga tahap wajib dilalui pendaftar baru. Pembaruan aturan: pendaftar dengan identitas elektronik yang lolos pencocokan daring boleh mengganti verifikasi kantor dengan panggilan video. Pemilik dokumen lain tetap mengikuti aturan umum.\nIklan: Semua pendaftar baru kini dapat menuntaskan proses tanpa datang ke kantor.\nKasus: Lala memiliki identitas elektronik yang lolos pencocokan; Bima hanya memiliki dokumen lain.",
+      "pertanyaan": "Revisi iklan mana paling tepat setelah aturan umum, pembaruan, dan kedua kasus dipertimbangkan?",
+      "options": [
+        "Proses tanpa kunjungan tersedia bagi yang lolos pencocokan identitas elektronik; Lala memenuhi syarat, Bima tetap perlu ke kantor.",
+        "Proses tanpa kunjungan tersedia bagi semua pemilik dokumen; Lala dan Bima cukup memilih panggilan video.",
+        "Proses tetap mewajibkan kunjungan bagi semua pendaftar; Lala dan Bima harus mengikuti tabel awal.",
+        "Proses tanpa kunjungan tersedia setelah formulir daring; Lala dan Bima tidak perlu verifikasi identitas."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Pembaruan memberi pengecualian bersyarat, bukan menghapus aturan umum untuk semua dokumen.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi klaim universal dengan mengintegrasikan aturan umum, pengecualian bersyarat, dan dua kasus berbeda.",
+      "pembahasan": "Panggilan video menggantikan verifikasi kantor hanya bagi identitas elektronik yang lolos pencocokan. Lala memenuhi kondisi itu, Bima tidak. Formulir dan pilihan kelas daring tidak menghapus kewajiban verifikasi.",
+      "option_review": [
+        "A: Lala memenuhi pengecualian sedangkan dokumen Bima tidak.",
+        "B: Video tidak ditawarkan kepada semua jenis dokumen.",
+        "C: Mengabaikan pembaruan yang sah bagi Lala.",
+        "D: Formulir daring tidak menggantikan tahap verifikasi."
+      ],
+      "telaah_hots": "Versi semula cukup menemukan satu sel wajib hadir. Versi final menilai perubahan aturan dengan cakupan dokumen berbeda; C5 karena klaim iklan harus diuji pada dua tipe pendaftar."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "REKAP PESAN KANAL PENGADUAN\nTopik | Pesan masuk | Pesan sudah dijawab\nLampu jalan | 18 | 18\nJadwal angkutan | 12 | 9\nKebersihan | 10 | 10\nCatatan: 'Sudah dijawab' berarti petugas telah mengirim tanggapan; tabel tidak mencatat apakah masalah selesai. Satu masalah dapat dilaporkan lewat beberapa pesan.\nPernyataan: 'Semua masalah lampu jalan sudah selesai ditangani.'",
+      "pertanyaan": "Informasi tambahan mana yang paling langsung diperlukan untuk menguji pernyataan itu?",
+      "options": [
+        "Jumlah pesan lampu jalan yang mendapat jawaban dalam waktu kurang dari sehari.",
+        "Jumlah pengirim berbeda yang memperoleh tanggapan petugas tentang lampu jalan.",
+        "Jumlah pesan lampu jalan yang diberi label selesai oleh petugas setelah tanggapan dikirim.",
+        "Status perbaikan tiap masalah lampu jalan berdasarkan pemeriksaan lapangan setelah pesan tentang masalah yang sama dikelompokkan."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Cari data yang mengukur masalah selesai, bukan sekadar pesan ditanggapi.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menilai kebutuhan bukti lanjutan dengan membedakan pesan, masalah unik, tanggapan, dan penyelesaian.",
+      "pembahasan": "Status dijawab tidak sama dengan perbaikan selesai. Menghitung pengirim atau label pesan juga belum menguji setiap masalah unik. D mengelompokkan laporan untuk masalah yang sama dan memverifikasi hasil melalui pemeriksaan lapangan.",
+      "option_review": [
+        "A: Kecepatan jawaban tidak membuktikan lampu diperbaiki.",
+        "B: Pengirim unik tidak sama dengan masalah unik atau hasil perbaikan.",
+        "C: Label sesudah tanggapan tidak menetapkan hasil perbaikan lapangan dan tetap berunit pesan.",
+        "D: Masalah dideduplikasi dan hasil perbaikan diverifikasi, sesuai klaim semua masalah selesai."
+      ],
+      "telaah_hots": "Memilih bukti hasil alih-alih aktivitas tanggapan adalah C5, tetapi pengecoh awal warna aplikasi terlalu mudah disisihkan. Final memakai tiga ukuran operasional yang masih tidak menguji penyelesaian."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "REKOMENDASI BUKU PADA PAPAN TOKO\nJudul | Penilai | Rata-rata bintang dari skala 1–5\nJendela Hujan | 3 akun | 5,0\nJalan Pulang | 90 akun | 4,7\nKota Kertas | 75 akun | 4,6\nCatatan: Penilaian sukarela oleh pembeli yang masuk ke akun. Tabel tidak mencatat pembeli yang tidak memberi penilaian.\nDraf promosi: 'Semua pembaca sepakat Jendela Hujan adalah buku terbaik.'",
+      "pertanyaan": "Tanggapan paling cermat terhadap draf promosi adalah …",
+      "options": [
+        "Draf benar karena angka 5,0 selalu mewakili pendapat seluruh pembaca.",
+        "Rata-rata Jendela Hujan tertinggi di tabel, tetapi tiga akun sukarela tidak membuktikan kesepakatan semua pembaca.",
+        "Jalan Pulang pasti terbaik bagi setiap orang karena penilainya paling banyak.",
+        "Rata-rata bintang tidak boleh disebut sama sekali dalam promosi apa pun."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bedakan peringkat rata-rata yang tercatat dari klaim kesepakatan universal.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi kekuatan bukti agregat dengan memperhatikan jumlah dan sifat sukarela penilai serta kuantor semua.",
+      "pembahasan": "Nilai 5,0 memang tertinggi di tabel, tetapi hanya mewakili tiga akun penilai. Pembaca lain, termasuk yang tidak menilai, tidak dapat dianggap sepakat. B tidak menolak data yang sah maupun memperluasnya.",
+      "option_review": [
+        "A: Rata-rata maksimum tidak mengukur pembaca yang tidak menilai.",
+        "B: 5,0 tertinggi dari tiga judul tetapi hanya tiga akun sukarela.",
+        "C: 90 penilai tidak membuktikan satu buku terbaik bagi setiap pembaca.",
+        "D: Rata-rata boleh dilaporkan secara terbatas; larangan mutlak tidak beralasan."
+      ],
+      "telaah_hots": "Skor 5,0, hanya tiga akun, dan penilaian sukarela harus dipadukan untuk menilai semua pembaca; C5 yang sah, bukan pemeringkatan angka saja."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "PETA JARINGAN KABAR MADING\nRedaksi → Ketua kelas → Grup kelas\nRedaksi → Papan pengumuman\nLegenda: panah = saluran penyampaian kabar.\nTabel pemeriksaan pukul 10.00:\nSimpul | Status\nKetua kelas | Pesan diterima\nGrup kelas | Belum diperiksa\nPapan pengumuman | Poster terpasang\nCatatan: Tidak ada catatan siapa yang membaca pesan atau poster.",
+      "pertanyaan": "Pilih semua simpulan yang dapat dipertahankan dengan menggabungkan diagram dan tabel.",
+      "options": [
+        "Diterimanya pesan oleh ketua kelas belum membuktikan semua anggota grup telah membaca.",
+        "Status poster terpasang membuktikan semua siswa telah mengetahui kabar.",
+        "Penerimaan pesan di grup belum dapat dipastikan karena status grup belum diperiksa.",
+        "Belum diperiksanya grup membuktikan ketua kelas sengaja menahan pesan."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Pisahkan jalur yang tersedia, pengiriman yang tercatat, dan pembacaan oleh penerima.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis tingkat bukti pada beberapa simpul jaringan dan menolak penyamaan penyampaian dengan pembacaan.",
+      "pembahasan": "A membatasi arti pesan diterima oleh perantara. C mengakui bahwa ujung jalur grup belum diverifikasi. Pemasangan poster tidak membuktikan semua siswa membaca, dan status belum diperiksa tidak mengungkap niat ketua kelas.",
+      "option_review": [
+        "A: Ketua menerima tidak mencatat pembacaan anggota grup.",
+        "B: Poster terpasang tidak mencatat pengetahuan semua siswa.",
+        "C: Status grup belum diperiksa, sehingga penerimaan di grup belum terverifikasi.",
+        "D: Tidak memeriksa grup tidak mengukur kesengajaan ketua."
+      ],
+      "telaah_hots": "Jaringan dan status simpul membedakan perantara, penyampaian akhir, serta pembacaan; C4. Istilah tuntas diperjelas sebagai penerimaan pesan di grup, bukan niat ketua."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "CATATAN PENGGUNAAN RUANG LATIHAN\nPekan | Reservasi tercatat | Sesi benar-benar berlangsung\n1 | 20 | 12\n2 | 18 | 15\nCatatan: Satu reservasi berlaku untuk satu sesi; sesi batal tetap tercatat sebagai reservasi. Peserta per sesi tidak dicatat.\nDraf laporan: 'Kegiatan menurun pada pekan 2 karena reservasi lebih sedikit.'",
+      "pertanyaan": "Pilih semua pertimbangan yang tepat untuk menilai draf laporan.",
+      "options": [
+        "Jumlah reservasi dan sesi berlangsung mengukur tahap berbeda sehingga tidak boleh disamakan begitu saja.",
+        "Jumlah peserta pekan 2 pasti lebih banyak karena sesinya lebih banyak.",
+        "Simpulan kegiatan menurun perlu diperjelas: reservasi turun, tetapi sesi yang berlangsung justru naik.",
+        "Jika yang dimaksud kegiatan nyata adalah sesi berlangsung, kolom itulah bukti yang lebih langsung."
+      ],
+      "kunci": "A,C,D",
+      "categories": [],
+      "clue": "Tanyakan terlebih dahulu apa arti kegiatan: rencana pemakaian atau pelaksanaan nyata.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi pemilihan indikator ketika dua ukuran kegiatan bergerak berlawanan dan membatasi klaim peserta.",
+      "pembahasan": "Reservasi adalah rencana, sedangkan sesi berlangsung adalah pelaksanaan. Draf perlu membedakan keduanya karena arahnya berlawanan. Data peserta tidak tersedia sehingga jumlah orang tidak dapat dipastikan.",
+      "option_review": [
+        "A: Sesi batal tetap reservasi sehingga rencana dan pelaksanaan berbeda.",
+        "B: Jumlah peserta tiap sesi tidak dicatat.",
+        "C: Dua arah perubahan berlawanan harus dipertahankan dalam narasi.",
+        "D: Sesi berlangsung lebih langsung mengukur pelaksanaan daripada reservasi."
+      ],
+      "telaah_hots": "Reservasi 20 ke 18 turun tetapi pelaksanaan 12 ke 15 naik. Menilai arti kegiatan terhadap indikator tandingan dan data peserta yang hilang merupakan C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "DRAF DIAGRAM LINGKARAN MINAT LOKAKARYA\nSumber angka:\nFotografi | 18 pemilih\nJurnalistik | 15 pemilih\nAnimasi | 12 pemilih\nCatatan survei: Ada 30 responden; masing-masing boleh memilih lebih dari satu minat.\nDesainer ingin membuat satu lingkaran berjudul 'Pembagian 30 responden ke tiga minat' dengan irisan yang saling terpisah.",
+      "pertanyaan": "Pilih semua saran yang tepat untuk menghindari salah tafsir.",
+      "options": [
+        "Pertahankan judul karena tiga minat selalu berarti tiga kelompok orang yang terpisah.",
+        "Gunakan diagram batang jumlah pemilih dan sertakan keterangan bahwa pilihan boleh lebih dari satu.",
+        "Hilangkan catatan pilihan ganda agar pembaca tidak bingung.",
+        "Jika memakai lingkaran untuk jumlah pilihan, ubah judul menjadi komposisi pilihan tercatat, bukan pembagian responden."
+      ],
+      "kunci": "B,D",
+      "categories": [],
+      "clue": "Periksa apakah angka mewakili orang yang terpisah atau pilihan yang dapat bertumpang tindih.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi kesesuaian bentuk diagram dan judul terhadap data pilihan jamak.",
+      "pembahasan": "Satu orang dapat memilih beberapa minat sehingga kelompok pemilih bertumpang tindih. Batang dengan catatan pilihan jamak cocok. Lingkaran hanya dapat menggambarkan komposisi seluruh pilihan tercatat, bukan pembagian 30 orang menjadi kelompok terpisah.",
+      "option_review": [
+        "A: Boleh memilih jamak berarti kelompok orang tidak eksklusif.",
+        "B: Batang jumlah per minat disertai metode tidak menyiratkan pembagian orang terpisah.",
+        "C: Menghapus metode menyembunyikan tumpang tindih yang relevan.",
+        "D: Lingkaran sah untuk 45 pilihan jika judul dan unit bukan 30 orang."
+      ],
+      "telaah_hots": "Jumlah pilihan 45 melampaui 30 responden karena pilihan jamak; siswa menilai kesesuaian lingkaran dan alternatif unit. C5 representasi substantif."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "LOG LAYANAN TERJEMAHAN PAMERAN\nBahasa | Permintaan | Terlayani\nIndonesia | 40 | 40\nInggris | 12 | 10\nJepang | 0 | 0\nCatatan: Permintaan dicatat hanya bila pengunjung menekan tombol layanan. Tidak ada survei kebutuhan pengunjung yang tidak menekan tombol.\nDraf simpulan: 'Pengunjung tidak membutuhkan layanan Jepang.'",
+      "pertanyaan": "Pilih semua penilaian yang beralasan terhadap data dan simpulan itu.",
+      "options": [
+        "Nol permintaan Jepang tidak memastikan nol kebutuhan karena kebutuhan yang tidak diajukan tidak diukur.",
+        "Jumlah terlayani saja tidak boleh dipakai untuk menganggap semua permintaan Inggris terpenuhi.",
+        "Catatan cara pencatatan perlu disertakan agar pembaca tidak menganggap tabel sebagai survei seluruh kebutuhan.",
+        "Semua pengunjung yang tidak menekan tombol pasti membutuhkan layanan Jepang."
+      ],
+      "kunci": "A,B,C",
+      "categories": [],
+      "clue": "Bedakan kebutuhan, permintaan yang tercatat, dan layanan yang benar-benar diberikan.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi batas indikator permintaan dan pemenuhan serta menolak tafsir ketiadaan kebutuhan dari nol catatan.",
+      "pembahasan": "Tombol hanya mencatat permintaan yang dinyatakan. Nol tidak memastikan kebutuhan tidak ada. Inggris memiliki dua permintaan belum terlayani. Catatan metode menjaga batas bacaan; kebalikannya, menganggap semua yang diam membutuhkan Jepang juga tidak berdasar.",
+      "option_review": [
+        "A: Pengunjung yang tidak menekan tombol tidak disurvei kebutuhannya.",
+        "B: 10 terlayani tidak mencakup semua 12 permintaan Inggris.",
+        "C: Catatan tombol membatasi tabel pada permintaan yang diajukan.",
+        "D: Tidak menekan tombol tidak menentukan bahasa yang dibutuhkan."
+      ],
+      "telaah_hots": "Nol tombol Jepang tidak sama dengan nol kebutuhan; perbandingan 10/12 Inggris melengkapi kritik indikator. C5, bukan sekadar membaca nol."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "BAGAN TAHAP NASKAH ANTOLOGI\nMasuk → Seleksi → Penyuntingan → Siap cetak\nRekap hari Jumat:\nTahap saat ini | Banyak naskah\nMasuk, belum diseleksi | 8\nLolos seleksi, menunggu penyuntingan | 5\nSedang disunting | 4\nSiap cetak | 3\nCatatan: Setiap naskah ditempatkan pada satu tahap saat ini. Lolos seleksi tidak menjamin selesai disunting pada pekan yang sama.",
+      "pertanyaan": "Seorang editor menyebut hanya lima naskah pernah lolos seleksi dan seluruhnya dapat langsung dicetak. Kategorikan hasil pemeriksaan terhadap klaim itu.",
+      "options": [
+        "Rekap menunjukkan sedikitnya dua belas naskah pernah lolos seleksi, bukan hanya lima.",
+        "Jika lima yang menunggu mulai disunting besok, seluruh dua belas naskah pasti siap cetak pada hari itu.",
+        "Menggabungkan lima yang menunggu dengan empat yang disunting sebagai siap cetak akan melampaui status yang tercatat.",
+        "Menyebut tiga dari dua puluh naskah sudah siap cetak sesuai rekap, tetapi bukan bukti tiga dari dua puluh naskah yang pernah masuk selalu berhasil."
+      ],
+      "kunci": {
+        "A": "Didukung",
+        "B": "Tidak didukung",
+        "C": "Didukung",
+        "D": "Didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Bedakan status saat ini, tahap yang pernah dilalui, dan hasil akhir yang belum teramati.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "Merekonstruksi kelompok pernah lolos seleksi dari status eksklusif dan menguji penyamaan status antara dengan hasil akhir.",
+      "pembahasan": "Yang pernah lolos meliputi 5 menunggu penyuntingan, 4 sedang disunting, dan 3 siap cetak: total 12. Seluruh rekap berisi 8 + 5 + 4 + 3 = 20, dengan 3 siap cetak pada Jumat. Mulai disunting tidak menjamin siap pada hari itu, dan potret status ini bukan tingkat keberhasilan akhir seluruh riwayat penerimaan.",
+      "option_review": [
+        "A: 5 + 4 + 3 = 12 sudah melewati seleksi menurut urutan bagan.",
+        "B: Mulai disunting tidak menentukan waktu selesai dan status 3 siap tidak menjamin 9 lainnya menyusul besok.",
+        "C: 5 menunggu dan 4 disunting belum berada di status siap cetak.",
+        "D: 3/20 merupakan proporsi potret Jumat, bukan peluang keberhasilan akhir semua naskah masuk."
+      ],
+      "telaah_hots": "Versi awal dominan salinan status dan catatan. Final merekonstruksi kelompok pernah lolos seleksi dan membedakannya dari stok siap cetak serta ramalan waktu; C4."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "TABEL KUNJUNGAN GALERI\nPeriode | Kunjungan tercatat\nPekan pertama | 200\nPekan kedua | 260\nCatatan: Pekan pertama galeri buka 4 hari, pekan kedua 7 hari. Kunjungan dihitung setiap kali masuk; orang yang datang lagi dihitung lagi. Tidak ada data alasan kunjungan.\nPoster baru dipasang pada awal pekan kedua.",
+      "pertanyaan": "Tentukan apakah simpulan berikut layak atau tidak layak berdasarkan bukti yang tersedia.",
+      "options": [
+        "Kenaikan total membuktikan poster baru menjadi satu-satunya penyebab.",
+        "Jumlah pengunjung berbeda pada pekan kedua pasti 260 orang.",
+        "Perbandingan total perlu menyebut perbedaan hari buka agar tidak memberi kesan kesempatan kunjungan sama.",
+        "Setiap hari pada pekan kedua pasti lebih ramai daripada setiap hari pada pekan pertama."
+      ],
+      "kunci": {
+        "A": "Tidak layak",
+        "B": "Tidak layak",
+        "C": "Layak",
+        "D": "Tidak layak"
+      },
+      "categories": [
+        "Layak",
+        "Tidak layak"
+      ],
+      "clue": "Total pekanan tidak sama dengan jumlah orang unik atau pola setiap hari.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi sebab-akibat, unit kunjungan, dan kesetaraan periode paparan pada klaim keramaian.",
+      "pembahasan": "Perbedaan hari buka harus diungkap. Tabel tidak mencatat pengunjung unik, rincian harian, atau sebab kenaikan sehingga tiga kepastian lainnya tidak sah.",
+      "option_review": [
+        "A: Perubahan hari buka merupakan penjelasan alternatif; poster bukan sebab tunggal terbukti.",
+        "B: Kunjungan berulang tidak sama dengan 260 orang berbeda.",
+        "C: 4 dan 7 hari memberi kesempatan pencatatan berbeda.",
+        "D: Total tidak menetapkan pola tiap hari; rata-rata justru 50 versus sekitar 37 kunjungan per hari."
+      ],
+      "telaah_hots": "200/4 dan 260/7 menunjukkan total naik tidak otomatis intensitas harian naik; klaim sebab poster serta individu unik juga harus diuji terhadap catatan. C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "AKSES PANGGUNG BUDAYA\nPintu | Kursi roda | Pemindai tiket digital\nBarat | Dapat lewat | Berfungsi\nTimur | Tangga saja | Berfungsi\nUtara | Dapat lewat | Rusak\nAturan: Saat masuk, tiket wajib dipindai di pintu yang dilalui; tidak ada pemindaian manual. Saat keluar, tiket tidak dipindai. Semua pintu tetap dibuka untuk keluar. Sari menggunakan kursi roda dan membawa tiket digital.\nUsulan relawan: Karena pemindai Utara rusak, Sari harus memakai Barat baik saat masuk maupun keluar.",
+      "pertanyaan": "Tentukan ketepatan penilaian terhadap usulan relawan dengan membedakan kebutuhan masuk dan keluar.",
+      "options": [
+        "Alasan kerusakan pemindai Utara membenarkan penolakan pintu itu untuk masuk, tetapi tidak untuk keluar.",
+        "Barat dapat dipakai Sari baik untuk masuk maupun keluar, tetapi bukan satu-satunya pilihan keluar.",
+        "Timur menjadi pilihan keluar yang sesuai karena tidak ada kewajiban memindai saat keluar.",
+        "Pembatasan hanya Barat untuk kedua arah mencampurkan syarat verifikasi tiket dengan akses fisik."
+      ],
+      "kunci": {
+        "A": "Tepat",
+        "B": "Tepat",
+        "C": "Tidak tepat",
+        "D": "Tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Tentukan syarat mana yang tetap berlaku pada dua arah dan syarat mana yang hanya berlaku saat masuk.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis perubahan syarat menurut fase masuk/keluar dan mengevaluasi rekomendasi yang memperluas pembatasan satu fase.",
+      "pembahasan": "Untuk masuk, hanya Barat memenuhi akses kursi roda sekaligus pemindaian. Untuk keluar, pemindaian tidak diperlukan sehingga Barat dan Utara sama-sama dapat digunakan Sari. Timur tetap tidak sesuai karena tangga. Usulan relawan benar untuk masuk tetapi berlebihan untuk keluar.",
+      "option_review": [
+        "A: Utara tidak dapat memindai saat masuk tetapi akses kursi rodanya tetap memenuhi saat keluar.",
+        "B: Barat memenuhi kedua fase; Utara juga memenuhi fase keluar.",
+        "C: Tidak wajib pindai tidak menghilangkan hambatan tangga Timur.",
+        "D: Kewajiban pindai hanya masuk, sedangkan akses kursi roda diperlukan pada keduanya."
+      ],
+      "telaah_hots": "Versi awal hanya irisan dua kolom yang rutin. Final menilai rekomendasi masuk dan keluar ketika fungsi pemindai berbeda, sehingga aturan harus diterapkan pada dua fase; C4."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "REKAP KOTAK SARAN KANTIN\nUsulan | Banyak kartu\nTambah buah | 25\nKurangi kemasan | 20\nPerpanjang jam | 10\nCatatan: Satu kartu hanya memuat satu usulan, tetapi orang yang sama boleh memasukkan beberapa kartu. Nama pengusul tidak dicatat.\nPengelola ingin menyebut tabel sebagai 'peringkat jumlah siswa pendukung'.",
+      "pertanyaan": "Tentukan apakah setiap pernyataan dapat atau tidak dapat disimpulkan.",
+      "options": [
+        "Peringkat kartu pasti sama dengan peringkat jumlah siswa berbeda yang mendukung.",
+        "Label peringkat jumlah kartu usulan lebih sesuai daripada peringkat jumlah siswa pendukung.",
+        "Setidaknya 25 siswa berbeda mengusulkan tambahan buah.",
+        "Usulan dengan sepuluh kartu pasti hanya didukung sepuluh orang dan tidak mungkin kurang."
+      ],
+      "kunci": {
+        "A": "Tidak dapat",
+        "B": "Dapat",
+        "C": "Tidak dapat",
+        "D": "Tidak dapat"
+      },
+      "categories": [
+        "Dapat",
+        "Tidak dapat"
+      ],
+      "clue": "Catatan membatasi satu usulan per kartu, bukan satu kartu per orang.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi pergeseran unit kartu menjadi individu serta ketidakpastian peringkat dukungan unik.",
+      "pembahasan": "Orang dapat menyumbang beberapa kartu. Tabel sah sebagai peringkat kartu, tetapi tidak menetapkan jumlah orang unik maupun urutannya. Sepuluh atau dua puluh lima kartu dapat berasal dari orang yang berulang.",
+      "option_review": [
+        "A: 25 kartu buah dapat dari satu orang, sedangkan 20 kemasan dari 20 orang; peringkat bisa berbeda.",
+        "B: Jumlah kartu adalah unit yang benar-benar dicatat.",
+        "C: 25 kartu tidak menjamin 25 pengusul berbeda.",
+        "D: 10 kartu bisa berasal dari kurang dari 10 orang."
+      ],
+      "telaah_hots": "Kartu berulang per orang dapat membalik peringkat dukungan unik; evaluasi label dan batas jumlah orang menjadikan C5 substantif."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "LAPORAN UJI LAYANAN PENDAMPINGAN MEMBACA\nPeriode | Kelompok pemula: menuntaskan/ikut | Kelompok lanjut: menuntaskan/ikut\nSebelum perubahan | 8/10 | 18/30\nSesudah perubahan | 21/30 | 5/10\nCatatan: Peserta kedua periode berbeda. Menuntaskan berarti menyelesaikan seluruh sesi, bukan nilai kemampuan membaca.\nDraf kepala layanan: 'Proporsi penuntasan keseluruhan tetap 26 dari 40, jadi perubahan layanan tidak berkaitan dengan penurunan penuntasan di kelompok mana pun.'",
+      "pertanyaan": "Koreksi paling kuat terhadap draf itu adalah …",
+      "options": [
+        "Jumlah keseluruhan yang sama membuktikan pengalaman setiap kelompok juga sama.",
+        "Proporsi penuntasan turun dalam kedua kelompok, tetapi perubahan komposisi peserta menutupinya pada total; data ini belum membuktikan sebab penurunan.",
+        "Perubahan layanan pasti merusak kemampuan membaca setiap peserta karena dua kelompok menurun.",
+        "Kelompok lanjut meningkat karena jumlah peserta pemula sesudah perubahan lebih banyak."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bandingkan bagian yang menuntaskan di dalam kelompok yang sama, lalu bedakan pola data dari kesimpulan sebab.",
+      "estimate_minutes": 4,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi agregasi yang menutupi penurunan per kelompok sekaligus membatasi atribusi kausal dan makna indikator.",
+      "pembahasan": "Pemula turun dari 8/10 menjadi 21/30 (dari 80% ke 70%), lanjut dari 18/30 menjadi 5/10 (60% ke 50%). Porsi pemula yang tingkat penuntasannya lebih tinggi membesar, sehingga total tetap 26/40. Peserta berbeda dan indikator bukan kemampuan, jadi penyebab maupun dampak kemampuan tidak terbukti.",
+      "option_review": [
+        "A: Kesamaan total tidak menjamin kesamaan proporsi tiap kelompok.",
+        "B: Porsi pemula berubah 10/40 ke 30/40 dan kedua proporsi kelompok turun.",
+        "C: Penuntasan bukan kemampuan; peserta periode berbeda juga membatasi sebab.",
+        "D: Lanjut turun 18/30 ke 5/10, bukan meningkat."
+      ],
+      "telaah_hots": "Agregat tetap 26/40 menyembunyikan 80% ke 70% serta 60% ke 50%; menilai komposisi dan menahan klaim kausal merupakan C5 berlapis."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "DUA PANEL INFOGRAFIK ARSIP DIGITAL\nPanel A — 'Dokumen dipindai per bulan'\nAgustus: 100 berkas; September: 140 berkas.\nPanel B — 'Dokumen dapat ditelusuri publik pada akhir bulan'\nAgustus: 70 berkas; September: 90 berkas.\nCatatan: Sebagian berkas yang dipindai belum lolos pemeriksaan hak akses. Panel A adalah pekerjaan selama bulan berjalan; Panel B adalah total koleksi publik sampai akhir bulan dan dapat berisi hasil pindai bulan sebelumnya.\nUsulan judul: 'Dari 140 berkas September, tepat 90 telah tersedia bagi publik.'",
+      "pertanyaan": "Apa alasan paling mendasar untuk menolak kepastian dalam judul itu?",
+      "options": [
+        "Semua hasil pindai pasti otomatis menjadi koleksi publik sehingga angka 90 salah.",
+        "Panel A tidak berguna karena hanya koleksi publik yang boleh dihitung.",
+        "Jumlah koleksi publik pasti harus berkurang bila ada pemeriksaan hak akses.",
+        "Kedua panel tidak menautkan identitas berkas; stok publik akhir bulan tidak menentukan berapa hasil pindai September yang telah dibuka."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Bedakan arus pekerjaan bulanan dari stok koleksi dan cari apakah identitas berkas saling ditautkan.",
+      "estimate_minutes": 4,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi penautan keliru antara arus bulanan dan stok kumulatif ketika kohort berkas tidak dipadankan.",
+      "pembahasan": "Angka 140 adalah hasil pindai selama September. Angka 90 adalah seluruh koleksi publik pada akhir September, termasuk kemungkinan berkas lama. Tanpa pencocokan identitas atau tabel status kohort September, keduanya tidak dapat dibaca sebagai bagian dan keseluruhan yang sama.",
+      "option_review": [
+        "A: Pemeriksaan hak akses mencegah asumsi publik otomatis.",
+        "B: Pindai tetap ukuran kerja yang sah meskipun bukan stok publik.",
+        "C: Pemeriksaan tidak mengharuskan stok turun; 70 ke 90 justru naik.",
+        "D: Tanpa identitas, bagian dari 140 yang masuk stok 90 belum diketahui."
+      ],
+      "telaah_hots": "Arus pindai bulanan 140 dan stok publik 90 tidak mempunyai penyebut kohort sama. Kritik relasi bagian-keseluruhan C5 tepat; diksi final menghindari kepastian bahwa kedua himpunan sepenuhnya berbeda."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "LAMPIRAN PEMANTAUAN JALUR RAMAH PEJALAN KAKI\nLokasi | Keluhan sebelum | Keluhan sesudah | Cara pelaporan sesudah\nKoridor A, dipasangi rambu | 30 | 12 | Formulir daring saja\nKoridor B, tanpa rambu baru | 20 | 18 | Formulir daring dan pos kertas\nCatatan: Sebelum pemasangan rambu, kedua koridor menerima formulir daring dan pos kertas. Tidak ada hitungan kejadian langsung.\nRingkasan usulan: 'Rambu terbukti mengurangi gangguan di A jauh lebih besar daripada di B.'",
+      "pertanyaan": "Tanggapan paling dapat dipertanggungjawabkan ialah …",
+      "options": [
+        "Penurunan keluhan A dapat dipengaruhi hilangnya saluran kertas; untuk menguji gangguan perlu ukuran kejadian atau pelaporan yang sebanding.",
+        "Rambu pasti tidak berguna karena data keluhan tidak pernah berkaitan dengan gangguan.",
+        "Koridor B pasti lebih berbahaya karena keluhannya sesudah lebih banyak.",
+        "Perbedaan angka cukup membuktikan efek rambu meskipun cara mencatat berubah hanya di A."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Periksa apakah cara memperoleh angka tetap sama pada lokasi yang dibandingkan.",
+      "estimate_minutes": 4,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi ancaman perubahan instrumen pada klaim dampak, termasuk keterbatasan kelompok pembanding yang pencatatannya tidak setara.",
+      "pembahasan": "Hanya A kehilangan saluran kertas setelah intervensi. Penurunan keluhan dapat mencerminkan perubahan akses pelaporan, bukan semata gangguan. B tidak menyelesaikan masalah ini karena salurannya tetap dua. Dibutuhkan ukuran kejadian atau sistem pelaporan sebanding.",
+      "option_review": [
+        "A: Perubahan akses pelaporan dapat menurunkan keluhan tercatat tanpa perubahan gangguan.",
+        "B: Keterbatasan pengukuran tidak membuktikan intervensi tidak berguna.",
+        "C: 18 keluhan B versus 12 A bukan ukuran langsung bahaya.",
+        "D: Pencatatan berubah hanya di A sehingga selisih bukan efek terisolasi rambu."
+      ],
+      "telaah_hots": "Selisih keluhan A 18 dan B 2 bukan bukti efek rambu karena A saja kehilangan saluran kertas. Menilai ketaksebandingan pengukuran C5 cocok untuk sulit."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "DIAGRAM TAHAP PENGAJUAN PAMERAN SISWA\nDaftar → Cek kelengkapan → Penilaian karya → Keputusan\nTabel rekap hari ini:\nStatus | Jumlah pengajuan\nDitolak pada cek kelengkapan | 12\nLolos kelengkapan, menunggu penilaian | 8\nSudah dinilai dan diterima | 15\nSudah dinilai dan ditolak | 5\nCatatan: Satu pengajuan memiliki satu status; semua yang diterima atau ditolak setelah penilaian telah lolos kelengkapan.\nDraf laporan: 'Dari semua pengajuan yang lolos kelengkapan, tiga perempat diterima.'",
+      "pertanyaan": "Revisi mana yang tepat tanpa memperlakukan keputusan yang belum ada sebagai penolakan?",
+      "options": [
+        "Tiga perempat dari seluruh 40 pengajuan diterima.",
+        "Semua yang lolos kelengkapan sudah mendapat keputusan penilaian.",
+        "Tiga perempat dari 20 pengajuan yang sudah dinilai diterima; tingkat penerimaan seluruh yang lolos kelengkapan belum final karena delapan masih menunggu.",
+        "Delapan yang menunggu harus dimasukkan ke kelompok ditolak agar persentase final dapat dihitung."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Periksa penyebut klaim dan bedakan status menunggu dari keputusan menolak.",
+      "estimate_minutes": 4,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi penyebut dan status tertunda pada rasio penerimaan melalui integrasi alur dengan tabel status eksklusif.",
+      "pembahasan": "Sebanyak 20 pengajuan telah dinilai dan 15 diterima, sehingga tiga perempat berlaku pada kelompok yang sudah dinilai. Yang lolos kelengkapan juga mencakup delapan pengajuan menunggu, sehingga hasil akhir kelompok lebih luas itu belum diketahui.",
+      "option_review": [
+        "A: 15/40 bukan tiga perempat.",
+        "B: 8 lolos kelengkapan masih menunggu penilaian.",
+        "C: 15/20 tiga perempat berlaku pada yang sudah dinilai, bukan seluruh 28 lolos.",
+        "D: Menunggu belum menjadi keputusan ditolak."
+      ],
+      "telaah_hots": "Siswa merekonstruksi 28 lolos kelengkapan, 20 sudah dinilai, dan 8 tertunda; evaluasi penyebut 15/20 serta status belum final adalah C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "DUA TABEL PENCARIAN KATALOG\nTabel 1 — Semua pencarian:\nBulan | Total | Menemukan hasil relevan\nMaret | 100 | 70\nApril | 100 | 80\nTabel 2 — Pencarian istilah lokal, bagian dari tabel 1:\nMaret | 20 | 14\nApril | 20 | 8\nCatatan: Kriteria relevansi sama. Sistem baru dipakai mulai April. Pengguna dan kata pencarian dapat berbeda antarbulan.\nDraf pengembang: 'Sistem baru memperbaiki keberhasilan pencarian bagi semua jenis istilah.'",
+      "pertanyaan": "Evaluasi paling kuat terhadap draf tersebut adalah …",
+      "options": [
+        "Kenaikan keseluruhan membuktikan setiap jenis istilah ikut membaik.",
+        "Data istilah lokal membantah klaim semua jenis membaik; kenaikan keseluruhan tidak membuktikan manfaat merata atau sebab tunggal dari sistem baru.",
+        "Penurunan istilah lokal membuktikan semua istilah nonlokal juga menurun.",
+        "Karena total pencarian sama, pengguna kedua bulan pasti orang yang sama."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Uji kata semua dengan data subkelompok, lalu periksa apakah perbandingan bulanan cukup untuk membuktikan sebab.",
+      "estimate_minutes": 4,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi klaim manfaat universal terhadap subkelompok yang berlawanan dan membatasi kausalitas dari pergantian sistem.",
+      "pembahasan": "Keberhasilan istilah lokal turun dari 14 menjadi 8 pada jumlah pencarian yang sama. Itu cukup membantah klaim semua jenis membaik, meski total naik. Pengguna dan kata dapat berubah sehingga penyebab perubahan juga belum dipastikan.",
+      "option_review": [
+        "A: Agregat naik tidak menjamin semua jenis naik.",
+        "B: Lokal 70% ke 40% menyangkal semua jenis membaik; pengguna/kata berbeda membatasi sebab.",
+        "C: Nonlokal dapat direkonstruksi 56/80 ke 72/80, justru naik secara agregat.",
+        "D: 100 pencarian pada dua bulan tidak mengidentifikasi pengguna sama."
+      ],
+      "telaah_hots": "70 ke 80 total berlawanan dengan 14 ke 8 lokal pada penyebut lokal tetap 20. C5 menolak universalitas dan memisahkan perubahan teramati dari efek sistem."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "LAPORAN EKSPERIMEN JUDUL BERITA MADING DIGITAL\nVersi | Tayangan | Klik | Selesai membaca di antara pengklik\nJudul informatif | 100 | 30 | 24\nJudul sensasional | 100 | 50 | 15\nCatatan: Dua kelompok pembaca berbeda mendapat versi secara acak pada jam yang sama. Isi artikel identik. Tujuan redaksi adalah memperbanyak pembacaan artikel sampai akhir, bukan sekadar klik.\nUsulan editor: 'Pilih judul sensasional karena rasio kliknya membuktikan tujuan redaksi lebih tercapai.'",
+      "pertanyaan": "Keputusan mana yang paling sesuai dengan tujuan dan bukti yang tersedia?",
+      "options": [
+        "Pilih judul sensasional: 50 klik per 100 tayangan melampaui 30, sehingga indikator awal cukup mewakili hasil akhir.",
+        "Pilih judul sensasional: jumlah klik dan pembacaan tuntasnya 65, melampaui 54 pada judul informatif.",
+        "Belum dapat membandingkan: pembacaan tuntas harus dibagi klik saja, sehingga kesetaraan tayangan tidak relevan.",
+        "Pilih judul informatif pada uji ini: dari tayangan setara, 24 pembacaan tuntas mengungguli 15 walaupun kliknya lebih sedikit."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Pilih indikator yang langsung cocok dengan tujuan, bukan indikator awal yang paling menarik.",
+      "estimate_minutes": 4,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi konflik indikator dalam corong pembaca dan menentukan ukuran hasil sesuai tujuan pada paparan yang setara.",
+      "pembahasan": "Tujuannya memperbanyak pembacaan sampai akhir dari paparan yang diberikan. Pada 100 tayangan per versi, informatif menghasilkan 24 dan sensasional 15 pembacaan tuntas. Menjumlah klik dan tuntas menghitung ganda bagian dari pengklik. Rasio tuntas per klik boleh menjelaskan retensi, tetapi tidak membuat perbandingan jumlah tuntas pada tayangan setara menjadi tidak sah.",
+      "option_review": [
+        "A: 50 klik mengukur ketertarikan awal, bukan 15 hasil tuntas yang menjadi tujuan.",
+        "B: 15 termasuk dalam 50 dan 24 termasuk dalam 30; penjumlahan menghitung ganda.",
+        "C: 24/30 dan 15/50 mengukur retensi; 24/100 versus 15/100 tetap sah untuk hasil per paparan.",
+        "D: Tayangan sama 100 sehingga 24 hasil tuntas lebih banyak daripada 15 pada uji ini."
+      ],
+      "telaah_hots": "Tujuan tuntas, bukan klik, dapat dijawab terlalu mudah dari opsi awal yang ekstrem. Final menuntut kritik penghitungan ganda dan kesetaraan tayangan dengan pengecoh rasio yang masuk akal; C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "LAPORAN PAMERAN LINTAS SEKOLAH\nTabel A — Sekolah asal pengunjung terdaftar:\nSMP Pesisir | 40 orang\nSMP Bukit | 30 orang\nTidak mengisi sekolah | 30 orang\nTabel B — Lokakarya yang diikuti:\nKomik | 60 keikutsertaan\nPoster | 50 keikutsertaan\nCatatan: Ada 100 pengunjung berbeda. Satu pengunjung boleh mengikuti kedua lokakarya atau tidak mengikuti keduanya. Kedua tabel tidak ditautkan per orang.\nDraf laporan: 'Mayoritas pengunjung Pesisir mengikuti komik; semua pengunjung mengikuti setidaknya satu lokakarya karena jumlah keikutsertaan 110.'",
+      "pertanyaan": "Pilih semua hasil telaah yang tepat.",
+      "options": [
+        "Hubungan asal sekolah dengan pilihan komik belum dapat ditentukan tanpa tabulasi silang atau pencocokan per orang.",
+        "Jumlah 110 keikutsertaan tidak membuktikan semua 100 orang ikut; sebagian dapat tercatat pada dua lokakarya.",
+        "Tiga puluh orang yang tidak mengisi sekolah pasti berasal dari sekolah selain Pesisir dan Bukit.",
+        "Untuk menguji cakupan lokakarya, dibutuhkan jumlah pengunjung unik yang mengikuti setidaknya satu lokakarya, bukan penjumlahan keikutsertaan saja."
+      ],
+      "kunci": "A,B,D",
+      "categories": [],
+      "clue": "Dua total terpisah belum menunjukkan hubungan antarvariabel, dan keikutsertaan bukan selalu orang unik.",
+      "estimate_minutes": 4.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi dua klaim melalui ketiadaan hubungan silang, tumpang tindih peserta, dan status data sekolah yang hilang.",
+      "pembahasan": "Tabel terpisah tidak memberi pilihan lokakarya tiap sekolah. Jumlah keikutsertaan dapat mencakup orang yang sama dua kali, sehingga tidak membuktikan cakupan semua pengunjung. Sekolah yang kosong juga tidak dapat langsung dianggap sekolah lain. A, B, dan D menjaga ketiga batas itu.",
+      "option_review": [
+        "A: 40 asal Pesisir tidak menunjukkan berapa dari mereka masuk kelompok 60 komik.",
+        "B: Jika 50 peserta mengikuti keduanya, total 110 berasal dari 60 orang saja.",
+        "C: 30 data sekolah kosong dapat mencakup asal Pesisir atau Bukit.",
+        "D: Jumlah unik minimal satu lokakarya langsung menguji cakupan 100 pengunjung."
+      ],
+      "telaah_hots": "Marginal asal sekolah tidak menentukan irisan komik, dan 110 keikutsertaan bukan 100 orang unik; C5 lintas tabel. Contoh 60 komik/50 poster dengan 50 irisan menghasilkan hanya 60 peserta unik."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "EVALUASI PANDUAN MUSEUM\nKelompok | Sebelum: orang menjawab tepat/orang dites | Sesudah: orang menjawab tepat/orang dites\nAudio | 12/20 | 18/20\nCetak | 14/20 | 18/20\nMetode: Dua puluh orang yang sama pada tiap kelompok menjawab satu soal pemahaman yang sama sebelum dan sesudah mengunjungi pameran. Pengunjung memilih sendiri jenis panduan; tidak ada kelompok tanpa panduan. Tabel hanya memuat jumlah orang, bukan pasangan hasil individu.\nDraf: Audio terbukti lebih efektif daripada cetak dan memperbaiki pemahaman setiap penggunanya.",
+      "pertanyaan": "Pilih semua keberatan yang sah terhadap draf.",
+      "options": [
+        "Jumlah tepat sesudah sama membuktikan pengaruh kedua panduan sama pada semua individu, walaupun jumlah tepat sebelumnya berbeda.",
+        "Delapan belas dari dua puluh tepat sesudah tidak mendukung klaim setiap pengguna audio membaik; pasangan hasil diperlukan untuk memeriksa siapa berubah.",
+        "Pemilihan panduan sendiri membatasi perbandingan sebab audio-cetak; tanpa kelompok tanpa panduan, kenaikan juga belum terpisah dari pengalaman pameran atau pengulangan tes.",
+        "Selisih kenaikan enam orang pada audio dan empat pada cetak sudah cukup membuktikan keunggulan audio karena ukuran kedua kelompok sama."
+      ],
+      "kunci": "B,C",
+      "categories": [],
+      "clue": "Pisahkan perubahan jumlah kelompok, perubahan individu, dan bukti bahwa jenis panduan menjadi penyebab.",
+      "estimate_minutes": 4.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi klaim individu dari hitungan biner, membedakan perbandingan panduan yang terseleksi sendiri dari efek kunjungan atau tes ulang.",
+      "pembahasan": "Audio naik dari 12 ke 18 orang tepat dan cetak dari 14 ke 18. Kesamaan jumlah akhir tidak menentukan dampak setiap individu. Bahkan dua orang audio masih salah sesudah tes sehingga klaim setiap pengguna membaik tidak didukung ukuran ini; pasangan hasil membantu mengidentifikasi perubahan. Seleksi panduan sendiri membatasi klaim sebab perbedaan antarpanduan. Ketiadaan kelompok tanpa panduan membatasi pemisahan kenaikan dari pengalaman pameran atau pengulangan soal, bukan syarat mutlak setiap studi perbandingan audio-cetak.",
+      "option_review": [
+        "A: 18/20 sama tidak menetapkan siapa berubah atau efek sama pada tiap individu.",
+        "B: Dua pengguna audio masih salah sesudah; agregat tidak menunjukkan lintasan tiap orang.",
+        "C: Seleksi sendiri mengganggu perbandingan jenis; pameran dan tes ulang dapat menjelaskan kenaikan umum.",
+        "D: Ukuran sama tidak menghapus perbedaan awal, seleksi panduan, atau penyebab alternatif."
+      ],
+      "telaah_hots": "Versi awal menyamarkan unit jawaban tepat/dites dan mencampurkan kebutuhan kelompok tanpa panduan dengan pembandingan audio-cetak. Final menetapkan satu soal dan memisahkan seleksi jenis dari efek pameran; C5."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "DASHBOARD PENELUSURAN BERKAS BEASISWA\nAlur: Berkas masuk → Verifikasi → Keputusan → Pencairan jika diterima\nTabel Januari, posisi akhir bulan:\nStatus saat ini | Berkas\nMenunggu verifikasi | 10\nLolos verifikasi, menunggu keputusan | 6\nDitolak pada keputusan | 4\nDiterima, menunggu pencairan | 8\nSudah dicairkan | 12\nCatatan: Seluruh berkas masuk Januari; satu berkas satu status saat ini. Semua yang berada pada tiga status terakhir sudah lolos verifikasi. Tidak ada data posisi bulan lain.\nJudul draf: 'Sebanyak 20 berkas diterima dan seluruhnya sudah dicairkan; layanan makin cepat.'",
+      "pertanyaan": "Kategorikan penilaian berikut menurut ketepatan pembacaan dashboard.",
+      "options": [
+        "Jumlah diterima dapat direkonstruksi dari delapan yang menunggu pencairan dan dua belas yang sudah dicairkan.",
+        "Klaim seluruh berkas diterima sudah dicairkan mengabaikan status menunggu pencairan.",
+        "Enam yang menunggu keputusan tidak boleh langsung diperlakukan sebagai ditolak hanya karena belum diterima.",
+        "Klaim layanan makin cepat terbukti hanya dari jumlah berkas pada akhir Januari."
+      ],
+      "kunci": {
+        "A": "Tepat",
+        "B": "Tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Status akhir yang eksklusif dapat merekam tahap yang pernah dilalui, tetapi tidak memberikan lama proses atau hasil yang belum diputuskan.",
+      "estimate_minutes": 4.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi rekonstruksi tahap terdahulu, perbedaan keputusan dan pembayaran, status tertunda, serta klaim tren kecepatan dari satu potret.",
+      "pembahasan": "Diterima mencakup dua status pencairan sehingga totalnya 20. Namun delapan masih menunggu, jadi tidak seluruhnya dicairkan. Menunggu keputusan bukan penolakan. Satu posisi akhir bulan tanpa durasi atau pembanding tidak membuktikan layanan semakin cepat.",
+      "option_review": [
+        "A: Alur hanya mencairkan yang diterima; status 8 dan 12 eksklusif sehingga 20 diterima.",
+        "B: 8 menunggu pencairan langsung membantah seluruhnya cair.",
+        "C: 6 menunggu keputusan belum dapat dinilai ditolak.",
+        "D: Tidak tersedia durasi proses atau data pembanding bulan lain."
+      ],
+      "telaah_hots": "8 menunggu cair dan 12 sudah cair membentuk 20 diterima; evaluasi seluruhnya dan makin cepat memerlukan beda status, hasil tertunda, serta bukti waktu. C5 sah."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "LAMPIRAN DUA LAPORAN KAMPANYE BACA\nLaporan A — Daftar hadir seluruh kegiatan di dua kelurahan:\nKelurahan | Kehadiran sebelum | Kehadiran sesudah\nRawa | 80 | 100\nBatu | 60 | 90\nCatatan A: Orang yang sama dapat hadir pada beberapa kegiatan; jumlah hari kegiatan sesudah lebih banyak di kedua kelurahan.\nLaporan B — Wawancara sesudah kampanye:\nRawa: 12 dari 15 narasumber merasa lebih rajin membaca.\nBatu: 10 dari 12 narasumber merasa lebih rajin membaca.\nCatatan B: Narasumber direkrut dari peserta yang bersedia diwawancarai; tidak dihubungkan dengan daftar hadir dan tidak ada wawancara sebelum kampanye.\nDraf: 'Kedua laporan membuktikan kampanye meningkatkan kebiasaan membaca semua warga; Batu meningkat lebih besar daripada Rawa.'",
+      "pertanyaan": "Tentukan apakah simpulan berikut didukung atau tidak didukung oleh gabungan laporan.",
+      "options": [
+        "Kenaikan kehadiran membuktikan jumlah warga berbeda yang terjangkau bertambah dengan besaran yang sama.",
+        "Kesaksian peserta sukarela dapat dipakai untuk memastikan perubahan kebiasaan semua warga.",
+        "Perbedaan kenaikan kehadiran cukup untuk memastikan peningkatan kebiasaan membaca Batu lebih besar.",
+        "Laporan dapat menyatakan kehadiran tercatat naik dan sebagian besar narasumber mengaku lebih rajin, sambil membatasi klaim jangkauan unik, sebab, dan generalisasi."
+      ],
+      "kunci": {
+        "A": "Tidak didukung",
+        "B": "Tidak didukung",
+        "C": "Tidak didukung",
+        "D": "Didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Dua laporan dengan ukuran berbeda tidak otomatis saling menutup kelemahan; periksa unit, pemilihan narasumber, dan perubahan hari kegiatan.",
+      "estimate_minutes": 4.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi triangulasi semu dua sumber yang sama-sama terbatas: kehadiran berulang, paparan berbeda, kesaksian sukarela, dan ketiadaan pengukuran kebiasaan yang sebanding.",
+      "pembahasan": "Kehadiran bukan orang unik dan bertambahnya hari memberi lebih banyak kesempatan hadir. Wawancara menggambarkan pengakuan narasumber sukarela, bukan semua warga atau perubahan terukur sebelum–sesudah. Gabungan keduanya belum membuktikan dampak atau perbandingan peningkatan kebiasaan. D mempertahankan dua temuan deskriptif tanpa melampaui batas.",
+      "option_review": [
+        "A: Kenaikan kehadiran 20 dan 30 tidak menentukan kenaikan individu unik.",
+        "B: Sukarelawan peserta bukan sampel semua warga dan tidak ada wawancara awal.",
+        "C: Selisih kehadiran bukan selisih perubahan kebiasaan membaca.",
+        "D: Kehadiran naik dan mayoritas narasumber mengaku lebih rajin adalah dua deskripsi terbatas yang sah."
+      ],
+      "telaah_hots": "Kehadiran berulang dengan hari lebih banyak tidak mengukur kebiasaan; 12/15 dan 10/12 adalah pengakuan sukarelawan. C5 mengevaluasi apakah dua sumber benar-benar menguatkan klaim yang sama."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 81,
+      "telaah_hots": "Jam sertifikat 13.00–14.00 dan meja Selatan cukup dicocokkan langsung; C2 non-HOTS layak untuk mudah.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pukul 09.15 di meja Utara.",
+          "bukti": "09.15/Utara milik tiket, bukan sertifikat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pukul 13.30 di meja Selatan.",
+          "bukti": "13.30 berada dalam 13.00–14.00 dan meja Selatan sesuai.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pukul 11.00 di meja Timur.",
+          "bukti": "11.00/Timur adalah layanan alat dengar.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pukul 12.30 di meja Selatan.",
+          "bukti": "12.30 mendahului awal layanan sertifikat.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 82,
+      "telaah_hots": "Lima simbol Wawancara mengungguli empat, tiga, dan dua simbol; memilih maksimum ini pemahaman literal, bukan HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Cerpen.",
+          "bukti": "Cerpen hanya 3 simbol atau 6 usulan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Komik.",
+          "bukti": "Komik 4 simbol atau 8 usulan, di bawah Wawancara.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Puisi.",
+          "bukti": "Puisi 2 simbol atau 4 usulan, paling sedikit.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Wawancara.",
+          "bukti": "Wawancara 5 simbol atau 10 usulan, maksimum.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 83,
+      "telaah_hots": "Mencari 1965 lalu Lemari C hanya penerapan urutan tahun; dua langkah rutin tidak menjadi C4.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Lemari C.",
+          "bukti": "Peta 1965 berada di C dan paling tua.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Lemari A.",
+          "bukti": "Surat 1978 di A lebih baru daripada peta.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Lemari D.",
+          "bukti": "Poster 1971 di D bukan tahun paling awal.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Lemari B.",
+          "bukti": "Foto 1982 di B justru paling baru.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 84,
+      "telaah_hots": "Satu panah Penyuntingan ke Persetujuan penulis dapat dibaca tanpa rekonstruksi cabang; C2 sesuai.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Naskah diterima.",
+          "bukti": "Penerimaan adalah awal, bukan sesudah penyuntingan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Terbit.",
+          "bukti": "Terbit masih didahului persetujuan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Persetujuan penulis.",
+          "bukti": "Persetujuan penulis merupakan tujuan panah langsung.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pemeriksaan kelengkapan.",
+          "bukti": "Pemeriksaan mendahului penyuntingan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 85,
+      "telaah_hots": "Rabu pukul 14.00 dicocokkan dengan interval 13.00–15.00; C3 rutin diperbolehkan pada mudah.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Balai Melati.",
+          "bukti": "Melati tercatat Selasa.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Lapangan Kenari.",
+          "bukti": "Kenari melayani Rabu 13.00–15.00, mencakup 14.00.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pos Anggrek.",
+          "bukti": "Anggrek tercatat Jumat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Taman Jati.",
+          "bukti": "Jati tercatat Sabtu.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 86,
+      "telaah_hots": "Tiga blok Humor dikalikan lima judul per blok; ini penggunaan legenda C3, bukan analisis.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tersedia 3 judul humor.",
+          "bukti": "3 adalah jumlah blok, bukan judul.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tersedia 10 judul humor.",
+          "bukti": "10 setara 2 blok Keluarga.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tersedia 20 judul humor.",
+          "bukti": "20 setara 4 blok Petualangan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tersedia 15 judul humor.",
+          "bukti": "3 × 5 menghasilkan 15 judul Humor.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 87,
+      "telaah_hots": "Dua baris berlokasi Kantin ditemukan langsung; format jawaban jamak tidak mengubah C2 menjadi HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Botol biru.",
+          "bukti": "Botol biru ditemukan di Kantin pada Senin.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Payung hitam.",
+          "bukti": "Payung ditemukan di Gerbang.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kotak pensil.",
+          "bukti": "Kotak pensil ditemukan di Kantin pada Rabu.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Topi putih.",
+          "bukti": "Topi ditemukan di Lapangan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 88,
+      "telaah_hots": "Kolom Gratis menyajikan ketiga jawaban secara eksplisit; usia tidak perlu dianalisis untuk tugas biaya.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kelas sampul.",
+          "bukti": "Kelas sampul berbiaya Rp10.000.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Dongeng pagi.",
+          "bukti": "Dongeng pagi bertanda Gratis.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Baca puisi.",
+          "bukti": "Baca puisi bertanda Gratis, itulah bukti biaya yang relevan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tukar buku.",
+          "bukti": "Tukar buku bertanda Gratis.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 89,
+      "telaah_hots": "Empat pernyataan cukup dicocokkan dengan sel titik awal, akhir, dan durasi; non-HOTS C2 tetap tepat.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Rute Merah berakhir di Benteng.",
+          "bukti": "Merah berakhir di Benteng.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "B",
+          "teks": "Rute Biru dimulai di Museum.",
+          "bukti": "Biru berawal di Museum.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "C",
+          "teks": "Rute Hijau memerlukan 15 menit berjalan.",
+          "bukti": "Hijau mencantumkan 15 menit berjalan tanpa berhenti.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "D",
+          "teks": "Rute Merah dimulai di Pelabuhan.",
+          "bukti": "Merah berawal di Alun-alun; Pelabuhan akhir Biru.",
+          "putusan": "Tidak sesuai"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 90,
+      "telaah_hots": "Kalender dan catatan sesudah pelajaran terakhir memberikan bukti literal untuk semua kategori; C2 non-HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kelompok A mengganti label tanaman.",
+          "bukti": "A menyiram bibit, sedangkan label tugas B.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jalur dibersihkan pada Rabu.",
+          "bukti": "Jalur dibersihkan Jumat, bukan Rabu.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kelompok B bertugas pada Rabu.",
+          "bukti": "B tercantum pada baris Rabu.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Semua pekerjaan dilakukan sebelum pelajaran pertama.",
+          "bukti": "Catatan menyatakan setelah pelajaran terakhir, bukan sebelum pertama.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 91,
+      "telaah_hots": "Dukungan 40 dari 50 responden harus dibaca bersama perekrutan hanya dewasa dua pagi; penilaian cakupan warga memerlukan evaluasi C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mayoritas warga, termasuk yang tidak pernah berkunjung, meminta jam malam.",
+          "bukti": "Tidak ada responden bukan pengunjung yang dapat mewakili klaim ini.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Seluruh pengunjung dewasa perpustakaan telah menyetujui jam malam.",
+          "bukti": "40 dari 50 bukan seluruh responden, apalagi seluruh pengunjung dewasa.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mayoritas responden dewasa pada dua pagi pengambilan data memilih tambahan jam malam.",
+          "bukti": "24 + 16 dari 30 + 20 adalah mayoritas responden dua pagi itu.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Warga yang datang sore menolak tambahan jam malam.",
+          "bukti": "Tidak ada sesi sore dalam metode.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 92,
+      "telaah_hots": "Hubungan judul dua kali, angka 80/90, dan dasar sumbu 70 harus diuji bersama; C5 representasi, bukan hitung selisih semata.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Judul menyesatkan karena tinggi tampak dua kali berasal dari dasar 70, bukan jumlah transaksi dua kali.",
+          "bukti": "Bagian tampak 10 dan 20 berbeda dari total 80 dan 90.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Judul tepat karena semua batang yang tingginya dua kali selalu menunjukkan jumlah dua kali.",
+          "bukti": "Rasio tinggi tampak tidak sama dengan rasio total bila dasar 70.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Angka Mei harus diubah menjadi 160 agar sesuai dengan gambar.",
+          "bukti": "Angka 160 tidak berasal dari pencatatan dan tidak boleh menggantikan 90.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Peminjaman tidak dapat dibandingkan sama sekali karena sumbu tidak dimulai dari nol.",
+          "bukti": "Angka berlabel masih memungkinkan perbandingan walaupun sumbu dipotong.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 93,
+      "telaah_hots": "Jumlah 24 melawan 14 perlu dikritik dengan penyebut 32/16 serta ketiadaan skor mutu; C5 kecukupan indikator.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Komentar pasti benar sebab kelas yang lebih besar selalu menghasilkan tulisan lebih bermutu.",
+          "bukti": "Besar kelas tidak menentukan mutu tulisan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "IX B pasti memiliki skor rata-rata lebih tinggi karena pesertanya lebih sedikit.",
+          "bukti": "Tidak ada skor rata-rata; lebih sedikit peserta tidak membuktikan skor tinggi.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Rubrik kedua kelas harus berbeda karena jumlah kelulusannya berbeda.",
+          "bukti": "Catatan justru menetapkan rubrik sama.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Jumlah peserta berbeda; jumlah yang memenuhi rubrik saja belum membuktikan mutu keseluruhan IX A lebih baik.",
+          "bukti": "24/32 = 75% dan 14/16 = 87,5%; jumlah mentah bukan bukti mutu keseluruhan A lebih baik.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 94,
+      "telaah_hots": "Tanggal 1, 8, 14 Agustus pada pengambilan 15 Agustus menimbulkan paparan berbeda; alasan kebosanan juga tidak diukur. Dua batas ini mendukung C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Episode terbaru pasti akan menjadi yang paling populer setelah satu hari lagi.",
+          "bukti": "Tidak ada pola pertumbuhan yang menjamin episode terbaru menyusul.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Lama kesempatan didengar berbeda dan angka selesai mendengar tidak menjelaskan alasan pendengar.",
+          "bukti": "Dialog alumni baru satu hari; angka tuntas tidak mencatat alasan berhenti.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Satu akun pasti mewakili beberapa pendengar sehingga semua angka harus dibuang.",
+          "bukti": "Aturan satu akun per episode sah untuk unit akun, bukan alasan membuang seluruh tabel.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Semua episode memiliki isi sama karena diterbitkan oleh redaksi yang sama.",
+          "bukti": "Penerbit sama tidak menyatakan isi episode identik.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 95,
+      "telaah_hots": "Versi semula terlalu dekat catatan dua pemeriksaan. Versi final menuntut pelacakan perubahan jadwal dan ruang lingkup izin untuk memilih tindakan; C4 substantif.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pilih 11.00–12.00 dan langsung serahkan karena masih dalam rentang izin.",
+          "bukti": "11.00 tercakup izin tetapi tawaran belum membuktikan jadwal tersedia.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pilih 13.00–14.00 dan cukup cek jadwal karena tanggalnya tidak berubah.",
+          "bukti": "13.00–14.00 di luar izin walaupun hari sama.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pilih 11.00–12.00, cek jadwal kembali, lalu cocokkan izin sebelum menyerahkan.",
+          "bukti": "11.00–12.00 tercakup izin; cek jadwal ulang dan pencocokan izin memenuhi dua gerbang.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pilih 11.00–12.00 dan wajib meminta surat baru sebelum memeriksa jadwal.",
+          "bukti": "Aturan tidak mewajibkan surat baru bila waktu masih tercakup.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti klaim yang langsung dibantah catatan dengan kasus perubahan waktu, dua alternatif, dan status tawaran yang belum diverifikasi; menulis ulang tugas, empat opsi, petunjuk, pembahasan, dan bukti HOTS.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: stimulus, pertanyaan, options, clue, bukti_hots, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 96,
+      "telaah_hots": "Jumlah 40 sesi bukan 40 individu karena sesi dapat berulang dan lintas layanan; menilai koreksi unit merupakan C5 meski aritmetikanya ringan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pada Februari tercatat 40 sesi konsultasi; jumlah remaja berbeda tidak diketahui dari tabel ini.",
+          "bukti": "15 + 25 = 40 sesi, sedangkan identitas unik tidak dicatat.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pada Februari tepat 25 remaja menerima konsultasi karena daring lebih banyak.",
+          "bukti": "25 adalah sesi daring, bukan orang dan bukan keseluruhan layanan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pada Februari semua remaja menggunakan kedua jenis konsultasi.",
+          "bukti": "Boleh menggunakan kedua jenis tidak berarti semua melakukannya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pada Februari jumlah remaja berbeda pasti sama dengan Januari.",
+          "bukti": "Januari 30 sesi dan Februari 40 sesi tidak menetapkan jumlah individu masing-masing.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 97,
+      "telaah_hots": "Versi semula hampir menyalin legenda belum didata. Versi final menguji pertentangan cakupan katalog pusat dan inventaris lokal untuk memperbaiki informasi akses; C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Langit Sore tersedia dalam teks besar dan audio di seluruh cabang; Braille tidak tersedia di jaringan.",
+          "bukti": "Data Timur tidak mewakili seluruh cabang.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Langit Sore tersedia dalam audio saja sampai semua cabang menyelesaikan pelaporan pusat.",
+          "bukti": "Belum terlapor di pusat tidak membatalkan bukti inventaris Timur.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Langit Sore tersedia dalam teks besar, audio, dan Braille karena tanda — bukan bukti ketiadaan.",
+          "bukti": "Belum dilaporkan tidak berarti tersedia; Braille Timur justru tidak ada.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Langit Sore tersedia dalam teks besar dan audio di Cabang Timur; ketiadaan Braille baru terverifikasi di cabang itu.",
+          "bukti": "Bukti Selasa memverifikasi dua format di Timur dan hanya ketiadaan Braille lokal.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menambah inventaris bertanggal dan cakupan cabang untuk menghindari tugas parafrasa legenda; menulis ulang seluruh alternatif serta pembahasan.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: stimulus, pertanyaan, options, clue, cognitive_level, bukti_hots, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 98,
+      "telaah_hots": "Kesamaan 80/80 dan 60/60 harus dinilai terhadap titik pencatatan pos, bukan rumah; evaluasi rantai bukti C5 tetap nyata.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah rumah tangga pasti salah karena sama dengan jumlah eksemplar.",
+          "bukti": "Kesamaan dua kolom tidak menjadi bukti kesalahan pencatatan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Kesamaan jumlah kiriman dan rumah tangga tidak membuktikan distribusi terakhir sudah sampai ke setiap rumah.",
+          "bukti": "Penurunan di pos belum mencatat serah terima ke masing-masing rumah.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pengiriman ke pos membuktikan semua warga sudah membaca isi buletin.",
+          "bukti": "Diterima di pos tidak membuktikan penerimaan rumah, apalagi membaca.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Buletin hanya dapat diterima jika jumlah kiriman lebih banyak daripada rumah tangga.",
+          "bukti": "Distribusi satu eksemplar per rumah tidak memerlukan jumlah berlebih.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 99,
+      "telaah_hots": "Komedi paling banyak tetapi 20/45 kurang dari separuh, dan klub bukan sekolah; dua batas makna kuantitas dan populasi perlu dievaluasi.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Komedi dipilih lebih dari separuh peserta klub drama.",
+          "bukti": "Separuh 45 adalah 22,5; 20 belum mayoritas.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Sejarah tidak disukai satu pun siswa di luar klub drama.",
+          "bukti": "Siswa luar klub tidak tercakup data.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Komedi memperoleh suara paling banyak di antara tiga tema pada pemungutan suara klub drama.",
+          "bukti": "20 mengungguli 15 dan 10 dalam pemungutan suara klub.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Seluruh siswa sekolah memilih salah satu dari tiga tema itu.",
+          "bukti": "Catatan membatasi 45 suara pada peserta klub.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 100,
+      "telaah_hots": "Versi semula cukup menemukan satu sel wajib hadir. Versi final menilai perubahan aturan dengan cakupan dokumen berbeda; C5 karena klaim iklan harus diuji pada dua tipe pendaftar.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Proses tanpa kunjungan tersedia bagi yang lolos pencocokan identitas elektronik; Lala memenuhi syarat, Bima tetap perlu ke kantor.",
+          "bukti": "Lala memenuhi pengecualian sedangkan dokumen Bima tidak.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Proses tanpa kunjungan tersedia bagi semua pemilik dokumen; Lala dan Bima cukup memilih panggilan video.",
+          "bukti": "Video tidak ditawarkan kepada semua jenis dokumen.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Proses tetap mewajibkan kunjungan bagi semua pendaftar; Lala dan Bima harus mengikuti tabel awal.",
+          "bukti": "Mengabaikan pembaruan yang sah bagi Lala.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Proses tanpa kunjungan tersedia setelah formulir daring; Lala dan Bima tidak perlu verifikasi identitas.",
+          "bukti": "Formulir daring tidak menggantikan tahap verifikasi.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti pencarian satu kontra-sel dengan konflik aturan umum dan pembaruan bersyarat; menyelaraskan kasus, tugas, opsi dan penjelasan.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: stimulus, pertanyaan, options, clue, bukti_hots, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 101,
+      "telaah_hots": "Memilih bukti hasil alih-alih aktivitas tanggapan adalah C5, tetapi pengecoh awal warna aplikasi terlalu mudah disisihkan. Final memakai tiga ukuran operasional yang masih tidak menguji penyelesaian.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah pesan lampu jalan yang mendapat jawaban dalam waktu kurang dari sehari.",
+          "bukti": "Kecepatan jawaban tidak membuktikan lampu diperbaiki.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah pengirim berbeda yang memperoleh tanggapan petugas tentang lampu jalan.",
+          "bukti": "Pengirim unik tidak sama dengan masalah unik atau hasil perbaikan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Jumlah pesan lampu jalan yang diberi label selesai oleh petugas setelah tanggapan dikirim.",
+          "bukti": "Label sesudah tanggapan tidak menetapkan hasil perbaikan lapangan dan tetap berunit pesan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Status perbaikan tiap masalah lampu jalan berdasarkan pemeriksaan lapangan setelah pesan tentang masalah yang sama dikelompokkan.",
+          "bukti": "Masalah dideduplikasi dan hasil perbaikan diverifikasi, sesuai klaim semua masalah selesai.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti pengecoh tidak relevan dengan indikator respons, pengirim unik, dan label administratif; memperjelas bukti hasil berupa pemeriksaan lapangan.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: options, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 102,
+      "telaah_hots": "Skor 5,0, hanya tiga akun, dan penilaian sukarela harus dipadukan untuk menilai semua pembaca; C5 yang sah, bukan pemeringkatan angka saja.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Draf benar karena angka 5,0 selalu mewakili pendapat seluruh pembaca.",
+          "bukti": "Rata-rata maksimum tidak mengukur pembaca yang tidak menilai.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Rata-rata Jendela Hujan tertinggi di tabel, tetapi tiga akun sukarela tidak membuktikan kesepakatan semua pembaca.",
+          "bukti": "5,0 tertinggi dari tiga judul tetapi hanya tiga akun sukarela.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Jalan Pulang pasti terbaik bagi setiap orang karena penilainya paling banyak.",
+          "bukti": "90 penilai tidak membuktikan satu buku terbaik bagi setiap pembaca.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Rata-rata bintang tidak boleh disebut sama sekali dalam promosi apa pun.",
+          "bukti": "Rata-rata boleh dilaporkan secara terbatas; larangan mutlak tidak beralasan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 103,
+      "telaah_hots": "Jaringan dan status simpul membedakan perantara, penyampaian akhir, serta pembacaan; C4. Istilah tuntas diperjelas sebagai penerimaan pesan di grup, bukan niat ketua.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Diterimanya pesan oleh ketua kelas belum membuktikan semua anggota grup telah membaca.",
+          "bukti": "Ketua menerima tidak mencatat pembacaan anggota grup.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Status poster terpasang membuktikan semua siswa telah mengetahui kabar.",
+          "bukti": "Poster terpasang tidak mencatat pengetahuan semua siswa.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Penerimaan pesan di grup belum dapat dipastikan karena status grup belum diperiksa.",
+          "bukti": "Status grup belum diperiksa, sehingga penerimaan di grup belum terverifikasi.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Belum diperiksanya grup membuktikan ketua kelas sengaja menahan pesan.",
+          "bukti": "Tidak memeriksa grup tidak mengukur kesengajaan ketua.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Memperjelas tuntas sebagai penerimaan pesan di simpul grup, agar tidak tertukar dengan pembacaan semua anggota.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: options, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 104,
+      "telaah_hots": "Reservasi 20 ke 18 turun tetapi pelaksanaan 12 ke 15 naik. Menilai arti kegiatan terhadap indikator tandingan dan data peserta yang hilang merupakan C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah reservasi dan sesi berlangsung mengukur tahap berbeda sehingga tidak boleh disamakan begitu saja.",
+          "bukti": "Sesi batal tetap reservasi sehingga rencana dan pelaksanaan berbeda.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah peserta pekan 2 pasti lebih banyak karena sesinya lebih banyak.",
+          "bukti": "Jumlah peserta tiap sesi tidak dicatat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Simpulan kegiatan menurun perlu diperjelas: reservasi turun, tetapi sesi yang berlangsung justru naik.",
+          "bukti": "Dua arah perubahan berlawanan harus dipertahankan dalam narasi.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika yang dimaksud kegiatan nyata adalah sesi berlangsung, kolom itulah bukti yang lebih langsung.",
+          "bukti": "Sesi berlangsung lebih langsung mengukur pelaksanaan daripada reservasi.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 105,
+      "telaah_hots": "Jumlah pilihan 45 melampaui 30 responden karena pilihan jamak; siswa menilai kesesuaian lingkaran dan alternatif unit. C5 representasi substantif.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pertahankan judul karena tiga minat selalu berarti tiga kelompok orang yang terpisah.",
+          "bukti": "Boleh memilih jamak berarti kelompok orang tidak eksklusif.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Gunakan diagram batang jumlah pemilih dan sertakan keterangan bahwa pilihan boleh lebih dari satu.",
+          "bukti": "Batang jumlah per minat disertai metode tidak menyiratkan pembagian orang terpisah.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Hilangkan catatan pilihan ganda agar pembaca tidak bingung.",
+          "bukti": "Menghapus metode menyembunyikan tumpang tindih yang relevan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Jika memakai lingkaran untuk jumlah pilihan, ubah judul menjadi komposisi pilihan tercatat, bukan pembagian responden.",
+          "bukti": "Lingkaran sah untuk 45 pilihan jika judul dan unit bukan 30 orang.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 106,
+      "telaah_hots": "Nol tombol Jepang tidak sama dengan nol kebutuhan; perbandingan 10/12 Inggris melengkapi kritik indikator. C5, bukan sekadar membaca nol.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Nol permintaan Jepang tidak memastikan nol kebutuhan karena kebutuhan yang tidak diajukan tidak diukur.",
+          "bukti": "Pengunjung yang tidak menekan tombol tidak disurvei kebutuhannya.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah terlayani saja tidak boleh dipakai untuk menganggap semua permintaan Inggris terpenuhi.",
+          "bukti": "10 terlayani tidak mencakup semua 12 permintaan Inggris.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Catatan cara pencatatan perlu disertakan agar pembaca tidak menganggap tabel sebagai survei seluruh kebutuhan.",
+          "bukti": "Catatan tombol membatasi tabel pada permintaan yang diajukan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Semua pengunjung yang tidak menekan tombol pasti membutuhkan layanan Jepang.",
+          "bukti": "Tidak menekan tombol tidak menentukan bahasa yang dibutuhkan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 107,
+      "telaah_hots": "Versi awal dominan salinan status dan catatan. Final merekonstruksi kelompok pernah lolos seleksi dan membedakannya dari stok siap cetak serta ramalan waktu; C4.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Rekap menunjukkan sedikitnya dua belas naskah pernah lolos seleksi, bukan hanya lima.",
+          "bukti": "5 + 4 + 3 = 12 sudah melewati seleksi menurut urutan bagan.",
+          "putusan": "Didukung"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jika lima yang menunggu mulai disunting besok, seluruh dua belas naskah pasti siap cetak pada hari itu.",
+          "bukti": "Mulai disunting tidak menentukan waktu selesai dan status 3 siap tidak menjamin 9 lainnya menyusul besok.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "C",
+          "teks": "Menggabungkan lima yang menunggu dengan empat yang disunting sebagai siap cetak akan melampaui status yang tercatat.",
+          "bukti": "5 menunggu dan 4 disunting belum berada di status siap cetak.",
+          "putusan": "Didukung"
+        },
+        {
+          "opsi": "D",
+          "teks": "Menyebut tiga dari dua puluh naskah sudah siap cetak sesuai rekap, tetapi bukan bukti tiga dari dua puluh naskah yang pernah masuk selalu berhasil.",
+          "bukti": "3/20 merupakan proporsi potret Jumat, bukan peluang keberhasilan akhir semua naskah masuk.",
+          "putusan": "Didukung"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti pernyataan yang menyalin catatan dengan klaim editor dan rekonstruksi tahap historis; menulis ulang empat pernyataan serta pembahasan.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: pertanyaan, options, clue, bukti_hots, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 108,
+      "telaah_hots": "200/4 dan 260/7 menunjukkan total naik tidak otomatis intensitas harian naik; klaim sebab poster serta individu unik juga harus diuji terhadap catatan. C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kenaikan total membuktikan poster baru menjadi satu-satunya penyebab.",
+          "bukti": "Perubahan hari buka merupakan penjelasan alternatif; poster bukan sebab tunggal terbukti.",
+          "putusan": "Tidak layak"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah pengunjung berbeda pada pekan kedua pasti 260 orang.",
+          "bukti": "Kunjungan berulang tidak sama dengan 260 orang berbeda.",
+          "putusan": "Tidak layak"
+        },
+        {
+          "opsi": "C",
+          "teks": "Perbandingan total perlu menyebut perbedaan hari buka agar tidak memberi kesan kesempatan kunjungan sama.",
+          "bukti": "4 dan 7 hari memberi kesempatan pencatatan berbeda.",
+          "putusan": "Layak"
+        },
+        {
+          "opsi": "D",
+          "teks": "Setiap hari pada pekan kedua pasti lebih ramai daripada setiap hari pada pekan pertama.",
+          "bukti": "Total tidak menetapkan pola tiap hari; rata-rata justru 50 versus sekitar 37 kunjungan per hari.",
+          "putusan": "Tidak layak"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 109,
+      "telaah_hots": "Versi awal hanya irisan dua kolom yang rutin. Final menilai rekomendasi masuk dan keluar ketika fungsi pemindai berbeda, sehingga aturan harus diterapkan pada dua fase; C4.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Alasan kerusakan pemindai Utara membenarkan penolakan pintu itu untuk masuk, tetapi tidak untuk keluar.",
+          "bukti": "Utara tidak dapat memindai saat masuk tetapi akses kursi rodanya tetap memenuhi saat keluar.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Barat dapat dipakai Sari baik untuk masuk maupun keluar, tetapi bukan satu-satunya pilihan keluar.",
+          "bukti": "Barat memenuhi kedua fase; Utara juga memenuhi fase keluar.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Timur menjadi pilihan keluar yang sesuai karena tidak ada kewajiban memindai saat keluar.",
+          "bukti": "Tidak wajib pindai tidak menghilangkan hambatan tangga Timur.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pembatasan hanya Barat untuk kedua arah mencampurkan syarat verifikasi tiket dengan akses fisik.",
+          "bukti": "Kewajiban pindai hanya masuk, sedangkan akses kursi roda diperlukan pada keduanya.",
+          "putusan": "Tepat"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menambah dua fase dengan syarat berbeda dan usulan yang sebagian benar; mengganti tugas irisan dua kolom rutin dengan evaluasi cakupan rekomendasi.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: stimulus, pertanyaan, options, clue, bukti_hots, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 110,
+      "telaah_hots": "Kartu berulang per orang dapat membalik peringkat dukungan unik; evaluasi label dan batas jumlah orang menjadikan C5 substantif.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Peringkat kartu pasti sama dengan peringkat jumlah siswa berbeda yang mendukung.",
+          "bukti": "25 kartu buah dapat dari satu orang, sedangkan 20 kemasan dari 20 orang; peringkat bisa berbeda.",
+          "putusan": "Tidak dapat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Label peringkat jumlah kartu usulan lebih sesuai daripada peringkat jumlah siswa pendukung.",
+          "bukti": "Jumlah kartu adalah unit yang benar-benar dicatat.",
+          "putusan": "Dapat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Setidaknya 25 siswa berbeda mengusulkan tambahan buah.",
+          "bukti": "25 kartu tidak menjamin 25 pengusul berbeda.",
+          "putusan": "Tidak dapat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Usulan dengan sepuluh kartu pasti hanya didukung sepuluh orang dan tidak mungkin kurang.",
+          "bukti": "10 kartu bisa berasal dari kurang dari 10 orang.",
+          "putusan": "Tidak dapat"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 111,
+      "telaah_hots": "Agregat tetap 26/40 menyembunyikan 80% ke 70% serta 60% ke 50%; menilai komposisi dan menahan klaim kausal merupakan C5 berlapis.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah keseluruhan yang sama membuktikan pengalaman setiap kelompok juga sama.",
+          "bukti": "Kesamaan total tidak menjamin kesamaan proporsi tiap kelompok.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Proporsi penuntasan turun dalam kedua kelompok, tetapi perubahan komposisi peserta menutupinya pada total; data ini belum membuktikan sebab penurunan.",
+          "bukti": "Porsi pemula berubah 10/40 ke 30/40 dan kedua proporsi kelompok turun.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Perubahan layanan pasti merusak kemampuan membaca setiap peserta karena dua kelompok menurun.",
+          "bukti": "Penuntasan bukan kemampuan; peserta periode berbeda juga membatasi sebab.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Kelompok lanjut meningkat karena jumlah peserta pemula sesudah perubahan lebih banyak.",
+          "bukti": "Lanjut turun 18/30 ke 5/10, bukan meningkat.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 112,
+      "telaah_hots": "Arus pindai bulanan 140 dan stok publik 90 tidak mempunyai penyebut kohort sama. Kritik relasi bagian-keseluruhan C5 tepat; diksi final menghindari kepastian bahwa kedua himpunan sepenuhnya berbeda.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Semua hasil pindai pasti otomatis menjadi koleksi publik sehingga angka 90 salah.",
+          "bukti": "Pemeriksaan hak akses mencegah asumsi publik otomatis.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Panel A tidak berguna karena hanya koleksi publik yang boleh dihitung.",
+          "bukti": "Pindai tetap ukuran kerja yang sah meskipun bukan stok publik.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Jumlah koleksi publik pasti harus berkurang bila ada pemeriksaan hak akses.",
+          "bukti": "Pemeriksaan tidak mengharuskan stok turun; 70 ke 90 justru naik.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Kedua panel tidak menautkan identitas berkas; stok publik akhir bulan tidak menentukan berapa hasil pindai September yang telah dibuka.",
+          "bukti": "Tanpa identitas, bagian dari 140 yang masuk stok 90 belum diketahui.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti tidak melacak kelompok yang sama dengan tidak menautkan identitas: himpunan dapat beririsan, tetapi besar irisan tidak diketahui.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: options, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 113,
+      "telaah_hots": "Selisih keluhan A 18 dan B 2 bukan bukti efek rambu karena A saja kehilangan saluran kertas. Menilai ketaksebandingan pengukuran C5 cocok untuk sulit.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Penurunan keluhan A dapat dipengaruhi hilangnya saluran kertas; untuk menguji gangguan perlu ukuran kejadian atau pelaporan yang sebanding.",
+          "bukti": "Perubahan akses pelaporan dapat menurunkan keluhan tercatat tanpa perubahan gangguan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Rambu pasti tidak berguna karena data keluhan tidak pernah berkaitan dengan gangguan.",
+          "bukti": "Keterbatasan pengukuran tidak membuktikan intervensi tidak berguna.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Koridor B pasti lebih berbahaya karena keluhannya sesudah lebih banyak.",
+          "bukti": "18 keluhan B versus 12 A bukan ukuran langsung bahaya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Perbedaan angka cukup membuktikan efek rambu meskipun cara mencatat berubah hanya di A.",
+          "bukti": "Pencatatan berubah hanya di A sehingga selisih bukan efek terisolasi rambu.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 114,
+      "telaah_hots": "Siswa merekonstruksi 28 lolos kelengkapan, 20 sudah dinilai, dan 8 tertunda; evaluasi penyebut 15/20 serta status belum final adalah C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tiga perempat dari seluruh 40 pengajuan diterima.",
+          "bukti": "15/40 bukan tiga perempat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Semua yang lolos kelengkapan sudah mendapat keputusan penilaian.",
+          "bukti": "8 lolos kelengkapan masih menunggu penilaian.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tiga perempat dari 20 pengajuan yang sudah dinilai diterima; tingkat penerimaan seluruh yang lolos kelengkapan belum final karena delapan masih menunggu.",
+          "bukti": "15/20 tiga perempat berlaku pada yang sudah dinilai, bukan seluruh 28 lolos.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Delapan yang menunggu harus dimasukkan ke kelompok ditolak agar persentase final dapat dihitung.",
+          "bukti": "Menunggu belum menjadi keputusan ditolak.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 115,
+      "telaah_hots": "70 ke 80 total berlawanan dengan 14 ke 8 lokal pada penyebut lokal tetap 20. C5 menolak universalitas dan memisahkan perubahan teramati dari efek sistem.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kenaikan keseluruhan membuktikan setiap jenis istilah ikut membaik.",
+          "bukti": "Agregat naik tidak menjamin semua jenis naik.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Data istilah lokal membantah klaim semua jenis membaik; kenaikan keseluruhan tidak membuktikan manfaat merata atau sebab tunggal dari sistem baru.",
+          "bukti": "Lokal 70% ke 40% menyangkal semua jenis membaik; pengguna/kata berbeda membatasi sebab.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Penurunan istilah lokal membuktikan semua istilah nonlokal juga menurun.",
+          "bukti": "Nonlokal dapat direkonstruksi 56/80 ke 72/80, justru naik secara agregat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Karena total pencarian sama, pengguna kedua bulan pasti orang yang sama.",
+          "bukti": "100 pencarian pada dua bulan tidak mengidentifikasi pengguna sama.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 116,
+      "telaah_hots": "Tujuan tuntas, bukan klik, dapat dijawab terlalu mudah dari opsi awal yang ekstrem. Final menuntut kritik penghitungan ganda dan kesetaraan tayangan dengan pengecoh rasio yang masuk akal; C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pilih judul sensasional: 50 klik per 100 tayangan melampaui 30, sehingga indikator awal cukup mewakili hasil akhir.",
+          "bukti": "50 klik mengukur ketertarikan awal, bukan 15 hasil tuntas yang menjadi tujuan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pilih judul sensasional: jumlah klik dan pembacaan tuntasnya 65, melampaui 54 pada judul informatif.",
+          "bukti": "15 termasuk dalam 50 dan 24 termasuk dalam 30; penjumlahan menghitung ganda.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Belum dapat membandingkan: pembacaan tuntas harus dibagi klik saja, sehingga kesetaraan tayangan tidak relevan.",
+          "bukti": "24/30 dan 15/50 mengukur retensi; 24/100 versus 15/100 tetap sah untuk hasil per paparan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pilih judul informatif pada uji ini: dari tayangan setara, 24 pembacaan tuntas mengungguli 15 walaupun kliknya lebih sedikit.",
+          "bukti": "Tayangan sama 100 sehingga 24 hasil tuntas lebih banyak daripada 15 pada uji ini.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Mengganti pengecoh acak selalu tidak berguna dan setiap klik pasti tuntas dengan konflik indikator, hitung ganda, serta penyebut retensi yang lebih masuk akal.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: options, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 117,
+      "telaah_hots": "Marginal asal sekolah tidak menentukan irisan komik, dan 110 keikutsertaan bukan 100 orang unik; C5 lintas tabel. Contoh 60 komik/50 poster dengan 50 irisan menghasilkan hanya 60 peserta unik.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Hubungan asal sekolah dengan pilihan komik belum dapat ditentukan tanpa tabulasi silang atau pencocokan per orang.",
+          "bukti": "40 asal Pesisir tidak menunjukkan berapa dari mereka masuk kelompok 60 komik.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Jumlah 110 keikutsertaan tidak membuktikan semua 100 orang ikut; sebagian dapat tercatat pada dua lokakarya.",
+          "bukti": "Jika 50 peserta mengikuti keduanya, total 110 berasal dari 60 orang saja.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tiga puluh orang yang tidak mengisi sekolah pasti berasal dari sekolah selain Pesisir dan Bukit.",
+          "bukti": "30 data sekolah kosong dapat mencakup asal Pesisir atau Bukit.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Untuk menguji cakupan lokakarya, dibutuhkan jumlah pengunjung unik yang mengikuti setidaknya satu lokakarya, bukan penjumlahan keikutsertaan saja.",
+          "bukti": "Jumlah unik minimal satu lokakarya langsung menguji cakupan 100 pengunjung.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 118,
+      "telaah_hots": "Versi awal menyamarkan unit jawaban tepat/dites dan mencampurkan kebutuhan kelompok tanpa panduan dengan pembandingan audio-cetak. Final menetapkan satu soal dan memisahkan seleksi jenis dari efek pameran; C5.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah tepat sesudah sama membuktikan pengaruh kedua panduan sama pada semua individu, walaupun jumlah tepat sebelumnya berbeda.",
+          "bukti": "18/20 sama tidak menetapkan siapa berubah atau efek sama pada tiap individu.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Delapan belas dari dua puluh tepat sesudah tidak mendukung klaim setiap pengguna audio membaik; pasangan hasil diperlukan untuk memeriksa siapa berubah.",
+          "bukti": "Dua pengguna audio masih salah sesudah; agregat tidak menunjukkan lintasan tiap orang.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pemilihan panduan sendiri membatasi perbandingan sebab audio-cetak; tanpa kelompok tanpa panduan, kenaikan juga belum terpisah dari pengalaman pameran atau pengulangan tes.",
+          "bukti": "Seleksi sendiri mengganggu perbandingan jenis; pameran dan tes ulang dapat menjelaskan kenaikan umum.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Selisih kenaikan enam orang pada audio dan empat pada cetak sudah cukup membuktikan keunggulan audio karena ukuran kedua kelompok sama.",
+          "bukti": "Ukuran sama tidak menghapus perbedaan awal, seleksi panduan, atau penyebab alternatif.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Menetapkan unit orang dan satu soal biner; memperbaiki kritik setiap individu serta memisahkan ancaman seleksi audio-cetak dari ketiadaan pembanding tanpa panduan; mengganti opsi D dengan inferensi kausal berbasis selisih kenaikan.",
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: stimulus, options, bukti_hots, pembahasan, option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 119,
+      "telaah_hots": "8 menunggu cair dan 12 sudah cair membentuk 20 diterima; evaluasi seluruhnya dan makin cepat memerlukan beda status, hasil tertunda, serta bukti waktu. C5 sah.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jumlah diterima dapat direkonstruksi dari delapan yang menunggu pencairan dan dua belas yang sudah dicairkan.",
+          "bukti": "Alur hanya mencairkan yang diterima; status 8 dan 12 eksklusif sehingga 20 diterima.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Klaim seluruh berkas diterima sudah dicairkan mengabaikan status menunggu pencairan.",
+          "bukti": "8 menunggu pencairan langsung membantah seluruhnya cair.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Enam yang menunggu keputusan tidak boleh langsung diperlakukan sebagai ditolak hanya karena belum diterima.",
+          "bukti": "6 menunggu keputusan belum dapat dinilai ditolak.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Klaim layanan makin cepat terbukti hanya dari jumlah berkas pada akhir Januari.",
+          "bukti": "Tidak tersedia durasi proses atau data pembanding bulan lain.",
+          "putusan": "Tidak tepat"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    },
+    {
+      "id": 120,
+      "telaah_hots": "Kehadiran berulang dengan hari lebih banyak tidak mengukur kebiasaan; 12/15 dan 10/12 adalah pengakuan sukarelawan. C5 mengevaluasi apakah dua sumber benar-benar menguatkan klaim yang sama.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kenaikan kehadiran membuktikan jumlah warga berbeda yang terjangkau bertambah dengan besaran yang sama.",
+          "bukti": "Kenaikan kehadiran 20 dan 30 tidak menentukan kenaikan individu unik.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "B",
+          "teks": "Kesaksian peserta sukarela dapat dipakai untuk memastikan perubahan kebiasaan semua warga.",
+          "bukti": "Sukarelawan peserta bukan sampel semua warga dan tidak ada wawancara awal.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "C",
+          "teks": "Perbedaan kenaikan kehadiran cukup untuk memastikan peningkatan kebiasaan membaca Batu lebih besar.",
+          "bukti": "Selisih kehadiran bukan selisih perubahan kebiasaan membaca.",
+          "putusan": "Tidak didukung"
+        },
+        {
+          "opsi": "D",
+          "teks": "Laporan dapat menyatakan kehadiran tercatat naik dan sebagian besar narasumber mengaku lebih rajin, sambil membatasi klaim jangkauan unik, sebab, dan generalisasi.",
+          "bukti": "Kehadiran naik dan mayoritas narasumber mengaku lebih rajin adalah dua deskripsi terbatas yang sah.",
+          "putusan": "Didukung"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN; telaah dan alasan opsi diperbarui",
+      "changes": [
+        "Menulis telaah independen spesifik dan empat bukti opsi baru; bukan menyalin audit lama.",
+        "Field berubah: option_review, telaah_hots"
+      ]
+    }
+  ],
+  "limitations": [
+    "Audit editorial independen atas seluruh 40 soal dan 160 opsi; pedoman AGENTS.md, pemetaan SMP kelas 9 dalam materi-topik.csv, serta audit1.json bagian terkait telah dibaca. Audit lama tidak dipakai sebagai teks telaah baru.",
+    "10 soal mudah tetap non-HOTS; 20 sedang dan 10 sulit dinilai C4/C5 berdasarkan operasi final, bukan semata label. Kesulitan belum dikalibrasi pada peserta.",
+    "Pola kritik batas bukti dan konteks administrasi dominan; sejumlah pengecoh yang dipertahankan masih ekstrem. Tidak diklaim bebas petunjuk panjang opsi atau kemiripan konseptual.",
+    "Belum ada uji siswa, daya pembeda, reliabilitas, waktu nyata, uji bias atau panel ahli eksternal. Beban numerasi proporsi dan agregasi perlu diuji pada SMP.",
+    "Validasi program memeriksa struktur dan kesesuaian kunci dengan putusan editorial independen; tidak membuktikan kebenaran semantik secara otomatis.",
+    "Jumlah revisi konten nyata dihitung berdasarkan perubahan tugas/stimulus/opsi atau presisi substantif: 10 soal (95, 97, 100, 101, 103, 107, 109, 112, 116, 118). Pembaruan dokumentasi telaah dan alasan opsi pada seluruh 40 soal dilaporkan terpisah, bukan dihitung sebagai revisi konten nyata.",
+    "Sumber group1.json dan audit1.json tidak diubah; tidak membuat atau mengubah workbook. SHA256 group1: cd4fe64851b6ad60666f649612c911556a0b0822099c871eddea4eb3440080ef; audit1: cfbbfe44d47095c00c153b71543859fea2d5843b46f7012a4370e1c5bb0816a6"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "scope": "40 soal orisinal SMP kelas 9; Amanat dan nilai; Menyimpulkan isi bacaan",
+  "sources": [
+    {
+      "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "access_mode": "Akses parent yang dilaporkan dalam instruksi pengguna; bukan fetch mandiri oleh penulis subtask.",
+      "http_status_reported": 200,
+      "accessed_at_reported": "2026-12-01T03:21:22.993Z",
+      "artifact_reported": "cmd-1796095279714.txt",
+      "kutipan_diberikan_parent": "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?",
+      "pembahasan_diberikan_parent": "Gadis membentuk tanah liat tersimpan menjadi barang berguna sesuai harapannya.",
+      "contoh_evaluasi_diberikan_parent": "Slogan Sehat cerdas dan pintar karena makan ikan berlebihan karena ikan bukan satu-satunya faktor.",
+      "penggunaan": "Rujukan prinsip inferensi berdasarkan peran dan perubahan, serta pengujian klaim berlebihan. Tidak menyalin cerita tanah liat, pertanyaan, maupun slogan menjadi soal; butir 30 memakai mekanisme evaluasi klaim universal dengan konteks bantuan yang baru.",
+      "batas_verifikasi": "Respons lengkap artikel dan artifact parent tidak dibaca ulang pada subtask ini; catatan akses dan cuplikan berasal dari handoff parent."
+    },
+    {
+      "path": "TKA_TryOn/AGENTS.md",
+      "penggunaan": "Dibaca untuk aturan repositori; tidak menulis kode aplikasi Next.js."
+    },
+    {
+      "path": "TKA_TryOn/docs/materi-topik.csv",
+      "line": 52,
+      "penggunaan": "Pemetaan resmi SMP kelas 9, tema Menyimpulkan isi bacaan, topik Amanat dan nilai."
+    },
+    {
+      "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+      "ranges_read": [
+        "1-210",
+        "225-314"
+      ],
+      "penggunaan": "Referensi struktur bidang, empat opsi, format kunci MA string koma, dan kategori objek per huruf. Isi tidak digunakan ulang."
+    }
+  ],
+  "originality": {
+    "stimulus": "Seluruh 40 stimulus ditulis orisinal dalam subtask ini, masing-masing berdiri sendiri.",
+    "genres": [
+      "cerpen mini",
+      "dialog",
+      "surat pribadi",
+      "surat pembaca",
+      "catatan harian",
+      "jurnal",
+      "puisi orisinal"
+    ],
+    "batas": "Tidak ada klaim pemeriksaan plagiarisme lintas internet. Keunikan lokal dan ketidaksamaan stimulus dengan group1 diperiksa saat validasi."
+  },
+  "files_written": [
+    "group2-amanat.json",
+    "audit2-amanat.json",
+    "references2-amanat.json"
+  ],
+  "integration": "Kode integrasi, aplikasi, DB, workbook, dan generator lama tidak diubah."
+}

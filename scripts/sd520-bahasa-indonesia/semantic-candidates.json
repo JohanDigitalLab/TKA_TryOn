@@ -1,0 +1,56 @@
+{
+  "threshold": 0.3,
+  "method": "Digitmasked stimulus token Jaccard; all 134940 pairs",
+  "pairs": [
+    {
+      "a": 1685,
+      "b": 1692,
+      "score": 0.3,
+      "cross": false,
+      "qa": {
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Diagram pengumpulan cerita keluarga\nSenin : ●●\nSelasa : ●●●\nRabu : ●\nKamis : ●●●●\nLegenda: ● berarti 2 naskah cerita yang diterima pada hari tersebut.",
+        "pertanyaan": "Apa arti satu lambang ● pada diagram tersebut?",
+        "options": [
+          "Dua siswa yang menulis bersama",
+          "Satu naskah yang belum selesai",
+          "Dua naskah cerita yang diterima",
+          "Satu hari pengumpulan cerita"
+        ],
+        "categories": [],
+        "answers": [
+          "C"
+        ],
+        "clue": "Makna lambang dijelaskan dalam legenda, bukan ditentukan oleh panjang baris.",
+        "pembahasan": "Legenda menyatakan bahwa satu ● mewakili dua naskah cerita yang diterima. Lambang itu tidak menyatakan banyak penulis, naskah belum selesai, ataupun lama kegiatan.",
+        "strategy": "Baca keterangan lambang sebelum menafsirkan diagram.",
+        "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?",
+        "group": 1
+      },
+      "qb": {
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Diagram kunjungan pojok baca saat istirahat\nSenin : ███\nSelasa : █████\nRabu : ████\nKamis : ██████\nJumat : ████\nLegenda: █ mewakili 5 kunjungan. Satu anak dapat tercatat lagi pada hari berbeda.",
+        "pertanyaan": "Kalimat laporan manakah yang paling tepat menggambarkan pola diagram?",
+        "options": [
+          "Kunjungan bertambah setiap hari tanpa penurunan.",
+          "Kunjungan naik pada Selasa, turun pada Rabu, lalu mencapai puncak pada Kamis.",
+          "Jumlah anak yang berbeda selama seminggu pasti sama dengan seluruh kunjungan.",
+          "Jumat merupakan hari dengan kunjungan paling sedikit."
+        ],
+        "categories": [],
+        "answers": [
+          "B"
+        ],
+        "clue": "Ikuti urutan hari, bukan hanya membandingkan baris pertama dan terakhir.",
+        "pembahasan": "Dari Senin ke Selasa deretan bertambah, pada Rabu berkurang, dan Kamis menjadi yang terpanjang. Jumat kembali berkurang. Catatan memperbolehkan anak yang sama tercatat pada hari berbeda sehingga jumlah kunjungan tidak otomatis sama dengan jumlah anak berbeda.",
+        "strategy": "Baca perubahan secara berurutan dan pertahankan satuan kunjungan dalam laporan.",
+        "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?",
+        "group": 1
+      }
+    }
+  ]
+}

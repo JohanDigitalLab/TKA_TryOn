@@ -1,0 +1,521 @@
+{
+  "status": "PASS",
+  "history": "history-before-semantic-revision",
+  "revisions": [
+    {
+      "question_code": "AI-20261130-SD-1228",
+      "topic": "Operasi hitung pecahan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "old_strategy": "Membandingkan pengaruh tanda kurung",
+      "new_strategy": "Pembagian pengukuran pecahan dan inventaris potongan",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Diperoleh 6 potongan.",
+          "verdict": "Benar",
+          "reasoning": "6 × 1/8 = 3/4, jadi 6 potongan.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "Banyak potongan dihitung dengan 3/4 × 1/8.",
+          "verdict": "Salah",
+          "reasoning": "Perkalian menghasilkan 3/32, bukan banyak potongan; perlu pembagian.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Setelah mengambil 2 potongan, tersisa 1/2 meter.",
+          "verdict": "Benar",
+          "reasoning": "3/4 − 2 × 1/8 = 1/2.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Sisa setelah mengambil 2 potongan adalah 1/4 meter.",
+          "verdict": "Salah",
+          "reasoning": "1/4 adalah panjang terpakai, bukan sisa.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1369",
+      "topic": "Keliling dan luas bangun datar",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "old_strategy": "Memeriksa dua besaran bangun",
+      "new_strategy": "Menghitung luas petak dan menghapus sisi internal",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Luas motif adalah 6 cm².",
+          "verdict": "Benar",
+          "reasoning": "6 petak × 1 cm² = 6 cm².",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "Keliling motif adalah 14 cm.",
+          "verdict": "Benar",
+          "reasoning": "24 sisi awal dikurangi 10 sisi internal = 14 cm.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Keliling motif adalah 24 cm.",
+          "verdict": "Salah",
+          "reasoning": "24 menghitung sisi internal dua kali.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Sisi yang saling menempel dihitung sebagai batas luar motif.",
+          "verdict": "Salah",
+          "reasoning": "Sisi tempel berada di dalam motif, bukan pada keliling.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1583",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "old_strategy": "Perbedaan ukuran pemusatan",
+      "new_strategy": "Menggabungkan total kelompok dan menilai keteridentifikasian median",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Jumlah seluruh nilai kelompok P adalah 24.",
+          "verdict": "memenuhi",
+          "reasoning": "3 × 8 = 24.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "Jumlah seluruh nilai gabungan adalah 30.",
+          "verdict": "memenuhi",
+          "reasoning": "24 + 2 × 3 = 30.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Rata-rata gabungan adalah 6.",
+          "verdict": "memenuhi",
+          "reasoning": "30/(3+2) = 6.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Median gabungan pasti 6.",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "Contoh 3,3,8,8,8 memenuhi ringkasan tetapi mediannya 8.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1464",
+      "topic": "Bangun datar dan bangun ruang",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "old_strategy": "Orientasi jaring kubus",
+      "new_strategy": "Jarak minimum pada graf kerangka kubus",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Rute A–B–C–G melalui tiga rusuk.",
+          "verdict": "memenuhi",
+          "reasoning": "A–B, B–C dan C–G semuanya rusuk kubus.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "Jarak minimum A ke G adalah tiga rusuk.",
+          "verdict": "memenuhi",
+          "reasoning": "Tiga arah posisi harus berubah dan rute tiga rusuk tersedia.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Semut dapat mencapai G dari A hanya melalui dua rusuk.",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "Dua langkah hanya mengubah paling banyak dua arah posisi.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Ruas lurus A–G merupakan rusuk kubus.",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "A–G adalah diagonal ruang, bukan rusuk.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1597",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "old_strategy": "Argumen pengaruh pencilan",
+      "new_strategy": "Menurunkan batas ekor data dari kendala median dan total",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Data keempat adalah 4.",
+          "verdict": "memenuhi",
+          "reasoning": "(2+b)/2=3 menghasilkan b=4.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "Jumlah dua data terbesar sedikitnya 14.",
+          "verdict": "memenuhi",
+          "reasoning": "Jumlah empat pertama ≤2+2+2+4=10, sehingga dua terakhir ≥24−10=14.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Nilai terbesar paling sedikit 7.",
+          "verdict": "memenuhi",
+          "reasoning": "Jika keduanya kurang dari 7, jumlahnya kurang dari 14; terbesar ≥7.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Modus pasti 2.",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "0,1,2,4,8,9 berjumlah 24 dan median 3 tetapi tidak bermodus 2.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1560",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "old_strategy": "Batas informasi tabel saldo",
+      "new_strategy": "Membandingkan agregasi nilai asli dan agregasi peringkat",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Pemenang tahap I juga menjadi pemenang akhir.",
+          "verdict": "Salah",
+          "reasoning": "C menang tahap I tetapi total 31 paling lambat.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "B menjadi pemenang akhir.",
+          "verdict": "Benar",
+          "reasoning": "29 < 30 < 31, sehingga B menang.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Menjumlahkan peringkat tiap tahap selalu memberi urutan akhir yang sama dengan menjumlahkan waktu pada tabel ini.",
+          "verdict": "Salah",
+          "reasoning": "Jumlah peringkat semuanya 4, sedangkan total waktu berbeda.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Selisih total waktu A dan C adalah 1 menit.",
+          "verdict": "Benar",
+          "reasoning": "31 − 30 = 1 menit.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1353",
+      "topic": "Waktu dan kecepatan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "old_strategy": "Rata-rata pergi-pulang",
+      "new_strategy": "Memodelkan jarak bebas kereta dari dua peristiwa batas",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "300 m",
+          "verdict": "memenuhi",
+          "reasoning": "15 × 28 − 120 = 300 m.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "420 m",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "420 m adalah jarak depan kereta, bukan panjang terowongan.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "540 m",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "540 m keliru menambahkan panjang kereta.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "108 m",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "108 m tidak memenuhi 28 detik: (108+120)/15=15,2 detik.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1179",
+      "topic": "Pecahan senilai dan urutan pecahan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "old_strategy": "Konversi posisi garis ke pecahan sederhana",
+      "new_strategy": "Membedakan kesenilaian pecahan dan kesamaan ukuran dengan acuan berbeda",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Bagian berwarna P lebih panjang karena 3/4 > 1/2.",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "3/4 ×12=9, tidak lebih panjang dari 1/2 ×18=9.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "Bagian berwarna Q lebih panjang karena Q lebih panjang.",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "Pita utuh lebih panjang tidak menjamin bagian berwarna lebih panjang.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Bagian berwarna keduanya sama panjang walaupun pecahan bagiannya berbeda.",
+          "verdict": "memenuhi",
+          "reasoning": "Keduanya 9 cm; pecahannya berbeda karena keseluruhannya berbeda.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Pecahan 3/4 senilai dengan 1/2 karena panjang bagian berwarna sama.",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "3/4=0,75 dan 1/2=0,5, jadi tidak senilai.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1428",
+      "topic": "Volume kubus dan balok",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "old_strategy": "Bentuk dan volume setelah pemotongan",
+      "new_strategy": "Kekekalan volume pembentukan ulang dan panjang susunan",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Volume setiap kubus kecil adalah 4 cm³.",
+          "verdict": "Salah",
+          "reasoning": "2³=8, bukan 4 cm³.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "Dapat dibuat 12 kubus kecil.",
+          "verdict": "Benar",
+          "reasoning": "96/8=12 kubus.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "Jika semua kubus kecil disusun satu baris rapat, panjang barisnya 24 cm.",
+          "verdict": "Benar",
+          "reasoning": "12 kubus masing-masing panjang 2 cm menghasilkan 24 cm.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah volume semua kubus kecil lebih kecil daripada volume balok awal.",
+          "verdict": "Salah",
+          "reasoning": "12 ×8=96 cm³, sama dengan volume awal.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    },
+    {
+      "question_code": "AI-20261130-SD-1099",
+      "topic": "Operasi hitung bilangan cacah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "old_strategy": "Evaluasi arah estimasi perkalian",
+      "new_strategy": "Evaluasi arah estimasi perkalian",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1.000, lebih besar dari hasil tepat",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "Perkiraan 1000 benar tetapi lebih kecil, bukan lebih besar, dari 1029.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "B",
+          "text": "1.000, lebih kecil dari hasil tepat",
+          "verdict": "memenuhi",
+          "reasoning": "1000 < 1029, jadi opsi B benar.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "C",
+          "text": "1.050, sama dengan hasil tepat",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "Perkiraan yang ditetapkan 50×20=1000, bukan 1050.",
+          "reasoning_scope": "per_option_revision"
+        },
+        {
+          "label": "D",
+          "text": "980, lebih besar dari hasil tepat",
+          "verdict": "tidak_memenuhi",
+          "reasoning": "980 bukan perkiraan yang ditetapkan dan lebih kecil dari 1029.",
+          "reasoning_scope": "per_option_revision"
+        }
+      ]
+    }
+  ],
+  "resolved_pairs": [
+    {
+      "a": "AI-20261130-SD-1108",
+      "b": "AI-20261130-SD-1228",
+      "status": "REPLACED",
+      "old_strategy": "Membandingkan pengaruh tanda kurung",
+      "new_strategy": "Pembagian pengukuran pecahan dan inventaris potongan",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1229",
+      "b": "AI-20261130-SD-1369",
+      "status": "REPLACED",
+      "old_strategy": "Memeriksa dua besaran bangun",
+      "new_strategy": "Menghitung luas petak dan menghapus sisi internal",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1567",
+      "b": "AI-20261130-SD-1583",
+      "status": "REPLACED",
+      "old_strategy": "Perbedaan ukuran pemusatan",
+      "new_strategy": "Menggabungkan total kelompok dan menilai keteridentifikasian median",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1451",
+      "b": "AI-20261130-SD-1464",
+      "status": "REPLACED",
+      "old_strategy": "Orientasi jaring kubus",
+      "new_strategy": "Jarak minimum pada graf kerangka kubus",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1577",
+      "b": "AI-20261130-SD-1597",
+      "status": "REPLACED",
+      "old_strategy": "Argumen pengaruh pencilan",
+      "new_strategy": "Menurunkan batas ekor data dari kendala median dan total",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1550",
+      "b": "AI-20261130-SD-1560",
+      "status": "REPLACED",
+      "old_strategy": "Batas informasi tabel saldo",
+      "new_strategy": "Membandingkan agregasi nilai asli dan agregasi peringkat",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1335",
+      "b": "AI-20261130-SD-1353",
+      "status": "REPLACED",
+      "old_strategy": "Rata-rata pergi-pulang",
+      "new_strategy": "Memodelkan jarak bebas kereta dari dua peristiwa batas",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1166",
+      "b": "AI-20261130-SD-1179",
+      "status": "REPLACED",
+      "old_strategy": "Konversi posisi garis ke pecahan sederhana",
+      "new_strategy": "Membedakan kesenilaian pecahan dan kesamaan ukuran dengan acuan berbeda",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    },
+    {
+      "a": "AI-20261130-SD-1417",
+      "b": "AI-20261130-SD-1428",
+      "status": "REPLACED",
+      "old_strategy": "Bentuk dan volume setelah pemotongan",
+      "new_strategy": "Kekekalan volume pembentukan ulang dan panjang susunan",
+      "reason": "Tugas dan representasi baru; bukan penggantian angka pada strategi lama."
+    }
+  ],
+  "summary": {
+    "total_items": 520,
+    "option_reviews": 2080,
+    "corrected_items": 34,
+    "unchanged_items": 486,
+    "changed_keys": 3,
+    "editorial_notes": 0,
+    "group_counts": [
+      120,
+      120,
+      120,
+      160
+    ],
+    "correction_records": 89,
+    "semantic_replacements": 9,
+    "editorial_revisions": 1
+  },
+  "cross_bank_check": "Rancangan bidang potong1464 ditolak karena terlalu dekat1473; versi final memakai graf kerangka kubus.",
+  "final_verification": {
+    "status": "PASS",
+    "workbook_rows_compared": 520,
+    "audit_rows": 520,
+    "option_reviews": 2080,
+    "correction_rows": 89,
+    "revised_codes": [
+      1099,
+      1179,
+      1228,
+      1353,
+      1369,
+      1428,
+      1464,
+      1560,
+      1583,
+      1597
+    ],
+    "resolved_pairs": 9,
+    "category_2B2S": "PASS seluruh kategori",
+    "new_key_checks": "PASS; derivasi per opsi, numerik, enumerasi kendala1597, BFS kerangka1464",
+    "old_workbook_unchanged": true,
+    "http": {
+      "status": 200,
+      "bytes": 649249,
+      "byte_identical": true,
+      "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b"
+    },
+    "roundtrip": {
+      "status": "PASS",
+      "sheets": [
+        "SOAL",
+        "REFERENSI",
+        "PETUNJUK",
+        "RINGKASAN",
+        "AUDIT",
+        "KOREKSI",
+        "SEMANTIK"
+      ],
+      "cells": 16748,
+      "comparison": "Seluruh nilai sel, tipe nilai, baris, kolom, dan nama sheet sama setelah baca ulang; bukan perbandingan style."
+    }
+  }
+}

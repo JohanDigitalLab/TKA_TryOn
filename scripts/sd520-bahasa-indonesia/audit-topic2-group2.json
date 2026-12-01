@@ -1,0 +1,1482 @@
+[
+  {
+    "kode_induk": 1801,
+    "index": 1,
+    "reasoning": "Nala semula tidak bisa makan karena tidak membawa sendok. Senyum dan ucapannya bahwa ia sekarang bisa makan menunjukkan kelegaan setelah masalahnya teratasi.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada penolakan terhadap bekal; hambatannya adalah sendok yang tertinggal."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Sendok cadangan mengatasi hambatan makan; senyum Nala menguatkan rasa lega."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Sari menawarkan bantuan, bukan memarahi Nala."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada perbandingan keindahan sendok atau tanda iri."
+      }
+    ],
+    "difficulty_review": "MUDAH: emosi ditunjukkan oleh senyum dan penyelesaian masalah yang langsung. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Kata lega merujuk pada kesulitan makan yang teratasi; tidak disamakan dengan pujian terhadap bekal.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Ketika istirahat, Nala membuka kotak bekalnya. Sendoknya tertinggal di rumah. Ia menatap nasi tanpa menyentuhnya. Sari mengambil sendok cadangan yang masih terbungkus dari tasnya. “Pakai ini saja, belum pernah kupakai,” katanya. Nala tersenyum. “Terima kasih, sekarang aku bisa makan.” Fokus pertanyaan: Perasaan Nala setelah menerima sendok Sari adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1802,
+    "index": 2,
+    "reasoning": "Bima memperbaiki kelalaiannya dengan mengembalikan bola meski teman-temannya sudah pergi. Ia menuntaskan kewajiban tanpa harus ditunggu atau dipuji.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bima justru bersedia berjalan sendirian setelah mengembalikan bola."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Ia sempat lupa, tetapi keputusan utamanya menunjukkan kepatuhan pada tugas."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak diceritakan ada penonton atau harapan mendapat pujian."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Kembali ke ruang olahraga merupakan bukti menuntaskan tanggung jawab."
+      }
+    ],
+    "difficulty_review": "MUDAH: sifat disimpulkan dari satu tindakan nyata yang tegas. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Fokus pertanyaan pada tindakan mengembalikan, bukan dugaan kebiasaan Bima.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Bima bertugas mengembalikan bola kelas sebelum pulang. Di gerbang, ia melihat bola itu masih berada di dalam tasnya. Teman-temannya sudah berangkat. Bima berbalik ke ruang olahraga dan menyerahkan bola kepada penjaga, meskipun ia harus berjalan sendirian ke halte. Fokus pertanyaan: Sifat Bima yang paling tampak melalui tindakannya adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1803,
+    "index": 3,
+    "reasoning": "Tio mempertanyakan kemungkinan sakit adiknya bertambah parah. Gerak meremas baju mendukung rasa khawatir itu, bukan kegembiraan atau kebanggaan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Kekhawatiran akan sakit adik disebut langsung dalam pertanyaannya."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tio tidak mengomentari pekerjaan atau prestasi perawat."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada reaksi menolak genggaman Ibu."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Nama adiknya yang dipanggil dan Tio menunjukkan kegelisahan."
+      }
+    ],
+    "difficulty_review": "MUDAH: dialog memberikan petunjuk emosi yang jelas. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Khawatir dipastikan melalui isi pertanyaan, bukan gerak tubuh saja.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Di ruang tunggu puskesmas, Tio duduk sambil meremas ujung bajunya. Ketika perawat memanggil nama adiknya untuk pemeriksaan, Tio berbisik kepada Ibu, “Nanti sakitnya bertambah parah tidak, Bu?” Ibu menggenggam tangannya dan mengajaknya menunggu hasil pemeriksaan. Fokus pertanyaan: Perasaan Tio saat menunggu adiknya diperiksa adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1804,
+    "index": 4,
+    "reasoning": "Keberhasilan Laras terdengar sampai bangku belakang merupakan kemajuan dari kebiasaannya bersuara lirih. Ucapan guru mengaitkan kemajuan itu dengan latihan, sehingga kebanggaannya beralasan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Buku dipeluk, tetapi tidak disebut sebagai hadiah atau buku baru."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keberhasilan kali ini tidak berarti latihan tidak diperlukan lagi."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Guru menyatakan latihan berhasil, dan perubahan volume suara membuktikannya."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Teks tidak menceritakan penampilan teman-teman Laras."
+      }
+    ],
+    "difficulty_review": "MUDAH: penyebab emosi disebut dalam komentar guru. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Bangga diarahkan pada kemajuan latihan, tanpa mensyaratkan kemenangan lomba.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Laras selesai membaca puisi di depan kelas. Biasanya suaranya hampir tidak terdengar, tetapi kali ini semua baris terdengar sampai bangku belakang. “Latihanmu setiap sore berhasil,” kata Bu Weni. Laras menegakkan bahu dan tersenyum sambil memeluk buku puisinya. Fokus pertanyaan: Mengapa Laras merasa bangga?",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1805,
+    "index": 5,
+    "reasoning": "Reno mencari pemilik penghapus dan menyimpannya di tempat barang temuan. Ia tidak mengambilnya untuk diri sendiri; tindakan ini memperlihatkan kejujuran.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada tanda ketakutan pada gambar kapal."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Mencari pemilik lalu menggunakan kotak temuan menjaga hak pemilik barang."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Reno justru bertanya kepada seluruh kelas."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada penghapus milik Reno yang ditawarkan untuk ditukar."
+      }
+    ],
+    "difficulty_review": "MUDAH: dua tindakan konkret sama-sama menunjukkan kejujuran. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyimpulkan bahwa barang sudah dikembalikan kepada pemilik; pemiliknya belum diketahui.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Reno menemukan penghapus bergambar kapal di bawah meja. “Ini milik siapa?” tanyanya kepada seluruh kelas. Ketika tidak ada yang mengaku, ia meletakkannya di kotak barang temuan, bukan di tempat pensilnya sendiri. Fokus pertanyaan: Tindakan Reno menunjukkan bahwa ia ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1806,
+    "index": 6,
+    "reasoning": "Mira sangat ingin berkunjung hari itu, tetapi perjalanan ditunda. Gumaman dan sikap menunduk menunjukkan kekecewaan karena harapannya belum terlaksana.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Pemetik teh tidak berinteraksi dengan Mira atau memarahinya."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Ucapan ingin sekali berkunjung tidak mendukung rasa lega."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Topi adalah persiapan perjalanan, bukan sumber kebanggaan yang diceritakan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Harapan berkunjung hari itu tidak terpenuhi dan Mira menunduk."
+      }
+    ],
+    "difficulty_review": "MUDAH: pertentangan harapan dan kenyataan dinyatakan langsung. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Kecewa pada penundaan tidak berarti Mira menolak alasan keselamatan.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Mira sudah menyiapkan topi untuk kunjungan ke kebun teh. Pagi itu, sekolah mengumumkan kunjungan ditunda karena jalan tertutup longsor. Mira menaruh kembali topinya ke lemari. “Padahal aku ingin sekali melihat pemetik teh hari ini,” gumamnya sambil menunduk. Fokus pertanyaan: Perasaan yang paling sesuai dengan keadaan Mira adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1807,
+    "index": 7,
+    "reasoning": "Ajakan bergabung, tawaran menjelaskan aturan, dan perkenalan kepada tim membantu Ali masuk ke lingkungan baru. Membiarkan Ali belajar sendirian tidak dilakukan Raka.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Ajakan memberi Ali kesempatan ikut bermain bersama."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Raka menawarkan penjelasan, kebalikan dari membiarkan Ali belajar sendiri."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Penjelasan aturan membantu Ali yang mungkin belum mengenal permainan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Perkenalan membuka hubungan Ali dengan teman-teman lain."
+      }
+    ],
+    "difficulty_review": "MUDAH: seluruh bukti tindakan tersurat dan mudah dilacak. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Instruksi pilih semua menegaskan lebih dari satu jawaban; tidak menyatakan Ali pasti belum tahu aturan.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Raka melihat Ali sendirian saat kelompok lain mulai bermain bentengan. Ali baru pindah sekolah minggu itu. Raka menghampirinya. “Kamu mau ikut timku? Kalau belum tahu caranya, kujelaskan dulu.” Raka kemudian memperkenalkan Ali kepada anggota timnya. Fokus pertanyaan: Pilih semua tindakan Raka yang menunjukkan kepedulian kepada Ali.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1808,
+    "index": 8,
+    "reasoning": "Dina mengakui bahwa dirinya terlalu dekat dengan meja dan membantu menggambar ulang. Ia tidak menyalahkan Luki serta tidak pulang sebelum bantuan selesai.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Dina menyebut kelalaiannya sendiri, bukan menyalahkan letak meja."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Kalimat tentang terlalu dekat dengan meja mengakui penyebab tumpahan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Dina tetap tinggal sesudah bel pulang."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Menggambar dan mewarnai ulang memperbaiki kerusakan yang ia sebabkan."
+      }
+    ],
+    "difficulty_review": "MUDAH: sikap ditunjukkan lewat pengakuan dan bantuan eksplisit. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menilai tumpahan sebagai kesengajaan; teks menyatakan tidak sengaja.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Dina tidak sengaja menumpahkan air pada gambar milik Luki. Ia segera mengambil kain. “Maaf, aku terlalu dekat dengan mejamu. Bolehkah aku membantu menggambar ulang bagian yang luntur?” Luki mengangguk. Dina tetap tinggal setelah bel pulang sampai kertas pengganti selesai diberi warna. Fokus pertanyaan: Pilih semua pernyataan yang sesuai dengan sikap Dina.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1809,
+    "index": 9,
+    "reasoning": "Pemeriksaan saku berulang menunjukkan kecemasan. Penyebutan kakak menjelaskan nilai pribadi gantungan. Ucapan syukur setelah penemuan menunjukkan lega, bukan marah kepada petugas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Mencari berulang dan menekankan arti barang mendukung kecemasan."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Ucapan dibuat khusus untuknya menjelaskan nilai kenangan dari kakak."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Syukurlah dan napas panjang muncul setelah kekhawatiran berakhir."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Tidak ada kemarahan; Sita justru bersyukur barang ditemukan."
+      }
+    ],
+    "difficulty_review": "MUDAH: perubahan emosi memiliki penanda ucapan yang langsung. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Sesuai berarti didukung cerita, bukan dugaan tentang harga uang barang.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Sita kehilangan gantungan kunci buatan kakaknya. Ia memeriksa saku berkali-kali dan berkata, “Kakak membuatnya khusus untukku.” Ketika petugas perpustakaan mengangkat gantungan itu dari bawah kursi, Sita mengembuskan napas panjang. “Syukurlah, ternyata tidak hilang,” katanya. Fokus pertanyaan: Tentukan apakah setiap pernyataan Sesuai atau Tidak sesuai dengan perasaan dan tindakan Sita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1810,
+    "index": 10,
+    "reasoning": "Fajar ingin memastikan Ayah mengetahui keberadaannya. Kabar bahwa Ayah sedang menuju sanggar membuatnya lebih tenang. Tidak ada masalah awal latihan, ancaman tas, atau kepulangan sendiri.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Cerita membahas penjemputan, bukan penundaan awal latihan."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Berhenti mondar-mandir sesudah kabar Ayah mendukung rasa lebih tenang."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Pelatih membantu menelepon; ancaman terhadap tas tidak diceritakan."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Fajar masih duduk menunggu setelah telepon berhasil tersambung."
+      }
+    ],
+    "difficulty_review": "MUDAH: tindakan sebelum dan sesudah kabar memperlihatkan emosi secara sederhana. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Lebih tenang tidak dimaknai sudah bertemu Ayah; ia masih menunggu.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Hujan deras terdengar dari jendela sanggar. Fajar menunggu ayahnya yang belum datang menjemput. “Ayah tahu aku masih di sini, kan?” tanyanya kepada pelatih. Setelah telepon pelatih tersambung dan Ayah mengatakan sedang menuju sanggar, Fajar berhenti mondar-mandir lalu duduk menunggu. Fokus pertanyaan: Kelompokkan setiap pernyataan sebagai Sesuai atau Tidak sesuai dengan cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1811,
+    "index": 11,
+    "reasoning": "Jihan sempat menutup gambar setelah komentar tentang warna daun. Ketika Edo menghargai keunikan gambar dan menawarkan bantuan, Jihan membukanya lagi. Perubahan itu menunjukkan ia merasa idenya diterima.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Pujian terhadap gambar mimpi diikuti keterbukaan untuk bekerja bersama."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Edo menawarkan bingkai, bukan perubahan warna seluruh daun."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada aturan yang melarang pohon; pembicaraan tentang pilihan warna."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Pensil digeser agar dapat dipakai bersama, bukan dibuang karena tidak diperlukan."
+      }
+    ],
+    "difficulty_review": "SEDANG: perlu menghubungkan komentar awal, komentar lanjutan, dan gerak Jihan. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Menggulung gambar dibaca dalam rangkaian interaksi, bukan dianggap bukti pasti kemarahan.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Untuk majalah dinding, Jihan menggambar pohon dengan daun ungu. “Daun biasanya hijau,” komentar Edo. Jihan menggulung kertasnya tanpa menjawab. Ketika Edo menambahkan, “Tapi ungu membuat gambar mimpimu menarik. Boleh kubantu memberi bingkai?”, Jihan membuka kembali gulungannya dan menggeser pensil warna ke arah Edo. Fokus pertanyaan: Mengapa Jihan bersedia melanjutkan pekerjaannya bersama Edo?",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1812,
+    "index": 12,
+    "reasoning": "Yuda ingin menjadi ketua, tetapi tetap mendukung Intan dengan menyediakan catatan dan mengikuti rapat. Ia menunjukkan penerimaan meskipun hasil berbeda dari keinginannya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada tindakan menghalangi Intan; Yuda justru menyediakan bantuan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keinginan mendapat jabatan disebut sebelum pemilihan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Bantuan dan kehadiran sampai akhir menunjukkan penerimaan hasil."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Yuda tidak segera pergi; ia tetap mengikuti seluruh rapat."
+      }
+    ],
+    "difficulty_review": "SEDANG: pembaca mempertahankan dua keadaan, berharap lalu menerima hasil. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan Yuda pasti tidak kecewa; penerimaan dapat hadir bersama kecewa.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Sebelum pemilihan ketua regu, Yuda mengatakan bahwa ia ingin mendapat jabatan itu. Hasil suara justru memilih Intan. Yuda diam sebentar, lalu mengambil buku jadwal. “Kamu perlu daftar giliran piket? Catatanku boleh dipakai,” ujarnya kepada Intan. Ia tetap mengikuti rapat sampai selesai. Fokus pertanyaan: Simpulan paling tepat tentang Yuda adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1813,
+    "index": 13,
+    "reasoning": "Nuri menarik diri setelah kesulitan bernyanyi. Wulan menunggu latihan selesai, tidak menegur di depan kelompok, lalu menawarkan latihan berdua. Cara itu membantu sambil menjaga perasaan Nuri.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada larangan guru mengetahui jadwal tambahan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Pendekatan pribadi sesuai dengan keadaan Nuri yang sudah mundur dari barisan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak disebut ada perebutan peran penyanyi utama."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tawaran latihan tambahan mendukung kelanjutan paduan suara."
+      }
+    ],
+    "difficulty_review": "SEDANG: maksud tindakan pribadi disimpulkan dari situasi dan isi dialog. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Frasa paling masuk akal membatasi inferensi pada bukti; tidak mengklaim pikiran Wulan disebut langsung.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Selama latihan paduan suara, suara Nuri beberapa kali tertinggal. Ia mundur ke barisan belakang. Selesai latihan, Wulan tidak menegurnya di depan kelompok. Ia mendekat dan berkata, “Bagian masuknya memang cepat. Mau kita hitung ketukannya berdua besok?” Nuri mengangguk dan mencatat waktu latihan tambahan. Fokus pertanyaan: Alasan Wulan berbicara secara pribadi paling masuk akal adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1814,
+    "index": 14,
+    "reasoning": "Arga ingin mengetahui isi paket, tetapi menghentikan tindakan ketika melihat penerimanya orang lain. Ucapannya tentang belum meminta izin menegaskan pertentangan rasa ingin tahu dengan penghormatan pada izin.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada ketakutan pada tanaman; paketlah yang menarik perhatian Arga."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak disebut jadwal pulang atau tugas membeli bibit."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Arga tidak menyalahkan pengirim dan tidak menunjukkan marah."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Penasaran disebut langsung, sedangkan penundaan membuka menunjukkan batas izin."
+      }
+    ],
+    "difficulty_review": "SEDANG: mengidentifikasi konflik batin dari tindakan yang dihentikan dan dialog. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Paket bibit kelas tetap berlabel penerima guru, sehingga kebutuhan izin dijelaskan.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Paket bibit kelas datang saat Arga bertugas menyiram kebun. Ia hampir merobek pembungkusnya ketika membaca nama Bu Ratih di bagian penerima. Arga membawa paket itu ke ruang guru. “Saya penasaran isinya, Bu, tetapi belum minta izin membukanya.” Bu Ratih lalu mengajaknya membuka paket bersama. Fokus pertanyaan: Pertentangan dalam diri Arga sebelum menyerahkan paket adalah antara ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1815,
+    "index": 15,
+    "reasoning": "Candaan muncul setelah kegagalan, tetapi latihan berulang menunjukkan Damar menganggap keterampilan itu penting. Ucapan merendahkan diri lebih tepat dibaca sebagai cara menghadapi rasa tidak enak, bukan ketidakpedulian.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Candaan sesudah gagal dan usaha sungguh-sungguh mendukung penafsiran ini."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Permintaan memperbaiki penerimaan bola menunjukkan jatuhnya bola bukan tujuan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Damar meminta bantuan pelatih, bukan menolak nasihatnya."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Usaha berkali-kali menunjukkan kepedulian pada kemampuan bermain."
+      }
+    ],
+    "difficulty_review": "SEDANG: makna candaan perlu dibaca bersama tindakan berikutnya. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Rasa tidak enak lebih terbuka daripada menetapkan malu berat; bukti tidak mendukung tingkat emosi tertentu.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Pada latihan sepak takraw, Damar gagal menerima bola dan tertawa keras. “Memang aku paling hebat kalau membuat bola jatuh,” katanya. Namun, ketika teman-teman bubar, ia meminta pelatih mengulang latihan penerimaan bola. Damar mencoba berkali-kali sampai keringat membasahi lehernya. Fokus pertanyaan: Bagaimana sebaiknya ucapan bercanda Damar dipahami berdasarkan tindakannya sesudah itu?",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1816,
+    "index": 16,
+    "reasoning": "Seno memperhatikan tas adiknya yang hampir putus, lalu memilih sepatu sederhana agar kebutuhan adik juga dipertimbangkan. Tindakan itu menunjukkan kepekaan terhadap keluarga, bukan keinginan menguasai adik.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Sepatu lama yang sempit; tidak disebut semua sepatu di toko sempit."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Seno mengusulkan melihat tas, bukan memaksa Rafi memilih model tertentu."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Kondisi tas Rafi memicu usul untuk memenuhi kebutuhan adik juga."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada penolakan mencoba karena malas; keputusan berkaitan dengan tas adik."
+      }
+    ],
+    "difficulty_review": "SEDANG: sifat disimpulkan melalui hubungan pengamatan dan pilihan. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan keluarga pasti kekurangan uang atau Seno batal membeli sepatu.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Ayah mengajak Seno memilih sepatu untuk mengganti sepatunya yang sempit. Seno menunjuk model sederhana, lalu melihat adiknya mengelus tas sekolah yang talinya hampir putus. “Sepatuku cukup yang ini, Yah. Boleh kita lihat tas untuk Rafi juga?” Ia menyerahkan kembali sepatu lain yang lebih mahal kepada penjaga toko. Fokus pertanyaan: Sifat Seno yang paling didukung cerita adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1817,
+    "index": 17,
+    "reasoning": "Tari mengakui bantuan Rendi pada rangka yang membuat miniatur bisa berdiri. Ia ingin penghargaan pada karya mencakup orang yang benar-benar berkontribusi.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tari tidak menolak perannya sebagai pemilik ide atau pembuat karya."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Panitia justru menyatakan ide karya milik Tari."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak disebut ada kesalahan ejaan pada nama Tari."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Tari menyebut kontribusi rangka sebagai alasan nama Rendi perlu tercantum."
+      }
+    ],
+    "difficulty_review": "SEDANG: memahami motif penghargaan di balik permintaan administratif. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Rendi dihargai atas rangka, bukan dinyatakan sebagai pencetus ide.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Pada papan pengumuman, nama Tari tercantum sebagai peserta pameran, tetapi nama Rendi yang membantu membuat rangka miniatur tidak tertulis. Tari membaca daftar itu, lalu mengetuk pintu ruang panitia. “Karyanya memang idemu,” kata panitia. Tari menjawab, “Tetapi rangkanya tidak akan berdiri tanpa bantuan Rendi. Tolong tambahkan namanya.” Fokus pertanyaan: Mengapa Tari meminta nama Rendi ditambahkan?",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1818,
+    "index": 18,
+    "reasoning": "Hana kembali memeriksa kursi untuk mengambil bungkus rotinya, bukan mencari dompet. Ia tidak ingin memindahkan kewajiban membersihkan sampahnya kepada orang lain.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Hana menggeleng ketika ditanya tentang dompet."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Ia mencari dan mengambil bungkus rotinya agar tidak dibersihkan orang lain."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Ia justru turun belakangan, bukan mengejar posisi pertama."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Ia menyusul kelompok setelah menemukan sampah."
+      }
+    ],
+    "difficulty_review": "SEDANG: perlu menolak dugaan awal guru dan memakai penjelasan terkonfirmasi. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tanggung jawab ditautkan pada sampah pribadi, bukan asumsi pekerjaan petugas bus.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Bus wisata berhenti di museum. Semua anak turun cepat, kecuali Hana yang masih memeriksa kursinya. “Dompetmu hilang?” tanya guru. Hana menggeleng dan mengangkat kantong sampah kecil. “Tadi bungkus rotiku jatuh ke sela kursi. Aku tidak mau meninggalkannya untuk dibersihkan orang lain.” Setelah menemukannya, ia menyusul rombongan. Fokus pertanyaan: Sifat Hana yang paling jelas terlihat adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1819,
+    "index": 19,
+    "reasoning": "Awalnya Nadim menunda giliran karena takut lupa. Setelah mendapat alat bantu, ia mau tampil pertama meskipun masih memegang kartu. Ini menunjukkan keberanian bertambah, bukan hilangnya seluruh kegugupan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Menunda giliran berubah menjadi menawarkan diri tampil pertama."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada kebanggaan awal atau tuduhan terhadap kakak."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Nadim mengikuti latihan berikutnya dan meminta giliran."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kartu membantu; tidak ada bukti ia takut pada benda itu."
+      }
+    ],
+    "difficulty_review": "SEDANG: perubahan dinilai relatif, bukan menyamakan bantuan dengan keberanian mutlak. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Kata lebih menjaga ketepatan karena kartu masih digenggam.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Nadim menulis namanya untuk lomba bercerita, tetapi menjelang latihan ia berkali-kali meminta teman maju lebih dulu. “Nanti kalau aku lupa ceritanya, bagaimana?” bisiknya. Kakaknya membantu membuat kartu berisi kata kunci. Pada latihan berikutnya, Nadim masih menggenggam kartu itu, tetapi ia mengangkat tangan untuk mendapat giliran pertama. Fokus pertanyaan: Perubahan perasaan Nadim yang paling tepat adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1820,
+    "index": 20,
+    "reasoning": "Awalnya Bagas bekerja sendiri tanpa meminta pendapat. Setelah melihat informasi yang terlewat dan catatan Aisyah, ia mengakui ketergesaan lalu mengajak memakai catatan teman. Sikapnya bergeser menjadi lebih terbuka.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Ajakan memakai catatan kalian bertentangan dengan mengutamakan hasil sendiri saja."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Bagas mengajak menyusun bersama, bukan meninggalkan kelompok."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Ia mengakui tergesa-gesa dan bersedia menyusun berdasarkan catatan teman."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Bagas mengakui kesalahan sendiri, tidak menuduh Aisyah."
+      }
+    ],
+    "difficulty_review": "SEDANG: tiga tahap tindakan diperlukan untuk melihat perubahan sikap. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Makna meletakkan spidol diperjelas oleh ajakan menyusun bersama.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Saat kerja kelompok, Bagas cepat-cepat menyelesaikan poster tanpa bertanya kepada anggota lain. Ketika hasilnya diperiksa, beberapa informasi penting belum tercantum. Bagas hendak membela diri, tetapi melihat catatan lengkap di tangan Aisyah. Ia meletakkan spidol. “Aku terlalu buru-buru. Sekarang kita susun dari catatan kalian.” Fokus pertanyaan: Apa yang berubah pada sikap Bagas?",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1821,
+    "index": 21,
+    "reasoning": "Gerakan memijat pergelangan tangan memberi petunjuk Bu Rukmi sedang tidak nyaman. Mila menunda keinginan membeli kue dan menawarkan bantuan yang sesuai, sehingga kepedulian menjadi alasan paling kuat.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Mila justru memiliki kue kesukaan di kios itu."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Ia melihat keadaan Bu Rukmi lalu beralih dari membeli kue menjadi membantu."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Bantuan memasukkan bangku tidak menunjukkan keinginan mengambil alih kios."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada urusan pembayaran bangku atau ancaman dari Bu Rukmi."
+      }
+    ],
+    "difficulty_review": "SEDANG: motif dipahami dari pengamatan dan penundaan keinginan pribadi. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menetapkan diagnosis; cukup menyimpulkan perhatian pada ketidaknyamanan.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Sepulang sekolah, Mila melihat Bu Rukmi menutup kios lebih awal. Biasanya ia langsung membeli kue, tetapi hari itu ia melihat Bu Rukmi beberapa kali memijat pergelangan tangan. Mila menahan pertanyaan tentang kue kesukaannya. “Saya bantu masukkan bangku ini, Bu?” tanyanya. Ia mengangkat bangku kecil sesuai arahan Bu Rukmi. Fokus pertanyaan: Mengapa Mila tidak langsung menanyakan kue kesukaannya?",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1822,
+    "index": 22,
+    "reasoning": "Salma tetap menegaskan bahwa Iwan adalah peminjam yang bertanggung jawab menjaga buku. Ia memberi saran penyimpanan tanpa membentak, sehingga sikapnya tegas sekaligus tenang.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Salma mengingatkan bahwa buku dipinjamkan kepada Iwan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Ia langsung membicarakan cara menjaga buku pada peminjaman berikutnya."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada hukuman terhadap adik atau adegan di depan kelas."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Ia menjelaskan tanggung jawab dan saran tanpa membentak."
+      }
+    ],
+    "difficulty_review": "SEDANG: mengintegrasikan ketegasan isi dan ketenangan perilaku. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menuntut Salma pasti tidak kesal; yang dinilai adalah sikap tanggapannya.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Buku cerita yang dipinjamkan Salma kembali dengan sampul terlipat. Iwan segera berkata, “Adikku yang memegangnya kemarin.” Salma menarik napas lalu menunjuk rak kosong. “Aku meminjamkan ini kepadamu. Lain kali simpan di tempat yang tidak dijangkau adikmu, ya.” Ia menerima buku itu tanpa membentak. Fokus pertanyaan: Sikap Salma saat menanggapi Iwan adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1823,
+    "index": 23,
+    "reasoning": "Joko membatalkan niat menegur ketika memahami situasi alat bantu dengar. Permintaan maaf mengoreksi dugaan awal, sedangkan lambaian menjadi cara menyapa yang terlihat.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Ucapan tadinya mengira dan permintaan maaf menandai koreksi dugaan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada tuntutan agar Kirana mendengar salam dari jarak tertentu."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Permintaan maaf menunjukkan Joko tidak mempertahankan tuduhan awal."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Joko melambai di depan Kirana sehingga sapaan dapat dilihat."
+      }
+    ],
+    "difficulty_review": "SEDANG: menautkan informasi baru dengan perubahan penilaian dan cara menyapa. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menggeneralisasi kondisi pendengaran; hanya situasi penggantian baterai yang digunakan.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Joko mengira Kirana sengaja tidak membalas salamnya di halaman. Ia hampir menegur dengan keras. Ketika mendekat, ia melihat Kirana memakai alat bantu dengar dan sedang mengganti baterainya bersama guru. Joko menunggu, lalu melambai di depan Kirana. “Tadi kukira kamu mengabaikanku. Maaf, aku belum tahu,” katanya. Fokus pertanyaan: Pilih semua simpulan yang didukung perubahan tindakan Joko.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1824,
+    "index": 24,
+    "reasoning": "Lani menawarkan selendang sekaligus menemani mengambilnya. Ayu merawat barang pinjaman dan berjanji mengembalikannya bersih sebagai bentuk penghargaan. Tidak ada bukti ingin keluar dari kelompok atau mengambil hak milik.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Gemetar muncul saat selendang hilang; tidak ada niat meninggalkan kelompok selamanya."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Tawaran kain dan ajakan mengambil bersama merupakan dua bentuk bantuan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Melipat hati-hati dan rencana mencuci sebelum mengembalikan menunjukkan penghargaan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Janji mengembalikan menegaskan Ayu tetap mengakui kepemilikan Lani."
+      }
+    ],
+    "difficulty_review": "SEDANG: menghubungkan bantuan praktis dengan respons penghargaan sesudahnya. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan selendang sudah dicuci; itu masih janji Ayu.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Latihan tari akan dimulai, tetapi kain selendang Ayu belum ditemukan. Ayu memeriksa tas dengan tangan gemetar. Lani berkata, “Aku masih punya satu di lemari sanggar. Kita ambil bersama.” Setelah kain itu dipakai, Ayu dapat mengikuti hitungan. Usai latihan, ia melipat selendang Lani dengan hati-hati dan berjanji mengembalikannya setelah dicuci. Fokus pertanyaan: Pilih semua penafsiran yang sesuai dengan cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1825,
+    "index": 25,
+    "reasoning": "Membuka buku, mengusulkan perbaikan segera, dan mencatat susunan baru menunjukkan Ilham kembali mau mencoba. Menatap air keruh terjadi sebelum penjelasan dan justru disertai niat menunda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Membuka kembali catatan membalik tindakan menutup buku saat ingin menunda."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Pengamatan air keruh mendahului penjelasan dan diikuti usul berhenti sementara."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Rencana membenahi sekarang menunjukkan kemauan mencoba lagi."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Catatan baru merupakan persiapan nyata untuk melanjutkan uji."
+      }
+    ],
+    "difficulty_review": "SEDANG: memilih bukti perubahan berdasarkan urutan waktu. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Air belum dinyatakan jernih; penilaian dibatasi pada bangkitnya usaha.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Ketika percobaan penyaring air gagal, Ilham menatap botol keruh dan menutup buku catatannya. “Kita ulang minggu depan saja,” katanya. Siska menunjukkan lapisan pasir yang tertukar dengan kerikil. Ilham membuka buku lagi. “Kalau urutannya kita benahi sekarang, mungkin masih sempat diuji.” Ia mulai mencatat susunan baru. Fokus pertanyaan: Pilih semua bukti bahwa harapan Ilham untuk melanjutkan percobaan mulai tumbuh kembali.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1826,
+    "index": 26,
+    "reasoning": "Risa masih ingin bercerita, tetapi membutuhkan waktu. Teman-teman menunggu tanpa mendesak, sehingga mereka menghormati kebutuhan emosinya. Diam dalam situasi ini bukan bukti tidak peduli.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Risa secara jelas mengatakan masih mau bercerita."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Mereka menunggu sesuai permintaan, sehingga diam tidak membuktikan ketidakpedulian."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Ketua kelas memberi pilihan melewati giliran, bukan memaksa menghentikan cerita."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Menunggu tanpa tekanan memberi ruang bagi Risa untuk siap berbicara."
+      }
+    ],
+    "difficulty_review": "SEDANG: perlu memahami empati dalam tindakan tidak mendesak; MA memiliki satu kunci. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak memberi diagnosis kesedihan atau menganggap Risa harus segera bercerita.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Pada acara tukar cerita keluarga, Risa membawa foto neneknya yang baru meninggal. Ia terdiam ketika gilirannya tiba. Ketua kelas menawarkan untuk melewati gilirannya tanpa bertanya macam-macam. Risa mengusap mata, lalu berkata, “Aku mau bercerita, tapi tunggu sebentar.” Teman-temannya menunggu tanpa mendesak. Fokus pertanyaan: Pilih semua penilaian yang didukung cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1827,
+    "index": 27,
+    "reasoning": "Pandangan awal Vino disertai pengakuan terlalu cepat curiga menguatkan dugaan awalnya. Setelah melihat paku, ia meminta maaf dan mengajak memperbaiki. Cika tidak mengaku merobek atau menyatakan marah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Didukung",
+        "reason": "Pengakuan terlalu cepat curiga menjelaskan makna tatapan awal kepada Cika."
+      },
+      {
+        "option": "B",
+        "verdict": "Didukung",
+        "reason": "Pemeriksaan paku diikuti perubahan sikap dan permintaan maaf."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Cika menunjukkan paku tanpa mengakui tindakan merobek."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Ucapan aku terlalu cepat curiga merupakan pengakuan kekeliruan."
+      }
+    ],
+    "difficulty_review": "SEDANG: menguji perubahan prasangka setelah bukti konkret. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Didukung tidak berarti mengetahui seluruh penyebab peta robek; yang pasti adalah perubahan penilaian Vino.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Saat peta buatan kelompok robek, Vino langsung menatap Cika yang duduk paling dekat. Cika diam dan menunjukkan ujung paku yang menonjol di papan. Vino memeriksa sobekan yang tersangkut di sana. Ia menunduk. “Aku terlalu cepat curiga. Maaf.” Setelah itu, ia mengajak Cika menambal peta. Fokus pertanyaan: Tentukan apakah setiap pernyataan Didukung atau Tidak didukung oleh cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1828,
+    "index": 28,
+    "reasoning": "Wira mengakui bantuan Tami dalam memperjelas akhir cerita dan menyediakan tempat untuknya. Senyum menunjukkan penerimaan kabar baik; coretan dilihat bersama pengakuan bantuan, bukan dianggap kerusakan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak didukung",
+        "reason": "Wira menyebut hasil bantuan Tami secara positif, bukan kerusakan."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak didukung",
+        "reason": "Ia tersenyum dan bersedia diwawancarai; penyesalan tidak dinyatakan."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Ia meminta Tami ikut dan menyediakan tempat di sisinya."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Pengakuan kontribusi dan ruang kursi sama-sama menunjukkan pelibatan."
+      }
+    ],
+    "difficulty_review": "SEDANG: makna coretan ditentukan lewat penjelasan kontribusi dan tindakan pelibatan. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyimpulkan hak kepengarangan bersama; hanya menghargai bantuan yang disebut.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Bu Diah mengumumkan bahwa cerpen Wira terpilih untuk dibacakan di radio sekolah. Wira tersenyum, tetapi segera menatap naskah yang penuh coretan dari Tami. Saat diwawancarai, ia berkata, “Tami membantu menemukan akhir yang lebih jelas. Aku ingin ia ikut menjelaskan prosesnya.” Wira menggeser kursi agar tersedia tempat di sampingnya. Fokus pertanyaan: Kelompokkan setiap tafsiran sebagai Didukung atau Tidak didukung.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1829,
+    "index": 29,
+    "reasoning": "Harapan peran utama dan pertanyaan tentang dilihat penonton menunjukkan keinginan tampil. Sesudah menyadari bunyi hujan menghidupkan adegan, Fina ingin memperhalus hasilnya. Tidak ada perubahan pembagian peran.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Didukung",
+        "reason": "Harapan mendapat peran utama dan pertanyaan tentang penonton mendukung keinginan terlihat."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak didukung",
+        "reason": "Tujuan bunyi lebih halus menunjukkan perbaikan, bukan kekacauan."
+      },
+      {
+        "option": "C",
+        "verdict": "Didukung",
+        "reason": "Pengaruh bunyi pada adegan disusul permintaan latihan ulang."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak didukung",
+        "reason": "Teks tidak menyebut penetapan peran baru setelah latihan."
+      }
+    ],
+    "difficulty_review": "SEDANG: menautkan harapan awal dengan penemuan arti tugas di balik panggung. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Penilaian dibatasi pada perilaku menekuni tugas, tidak mengklaim Fina pasti sepenuhnya puas.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Fina membayangkan akan mendapat peran utama dalam drama. Ketika diberi tugas membuat bunyi hujan di belakang panggung, ia berkata pelan, “Jadi penonton tidak akan melihatku?” Saat latihan, ia melihat adegan menjadi hidup ketika bunyi hujannya masuk tepat waktu. Sesudahnya, Fina meminta berlatih sekali lagi agar bunyinya lebih halus. Fokus pertanyaan: Tentukan apakah pernyataan berikut Didukung atau Tidak didukung.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1830,
+    "index": 30,
+    "reasoning": "Doni sempat berniat diam, lalu mengakui kompas terjatuh dan rasa takutnya. Mengambil kompas dari tas menindaklanjuti ajakan paman memeriksa. Tidak ada larangan mengikuti pramuka.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Didukung",
+        "reason": "Niat diam setelah menyimpan kompas menunjukkan upaya awal menyembunyikan masalah."
+      },
+      {
+        "option": "B",
+        "verdict": "Didukung",
+        "reason": "Ia mengakui kompas terjatuh sekaligus menyebut takut mengecewakan paman."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Respons paman adalah ajakan memeriksa bersama, bukan hukuman larangan."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Mengambil kompas menyiapkan benda itu untuk pemeriksaan."
+      }
+    ],
+    "difficulty_review": "SEDANG: membaca perubahan keputusan sambil mempertahankan adanya rasa takut. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak memastikan kompas rusak permanen atau paman tidak kecewa; keduanya belum diketahui.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Doni meminjam kompas milik pamannya untuk kegiatan pramuka. Ketika jarumnya tidak bergerak, Doni menyimpan kompas di tas dan berniat diam saja. Namun, malamnya ia menemui paman. “Aku takut Paman kecewa. Tadi kompasnya terjatuh saat kupakai.” Paman mengajaknya memeriksa kompas bersama, dan Doni mengambilnya dari tas. Fokus pertanyaan: Nilai setiap pernyataan sebagai Didukung atau Tidak didukung oleh cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1831,
+    "index": 31,
+    "reasoning": "Larasati awalnya menganggap persiapan sia-sia karena kehilangan peran yang diharapkan. Penggunaan kartu untuk menyelamatkan alur acara membuktikan persiapannya tetap bermanfaat. Kesediaan belajar lampu menunjukkan ia mulai menerima nilai kontribusi dari peran baru.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada janji mengenai tugas pada pentas berikutnya."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Larasati mengakui kegunaan kontribusinya, bukan mengunggulkan satu peran atas semua peran lain."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Kartu latihan dipakai dari meja lampu dan ia lalu ingin mendalami tugas baru."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Pergantian disebabkan petugas lampu sakit, bukan penilaian buruk terhadap latihannya."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan harapan, tindakan lintas peran, perubahan penilaian, dan dialog penutup. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Bukan menyatakan kecewa lenyap seluruhnya; yang terbukti ialah perubahan makna kontribusi.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Larasati berlatih menjadi pembawa acara, tetapi pada hari pentas ia diminta menggantikan petugas lampu yang sakit. “Berarti semua latihanku tidak terpakai,” katanya sambil menutup kartu acara. Dari meja lampu, ia melihat pembawa acara pengganti kebingungan ketika satu penampilan belum siap. Larasati menyorot kartu urutan yang disiapkannya dan memberi isyarat jeda. Acara kembali lancar. Seusai pentas, ketika guru meminta maaf karena tugasnya berubah, ia menjawab, “Kartuku ternyata tetap berguna. Besok ajari aku lampu yang bagian kiri, Bu.” Fokus pertanyaan: Pemahaman Larasati pada akhir cerita yang paling menjelaskan perubahan sikapnya adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1832,
+    "index": 32,
+    "reasoning": "Gerak menunduk semula ditafsirkan sebagai ketidaksukaan terhadap rekaman. Penjelasan tentang teman merantau memberi sebab emosional lain. Aku memberi jeda, sementara permintaan menyimpan rekaman membantah penolakan mutlak terhadap wawancara.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Ucapan tentang teman yang belum pulang menjelaskan beratnya kenangan dan mengubah dugaan narator."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Permintaan tidak menghapus rekaman menunjukkan rekaman tetap bernilai bagi Kakek."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada permintaan menyembunyikan foto atau bukti bahwa itu akan menghapus kesedihan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Cangkir adalah gerak saat menahan cerita; isi dialog tidak membahas kerapian."
+      }
+    ],
+    "difficulty_review": "SULIT: mengoreksi perspektif narator dengan penjelasan tokoh dan respons yang tampak bertentangan. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyebut teman Kakek meninggal; teks hanya menyebut belum sempat pulang.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Aku mengira Kakek tidak menyukai rekaman wawancaraku. Setiap kali kuminta mengulang cerita perjalanan merantaunya, ia menunduk dan membetulkan posisi cangkir. Aku hampir menghapus rekaman. Lalu Kakek menyentuh foto seorang lelaki di rak. “Dulu aku berangkat bersamanya. Kalau bercerita, aku ingat dia belum sempat pulang.” Aku mematikan alat perekam. “Kita tidak harus melanjutkan sekarang.” Kakek mengangguk, lalu meminta agar rekaman yang sudah ada jangan dihapus. Fokus pertanyaan: Perubahan pemahaman tokoh aku yang paling tepat adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1833,
+    "index": 33,
+    "reasoning": "Galih semula menilai kelayakan kapten hanya dari banyaknya jawaban pribadi. Simulasi memperlihatkan bahwa mendominasi membuat petunjuk hilang, sedangkan memberi giliran membantu tim. Mengembalikan kartu dan meminta latihan mendengar menandai perubahan ukuran keberhasilan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada penolakan belajar; ia ingin menambah keterampilan mendengarkan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Permintaan latihan tidak dikaitkan dengan menghindari soal sulit."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Lama bersekolah tidak disebut sebagai alasan pemilihan kapten."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Keberhasilan setelah semua memberi petunjuk menunjukkan pentingnya ruang bagi anggota lain."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan kekecewaan pribadi, kegagalan interaksi, hasil strategi tim, dan perubahan tujuan. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak memastikan seluruh alasan pelatih; simpulan hanya pemahaman yang didukung pengalaman Galih.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Saat seleksi tim kuis, Galih menjawab paling banyak soal. Ia terkejut ketika pelatih memilih Nessa sebagai kapten. “Kalau begitu, buat apa aku belajar keras?” tanyanya. Pada simulasi berikutnya, Galih menjawab sebelum teman selesai berbicara sehingga dua petunjuk terlewat. Nessa menghentikan perdebatan dan meminta setiap anggota menyampaikan satu petunjuk. Jawaban kelompok akhirnya benar. Galih mengembalikan kartu giliran yang tadi ia simpan sendiri. “Besok aku mau latihan mendengarkan juga,” katanya. Fokus pertanyaan: Mengapa Galih akhirnya ingin berlatih mendengarkan?",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1834,
+    "index": 34,
+    "reasoning": "Lila semula menyamakan kepedulian dengan ikut berjualan di keramaian. Setelah mengetahui kesulitan Amel dan melihat pekerjaan label, ia menerima bentuk sumbangan lain serta mengakuinya kepada guru. Perubahan tampak pada tindakan dan bahasa yang dipakai untuk menyebut peran Amel.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Lila tidak menyatakan hukuman dan Amel sendiri menjelaskan mampu menyiapkan label."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Ia menerima pekerjaan di tempat sepi dan menyebutnya kontribusi, bukan ketidakhadiran."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada upaya menyembunyikan keramaian dari guru."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Pembagian tugas tetap ada dan Lila menyerahkan label tambahan."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan prasangka, keterbatasan yang dijelaskan tokoh, adaptasi tindakan, dan perubahan pelaporan. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak memberi diagnosis pada kesulitan bicara Amel atau menilai semua keramaian pasti mustahil baginya.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Lila kesal ketika sahabatnya, Amel, tidak mau ikut berjualan pada bazar bantuan buku. “Kamu tidak peduli, ya?” katanya. Amel hanya menggeleng. Sore itu Lila melihat Amel menempelkan label harga dalam ruang yang sepi. “Kalau ramai, suaraku sering macet. Tapi label ini bisa kuselesaikan,” kata Amel. Lila terdiam, lalu menyerahkan tumpukan label tanpa menarik Amel ke halaman. Saat guru bertanya tentang pembagian kerja, Lila menyebut Amel sebagai penyiap label, bukan sebagai teman yang absen. Fokus pertanyaan: Gabungan tindakan Lila pada akhir cerita menunjukkan bahwa ia ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1835,
+    "index": 35,
+    "reasoning": "Senyum memperlihatkan kesenangan menerima pujian. Kesadaran bahwa kontribusi Roni disembunyikan mendorong pengakuan meskipun pujian belum pasti bertahan. Kalimat akhir menunjukkan ketenteraman karena tidak lagi menyembunyikan sumber, bukan kepastian nilai.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada persaingan atau ancaman Roni yang mendasari keputusan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Dita justru peduli pada sumber; nilai tinggi belum dipastikan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Senyum, pengakuan, dan rasa dapat menyerahkan tanpa menyembunyikan membentuk rangkaian ini."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Guru memberi kesempatan memperbaiki dan Dita tidak digambarkan marah."
+      }
+    ],
+    "difficulty_review": "SULIT: menyimpulkan emosi berlapis dari kesadaran etis, risiko pengakuan, dan perspektif penutup. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menamai kondisi psikologis khusus atau memastikan nilai; ketenteraman dibatasi pada kejujuran sumber.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Pak Jaya memuji ketelitian Dita saat menyalin cerita rakyat. Dita tersenyum, lalu menyadari dua paragraf terakhir disalin dari ringkasan Roni tanpa menyebut namanya. Ia menunggu sampai teman-teman keluar, kemudian mendekati meja guru. “Bagian akhir bukan susunanku sendiri, Pak.” Pak Jaya mengembalikan lembar tugas dan mengizinkannya memperbaiki keterangan sumber. Ketika Roni bertanya apakah ia masih mendapat pujian, Dita menjawab, “Belum tahu. Tapi sekarang aku bisa menyerahkan tugas ini tanpa menyembunyikan bagianmu.” Fokus pertanyaan: Perubahan perasaan Dita yang paling kuat didukung rangkaian cerita adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1836,
+    "index": 36,
+    "reasoning": "Saka semula menutup usul dengan alasan kemenangan lama. Kegagalan pada muatan baru dan bantuan Dewi membuatnya mulai mempertimbangkan penyeimbang. Pengujian bersama serta pencantuman kontribusi menunjukkan keterbukaan tanpa menghapus asal rancangan sendiri.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Kartu tetap mengakui rancangan Saka sekaligus perbaikan bersama Dewi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Rancangan tidak dibuang; bagian keseimbangannya diperbaiki."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Mereka justru menguji bersama setelah membahas gabus."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Peran Dewi tercantum jelas pada kartu karya."
+      }
+    ],
+    "difficulty_review": "SULIT: memahami pergeseran dari kebanggaan defensif menjadi keterbukaan yang tetap mengakui diri dan orang lain. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Ejaan awal stimulus diperbaiki sebelum penyimpanan; tidak menganggap perubahan terjadi hanya karena perahu lebih panjang.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Menjelang lomba perahu mini, Saka menolak usul Dewi untuk memasang penyeimbang. “Modelku sudah menang tahun lalu,” katanya. Saat uji coba, perahu miring ketika membawa muatan baru. Dewi tidak menertawakan; ia meletakkan potongan gabus di dekat Saka. Saka mula-mula menyilangkan tangan, lalu bertanya, “Kalau gabusnya di sisi ini, muatannya masih cukup?” Mereka menguji bersama. Setelah perahu stabil, Saka menulis pada kartu karya: rancangan Saka, perbaikan keseimbangan bersama Dewi. Fokus pertanyaan: Makna perubahan sikap Saka yang paling tepat adalah ....",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Memperbaiki salah ketik Menj elang menjadi Menjelang sebelum ekspor."
+    ]
+  },
+  {
+    "kode_induk": 1837,
+    "index": 37,
+    "reasoning": "Ega masih menyukai idenya, tetapi menerima bentuk kegiatan yang lebih memungkinkan. Kain pelapis dan bagian rancangan lama menjadi kontribusi yang disesuaikan. Bantuan tidak membuktikan kekecewaan hilang, dan tidak ada janji melaksanakan seluruh taman.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bantuan dapat berjalan bersama sisa kecewa; emosi awal tidak otomatis hilang."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Ucapan tentang tujuan membaca dan pembelaan nilai rancangan mendukung keduanya sekaligus."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Ia membawa bahan dan menawarkan unsur rancangan agar dapat dipakai pada rencana baru."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada janji Faris membangun seluruh taman sebagai syarat bantuan."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan emosi tersisa, pemisahan tujuan dan cara, serta penyesuaian kontribusi. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak memaksa dikotomi menerima sepenuhnya atau menolak sepenuhnya; keduanya dapat berlapis.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Dalam rapat kelas, usul taman baca milik Ega tidak dipilih karena membutuhkan biaya besar. Ega melipat rancangan dan duduk diam. Seusai rapat, Faris menunjukkan rencana sudut baca dari peti bekas. Ega berkata, “Aku masih suka ide tamanku. Tapi tujuan kita agar teman mudah membaca, kan?” Besoknya ia membawa kain pelapis dan meminta Faris memilih bagian rancangan lamanya yang dapat dipakai. Saat ada yang mengejek gambar taman itu gagal total, Ega menjawab, “Belum cocok untuk sekarang, bukan berarti tidak berguna.” Fokus pertanyaan: Pilih semua simpulan yang didukung tindakan dan ucapan Ega.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1838,
+    "index": 38,
+    "reasoning": "Ketakutan awal Nina berpusat pada berhenti dan membuat orang menunggu. Bayu memberi penanda gambar tanpa merebut penjelasan. Pengalaman melanjutkan mengubah makna jeda dan menumbuhkan keinginan mencoba pembuka, tetapi tidak menjamin kegugupan hilang selamanya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Ucapan awal dan kesimpulan jeda tidak selalu berarti gagal saling menjelaskan perubahan keyakinan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Pembuka dibantu, tetapi bagian gambar dan kelanjutan tetap diserahkan kepada Nina."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Permintaan mencoba pembuka muncul setelah Nina berhasil melanjutkan penjelasannya."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Cerita tidak memberi kepastian tentang seluruh presentasi pada masa depan."
+      }
+    ],
+    "difficulty_review": "SULIT: menafsir ulang keyakinan tokoh melalui bantuan bertahap, pengalaman jeda, dan rencana baru. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menganggap bantuan Bayu menyelesaikan semua kesulitan atau menggantikan usaha Nina.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Nina ditunjuk menjelaskan hasil pengamatan kupu-kupu. Ia berkata kepada Bayu, “Kamu saja yang bicara. Kalau aku berhenti di tengah, semua akan menunggu.” Bayu menawarkan membacakan bagian pembuka, lalu memberi Nina waktu menjelaskan gambar. Saat presentasi, Nina sempat terdiam. Bayu tidak mengambil alih; ia menunjuk gambar yang berikutnya. Nina menarik napas dan melanjutkan sampai selesai. Setelah kelas bubar, Nina berkata, “Ternyata jeda tidak selalu berarti aku gagal. Besok bagian pembuka ingin kucoba juga.” Fokus pertanyaan: Pilih semua penafsiran yang sesuai dengan rangkaian cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1839,
+    "index": 39,
+    "reasoning": "Alasan menjaga tidur bayi mengoreksi dugaan bahwa Bu Sani membenci anak atau musik. Reza menyesuaikan jam tanpa membatalkan latihan, menyediakan kursi, dan mengingatkan teman bahwa dugaan lama dibuat tanpa informasi cukup.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Didukung",
+        "reason": "Dialog Bu Sani diikuti perubahan jadwal dan penilaian Reza terhadapnya."
+      },
+      {
+        "option": "B",
+        "verdict": "Didukung",
+        "reason": "Mulai setengah lima memberi kesempatan bayi dibawa ke taman sambil mempertahankan latihan."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Bu Sani memberi usul waktu yang memungkinkan, bukan larangan permanen."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Ucapan belum tahu keadaannya secara jelas mengakui keterbatasan informasi awal."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan dua perspektif kebutuhan, koreksi prasangka, dan tindakan kompromi. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak mengklaim Bu Sani pasti menyukai semua musik; yang terbukti adalah alasan dan kesediaan menyesuaikan.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Reza yakin tetangganya, Bu Sani, tidak menyukai anak-anak karena selalu menutup jendela saat mereka berlatih angklung. Ia ingin memindahkan latihan jauh dari rumah itu. Suatu sore, Bu Sani datang membawa tikar. “Ibu menjaga bayi yang mudah terbangun. Kalau latihan setelah pukul empat, Ibu bisa membawa bayi ke taman.” Reza menatap jadwal, lalu menawarkan mulai pukul setengah lima. Minggu berikutnya, ia menaruh kursi untuk Bu Sani. Ketika teman menyebut Bu Sani pembenci musik, Reza berkata, “Kita dulu belum tahu keadaannya.” Fokus pertanyaan: Tentukan apakah setiap tafsiran Didukung atau Tidak didukung oleh keseluruhan cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  },
+  {
+    "kode_induk": 1840,
+    "index": 40,
+    "reasoning": "Mira awalnya mengartikan usul revisi sebagai penilaian terhadap kemampuan dirinya. Setelah mendengar masalah hubungan alur, ia mengusulkan perubahan sambil mempertahankan akhir gembira. Pengakuan pada kartu proses menunjukkan ia dapat memakai kritik sebagai bantuan terhadap karya, bukan serangan pribadi.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak didukung",
+        "reason": "Menutup buku dan menanyakan kemampuan dirinya menunjukkan penerimaan awal tidak terbuka."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak didukung",
+        "reason": "Mira secara jelas masih menginginkan akhir gembira dan mengusulkan caranya sendiri."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Yusuf menjelaskan masalah urutan alur, bukan ketidakmampuan Mira secara menyeluruh."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Usul revisi dan pengakuan manfaat masukan menunjukkan pemisahan karya dari harga diri."
+      }
+    ],
+    "difficulty_review": "SULIT: membedakan perspektif defensif dan isi kritik sambil menilai otonomi tokoh dalam revisi. Penilaian kualitatif berbasis tuntutan bacaan, bukan hasil uji empiris.",
+    "ambiguity_review": "Simpulan akhirnya dibatasi pada interaksi ini, bukan perubahan kepribadian permanen.",
+    "similarity_review": {
+      "scope": "Perbandingan internal 40 soal pada kelompok ini; tidak membaca bank kelompok lain. Dua referensi lokal dipakai hanya sebagai konteks karakter; artikel terpotong bukan standar asesmen.",
+      "distinctive_evidence": "Untuk pameran kelas, Mira membuat komik tentang anak yang belajar meminta bantuan. Ketika Yusuf mengusulkan mengganti akhir ceritanya, Mira menutup buku. “Kamu pikir aku tidak bisa menulis?” Yusuf menjelaskan bahwa tokoh komik tiba-tiba berhasil tanpa pernah mencoba meminta bantuan. Mira membaca halaman awal, lalu membuka halaman kosong. “Aku masih ingin akhir yang gembira. Bagaimana kalau sebelum berhasil, ia menemui temannya?” Pada kartu proses, Mira menulis bahwa masukan Yusuf membantunya menyambungkan awal dan akhir cerita. Fokus pertanyaan: Kelompokkan setiap simpulan sebagai Didukung atau Tidak didukung oleh cerita.",
+      "finding": "Narasi dan fokus soal ditulis individual. Tema bantuan, tanggung jawab, atau koreksi dugaan dapat berulang secara konseptual; tidak dinyatakan bebas kemiripan terhadap sumber di luar lingkup pemeriksaan."
+    },
+    "corrections": [
+      "Tidak ada revisi pascapenulisan yang dicatat untuk butir ini; pemeriksaan editorial menilai kunci dan pembatasan inferensi sudah didukung teks."
+    ]
+  }
+]

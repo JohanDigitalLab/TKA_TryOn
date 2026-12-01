@@ -1,0 +1,30 @@
+{
+  "tanggal": "2026-12-01",
+  "tujuan": "Membaca contoh internet sebelum menulis 40 soal orisinal kelas 9, tema Menyimpulkan isi bacaan, topik Sebab-akibat dan alur.",
+  "panduan_dibaca": ["TKA_TryOn/AGENTS.md", "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json (struktur awal)", "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json (struktur awal dan penelusuran MA/kategori)"],
+  "references": [
+    {
+      "url_diambil": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "url_artikel_dari_respons": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+      "judul_dari_respons": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+      "tanggal_akses": "2026-12-01",
+      "metode": "Permintaan fetch langsung melalui Node.js; membaca respons JSON, title, link, dan content.rendered yang dibersihkan dari tag HTML untuk ditampilkan di terminal.",
+      "http_status": 200,
+      "status_bukti_akses": "BERHASIL_DIAMBIL_DAN_DIBACA_LANGSUNG_SEBELUM_PENULISAN",
+      "bukti_terminal": {"artifact_id": "cmd-1796103425795.txt", "hasil": "HTTP 200; exit code 0", "waktu_selesai_akses_sebelum": "2026-12-01T05:37:06.451Z"},
+      "cuplikan_nyata": [
+        "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?",
+        "Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu.",
+        "Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama.",
+        "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar."
+      ],
+      "bagian_dibaca": "Uraian bentuk soal AKM dan contoh literasi: sebab tanah liat lama disimpan, bahaya mengering, evaluasi pentingnya gadis kecil dalam kejadian, serta pembatasan klaim satu-satunya pada contoh ikan. Teks respons tampil di hasil terminal, termasuk pertanyaan dan pembahasan gadis kecil.",
+      "batas_akses": "Endpoint JSON berhasil diambil. Tidak mengklaim membuka artikel HTML, gambar stimulus, sumber Kemendikbud asli, atau tautan lain di artikel. Respons memuat beberapa stimulus sebagai gambar; gambar tidak diunduh maupun dibaca. Pemanfaatan bertumpu pada pertanyaan dan pembahasan teks yang benar-benar terlihat.",
+      "pemanfaatan": [
+        {"prinsip": "Menilai peran tindakan tokoh sebagai penghubung antarkejadian, bukan hanya menyebut tokoh.", "nomor_soal": [11,31,35,38,40], "penerapan": "Bantuan alat, akses halaman, bantuan rute pada dua cerita, cadangan naskah, dan kunci toko dianalisis sebagai kontribusi yang berbeda dari jaminan hasil."},
+        {"prinsip": "Membedakan alasan, hambatan, dan akibat serta menghindari klaim satu-satunya tanpa bukti cukup.", "nomor_soal": [12,15,23,25,32,37,39], "penerapan": "Menguji sebab alternatif, kecukupan pembanding, batas transfer, dan perubahan pengukuran."}
+      ],
+      "kejujuran_orisinalitas": "Tidak menyalin cerita tanah liat, gadis kecil, pertanyaan, pilihan, atau pembahasannya ke soal. Semua stimulus dan opsi paket ditulis baru. Sumber digunakan sebagai inspirasi tuntutan inferensi dan evaluasi, bukan bukti empiris atas skenario rekaan. Tidak menggunakan isi group1/group2 sebagai bahan soal."
+    }
+  ]
+}

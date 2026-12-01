@@ -1,0 +1,899 @@
+[
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Setiap Jumat, Naya dan teman-temannya membersihkan rak buku kelas. Mereka mengelap debu, menata buku menurut ukuran, dan mengumpulkan kertas yang terselip. Rak yang semula berantakan kini rapi sehingga buku mudah ditemukan.",
+    "pertanyaan": "Judul manakah yang paling sesuai dengan seluruh isi bacaan?",
+    "options": [
+      "Merawat Rak Buku Kelas",
+      "Membeli Buku di Pasar",
+      "Lomba Menggambar Rak",
+      "Perjalanan ke Perpustakaan Kota"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan kegiatan yang dilakukan bersama dan hasilnya.",
+    "pembahasan": "Bacaan berpusat pada membersihkan serta menata rak buku kelas. Tidak ada pembelian buku, lomba menggambar, atau perjalanan ke perpustakaan kota.",
+    "strategy": "Tentukan kegiatan utama, lalu pilih judul yang mewakilinya.",
+    "check": "2001: judul kegiatan dan tempat sesuai; kunci A."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pak Danu menunjukkan cara membuat tempat pensil dari kaleng bekas. Tepi kaleng lebih dahulu diamankan oleh orang dewasa. Anak-anak kemudian menempelkan kertas warna dan menghias bagian luarnya. Kaleng yang tadinya akan dibuang kini berguna di meja belajar.",
+    "pertanyaan": "Judul yang paling tepat untuk bacaan tersebut adalah ....",
+    "options": [
+      "Cara Menambang Logam",
+      "Tempat Pensil dari Kaleng Bekas",
+      "Mengumpulkan Pensil Hilang",
+      "Pabrik Kertas Warna"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Hubungkan bahan awal dengan benda yang dihasilkan.",
+    "pembahasan": "Isi menjelaskan pemanfaatan kaleng bekas menjadi tempat pensil, bukan penambangan, pencarian pensil, atau pembuatan kertas.",
+    "strategy": "Cari benda yang dibuat dan bahan utamanya.",
+    "check": "2002: hasil kerajinan menjadi pusat judul; kunci B."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di halaman rumah, Rumi menanam biji kacang hijau dalam pot. Setiap pagi ia menyiram secukupnya dan meletakkan pot di tempat terang. Beberapa hari kemudian muncul tunas. Rumi terus merawatnya hingga tumbuh daun.",
+    "pertanyaan": "Pilih judul yang sesuai dengan isi bacaan.",
+    "options": [
+      "Panen Padi di Sawah",
+      "Membeli Pot Baru",
+      "Rumi Merawat Kacang Hijau",
+      "Daun Kering di Jalan"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Siapa yang bertindak dan tanaman apa yang dirawat?",
+    "pembahasan": "Rumi menanam serta merawat kacang hijau sampai berdaun. Bacaan tidak membahas padi, pembelian pot, atau daun kering.",
+    "strategy": "Gabungkan tokoh dengan kegiatan yang berlangsung sepanjang teks.",
+    "check": "2003: tokoh dan kegiatan utama terwakili; kunci C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebelum bersepeda, Dito memakai helm dan memeriksa rem. Ia mengikuti jalur sepeda serta berhenti ketika lampu lalu lintas merah. Menurut ayahnya, kebiasaan itu membantu menjaga keselamatan selama perjalanan.",
+    "pertanyaan": "Apa judul yang paling sesuai?",
+    "options": [
+      "Sepeda Tercepat di Kota",
+      "Warna Lampu Hias",
+      "Cara Mengecat Helm",
+      "Bersepeda dengan Aman"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Apa tujuan bersama dari memakai helm, memeriksa rem, dan menaati lampu?",
+    "pembahasan": "Semua tindakan berkaitan dengan keselamatan bersepeda. Kecepatan, lampu hias, dan pengecatan helm tidak dibicarakan.",
+    "strategy": "Temukan tujuan yang menyatukan rincian tindakan.",
+    "check": "2004: tujuan keselamatan eksplisit; kunci D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Siswa kelas enam menyiapkan pertunjukan angklung. Mereka berlatih mengikuti aba-aba agar bunyi terdengar bersama. Ketika ada teman tertinggal, kelompok mengulang bagian lagu itu. Setelah beberapa latihan, permainan mereka makin padu.",
+    "pertanyaan": "Judul manakah yang mewakili isi bacaan?",
+    "options": [
+      "Berlatih Angklung agar Padu",
+      "Sejarah Seluruh Alat Musik",
+      "Mencari Angklung yang Hilang",
+      "Menonton Lomba Tari"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan usaha kelompok dari awal sampai akhir.",
+    "pembahasan": "Teks mengisahkan latihan angklung agar permainan padu, bukan sejarah alat musik, kehilangan angklung, atau tontonan tari.",
+    "strategy": "Pilih judul yang merangkum usaha dan hasil kelompok.",
+    "check": "2005: latihan dan kepaduan sesuai; kunci A."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di kantin, Sasa melihat dompet di bawah bangku. Ia tidak mengambil uang di dalamnya. Dompet itu diserahkan kepada guru piket, lalu diumumkan kepada siswa. Pemiliknya datang dan berterima kasih kepada Sasa.",
+    "pertanyaan": "Judul yang paling tepat adalah ....",
+    "options": [
+      "Belanja Bersama Sasa",
+      "Kejujuran Sasa Mengembalikan Dompet",
+      "Bangku Baru untuk Kantin",
+      "Uang Saku yang Bertambah"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Apa tindakan penting Sasa terhadap barang yang ditemukan?",
+    "pembahasan": "Sasa menyerahkan dompet temuan hingga kembali kepada pemiliknya. Belanja, bangku baru, dan pertambahan uang saku tidak terjadi.",
+    "strategy": "Utamakan tindakan tokoh yang membentuk inti cerita.",
+    "check": "2006: judul mencerminkan tindakan jujur; kunci B."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Anak-anak RT Melati membawa botol minum sendiri saat kerja bakti. Panitia menyediakan air isi ulang, bukan air dalam gelas sekali pakai. Seusai kegiatan, sampah gelas plastik jauh lebih sedikit daripada kerja bakti sebelumnya.",
+    "pertanyaan": "Pilih semua judul yang sesuai dengan gagasan utama bacaan. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Botol Pribadi Mengurangi Sampah Kerja Bakti",
+      "Lomba Menghias Gelas Plastik",
+      "Kerja Bakti dengan Lebih Sedikit Sampah Plastik",
+      "Panitia Melarang Peserta Minum"
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Cari judul yang menghubungkan kebiasaan minum dengan berkurangnya sampah.",
+    "pembahasan": "A dan C merangkum penggunaan botol pribadi serta dampaknya pada sampah plastik. Tidak ada lomba menghias; peserta tetap dapat minum dari air isi ulang.",
+    "strategy": "Uji setiap judul terhadap kegiatan dan hasil yang disebutkan.",
+    "check": "2007: dua judul didukung; kunci A,C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Mira belajar mengikat tali sepatu bersama kakaknya. Mula-mula simpulnya mudah lepas. Ia mencoba lagi sambil mengikuti langkah yang dicontohkan. Sore itu, Mira berhasil mengikat tali sepatunya sendiri.",
+    "pertanyaan": "Pilih semua judul yang mewakili inti cerita. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Kakak Membeli Sepatu untuk Mira",
+      "Sepatu Mira Hilang di Sekolah",
+      "Lomba Lari Pertama Mira",
+      "Mira Tekun Belajar Mengikat Tali Sepatu"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Judul harus memuat proses belajar yang benar-benar terjadi.",
+    "pembahasan": "Hanya D memuat ketekunan Mira hingga mampu mengikat tali sepatu. Kakak memberi contoh, bukan membeli sepatu; kehilangan dan lomba lari tidak disebutkan.",
+    "strategy": "Jangan menganggap semua pilihan yang menyebut sepatu sesuai.",
+    "check": "2008: MA satu jawaban sah; kunci D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Warga menanam bunga di lahan kosong dekat balai. Mereka membagi tugas menggemburkan tanah, menanam bibit, dan menyiram. Sebulan kemudian, lahan itu berubah menjadi taman kecil yang dirawat bersama.",
+    "pertanyaan": "Tentukan apakah setiap judul sesuai atau tidak sesuai dengan pokok isi bacaan.",
+    "options": [
+      "Gotong Royong Membuat Taman Warga",
+      "Membangun Gedung di Lahan Kosong",
+      "Lomba Menjual Bunga",
+      "Banjir Merusak Balai Warga"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Cocokkan kegiatan dalam judul dengan perubahan lahan pada bacaan.",
+    "pembahasan": "A sesuai karena warga bekerja bersama mengubah lahan menjadi taman. B, C, dan D tidak sesuai: tidak ada pembangunan gedung, lomba penjualan, atau banjir.",
+    "strategy": "Beri penilaian terpisah untuk setiap judul berdasarkan bukti teks.",
+    "check": "2009: kategori 1 sesuai dan 3 tidak; urutan A-D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Lala menuliskan jadwal menyiram tanaman selama liburan. Ia membagi giliran dengan dua tetangga yang bersedia membantu. Dengan jadwal itu, tanaman di teras tetap terawat meskipun keluarga Lala pergi beberapa hari.",
+    "pertanyaan": "Kelompokkan judul berikut berdasarkan kesesuaiannya dengan isi bacaan.",
+    "options": [
+      "Jadwal Merawat Tanaman Saat Liburan",
+      "Berbagi Giliran Menyiram Tanaman",
+      "Tanaman Terawat Berkat Bantuan Tetangga",
+      "Liburan untuk Membeli Tanaman"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Ada tiga cara menyebut kegiatan yang sama, tetapi satu judul menambah tujuan baru.",
+    "pembahasan": "A, B, dan C mewakili pengaturan perawatan tanaman selama keluarga pergi. D tidak sesuai karena liburan tidak bertujuan membeli tanaman.",
+    "strategy": "Bedakan variasi judul yang setara dari judul yang menambahkan kejadian.",
+    "check": "2010: kategori 3 sesuai dan 1 tidak; urutan A-D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Perpustakaan sekolah dahulu sepi pada jam istirahat. Pengurus kemudian menyediakan keranjang buku di bawah pohon dekat kantin. Siswa boleh membaca sambil menunggu teman, lalu mengembalikan buku ke keranjang. Dalam dua minggu, semakin banyak siswa mencoba membaca meskipun hanya beberapa halaman.",
+    "pertanyaan": "Judul manakah yang paling mencakup masalah, upaya, dan hasil dalam bacaan?",
+    "options": [
+      "Pohon Peneduh di Dekat Kantin",
+      "Keranjang Buku Mendekatkan Bacaan kepada Siswa",
+      "Aturan Baru Meminjam Buku Semalaman",
+      "Semua Siswa Menjadi Penulis Buku"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Benda yang digunakan bukan tujuan akhir; perhatikan perubahan minat siswa.",
+    "pembahasan": "Keranjang buku ditempatkan di lokasi yang mudah dijangkau dan mendorong siswa membaca. A hanya lokasi, C menambah peminjaman semalaman, D menyatakan hasil yang tidak ada.",
+    "strategy": "Satukan upaya dan hasil, bukan mengambil latar saja.",
+    "check": "2011: cakupan upaya-hasil; kunci B."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ketika latihan drama, suara Aldi sering tidak terdengar dari bangku belakang. Ia mengira harus berteriak. Pelatih justru mengajaknya mengatur napas, membuka mulut dengan jelas, dan berlatih menghadap penonton. Setelah beberapa hari, ucapannya lebih terdengar tanpa membuat tenggorokannya sakit.",
+    "pertanyaan": "Judul yang paling tepat adalah ....",
+    "options": [
+      "Teriakan Aldi Mengalahkan Penonton",
+      "Bangku Belakang yang Dipindahkan",
+      "Aldi Belajar Berbicara Jelas di Panggung",
+      "Tenggorokan Sakit Membatalkan Drama"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan cara yang dipilih pelatih, bukan dugaan awal Aldi.",
+    "pembahasan": "Aldi belajar teknik berbicara agar terdengar jelas. Ia tidak mengandalkan teriakan, bangku tidak dipindahkan, dan drama tidak dibatalkan.",
+    "strategy": "Bedakan dugaan tokoh dari solusi yang benar-benar dilakukan.",
+    "check": "2012: proses latihan menjadi fokus; kunci C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di pasar desa, Bu Suri menyediakan wadah untuk menitipkan tas belanja kain. Pembeli yang lupa membawa tas boleh meminjamnya dan mengembalikannya saat kunjungan berikutnya. Beberapa pembeli ikut menyumbangkan tas bersih. Persediaan tas pinjaman pun tetap tersedia tanpa harus dibagikan sebagai milik pribadi.",
+    "pertanyaan": "Pilih judul yang paling sesuai dengan keseluruhan bacaan.",
+    "options": [
+      "Tas Kain Gratis Menjadi Milik Semua Pembeli",
+      "Pabrik Tas Baru di Pasar Desa",
+      "Bu Suri Menutup Tempat Penitipan",
+      "Tas Belanja Bergilir di Pasar Desa"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan bahwa tas dipinjam lalu dikembalikan.",
+    "pembahasan": "Tas digunakan bergiliran melalui peminjaman dan pengembalian. A bertentangan dengan status pinjaman; pabrik dan penutupan layanan tidak disebutkan.",
+    "strategy": "Pastikan judul tidak mengubah aturan utama kegiatan.",
+    "check": "2013: status pinjam menentukan judul; kunci D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kelompok Raka mengamati kupu-kupu di kebun sekolah. Mereka mencatat warna sayap dan tanaman yang didatangi tanpa menangkap hewan itu. Foto diambil dari jarak yang tidak mengganggu. Hasil pengamatan dipasang di kelas agar teman lain mengenal kupu-kupu sekaligus cara mengamatinya dengan hati-hati.",
+    "pertanyaan": "Judul mana yang paling mewakili isi bacaan?",
+    "options": [
+      "Mengenal Kupu-Kupu Tanpa Mengganggunya",
+      "Koleksi Kupu-Kupu dalam Kotak",
+      "Cara Membuat Sayap Berwarna",
+      "Mengganti Semua Tanaman Kebun"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Gabungkan tujuan mengenal hewan dengan cara pengamatannya.",
+    "pembahasan": "Pengamatan dilakukan tanpa menangkap atau mengganggu kupu-kupu. Pilihan lain mengubah kegiatan menjadi pengoleksian, pembuatan sayap, atau penggantian tanaman.",
+    "strategy": "Pilih judul yang mencakup isi sekaligus sikap pengamat.",
+    "check": "2014: fokus pengamatan ramah hewan; kunci A."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Hujan membuat pertandingan bola di lapangan ditunda. Anak-anak semula kecewa, tetapi kemudian membuat permainan tebak gerak di teras balai. Mereka menyusun aturan agar semua mendapat giliran. Sore yang direncanakan untuk bermain bola tetap menjadi waktu berkumpul yang menyenangkan.",
+    "pertanyaan": "Judul yang paling sesuai dengan perkembangan cerita adalah ....",
+    "options": [
+      "Pertandingan Bola Berlangsung Saat Hujan",
+      "Tetap Gembira dengan Permainan Pengganti",
+      "Atap Balai yang Bocor",
+      "Hujan Mengakhiri Semua Pertemanan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Ikuti perubahan dari kecewa menjadi senang.",
+    "pembahasan": "Anak-anak mengganti bola dengan tebak gerak sehingga tetap menikmati kebersamaan. Pertandingan justru ditunda; kebocoran dan rusaknya pertemanan tidak ada.",
+    "strategy": "Gunakan akhir cerita untuk melengkapi masalah awal.",
+    "check": "2015: perubahan rencana dan suasana; kunci B."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Museum kecil di kecamatan membuka meja sentuh berisi tiruan benda lama. Pengunjung boleh memegang tiruan lesung dan alat tenun, sedangkan benda asli tetap berada di lemari pelindung. Petugas menjelaskan fungsi setiap benda. Anak-anak dapat belajar melalui sentuhan tanpa membahayakan koleksi asli.",
+    "pertanyaan": "Apa judul yang paling tepat?",
+    "options": [
+      "Semua Koleksi Museum Bebas Dipegang",
+      "Menjual Benda Lama kepada Pengunjung",
+      "Belajar dengan Tiruan, Melindungi Benda Asli",
+      "Lemari Museum Tidak Lagi Diperlukan"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Ada dua kepentingan yang berjalan bersama: belajar dan perlindungan.",
+    "pembahasan": "Tiruan memberi pengalaman sentuhan, sementara benda asli dilindungi. A dan D menghapus batas perlindungan; penjualan koleksi tidak dibahas.",
+    "strategy": "Cari judul yang mempertahankan perbedaan benda asli dan tiruan.",
+    "check": "2016: dua fungsi layanan tercakup; kunci C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebelum menulis berita kelas, Tania mendengar kabar bahwa kebun sekolah akan ditutup. Ia bertanya kepada guru dan petugas kebun. Ternyata kebun hanya tidak boleh dimasuki selama dua hari karena perbaikan jalan setapak. Tania menuliskan informasi yang telah diperiksa agar teman-temannya tidak salah paham.",
+    "pertanyaan": "Judul yang paling mewakili tindakan utama Tania adalah ....",
+    "options": [
+      "Kebun Sekolah Ditutup Selamanya",
+      "Perbaikan Jalan di Seluruh Kota",
+      "Tania Menanam Bibit Baru",
+      "Memeriksa Kabar Sebelum Menulis Berita"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Bacaan menonjolkan apa yang dilakukan sebelum berita ditulis.",
+    "pembahasan": "Tania memeriksa kabar melalui dua sumber sebelum menulis. Penutupan hanya sementara, perbaikan hanya jalan kebun, dan penanaman bibit tidak terjadi.",
+    "strategy": "Utamakan proses yang mengubah kabar awal menjadi informasi tepat.",
+    "check": "2017: verifikasi informasi, bukan rumor; kunci D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Warung Pak Jalil memiliki papan menu yang tulisannya mulai pudar. Dua siswa menawarkan bantuan menulis ulang dengan huruf besar dan warna yang jelas. Harga juga diletakkan di samping nama makanan. Pelanggan kini tidak perlu sering bertanya, dan Pak Jalil tetap memeriksa agar harga pada papan benar.",
+    "pertanyaan": "Judul manakah yang paling sesuai?",
+    "options": [
+      "Papan Menu Jelas Membantu Pelanggan",
+      "Semua Harga Makanan Diturunkan",
+      "Resep Rahasia Warung Pak Jalil",
+      "Siswa Mengambil Alih Warung"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Apa perbaikan yang dilakukan dan siapa yang terbantu?",
+    "pembahasan": "Tulisan dan harga dibuat lebih jelas sehingga pelanggan mudah membaca. Tidak ada penurunan harga, pembahasan resep, atau pergantian pengelola.",
+    "strategy": "Hubungkan perbaikan benda dengan manfaat yang disebutkan.",
+    "check": "2018: manfaat keterbacaan menu; kunci A."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada awal kegiatan berkirim surat, siswa hanya menuliskan kabar singkat. Guru lalu meminta mereka menanggapi pertanyaan dalam surat temannya dan mengajukan pertanyaan baru. Balasan berikutnya menjadi lebih panjang dan akrab. Mereka menyadari bahwa surat bukan hanya tempat bercerita, melainkan juga cara mendengarkan pengalaman orang lain.",
+    "pertanyaan": "Pilih judul yang paling merangkum perubahan dalam bacaan.",
+    "options": [
+      "Cara Membuat Amplop Berwarna",
+      "Surat yang Menumbuhkan Percakapan",
+      "Menghitung Panjang Semua Surat",
+      "Surat Tanpa Balasan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Panjang surat berubah karena ada saling menanggapi.",
+    "pembahasan": "Pertanyaan dan tanggapan mengubah surat menjadi percakapan yang akrab. Amplop tidak dibuat; panjang bukan tujuan penghitungan; surat justru berbalas.",
+    "strategy": "Bedakan tanda perubahan dari makna utama perubahan itu.",
+    "check": "2019: komunikasi timbal balik tercakup; kunci B."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pak Umar mengenalkan permainan congklak kepada anak-anak di pos ronda. Sesudah memahami cara bermain, mereka bergantian mengajari teman yang baru datang. Pak Umar tidak lagi perlu menjelaskan setiap putaran. Permainan lama itu pun kembali dimainkan hampir setiap sore.",
+    "pertanyaan": "Judul paling tepat untuk keseluruhan isi bacaan adalah ....",
+    "options": [
+      "Pos Ronda yang Baru Dicat",
+      "Pak Umar Menjadi Juara Nasional",
+      "Congklak Hidup Kembali lewat Saling Mengajari",
+      "Anak-Anak Berhenti Bermain Sore Hari"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan bagaimana permainan menyebar dari satu orang kepada yang lain.",
+    "pembahasan": "Anak-anak saling mengajari sehingga congklak kembali rutin dimainkan. Pengecatan, kejuaraan nasional, dan berhenti bermain tidak didukung teks.",
+    "strategy": "Rangkum cara penyebaran kegiatan dan hasil akhirnya.",
+    "check": "2020: pewarisan permainan melalui teman; kunci C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Siswa mencatat banyaknya sisa nasi di kantin selama tiga hari. Mereka menemukan bahwa porsi besar sering tidak habis. Kantin kemudian menawarkan porsi awal lebih kecil dengan kesempatan menambah. Pada pengamatan berikutnya, sisa nasi berkurang tanpa membatasi siswa yang masih lapar.",
+    "pertanyaan": "Judul manakah yang paling tepat?",
+    "options": [
+      "Larangan Makan Nasi di Sekolah",
+      "Kantin Menghapus Kesempatan Menambah",
+      "Sisa Nasi sebagai Hiasan Kantin",
+      "Porsi Fleksibel Mengurangi Sisa Nasi"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Solusi mengurangi sisa makanan tanpa melarang makan atau menambah.",
+    "pembahasan": "Porsi awal kecil dan kesempatan menambah membuat porsi fleksibel serta mengurangi sisa nasi. A dan B bertentangan dengan solusi; hiasan tidak dibahas.",
+    "strategy": "Pastikan judul menyebut solusi tanpa menghilangkan batas pentingnya.",
+    "check": "2021: porsi fleksibel, bukan pembatasan makan; kunci D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Nenek menyimpan resep kue keluarga dalam buku yang tintanya mulai pudar. Jihan memotret setiap halaman, lalu mengetik ulang resep sambil menanyakan ukuran yang belum jelas. Nenek memeriksa hasil ketikan itu. Kini keluarga memiliki salinan yang mudah dibaca tanpa membuang buku asli.",
+    "pertanyaan": "Judul yang paling sesuai adalah ....",
+    "options": [
+      "Menjaga Resep Keluarga melalui Salinan",
+      "Membuang Semua Buku Resep Lama",
+      "Menciptakan Kue Tanpa Takaran",
+      "Membuka Toko Kamera Nenek"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Apa yang dipertahankan melalui pemotretan dan pengetikan?",
+    "pembahasan": "Jihan membuat salinan terperiksa agar resep tetap terbaca. Buku asli tidak dibuang, takaran justru diperjelas, dan kamera hanya alat dokumentasi.",
+    "strategy": "Tentukan tujuan dari rangkaian penggunaan alat.",
+    "check": "2022: pelestarian resep dengan pemeriksaan; kunci A."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Di tepi sungai, warga memasang papan yang menjelaskan jenis ikan setempat dan masa bertelurnya. Mereka sepakat tidak menangkap ikan di bagian dangkal selama masa itu. Anak-anak membantu menggambar papan dan mengingatkan pengunjung. Kegiatan tersebut bertujuan memberi kesempatan ikan berkembang biak.",
+    "pertanyaan": "Pilih semua judul yang sesuai dengan pokok isi bacaan. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Memberi Waktu bagi Ikan untuk Berkembang Biak",
+      "Papan Informasi Mendukung Perlindungan Ikan Sungai",
+      "Kerja Sama Warga Menjaga Ikan Saat Bertelur",
+      "Larangan Menangkap Ikan di Semua Tempat Selamanya"
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "clue": "Perhatikan tujuan perlindungan serta batas tempat dan waktunya.",
+    "pembahasan": "A, B, dan C mewakili tujuan, sarana, serta kerja sama perlindungan ikan. D memperluas larangan menjadi semua tempat dan selamanya, padahal hanya bagian dangkal pada masa bertelur.",
+    "strategy": "Periksa apakah judul mempertahankan batas informasi teks.",
+    "check": "2023: MA tiga benar; kunci A,B,C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pentas puisi sekolah semula hanya menggunakan pengeras suara. Setelah berdiskusi dengan teman yang sulit mendengar, panitia menambahkan layar berisi teks puisi. Pembaca tetap membacakan puisinya, sementara teks tampil mengikuti bait. Lebih banyak siswa kini dapat mengikuti makna pertunjukan.",
+    "pertanyaan": "Pilih semua judul yang mencakup perubahan utama dan tujuannya. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Layar Menggantikan Semua Pembaca Puisi",
+      "Teks Pendamping Membuat Pentas Puisi Lebih Mudah Diikuti",
+      "Sekolah Menghapus Pertunjukan Bersuara",
+      "Perlombaan Membuat Pengeras Suara"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Layar menambah cara mengikuti puisi, bukan menghilangkan pembacaan.",
+    "pembahasan": "B mencakup penambahan teks dan manfaat akses. A dan C keliru karena pembacaan tetap berlangsung; D tidak ada dalam bacaan.",
+    "strategy": "Uji tujuan perubahan, bukan sekadar keberadaan alat.",
+    "check": "2024: MA satu benar dengan batas pendamping; kunci B."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Kelompok Seno ingin merekam suara burung untuk tugas kelas. Ketika mereka mendekat sambil berbicara keras, burung menjauh. Pada kunjungan berikutnya, mereka menunggu tenang di jalur pengamatan dan memakai perekam dari jauh. Mereka memperoleh rekaman tanpa mengejar atau memberi makan burung.",
+    "pertanyaan": "Pilih semua judul yang mewakili inti bacaan. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Mengejar Burung untuk Rekaman Terbaik",
+      "Makanan sebagai Pemancing Suara Burung",
+      "Merekam Suara Burung dengan Menjaga Jarak",
+      "Belajar Mengamati Burung Tanpa Mengusiknya"
+    ],
+    "categories": [],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "clue": "Bandingkan cara awal yang gagal dengan cara berikutnya.",
+    "pembahasan": "C dan D sesuai dengan perbaikan cara merekam secara tenang dari jauh. A dan B bertentangan dengan keterangan bahwa burung tidak dikejar atau diberi makan.",
+    "strategy": "Pilih judul berdasarkan cara yang berhasil, bukan tindakan yang ditolak.",
+    "check": "2025: MA dua benar; kunci C,D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Warga rumah susun membuat rak tukar mainan. Mainan yang masih layak boleh dititipkan, lalu ditukar dengan mainan lain setelah dicatat oleh petugas. Mainan rusak dipisahkan untuk diperbaiki, bukan langsung diletakkan di rak. Anak-anak mendapat pilihan bermain baru tanpa selalu membeli barang baru.",
+    "pertanyaan": "Pilih semua judul yang sesuai dengan keseluruhan kegiatan. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Pilihan Mainan Baru melalui Pertukaran",
+      "Semua Mainan Rusak Langsung Dibagikan",
+      "Rak Tukar Mainan Mengurangi Kebutuhan Membeli",
+      "Memakai Kembali Mainan Layak lewat Rak Bersama"
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Pertukaran hanya menggunakan mainan yang layak.",
+    "pembahasan": "A, C, dan D menyatakan pertukaran, pemakaian kembali, serta manfaatnya. B salah karena mainan rusak dipisahkan untuk diperbaiki.",
+    "strategy": "Cocokkan judul dengan aturan dan manfaat rak tukar.",
+    "check": "2026: MA tiga benar; kunci A,C,D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Kelas enam membuat kamus kecil berisi kata daerah yang digunakan keluarga masing-masing. Mereka mewawancarai orang tua, menuliskan makna, dan membandingkan penggunaan kata. Jika maknanya berbeda antarkeluarga, perbedaan itu dicatat. Buku kelas menjadi pengingat keragaman bahasa, bukan alat menentukan satu keluarga paling benar.",
+    "pertanyaan": "Tentukan kesesuaian setiap judul dengan pokok isi bacaan.",
+    "options": [
+      "Kamus Kelas untuk Mengenal Keragaman Kata Daerah",
+      "Mencatat Bahasa Keluarga melalui Wawancara",
+      "Lomba Menentukan Bahasa Keluarga Paling Benar",
+      "Menghapus Semua Kata yang Berbeda Makna"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Perbedaan dicatat dan dipelajari, bukan disingkirkan.",
+    "pembahasan": "A dan B sesuai dengan penyusunan kamus dari wawancara keluarga. C berlawanan dengan tujuan buku; D salah karena makna berbeda justru dicatat.",
+    "strategy": "Periksa apakah sikap dalam judul sama dengan sikap dalam bacaan.",
+    "check": "2027: kategori 2/2; urutan A-D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Petugas kebun sekolah menemukan selang sering dibiarkan mengalir saat siswa berpindah petak. Ia memasang keran tekan yang berhenti mengalir ketika dilepas. Siswa juga berlatih menyiram dekat akar. Air tetap cukup bagi tanaman, tetapi lebih sedikit terbuang selama kegiatan berkebun.",
+    "pertanyaan": "Nilailah apakah setiap judul sesuai dengan inti bacaan.",
+    "options": [
+      "Menghentikan Penyiraman Semua Tanaman",
+      "Membiarkan Selang Mengalir Sepanjang Hari",
+      "Keran Tekan dan Cara Menyiram untuk Menghemat Air",
+      "Mengganti Kebun Sekolah dengan Kolam"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Tidak sesuai",
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Penghematan dilakukan tanpa menghentikan perawatan tanaman.",
+    "pembahasan": "C memuat perbaikan alat dan cara menyiram. A meniadakan penyiraman, B mempertahankan pemborosan, sedangkan D mengganti fungsi kebun tanpa dasar.",
+    "strategy": "Jangan menyamakan menghemat air dengan tidak memakai air sama sekali.",
+    "check": "2028: kategori 1 sesuai dan 3 tidak; urutan A-D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Saat lokakarya menjahit, beberapa siswa kesulitan memasukkan benang ke jarum. Pendamping menyediakan alat bantu pemasang benang dan memberi waktu mencoba tanpa tergesa. Siswa yang sudah bisa turut mendampingi teman. Pada akhir kegiatan, lebih banyak siswa mampu memperbaiki kancing bajunya sendiri.",
+    "pertanyaan": "Kelompokkan judul berdasarkan kesesuaiannya dengan isi bacaan.",
+    "options": [
+      "Belajar Memasang Kancing dengan Bantuan yang Tepat",
+      "Alat Bantu dan Kesabaran dalam Latihan Menjahit",
+      "Saling Mendampingi agar Terampil Memperbaiki Kancing",
+      "Perlombaan Menjahit Tanpa Pendamping"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Ada alat bantu, waktu mencoba, dan dukungan teman.",
+    "pembahasan": "A, B, dan C merangkum proses latihan yang didukung alat serta pendampingan. D mengubah lokakarya menjadi lomba dan meniadakan pendamping yang justru disebutkan.",
+    "strategy": "Terima sudut pandang judul yang berbeda jika tetap mewakili proses utama.",
+    "check": "2029: kategori 3 sesuai dan 1 tidak; urutan A-D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sekolah menerima banyak kardus dari pengiriman alat belajar. Sebelum didaur ulang, kardus yang kuat dipakai membuat model rumah untuk pelajaran bangun ruang. Siswa mengukur, memotong dengan pengawasan, dan menyusun bagian model. Setelah tidak dipakai lagi, kardus dikumpulkan untuk didaur ulang.",
+    "pertanyaan": "Tentukan apakah judul berikut sesuai dengan keseluruhan isi bacaan.",
+    "options": [
+      "Semua Kardus Sekolah Langsung Dibakar",
+      "Memanfaatkan Kardus untuk Belajar Bangun Ruang",
+      "Kardus Bekas Menjadi Model Rumah Sebelum Didaur Ulang",
+      "Membangun Rumah Tinggal dari Kardus di Sekolah"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Tidak sesuai",
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bedakan model pembelajaran dari rumah yang sungguh-sungguh dihuni.",
+    "pembahasan": "B dan C sesuai dengan pemakaian kardus sebagai model belajar sebelum daur ulang. A tidak terjadi; D mengubah model menjadi rumah tinggal.",
+    "strategy": "Perhatikan fungsi benda dan urutan pemanfaatannya.",
+    "check": "2030: kategori 2/2 dengan batas model; urutan A-D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tim perpustakaan membandingkan dua pekan layanan. Pada pekan pertama, meja pendaftaran baru dihias meriah, tetapi jumlah peminjam hampir tidak berubah. Pada pekan kedua, hiasan tetap sama, sedangkan formulir dipersingkat dan petugas membantu siswa memilih buku. Peminjam bertambah, terutama siswa yang sebelumnya merasa pendaftaran merepotkan. Tim belum mengetahui perubahan mana pada pekan kedua yang paling berpengaruh karena keduanya diterapkan bersamaan.",
+    "pertanyaan": "Judul mana yang paling mewakili temuan tanpa melampaui bukti?",
+    "options": [
+      "Hiasan Meriah Pasti Menambah Peminjam Buku",
+      "Formulir Singkat Menjadi Satu-Satunya Penentu Kunjungan",
+      "Layanan Lebih Mudah Diikuti Kenaikan Peminjam",
+      "Petugas Pemilih Buku Tidak Memiliki Pengaruh"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Dua perubahan berlangsung bersama, sehingga pengaruh masing-masing belum terpisah.",
+    "pembahasan": "C merangkum kemudahan layanan dan kenaikan peminjam tanpa menentukan penyebab tunggal. A tidak cocok dengan pekan pertama. B dan D mengklaim pengaruh terpisah yang belum diketahui tim.",
+    "strategy": "Gabungkan perbandingan dua pekan dengan batas kesimpulan yang diakui teks.",
+    "check": "2031: integrasi perbandingan dan batas sebab; kunci C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lomba kebersihan kelas semula menghitung jumlah kantong sampah yang terkumpul. Kelas Nuri mendapat sedikit kantong karena telah membawa wadah pakai ulang dan mengurangi bungkus jajanan. Kelas lain mengumpulkan banyak kantong setelah pesta, meskipun lantainya akhirnya sama-sama bersih. Panitia lalu menambahkan penilaian upaya mencegah sampah. Mereka tetap menilai kebersihan ruangan, tetapi tidak lagi menyamakan banyaknya kantong dengan keberhasilan terbaik.",
+    "pertanyaan": "Pilih judul yang menangkap perubahan cara menilai dalam bacaan.",
+    "options": [
+      "Kelas Nuri Dihukum karena Sampahnya Sedikit",
+      "Banyak Kantong Selalu Berarti Kelas Terbersih",
+      "Lomba Kebersihan Dihapus setelah Pesta",
+      "Menilai Kebersihan, Menghargai Pencegahan Sampah"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Ukuran lama tidak dihapus seluruhnya, tetapi dilengkapi karena bisa menyesatkan.",
+    "pembahasan": "D mencakup kebersihan yang tetap dinilai dan pencegahan yang mulai dihargai. A tidak terjadi, B adalah penyamaan yang ditolak panitia, dan C keliru karena lomba tetap ada.",
+    "strategy": "Hubungkan contoh dua kelas dengan perubahan prinsip penilaian.",
+    "check": "2032: inferensi ukuran keberhasilan; kunci D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Setelah taman baca membuka layanan malam, pengunjung dewasa bertambah, tetapi anak-anak tidak banyak berubah. Pengelola semula menduga anak-anak tidak berminat. Dalam percakapan dengan keluarga, mereka mengetahui bahwa sebagian anak tidak memiliki pendamping pulang saat gelap. Taman baca kemudian mempertahankan layanan malam bagi orang dewasa dan menambah sesi sore bagi anak. Pengelola belum menghitung hasil sesi sore, tetapi kini tidak memakai jumlah kunjungan malam sebagai satu-satunya ukuran minat anak.",
+    "pertanyaan": "Judul yang paling sesuai dengan inti perubahan pemahaman pengelola adalah ....",
+    "options": [
+      "Memahami Hambatan Kunjungan sebelum Menilai Minat Baca",
+      "Layanan Malam Membuktikan Semua Anak Enggan Membaca",
+      "Sesi Sore Pasti Menggandakan Pengunjung Anak",
+      "Taman Baca Menghentikan Layanan untuk Orang Dewasa"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Kehadiran dapat dipengaruhi keadaan pulang, bukan hanya minat.",
+    "pembahasan": "A mengintegrasikan data kunjungan dengan informasi pendampingan. B mengulang dugaan yang dikoreksi. C mengklaim hasil yang belum dihitung. D bertentangan dengan dipertahankannya layanan malam.",
+    "strategy": "Pisahkan data, dugaan awal, informasi baru, dan hasil yang belum tersedia.",
+    "check": "2033: inferensi hambatan akses dan batas hasil; kunci A."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di dinding lorong, kelompok seni memasang lukisan tentang pasar lama. Beberapa pedagang menyukai gambarnya, tetapi mengatakan bahwa kisah pekerja pengangkut belum tampak. Kelompok itu tidak menghapus lukisan. Mereka mewawancarai pekerja, menambahkan panel cerita suara, dan memberi ruang bagi tanggapan lain. Pembukaan karya ditunda agar tambahan selesai. Bagi kelompok itu, karya tentang kehidupan bersama perlu mendengar orang yang semula terlewat.",
+    "pertanyaan": "Judul mana yang paling mewakili alasan di balik perubahan karya?",
+    "options": [
+      "Lukisan Pasar Dihapus karena Ditolak Semua Pedagang",
+      "Menyempurnakan Kisah Pasar dengan Mendengar Suara yang Terlewat",
+      "Menunda Pameran karena Pelukis Kehabisan Warna",
+      "Panel Suara Menggantikan Seluruh Lukisan Pasar"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Tambahan bukan sekadar alat baru; siapa yang kini diwakili?",
+    "pembahasan": "B menghubungkan tanggapan pedagang, wawancara pekerja, dan tambahan panel sebagai upaya memperluas keterwakilan. Lukisan tidak dihapus atau diganti seluruhnya; penundaan bukan karena warna habis.",
+    "strategy": "Temukan prinsip yang menjelaskan rangkaian keputusan, bukan hanya bentuk tambahannya.",
+    "check": "2034: integrasi suara warga dan tujuan revisi; kunci B."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua kelompok meneliti suhu halaman. Kelompok pertama mengukur bagian beraspal saat tengah hari dan bagian berumput pada pagi hari. Mereka menyimpulkan rumput jauh lebih sejuk. Kelompok kedua mengingatkan bahwa waktu pengukuran juga berbeda. Kedua kelompok lalu sepakat mengukur kedua permukaan pada waktu yang sama selama beberapa hari. Mereka belum mengumumkan hasil baru, melainkan memperbaiki cara membandingkan agar kesimpulan lebih dapat dipercaya.",
+    "pertanyaan": "Judul yang paling sesuai dengan seluruh bacaan adalah ....",
+    "options": [
+      "Rumput Terbukti Selalu Lebih Dingin dalam Segala Keadaan",
+      "Menghentikan Penelitian karena Hasil Tidak Sama",
+      "Memperbaiki Perbandingan agar Kesimpulan Suhu Lebih Adil",
+      "Aspal Tidak Dapat Diukur Suhunya"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan dua perbedaan pada pengukuran awal dan hal yang disamakan kemudian.",
+    "pembahasan": "C merangkum perbaikan perbandingan dengan menyamakan waktu. A mendahului hasil dan terlalu mutlak. B salah karena penelitian dilanjutkan. D bertentangan dengan pengukuran aspal yang sudah dilakukan.",
+    "strategy": "Nilai apakah judul menyatakan proses perbaikan atau mengarang hasil akhir.",
+    "check": "2035: integrasi variabel permukaan-waktu; kunci C."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ketua kelas menyiapkan daftar tugas pentas dengan cepat lalu membagikannya. Semua tugas terisi, tetapi Reni yang cedera tangan mendapat bagian membawa kursi, sedangkan Bima yang pulang lebih awal bertugas membereskan panggung. Setelah mendengar keberatan mereka, kelas mengatur ulang tugas sesuai kemampuan dan waktu masing-masing. Persiapan menjadi sedikit lebih lama, namun tugas benar-benar dapat dijalankan. Ketua kelas menyadari bahwa daftar yang cepat selesai belum tentu menunjukkan kerja sama yang baik.",
+    "pertanyaan": "Pilih judul yang paling menangkap makna keseluruhan cerita.",
+    "options": [
+      "Daftar Terisi Berarti Semua Tugas Pasti Selesai",
+      "Keberatan Teman Menggagalkan Seluruh Pentas",
+      "Membagi Tugas Sama Banyak Tanpa Mendengar Alasan",
+      "Kerja Sama Bukan Sekadar Cepat Membagi Tugas"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Bandingkan keberhasilan di atas kertas dengan kemungkinan pelaksanaan.",
+    "pembahasan": "D menangkap perbedaan antara daftar cepat terisi dan pembagian yang dapat dilaksanakan. A adalah anggapan yang dikoreksi; B mengarang kegagalan; C berlawanan dengan penyesuaian kemampuan dan waktu.",
+    "strategy": "Tarik makna dari konflik dua tugas dan keputusan akhir kelas.",
+    "check": "2036: inferensi kerja sama yang mempertimbangkan kondisi; kunci D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Kampung Pesisir memasang lampu terang di seluruh jalan pantai agar warga nyaman berjalan malam. Beberapa pekan kemudian, relawan menemukan tukik bergerak menjauhi laut menuju cahaya jalan. Warga tidak memadamkan semua lampu. Mereka memasang pelindung agar cahaya mengarah ke jalan, meredupkan lampu dekat lokasi penetasan pada waktu tertentu, dan tetap menerangi persimpangan. Jumlah tukik yang salah arah akan dicatat pada musim berikutnya; keberhasilan langkah itu belum dapat dipastikan.",
+    "pertanyaan": "Pilih semua judul yang mewakili persoalan dan tanggapan warga tanpa mengklaim hasil yang belum diketahui. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Menata Cahaya Pantai demi Warga dan Tukik",
+      "Seluruh Lampu Padam, Semua Tukik Pasti Selamat",
+      "Mencari Keseimbangan Penerangan dan Perlindungan Tukik",
+      "Penyesuaian Lampu Pantai yang Masih Menunggu Evaluasi"
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Dua kebutuhan dipertahankan, sedangkan hasil perlindungan masih akan diperiksa.",
+    "pembahasan": "A dan C mencakup kenyamanan warga serta perlindungan tukik. D mempertahankan status langkah yang belum dievaluasi. B salah karena tidak semua lampu dipadamkan dan keselamatan semua tukik belum terbukti.",
+    "strategy": "Uji setiap judul terhadap dua kepentingan dan batas pengetahuan hasil.",
+    "check": "2037: MA tiga benar; integrasi konflik kebutuhan dan evaluasi; kunci A,C,D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Majalah sekolah semula memilih cerita hanya berdasarkan jumlah tanda suka pada pratinjau daring. Redaksi melihat cerita yang diunggah lebih awal mendapat waktu tampil lebih lama. Ada pula penulis yang belum dapat mengakses internet dari rumah. Redaksi lalu menyamakan masa tampil dan menyediakan pembacaan cetak di perpustakaan sebelum pemungutan suara. Mereka tetap melibatkan pembaca, tetapi ingin pilihan tidak terlalu dipengaruhi kesempatan melihat yang berbeda.",
+    "pertanyaan": "Pilih semua judul yang sesuai dengan pokok perbaikan dalam bacaan. Jawaban benar dapat lebih dari satu.",
+    "options": [
+      "Cerita Terpopuler Pasti Paling Bermutu",
+      "Menyetarakan Kesempatan Dibaca sebelum Pemilihan Cerita",
+      "Menghapus Suara Pembaca dari Majalah Sekolah",
+      "Memperbaiki Pemilihan Cerita melalui Akses yang Lebih Setara"
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Perubahan menyasar kesempatan tampil dan akses, bukan meniadakan pembaca.",
+    "pembahasan": "B dan D merangkum penyamaan masa tampil serta penyediaan versi cetak. A menyimpulkan mutu dari popularitas tanpa dasar; C bertentangan dengan tetap dilibatkannya pembaca.",
+    "strategy": "Hubungkan dua sumber ketimpangan dengan dua langkah perbaikan.",
+    "check": "2038: MA dua benar; integrasi durasi dan akses; kunci B,D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Setelah hujan deras, berita kelas menampilkan foto selokan penuh sampah dan menulis bahwa warga tidak pernah membersihkannya. Damar menemukan catatan kerja bakti dua hari sebelumnya. Petugas menjelaskan bahwa arus membawa sampah dari bagian hulu, sementara beberapa sampah juga berasal dari sekitar selokan. Redaksi mengganti judul dan menambahkan kedua keterangan. Foto tetap dipakai sebagai bukti keadaan saat itu, bukan bukti bahwa warga tidak pernah bekerja bakti.",
+    "pertanyaan": "Nilai kesesuaian judul berikut dengan seluruh bukti dan perbaikan berita dalam bacaan.",
+    "options": [
+      "Foto Selokan Membuktikan Warga Tidak Pernah Bekerja Bakti",
+      "Selokan Penuh Sampah, Berita Diperbaiki dengan Bukti Tambahan",
+      "Semua Sampah Selokan Pasti Berasal dari Hulu",
+      "Catatan Kerja Bakti Membuktikan Selokan Selalu Bersih"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Tidak sesuai",
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Foto dan catatan memiliki batas bukti yang berbeda; asal sampah juga tidak tunggal.",
+    "pembahasan": "B merangkum keadaan selokan serta koreksi berdasarkan catatan dan penjelasan petugas. A menafsirkan foto melampaui bukti. C meniadakan sampah setempat. D mengubah bukti satu kegiatan menjadi klaim kebersihan setiap saat.",
+    "strategy": "Gabungkan semua sumber, lalu tolak kata mutlak yang tidak didukung.",
+    "check": "2039: kategori 1 sesuai dan 3 tidak; integrasi batas bukti; urutan A-D."
+  },
+  {
+    "topic": "Kesesuaian judul dan isi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pada latihan evakuasi pertama, kelas menyelesaikan perjalanan ke titik aman dengan cepat. Namun, dua siswa yang berjalan lebih lambat tertinggal dan tidak masuk hitungan awal. Guru menolak menyebut latihan itu berhasil hanya karena waktunya singkat. Pada latihan berikutnya, pasangan pendamping dibentuk dan pengecekan jumlah siswa dilakukan sebelum waktu dicatat. Perjalanan menjadi sedikit lebih lama, tetapi semua siswa tiba serta terhitung. Kelas sepakat bahwa kecepatan perlu dinilai bersama keselamatan seluruh peserta.",
+    "pertanyaan": "Tentukan apakah setiap judul mewakili makna keseluruhan bacaan.",
+    "options": [
+      "Keberhasilan Evakuasi Bukan Sekadar Waktu Tercepat",
+      "Mengutamakan Semua Siswa Tiba dan Terhitung",
+      "Mengevaluasi Latihan Evakuasi dengan Ukuran yang Lebih Lengkap",
+      "Latihan Makin Singkat, Semua Peserta Pasti Aman"
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Data waktu pada latihan pertama harus dibaca bersama keadaan dua siswa.",
+    "pembahasan": "A, B, dan C mewakili perubahan ukuran keberhasilan dari kecepatan saja menjadi kedatangan serta pencatatan semua siswa. D mengulang anggapan yang dipatahkan latihan pertama: waktu singkat tidak menjamin semua aman.",
+    "strategy": "Bandingkan dua latihan untuk menyimpulkan ukuran keberhasilan yang diperbaiki.",
+    "check": "2040: kategori 3 sesuai dan 1 tidak; integrasi waktu dan keselamatan; urutan A-D."
+  }
+]

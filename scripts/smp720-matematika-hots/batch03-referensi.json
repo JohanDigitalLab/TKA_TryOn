@@ -1,0 +1,41 @@
+{
+  "metode": "Node.js fetch; referensi konsep, bukan sumber salinan soal",
+  "hasil": [
+    {
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-1-solve-systems-of-equations-by-graphing",
+      "finalUrl": "https://openstax.org/books/elementary-algebra-2e/pages/5-1-solve-systems-of-equations-by-graphing",
+      "status": 200,
+      "ok": true,
+      "diaksesPada": "2026-12-01T00:36:12.742Z",
+      "tanggalBukti": "2026-12-01",
+      "judul": "5.1 Solve Systems of Equations by Graphing - Elementary Algebra 2e | OpenStax",
+      "bytes": 587564,
+      "sha256": "aa01708ca0a8e1d9fb3b5d946529b6b4532a6650ee0968ad07e1f7a8837ed010",
+      "cuplikan": " function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag(\"js\",new Date),window.dataLayer.push({app:\"rex\"}),gtag(\"consent\",\"default\",{ad_storage:\"denied\",ad_user_data:\"denied\",ad_personalization:\"denied\",analytics_storage:\"denied\",functionality_storage:\"denied\",personalization_storage:\"denied\",security_storage:\"granted\",wait_for_update:2e3}),gtag(\"set\",\"ads_data_redaction\",!0),gtag(\"set\",\"url_passthrough\",!1) window.MathJax={startup:{typeset:!1},loader:{load:[\"a11y/assistive-mml\"]},options:{a11y:{speech:!1,braille:!1,subtitles:!1,voicing:!1},menuOptions:{settings:{speech:!1,braille:!1,assistiveMml:!0}}},tex:{displayMath:[[\"‌‌‌\",\"‌‌‌\"]],inlineMath:[[\"​​​\",\"​​​\"]]}} 5.1 Solve Systems of Equations by Graphing - Elementary Algebra 2e | OpenStax @import url(\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital@0;1&display=swap\");@import url(\"https://fonts.go"
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation",
+      "finalUrl": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation",
+      "status": 200,
+      "ok": true,
+      "diaksesPada": "2026-12-01T00:36:12.809Z",
+      "tanggalBukti": "2026-12-01",
+      "judul": "3.1 Functions and Function Notation - College Algebra 2e | OpenStax",
+      "bytes": 577899,
+      "sha256": "baba8f94528206cdb751b25ac5c4ddf4f7d292360904a8e4ccca8c742a3e2c26",
+      "cuplikan": " function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag(\"js\",new Date),window.dataLayer.push({app:\"rex\"}),gtag(\"consent\",\"default\",{ad_storage:\"denied\",ad_user_data:\"denied\",ad_personalization:\"denied\",analytics_storage:\"denied\",functionality_storage:\"denied\",personalization_storage:\"denied\",security_storage:\"granted\",wait_for_update:2e3}),gtag(\"set\",\"ads_data_redaction\",!0),gtag(\"set\",\"url_passthrough\",!1) window.MathJax={startup:{typeset:!1},loader:{load:[\"a11y/assistive-mml\"]},options:{a11y:{speech:!1,braille:!1,subtitles:!1,voicing:!1},menuOptions:{settings:{speech:!1,braille:!1,assistiveMml:!0}}},tex:{displayMath:[[\"‌‌‌\",\"‌‌‌\"]],inlineMath:[[\"​​​\",\"​​​\"]]}} 3.1 Functions and Function Notation - College Algebra 2e | OpenStax @import url(\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital@0;1&display=swap\");@import url(\"https://fonts.googleapis.c"
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/9-2-arithmetic-sequences",
+      "finalUrl": "https://openstax.org/books/college-algebra-2e/pages/9-2-arithmetic-sequences",
+      "status": 200,
+      "ok": true,
+      "diaksesPada": "2026-12-01T00:36:12.859Z",
+      "tanggalBukti": "2026-12-01",
+      "judul": "9.2 Arithmetic Sequences - College Algebra 2e | OpenStax",
+      "bytes": 418196,
+      "sha256": "e474fad8b92400e79f2b980f832413f4094fed38a9a339901a539ea3c3200974",
+      "cuplikan": " function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag(\"js\",new Date),window.dataLayer.push({app:\"rex\"}),gtag(\"consent\",\"default\",{ad_storage:\"denied\",ad_user_data:\"denied\",ad_personalization:\"denied\",analytics_storage:\"denied\",functionality_storage:\"denied\",personalization_storage:\"denied\",security_storage:\"granted\",wait_for_update:2e3}),gtag(\"set\",\"ads_data_redaction\",!0),gtag(\"set\",\"url_passthrough\",!1) window.MathJax={startup:{typeset:!1},loader:{load:[\"a11y/assistive-mml\"]},options:{a11y:{speech:!1,braille:!1,subtitles:!1,voicing:!1},menuOptions:{settings:{speech:!1,braille:!1,assistiveMml:!0}}},tex:{displayMath:[[\"‌‌‌\",\"‌‌‌\"]],inlineMath:[[\"​​​\",\"​​​\"]]}} 9.2 Arithmetic Sequences - College Algebra 2e | OpenStax @import url(\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital@0;1&display=swap\");@import url(\"https://fonts.googleapis.com/css2?fam"
+    }
+  ]
+}

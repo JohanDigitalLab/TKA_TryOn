@@ -1,0 +1,18 @@
+{
+  "status": "LULUS",
+  "jumlah": 120,
+  "jumlahOpsi": 480,
+  "hots": 90,
+  "totalTipe": {
+    "PG": 72,
+    "PGK": 24,
+    "Kategori": 24
+  },
+  "totalLevel": {
+    "C2": 10,
+    "C3": 20,
+    "C5": 50,
+    "C4": 40
+  },
+  "kesalahan": []
+}

@@ -1,0 +1,436 @@
+{
+  "status": "LULUS validasi struktural; telaah kualitatif dengan keterbatasan tercatat",
+  "total_questions": 120,
+  "total_options": 480,
+  "audit_items": 120,
+  "option_reviews": 480,
+  "code_range": [
+    2001,
+    2120
+  ],
+  "ordered": true,
+  "schema_exact": [
+    "topic",
+    "difficulty",
+    "question_type",
+    "stimulus",
+    "pertanyaan",
+    "options",
+    "categories",
+    "answers",
+    "clue",
+    "pembahasan",
+    "strategy",
+    "check"
+  ],
+  "topic_counts": [
+    {
+      "topic_number": 1,
+      "topic": "Kesesuaian judul dan isi",
+      "count": 40
+    },
+    {
+      "topic_number": 2,
+      "topic": "Membandingkan teks",
+      "count": 40
+    },
+    {
+      "topic_number": 3,
+      "topic": "Menerapkan isi bacaan",
+      "count": 40
+    }
+  ],
+  "distribution": {
+    "1/MUDAH": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    "1/SEDANG": {
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    "1/SULIT": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    "2/MUDAH": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    "2/SEDANG": {
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    "2/SULIT": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    "3/MUDAH": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    "3/SEDANG": {
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    "3/SULIT": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    }
+  },
+  "category_positive_counts": [
+    {
+      "code": 2009,
+      "first_label_count": 1
+    },
+    {
+      "code": 2010,
+      "first_label_count": 3
+    },
+    {
+      "code": 2027,
+      "first_label_count": 2
+    },
+    {
+      "code": 2028,
+      "first_label_count": 1
+    },
+    {
+      "code": 2029,
+      "first_label_count": 3
+    },
+    {
+      "code": 2030,
+      "first_label_count": 2
+    },
+    {
+      "code": 2039,
+      "first_label_count": 1
+    },
+    {
+      "code": 2040,
+      "first_label_count": 3
+    },
+    {
+      "code": 2049,
+      "first_label_count": 3
+    },
+    {
+      "code": 2050,
+      "first_label_count": 1
+    },
+    {
+      "code": 2067,
+      "first_label_count": 3
+    },
+    {
+      "code": 2068,
+      "first_label_count": 1
+    },
+    {
+      "code": 2069,
+      "first_label_count": 2
+    },
+    {
+      "code": 2070,
+      "first_label_count": 3
+    },
+    {
+      "code": 2079,
+      "first_label_count": 3
+    },
+    {
+      "code": 2080,
+      "first_label_count": 1
+    },
+    {
+      "code": 2089,
+      "first_label_count": 3
+    },
+    {
+      "code": 2090,
+      "first_label_count": 1
+    },
+    {
+      "code": 2107,
+      "first_label_count": 3
+    },
+    {
+      "code": 2108,
+      "first_label_count": 1
+    },
+    {
+      "code": 2109,
+      "first_label_count": 2
+    },
+    {
+      "code": 2110,
+      "first_label_count": 3
+    },
+    {
+      "code": 2119,
+      "first_label_count": 3
+    },
+    {
+      "code": 2120,
+      "first_label_count": 1
+    }
+  ],
+  "corrections": [
+    {
+      "code": 2049,
+      "field": "stimulus",
+      "before": "sup disajikan dalam mangkuk yang dicuci",
+      "after": "sup disajikan dalam mangkuk yang disediakan kantin dan dicuci",
+      "reason": "Memperjelas penyedia mangkuk untuk mendukung opsi D secara tersurat, bukan hanya inferensi konteks.",
+      "answer_changed": false
+    },
+    {
+      "code": 2116,
+      "field": "strategy",
+      "before": "keterlaluan rute",
+      "after": "kelayakan rute",
+      "reason": "Salah pilih kata: yang dievaluasi adalah kelayakan rute.",
+      "answer_changed": false
+    },
+    {
+      "code": 2119,
+      "field": "options[1]",
+      "before": "Botol tinta",
+      "after": "Botol plastik tidak rapuh berisi tinta",
+      "reason": "Bahan botol semula tidak disebut; memperjelas tidak rapuh agar tidak memerlukan bantalan kaca yang tidak dinyatakan.",
+      "answer_changed": false
+    },
+    {
+      "code": 2119,
+      "field": "options[3]",
+      "before": "Botol pewarna",
+      "after": "Botol plastik tidak rapuh berisi pewarna",
+      "reason": "Bahan botol semula tidak disebut; memperjelas tidak rapuh agar tidak memerlukan bantalan kaca yang tidak dinyatakan.",
+      "answer_changed": false
+    }
+  ],
+  "corrected_items": [
+    2049,
+    2116,
+    2119
+  ],
+  "keys_changed": 0,
+  "duplication": {
+    "compared_pairs": 7140,
+    "identical_normalized_stimuli": [],
+    "identical_full_items": [],
+    "method": "Semua 7140 pasangan: Jaccard himpunan kata stimulus, huruf kecil, tanda baca dihapus. Semua stimulus juga dicek identik ternormalisasi.",
+    "top_20": [
+      {
+        "codes": [
+          2113,
+          2119
+        ],
+        "jaccard": 0.2028985507246377
+      },
+      {
+        "codes": [
+          2006,
+          2046
+        ],
+        "jaccard": 0.2
+      },
+      {
+        "codes": [
+          2049,
+          2057
+        ],
+        "jaccard": 0.2
+      },
+      {
+        "codes": [
+          2062,
+          2072
+        ],
+        "jaccard": 0.18085106382978725
+      },
+      {
+        "codes": [
+          2002,
+          2042
+        ],
+        "jaccard": 0.18032786885245902
+      },
+      {
+        "codes": [
+          2049,
+          2065
+        ],
+        "jaccard": 0.17647058823529413
+      },
+      {
+        "codes": [
+          2048,
+          2057
+        ],
+        "jaccard": 0.17391304347826086
+      },
+      {
+        "codes": [
+          2067,
+          2073
+        ],
+        "jaccard": 0.16853932584269662
+      },
+      {
+        "codes": [
+          2040,
+          2120
+        ],
+        "jaccard": 0.16346153846153846
+      },
+      {
+        "codes": [
+          2063,
+          2072
+        ],
+        "jaccard": 0.15625
+      },
+      {
+        "codes": [
+          2111,
+          2119
+        ],
+        "jaccard": 0.15584415584415584
+      },
+      {
+        "codes": [
+          2055,
+          2060
+        ],
+        "jaccard": 0.15492957746478872
+      },
+      {
+        "codes": [
+          2047,
+          2075
+        ],
+        "jaccard": 0.15384615384615385
+      },
+      {
+        "codes": [
+          2071,
+          2073
+        ],
+        "jaccard": 0.1509433962264151
+      },
+      {
+        "codes": [
+          2062,
+          2063
+        ],
+        "jaccard": 0.15
+      },
+      {
+        "codes": [
+          2092,
+          2114
+        ],
+        "jaccard": 0.14942528735632185
+      },
+      {
+        "codes": [
+          2038,
+          2120
+        ],
+        "jaccard": 0.1485148514851485
+      },
+      {
+        "codes": [
+          2082,
+          2092
+        ],
+        "jaccard": 0.14754098360655737
+      },
+      {
+        "codes": [
+          2057,
+          2071
+        ],
+        "jaccard": 0.14736842105263157
+      },
+      {
+        "codes": [
+          2062,
+          2079
+        ],
+        "jaccard": 0.14736842105263157
+      }
+    ],
+    "at_or_above_045": [],
+    "conceptual_review": [
+      {
+        "codes": [
+          2074,
+          2080
+        ],
+        "review": "Kemiripan pola cukup kuat: keterlambatan/kepergian ditafsir tidak peduli, lalu sumber kedua menjelaskan urusan keluarga. Konteks gambar-banjir dan ansambel-klinik berbeda; PG tunggal dan kategori menguji keluaran berbeda. Dipertahankan dengan risiko repetisi konstruk dicatat, bukan disebut sepenuhnya unik."
+      },
+      {
+        "codes": [
+          2035,
+          2079,
+          2103
+        ],
+        "review": "Berulang pada kontrol perbandingan: suhu permukaan, kompos-air, dan bayangan. Tugas judul, evaluasi lintasteks, dan penerapan petunjuk berbeda; bukan duplikasi stimulus."
+      },
+      {
+        "codes": [
+          2113,
+          2119
+        ],
+        "review": "Sama-sama status pemeriksaan ulang setelah perubahan; podcast memeriksa bagian berubah, paket memeriksa ulang paket dan kemasan bahan. Dipertahankan sebagai variasi tugas dengan kedekatan pola diakui."
+      },
+      {
+        "codes": [
+          2014,
+          2025,
+          2099
+        ],
+        "review": "Pengamatan hewan berulang; fokus masing-masing judul cara tidak mengganggu, judul perubahan cara merekam, dan pencatatan observasi versus dugaan."
+      },
+      {
+        "codes": [
+          2109,
+          2120
+        ],
+        "review": "Batas generalisasi sampel sama; yang pertama menilai laporan, yang kedua tindak lanjut uji dan kebutuhan akses."
+      }
+    ],
+    "limitations": "Kemiripan leksikal tidak mendeteksi seluruh parafrasa atau kesamaan gagasan; tema sekolah, lingkungan, batas bukti dan pola pengecoh berulang. Bukan bukti mutlak orisinalitas; tidak memeriksa web atau kelompok lama."
+  },
+  "independent_audit": {
+    "complete_read": true,
+    "sampled": false,
+    "coverage": "120 stimulus/pertanyaan dan 480 opsi; telaah kunci, ambiguitas, kesulitan target, dan kemiripan lintas120.",
+    "limitations": "Tidak ada uji coba peserta, pengukuran daya beda/reliabilitas, atau klaim kesulitan empiris. Banyak pengecoh berbentuk pernyataan mutlak sehingga eliminasi relatif mudah. Audit per opsi lama dipertahankan jika setelah telaah ulang tetap benar; penilaian independen ditambahkan terpisah, bukan diklaim seluruh redaksi audit ditulis ulang."
+  },
+  "references": {
+    "no_new_fetch": true,
+    "read_files": [
+      "reference-group1.json",
+      "reference-group1-source3.txt",
+      "reference-group1-source4.txt",
+      "reference-group1-article.txt",
+      "reference-group1-article-body.txt"
+    ],
+    "complete_local_text_read_via_character_chunks": true,
+    "failed_fetch_remains_failed": true
+  },
+  "boundaries": "Tidak membaca generator indonesian.mjs atau matematika; tidak mengubah aplikasi, DB, workbook, atau kelompok lama."
+}

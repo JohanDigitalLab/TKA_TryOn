@@ -1,0 +1,204 @@
+{
+  "tanggal_bukti_penyusun": "2026-12-01",
+  "integrator_fetch_sendiri": false,
+  "metode_integrator": "Pembacaan dan hashing rekaman lokal masing-masing penyusun; tidak ada permintaan HTTP oleh integrator.",
+  "sumber_unik": [
+    "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842"
+  ],
+  "rekaman_penyusun": [
+    {
+      "paket": "judul",
+      "file": "references4-judul.json",
+      "sha256": "3b2e51b52919e9bb828b35552e51507c45968eece8a43d2653d3e75bd630943c",
+      "provenance": "Rekaman akses HTTP oleh penyusun; integrator hanya membaca berkas lokal, tidak mengambil ulang jaringan.",
+      "rekaman_asli": {
+        "date": "2026-12-01",
+        "scope": "Referensi bentuk soal dan evaluasi kecukupan bukti; bukan sumber stimulus atau jawaban paket.",
+        "local_read": [
+          "AGENTS.md",
+          "docs/materi-topik.csv baris 56",
+          "scripts/smp520-bahasa-indonesia-hots/group1.json",
+          "scripts/smp520-bahasa-indonesia-hots/group2.json",
+          "scripts/smp520-bahasa-indonesia-hots/group3.json"
+        ],
+        "csv_row56": "SMP,Kelas 9,Bahasa Indonesia,Menilai dan menanggapi,Kesesuaian judul dan isi,Kurikulum Merdeka 2026",
+        "sources": [
+          {
+            "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "accessed_at": "2026-12-01T07:17:47.474Z",
+            "http_status": 200,
+            "http_status_text": "",
+            "content_type": "application/json; charset=UTF-8",
+            "title": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+            "excerpt": "Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungki",
+            "read_evidence": "Contoh meminta penilaian slogan tentang makan ikan; pembahasannya membatasi klaim karena informasi manfaat tidak membuktikan ikan sebagai satu-satunya faktor. Juga terbaca contoh kategori fakta/opini dan pembahasan dukungan data.",
+            "utilization": "Prinsip mengevaluasi keluasan klaim terhadap bukti diterapkan secara mandiri pada judul, misalnya sebab tunggal, kepastian universal, status keputusan, dan keterwakilan fokus. Bentuk kategori mengikuti schema lokal, bukan menyalin tabel situs.",
+            "not_reused": "Tidak memakai ikan, slogan, tanah liat, stimulus, opsi, jawaban, atau pembahasan sumber sebagai isi soal."
+          }
+        ],
+        "failures": [],
+        "limitations": [
+          "Akses awal sebelum penulisan berhasil; pengambilan ulang ini menyimpan HTTP dan cuplikan secara terstruktur setelah penulisan. Waktu di sini adalah waktu pengambilan ulang, bukan direkayasa sebagai akses awal.",
+          "Hanya satu endpoint internet diakses; bukan telaah seluruh bank soal daring.",
+          "Isi HTML dibaca sebagai teks. Gambar atau infografik sumber tidak diinspeksi secara visual.",
+          "Tidak dilakukan penelusuran plagiarisme global; klaim orisinalitas berarti penulisan baru tanpa menyalin konten sumber yang dibaca."
+        ]
+      }
+    },
+    {
+      "paket": "banding",
+      "file": "references4-banding.json",
+      "sha256": "e764aeb87877b7fa0a3ecdc9b672a48c6ee6b11609959924e5f6bcd423712193",
+      "provenance": "Rekaman akses HTTP oleh penyusun; integrator hanya membaca berkas lokal, tidak mengambil ulang jaringan.",
+      "rekaman_asli": {
+        "tanggal_akses": "2026-12-01",
+        "zona_waktu": "Asia/Jakarta",
+        "sasaran": {
+          "jenjang": "SMP",
+          "kelas": 9,
+          "theme": "Menilai dan menanggapi",
+          "topic": "Membandingkan teks"
+        },
+        "pedoman_lokal_dibaca": [
+          {
+            "path": "TKA_TryOn/AGENTS.md",
+            "hasil": "Pedoman Next.js dibaca; pekerjaan ini hanya data JSON dan tidak mengubah aplikasi."
+          },
+          {
+            "path": "TKA_TryOn/docs/materi-topik.csv",
+            "hasil": "Baris SMP,Kelas 9,Bahasa Indonesia,Menilai dan menanggapi,Membandingkan teks,Kurikulum Merdeka 2026 ditemukan."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+            "hasil": "Skema 17 properti; opsi dan option_review berupa empat string; PG tunggal huruf, MA string huruf dipisah koma, kategori objek A–D dengan nilai label categories."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json",
+            "hasil": "Contoh MA dan kategori dibaca untuk konsistensi tipe nilai serta penjelasan C2 yang tidak diklaim HOTS."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group3.json",
+            "hasil": "Contoh MA serta kategori dibaca; komposisi kategori tidak harus 2:2."
+          }
+        ],
+        "akses_internet": [
+          {
+            "url_diminta": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "url_artikel": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+            "judul_diterima": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+            "tanggal": "2026-12-01",
+            "metode": "Node fetch langsung melalui terminal; membaca title, link, dan content.rendered; permintaan kedua membersihkan tag HTML untuk membaca contoh dan pembahasan.",
+            "http_status": 200,
+            "bukti_terminal": [
+              "cmd-1796109566171.txt",
+              "cmd-1796109576788.txt"
+            ],
+            "cuplikan_nyata": [
+              "Apakah manfaat makan ikan menurut infografis di atas?",
+              "Pilihan B tidak tepat karena kandungan ikan yang lebih banyak dari udang adalah Omega 3, bukan vitamin B.",
+              "Kata ‘terutama’ menunjukkan bahwa kandungan ikan akan lebih berperan dalam peningkatan gizi pada anak usia 1000 hari pertama (3 tahun), tetapi bukan berarti tidak berperan setelah anak berusia lebih dari 3 tahun.",
+              "Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia."
+            ],
+            "pemanfaatan": "Mempelajari ketelitian membedakan cakupan istilah, larangan memperluas klaim, dan alasan spesifik untuk setiap pengecoh. Prinsip dipakai antara lain pada evaluasi kata semua, pasti, dan satu-satunya. Konten ikan, pertanyaan, opsi, serta data sumber tidak dipakai ulang dalam 40 soal.",
+            "kegagalan_akses": [],
+            "batas_jujur": [
+              "Konten artikel berhasil diterima dan contoh soal beserta pembahasan teks dibaca sebelum penulisan. Gambar infografis yang ditautkan dalam HTML tidak diunduh atau diverifikasi visual.",
+              "Sumber adalah contoh asesmen umum, bukan bukti bahwa 40 butir ini telah diuji empiris pada siswa kelas IX.",
+              "Judul diterima menyebut 2024; tanggal akses 2026-12-01 tidak dianggap tanggal publikasi.",
+              "Cuplikan dicatat untuk bukti akses saja, tidak dimasukkan sebagai stimulus soal.",
+              "Tidak dilakukan pencarian kesamaan seluruh internet. Keorisinalan dijaga melalui penulisan individual baru, bukan klaim pemeriksaan plagiarisme global."
+            ]
+          }
+        ],
+        "asal_stimulus": "Seluruh 80 bacaan disusun baru secara individual untuk paket ini; nama, peristiwa, data ilustratif, serta kutipan tokoh merupakan rekaan pendidikan, bukan laporan faktual dari sumber internet atau konten lokal.",
+        "larangan_perubahan": "Tidak menyentuh aplikasi, basis data, workbook, generator lama, atau berkas lama; hanya tiga berkas baru yang diminta."
+      }
+    },
+    {
+      "paket": "terap",
+      "file": "references4-terap.json",
+      "sha256": "805c78ac9d752fc05f218e6ea452a2979b32d942375f305d4aba4c6fc05c16e9",
+      "provenance": "Rekaman akses HTTP oleh penyusun; integrator hanya membaca berkas lokal, tidak mengambil ulang jaringan.",
+      "rekaman_asli": {
+        "tanggal_akses": "2026-12-01",
+        "jenjang": "SMP",
+        "kelas": 9,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Menerapkan isi bacaan",
+        "sumber_lokal_dibaca": [
+          "TKA_TryOn/AGENTS.md",
+          "TKA_TryOn/docs/materi-topik.csv:58",
+          "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+          "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json",
+          "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group3.json"
+        ],
+        "cakupan_pembacaan_lokal": "AGENTS dibaca penuh; CSV diperiksa baris topik; group1/2/3 diperiksa daftar properti serta contoh PGK_MA dan PGK_KATEGORI. Tidak mengklaim membaca setiap soal pada ketiga kelompok.",
+        "schema": {
+          "properti": [
+            "theme",
+            "topic",
+            "difficulty",
+            "question_type",
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "kunci",
+            "categories",
+            "clue",
+            "estimate_minutes",
+            "cognitive_level",
+            "bukti_hots",
+            "pembahasan",
+            "option_review",
+            "telaah_hots"
+          ],
+          "PG_TUNGGAL": "kunci satu huruf A–D; categories array kosong",
+          "PGK_MA": "kunci string huruf dipisah koma, misalnya A,C atau A,B,C; categories array kosong",
+          "PGK_KATEGORI": "kunci objek dengan properti A,B,C,D bernilai salah satu dari dua label categories"
+        },
+        "internet": [
+          {
+            "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "judul": "Contoh Soal AKM Numerasi & Literasi di Asesmen Nasional 2024",
+            "waktu_bukti_utc": "2026-12-01T07:31:24.053Z",
+            "http_status": 200,
+            "metode": "Pengambilan langsung dengan fetch Node melalui terminal, parsing JSON, ekstraksi teks content.rendered. Pengambilan kedua dipakai untuk menampilkan bagian Literasi Membaca secara khusus sebelum penulisan soal.",
+            "bukti_terminal": "cmd-1796110277875.txt dan hasil terminal pengambilan bagian literasi berikutnya",
+            "cuplikan_nyata": [
+              "Pilihan ganda kompleks: memilih lebih dari satu jawaban benar dalam satu soal.",
+              "Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia.",
+              "Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan.",
+              "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar."
+            ],
+            "contoh_dibaca": [
+              "Literasi Membaca 1: manfaat ikan, satu jawaban dan pembahasan setiap pengecoh.",
+              "Literasi Membaca 2: empat pernyataan dikelompokkan sebagai Fakta atau Opini.",
+              "Literasi Membaca 3: evaluasi slogan kesehatan dan penolakan klaim satu-satunya sebab.",
+              "Literasi Membaca 4–6: pertanyaan pemahaman, interpretasi, dan refleksi cerita tanah liat; pertanyaan dan pembahasan terbaca, stimulus visual tidak direkonstruksi."
+            ],
+            "pemanfaatan": "Mengambil prinsip bentuk respons tunggal/majemuk/kategori dan kebutuhan membatasi klaim sesuai bukti. Pada soal baru prinsip itu dikembangkan menjadi evaluasi alternatif dengan konflik akses, izin, keselamatan, sumber bukti, serta pengecualian. Tidak menyalin stimulus, opsi, tokoh, angka, atau pertanyaan sumber.",
+            "batas_dan_kegagalan": [
+              "Tidak semua infografis dan stimulus bergambar tersedia sebagai teks; gambar tidak diunduh dan tidak diklaim sudah dianalisis.",
+              "Sumber adalah contoh AKM umum, bukan verifikasi resmi kisi-kisi TKA SMP kelas 9 tahun 2026.",
+              "Pembahasan sumber tidak diadopsi sebagai otoritas tanpa batas; contoh klaim kesehatan hanya dipakai untuk membaca cara evaluasi, bukan sebagai materi faktual soal baru.",
+              "Pemanggilan read_command_output dengan pencarian dan offset tidak mengembalikan bagian literasi yang dibutuhkan. Dilakukan fetch kedua dan bagian Literasi Membaca berhasil ditampilkan serta dibaca.",
+              "Tidak ada kegagalan HTTP pada pengambilan yang ditampilkan; status pengambilan pertama 200. Status pengambilan kedua tidak dicetak sehingga tidak dicatat sebagai bukti status terpisah."
+            ]
+          }
+        ],
+        "orisinalitas": "Keempat puluh stimulus dan butir ditulis individual dalam tugas ini. Tidak menggunakan generator soal atau mengganti nama dalam templat lokal/internet. Referensi lokal hanya untuk schema; referensi internet hanya untuk bentuk respons dan prinsip evaluasi. Pemeriksaan duplikasi literal lokal dicatat dalam audit; bukan jaminan ketiadaan kemiripan dengan seluruh internet.",
+        "batas_penilaian": "Telaah HOTS adalah penilaian editorial berdasarkan operasi berpikir dan konflik syarat, bukan hasil uji psikometrik pada siswa. Tingkat kesulitan belum dikalibrasi secara empiris."
+      }
+    }
+  ],
+  "batas": [
+    "Tiga paket memakai endpoint yang sama; tiga rekaman tidak berarti tiga sumber independen.",
+    "HTTP 200 dan kutipan merupakan bukti yang direkam penyusun, bukan verifikasi langsung jaringan saat integrasi.",
+    "SHA-256 rekaman lokal bukan hash badan respons HTTP asli yang tidak tersedia.",
+    "Judul: rekaman terstruktur pengambilan ulang dilakukan setelah penulisan; pengambilan awal dilaporkan penyusun.",
+    "Terap: status pengambilan kedua tidak dicetak; tidak diklaim sebagai bukti HTTP 200 terpisah.",
+    "Deskripsi 17 properti dalam salah satu rekaman penyusun keliru; data acuan aktual memiliki 16.",
+    "Stimulus adalah karangan edukatif, bukan laporan faktual yang disalin dari endpoint; gambar sumber tidak diperiksa.",
+    "Tidak merupakan pemeriksaan plagiarisme global atau kalibrasi psikometrik."
+  ]
+}

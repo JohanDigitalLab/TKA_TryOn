@@ -1,0 +1,1186 @@
+[
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan pameran kelas: Daftar penerimaan mencatat 24 karya dipasang pada Jumat. Lala menulis dalam buku tamu, ‘Sudut keramik paling mengagumkan di ruangan ini.’",
+    "pertanyaan": "Pernyataan mana yang merupakan opini penilaian?",
+    "options": [
+      "Daftar penerimaan mencatat pemasangan karya.",
+      "Sebanyak 24 karya dipasang.",
+      "Sudut keramik paling mengagumkan.",
+      "Pemasangan berlangsung pada Jumat."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Bedakan catatan kegiatan dengan penilaian keindahan.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; mengenali penilaian subjektif dalam dua kalimat sederhana.",
+    "pembahasan": "Jumlah dan hari pemasangan dapat diperiksa pada daftar. Ungkapan paling mengagumkan menilai daya tarik sudut keramik menurut Lala.",
+    "option_review": [
+      "Keberadaan catatan penerimaan dinyatakan dalam stimulus.",
+      "Jumlah 24 berasal dari daftar, bukan selera pengunjung.",
+      "Paling mengagumkan merupakan penilaian daya tarik tanpa ukuran baku.",
+      "Jumat merupakan waktu kejadian yang dapat diverifikasi."
+    ],
+    "telaah_hots": "C2: cukup memahami perbedaan catatan peristiwa dan penilaian; tidak ada pengujian bukti bersaing."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pesan grup kelas: ‘Kemarin, atap halte depan sekolah bocor di tiga titik.’ Pengirim belum menyertakan foto atau laporan pemeriksaan. Pesan lain berbunyi, ‘Halte itu terlalu suram untuk tempat menunggu.’",
+    "pertanyaan": "Bagaimana kedudukan pernyataan tentang tiga titik kebocoran?",
+    "options": [
+      "Klaim faktual yang masih perlu diperiksa.",
+      "Opini selera karena belum disertai foto.",
+      "Fakta terverifikasi karena ditulis dalam grup.",
+      "Saran agar halte segera dicat."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bisa tidaknya diuji berbeda dari sudah tidaknya dibuktikan.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; menerapkan pembedaan dasar antara jenis klaim dan status verifikasinya.",
+    "pembahasan": "Jumlah kebocoran mengacu pada keadaan yang dapat diperiksa. Ketiadaan foto membuat dukungannya belum tersedia, bukan mengubahnya menjadi penilaian selera.",
+    "option_review": [
+      "Tiga titik kebocoran dapat diperiksa, tetapi bukti pemeriksaan belum diberikan.",
+      "Tidak adanya foto bukan ciri opini selera.",
+      "Tempat pesan dikirim tidak menjamin kebenaran isinya.",
+      "Pesan melaporkan keadaan atap, tidak mengusulkan pengecatan."
+    ],
+    "telaah_hots": "C2: klasifikasi langsung atas satu klaim konkret; tidak menuntut evaluasi kumpulan bukti."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ulasan buku: ‘Novel ini terdiri atas 18 bab, sesuai daftar isinya. Bagi saya, akhir ceritanya terlalu terburu-buru.’",
+    "pertanyaan": "Manakah tanggapan yang tepat terhadap kedua pernyataan pengulas?",
+    "options": [
+      "Keduanya opini karena muncul dalam ulasan.",
+      "Jumlah bab adalah selera, sedangkan akhir cerita adalah data.",
+      "Keduanya pasti benar bagi semua pembaca.",
+      "Jumlah bab dapat diperiksa; penilaian akhir cerita dapat berbeda antarpembaca."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Genre ulasan dapat memuat data sekaligus pendapat.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memahami dua jenis pernyataan yang dinyatakan jelas.",
+    "pembahasan": "Daftar isi dapat digunakan mengecek jumlah bab. Penilaian terlalu terburu-buru menyatakan pengalaman membaca pengulas.",
+    "option_review": [
+      "Ulasan tidak hanya berisi pendapat; ada data jumlah bab.",
+      "Pilihan ini membalik sifat kedua pernyataan.",
+      "Penilaian tempo akhir cerita tidak harus disepakati semua pembaca.",
+      "Daftar isi memverifikasi 18 bab, sedangkan tempo akhir merupakan penilaian."
+    ],
+    "telaah_hots": "C2 karena pembedaan mengikuti penjelasan eksplisit, bukan analisis validitas argumen."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan latihan teater mencatat bahwa latihan dimulai pukul 15.10. Ketua kelompok menambahkan, ‘Sebaiknya latihan berikutnya berlangsung di aula agar gerakan lebih leluasa.’",
+    "pertanyaan": "Bagian yang merupakan saran adalah ...",
+    "options": [
+      "Latihan dimulai pukul 15.10.",
+      "Latihan berikutnya sebaiknya berlangsung di aula.",
+      "Laporan mencatat waktu dimulainya latihan.",
+      "Ketua kelompok menyampaikan tambahan dalam laporan."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Cari usulan tindakan, bukan keterangan peristiwa.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; mengenali usulan eksplisit dalam laporan singkat.",
+    "pembahasan": "Ketua mengusulkan aula sebagai lokasi berikutnya. Pernyataan lain melaporkan waktu atau kegiatan penyampaian pendapat.",
+    "option_review": [
+      "Pukul 15.10 adalah keterangan waktu kegiatan.",
+      "Lokasi aula diajukan untuk kegiatan yang akan datang.",
+      "Ini menjelaskan isi catatan waktu, bukan usulan.",
+      "Fakta bahwa seseorang menyampaikan pendapat berbeda dari isi sarannya."
+    ],
+    "telaah_hots": "C2: menemukan fungsi saran secara langsung; tidak memerlukan penilaian kelayakannya."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada label paket benih tertulis, ‘Berat bersih 50 gram.’ Dalam iklan di sampingnya tertulis, ‘Pilihan paling menawan untuk kebun impian Anda.’",
+    "pertanyaan": "Cara langsung memeriksa klaim berat bersih pada label adalah ...",
+    "options": [
+      "Meminta pembeli memilih desain label yang disukai.",
+      "Menghitung banyaknya orang yang menyukai iklan.",
+      "Menimbang isi tanpa kemasan dengan timbangan yang sesuai.",
+      "Membandingkan keindahan kebun dalam dua iklan."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Sesuaikan alat pemeriksaan dengan besaran yang disebut.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; menerapkan prosedur pemeriksaan berat yang rutin.",
+    "pembahasan": "Berat bersih berarti berat isi, tidak termasuk kemasan. Menimbang isi memeriksa besaran 50 gram secara langsung.",
+    "option_review": [
+      "Kesukaan desain tidak mengukur berat isi.",
+      "Popularitas iklan tidak membuktikan berat benih.",
+      "Penimbangan isi sesuai dengan arti berat bersih 50 gram.",
+      "Keindahan kebun tidak berkaitan dengan pengukuran berat."
+    ],
+    "telaah_hots": "C3: memilih prosedur pengukuran yang lazim, bukan mengevaluasi bukti yang bertentangan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Transkrip wawancara: Reporter: ‘Berapa meja yang diperbaiki?’ Petugas: ‘Menurut catatan saya, delapan meja sudah diperbaiki.’ Seorang siswa berkata, ‘Warna meja yang baru jauh lebih ceria.’",
+    "pertanyaan": "Apakah frasa ‘menurut catatan saya’ otomatis menjadikan jumlah meja sebagai opini?",
+    "options": [
+      "Tidak; jumlah meja tetap dapat diperiksa melalui catatan dan kondisi meja.",
+      "Ya; semua kalimat yang memuat kata menurut adalah opini.",
+      "Ya; bilangan selalu menunjukkan selera penutur.",
+      "Tidak; semua perkataan petugas pasti telah terverifikasi."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Periksa isi pernyataan, bukan hanya kata pembukanya.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memahami ciri klaim faktual tanpa bergantung pada penanda kata.",
+    "pembahasan": "Jumlah delapan meja menyatakan hasil kegiatan yang dapat dicek. Rujukan pada catatan tidak otomatis menjamin catatan benar, tetapi bukan penilaian selera.",
+    "option_review": [
+      "Isi klaim berupa jumlah perbaikan yang dapat diverifikasi.",
+      "Menurut dapat memperkenalkan sumber data, bukan hanya pendapat.",
+      "Bilangan dapat menyatakan hasil pencatatan, bukan selera.",
+      "Jabatan petugas tidak menjamin ketepatan setiap keterangannya."
+    ],
+    "telaah_hots": "C2: mengoreksi patokan kata yang sederhana; belum menguji mutu catatan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Catatan kunjungan museum: Tiket rombongan mencantumkan 32 pengunjung. Tur dimulai pukul 09.00 menurut jadwal yang ditempel. Niko merasa ruang fosil paling seru. Ia menyarankan agar tur berikutnya lebih lama.",
+    "pertanyaan": "Pilih semua pernyataan yang isinya berupa penilaian atau saran, bukan data jumlah atau waktu.",
+    "options": [
+      "Rombongan berjumlah 32 pengunjung.",
+      "Ruang fosil paling seru bagi Niko.",
+      "Jadwal mencantumkan tur pukul 09.00.",
+      "Tur berikutnya sebaiknya lebih lama."
+    ],
+    "kunci": "B,D",
+    "categories": [],
+    "clue": "Pisahkan data tiket dan jadwal dari pengalaman serta usulan Niko.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; memilih dua bentuk pendapat yang dinyatakan langsung.",
+    "pembahasan": "Paling seru adalah penilaian pengalaman; memperpanjang tur adalah usulan. Tiket dan jadwal menjadi sumber data jumlah serta waktu yang dijadwalkan.",
+    "option_review": [
+      "Jumlah 32 merupakan data pada tiket.",
+      "Keseruan ruang fosil menyatakan penilaian Niko.",
+      "Ini data jadwal, bukan pernyataan kesukaan.",
+      "Durasi lebih lama diajukan sebagai saran."
+    ],
+    "telaah_hots": "C2: format jawaban majemuk tidak membuat klasifikasi langsung menjadi HOTS."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Papan kebun sekolah mencatat: ‘Ada 12 pot cabai. Penyiraman dilakukan Senin dan Kamis. Dua pot dipindahkan ke teras.’ Di buku tamu, Rani menulis, ‘Kebun kecil ini tempat paling menenangkan.’",
+    "pertanyaan": "Pilih semua pernyataan yang dapat diperiksa sebagai keadaan atau kegiatan konkret.",
+    "options": [
+      "Kebun memiliki 12 pot cabai.",
+      "Penyiraman dilakukan Senin dan Kamis.",
+      "Dua pot dipindahkan ke teras.",
+      "Kebun merupakan tempat paling menenangkan."
+    ],
+    "kunci": "A,B,C",
+    "categories": [],
+    "clue": "Jumlah, jadwal kegiatan, dan perpindahan dapat diperiksa.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; mengenali tiga klaim konkret dari catatan sederhana.",
+    "pembahasan": "Tiga klaim pertama dapat diperiksa melalui penghitungan, catatan kegiatan, atau pemeriksaan perpindahan. Paling menenangkan bergantung pada pengalaman pribadi.",
+    "option_review": [
+      "Jumlah pot dapat dihitung untuk memeriksa klaim 12.",
+      "Hari penyiraman dapat dicek melalui catatan atau pengamatan.",
+      "Pemindahan dua pot dapat ditelusuri sebagai kejadian.",
+      "Tingkat ketenangan bagi setiap orang dapat berbeda."
+    ],
+    "telaah_hots": "C2: mengenali sifat pernyataan; tidak berarti semua catatan otomatis benar tanpa pemeriksaan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Brosur sanggar menyebut biaya pendaftaran Rp25.000 berdasarkan daftar tarif. Penulis brosur menambahkan bahwa sanggar itu paling menyenangkan, suasananya terasa hangat, dan setiap anak sebaiknya mencoba kelasnya.",
+    "pertanyaan": "Kelompokkan isi setiap pernyataan sebagai Klaim faktual atau Opini/saran. Klaim faktual berarti dapat diuji, bukan otomatis sudah benar.",
+    "options": [
+      "Biaya pendaftaran Rp25.000.",
+      "Sanggar paling menyenangkan.",
+      "Suasana sanggar terasa hangat dalam arti akrab.",
+      "Setiap anak sebaiknya mencoba kelas sanggar."
+    ],
+    "kunci": {
+      "A": "Klaim faktual",
+      "B": "Opini/saran",
+      "C": "Opini/saran",
+      "D": "Opini/saran"
+    },
+    "categories": [
+      "Klaim faktual",
+      "Opini/saran"
+    ],
+    "clue": "Bedakan tarif terukur dari kesan dan anjuran.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; klasifikasi jenis pernyataan yang jelas.",
+    "pembahasan": "Tarif dapat dibandingkan dengan daftar pembayaran. Menyenangkan dan hangat menyatakan kesan; anjuran mencoba adalah saran.",
+    "option_review": [
+      "Nominal biaya dapat diperiksa pada daftar tarif.",
+      "Paling menyenangkan adalah penilaian daya tarik.",
+      "Hangat telah dijelaskan sebagai kesan keakraban, bukan suhu.",
+      "Sebaiknya mencoba menyatakan anjuran tindakan."
+    ],
+    "telaah_hots": "C2; rasio kategori 1:3 tidak meningkatkan tuntutan kognitif."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Notula klub astronomi mencatat pengamatan berlangsung Sabtu, diikuti 16 anggota, dan menggunakan dua teleskop. Ketua menutup rapat dengan pendapat bahwa kegiatan itu pengalaman paling berkesan tahun ini.",
+    "pertanyaan": "Tentukan kategori Klaim faktual atau Opini/saran untuk isi tiap pernyataan.",
+    "options": [
+      "Pengamatan berlangsung Sabtu.",
+      "Pengamatan diikuti 16 anggota.",
+      "Kegiatan merupakan pengalaman paling berkesan.",
+      "Dua teleskop digunakan dalam pengamatan."
+    ],
+    "kunci": {
+      "A": "Klaim faktual",
+      "B": "Klaim faktual",
+      "C": "Opini/saran",
+      "D": "Klaim faktual"
+    },
+    "categories": [
+      "Klaim faktual",
+      "Opini/saran"
+    ],
+    "clue": "Waktu, jumlah peserta, dan alat berbeda dari kesan pribadi.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; mengelompokkan rincian peristiwa dan satu penilaian.",
+    "pembahasan": "Hari, peserta, dan teleskop dapat diperiksa sebagai rincian kegiatan. Paling berkesan menilai pengalaman.",
+    "option_review": [
+      "Hari Sabtu menyatakan waktu kegiatan yang dapat diuji.",
+      "Jumlah anggota dapat diperiksa melalui daftar hadir.",
+      "Kesan paling berkesan tidak harus sama untuk semua anggota.",
+      "Jumlah teleskop dapat diperiksa melalui catatan pemakaian."
+    ],
+    "telaah_hots": "C2; pembaca tidak perlu membandingkan dukungan dari beberapa sumber."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Berita mading: ‘Semua siswa puas dengan kantin baru.’ Redaksi hanya mewawancarai delapan anggota klub kuliner yang datang saat pembukaan. Tujuh dari delapan narasumber menyukai menunya; satu orang belum mencoba makanan. Sekolah memiliki 420 siswa.",
+    "pertanyaan": "Perbaikan paling dapat dipertanggungjawabkan untuk klaim pembuka berita adalah ...",
+    "options": [
+      "Semua siswa pasti puas karena anggota klub ahli makanan.",
+      "Tujuh anggota klub yang diwawancarai menyukai menu; kepuasan seluruh siswa belum terukur.",
+      "Siswa yang belum mencoba membuktikan menu kantin buruk.",
+      "Kepuasan siswa tidak mungkin diteliti karena merupakan opini."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Periksa cakupan kata semua terhadap siapa yang benar-benar diwawancarai.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis ketidaksesuaian populasi 420 siswa dengan delapan narasumber terpilih dan membatasi klaim pada tujuh penilai.",
+    "pembahasan": "Data hanya mendukung laporan pendapat tujuh narasumber, bukan seluruh siswa. Pendapat dapat diteliti melalui survei, tetapi sampel ini tidak mewakili semua siswa.",
+    "option_review": [
+      "Keanggotaan klub tidak memberi kewenangan mewakili 420 siswa.",
+      "Membatasi simpulan pada tujuh penilai dan mengakui populasi belum terukur.",
+      "Belum mencoba bukan penilaian negatif terhadap menu.",
+      "Distribusi kepuasan tetap dapat diteliti meskipun isinya berupa penilaian."
+    ],
+    "telaah_hots": "C4: harus menghubungkan pemilihan responden, satu respons kosong, dan luas klaim; tidak cukup mencari kata opini."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Iklan botol minum menyatakan, ‘Satu-satunya botol yang membuat air tetap dingin enam jam.’ Laporan uji yang dilampirkan mengukur suhu air dalam botol merek itu selama enam jam di ruang 25°C. Tidak ada merek lain yang diuji.",
+    "pertanyaan": "Bagian klaim manakah yang paling jelas melampaui bukti uji?",
+    "options": [
+      "Air diuji dalam botol merek tersebut.",
+      "Pengukuran dilakukan selama enam jam.",
+      "Ruang uji bersuhu 25°C.",
+      "Tidak ada botol merek lain yang mampu memberi hasil serupa."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Uji satu produk berbeda dari perbandingan seluruh produk.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis loncatan dari uji satu merek menuju eksklusivitas pasar yang dinyatakan oleh satu-satunya.",
+    "pembahasan": "Uji tanpa pembanding tidak membuktikan bahwa merek lain tidak mampu. Tiga pilihan lain menggambarkan rancangan uji yang dilaporkan.",
+    "option_review": [
+      "Merek yang diuji memang disebut dalam laporan.",
+      "Rentang enam jam adalah durasi yang dinyatakan.",
+      "Suhu 25°C merupakan kondisi uji, bukan perbandingan merek.",
+      "Peniadaan kemampuan semua merek lain memerlukan bukti pembanding yang tidak tersedia."
+    ],
+    "telaah_hots": "C4: menilai ruang lingkup bukti terhadap klaim eksklusif, bukan sekadar menandai kata promosi."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Surat pembaca menyatakan, ‘Layanan perpustakaan memburuk karena jumlah peminjam turun dari 180 menjadi 90.’ Catatan sekolah menjelaskan bahwa 180 peminjam dihitung selama 20 hari buka, sedangkan 90 selama 10 hari buka akibat libur. Tidak ada data lama antrean atau keluhan.",
+    "pertanyaan": "Tanggapan mana yang paling kuat terhadap penilaian memburuk itu?",
+    "options": [
+      "Penurunan total belum menunjukkan kemunduran layanan; peminjam per hari tetap sembilan dan mutu layanan belum diukur.",
+      "Layanan pasti membaik karena hari bukanya lebih sedikit.",
+      "Angka peminjam tidak boleh dipakai karena semua angka adalah opini.",
+      "Libur membuktikan tidak ada siswa yang membutuhkan perpustakaan."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Samakan dasar perbandingan sebelum menghubungkannya dengan mutu.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menormalkan dua total berdasarkan hari buka dan memisahkan indikator penggunaan dari penilaian mutu layanan.",
+    "pembahasan": "Kedua periode memiliki rata-rata sembilan peminjam per hari. Bahkan kesamaan itu belum mengukur mutu, sehingga klaim memburuk tidak terdukung oleh total saja.",
+    "option_review": [
+      "Memperhitungkan 20 dan 10 hari serta batas indikator peminjam.",
+      "Lebih sedikit hari buka tidak membuktikan perbaikan mutu.",
+      "Angka adalah informasi yang dapat diverifikasi, bukan otomatis opini.",
+      "Tidak ada data kebutuhan siswa selama libur."
+    ],
+    "telaah_hots": "C4: hitungan sederhana hanya alat untuk menganalisis kekeliruan penilaian mutu, bukan tujuan rutin soal."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pengelola lomba berkata, ‘Tidak ada peserta yang terlambat.’ Daftar masuk menunjukkan seorang peserta tiba pukul 08.07. Aturan menetapkan batas kedatangan pukul 08.00, tanpa toleransi. Pengelola lalu menyebut pernyataannya ‘sekadar pendapat’. ",
+    "pertanyaan": "Mengapa pembelaan pengelola tidak memadai?",
+    "options": [
+      "Pendapat pengelola selalu lebih kuat daripada daftar masuk.",
+      "Semua ucapan dalam wawancara harus dianggap benar.",
+      "Klaim tanpa peserta terlambat dapat diuji dan dibantah oleh satu kedatangan setelah batas.",
+      "Pukul 08.07 adalah opini karena dicatat manusia."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Uji klaim tidak ada dengan aturan waktu dan satu pengecualian.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menghubungkan klaim universal negatif, definisi terlambat, dan bukti penyangkal; menolak pengubahan label untuk menghindari koreksi.",
+    "pembahasan": "Aturan membuat 08.07 tergolong terlambat. Satu kasus cukup membantah tidak ada; menyebutnya pendapat tidak mengubah sifat klaim faktual.",
+    "option_review": [
+      "Kedudukan pengelola tidak menghapus bukti daftar masuk.",
+      "Wawancara merupakan media penyampaian, bukan jaminan kebenaran.",
+      "Satu pengecualian yang memenuhi definisi terlambat membantah klaim universal.",
+      "Catatan manusia dapat salah, tetapi tetap klaim waktu yang dapat diperiksa."
+    ],
+    "telaah_hots": "C4: membutuhkan pengujian kontradiksi dengan aturan operasional, bukan pengenalan ciri bahasa opini."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Poster program membaca mengumumkan, ‘Program ini membuat siswa lebih rajin.’ Jumlah buku yang dipinjam naik setelah program dimulai. Pada minggu yang sama, setiap siswa diwajibkan meminjam dua buku untuk tugas. Tidak ada catatan apakah buku dibaca sampai selesai.",
+    "pertanyaan": "Informasi tambahan mana yang paling membantu menilai klaim kerajinan membaca, bukan sekadar peminjaman?",
+    "options": [
+      "Warna poster program yang paling disukai siswa.",
+      "Catatan kegiatan membaca sukarela dan penyelesaian bacaan sebelum serta sesudah program, dengan tugas wajib diperhitungkan.",
+      "Jumlah rak yang dicat ulang saat program.",
+      "Pernyataan panitia bahwa kenaikan peminjaman pasti berarti kerajinan."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Cari bukti yang mendekati perilaku membaca dan memisahkan pengaruh tugas.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi kesesuaian indikator dengan kerajinan membaca dan memilih bukti yang mengendalikan penjelasan alternatif tugas wajib.",
+    "pembahasan": "Peminjaman wajib belum menunjukkan kebiasaan membaca. Catatan membaca sukarela dan penyelesaian bacaan lebih relevan, sementara perubahan tugas perlu diperhitungkan.",
+    "option_review": [
+      "Kesukaan warna tidak mengukur perilaku membaca.",
+      "Menguji perilaku yang diklaim serta memisahkan kenaikan akibat kewajiban.",
+      "Pengecatan rak tidak memberi bukti kerajinan siswa.",
+      "Pengulangan keyakinan panitia tidak mengatasi keterbatasan indikator."
+    ],
+    "telaah_hots": "C5: memilih rancangan bukti berdasarkan validitas indikator dan faktor pengganggu, bukan mengambil data eksplisit."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam rapat warga, Arum berkata, ‘Taman ini gagal karena sepi.’ Penghitung pintu mencatat rata-rata 15 pengunjung pada pukul 12.00–13.00 selama tiga hari kerja. Tujuan taman dalam proposal ialah menyediakan ruang bermain keluarga pada sore dan akhir pekan.",
+    "pertanyaan": "Penilaian paling tepat terhadap simpulan Arum adalah ...",
+    "options": [
+      "Pasti benar sebab 15 selalu berarti gagal.",
+      "Pasti salah sebab taman tidak boleh dievaluasi.",
+      "Sudah terbukti benar karena memakai alat penghitung.",
+      "Belum cukup didukung karena waktu pengamatan tidak sesuai penggunaan yang menjadi tujuan taman."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Hubungkan waktu ukur dengan tujuan yang hendak dinilai.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi relevansi waktu pengambilan data terhadap kriteria keberhasilan, tanpa menganggap data jumlah palsu.",
+    "pembahasan": "Data siang hari kerja bisa benar, tetapi tidak mewakili sore dan akhir pekan yang dituju proposal. Kegagalan belum dapat disimpulkan dari data itu saja.",
+    "option_review": [
+      "Tidak ada ambang kegagalan yang menetapkan 15 sebagai batas.",
+      "Taman dapat dievaluasi dengan indikator dan waktu yang sesuai.",
+      "Alat penghitung tidak membuat jadwal pengamatan otomatis relevan.",
+      "Menunjukkan ketidakselarasan waktu ukur dan tujuan program."
+    ],
+    "telaah_hots": "C5: menilai kelayakan dasar evaluasi dengan membandingkan proposal dan rancangan observasi."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua unggahan membahas jembatan. Unggahan pertama: ‘Jembatan ditutup bagi kendaraan bermotor sejak Senin dan larangan masih berlaku pada Selasa.’ Unggahan kedua menampilkan foto pejalan kaki di jembatan pada Selasa dan menulis, ‘Berita penutupan itu bohong; lihat, masih ada orang lewat.’",
+    "pertanyaan": "Apa masalah utama bantahan unggahan kedua?",
+    "options": [
+      "Foto pejalan kaki tidak membantah penutupan khusus kendaraan bermotor.",
+      "Foto pada Selasa selalu lebih lemah daripada tulisan pada Senin.",
+      "Semua penutupan jembatan pasti melarang pejalan kaki.",
+      "Adanya orang dalam foto membuktikan kendaraan bermotor juga lewat."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bandingkan kelompok yang dilarang dengan yang tampak pada foto.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis kontradiksi semu akibat perbedaan cakupan subjek kendaraan bermotor dan pejalan kaki.",
+    "pembahasan": "Dua keadaan dapat terjadi bersamaan: kendaraan bermotor dilarang, pejalan kaki boleh lewat. Foto tidak menyasar isi klaim pertama.",
+    "option_review": [
+      "Mengidentifikasi perbedaan cakupan yang membuat kedua informasi tidak bertentangan.",
+      "Urutan hari bukan alasan utama ketidakrelevanan bukti.",
+      "Larangan dalam stimulus dibatasi pada kendaraan bermotor.",
+      "Pejalan kaki bukan bukti keberadaan kendaraan bermotor."
+    ],
+    "telaah_hots": "C4: harus membandingkan proposisi dan relevansi bukti visual yang dideskripsikan, bukan memilih berdasarkan media."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ulasan aplikasi: ‘Aplikasi ini tidak berguna karena saya kesulitan masuk akun.’ Catatan pengujian menunjukkan fitur latihan berjalan setelah pengguna masuk. Pengulas tidak menguji fitur latihan dan tidak menjelaskan apakah kata sandinya benar.",
+    "pertanyaan": "Versi ulasan mana yang paling menjaga pengalaman pengulas tanpa menggeneralisasikannya?",
+    "options": [
+      "Semua pengguna pasti gagal masuk dan seluruh fitur tidak berguna.",
+      "Aplikasi pasti sempurna karena pengujian fitur berhasil.",
+      "Saya mengalami kesulitan masuk; penyebabnya dan kegunaan fitur latihan belum saya pastikan.",
+      "Kesulitan masuk tidak boleh dilaporkan karena hanya pengalaman pribadi."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Pengalaman pengguna sah dilaporkan, tetapi jangkauan simpulannya perlu dibatasi.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi revisi yang membedakan laporan pengalaman, diagnosis penyebab, dan penilaian menyeluruh atas fitur yang belum dicoba.",
+    "pembahasan": "Kesulitan masuk tetap relevan sebagai pengalaman. Namun, tanpa menguji fitur dan penyebab masalah masuk, klaim tidak berguna untuk seluruh aplikasi terlalu luas.",
+    "option_review": [
+      "Mengubah pengalaman satu orang menjadi kepastian bagi semua pengguna.",
+      "Keberhasilan satu pengujian tidak menjamin kesempurnaan aplikasi.",
+      "Mempertahankan pengalaman nyata sambil menyatakan batas pemeriksaan.",
+      "Pengalaman pribadi dapat dilaporkan asalkan tidak disamakan dengan bukti universal."
+    ],
+    "telaah_hots": "C5: memilih penyuntingan epistemik yang adil terhadap bukti positif dan negatif terbatas."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kepala regu mengatakan, ‘Memilah sampah adalah kegiatan paling bermanfaat di sekolah.’ Ia menunjukkan data bahwa sampah tercampur berkurang 12 kilogram per minggu. Tidak ada penilaian terhadap kegiatan sekolah lain atau kesepakatan mengenai arti paling bermanfaat.",
+    "pertanyaan": "Hubungan data dan penilaian kepala regu yang paling tepat adalah ...",
+    "options": [
+      "Data 12 kilogram mengubah semua penilaian manfaat menjadi fakta mutlak.",
+      "Data mendukung satu manfaat pemilahan, tetapi belum menetapkan peringkatnya atas semua kegiatan.",
+      "Karena ada opini, data pengurangan sampah pasti palsu.",
+      "Kegiatan lain terbukti tidak memberi manfaat apa pun."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Manfaat tertentu berbeda dari peringkat manfaat tertinggi.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis perbedaan antara bukti manfaat terukur dan klaim superlatif lintas kegiatan yang membutuhkan kriteria serta pembanding.",
+    "pembahasan": "Pengurangan sampah dapat menjadi alasan untuk menilai kegiatan bermanfaat. Namun, paling bermanfaat memerlukan ukuran pembandingan yang belum diberikan.",
+    "option_review": [
+      "Satu ukuran pengurangan sampah tidak menetapkan semua dimensi manfaat.",
+      "Memisahkan dukungan manfaat tertentu dari pembuktian peringkat tertinggi.",
+      "Pendapat dapat memakai data benar; keberadaan opini tidak memalsukan data.",
+      "Tidak ada hasil evaluasi kegiatan lain dalam stimulus."
+    ],
+    "telaah_hots": "C4: menelaah fungsi bukti dalam pendapat, bukan menganggap fakta dan opini selalu saling meniadakan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Selebaran kursus mengutip tiga siswa yang nilainya meningkat, lalu menulis, ‘Setiap peserta pasti naik nilai.’ Daftar lengkap berisi 25 peserta: 14 naik, 8 tetap, dan 3 turun pada tes dengan skala yang sama.",
+    "pertanyaan": "Bukti mana yang paling langsung menggugurkan kata pasti untuk setiap peserta?",
+    "options": [
+      "Tiga kutipan siswa yang dipilih pengelola.",
+      "Ada 25 peserta dalam daftar.",
+      "Empat belas peserta mengalami kenaikan.",
+      "Delapan peserta tetap dan tiga peserta turun."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Satu klaim universal gugur bila ada peserta yang tidak memenuhi hasilnya.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menguji klaim universal terhadap distribusi lengkap dan memilih bukti penyangkal, bukan terpukau testimoni terpilih.",
+    "pembahasan": "Sebelas peserta tidak mengalami kenaikan, sehingga setiap peserta pasti naik bertentangan dengan daftar lengkap. Keberhasilan 14 peserta tidak menghilangkan pengecualian.",
+    "option_review": [
+      "Kutipan keberhasilan tidak menguji keadaan semua peserta.",
+      "Jumlah peserta saja tidak memberi informasi perubahan nilai.",
+      "Kenaikan sebagian peserta sejalan dengan keberhasilan terbatas, bukan bantahan langsung.",
+      "Kelompok tetap dan turun merupakan pengecualian langsung terhadap setiap peserta naik."
+    ],
+    "telaah_hots": "C4: menguji universalitas menggunakan bukti pembantah, bukan menghitung persentase rutin."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan kelas A menyebut 70% siswa memilih belajar dengan musik; kelas B melaporkan 40%. Redaktur menyatakan salah satu laporan pasti keliru. Kedua kelas memakai pertanyaan yang sama, tetapi siswanya berbeda dan setiap siswa hanya mengisi satu kali.",
+    "pertanyaan": "Bagaimana seharusnya redaktur menanggapi perbedaan angka tersebut?",
+    "options": [
+      "Perbedaan dapat mencerminkan pilihan dua kelompok berbeda; belum ada kontradiksi untuk populasi yang sama.",
+      "Persentase lebih tinggi pasti lebih benar.",
+      "Kedua laporan otomatis opini yang tidak dapat diperiksa.",
+      "Pertanyaan sama mewajibkan persentase jawaban sama."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Angka yang berbeda baru bertentangan jika mengacu pada hal yang sama dengan kondisi sebanding.",
+    "estimate_minutes": 2,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis acuan populasi untuk membedakan variasi hasil survei dari kontradiksi faktual.",
+    "pembahasan": "Kelas A dan B memiliki responden berbeda. Preferensi kelompok dapat berbeda meskipun pertanyaannya sama; validitas pelaporan tetap dapat diperiksa terpisah.",
+    "option_review": [
+      "Menjelaskan perbedaan kelompok tanpa mengklaim kedua laporan pasti akurat.",
+      "Besar persentase tidak menentukan kebenaran pelaporan.",
+      "Hasil pencatatan preferensi dapat diuji terhadap respons survei.",
+      "Kesamaan pertanyaan tidak menjamin kesamaan preferensi responden."
+    ],
+    "telaah_hots": "C4: membandingkan rujukan dua klaim dan menolak kontradiksi semu, bukan mengambil satu angka."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam podcast, narasumber berkata, ‘Lampu lorong baru membuat sekolah lebih aman.’ Data menunjukkan pencahayaan meningkat dari 40 menjadi 100 lux. Sekolah belum mencatat jumlah kejadian jatuh atau pengalaman pengguna lorong sebelum dan sesudah penggantian.",
+    "pertanyaan": "Kesimpulan paling hati-hati berdasarkan bukti yang tersedia adalah ...",
+    "options": [
+      "Semua jenis bahaya di sekolah sudah hilang.",
+      "Klaim keamanan hanyalah selera sehingga tidak perlu data.",
+      "Pencahayaan meningkat; pengaruhnya terhadap keamanan belum ditunjukkan langsung oleh data kejadian atau pengalaman pengguna.",
+      "Karena belum ada data kecelakaan, pencahayaan pasti tidak memengaruhi keamanan."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Pisahkan ukuran cahaya dari hasil keamanan yang diklaim.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi jarak antara indikator perantara pencahayaan dan hasil akhir keamanan, sambil membedakan belum terbukti dari terbukti tidak berpengaruh.",
+    "pembahasan": "Lux mengukur pencahayaan, bukan langsung tingkat keamanan. Klaim pengaruh dapat diuji, tetapi data yang diberikan belum cukup untuk menetapkan hasil keamanan.",
+    "option_review": [
+      "Tidak ada bukti tentang seluruh jenis bahaya sekolah.",
+      "Keamanan dapat dioperasionalkan melalui kejadian dan pengalaman, bukan sekadar selera.",
+      "Mengakui perubahan terukur tanpa melebihkan kesimpulan terhadap hasil akhir.",
+      "Ketiadaan bukti pengaruh bukan bukti pasti ketiadaan pengaruh."
+    ],
+    "telaah_hots": "C5: menimbang validitas indikator dan tingkat kepastian simpulan, bukan mencocokkan kalimat langsung."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Laporan bazar mengatakan omzet naik dari Rp2 juta menjadi Rp3 juta. Ketua menyimpulkan bazar makin menguntungkan. Bendahara mencatat biaya berubah dari Rp1 juta menjadi Rp2,5 juta. Lama kegiatan sama. Semua angka adalah total kegiatan masing-masing tahun.",
+    "pertanyaan": "Pilih semua tanggapan yang tepat terhadap penilaian ketua.",
+    "options": [
+      "Kenaikan omzet memang tercatat, tetapi tidak sama dengan kenaikan keuntungan.",
+      "Keuntungan tahun kedua pasti lebih besar karena omzetnya lebih besar.",
+      "Dengan keuntungan dihitung sebagai omzet dikurangi biaya, data justru menunjukkan penurunan dari Rp1 juta menjadi Rp0,5 juta.",
+      "Catatan biaya tidak relevan untuk menilai keuntungan."
+    ],
+    "kunci": "A,C",
+    "categories": [],
+    "clue": "Uji penilaian dengan hubungan omzet, biaya, dan keuntungan.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mengintegrasikan dua catatan keuangan untuk menguji klaim evaluatif dan membedakan pendapatan dari hasil bersih.",
+    "pembahasan": "Omzet naik Rp1 juta, tetapi biaya naik Rp1,5 juta. Hasil bersih berkurang Rp0,5 juta sehingga penilaian makin menguntungkan tidak cocok dengan angka tersebut.",
+    "option_review": [
+      "Membedakan indikator omzet dari keuntungan yang memperhitungkan biaya.",
+      "Mengabaikan biaya Rp2,5 juta pada tahun kedua.",
+      "Perhitungan bersih memperlihatkan arah berlawanan dengan penilaian ketua.",
+      "Biaya merupakan komponen langsung perhitungan keuntungan."
+    ],
+    "telaah_hots": "C4: operasi hitung menjadi sarana menguji kecocokan penilaian, bukan sekadar latihan pengurangan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Siaran radio menyatakan, ‘Warga menolak jalur sepeda.’ Dasarnya ialah 18 komentar negatif di akun radio. Ada 6 komentar positif, dan akun tidak memeriksa apakah pemberi komentar tinggal di wilayah itu. Survei warga belum dilakukan.",
+    "pertanyaan": "Pilih semua kritik yang beralasan terhadap klaim siaran tersebut.",
+    "options": [
+      "Komentar yang terkumpul belum tentu mewakili warga wilayah itu.",
+      "Enam komentar positif mencegah penggunaan komentar itu sebagai gambaran penolakan tanpa pengecualian.",
+      "Tidak adanya survei membuktikan seluruh warga mendukung jalur sepeda.",
+      "Redaksi perlu membatasi laporan pada komentar yang diterima dan menjelaskan sumbernya."
+    ],
+    "kunci": "A,B,D",
+    "categories": [],
+    "clue": "Perhatikan asal responden, variasi respons, dan luas kata warga.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi representativitas komentar, bukti yang tidak searah, dan pilihan pelaporan yang transparan tanpa membalik klaim secara tidak sah.",
+    "pembahasan": "Komentar sukarela dengan domisili tak terverifikasi tidak cukup mewakili warga. Adanya komentar positif perlu dilaporkan. Ketiadaan survei tidak membuktikan dukungan universal.",
+    "option_review": [
+      "Domisili tak terverifikasi dan pemilihan diri membatasi generalisasi.",
+      "Ada respons positif, sehingga gambaran seluruh respons negatif tidak sesuai.",
+      "Ketiadaan survei tidak menunjukkan arah pendapat semua warga.",
+      "Pembatasan pada komentar yang diterima menjaga ketepatan cakupan berita."
+    ],
+    "telaah_hots": "C5: menilai etika dan ketepatan inferensi pelaporan, bukan hanya menghitung komentar mayoritas."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Catatan uji dua jas hujan: model P dipakai selama 10 menit hujan ringan, model Q selama 30 menit hujan deras. P tetap kering, Q sedikit basah. Penjual menyatakan, ‘P pasti lebih tahan air daripada Q dalam keadaan apa pun.’",
+    "pertanyaan": "Pilih semua perbaikan penilaian yang layak berdasarkan catatan itu.",
+    "options": [
+      "Menganggap Q selalu lebih buruk karena ada satu hasil basah.",
+      "Mengakui P tetap kering dalam kondisi uji yang dilaporkan tanpa memastikan keunggulan universal.",
+      "Menguji kedua model pada durasi dan intensitas hujan yang sama untuk perbandingan yang lebih adil.",
+      "Menganggap perbedaan durasi tidak berpengaruh hanya karena keduanya jas hujan."
+    ],
+    "kunci": "B,C",
+    "categories": [],
+    "clue": "Bandingkan kondisi uji sebelum membandingkan produk.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi ketidaksetaraan kondisi dan memilih revisi klaim serta rancangan pembanding yang relevan.",
+    "pembahasan": "Hasil P dan Q terjadi pada beban hujan berbeda. Data P boleh dilaporkan dengan kondisi uji, tetapi keunggulan dalam semua keadaan belum teruji.",
+    "option_review": [
+      "Satu uji dengan beban berbeda tidak membuktikan kelemahan Q secara umum.",
+      "Membatasi klaim pada 10 menit hujan ringan yang benar-benar diamati.",
+      "Menyamakan durasi dan intensitas mengurangi penjelasan alternatif atas kebasahan.",
+      "Kesamaan jenis barang tidak menghapus perbedaan beban pengujian."
+    ],
+    "telaah_hots": "C5: memilih cara memperbaiki dasar perbandingan dan kalibrasi klaim, bukan mengingat definisi fakta."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Di buletin, seorang alumni menulis, ‘Disiplin siswa sekarang paling buruk sepanjang sejarah sekolah.’ Ia melihat lima siswa datang terlambat pada satu pagi. Arsip sepuluh tahun tidak dibuka dan jumlah seluruh siswa tiap tahun berbeda.",
+    "pertanyaan": "Pilih semua penilaian yang tepat atas dasar pernyataan alumni.",
+    "options": [
+      "Pengamatan satu pagi dapat mendukung laporan lima keterlambatan pada pagi itu.",
+      "Perbandingan sepanjang sejarah memerlukan data lintas waktu dengan ukuran yang sebanding.",
+      "Kata paling buruk sudah terbukti oleh status penulis sebagai alumni.",
+      "Lima keterlambatan belum cukup menetapkan peringkat kedisiplinan seluruh masa."
+    ],
+    "kunci": "A,B,D",
+    "categories": [],
+    "clue": "Pisahkan kejadian yang diamati dari perbandingan historis.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis loncatan dari observasi lokal menuju peringkat historis, termasuk masalah perubahan jumlah siswa dan ukuran disiplin.",
+    "pembahasan": "Pengamatan mendukung kejadian terbatas, bukan rekor sejarah. Peringkat memerlukan indikator konsisten dan perbandingan lintas tahun; status alumni tidak menggantikan data.",
+    "option_review": [
+      "Laporan dibatasi pada lima siswa dan satu pagi yang diamati.",
+      "Jumlah siswa berubah, sehingga ukuran sebanding dan cakupan waktu diperlukan.",
+      "Pengalaman sebagai alumni bukan bukti peringkat seluruh sejarah.",
+      "Satu pagi tidak mewakili keseluruhan perilaku siswa lintas masa."
+    ],
+    "telaah_hots": "C4: membedakan skala bukti dan klaim sekaligus menilai relevansi otoritas sumber."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Panitia menilai pentas seni ‘paling diminati tahun ini’ karena 240 tiket terjual. Dua acara lain menjual 180 dan 210 tiket. Namun, kapasitas pentas seni 400 kursi; dua acara lain masing-masing 180 dan 210 kursi dan seluruh tiketnya habis. Harga serta sasaran penonton berbeda.",
+    "pertanyaan": "Kelompokkan penilaian berikut sebagai Beralasan atau Tidak beralasan berdasarkan data dan batas buktinya.",
+    "options": [
+      "Pentas seni memiliki penjualan tiket absolut tertinggi di antara tiga acara itu.",
+      "Pentas seni pasti memiliki proporsi kursi terisi paling tinggi.",
+      "Penjualan absolut saja belum memastikan minat paling tinggi ketika kapasitas, harga, dan sasaran berbeda.",
+      "Dua acara yang tiketnya habis pasti kurang diminati dalam segala ukuran."
+    ],
+    "kunci": {
+      "A": "Beralasan",
+      "B": "Tidak beralasan",
+      "C": "Beralasan",
+      "D": "Tidak beralasan"
+    },
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Jumlah terjual, proporsi keterisian, dan minat bukan ukuran yang identik.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi pilihan indikator minat dengan membandingkan total, kapasitas, dan kondisi acara yang tidak setara.",
+    "pembahasan": "Angka 240 terbesar secara absolut, tetapi keterisian pentas hanya 60%, dibanding dua acara yang penuh. Perbedaan harga dan sasaran membatasi penilaian minat keseluruhan.",
+    "option_review": [
+      "240 lebih besar daripada 180 dan 210 dalam ukuran total penjualan.",
+      "240 dari 400 tidak melampaui keterisian penuh dua acara lain.",
+      "Mengidentifikasi keterbatasan indikator tunggal untuk konsep minat.",
+      "Dua acara penuh tidak dapat disebut kurang diminati dalam semua ukuran."
+    ],
+    "telaah_hots": "C5: siswa harus menguji validitas indikator dan menghindari pergantian ukuran diam-diam; bukan klasifikasi kata opini."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Memo klinik sekolah menyebut, ‘Seluruh siswa kelas IX telah diperiksa giginya.’ Daftar 30 siswa memuat 28 tanda pemeriksaan; dua siswa ditandai tidak hadir. Petugas menyatakan tidak ada pemeriksaan susulan sampai memo diterbitkan.",
+    "pertanyaan": "Tentukan apakah setiap tanggapan Beralasan atau Tidak beralasan berdasarkan daftar dan keterangan petugas.",
+    "options": [
+      "Memo didukung penuh karena 28 mendekati 30.",
+      "Dua siswa tidak hadir menjadi bukti penyangkal klaim seluruh siswa telah diperiksa.",
+      "Tidak hadir berarti kedua siswa menolak semua perawatan gigi.",
+      "Karena klaim seluruh siswa keliru, 28 tanda pemeriksaan pasti palsu."
+    ],
+    "kunci": {
+      "A": "Tidak beralasan",
+      "B": "Beralasan",
+      "C": "Tidak beralasan",
+      "D": "Tidak beralasan"
+    },
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Periksa klaim seluruh tanpa menarik kesimpulan tentang motif atau keaslian data lain.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menguji klaim universal menggunakan pengecualian dan membatasi konsekuensi koreksi agar tidak berubah menjadi tuduhan tanpa bukti.",
+    "pembahasan": "Tidak ada susulan, sehingga dua siswa memang belum tercakup. Namun, sebab ketidakhadiran dan keaslian 28 tanda tidak dapat diputuskan dari koreksi memo.",
+    "option_review": [
+      "Mendekati semua tidak sama dengan seluruh siswa.",
+      "Dua siswa belum diperiksa sampai penerbitan memo, bertentangan dengan seluruh.",
+      "Alasan ketidakhadiran tidak diberikan.",
+      "Kekeliruan cakupan memo tidak membuktikan pemalsuan daftar."
+    ],
+    "telaah_hots": "C4: menghubungkan daftar, batas waktu, dan universalitas sambil menolak inferensi motif yang tidak sah."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Uji coba bus sekolah mencatat waktu tempuh rata-rata turun dari 35 menjadi 28 menit. Pada masa uji coba, jalan utama juga selesai diperbaiki. Kepala sekolah menyebut bus baru sebagai penyebab tunggal perjalanan lebih cepat. Rute dan jam keberangkatan tetap.",
+    "pertanyaan": "Kategorikan setiap penilaian sebagai Beralasan atau Tidak beralasan terhadap bukti yang tersedia.",
+    "options": [
+      "Penurunan waktu rata-rata dapat dilaporkan tanpa memastikan penyebab tunggalnya.",
+      "Perbaikan jalan merupakan penjelasan alternatif yang perlu diperhitungkan.",
+      "Rute tetap membuktikan perbaikan jalan tidak mungkin berpengaruh.",
+      "Perbandingan pada kondisi jalan sebanding akan membantu menguji peran bus baru."
+    ],
+    "kunci": {
+      "A": "Beralasan",
+      "B": "Beralasan",
+      "C": "Tidak beralasan",
+      "D": "Beralasan"
+    },
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Kesamaan rute tidak sama dengan kesamaan kondisi jalan.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi atribusi sebab tunggal, mengenali faktor pengganggu, dan menilai bukti pembanding yang dibutuhkan.",
+    "pembahasan": "Waktu turun tercatat, tetapi bus dan kondisi jalan berubah bersamaan. Rute sama tidak mengendalikan perubahan permukaan jalan.",
+    "option_review": [
+      "Pernyataan hasil pengamatan dapat dipisahkan dari penjelasan sebabnya.",
+      "Jalan yang selesai diperbaiki berubah bersamaan dengan penggunaan bus.",
+      "Rute sama masih dapat memiliki kondisi jalan berbeda.",
+      "Kondisi jalan sebanding membantu memisahkan pengaruh bus dari perbaikan jalan."
+    ],
+    "telaah_hots": "C5: mengevaluasi rancangan pembuktian sebab, bukan mengambil selisih tujuh menit sebagai jawaban."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah kanal video menampilkan antrean panjang di toko alat tulis pada malam sebelum tahun ajaran baru. Pembawa acara menyimpulkan, ‘Toko ini selalu memberi pelayanan lambat.’ Rekaman tidak mengukur waktu pelayanan per pembeli dan hanya diambil pada malam itu.",
+    "pertanyaan": "Kelompokkan tanggapan sebagai Beralasan atau Tidak beralasan dalam menilai simpulan pembawa acara.",
+    "options": [
+      "Antrean pada satu malam cukup membuktikan pelayanan selalu lambat.",
+      "Lonjakan jumlah pembeli dapat menjadi penjelasan alternatif panjangnya antrean.",
+      "Waktu pelayanan pada hari biasa dan hari ramai relevan untuk memeriksa klaim selalu lambat.",
+      "Banyaknya penonton video menjamin ketepatan simpulan pembawa acara."
+    ],
+    "kunci": {
+      "A": "Tidak beralasan",
+      "B": "Beralasan",
+      "C": "Beralasan",
+      "D": "Tidak beralasan"
+    },
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Panjang antrean dipengaruhi kedatangan pembeli dan kecepatan pelayanan.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis indikator antrean, cakupan waktu, dan alternatif penjelasan sebelum menerima penilaian pelayanan.",
+    "pembahasan": "Satu rekaman malam ramai tidak mengukur kelambatan secara langsung atau kebiasaan selalu. Pengukuran lintas kondisi lebih relevan daripada popularitas video.",
+    "option_review": [
+      "Satu malam tidak mewakili selalu dan antrean tidak langsung mengukur waktu layanan.",
+      "Banyaknya pembeli dapat memperpanjang antrean tanpa perubahan kecepatan pelayanan.",
+      "Dua kondisi waktu membantu menilai konsistensi dugaan kelambatan.",
+      "Jumlah penonton tidak menguji proses pelayanan toko."
+    ],
+    "telaah_hots": "C4: mengurai beberapa penjelasan bagi gejala sama dan menilai bukti yang sesuai."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Draf editorial: ‘Pelarangan ponsel terbukti meningkatkan konsentrasi semua siswa.’ Sekolah R mencatat pelanggaran menurun dari 20 menjadi 6 setelah larangan. Saat itu pengawas juga ditambah dan definisi pelanggaran dipersempit: mengobrol tidak lagi dicatat. Tidak ada pengukuran konsentrasi. Redaktur ingin tetap mengabarkan hasil catatan tanpa mempertahankan klaim berlebihan.",
+    "pertanyaan": "Suntingan mana yang paling tepat sekaligus menjelaskan batas buktinya?",
+    "options": [
+      "Konsentrasi semua siswa pasti meningkat karena pelanggaran tinggal enam.",
+      "Larangan gagal sebab penambahan pengawas pasti menjadi satu-satunya penyebab.",
+      "Catatan pelanggaran turun, tetapi perubahan definisi dan pengawasan membuat angka belum membuktikan peningkatan konsentrasi akibat larangan.",
+      "Semua catatan harus dibuang karena mengandung penilaian redaktur."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Ada perubahan ukuran, faktor bersamaan, dan perbedaan antara perilaku tercatat dengan konsentrasi.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi tiga kelemahan sekaligus: perubahan definisi indikator, faktor pengawasan, dan ketidaksesuaian konstruk konsentrasi dengan pelanggaran.",
+    "pembahasan": "Angka turun dapat dilaporkan sebagai catatan administratif. Namun, dasar pencatatannya berubah, pengawasan bertambah, dan konsentrasi tidak diukur; atribusi universal pada larangan tidak sah.",
+    "option_review": [
+      "Menyamakan pelanggaran tercatat dengan konsentrasi dan mengabaikan perubahan definisi.",
+      "Mengganti sebab tunggal tanpa bukti dengan sebab tunggal lain yang juga belum dibuktikan.",
+      "Mempertahankan informasi yang ada sambil membatasi interpretasi karena tiga kelemahan bukti.",
+      "Keterbatasan interpretasi tidak mengharuskan menghapus seluruh catatan."
+    ],
+    "telaah_hots": "C5 substantif: memilih revisi setelah menimbang validitas ukuran, pembanding waktu, dan inferensi sebab; bukan retrieval atau hitungan penurunan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan situs wisata: Tahun lalu kepuasan mencapai 90% dari 100 pengisi formulir kertas di pintu keluar. Tahun ini 72% dari 500 pengisi formulir daring melalui kode pada tiket. Penulis menyatakan, ‘Mutu layanan merosot tajam.’ Tahun ini formulir juga mencakup keluhan parkir, sedangkan tahun lalu hanya menilai pemandu. Tidak diketahui berapa pengunjung yang memilih tidak mengisi.",
+    "pertanyaan": "Strategi pemeriksaan mana yang paling kuat sebelum menerima penilaian penulis?",
+    "options": [
+      "Membandingkan pertanyaan yang sama tentang layanan yang sama, memeriksa pola responden kedua cara survei, dan mengakui nonrespons yang belum diketahui.",
+      "Mempercayai tahun ini sepenuhnya karena jumlah respondennya lebih banyak, tanpa meninjau pertanyaan.",
+      "Menganggap penurunan 18 poin persentase pasti akibat parkir, tanpa data penilaian per aspek.",
+      "Menyatakan semua survei kepuasan tidak berguna karena bersumber dari opini."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Kesetaraan objek penilaian dan cara mendapat responden mendahului perbandingan persentase.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi keterbandingan instrumen, komposisi responden, dan bias nonrespons untuk menilai klaim kemerosotan mutu.",
+    "pembahasan": "Dua persentase mengukur cakupan layanan berbeda melalui cara respons berbeda. Jumlah lebih besar tidak mengatasi perbedaan itu, dan nonrespons membatasi generalisasi.",
+    "option_review": [
+      "Menangani perbedaan pertanyaan, cara rekrutmen respons, dan keterbatasan nonrespons secara bersama.",
+      "Ukuran sampel tidak memperbaiki ketidaksamaan objek penilaian.",
+      "Kontribusi parkir tidak dapat dipastikan tanpa pemisahan hasil per aspek.",
+      "Pendapat responden dapat menjadi data penelitian jika metode dan cakupannya dijelaskan."
+    ],
+    "telaah_hots": "C5 substantif: mengevaluasi mutu perbandingan longitudinal dengan beberapa sumber ketidaksetaraan, bukan mengambil selisih persentase."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "SMP L menguji ruang belajar hening pada 12 relawan yang memang menyukai suasana sunyi. Mereka melaporkan lebih nyaman setelah satu minggu. Ruang biasa tetap terbuka, tetapi kenyamanan penggunanya tidak dicatat. SMP M memiliki kegiatan belajar kelompok yang dominan dan ingin memakai hasil itu untuk menyatakan ruang hening pilihan terbaik bagi seluruh siswanya.",
+    "pertanyaan": "Tanggapan rekomendasi yang paling beralasan untuk SMP M adalah ...",
+    "options": [
+      "Segera menutup semua ruang diskusi karena 12 relawan sudah membuktikan kebutuhan semua siswa.",
+      "Menolak ruang hening sama sekali karena hasil relawan tidak boleh dilaporkan.",
+      "Menganggap kenyamanan relawan membuktikan nilai semua siswa akan naik.",
+      "Menyediakan uji pilihan ruang bagi kebutuhan berbeda dan mengukur kenyamanan serta penggunaan lokal sebelum menyatakan pilihan terbaik untuk semua."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Uji perpindahan hasil dari relawan tertentu ke sekolah dengan kebutuhan berbeda.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi validitas transfer, seleksi relawan, ketiadaan pembanding, dan kesesuaian rekomendasi dengan keragaman kebutuhan penerima.",
+    "pembahasan": "Laporan relawan sah sebagai bukti pengalaman kelompok itu, tetapi tidak menetapkan pilihan terbaik bagi populasi berbeda. Uji lokal dengan beberapa pilihan lebih sesuai daripada kewajiban menyeluruh.",
+    "option_review": [
+      "Mengabaikan preferensi awal relawan dan kebutuhan diskusi di SMP M.",
+      "Bukti terbatas tetap boleh dilaporkan dengan batas cakupan yang jelas.",
+      "Kenyamanan tidak mengukur perubahan nilai akademik.",
+      "Menguji kebutuhan lokal dan mempertahankan pilihan sebelum membuat penilaian universal."
+    ],
+    "telaah_hots": "C5 substantif: menilai transfer dan memilih kebijakan proporsional terhadap bukti, bukan sekadar mengenali kalimat saran."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua tim menilai kualitas air kolam. Tim A menulis, ‘Air tidak berbau pada tiga pemeriksaan pagi.’ Tim B menulis, ‘Air berbau pada dua pemeriksaan sore setelah pemberian pakan.’ Kolumnis menyebut Tim B tidak jujur karena hasilnya berbeda, lalu menyimpulkan air selalu layak dipakai untuk semua keperluan. Tidak ada uji kimia atau mikrobiologi.",
+    "pertanyaan": "Evaluasi paling tepat terhadap argumen kolumnis adalah ...",
+    "options": [
+      "Tim B pasti bohong karena hasil Tim A dicatat lebih dahulu.",
+      "Perbedaan waktu dan keadaan memungkinkan kedua catatan benar; bau saja juga tidak menetapkan kelayakan untuk semua keperluan.",
+      "Hasil berbeda membuktikan tidak ada keadaan kolam yang dapat diketahui.",
+      "Tidak berbau pada pagi hari membuktikan air aman diminum pada sore hari."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Periksa kesamaan kondisi pengamatan dan hubungan indikator bau dengan luas klaim kelayakan.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis kontradiksi semu antarobservasi bersyarat serta loncatan dari satu indikator inderawi menuju keamanan universal.",
+    "pembahasan": "Pagi dan sore setelah pakan bukan kondisi identik. Dua catatan tidak otomatis bertentangan; ketiadaan bau juga bukan pemeriksaan keamanan kimia dan mikrobiologi.",
+    "option_review": [
+      "Urutan pencatatan tidak menentukan kejujuran dan kondisi pengamatan berbeda.",
+      "Menangani dua cacat argumen: tuduhan kontradiksi dan perluasan indikator kelayakan.",
+      "Perbedaan bersyarat masih dapat diteliti melalui pengamatan terjadwal.",
+      "Ketiadaan bau tidak membuktikan keamanan konsumsi, apalagi pada waktu lain."
+    ],
+    "telaah_hots": "C4 substantif: menyatukan kondisi dua sumber dan batas indikator untuk membongkar dua inferensi yang tidak sah."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Komite menerima dua usulan. Usulan X, ‘Kelas daring paling adil’, didukung data bahwa semua 60 siswa memiliki ponsel. Usulan Y, ‘Kelas tatap muka paling adil’, didukung 15 keluhan tentang biaya data internet. Catatan tambahan: 18 siswa berbagi ponsel dengan keluarga; 9 siswa tinggal jauh dan ongkos perjalanannya tinggi. Komite belum menyepakati apakah adil berarti biaya setara, akses waktu setara, atau hasil belajar setara.",
+    "pertanyaan": "Keputusan penilaian yang paling dapat dipertanggungjawabkan saat ini adalah ...",
+    "options": [
+      "Menerima X karena memiliki ponsel selalu berarti dapat menggunakannya kapan pun.",
+      "Menerima Y karena keluhan internet menghapus persoalan ongkos perjalanan.",
+      "Menetapkan kriteria keadilan dan membandingkan beban akses tiap pilihan; data sekarang belum menetapkan satu pilihan paling adil dalam semua arti.",
+      "Mengabaikan seluruh data karena adil adalah penilaian yang tidak dapat diberi alasan."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Nilai evaluatif memerlukan kriteria; fakta akses dapat mendukung atau membatasi penerapannya.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi dua pendapat normatif melalui kriteria yang belum disepakati dan bukti akses yang mendukung sekaligus membatasi kedua usulan.",
+    "pembahasan": "Kepemilikan tidak sama dengan ketersediaan waktu. Kendala internet dan perjalanan perlu dibandingkan menurut kriteria keadilan yang jelas, bukan dipilih satu secara sepihak.",
+    "option_review": [
+      "18 siswa berbagi perangkat sehingga kepemilikan tidak menjamin akses waktu.",
+      "Keluhan internet tidak menghilangkan beban perjalanan sembilan siswa.",
+      "Menghubungkan penilaian normatif dengan kriteria dan distribusi beban kedua pilihan.",
+      "Pendapat tentang keadilan tetap dapat ditelaah memakai alasan dan data relevan."
+    ],
+    "telaah_hots": "C5 substantif: menimbang argumen berlawanan, asumsi definisi, dan distribusi dampak; tidak menjadikan semua opini sama kuat."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan kota menyebut, ‘Program jalur aman berhasil; kecelakaan siswa turun dari 12 menjadi 6.’ Tahun pertama ada 1.200 perjalanan siswa per hari, tahun kedua 400 karena renovasi sekolah. Pencatatan kejadian memakai definisi sama dan berlangsung selama jumlah hari yang sama. Tidak ada informasi tingkat keparahan atau pembanding wilayah lain.",
+    "pertanyaan": "Penilaian mana yang paling kuat terhadap klaim keberhasilan berdasarkan data tersebut?",
+    "options": [
+      "Total kejadian turun, tetapi kejadian relatif terhadap banyaknya perjalanan justru naik; keberhasilan keamanan belum dapat disimpulkan dari total saja.",
+      "Total turun separuh, sehingga risiko setiap perjalanan pasti turun separuh.",
+      "Risiko meningkat membuktikan jalur aman pasti satu-satunya penyebab kecelakaan.",
+      "Jumlah perjalanan tidak relevan karena semua kejadian dicatat dengan definisi sama."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bandingkan paparan perjalanan, lalu bedakan perubahan tingkat risiko dari penetapan sebab.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi pembalikan interpretasi akibat perubahan paparan serta membatasi atribusi sebab tanpa pembanding.",
+    "pembahasan": "Dengan jumlah hari sama, indeks relatif sebanding dengan 12/1.200 dan 6/400: 0,01 versus 0,015; untuk menjadi tingkat kejadian per perjalanan, keduanya masih dibagi jumlah hari pengamatan yang sama. Jadi total turun tetapi kejadian per perjalanan naik 1,5 kali; penyebabnya belum ditetapkan.",
+    "option_review": [
+      "Menggunakan paparan yang relevan dan tidak mengubah kenaikan tingkat menjadi bukti sebab tunggal.",
+      "Mengabaikan penurunan perjalanan menjadi sepertiga.",
+      "Data tingkat kejadian tidak mengisolasi pengaruh program dari faktor lain.",
+      "Definisi konsisten penting, tetapi tidak menghilangkan kebutuhan memperhitungkan paparan."
+    ],
+    "telaah_hots": "C5 substantif: perbandingan rasio dipakai untuk menguji narasi keberhasilan dan batas sebab, bukan soal hitung rutin."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Draf berita menyatakan, ‘Aplikasi antrean menghapus keluhan pasien.’ Klinik hanya menghitung keluhan melalui kotak kertas: turun dari 40 menjadi 5. Sejak aplikasi dipakai, keluhan juga bisa dikirim melalui fitur bantuan, tetapi arsip fitur belum dibuka. Kotak kertas dipindahkan dari pintu keluar ke ruang administrasi yang jarang dilewati. Jumlah kunjungan relatif tetap.",
+    "pertanyaan": "Pilih semua langkah atau penilaian yang tepat sebelum mengesahkan klaim berita.",
+    "options": [
+      "Menganggap lima keluhan kertas sebagai seluruh keluhan karena kunjungan tetap.",
+      "Menggabungkan dan memeriksa duplikasi keluhan dari semua saluran dalam periode sebanding.",
+      "Menyatakan aplikasi pasti memperburuk layanan karena kotak dipindahkan.",
+      "Menilai perubahan akses kotak sebagai faktor yang dapat menurunkan keluhan tercatat tanpa menghapus ketidakpuasan."
+    ],
+    "kunci": "B,D",
+    "categories": [],
+    "clue": "Penurunan catatan pada satu saluran dapat terjadi karena perpindahan saluran atau hambatan pelaporan.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi kelengkapan pengukuran, perpindahan kanal, duplikasi, dan perubahan akses pelaporan sebelum menerima klaim penghapusan keluhan.",
+    "pembahasan": "Keluhan kertas tidak mewakili semua saluran setelah fitur bantuan tersedia. Lokasi kotak juga berubah. Lima keluhan yang masih tercatat sudah tidak sesuai dengan kata menghapus, sedangkan mutu layanan belum dapat dipastikan arahnya.",
+    "option_review": [
+      "Kunjungan tetap tidak memastikan saluran keluhan tetap lengkap.",
+      "Cakupan semua saluran dan penghapusan duplikasi memperbaiki ukuran keluhan total.",
+      "Perpindahan kotak tidak langsung membuktikan layanan memburuk akibat aplikasi.",
+      "Hambatan akses dapat mengurangi pelaporan tanpa menurunkan ketidakpuasan sebenarnya."
+    ],
+    "telaah_hots": "C5 substantif: membedakan proses pencatatan, pengalaman pasien, dan sebab perubahan; memilih pemeriksaan yang mengatasi beberapa bias sekaligus."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Majalah sekolah membandingkan dua metode belajar. Metode K diuji pada siswa yang sebelumnya bernilai tinggi; metode L pada siswa yang memerlukan pendampingan. Setelah sebulan, rata-rata K 88 dan L 76. Nilai awal K 86 dan L 64, dengan tes awal dan akhir berskala sebanding. Penulis menyimpulkan K paling efektif untuk setiap siswa karena hasil akhirnya tertinggi. Tidak ada pembagian kelompok secara acak.",
+    "pertanyaan": "Pilih semua evaluasi yang beralasan terhadap simpulan penulis.",
+    "options": [
+      "Hasil akhir K lebih tinggi, tetapi perbedaan kemampuan awal membatasi penggunaan hasil akhir sebagai bukti keunggulan metode.",
+      "Kenaikan rata-rata L lebih besar dalam data ini, tetapi itu belum membuktikan L terbaik untuk setiap siswa.",
+      "K pasti paling efektif untuk semua siswa sebab angka 88 terbesar.",
+      "Pembandingan kelompok dengan kemampuan awal sebanding akan membantu menguji pengaruh metode."
+    ],
+    "kunci": "A,B,D",
+    "categories": [],
+    "clue": "Bedakan posisi akhir, perubahan skor, dan pengaruh metode pada kelompok yang tidak setara.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi perbandingan hasil akhir dan perubahan, bias seleksi kemampuan awal, serta kebutuhan pembanding untuk atribusi pengaruh metode.",
+    "pembahasan": "K naik dua poin dan L dua belas, tetapi kelompok berbeda sejak awal. Baik hasil akhir K maupun kenaikan L belum menetapkan metode terbaik universal tanpa perbandingan yang lebih setara.",
+    "option_review": [
+      "Kelompok K telah unggul 22 poin sebelum perlakuan.",
+      "L naik 12 dibanding K 2, tetapi perubahan lebih besar tidak otomatis mengatasi ketidaksetaraan kelompok.",
+      "Angka akhir tertinggi tidak mengisolasi pengaruh metode dari kemampuan awal.",
+      "Kesetaraan awal memperbaiki dasar pembandingan, meskipun faktor lain tetap perlu diperiksa."
+    ],
+    "telaah_hots": "C5 substantif: menolak dua simpulan berlebihan yang berlawanan dengan menelaah struktur pembanding, bukan memilih angka terbesar."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Museum menulis, ‘Pameran digital paling inklusif.’ Bukti: teks tersedia dalam tiga bahasa dan video memiliki takarir. Catatan pengunjung menunjukkan menu utama belum dapat dibaca perangkat pembaca layar; sebagian tombol juga terlalu tinggi bagi pengguna kursi roda. Museum belum menetapkan kriteria inklusif atau membandingkan pameran lain.",
+    "pertanyaan": "Kelompokkan penilaian berikut sebagai Beralasan atau Tidak beralasan. Nilai kecukupan alasan, bukan kesukaan pada teknologi.",
+    "options": [
+      "Tiga bahasa dan takarir mendukung sebagian aspek akses, bukan seluruh dimensi inklusivitas.",
+      "Hambatan pembaca layar dan jangkauan tombol relevan untuk membatasi klaim inklusif.",
+      "Klaim paling inklusif memerlukan kriteria dan pembanding yang belum diberikan.",
+      "Dua fitur akses sudah membuktikan tidak ada pengunjung yang mengalami hambatan."
+    ],
+    "kunci": {
+      "A": "Beralasan",
+      "B": "Beralasan",
+      "C": "Beralasan",
+      "D": "Tidak beralasan"
+    },
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Evaluasi penilaian multidimensi dengan bukti pendukung sekaligus bukti pembatas.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi penilaian superlatif multidimensi dengan mengintegrasikan fasilitas bahasa, akses sensorik, akses fisik, dan kebutuhan pembanding.",
+    "pembahasan": "Dua fitur meningkatkan sebagian akses, tetapi hambatan lain tetap tercatat. Tanpa kriteria serta pembanding, klaim peringkat tertinggi tidak teruji.",
+    "option_review": [
+      "Fitur bahasa dan takarir relevan tetapi tidak mencakup seluruh kebutuhan akses.",
+      "Kedua hambatan menyangkut kelompok pengguna yang belum terlayani.",
+      "Peringkat paling memerlukan definisi ukuran dan pembandingan dengan pameran lain.",
+      "Catatan pembaca layar dan tombol justru menunjukkan hambatan yang masih ada."
+    ],
+    "telaah_hots": "C5 substantif: menimbang bukti yang saling membatasi dalam konsep evaluatif majemuk, bukan mencocokkan kata positif atau negatif."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Fakta dan opini",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Forum siswa membahas seragam olahraga baru. Laporan pertama menyebut 80 dari 100 responden daring menyukai desain. Laporan kedua menyebut 30 dari 50 peserta uji pakai mengeluhkan kain panas setelah berlari. Sebagian peserta mengikuti kedua kegiatan. Ketua forum menyimpulkan kedua laporan bertentangan dan seragam pasti nyaman karena suara suka lebih banyak. Pertanyaan survei pertama tidak menanyakan kenyamanan.",
+    "pertanyaan": "Kategorikan setiap evaluasi sebagai Beralasan atau Tidak beralasan terhadap argumen ketua forum.",
+    "options": [
+      "Suka desain dan merasa panas saat berlari dapat terjadi pada orang yang sama tanpa kontradiksi.",
+      "Menjumlahkan dua kelompok sebagai 150 orang berbeda sah karena jenis kegiatannya berbeda.",
+      "Jumlah suka desain saja belum membuktikan kenyamanan saat berolahraga.",
+      "Keluhan panas membuktikan semua penilaian desain yang positif adalah laporan palsu."
+    ],
+    "kunci": {
+      "A": "Beralasan",
+      "B": "Tidak beralasan",
+      "C": "Beralasan",
+      "D": "Tidak beralasan"
+    },
+    "categories": [
+      "Beralasan",
+      "Tidak beralasan"
+    ],
+    "clue": "Periksa aspek yang dinilai, kemungkinan responden tumpang tindih, dan jangkauan simpulan.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis perbedaan konstruk desain dan kenyamanan, tumpang tindih responden, serta ketidakabsahan mengalahkan bukti uji pakai dengan jumlah kesukaan.",
+    "pembahasan": "Dua laporan menilai aspek berbeda sehingga dapat sama-sama benar. Responden tidak boleh dijumlahkan sebagai orang unik, dan popularitas desain tidak memutuskan kenyamanan kain.",
+    "option_review": [
+      "Kesukaan visual tidak mengharuskan kenyamanan termal setelah berlari.",
+      "Sebagian orang mengikuti kedua kegiatan, sehingga penjumlahan menggandakan mereka.",
+      "Pertanyaan pertama tidak mengukur kenyamanan, sedangkan uji pakai menghasilkan keluhan relevan.",
+      "Keluhan pada aspek kain tidak membuktikan pemalsuan penilaian aspek desain."
+    ],
+    "telaah_hots": "C4 substantif: mengurai beberapa cacat inferensi lintas sumber dengan aspek dan responden berbeda; bukan retrieval persentase."
+  }
+]

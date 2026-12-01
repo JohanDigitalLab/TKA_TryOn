@@ -1,0 +1,900 @@
+[
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pagi di Jendela\nMatahari mengetuk kaca kamarku,\nmenyuruh kantuk segera berlalu.\nKubuka buku di meja kecil,\nhari baru datang memanggil.",
+    "pertanyaan": "Apa maksud larik 'Matahari mengetuk kaca kamarku'?",
+    "options": [
+      "Sinar matahari masuk melalui jendela.",
+      "Matahari memecahkan kaca kamar.",
+      "Seseorang mengetuk jendela pada malam hari.",
+      "Kaca kamar menghalangi semua cahaya."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bayangkan hal yang terjadi ketika cahaya pagi mengenai jendela.",
+    "pembahasan": "Matahari seolah dapat mengetuk seperti manusia. Larik itu menggambarkan sinarnya yang sampai ke jendela kamar pada pagi hari.",
+    "strategy": "Hubungkan tindakan kias dengan peristiwa nyata dalam puisi.",
+    "check": "Makna pilihan A sesuai latar pagi; tidak ada kaca pecah atau peristiwa malam."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lapangan Sore\nKeringat menetes di ujung dagu,\nRaka berlari mengejar bola.\nMeski kalah, ia berjiwa besar,\nmenyalami lawan tanpa cela.",
+    "pertanyaan": "Makna ungkapan 'berjiwa besar' pada puisi tersebut adalah ....",
+    "options": [
+      "memiliki tubuh paling tinggi",
+      "menerima kekalahan dengan lapang hati",
+      "berlari lebih cepat daripada lawan",
+      "menyembunyikan bola setelah pertandingan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan tindakan Raka setelah kalah.",
+    "pembahasan": "Raka tetap menyalami lawan. Sikap itu menunjukkan kesediaan menerima hasil pertandingan dengan lapang hati.",
+    "strategy": "Gunakan tindakan tokoh sebagai petunjuk arti ungkapan.",
+    "check": "Jawaban B didukung larik terakhir; ukuran tubuh dan kecepatan tidak menjelaskan sikap."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bambu di Belakang Rumah\nBatangmu ramping berjajar,\ndaunmu seperti jari penari.\nSaat angin melewati pagar,\nbayanganmu bergerak di bumi.",
+    "pertanyaan": "Larik yang menyatakan perbandingan secara langsung dengan kata pembanding adalah ....",
+    "options": [
+      "Batangmu ramping berjajar",
+      "Saat angin melewati pagar",
+      "daunmu seperti jari penari",
+      "bayanganmu bergerak di bumi"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Cari kata yang mempertemukan dua hal untuk dibandingkan.",
+    "pembahasan": "Kata 'seperti' membandingkan daun bambu dengan jari penari. Larik lain hanya menggambarkan keadaan atau gerakan.",
+    "strategy": "Temukan kata pembanding, lalu tentukan dua hal yang dibandingkan.",
+    "check": "Hanya pilihan C memuat kata pembanding dan dua objek perbandingan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sepatu Lama\nSolmu tipis, talimu pudar,\nsetia menemaniku pergi belajar.\nDi rak kecil kau beristirahat,\nesok melangkah bersama semangat.",
+    "pertanyaan": "Benda apa yang disapa dengan kata 'kau' dalam puisi?",
+    "options": [
+      "Rak kecil",
+      "Tali baru",
+      "Buku pelajaran",
+      "Sepatu lama"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Cocokkan judul dengan ciri sol dan tali.",
+    "pembahasan": "Judul dan ciri sol serta tali menunjukkan bahwa penyair menyapa sepatu lama seakan-akan teman.",
+    "strategy": "Satukan petunjuk judul dan ciri benda.",
+    "check": "Rak menjadi tempat sepatu, bukan benda yang memiliki sol."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Surat untuk Kakak\nKusimpan kabarmu di bawah bantal,\nkubaca lagi sebelum terlelap.\nRinduku seluas laut, Kak,\nmenunggu libur agar kita bercakap.",
+    "pertanyaan": "Ungkapan 'Rinduku seluas laut' menegaskan bahwa ....",
+    "options": [
+      "aku ingin bekerja di laut",
+      "kakak tinggal di bawah laut",
+      "aku sangat merindukan kakak",
+      "surat itu sebesar lautan"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan perasaan yang ditegaskan melalui ukuran yang sangat besar.",
+    "pembahasan": "Luas laut dipakai untuk melebihkan gambaran besarnya kerinduan. Ungkapan itu tidak menyatakan ukuran surat atau tempat tinggal kakak.",
+    "strategy": "Bedakan makna perasaan dengan pembacaan harfiah.",
+    "check": "Menunggu libur untuk bercakap mendukung kerinduan yang kuat."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Piring di Dapur\nUsai makan kami berdiri,\npiring dan gelas dibawa sendiri.\nTangan kecil ikut bekerja,\nringanlah tugas seisi keluarga.",
+    "pertanyaan": "Pesan utama puisi tersebut adalah ....",
+    "options": [
+      "menyerahkan pekerjaan dapur kepada satu orang",
+      "membantu pekerjaan rumah sesuai kemampuan",
+      "menunggu piring bersih sebelum makan",
+      "menghindari dapur setelah makan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Apa akibat ketika setiap orang ikut membantu?",
+    "pembahasan": "Semua anggota keluarga membawa peralatan makan dan ikut bekerja sehingga tugas menjadi ringan. Pesannya ialah membantu sesuai kemampuan.",
+    "strategy": "Cari hubungan tindakan bersama dengan hasil pada larik terakhir.",
+    "check": "Jawaban B mencakup seluruh isi, bukan sekadar menyebut benda di dapur."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Hujan di Kebun\nHujan menari di atas talas,\ntetesnya berkilau terkena cahaya.\nTanah meneguk air dengan puas,\naku berteduh menjaga sepatu tetap kering.",
+    "pertanyaan": "Pilih semua larik yang memberi sifat atau tindakan manusia kepada sesuatu yang bukan manusia.",
+    "options": [
+      "Hujan menari di atas talas",
+      "tetesnya berkilau terkena cahaya",
+      "Tanah meneguk air dengan puas",
+      "aku berteduh menjaga sepatu tetap kering"
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Tindakan manusia dapat dilekatkan kepada hujan atau tanah.",
+    "pembahasan": "Menari dan meneguk dengan puas merupakan tindakan atau pengalaman manusia yang diberikan kepada hujan dan tanah. Berkilau adalah sifat nyata tetes air; aku memang manusia.",
+    "strategy": "Periksa pelaku dan tindakannya pada setiap pilihan.",
+    "check": "A dan C merupakan personifikasi; B dan D tidak."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Kelas Bersih\nBelum berbunyi lonceng pagi,\nMira menyapu dekat lemari.\nBeni menata buku yang berserak,\nkami tersenyum, kelas pun semarak.",
+    "pertanyaan": "Pilih semua pernyataan yang sesuai dengan isi puisi.",
+    "options": [
+      "Mira menyapu sebelum lonceng pagi berbunyi.",
+      "Beni membiarkan buku tetap berserak.",
+      "Kegiatan membersihkan kelas membuat semua murung.",
+      "Beni membantu dengan menata buku."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "clue": "Cocokkan pelaku, tindakan, dan suasana dengan larik yang tersedia.",
+    "pembahasan": "Mira menyapu saat lonceng belum berbunyi, sedangkan Beni menata buku. Senyum dan kata semarak tidak menunjukkan kemurungan.",
+    "strategy": "Uji setiap pernyataan terhadap informasi tersurat.",
+    "check": "A dan D sesuai; B serta C berlawanan dengan isi."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Di Tepi Kolam\nBulan tersenyum di air tenang.\nKolam berbisik mengundang malam.\nBintang mengintip dari sela awan.\nAku duduk di bangku kayu.",
+    "pertanyaan": "Kelompokkan setiap larik sebagai Kias atau Lugas berdasarkan penggunaannya dalam puisi.",
+    "options": [
+      "Bulan tersenyum di air tenang.",
+      "Kolam berbisik mengundang malam.",
+      "Bintang mengintip dari sela awan.",
+      "Aku duduk di bangku kayu."
+    ],
+    "categories": [
+      "Kias",
+      "Lugas"
+    ],
+    "answers": [
+      "Kias",
+      "Kias",
+      "Kias",
+      "Lugas"
+    ],
+    "clue": "Senyum, kegiatan berbisik untuk mengundang malam, dan mengintip membuat alam seolah bertindak seperti manusia.",
+    "pembahasan": "Tiga larik pertama menghidupkan bulan, kolam, dan bintang melalui tindakan yang dimanusiakan. Larik terakhir menyatakan kegiatan aku secara langsung.",
+    "strategy": "Periksa apakah tindakan digambarkan secara imajinatif atau secara langsung.",
+    "check": "Pola 3 Kias dan 1 Lugas; kolam berbisik mengundang malam merupakan penginsanan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bekal Hari Senin\nIbu, pelita langkahku.\nKau memasukkan nasi ke kotak.\nAku menutup botol minum.\nKita berjalan menuju halte.",
+    "pertanyaan": "Tentukan apakah setiap larik menggunakan makna Kias atau Lugas.",
+    "options": [
+      "Ibu, pelita langkahku.",
+      "Kau memasukkan nasi ke kotak.",
+      "Aku menutup botol minum.",
+      "Kita berjalan menuju halte."
+    ],
+    "categories": [
+      "Kias",
+      "Lugas"
+    ],
+    "answers": [
+      "Kias",
+      "Lugas",
+      "Lugas",
+      "Lugas"
+    ],
+    "clue": "Pelita dapat menjadi gambaran seseorang yang memberi tuntunan.",
+    "pembahasan": "Ibu disebut pelita untuk menggambarkan penuntun hidup, bukan lampu sebenarnya. Tiga larik berikutnya menyebut tindakan sehari-hari secara langsung.",
+    "strategy": "Pisahkan penyamaan imajinatif dari tindakan yang dapat terjadi secara harfiah.",
+    "check": "Pola 1 Kias dan 3 Lugas; tidak ada penanda makna tambahan pada tiga tindakan terakhir."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jembatan Papan\nDulu aku berhenti di tepi parit,\nmenatap sekolah di seberang sana.\nKini papan berjajar bagai tangan terulur,\nkakiku berani melintas bersama teman.",
+    "pertanyaan": "Makna perbandingan 'papan berjajar bagai tangan terulur' yang paling sesuai adalah ....",
+    "options": [
+      "papan menjadi bantuan yang memudahkan perjalanan ke sekolah",
+      "papan berubah menjadi tangan anak-anak",
+      "teman melarang aku menyeberangi parit",
+      "sekolah dipindahkan ke tepi parit"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bandingkan keadaan sebelum dan sesudah papan tersedia.",
+    "pembahasan": "Tangan terulur menyiratkan pertolongan. Papan membantu aku menyeberang, sehingga ia yang semula berhenti menjadi berani melintas.",
+    "strategy": "Hubungkan perbandingan dengan perubahan tindakan tokoh.",
+    "check": "A didukung fungsi papan dan keberanian melintas; pilihan lain tidak dinyatakan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pensil Pendek\nTubuhmu tinggal sejengkal,\ntetapi ceritaku terus memanjang.\nKau bukan sisa yang harus disingkirkan,\nmasih ada mimpi di ujung arang.",
+    "pertanyaan": "Apa maksud 'masih ada mimpi di ujung arang' dalam puisi?",
+    "options": [
+      "Pensil menyimpan mimpi ketika tertidur.",
+      "Pensil yang pendek masih berguna untuk menuangkan cita-cita.",
+      "Arang pensil harus dipanjangkan sebelum dipakai.",
+      "Semua cita-cita cukup disimpan tanpa usaha."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan hubungan antara pensil yang pendek dan cerita yang terus memanjang.",
+    "pembahasan": "Ujung arang ialah bagian pensil untuk menulis. Mimpi mengacu pada gagasan atau cita-cita yang masih dapat dituliskan meski pensil sudah pendek.",
+    "strategy": "Tafsirkan simbol dengan memperhatikan fungsi benda.",
+    "check": "B menjaga hubungan benda, kegiatan menulis, dan gagasan; bukan mimpi tidur."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Nama di Sudut Kertas\nPujian datang untuk gambar di dinding,\naku menunduk meremas tepi seragam.\n'Garis kapal itu buatan Sari,' kataku,\ndadaku lapang seperti jendela terbuka.",
+    "pertanyaan": "Mengapa dada aku digambarkan 'seperti jendela terbuka'?",
+    "options": [
+      "Ia ingin mengganti seragam yang sempit.",
+      "Ia bangga karena mengaku menggambar semuanya.",
+      "Ia merasa lega setelah mengakui karya Sari.",
+      "Ia berharap gambar kapal dilepas dari dinding."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Apa yang diucapkan aku tepat sebelum perasaan lapang muncul?",
+    "pembahasan": "Aku semula tampak gelisah lalu menyebut kontribusi Sari. Jendela terbuka membandingkan kelapangan dada dengan rasa lega setelah bersikap jujur.",
+    "strategy": "Urutkan keadaan awal, pengakuan, lalu akibat emosionalnya.",
+    "check": "C menjelaskan perubahan; puisi tidak menyatakan masalah ukuran seragam."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Perahu Kertas\nKulipat kecewaku menjadi perahu,\nkutaruh di aliran kecil setelah hujan.\nBukan agar tugas hilang dari meja,\naku kembali menghitung langkah perbaikan.",
+    "pertanyaan": "Pesan puisi yang paling tepat adalah ....",
+    "options": [
+      "Membuang tugas dapat menghilangkan kecewa.",
+      "Hujan harus ditunggu sebelum mulai belajar.",
+      "Kekecewaan hanya selesai dengan bermain air.",
+      "Menenangkan perasaan perlu diikuti usaha memperbaiki diri."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Jangan berhenti pada perahu; baca juga tindakan pada akhir puisi.",
+    "pembahasan": "Melipat kecewa menjadi perahu melukiskan usaha melepas beban perasaan. Aku tetap kembali melakukan perbaikan, bukan menghindari tugas.",
+    "strategy": "Gabungkan gambaran kias pada awal dengan tindakan nyata pada akhir.",
+    "check": "D mencakup pengelolaan emosi dan tanggung jawab sekaligus."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pasar Menjelang Pagi\nRoda gerobak menggerus sepi,\nketukan pisau berbalas dari kios sayur.\nPedagang menyapa melintasi lorong,\npagi tumbuh dari suara-suara itu.",
+    "pertanyaan": "Citraan yang paling menonjol membangun suasana pasar dalam puisi adalah ....",
+    "options": [
+      "penciuman melalui aroma sayuran",
+      "pendengaran melalui bunyi roda, pisau, dan sapaan",
+      "perabaan melalui permukaan gerobak",
+      "pengecapan melalui rasa masakan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Indra apa yang menangkap ketukan dan sapaan?",
+    "pembahasan": "Gerak roda yang mengusik sepi, ketukan pisau, dan sapaan mengajak pembaca membayangkan bunyi. Rincian aroma, tekstur, dan rasa tidak diberikan.",
+    "strategy": "Tandai rincian indrawi yang muncul berulang.",
+    "check": "B memiliki tiga penopang dalam teks; pilihan lain menambahkan rincian yang tidak tersedia."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kursi Kosong\nDi sebelahku kursi menunggu,\nbuku pinjaman terlipat penandanya.\nSeminggu Danu dirawat di kota,\nkusiapkan cerita untuk hari kembalinya.",
+    "pertanyaan": "Personifikasi 'kursi menunggu' terutama memperkuat kesan ....",
+    "options": [
+      "aku merindukan kehadiran Danu di kelas",
+      "kursi itu rusak dan menunggu diperbaiki",
+      "Danu tidak ingin kembali ke sekolah",
+      "aku ingin menempati dua kursi sekaligus"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Hubungkan kursi kosong dengan keadaan Danu dan rencana aku.",
+    "pembahasan": "Kursi yang seolah menunggu mewakili penantian aku terhadap Danu yang sedang dirawat. Cerita disiapkan untuk menyambut kepulangannya.",
+    "strategy": "Cari siapa yang sesungguhnya merasakan tindakan yang diberikan kepada benda.",
+    "check": "A sesuai penantian; tidak ada kerusakan kursi atau penolakan kembali."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jam di Ruang Latihan\nJarum jam berjalan tanpa menoleh,\nsementara aku mengulang satu nada.\nSedikit demi sedikit bunyinya jernih,\nbukan sulap yang menggerakkan jemariku.",
+    "pertanyaan": "Hubungan larik pertama dengan isi puisi adalah ....",
+    "options": [
+      "jam mempercepat kemampuan bermain musik secara ajaib",
+      "waktu berhenti selama satu nada diulang",
+      "jam menjadi penyebab bunyi alat musik tidak jernih",
+      "waktu terus berlalu dan latihan tekun menghasilkan kemajuan"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan pengulangan latihan dan perubahan kualitas bunyi.",
+    "pembahasan": "Jarum jam melukiskan waktu yang terus bergerak. Kemajuan bunyi terjadi sedikit demi sedikit melalui latihan, ditegaskan oleh penolakan terhadap sulap.",
+    "strategy": "Hubungkan penanda waktu, proses, dan hasil.",
+    "check": "D menjelaskan proses; teks tidak menyatakan waktu berhenti atau keajaiban."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kebun di Atap\nDi antara genting dan kabel,\nsepetak hijau menarik napas.\nDaun selada menyambut ember bekas,\nkota mendapat sudut untuk segar.",
+    "pertanyaan": "Judul pengganti yang paling sesuai dengan keseluruhan puisi adalah ....",
+    "options": [
+      "Kabel yang Putus Saat Hujan",
+      "Perjalanan Ember ke Pasar",
+      "Ruang Hijau di Tengah Kota",
+      "Genting Baru untuk Rumah"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Pilih judul yang mencakup tempat dan manfaat kebun, bukan satu benda saja.",
+    "pembahasan": "Puisi menggambarkan tanaman di atap yang memberi kesegaran di lingkungan kota. Ruang hijau mencakup gagasan itu, sedangkan pilihan lain hanya mengembangkan benda sampingan.",
+    "strategy": "Ringkas gagasan seluruh larik sebelum memilih judul.",
+    "check": "C sesuai genting, tanaman, dan kesegaran kota sekaligus."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Batu di Saku\nKata ejekan kusimpan bagai batu,\nberat kubawa sepanjang jalan.\nSetelah kuceritakan kepada Ibu,\nsakuku terasa ringan meski batu tak pernah ada.",
+    "pertanyaan": "Apa yang dilambangkan oleh batu dalam puisi?",
+    "options": [
+      "Beban perasaan akibat menerima ejekan",
+      "Hadiah yang diberikan ibu sepulang sekolah",
+      "Keinginan mengumpulkan batu di jalan",
+      "Bukti bahwa saku tokoh benar-benar robek"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Larik terakhir menjelaskan bahwa batu bukan benda yang benar-benar dibawa.",
+    "pembahasan": "Ejekan dibandingkan dengan batu karena membebani perasaan. Bercerita kepada ibu mengurangi beban tersebut, bukan mengeluarkan batu sungguhan.",
+    "strategy": "Gunakan klarifikasi pada larik terakhir untuk menafsirkan simbol.",
+    "check": "A sesuai sebab dan perubahan perasaan; benda batu dinyatakan tidak pernah ada."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Papan Pengumuman\nKertas lomba berkibar kecil,\nnamaku belum ada di sana.\nKukencangkan tali tekad,\nbesok kucoba mendaftar juga.",
+    "pertanyaan": "Makna 'kukencangkan tali tekad' paling tepat adalah ....",
+    "options": [
+      "aku mengikat kertas lomba dengan tali",
+      "aku memantapkan niat untuk ikut mencoba",
+      "aku membatalkan pendaftaran lomba",
+      "aku meminta namaku langsung menjadi pemenang"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan keputusan aku pada larik terakhir.",
+    "pembahasan": "Tekad bukan tali secara harfiah. Mengencangkan tali tekad berarti menguatkan niat yang kemudian diwujudkan dengan rencana mendaftar.",
+    "strategy": "Ubah tindakan kias menjadi tindakan batin yang sesuai konteks.",
+    "check": "B menjelaskan niat mencoba, bukan kepastian menang."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lampu Perpustakaan\nSaat halaman rumah mulai gelap,\nlampu perpustakaan masih menyala.\nDi sana pertanyaan mendapat sayap,\naku pulang membawa ingin tahu yang baru.",
+    "pertanyaan": "Maksud larik 'Di sana pertanyaan mendapat sayap' adalah ....",
+    "options": [
+      "semua pertanyaan selesai tanpa membaca",
+      "buku-buku beterbangan ketika malam datang",
+      "pertanyaan dilarang dibawa ke luar ruangan",
+      "kegiatan di perpustakaan mengembangkan rasa ingin tahu"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Sayap dapat menggambarkan kemampuan untuk berkembang atau menjangkau lebih jauh.",
+    "pembahasan": "Pertanyaan mendapat sayap menggambarkan rasa ingin tahu yang berkembang. Larik terakhir menegaskan bahwa aku justru membawa keingintahuan baru.",
+    "strategy": "Tafsirkan kias menggunakan akibat yang disebut sesudahnya.",
+    "check": "D didukung akhir puisi; A bertentangan dengan munculnya keingintahuan baru."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Layang-layang Putus\nBenang lepas, warna menjauh,\naku mematung di pematang.\nAdik menyentuh siku, mengajak merangkai lagi,\nlangit tak lagi terasa terlalu lapang.",
+    "pertanyaan": "Perubahan perasaan aku yang paling sesuai adalah ....",
+    "options": [
+      "dari bangga menjadi marah kepada adik",
+      "dari takut menjadi ingin merusak layang-layang",
+      "dari kecewa menjadi terhibur oleh kebersamaan",
+      "dari bosan menjadi takut melihat langit"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Bandingkan sikap mematung dengan respons setelah ajakan adik.",
+    "pembahasan": "Aku mematung setelah layang-layang lepas, menunjukkan kecewa. Sentuhan dan ajakan adik mengurangi rasa kehilangan sehingga langit tidak lagi terasa terlalu kosong.",
+    "strategy": "Tentukan emosi sebelum dan sesudah peristiwa pengubah.",
+    "check": "C mengikuti urutan kejadian dan fungsi kehadiran adik."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Bendera Jahitan Nenek\nMerah putih itu tidak baru,\njahitannya melintasi luka kain.\nNenek merapikan ujung yang lepas,\nkami mengangkatnya dengan hati yang utuh.",
+    "pertanyaan": "Pilih semua penafsiran yang didukung oleh puisi.",
+    "options": [
+      "'Luka kain' menggambarkan bagian kain yang rusak.",
+      "Bendera yang lama harus selalu dibuang.",
+      "Merawat bendera dapat menjadi wujud penghargaan.",
+      "'Hati yang utuh' berarti kami mengangkatnya dengan kesungguhan."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Perhatikan perawatan kain dan sikap kami saat mengangkatnya.",
+    "pembahasan": "Luka kain mengias kerusakan yang dijahit. Tindakan merapikan dan mengangkat dengan hati utuh menunjukkan penghargaan dan kesungguhan, bukan anjuran membuang bendera lama.",
+    "strategy": "Tautkan penafsiran kias dengan tindakan nyata dalam teks.",
+    "check": "A, C, D memiliki bukti; B bertentangan dengan upaya perawatan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Jalan Setelah Banjir\nLumpur menutup garis jalan,\nwarga datang membawa sapu dan sekop.\nSatu halaman bersih, harapan pun bertunas,\nkami berpindah ke rumah berikutnya.",
+    "pertanyaan": "Pilih semua pernyataan yang tepat tentang puisi tersebut.",
+    "options": [
+      "Warga menunggu lumpur hilang tanpa bertindak.",
+      "'Harapan bertunas' menggambarkan tumbuhnya keyakinan keadaan akan membaik.",
+      "Kerja bersama ditunjukkan oleh warga yang membawa alat dan membersihkan rumah bergiliran.",
+      "Larik terakhir menyatakan seluruh pekerjaan sudah selesai."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Bedakan kemajuan sebagian pekerjaan dengan selesainya seluruh pekerjaan.",
+    "pembahasan": "Harapan bertunas ialah keyakinan yang mulai tumbuh ketika hasil kerja terlihat. Warga bekerja bersama dan masih melanjutkan ke rumah lain, sehingga belum seluruhnya selesai.",
+    "strategy": "Pisahkan makna simbol, bukti tindakan, dan batas informasi.",
+    "check": "B dan C sesuai; A meniadakan tindakan, D melampaui informasi akhir."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Di Depan Mikrofon\nNamaku dipanggil, lututku bergetar,\nkertas puisi berdesir di tangan.\nKutatap teman yang mengangguk pelan,\nsuaraku menemukan jalan keluar.",
+    "pertanyaan": "Pilih semua simpulan yang didukung oleh puisi.",
+    "options": [
+      "Aku semula gugup saat hendak tampil.",
+      "Anggukan teman dapat dipahami sebagai dukungan.",
+      "Pada akhir puisi aku mulai mampu bersuara.",
+      "Aku meninggalkan tempat tanpa pernah mencoba membaca."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "clue": "Urutkan tanda tubuh, tindakan teman, lalu perubahan suara.",
+    "pembahasan": "Lutut bergetar dan kertas berdesir menandai kegugupan. Anggukan memberi dukungan, disusul suara yang menemukan jalan keluar, yaitu mulai terdengar.",
+    "strategy": "Bangun simpulan dari urutan bukti, bukan dugaan di luar teks.",
+    "check": "A, B, C sesuai perkembangan penampilan; D berlawanan dengan larik akhir."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Benih dalam Kaleng\nKaleng biskuit tak lagi berisi remah,\nkami memberinya tanah dan benih.\nDari barang yang nyaris terlupa,\ntumbuh kebun mungil di ambang jendela.",
+    "pertanyaan": "Pilih semua pesan yang paling langsung didukung puisi.",
+    "options": [
+      "Semua tanaman hanya bisa hidup di kaleng biskuit.",
+      "Barang bekas harus selalu disimpan tanpa diubah.",
+      "Kaleng baru lebih baik daripada semua pot.",
+      "Kreativitas dapat memberi kegunaan baru pada barang bekas."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Pikirkan perubahan fungsi kaleng tanpa membuat aturan yang berlaku untuk semua benda.",
+    "pembahasan": "Kaleng yang sebelumnya berisi biskuit dimanfaatkan sebagai wadah tanam. Puisi mendukung pemanfaatan kreatif, bukan aturan mutlak tentang semua tanaman atau perbandingan semua wadah.",
+    "strategy": "Tolak generalisasi yang lebih luas daripada bukti puisi.",
+    "check": "D satu-satunya pesan yang terdukung; bentuk MA tetap memungkinkan hanya satu jawaban benar."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Peta untuk Tamu\nKugambar jalan menuju balai,\nkuberi tanda pada pohon asem.\nPeta kecil menjadi jembatan,\ntamu tersenyum tiba sebelum senja.",
+    "pertanyaan": "Tentukan apakah setiap penafsiran Didukung atau Tidak didukung oleh puisi.",
+    "options": [
+      "Peta membantu tamu menemukan tujuan.",
+      "Pohon asem dipakai sebagai penanda arah.",
+      "Jembatan pada puisi pasti terbuat dari beton.",
+      "Tamu baru tiba sesudah malam larut."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Didukung",
+      "Tidak didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Jembatan dapat bermakna penghubung, sedangkan waktu kedatangan disebut langsung.",
+    "pembahasan": "Peta menjadi penghubung yang membantu perjalanan, dengan pohon asem sebagai penanda. Tidak disebut jembatan beton; tamu tiba sebelum senja, bukan larut malam.",
+    "strategy": "Periksa dua bukti tersurat dan bedakan kias dari benda nyata.",
+    "check": "Pola 2/2; kepastian bahan beton tidak memiliki dasar."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Gelas Retak\nKusenggol gelas hingga retak,\nsejenak kata-kataku bersembunyi.\n'Aku yang menyenggolnya,' ucapku,\nAyah mengajakku membersihkan lantai.",
+    "pertanyaan": "Kelompokkan pernyataan berikut sebagai Sesuai atau Tidak sesuai dengan puisi.",
+    "options": [
+      "Tokoh aku sempat ragu untuk berbicara.",
+      "Tokoh aku akhirnya mengakui tindakannya.",
+      "Ayah melibatkan aku dalam membersihkan akibat kejadian.",
+      "Kata-kata bersembunyi berarti gelas disimpan di lemari."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Perhatikan urutan diam sejenak, mengaku, lalu membersihkan.",
+    "pembahasan": "Kata-kata bersembunyi mengias keraguan berbicara. Pengakuan diucapkan jelas dan ayah mengajak membersihkan lantai. Tidak ada tindakan menyimpan gelas di lemari.",
+    "strategy": "Pisahkan peristiwa nyata dari ungkapan tentang keadaan batin.",
+    "check": "Pola 3/1; penafsiran lemari tidak berkaitan dengan kias kata-kata."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pesan dari Pantai\nOmbak mengantar botol ke pasir,\nkami memungutnya bersama bungkus makanan.\nPantai bukan keranjang raksasa,\nkami pulang membawa sampah ke tempatnya.",
+    "pertanyaan": "Tentukan apakah penafsiran berikut Tepat atau Tidak tepat berdasarkan puisi.",
+    "options": [
+      "Puisi mengajak menjaga pantai dengan membawa sampah ke tempatnya.",
+      "Keranjang raksasa berarti pantai memang disediakan untuk membuang sampah.",
+      "Tokoh kami hanya memandangi sampah tanpa bertindak.",
+      "Ombak meminta manusia membuang botol ke laut."
+    ],
+    "categories": [
+      "Tepat",
+      "Tidak tepat"
+    ],
+    "answers": [
+      "Tepat",
+      "Tidak tepat",
+      "Tidak tepat",
+      "Tidak tepat"
+    ],
+    "clue": "Perhatikan kata 'bukan' dan tindakan nyata tokoh kami.",
+    "pembahasan": "Pantai bukan keranjang raksasa menolak anggapan pantai sebagai tempat sampah. Tokoh memungut dan membawa sampah; ombak mengantar botol tidak berarti meminta pembuangan sampah.",
+    "strategy": "Gunakan kata penyangkalan dan tindakan tokoh untuk menguji tafsir.",
+    "check": "Pola 1/3; hanya pilihan A mempertahankan arah pesan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua Suara\nAku ingin merah, kau ingin biru,\nmeja rapat sempat menjadi batu.\nKita dengarkan alasan bergantian,\nakhirnya ungu lahir di kertas hiasan.",
+    "pertanyaan": "Nilai setiap pernyataan sebagai Didukung atau Tidak didukung oleh puisi.",
+    "options": [
+      "Kata batu melukiskan pembicaraan yang sempat buntu.",
+      "Warna ungu dipilih sebelum ada perbedaan pendapat.",
+      "Mendengarkan alasan membantu mencapai kesepakatan.",
+      "Kesepakatan terjadi karena salah satu tokoh berhenti mendengarkan."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Tidak didukung",
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Perhatikan perbedaan awal, proses mendengar, dan hasil akhirnya.",
+    "pembahasan": "Meja menjadi batu mengias kebuntuan pembicaraan. Setelah saling mendengar, kedua tokoh memilih hasil bersama yang digambarkan melalui ungu; bukan berhenti mendengarkan.",
+    "strategy": "Susun urutan konflik, proses penyelesaian, dan hasil.",
+    "check": "Pola 2/2; akhir ditandai kata akhirnya, bukan pilihan sejak awal."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lentera di Pos Ronda\n(1) Malam pertama, kursi sebelah tetap kosong.\n(2) Lentera kecil menggigil di ujung meja.\n(3) Lalu tetangga datang membawa termos dan cerita.\n(4) Nyala yang sama kini terasa seluas halaman.\n(5) Kami bergiliran menjaga sampai ayam bersuara.",
+    "pertanyaan": "Penafsiran yang paling kuat tentang perubahan makna lentera dari larik (2) ke (4) adalah ....",
+    "options": [
+      "Lentera membesar secara fisik setelah terkena air termos.",
+      "Lentera mula-mula menegaskan kesepian, lalu menjadi lambang kehangatan kebersamaan.",
+      "Lentera menunjukkan malam makin berbahaya sehingga semua orang pergi.",
+      "Lentera membuktikan penjagaan berakhir sebelum tetangga datang."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Nyala dinyatakan tetap sama. Apa yang berubah setelah tetangga datang?",
+    "pembahasan": "Kursi kosong dan lentera menggigil membangun kesan sepi. Setelah tetangga datang, nyala yang sama terasa luas: perubahan pengalaman batin karena kebersamaan, ditegaskan oleh penjagaan bergiliran.",
+    "strategy": "Bandingkan simbol sebelum dan sesudah titik perubahan dengan mempertahankan fakta nyala yang sama.",
+    "check": "B menjelaskan dua tahap dan bukti sosial; A mengabaikan nyala yang sama, C dan D menyalahi akhir."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Payung Terlipat\n(1) Sejak bertengkar, kami memilih tepi bangku berbeda.\n(2) Payung di tasku menjadi pagar yang tak tampak.\n(3) Hujan turun saat gerbang sekolah ditutup.\n(4) Kubuka payung dan kugeser langkah mendekat.\n(5) Di bawah lingkar kecil itu, maaf mulai terdengar.",
+    "pertanyaan": "Pasangan bukti dan simpulan manakah yang paling tepat menjelaskan perubahan hubungan kedua tokoh?",
+    "options": [
+      "Larik (1) dan (3): pertengkaran selesai karena gerbang ditutup tanpa tindakan tokoh.",
+      "Larik (2) dan (3): payung merupakan pagar sekolah yang rusak diterpa hujan.",
+      "Larik (3) dan (5): kedua tokoh tetap bermusuhan karena lingkar payung membatasi ruang.",
+      "Larik (2), (4), dan (5): penghalang batin berubah menjadi kesempatan berdamai melalui tindakan mendekat."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan perubahan fungsi payung, dari berada dalam tas menjadi dibuka untuk berbagi.",
+    "pembahasan": "Pagar tak tampak menyimbolkan jarak batin setelah pertengkaran. Membuka payung dan mendekat mengubah benda itu menjadi ruang berbagi, diikuti maaf. Hujan hanya menjadi pemicu kesempatan, bukan penyelesai tanpa tindakan.",
+    "strategy": "Tautkan simbol awal, tindakan pengubah, dan hasil hubungan.",
+    "check": "D memakai tiga bukti berurutan; pilihan lain salah menafsirkan pagar atau menghapus peran tindakan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panggung dari Peti\n(1) Peti-peti tua menumpuk di gudang balai.\n(2) 'Tak ada panggung,' keluh kami, suara mengecil.\n(3) Kami menyusun peti, memasang papan, menguji penyangga.\n(4) Sore itu cerita berdiri di atas barang terlupa.\n(5) Tepuk tangan mengisi ruang yang tadi penuh keluh.",
+    "pertanyaan": "Bagaimana larik (4) menghubungkan simbol benda dengan perubahan suasana puisi?",
+    "options": [
+      "Peti yang semula terabaikan menjadi sarana berkarya, sehingga keluhan berubah menjadi kegembiraan bersama.",
+      "Peti yang tua membuktikan pertunjukan pasti gagal meski mendapat tepuk tangan.",
+      "Cerita berdiri berarti semua pemain dilarang bergerak selama pertunjukan.",
+      "Barang terlupa melambangkan keinginan meninggalkan balai tanpa menyelesaikan masalah."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bandingkan fungsi peti pada awal dan akhir, lalu cocokkan dengan keluh serta tepuk tangan.",
+    "pembahasan": "Peti awalnya hanya menumpuk. Kerja kreatif dan pengujian penyangga menjadikannya panggung, sehingga cerita berdiri mengias terwujudnya pertunjukan. Keluhan berganti tepuk tangan karena solusi bersama itu.",
+    "strategy": "Lacak perubahan fungsi benda dan dua penanda suasana yang berlawanan.",
+    "check": "A mengintegrasikan larik (1), (3), (4), (5); pilihan lain tidak sesuai hasil pertunjukan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jejak pada Draf\n(1) Kertas pidatoku penuh coretan merah.\n(2) Semula kulihatnya sebagai duri di setiap kata.\n(3) Kubaca catatan: 'Beri contoh agar maksudmu terang.'\n(4) Kutambah kisah nyata, kuhapus kalimat yang berputar.\n(5) Kini merah itu peta, bukan luka.",
+    "pertanyaan": "Simpulan terbaik tentang perubahan sikap aku terhadap coretan merah adalah ....",
+    "options": [
+      "Aku menganggap kritik berguna hanya setelah semua coretan merah dihapus.",
+      "Aku memutuskan bahwa pidato tidak memerlukan contoh nyata.",
+      "Aku beralih dari merasa tersakiti menjadi melihat koreksi sebagai petunjuk perbaikan.",
+      "Aku menerima koreksi dengan menyalin seluruh pidato orang lain."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Hubungkan pasangan duri–luka dengan peta serta tindakan revisi di antaranya.",
+    "pembahasan": "Duri dan luka menggambarkan respons awal yang merasa tersakiti. Setelah membaca saran dan merevisi, aku melihat merah sebagai peta, yakni petunjuk. Perubahan pemaknaan ditopang tindakan konkret menambah contoh dan menyederhanakan kalimat.",
+    "strategy": "Bandingkan dua simbol untuk objek yang sama dan cari bukti yang menjembataninya.",
+    "check": "C mencakup awal, proses, dan akhir; tidak ada penghapusan semua coretan atau penyalinan pidato."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jendela Rumah Baru\n(1) Kardus menutup separuh cahaya kamar.\n(2) Nama jalan terasa asing di lidah.\n(3) Dari pagar, seorang anak menawarkan bibit cabai.\n(4) Kami menanamnya sambil bertukar nama.\n(5) Jendela yang sama kini menghadap kemungkinan.",
+    "pertanyaan": "Apa makna akhir puisi yang paling didukung oleh rangkaian lariknya?",
+    "options": [
+      "Semua masalah di rumah baru sudah selesai setelah bibit diberikan.",
+      "Kamar berubah arah karena tanaman cabai tumbuh terlalu tinggi.",
+      "Tokoh tidak lagi memerlukan teman setelah mengenal nama jalan.",
+      "Pertemanan awal membuat tempat yang asing mulai terasa memberi harapan."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Akhir menyebut kemungkinan, bukan jaminan bahwa semua persoalan selesai.",
+    "pembahasan": "Kardus dan nama jalan yang asing menandai belum akrabnya tempat baru. Menanam sambil bertukar nama membuka hubungan sosial. Jendela menghadap kemungkinan menyimbolkan pandangan yang lebih penuh harapan, bukan kepastian semua masalah tuntas.",
+    "strategy": "Gabungkan latar asing, peristiwa perjumpaan, dan batas makna simbol akhir.",
+    "check": "D sesuai perubahan terbatas yang dialami; A terlalu mutlak, B harfiah, C bertentangan dengan pertemanan."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Simpul Tali Sepatu\n(1) Aba-aba lomba belum juga kudengar jelas.\n(2) Takut kalah mengikat kakiku lebih kuat daripada tali.\n(3) Kulihat Nisa jatuh di tikungan pertama.\n(4) Kulepas hitungan peringkat, kuulurkan tangan.\n(5) Garis akhir terasa jauh, tetapi hatiku tidak tertinggal.",
+    "pertanyaan": "Makna larik (5) yang paling sesuai jika dikaitkan dengan larik (2)–(4) adalah ....",
+    "options": [
+      "Tokoh merasa pasti menang karena Nisa sudah jatuh.",
+      "Tokoh mungkin tertunda mencapai finis, tetapi merasa telah memilih kepedulian daripada hanya mengejar peringkat.",
+      "Tokoh kehilangan keberanian dan berhenti peduli pada peserta lain.",
+      "Tokoh menganggap menolong hanya berguna jika memperoleh hadiah."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Apa yang dilepaskan tokoh, dan tindakan apa yang dipilihnya setelah itu?",
+    "pembahasan": "Awalnya tokoh dibebani takut kalah. Ketika Nisa jatuh, ia melepaskan fokus pada peringkat dan menolong. Hati tidak tertinggal menyiratkan nilai kepedulian tetap terjaga, meskipun kemajuan menuju finis tertunda.",
+    "strategy": "Bedakan keberhasilan peringkat dari keberhasilan menjaga nilai kemanusiaan berdasarkan tindakan.",
+    "check": "B tidak memastikan hasil lomba yang tidak disebutkan; A dan D menambahkan motif hadiah."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sungai yang Mulai Terlihat\n(1) Pagi dulu, sungai memakai mantel plastik.\n(2) Kami menutup hidung saat melewati jembatan.\n(3) Berpekan-pekan warga memilah, mengangkut, dan berjaga.\n(4) Kini batu dasarnya mulai terlihat.\n(5) Sungai menarik napas, tetapi satu kantong masih tersangkut akar.",
+    "pertanyaan": "Pilih semua penafsiran yang didukung oleh hubungan simbol, tindakan, dan perubahan keadaan dalam puisi.",
+    "options": [
+      "Mantel plastik mengias sampah yang menutupi sungai dan berkaitan dengan keadaan tidak nyaman pada awal puisi.",
+      "Batu dasar yang mulai terlihat menunjukkan kemajuan setelah upaya warga, bukan bukti bahwa seluruh masalah sudah tuntas.",
+      "Larik terakhir mengubah suasana menjadi penuh harapan sekaligus mengingatkan perlunya melanjutkan perawatan.",
+      "Sungai menarik napas membuktikan air telah pasti aman diminum langsung."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "clue": "Perhatikan pembatas 'mulai' dan keberadaan satu kantong pada akhir.",
+    "pembahasan": "Mantel plastik melukiskan lapisan sampah. Upaya warga mendahului perbaikan yang tampak pada dasar sungai, tetapi sisa kantong membatasi kesimpulan: ada harapan dan pekerjaan lanjutan. Personifikasi menarik napas bukan hasil uji keamanan air.",
+    "strategy": "Gabungkan citraan awal, tindakan berulang, hasil sementara, dan rincian penyangkal ketuntasan.",
+    "check": "A, B, C memiliki bukti lintas larik; D menarik kepastian kesehatan yang tidak disediakan teks."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Bunyi di Balik Pintu\n(1) Semula ketukan tongkat dari rumah sebelah terasa mengganggu.\n(2) Kututup jendela, kubiarkan sore menjadi tembok.\n(3) Ibu berkata, Pak Wira sedang belajar berjalan lagi.\n(4) Esok kubuka pintu dan kutawarkan mengantar belanja.\n(5) Ketukan itu tetap sama, tetapi kini kudengar keberanian.",
+    "pertanyaan": "Pilih semua simpulan yang paling kuat berdasarkan bukti puisi.",
+    "options": [
+      "Perubahan suasana terjadi karena bunyi tongkat berhenti sama sekali.",
+      "Tembok pada larik (2) melambangkan sikap menutup diri sebelum aku memahami keadaan tetangga.",
+      "Menawarkan bantuan menunjukkan pemahaman baru diwujudkan dalam tindakan.",
+      "Larik (5) memastikan Pak Wira sudah pulih sepenuhnya dan tidak memerlukan tongkat."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Bunyi dinyatakan tetap sama; yang berubah adalah pengetahuan dan sikap pendengar.",
+    "pembahasan": "Menutup jendela dan sore menjadi tembok menggambarkan penolakan awal. Penjelasan ibu mengubah pemahaman, lalu aku membuka pintu dan menawarkan bantuan. Keberanian ialah makna baru bunyi yang sama, bukan kepastian pulih total.",
+    "strategy": "Pisahkan perubahan objek dari perubahan penilaian tokoh, lalu periksa tindakan buktinya.",
+    "check": "B dan C didukung larik (2)–(4); A serta D menyalahi keberlanjutan bunyi tongkat."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Satu Lampu di Aula\n(1) Ketika listrik padam, naskah kami kehilangan jalan.\n(2) Satu lampu baterai dinyalakan di tengah lingkaran.\n(3) Kami membagi peran dan bergantian mendekat untuk membaca.\n(4) Gelap belum pergi, tetapi cerita kembali berjalan.\n(5) Selesai latihan, lampu kecil itu kami simpan bersama naskah.",
+    "pertanyaan": "Kelompokkan setiap penafsiran sebagai Didukung atau Tidak didukung oleh hubungan antarlarik dalam puisi.",
+    "options": [
+      "Naskah kehilangan jalan menggambarkan latihan yang sempat terhambat akibat padamnya listrik.",
+      "Lampu berfungsi nyata sebagai penerangan sekaligus dapat melambangkan jalan keluar melalui kerja bersama.",
+      "Cerita kembali berjalan menunjukkan kegiatan dapat dilanjutkan meskipun keadaan belum sepenuhnya pulih.",
+      "Larik (4) membuktikan listrik aula sudah menyala normal sebelum latihan berlanjut."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Didukung",
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Baca 'gelap belum pergi' bersama pembagian peran dan penggunaan satu lampu.",
+    "pembahasan": "Padamnya listrik menghambat latihan. Lampu membantu membaca secara nyata, sedangkan berbagi giliran menjadikannya bagian solusi bersama. Cerita kembali berjalan berarti latihan berlanjut dalam keterbatasan; gelap belum pergi menyangkal listrik sudah normal.",
+    "strategy": "Periksa fungsi literal dan simbolis benda dengan bukti tindakan serta pembatas pada larik akhir.",
+    "check": "Pola 3/1; tiga tafsir pertama saling melengkapi, sedangkan pilihan D bertentangan dengan larik (4)."
+  },
+  {
+    "topic": "Bahasa kias dan puisi",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tunas di Tunggul\n(1) Pohon peneduh tumbang setelah badai.\n(2) Halaman sekolah terasa kehilangan payung.\n(3) Kami menanam tiga bibit di dekat tunggul.\n(4) Panas siang belum berkurang, tetapi jadwal menyiram terpasang.\n(5) Di papan jadwal itu, teduh masa depan mulai ditulis.",
+    "pertanyaan": "Tentukan apakah setiap simpulan Didukung atau Tidak didukung oleh perpaduan bukti dan simbol dalam puisi.",
+    "options": [
+      "Payung pada larik (2) berarti alat hujan milik sekolah hilang diterbangkan badai.",
+      "Perubahan dari kehilangan menuju harapan ditunjukkan oleh penanaman bibit dan jadwal perawatan.",
+      "Larik (4) menunjukkan ketiga bibit langsung menghasilkan keteduhan sebesar pohon lama.",
+      "Teduh masa depan menghubungkan harapan dengan tanggung jawab merawat, bukan hasil yang sudah tercapai."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Tidak didukung",
+      "Didukung",
+      "Tidak didukung",
+      "Didukung"
+    ],
+    "clue": "Bedakan kehilangan peneduh, tindakan merawat, dan manfaat yang masih diharapkan.",
+    "pembahasan": "Payung adalah kias bagi pohon peneduh, bukan alat hujan. Bibit dan jadwal menyiram menandai usaha terencana yang memberi harapan. Karena panas belum berkurang, teduh masa depan merupakan manfaat yang sedang diupayakan, belum hasil seketika.",
+    "strategy": "Lacak simbol kehilangan, bukti tindakan, dan penanda waktu untuk membatasi simpulan.",
+    "check": "Pola 2/2; B dan D didukung lintas larik, A membaca kias secara harfiah, C menyalahi panas yang belum berkurang."
+  }
+]

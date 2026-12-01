@@ -1,0 +1,3308 @@
+{
+  "topik": "Tokoh dan perasaan",
+  "tanggal": "2026-12-01",
+  "metode": "Telaah ulang independen terhadap seluruh 40 stimulus, pertanyaan, kunci dan 160 opsi. Audit penyusun dibaca sebagai pembanding, bukan dasar kelulusan. Bukti opsi ditulis ulang dari teks. HOTS dinilai dari operasi yang diperlukan, bukan verba pertanyaan atau format kompleks. Ini audit kualitatif berbantuan AI, bukan panel pakar atau validasi psikometrik.",
+  "referensi": {
+    "berkas_dibaca": [
+      "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2-tokoh.json",
+      "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/audit2-tokoh.json",
+      "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/references2-tokoh.json",
+      "TKA_TryOn/AGENTS.md"
+    ],
+    "fetch_independen": false,
+    "batasan": "Klaim HTTP parent dalam references hanya laporan sumber lokal; artifact parent tidak diverifikasi ulang. Tidak mengklaim membaca artikel web langsung. Semua stimulus diperlakukan sebagai rekaan asesmen."
+  },
+  "temuan_umum": [
+    "Kunci sumber dapat dipertahankan seluruhnya; masalah utama ialah kedalaman operasi, bukan salah kunci.",
+    "Soal 13 dan 17 mengulang alasan eksplisit tokoh; 24, 27, 28 dan 30 memuat banyak parafrasa lokal. Klaim HOTS penuh sumber tidak diterima tanpa revisi tugas dan opsi.",
+    "Soal 37 juga dominan pengulangan dialog, sehingga direvisi meskipun tidak disebut khusus dalam permintaan.",
+    "Banyak pengecoh sumber memakai selalu, pasti, semua atau niat jahat tanpa dukungan. Pengecoh tersebut dapat dieliminasi cepat; revisi prioritas menggunakan tafsir tandingan yang lebih dekat dengan bukti.",
+    "Item 2 tidak konsisten Din/Dini. Din mungkin sapaan pendek, bukan pasti salah eja; untuk kejelasan final diseragamkan menjadi Dini.",
+    "Kesulitan MUDAH/SEDANG/SULIT dipertahankan sebagai kuota editorial, belum terbukti secara empiris. Sejumlah soal SULIT tetap relatif mudah karena pengecoh ekstrem; tidak diklaim telah terkalibrasi.",
+    "Penafsiran kecewa pada item 11 bersifat inferensial: menyimpan sertifikat tanpa memotret bukan bukti tunggal yang memastikan kecewa. Kunci paling kuat hanya bila dibaca bersama konteks hasil dan usaha perbaikan.",
+    "Audit penyusun menyatakan 17 field per soal, tetapi sumber aktual memiliki 16 field; final mempertahankan 16 field tanpa menambah field demi menyesuaikan klaim audit."
+  ],
+  "individual40": [
+    {
+      "nomor": 1,
+      "temuan": "Inferensi emosi dekat; layak non-HOTS.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Menghubungkan senyum dan kepastian tetap sekolah dengan lega-gembira.",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "A",
+      "kunci_final": "A",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Menghubungkan senyum dan kepastian tetap sekolah dengan lega-gembira."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "lega dan gembira",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Akhirnya aku bisa tetap sekolah' menjelaskan lega; senyum dan pelukan mendukung gembira."
+        },
+        {
+          "huruf": "B",
+          "teks": "malu dan jengkel",
+          "putusan": "Salah",
+          "bukti_spesifik": "Memeluk ibu dan tersenyum tidak mendukung jengkel; tidak ada upaya menyembunyikan diri karena malu."
+        },
+        {
+          "huruf": "C",
+          "teks": "kecewa dan pasrah",
+          "putusan": "Salah",
+          "bukti_spesifik": "Kepastian sekolah dan senyum berlawanan dengan kecewa-pasrah."
+        },
+        {
+          "huruf": "D",
+          "teks": "curiga dan takut",
+          "putusan": "Salah",
+          "bukti_spesifik": "Membaca nama berulang dapat berarti memastikan kabar, tetapi pelukan dan senyum lebih mendukung bahagia daripada curiga-takut."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Menghubungkan senyum dan kepastian tetap sekolah dengan lega-gembira."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Senyum, pelukan, dan kepastian tetap sekolah menunjukkan kegembiraan sekaligus kelegaan.",
+              "Tidak ada penolakan atau kejengkelan terhadap pengumuman.",
+              "Kepastian melanjutkan sekolah justru mengakhiri kekhawatiran.",
+              "Membaca ulang nama tidak cukup menjadi bukti kecurigaan ketika disertai senyum dan pelukan."
+            ],
+            "after": [
+              "'Akhirnya aku bisa tetap sekolah' menjelaskan lega; senyum dan pelukan mendukung gembira.",
+              "Memeluk ibu dan tersenyum tidak mendukung jengkel; tidak ada upaya menyembunyikan diri karena malu.",
+              "Kepastian sekolah dan senyum berlawanan dengan kecewa-pasrah.",
+              "Membaca nama berulang dapat berarti memastikan kabar, tetapi pelukan dan senyum lebih mendukung bahagia daripada curiga-takut."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Menghubungkan senyum dan kepastian tetap sekolah dengan lega-gembira. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 2,
+      "temuan": "Din pada dialog berbeda dari Dini di petunjuk; normalisasi nama, bukan perubahan konstruk.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Mengenali kepedulian melalui berbagi bekal.",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "B",
+      "kunci_final": "B",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Mengenali kepedulian melalui berbagi bekal."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "suka memerintah",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Nanti kita cari tempat duduk' merupakan ajakan setelah berbagi, bukan bukti pola memerintah."
+        },
+        {
+          "huruf": "B",
+          "teks": "peduli kepada teman",
+          "putusan": "Benar",
+          "bukti_spesifik": "Sela membagi roti ketika uang bekal temannya tertinggal; kebutuhan makan ditanggapi langsung."
+        },
+        {
+          "huruf": "C",
+          "teks": "gemar mencari pujian",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Tidak memanggil teman-teman untuk menonton' melemahkan pencarian pujian."
+        },
+        {
+          "huruf": "D",
+          "teks": "mudah tersinggung",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tidak ada respons tersinggung; Sela justru menawarkan separuh roti."
+        }
+      ],
+      "revisi": {
+        "status": "Normalisasi nama dan dokumentasi",
+        "perubahan": [
+          {
+            "field": "stimulus",
+            "before": "“Kau belum makan, Din?” tanya Sela.\n“Uang bekalku tertinggal.”\nSela membagi rotinya menjadi dua. “Ambil separuh. Nanti kita cari tempat duduk.” Ia tidak memanggil teman-teman untuk menonton.",
+            "after": "“Kau belum makan, Dini?” tanya Sela.\n“Uang bekalku tertinggal.”\nSela membagi rotinya menjadi dua. “Ambil separuh. Nanti kita cari tempat duduk.” Ia tidak memanggil teman-teman untuk menonton."
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Mengenali kepedulian melalui berbagi bekal."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Ajakan mencari tempat duduk bukan bukti suka memerintah.",
+              "Membagi makanan menanggapi kebutuhan Dini menunjukkan kepedulian.",
+              "Sela tidak mengundang perhatian orang lain.",
+              "Tidak ada ucapan atau tindakan tersinggung."
+            ],
+            "after": [
+              "'Nanti kita cari tempat duduk' merupakan ajakan setelah berbagi, bukan bukti pola memerintah.",
+              "Sela membagi roti ketika uang bekal temannya tertinggal; kebutuhan makan ditanggapi langsung.",
+              "'Tidak memanggil teman-teman untuk menonton' melemahkan pencarian pujian.",
+              "Tidak ada respons tersinggung; Sela justru menawarkan separuh roti."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Mengenali kepedulian melalui berbagi bekal. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 3,
+      "temuan": "Tanda fisiologis dan pengalaman pertama cukup langsung.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Menafsirkan telapak tangan basah saat membayangkan penonton.",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "C",
+      "kunci_final": "C",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Menafsirkan telapak tangan basah saat membayangkan penonton."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "bosan karena terlalu sering berpidato",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Pertama kali' membantah terlalu sering berpidato."
+        },
+        {
+          "huruf": "B",
+          "teks": "marah karena kakaknya tidak hadir",
+          "putusan": "Salah",
+          "bukti_spesifik": "Surat meminta latihan malam, bukan mengeluhkan kakak absen."
+        },
+        {
+          "huruf": "C",
+          "teks": "gugup menghadapi penampilan pertama",
+          "putusan": "Benar",
+          "bukti_spesifik": "Ratusan mata memicu telapak basah meskipun naskah siap; gugup paling cocok."
+        },
+        {
+          "huruf": "D",
+          "teks": "bangga karena sudah menang lomba",
+          "putusan": "Salah",
+          "bukti_spesifik": "Pidato masih besok dan tidak ada kemenangan lomba."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Menafsirkan telapak tangan basah saat membayangkan penonton."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Pidato itu justru pengalaman pertama, bukan kegiatan yang berulang.",
+              "Surat berisi permintaan latihan, bukan kemarahan atas ketidakhadiran.",
+              "Bayangan penonton dan telapak tangan basah menunjukkan kegugupan.",
+              "Tidak ada hasil perlombaan atau kemenangan dalam surat."
+            ],
+            "after": [
+              "'Pertama kali' membantah terlalu sering berpidato.",
+              "Surat meminta latihan malam, bukan mengeluhkan kakak absen.",
+              "Ratusan mata memicu telapak basah meskipun naskah siap; gugup paling cocok.",
+              "Pidato masih besok dan tidak ada kemenangan lomba."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Menafsirkan telapak tangan basah saat membayangkan penonton. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 4,
+      "temuan": "Pemahaman langsung terhadap tindakan jujur.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Mengenali pilihan mengembalikan hak orang lain.",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "D",
+      "kunci_final": "D",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Mengenali pilihan mengembalikan hak orang lain."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "ceroboh",
+          "putusan": "Salah",
+          "bukti_spesifik": "Dompet ditemukan, bukan hilang akibat kecerobohan Nara."
+        },
+        {
+          "huruf": "B",
+          "teks": "pemarah",
+          "putusan": "Salah",
+          "bukti_spesifik": "Keinginan membeli buku tidak disertai kemarahan."
+        },
+        {
+          "huruf": "C",
+          "teks": "pemalu",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menyerahkan dompet ke petugas bukan bukti malu menghadapi orang."
+        },
+        {
+          "huruf": "D",
+          "teks": "jujur",
+          "putusan": "Benar",
+          "bukti_spesifik": "Seluruh isi diserahkan meski ingin buku; tidak mengambil hak pemilik mendukung jujur."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Mengenali pilihan mengembalikan hak orang lain."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Penemuan dompet tidak berarti Nara ceroboh.",
+              "Tidak ada ungkapan kemarahan.",
+              "Menyerahkan barang temuan bukan penanda rasa malu.",
+              "Ia tidak mengambil uang meskipun menginginkan buku baru."
+            ],
+            "after": [
+              "Dompet ditemukan, bukan hilang akibat kecerobohan Nara.",
+              "Keinginan membeli buku tidak disertai kemarahan.",
+              "Menyerahkan dompet ke petugas bukan bukti malu menghadapi orang.",
+              "Seluruh isi diserahkan meski ingin buku; tidak mengambil hak pemilik mendukung jujur."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Mengenali pilihan mengembalikan hak orang lain. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 5,
+      "temuan": "Simbol sederhana penantian; tidak otomatis HOTS karena puisi.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Memahami cangkir dan respons pada bus sebagai persiapan menyambut.",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "A",
+      "kunci_final": "A",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Memahami cangkir dan respons pada bus sebagai persiapan menyambut."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "rindu dan menanti",
+          "putusan": "Benar",
+          "bukti_spesifik": "Dua cangkir, kabar kepulangan dan lari ke teras menunjukkan rindu menanti."
+        },
+        {
+          "huruf": "B",
+          "teks": "jengkel dan menolak",
+          "putusan": "Salah",
+          "bukti_spesifik": "Persiapan cangkir tidak mendukung penolakan tamu yang ditunggu."
+        },
+        {
+          "huruf": "C",
+          "teks": "takut dan menghindar",
+          "putusan": "Salah",
+          "bukti_spesifik": "Mendekati teras setiap bus terdengar bukan menghindari pertemuan."
+        },
+        {
+          "huruf": "D",
+          "teks": "acuh dan melupakan",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menempel kabar di pintu dan memeriksa bus menunjukkan perhatian, bukan melupakan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Memahami cangkir dan respons pada bus sebagai persiapan menyambut."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Menyiapkan cangkir serta berlari menyambut kemungkinan kedatangan menandakan penantian penuh rindu.",
+              "Aku lirik justru menyiapkan penyambutan.",
+              "Berlari ke teras menunjukkan keinginan bertemu, bukan menghindar.",
+              "Kabar yang ditempel dan perhatian pada bus bertentangan dengan sikap acuh."
+            ],
+            "after": [
+              "Dua cangkir, kabar kepulangan dan lari ke teras menunjukkan rindu menanti.",
+              "Persiapan cangkir tidak mendukung penolakan tamu yang ditunggu.",
+              "Mendekati teras setiap bus terdengar bukan menghindari pertemuan.",
+              "Menempel kabar di pintu dan memeriksa bus menunjukkan perhatian, bukan melupakan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Memahami cangkir dan respons pada bus sebagai persiapan menyambut. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 6,
+      "temuan": "Watak langsung dari respons gagal.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Mengenali ketekunan pada perbaikan percobaan.",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "B",
+      "kunci_final": "B",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Mengenali ketekunan pada perbaikan percobaan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "ingin selalu dipuji",
+          "putusan": "Salah",
+          "bukti_spesifik": "Bayu meminta meja praktik, bukan pujian dari guru."
+        },
+        {
+          "huruf": "B",
+          "teks": "pantang menyerah",
+          "putusan": "Benar",
+          "bukti_spesifik": "Dua kegagalan diikuti pemeriksaan kabel dan rencana esok, menunjukkan tidak menyerah."
+        },
+        {
+          "huruf": "C",
+          "teks": "enggan belajar",
+          "putusan": "Salah",
+          "bukti_spesifik": "Membuka panduan adalah belajar dari kesalahan, bertentangan dengan enggan belajar."
+        },
+        {
+          "huruf": "D",
+          "teks": "tidak bertanggung jawab",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menandai salah kabel dan meminta izin meja justru mendukung tanggung jawab praktik."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Mengenali ketekunan pada perbaikan percobaan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Tidak ada permintaan pujian.",
+              "Mencari kesalahan dan merencanakan percobaan berikutnya menunjukkan ketekunan.",
+              "Membuka panduan justru tindakan belajar.",
+              "Ia memeriksa kesalahan dan meminta izin penggunaan meja."
+            ],
+            "after": [
+              "Bayu meminta meja praktik, bukan pujian dari guru.",
+              "Dua kegagalan diikuti pemeriksaan kabel dan rencana esok, menunjukkan tidak menyerah.",
+              "Membuka panduan adalah belajar dari kesalahan, bertentangan dengan enggan belajar.",
+              "Menandai salah kabel dan meminta izin meja justru mendukung tanggung jawab praktik."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Mengenali ketekunan pada perbaikan percobaan. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 7,
+      "temuan": "Dua jawaban benar disebut langsung; non-HOTS tepat.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Memisahkan perasaan dan niat memperbaiki yang eksplisit.",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "A,C",
+      "kunci_final": "A,C",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Memisahkan perasaan dan niat memperbaiki yang eksplisit."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Jihan sedih melihat mading rusak.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Jihan berkata 'Aku sedih' sambil mengusap sudut mata."
+        },
+        {
+          "huruf": "B",
+          "teks": "Jihan menyalahkan Reno sebagai perusak.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Mading kita sobek' tidak menyebut Reno pelaku; Reno menawarkan salinan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Jihan bersedia membantu memperbaiki keadaan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Aku mau membantu memasangnya lagi' mendukung kesediaan memperbaiki."
+        },
+        {
+          "huruf": "D",
+          "teks": "Jihan menolak menggunakan salinan mading.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Keinginan memasang lagi setelah tawaran salinan tidak mendukung penolakan salinan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Memisahkan perasaan dan niat memperbaiki yang eksplisit."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Kesedihan Jihan dinyatakan dan didukung gerak mengusap mata.",
+              "Tidak ada tuduhan kepada Reno.",
+              "Kesediaan memasang kembali disampaikan langsung.",
+              "Ia menerima kesempatan memasang kembali, bukan menolaknya."
+            ],
+            "after": [
+              "Jihan berkata 'Aku sedih' sambil mengusap sudut mata.",
+              "'Mading kita sobek' tidak menyebut Reno pelaku; Reno menawarkan salinan.",
+              "'Aku mau membantu memasangnya lagi' mendukung kesediaan memperbaiki.",
+              "Keinginan memasang lagi setelah tawaran salinan tidak mendukung penolakan salinan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Memisahkan perasaan dan niat memperbaiki yang eksplisit. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 8,
+      "temuan": "Surat mengucapkan penyesalan dan terima kasih secara eksplisit.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Mengidentifikasi penyesalan, penghargaan dan rencana mandiri.",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "A,B,D",
+      "kunci_final": "A,B,D",
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Mengidentifikasi penyesalan, penghargaan dan rencana mandiri."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia menyesali bentakannya.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Aku menyesal' dan permintaan maaf mengacu pada bentakan kemarin."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia menghargai perhatian ibu.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Terima kasih sudah menjagaku' menghargai perhatian ibu."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia menganggap ibu penyebab seluruh masalahnya.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Adit mengakui membentak dan memperbaiki pengingat, tidak menuduh ibu sumber masalah."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia berusaha lebih bertanggung jawab.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Memasang pengingat sendiri mengurangi ketergantungan pada ibu dalam jadwal obat."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Mengidentifikasi penyesalan, penghargaan dan rencana mandiri."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Penyesalan diucapkan melalui permintaan maaf.",
+              "Ucapan terima kasih menunjukkan penghargaan.",
+              "Ia mengakui kesalahannya sendiri, bukan menyalahkan ibu.",
+              "Memasang pengingat adalah upaya mengelola kewajiban sendiri."
+            ],
+            "after": [
+              "'Aku menyesal' dan permintaan maaf mengacu pada bentakan kemarin.",
+              "'Terima kasih sudah menjagaku' menghargai perhatian ibu.",
+              "Adit mengakui membentak dan memperbaiki pengingat, tidak menuduh ibu sumber masalah.",
+              "Memasang pengingat sendiri mengurangi ketergantungan pada ibu dalam jadwal obat."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Mengidentifikasi penyesalan, penghargaan dan rencana mandiri. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 9,
+      "temuan": "Urutan emosi sederhana, kategori tidak membuatnya HOTS.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Mengikuti urutan takut, berani, lega.",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "kunci_final": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Mengikuti urutan takut, berani, lega."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Pada awalnya Lala merasa takut.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Kalimat pertama 'Aku takut masuk ruang dokter gigi' mendukung Sesuai."
+        },
+        {
+          "huruf": "B",
+          "teks": "Penjelasan dokter membantu Lala memberanikan diri.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Sesudah penjelasan alat, Lala berani duduk; penjelasan membantu, bukan berarti satu-satunya sebab."
+        },
+        {
+          "huruf": "C",
+          "teks": "Sesudah pemeriksaan Lala merasa lega.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Senyum dan 'tidak seseram bayanganku' setelah pemeriksaan mendukung lega."
+        },
+        {
+          "huruf": "D",
+          "teks": "Lala marah karena ayah meninggalkannya.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Ayah menggenggam tangan; tidak ada peristiwa ditinggalkan atau marah."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Mengikuti urutan takut, berani, lega."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Takut masuk ruangan disebut pada awal catatan.",
+              "Urutan penjelasan lalu keberanian duduk mendukung simpulan ini.",
+              "Senyum dan penilaian tidak seseram bayangan mendukung rasa lega.",
+              "Ayah justru menggenggam tangan Lala; kemarahan tidak disebut."
+            ],
+            "after": [
+              "Kalimat pertama 'Aku takut masuk ruang dokter gigi' mendukung Sesuai.",
+              "Sesudah penjelasan alat, Lala berani duduk; penjelasan membantu, bukan berarti satu-satunya sebab.",
+              "Senyum dan 'tidak seseram bayanganku' setelah pemeriksaan mendukung lega.",
+              "Ayah menggenggam tangan; tidak ada peristiwa ditinggalkan atau marah."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Mengikuti urutan takut, berani, lega. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 10,
+      "temuan": "Kehilangan dan doa mudah ditautkan; tetap C2.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C2",
+      "operasi": "Menafsirkan bangku sepi dan doa kebahagiaan.",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "kunci_final": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "hots": {
+        "sumber_label": "C2",
+        "sebelum_diterima": false,
+        "final_diterima": false,
+        "alasan": "Menafsirkan bangku sepi dan doa kebahagiaan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Aku lirik membenci teman yang pindah.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Doa 'semoga kau bahagia' tidak mendukung label membenci."
+        },
+        {
+          "huruf": "B",
+          "teks": "Aku lirik tidak lagi mengingat temannya.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "'Bukan sebab kulupa' dan foto di saku secara langsung menentang melupakan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Aku lirik merasa kehilangan sekaligus mendoakan temannya.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Bangku sepi mengisyaratkan kehilangan, sementara doa menunjukkan harapan baik."
+        },
+        {
+          "huruf": "D",
+          "teks": "Aku lirik ingin temannya gagal di sekolah baru.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Kebahagiaan yang didoakan bertentangan dengan keinginan teman gagal."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Bukan HOTS; menyimpulkan sifat atau perasaan dari petunjuk dekat dan eksplisit.",
+            "after": "Bukan HOTS; Menafsirkan bangku sepi dan doa kebahagiaan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Doa agar bahagia bertentangan dengan kebencian.",
+              "Foto yang disimpan menunjukkan ingatan tetap dijaga.",
+              "Bangku sepi menyiratkan kehilangan; doa bahagia menunjukkan harapan baik.",
+              "Harapannya adalah kebahagiaan, bukan kegagalan."
+            ],
+            "after": [
+              "Doa 'semoga kau bahagia' tidak mendukung label membenci.",
+              "'Bukan sebab kulupa' dan foto di saku secara langsung menentang melupakan.",
+              "Bangku sepi mengisyaratkan kehilangan, sementara doa menunjukkan harapan baik.",
+              "Kebahagiaan yang didoakan bertentangan dengan keinginan teman gagal."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C2: petunjuk perasaan atau tindakan dapat dipahami secara langsung; bentuk soal kompleks tidak dijadikan alasan mengklaim HOTS.",
+            "after": "C2: Menafsirkan bangku sepi dan doa kebahagiaan. Petunjuk lokal cukup untuk menjawab."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 11,
+      "temuan": "C4 diterima dengan batas: kecewa merupakan kemungkinan kuat, bukan kepastian dari sertifikat saja.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Mengintegrasikan respons publik, tindakan privat dan upaya memperbaiki diri.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "C",
+      "kunci_final": "C",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Mengintegrasikan respons publik, tindakan privat dan upaya memperbaiki diri."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia tidak peduli pada hasil karena hanya ingin menemani Damar.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Mengirim rekaman dan meminta perbaikan tahun depan menunjukkan hasil sendiri penting, bukan sekadar menemani."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia menyembunyikan niat agar Damar dikeluarkan dari lomba.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tepuk tangan lama dan permintaan masukan tidak menunjukkan upaya mengeluarkan Damar."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia dapat menghargai teman sambil kecewa pada hasil sendiri dan ingin berkembang.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Apresiasi Damar, sertifikat tanpa foto dan pertanyaan perbaikan bersama-sama memungkinkan penghargaan sekaligus kurang puas."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia sudah yakin bahwa pelatih sengaja membuatnya kalah.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Pertanyaan 'bagian mana' meminta masukan teknis, tidak menuduh pelatih sengaja menyebabkan kekalahan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengintegrasikan respons publik, tindakan pribadi, dan rencana latihan untuk membedakan perasaan campuran dari ketidakpedulian atau kecurigaan.",
+            "after": "Mengintegrasikan respons publik, tindakan privat dan upaya memperbaiki diri."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Keinginan memperbaiki penampilan menunjukkan hasil tetap penting baginya.",
+              "Tidak ada usaha menyingkirkan Damar; tepuk tangan tidak membuktikan niat tersembunyi itu.",
+              "Tepuk tangan mendukung penghargaan, penyimpanan sertifikat mengisyaratkan kecewa, dan permintaan masukan menunjukkan motivasi.",
+              "Ia meminta masukan teknis, bukan menuduh pelatih."
+            ],
+            "after": [
+              "Mengirim rekaman dan meminta perbaikan tahun depan menunjukkan hasil sendiri penting, bukan sekadar menemani.",
+              "Tepuk tangan lama dan permintaan masukan tidak menunjukkan upaya mengeluarkan Damar.",
+              "Apresiasi Damar, sertifikat tanpa foto dan pertanyaan perbaikan bersama-sama memungkinkan penghargaan sekaligus kurang puas.",
+              "Pertanyaan 'bagian mana' meminta masukan teknis, tidak menuduh pelatih sengaja menyebabkan kekalahan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Mengintegrasikan respons publik, tindakan pribadi, dan rencana latihan untuk membedakan perasaan campuran dari ketidakpedulian atau kecurigaan. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Tindakan Iqbal tidak perlu dipaksa menjadi satu perasaan. Ia menghormati keberhasilan Damar, kurang puas terhadap hasil sendiri, lalu mengarahkan kekecewaan menjadi usaha perbaikan.",
+            "after": "C4: Mengintegrasikan respons publik, tindakan privat dan upaya memperbaiki diri. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 12,
+      "temuan": "Evaluasi label malas perlu mencocokkan jadwal dengan kontribusi yang sudah dibuat; HOTS diterima meskipun pengecoh mudah.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menguji apakah penolakan jabatan cukup menjadi dasar penilaian watak.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "B",
+      "kunci_final": "B",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menguji apakah penolakan jabatan cukup menjadi dasar penilaian watak."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Diterima karena orang rajin tidak pernah menolak jabatan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Terapi dan rapat sama-sama Selasa; rajin tidak menghilangkan benturan kewajiban."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ditolak karena Mira menimbang keterbatasan waktu dan tetap menawarkan kontribusi nyata.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Catatan biaya telah disusun dan peran dari rumah ditawarkan; alasan waktu ditunjang tindakan nyata."
+        },
+        {
+          "huruf": "C",
+          "teks": "Diterima karena mengurus anggaran dari rumah pasti lebih ringan daripada tugas lain.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tidak ada perbandingan bobot tugas; lebih ringan pun tidak otomatis membuktikan malas."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ditolak karena Mira sebenarnya ingin mengambil jabatan Fani.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tidak ada jabatan Fani yang disebut hendak direbut; alternatif ini mengganti tuduhan dengan spekulasi."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menguji label watak dengan bukti penghalang dan kontribusi yang berlawanan dengan label tersebut.",
+            "after": "Menguji apakah penolakan jabatan cukup menjadi dasar penilaian watak."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Menolak jabatan tidak otomatis berarti malas; ada benturan tanggung jawab.",
+              "Jadwal terapi, rapat tetap, dan catatan anggaran membentuk bukti tanggung jawab yang realistis.",
+              "Berat pekerjaan tidak dibuktikan dan tidak menjelaskan jadwal yang bentrok.",
+              "Tidak ada bukti persaingan mengambil jabatan Fani."
+            ],
+            "after": [
+              "Terapi dan rapat sama-sama Selasa; rajin tidak menghilangkan benturan kewajiban.",
+              "Catatan biaya telah disusun dan peran dari rumah ditawarkan; alasan waktu ditunjang tindakan nyata.",
+              "Tidak ada perbandingan bobot tugas; lebih ringan pun tidak otomatis membuktikan malas.",
+              "Tidak ada jabatan Fani yang disebut hendak direbut; alternatif ini mengganti tuduhan dengan spekulasi."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Menguji label watak dengan bukti penghalang dan kontribusi yang berlawanan dengan label tersebut. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Klaim malas mengabaikan benturan jadwal yang spesifik dan pekerjaan anggaran yang sudah dilakukan. Alternatif yang lebih kuat ialah Mira bertanggung jawab dengan memilih peran yang sanggup dijalankan.",
+            "after": "C5: Menguji apakah penolakan jabatan cukup menjadi dasar penilaian watak. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 13,
+      "temuan": "Sumber hanya meminta parafrasa 'tegang' dan 'ingin mencoba'; C4 belum substantif. Final menguji dua tafsir lewat dua perubahan keadaan.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C4",
+      "operasi": "Membandingkan prediksi motif takut perjalanan dengan motif tidak percaya teman ketika syarat keselamatan berubah.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "A",
+      "kunci_final": "A",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": false,
+        "final_diterima": true,
+        "alasan": "Membandingkan prediksi motif takut perjalanan dengan motif tidak percaya teman ketika syarat keselamatan berubah."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Tawaran kedua lebih sesuai dengan batas yang Tia tetapkan; perbedaan respons terhadap dua tawaran lebih mungkin terkait pengamanan daripada penolakan pribadi pada Rena.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Kedua tawaran mempertahankan Rena; hanya tawaran kedua memenuhi pemandu dan batas gelap. Ini mendukung batas keselamatan, bukan penolakan Rena."
+        },
+        {
+          "huruf": "B",
+          "teks": "Tawaran pertama lebih sesuai karena mempelajari rute dapat menggantikan seluruh syarat yang Tia sebutkan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Sudah mempelajari rute' hadir bersamaan dengan syarat pemandu; tidak dinyatakan menggantikannya."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kedua tawaran sama-sama menunjukkan Tia tidak percaya pada Rena sebab orang yang percaya tidak membutuhkan pemandu.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Pengalaman tersesat dan tegang oleh peluit memberi alasan situasional membutuhkan pemandu, bukan ukuran universal kepercayaan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kedua tawaran seharusnya diterima Tia karena kesediaan mencoba berarti kecemasannya sudah selesai.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Jika ada pemandu' membatasi ingin mencoba; reaksi tegang masih disebut sehingga kesiapan bukan hilangnya cemas."
+        }
+      ],
+      "revisi": {
+        "status": "Substantif",
+        "perubahan": [
+          {
+            "field": "pertanyaan",
+            "before": "Bagaimana sikap Tia terhadap ajakan Rena paling tepat dipahami?",
+            "after": "Rena menafsirkan penundaan jawaban Tia sebagai tanda tidak percaya kepadanya. Ada dua tawaran: (1) rute pendek bersama Rena tanpa pemandu, pulang sebelum gelap; (2) rute yang sama bersama Rena dan pemandu, pulang sebelum gelap. Analisis mana paling sesuai dengan surat?"
+          },
+          {
+            "field": "options",
+            "before": [
+              "Ia masih takut, tetapi terbuka mencoba dengan pengamanan yang jelas.",
+              "Ia menolak semua kegiatan di alam untuk selamanya.",
+              "Ia tidak mempercayai Rena dalam urusan apa pun.",
+              "Ia sudah tidak memiliki kecemasan karena mempelajari rute."
+            ],
+            "after": [
+              "Tawaran kedua lebih sesuai dengan batas yang Tia tetapkan; perbedaan respons terhadap dua tawaran lebih mungkin terkait pengamanan daripada penolakan pribadi pada Rena.",
+              "Tawaran pertama lebih sesuai karena mempelajari rute dapat menggantikan seluruh syarat yang Tia sebutkan.",
+              "Kedua tawaran sama-sama menunjukkan Tia tidak percaya pada Rena sebab orang yang percaya tidak membutuhkan pemandu.",
+              "Kedua tawaran seharusnya diterima Tia karena kesediaan mencoba berarti kecemasannya sudah selesai."
+            ]
+          },
+          {
+            "field": "clue",
+            "before": "Bandingkan semua ucapan dan tindakan; uji tafsiran lain serta batas kepastian bukti.",
+            "after": "Bandingkan hal yang tetap dan hal yang berubah pada dua tawaran dengan syarat dalam surat."
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Menimbang pengalaman lama, reaksi kini, dan syarat partisipasi untuk menyimpulkan sikap bersyarat.",
+            "after": "Membandingkan prediksi motif takut perjalanan dengan motif tidak percaya teman ketika syarat keselamatan berubah."
+          },
+          {
+            "field": "pembahasan",
+            "before": "Tia belum bebas dari ketakutan, tetapi juga bukan menolak total. Ia mengelola kecemasan melalui batas keselamatan yang konkret.",
+            "after": "A: Kedua tawaran mempertahankan Rena; hanya tawaran kedua memenuhi pemandu dan batas gelap. Ini mendukung batas keselamatan, bukan penolakan Rena."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Ingatan tersesat menjelaskan ketegangan, sedangkan syarat pemandu dan waktu pulang menunjukkan keterbukaan terbatas.",
+              "Keinginan mencoba membantah penolakan mutlak.",
+              "Syarat keselamatan terkait pengalaman mendaki, bukan semua urusan dengan Rena.",
+              "Mempelajari rute tidak menghapus ketegangan yang masih diakui."
+            ],
+            "after": [
+              "Kedua tawaran mempertahankan Rena; hanya tawaran kedua memenuhi pemandu dan batas gelap. Ini mendukung batas keselamatan, bukan penolakan Rena.",
+              "'Sudah mempelajari rute' hadir bersamaan dengan syarat pemandu; tidak dinyatakan menggantikannya.",
+              "Pengalaman tersesat dan tegang oleh peluit memberi alasan situasional membutuhkan pemandu, bukan ukuran universal kepercayaan.",
+              "'Jika ada pemandu' membatasi ingin mencoba; reaksi tegang masih disebut sehingga kesiapan bukan hilangnya cemas."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menimbang pengalaman lama, reaksi kini, dan syarat partisipasi untuk menyimpulkan sikap bersyarat. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Tia belum bebas dari ketakutan, tetapi juga bukan menolak total. Ia mengelola kecemasan melalui batas keselamatan yang konkret.",
+            "after": "C4: Membandingkan prediksi motif takut perjalanan dengan motif tidak percaya teman ketika syarat keselamatan berubah. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 14,
+      "temuan": "Evaluasi label hanya mengatur ditopang pengorbanan diri; diterima C5, tanpa menyimpulkan cara bicara selalu baik.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menilai kecukupan label motif tunggal dari bukti yang berlawanan.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "D",
+      "kunci_final": "D",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menilai kecukupan label motif tunggal dari bukti yang berlawanan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "seluruh keluhan teman pasti lahir dari iri hati",
+          "putusan": "Salah",
+          "bukti_spesifik": "Keluhan cerewet ada, tetapi penyebab iri tidak pernah diberikan."
+        },
+        {
+          "huruf": "B",
+          "teks": "orang yang berdiri tidak mungkin pernah bersikap keras",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menyerahkan kursi menunjukkan pengorbanan khusus, bukan ketidakmungkinan bersikap keras di lain waktu."
+        },
+        {
+          "huruf": "C",
+          "teks": "kabel yang dilekatkan pasti menjamin acara tanpa kendala",
+          "putusan": "Salah",
+          "bukti_spesifik": "Kabel dilekatkan mengurangi risiko, tidak menjamin seluruh kendala acara hilang."
+        },
+        {
+          "huruf": "D",
+          "teks": "ia juga mengorbankan kesempatan dan kenyamanannya untuk kebutuhan bersama",
+          "putusan": "Benar",
+          "bukti_spesifik": "Mengorbankan latihan untuk akses kursi roda dan menyerahkan kursi sendiri melemahkan motif semata memerintah orang."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengevaluasi label negatif dengan menghubungkan instruksi keselamatan dan pengorbanan tokoh; menolak generalisasi tanpa bukti.",
+            "after": "Menilai kecukupan label motif tunggal dari bukti yang berlawanan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Motif iri teman tidak diketahui.",
+              "Posisi berdiri bukan jaminan watak seseorang dalam semua keadaan.",
+              "Tindakan pencegahan tidak menjamin acara tanpa masalah.",
+              "Pembatalan latihan sendiri dan penyerahan kursi melemahkan dugaan bahwa ia hanya mau memerintah."
+            ],
+            "after": [
+              "Keluhan cerewet ada, tetapi penyebab iri tidak pernah diberikan.",
+              "Menyerahkan kursi menunjukkan pengorbanan khusus, bukan ketidakmungkinan bersikap keras di lain waktu.",
+              "Kabel dilekatkan mengurangi risiko, tidak menjamin seluruh kendala acara hilang.",
+              "Mengorbankan latihan untuk akses kursi roda dan menyerahkan kursi sendiri melemahkan motif semata memerintah orang."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Mengevaluasi label negatif dengan menghubungkan instruksi keselamatan dan pengorbanan tokoh; menolak generalisasi tanpa bukti. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Permintaan Seno dapat tampak mengatur jika dibaca sendirian. Namun, tindakan berikutnya memperlihatkan kepedulian pada akses dan kenyamanan orang lain dengan pengorbanan pribadi.",
+            "after": "C5: Menilai kecukupan label motif tunggal dari bukti yang berlawanan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 15,
+      "temuan": "C4 diterima: penyesuaian tindakan tidak identik dengan putusnya keterikatan; sebab ketidakhadiran tetap tidak diketahui.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Merekonsiliasi tindakan mengangkat piring dengan ingatan dan dorongan berbagi kabar.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "C",
+      "kunci_final": "C",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Merekonsiliasi tindakan mengangkat piring dengan ingatan dan dorongan berbagi kabar."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia sengaja menyiapkan makan untuk tamu yang belum dikenal.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Sapaan piringmu dan nomor lama menunjukkan hubungan dikenal, bukan tamu asing."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia marah karena penerima pesan tidak membalas dengan cepat.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Hampir kukirim' tidak memastikan pesan dikirim; tak ada keluhan lambat balas."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia mulai menyesuaikan keseharian, tetapi kerinduan kepada yang tidak lagi hadir tetap kuat.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Piring diangkat menyesuaikan kenyataan, tetapi hafal nomor dan hampir mengirim kabar menandakan keterikatan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia telah melupakan sosok itu karena piring akhirnya diangkat.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Ingatan nomor dan dorongan berbagi kabar membantah melupakan meski piring diangkat."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengintegrasikan citraan yang berlawanan serta membatasi kesimpulan agar tidak memastikan penyebab kehilangan yang tidak diberikan.",
+            "after": "Merekonsiliasi tindakan mengangkat piring dengan ingatan dan dorongan berbagi kabar."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Piring dan nomor lama diarahkan kepada sosok yang akrab, bukan tamu tak dikenal.",
+              "Tidak disebut ada pesan terkirim maupun keluhan keterlambatan balasan.",
+              "Mengangkat piring menunjukkan penyesuaian tindakan, sedangkan hafalan nomor dan dorongan berbagi kabar menunjukkan keterikatan.",
+              "Satu tindakan mengangkat piring tidak menghapus tanda ingatan di larik berikutnya."
+            ],
+            "after": [
+              "Sapaan piringmu dan nomor lama menunjukkan hubungan dikenal, bukan tamu asing.",
+              "'Hampir kukirim' tidak memastikan pesan dikirim; tak ada keluhan lambat balas.",
+              "Piring diangkat menyesuaikan kenyataan, tetapi hafal nomor dan hampir mengirim kabar menandakan keterikatan.",
+              "Ingatan nomor dan dorongan berbagi kabar membantah melupakan meski piring diangkat."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Mengintegrasikan citraan yang berlawanan serta membatasi kesimpulan agar tidak memastikan penyebab kehilangan yang tidak diberikan. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Puisi mempertentangkan penyesuaian keseharian dengan kebiasaan emosional yang masih bertahan. Sebab ketidakhadiran sosok itu tidak dijelaskan, sehingga tidak perlu dipastikan sebagai kematian atau perpindahan.",
+            "after": "C4: Merekonsiliasi tindakan mengangkat piring dengan ingatan dan dorongan berbagi kabar. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 16,
+      "temuan": "Ucapan tidak sejalan sepenuhnya dengan jejak minat; kata mungkin pada kunci membatasi isi batin secara tepat.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Menghubungkan penyangkalan verbal, minat latihan dan komitmen tugas.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "B",
+      "kunci_final": "B",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menghubungkan penyangkalan verbal, minat latihan dan komitmen tugas."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia sama sekali tidak pernah ingin menjadi pemain.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Jadwal audisi disimpan dan artikulasi ditanyakan; tidak sesuai klaim tidak pernah berminat."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia mungkin menutupi kecewa, tetapi tetap bertanggung jawab dan ingin meningkatkan kemampuan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Tidak lolos, ucapan lebih suka kostum, pertanyaan artikulasi dan kerja teliti mendukung kemungkinan kecewa tanpa kehilangan komitmen."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia mengukur kostum untuk merusak penampilan pemain utama.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Mengukur teliti mendukung pemenuhan tugas, bukan sabotase pemain."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia sudah memutuskan berhenti dari seluruh kegiatan teater.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Masih mengukur kostum dan bertanya pada sutradara bertentangan dengan berhenti seluruhnya."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menganalisis ketegangan antara pengakuan verbal, jejak minat, dan tanggung jawab nyata tanpa menuduh niat jahat.",
+            "after": "Menghubungkan penyangkalan verbal, minat latihan dan komitmen tugas."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Penyimpanan jadwal audisi dan pertanyaan artikulasi melemahkan penyangkalan minat total.",
+              "Ucapan meredam kecewa dapat berdampingan dengan kerja kostum yang teliti dan keinginan berlatih.",
+              "Tidak ada tindakan perusakan; pekerjaan justru dilakukan teliti.",
+              "Ia masih bekerja dan mencari masukan sehingga belum berhenti."
+            ],
+            "after": [
+              "Jadwal audisi disimpan dan artikulasi ditanyakan; tidak sesuai klaim tidak pernah berminat.",
+              "Tidak lolos, ucapan lebih suka kostum, pertanyaan artikulasi dan kerja teliti mendukung kemungkinan kecewa tanpa kehilangan komitmen.",
+              "Mengukur teliti mendukung pemenuhan tugas, bukan sabotase pemain.",
+              "Masih mengukur kostum dan bertanya pada sutradara bertentangan dengan berhenti seluruhnya."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menganalisis ketegangan antara pengakuan verbal, jejak minat, dan tanggung jawab nyata tanpa menuduh niat jahat. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Bukti tindakan membuat ucapan Niken tidak layak diterima sebagai hilangnya seluruh keinginan bermain. Kesimpulan yang berhati-hati mengakui kemungkinan kecewa sekaligus komitmen pada tugas.",
+            "after": "C4: Menghubungkan penyangkalan verbal, minat latihan dan komitmen tugas. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 17,
+      "temuan": "Motif privasi dinyatakan langsung dalam sumber, sehingga C4 berlebihan. Final menuntut perbandingan solusi dengan dua batas sikap Dito.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C5",
+      "operasi": "Mengevaluasi tafsir watak dengan uji solusi yang mempertahankan foto atau identitas Dito secara berbeda.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "A",
+      "kunci_final": "A",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": false,
+        "final_diterima": true,
+        "alasan": "Mengevaluasi tafsir watak dengan uji solusi yang mempertahankan foto atau identitas Dito secara berbeda."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Perbaikan kedua paling sesuai; keberatan Dito dapat selesai tanpa menyembunyikan wajahnya, sehingga dugaan malu difoto kurang didukung.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Potong bagian itu' dan 'tidak keberatan fotoku dipakai' tepat dipenuhi perbaikan kedua; dugaan malu kurang menjelaskan batas itu."
+        },
+        {
+          "huruf": "B",
+          "teks": "Perbaikan pertama paling sesuai; menutup wajah Dito juga menyelesaikan keberatannya terhadap nomor peserta.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Wajah tertutup tidak menghilangkan nomor telepon di belakang; masalah yang disebut tetap ada."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kedua perbaikan sama-sama sesuai; nada perintah menunjukkan Dito hanya memerlukan permintaan maaf Arga.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tidak ada syarat permintaan maaf; dua perbaikan berbeda akibatnya pada keterbukaan nomor."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kedua perbaikan harus ditolak; permintaan hapus menunjukkan Dito menolak foto itu dalam bentuk apa pun.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Lalu unggah lagi' mengizinkan bentuk yang diperbaiki; hapus awal bukan penolakan permanen."
+        }
+      ],
+      "revisi": {
+        "status": "Substantif",
+        "perubahan": [
+          {
+            "field": "pertanyaan",
+            "before": "Motif Dito yang paling didukung oleh keseluruhan dialog adalah ....",
+            "after": "Arga menyebut Dito malu menjadi bahan tertawaan. Ia menawarkan dua perbaikan: (1) menutup wajah Dito tetapi membiarkan papan nomor telepon; (2) memotong papan tetapi mempertahankan wajah Dito. Penilaian mana paling kuat berdasarkan dialog?"
+          },
+          {
+            "field": "options",
+            "before": [
+              "melindungi data pribadi, bukan menolak dirinya tampil",
+              "membalas Arga karena tidak dipotret sendirian",
+              "menyembunyikan ketidakhadirannya di kelas",
+              "melarang semua unggahan foto kegiatan sekolah"
+            ],
+            "after": [
+              "Perbaikan kedua paling sesuai; keberatan Dito dapat selesai tanpa menyembunyikan wajahnya, sehingga dugaan malu difoto kurang didukung.",
+              "Perbaikan pertama paling sesuai; menutup wajah Dito juga menyelesaikan keberatannya terhadap nomor peserta.",
+              "Kedua perbaikan sama-sama sesuai; nada perintah menunjukkan Dito hanya memerlukan permintaan maaf Arga.",
+              "Kedua perbaikan harus ditolak; permintaan hapus menunjukkan Dito menolak foto itu dalam bentuk apa pun."
+            ]
+          },
+          {
+            "field": "clue",
+            "before": "Bandingkan semua ucapan dan tindakan; uji tafsiran lain serta batas kepastian bukti.",
+            "after": "Uji apakah tiap perbaikan menghilangkan hal yang dipersoalkan dan mempertahankan hal yang diizinkan."
+          },
+          {
+            "field": "cognitive_level",
+            "before": "C4",
+            "after": "C5"
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Merevisi tafsiran awal melalui alasan dan batas larangan dalam dialog, bukan menyimpulkan watak dari nada perintah saja.",
+            "after": "Mengevaluasi tafsir watak dengan uji solusi yang mempertahankan foto atau identitas Dito secara berbeda."
+          },
+          {
+            "field": "pembahasan",
+            "before": "Kalimat awal dapat terkesan sebagai keberatan difoto. Penjelasan berikutnya dan persetujuan unggah ulang menunjukkan bahwa Dito mempermasalahkan terbukanya nomor telepon.",
+            "after": "A: 'Potong bagian itu' dan 'tidak keberatan fotoku dipakai' tepat dipenuhi perbaikan kedua; dugaan malu kurang menjelaskan batas itu."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Permintaan memotong papan dan izin mengunggah ulang menunjukkan fokus pada data pribadi.",
+              "Tidak ada tuntutan foto tunggal atau bukti pembalasan.",
+              "Keberadaannya dalam foto justru diakui.",
+              "Izin unggah ulang membantah larangan menyeluruh."
+            ],
+            "after": [
+              "'Potong bagian itu' dan 'tidak keberatan fotoku dipakai' tepat dipenuhi perbaikan kedua; dugaan malu kurang menjelaskan batas itu.",
+              "Wajah tertutup tidak menghilangkan nomor telepon di belakang; masalah yang disebut tetap ada.",
+              "Tidak ada syarat permintaan maaf; dua perbaikan berbeda akibatnya pada keterbukaan nomor.",
+              "'Lalu unggah lagi' mengizinkan bentuk yang diperbaiki; hapus awal bukan penolakan permanen."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Merevisi tafsiran awal melalui alasan dan batas larangan dalam dialog, bukan menyimpulkan watak dari nada perintah saja. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Kalimat awal dapat terkesan sebagai keberatan difoto. Penjelasan berikutnya dan persetujuan unggah ulang menunjukkan bahwa Dito mempermasalahkan terbukanya nomor telepon.",
+            "after": "C5: Mengevaluasi tafsir watak dengan uji solusi yang mempertahankan foto atau identitas Dito secara berbeda. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 18,
+      "temuan": "Dua kepentingan perlu ditimbang; C5 diterima sebagai evaluasi proporsional, bukan bukti konflik sudah hilang.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menilai kemampuan memisahkan konflik pribadi dari mutu kerja.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "D",
+      "kunci_final": "D",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menilai kemampuan memisahkan konflik pribadi dari mutu kerja."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia sepenuhnya netral dan tidak lagi terganggu oleh pertengkaran.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Permintaan ganti pasangan setelah bertengkar menunjukkan ketidaknyamanan belum hilang."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia merendahkan kemampuan Arum agar pasangan segera diganti.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Wira menyebut pengukuran Arum paling teliti, bukan merendahkannya."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia bersedia bekerja hanya jika Arum mengakui semua kesalahan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Syarat bertahan terkait hambatan kelompok dan pembagian tugas, bukan pengakuan salah Arum."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia masih tidak nyaman, tetapi berusaha memisahkan konflik pribadi dari kebutuhan kerja.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Keinginan berganti berdampingan dengan pengakuan ketelitian dan solusi tertulis; konflik tidak menghapus pertimbangan kerja."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menimbang dua dorongan yang bersaing: menghindari konflik dan mempertahankan kualitas kerja; mengevaluasi solusi yang ditawarkan tokoh.",
+            "after": "Menilai kemampuan memisahkan konflik pribadi dari mutu kerja."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Permintaan pergantian menunjukkan ketidaknyamanan masih ada.",
+              "Ia justru mengakui ketelitian Arum.",
+              "Tidak ada syarat permintaan maaf atau pengakuan semua kesalahan.",
+              "Keinginan berganti menunjukkan konflik, tetapi pengakuan kemampuan dan pembagian tugas menunjukkan pertimbangan kerja."
+            ],
+            "after": [
+              "Permintaan ganti pasangan setelah bertengkar menunjukkan ketidaknyamanan belum hilang.",
+              "Wira menyebut pengukuran Arum paling teliti, bukan merendahkannya.",
+              "Syarat bertahan terkait hambatan kelompok dan pembagian tugas, bukan pengakuan salah Arum.",
+              "Keinginan berganti berdampingan dengan pengakuan ketelitian dan solusi tertulis; konflik tidak menghapus pertimbangan kerja."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Menimbang dua dorongan yang bersaing: menghindari konflik dan mempertahankan kualitas kerja; mengevaluasi solusi yang ditawarkan tokoh. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Wira tidak menghapus ketidaknyamanan, tetapi tidak memakainya untuk menyangkal kemampuan Arum. Ia menawarkan cara kerja yang menjaga kepentingan kelompok.",
+            "after": "C5: Menilai kemampuan memisahkan konflik pribadi dari mutu kerja. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 19,
+      "temuan": "C4 diterima melalui pembedaan emosi spontan dan tindakan terpilih, bukan diagnosis kecemasan klinis.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Menganalisis regulasi reaksi pada karya yang terancam.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "C",
+      "kunci_final": "C",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menganalisis regulasi reaksi pada karya yang terancam."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia tidak merasa khawatir karena karyanya tidak penting baginya.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Pemeriksaan label berulang, wajah menegang dan pemeriksaan kerusakan menunjukkan karya penting."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia berpura-pura ramah demi menyalahkan anak itu kemudian.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Bahan cadangan merupakan jalan membimbing; tidak ada ancaman menyalahkan setelah anak pergi."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia cemas terhadap karya yang dianggap penting, tetapi menahan reaksi agar tetap membimbing pengunjung.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Menegang lalu menarik napas, menahan model dan menawarkan bahan menunjukkan perhatian pada karya sekaligus pengaturan respons."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia lebih menyukai model jembatannya rusak daripada pameran berjalan lancar.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menahan jembatan yang goyah adalah upaya menyelamatkan, bukan menginginkan kerusakan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menganalisis hubungan perhatian awal, reaksi spontan, dan respons terpilih untuk membedakan regulasi emosi dari ketiadaan emosi.",
+            "after": "Menganalisis regulasi reaksi pada karya yang terancam."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Pemeriksaan berulang dan wajah menegang menunjukkan kepedulian serta kecemasan.",
+              "Tidak ada bukti rencana menyalahkan; alternatif bahan justru bersifat membimbing.",
+              "Rangkaian ketegangan, pengambilan napas, dan tawaran bahan cadangan menunjukkan pengendalian reaksi.",
+              "Ia menahan model agar tidak jatuh, bukan menghendaki kerusakan."
+            ],
+            "after": [
+              "Pemeriksaan label berulang, wajah menegang dan pemeriksaan kerusakan menunjukkan karya penting.",
+              "Bahan cadangan merupakan jalan membimbing; tidak ada ancaman menyalahkan setelah anak pergi.",
+              "Menegang lalu menarik napas, menahan model dan menawarkan bahan menunjukkan perhatian pada karya sekaligus pengaturan respons.",
+              "Menahan jembatan yang goyah adalah upaya menyelamatkan, bukan menginginkan kerusakan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menganalisis hubungan perhatian awal, reaksi spontan, dan respons terpilih untuk membedakan regulasi emosi dari ketiadaan emosi. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Yuni memperhatikan keselamatan karyanya sekaligus kebutuhan pengunjung anak. Ia bukan tanpa kecemasan, melainkan memilih respons yang tidak melampiaskan kecemasan itu.",
+            "after": "C4: Menganalisis regulasi reaksi pada karya yang terancam. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 20,
+      "temuan": "C4 diterima melalui dua objek emosi dan pergeseran menuju belajar; brosur terlipat saja tidak cukup memastikan ragu.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Menghubungkan dukungan pada teman dengan hambatan diri dan pertanyaan penutup.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "A",
+      "kunci_final": "A",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menghubungkan dukungan pada teman dengan hambatan diri dan pertanyaan penutup."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia mendukung keberhasilan temannya sambil menghadapi keraguan pada langkahnya sendiri.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Tepuk tangan untuk toko teman dan 'belum berani' ke bank mendukung dukungan bersama keraguan diri."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia yakin usaha temannya pasti gagal karena dibuka terlalu cepat.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tidak ada larik meramalkan toko teman gagal; penutup justru menanyakan cara memulai."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia telah membatalkan semua rencana usaha dan tidak ingin belajar.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Brosur masih ada dan pertanyaan memulai ditulis; tidak mendukung pembatalan seluruh rencana."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia hanya ingin meminjam uang tanpa memikirkan usaha.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Pertanyaan tentang memulai usaha, bukan permohonan uang; bank tidak membuktikan motif tunggal meminjam."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menyatukan dukungan kepada orang lain, keraguan pribadi, dan langkah belajar; menolak dugaan iri destruktif yang tidak terbukti.",
+            "after": "Menghubungkan dukungan pada teman dengan hambatan diri dan pertanyaan penutup."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Tepuk tangan menunjukkan dukungan, brosur terlipat menunjukkan keraguan, dan pertanyaan awal menunjukkan minat belajar.",
+              "Tidak ada prediksi kegagalan teman.",
+              "Pertanyaan cara memulai menandakan rencana belum ditutup.",
+              "Bank disebut sebagai langkah yang belum berani diambil, bukan bukti motif meminjam dari teman."
+            ],
+            "after": [
+              "Tepuk tangan untuk toko teman dan 'belum berani' ke bank mendukung dukungan bersama keraguan diri.",
+              "Tidak ada larik meramalkan toko teman gagal; penutup justru menanyakan cara memulai.",
+              "Brosur masih ada dan pertanyaan memulai ditulis; tidak mendukung pembatalan seluruh rencana.",
+              "Pertanyaan tentang memulai usaha, bukan permohonan uang; bank tidak membuktikan motif tunggal meminjam."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menyatukan dukungan kepada orang lain, keraguan pribadi, dan langkah belajar; menolak dugaan iri destruktif yang tidak terbukti. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Aku lirik dapat mengapresiasi orang lain tanpa otomatis yakin pada dirinya sendiri. Pertanyaan terakhir mengubah perbandingan diri menjadi kemungkinan belajar.",
+            "after": "C4: Menghubungkan dukungan pada teman dengan hambatan diri dan pertanyaan penutup. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 21,
+      "temuan": "Makna ruang permintaan maaf perlu ditautkan pada ruang penyebaran tuduhan; C4 diterima.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Menghubungkan koreksi keyakinan dengan pemulihan reputasi pada khalayak yang sama.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "B",
+      "kunci_final": "B",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menghubungkan koreksi keyakinan dengan pemulihan reputasi pada khalayak yang sama."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia ingin memperpanjang pertengkaran agar teman-teman menonton.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tindakan akhir meminta maaf, tidak mengulang tuduhan atau mengundang pertengkaran."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia berusaha memperbaiki dampak tuduhan di hadapan orang yang semula menerimanya.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Grup yang semula menerima tuduhan kemudian menerima koreksi; lingkup pemulihan cocok dengan lingkup kerugian."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia masih meyakini Farel bersalah walaupun sudah ada foto.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Terdiam setelah foto dan meminta maaf melemahkan tafsir masih mempertahankan tuduhan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia meminta penjaga menghapus semua bukti kejadian.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Foto ditunjukkan sebagai bukti; tak ada permintaan menghapusnya."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menghubungkan perubahan keyakinan akibat bukti dengan pemilihan ruang permintaan maaf untuk menyimpulkan tanggung jawab sosial.",
+            "after": "Menghubungkan koreksi keyakinan dengan pemulihan reputasi pada khalayak yang sama."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Isi tindakan adalah permintaan maaf, bukan serangan lanjutan.",
+              "Karena tuduhan tersebar di grup, permintaan maaf di sana berupaya memulihkan nama Farel pada lingkup yang sama.",
+              "Tidak ada pernyataan mempertahankan tuduhan setelah foto ditunjukkan.",
+              "Tidak ada permintaan menghilangkan foto."
+            ],
+            "after": [
+              "Tindakan akhir meminta maaf, tidak mengulang tuduhan atau mengundang pertengkaran.",
+              "Grup yang semula menerima tuduhan kemudian menerima koreksi; lingkup pemulihan cocok dengan lingkup kerugian.",
+              "Terdiam setelah foto dan meminta maaf melemahkan tafsir masih mempertahankan tuduhan.",
+              "Foto ditunjukkan sebagai bukti; tak ada permintaan menghapusnya."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menghubungkan perubahan keyakinan akibat bukti dengan pemilihan ruang permintaan maaf untuk menyimpulkan tanggung jawab sosial. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Bimo semula mengikuti prasangka akibat konflik. Bukti waktu membantahnya, dan pilihan meminta maaf di grup menunjukkan kesediaan memperbaiki akibat sosial dari tuduhan itu.",
+            "after": "C4: Menghubungkan koreksi keyakinan dengan pemulihan reputasi pada khalayak yang sama. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 22,
+      "temuan": "C5 diterima: alasan keselamatan diuji dengan penerapan standar pada diri sendiri, bukan hanya ucapan pembenaran.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Mengevaluasi atribusi ketidakpercayaan dari konsistensi standar dan risiko.",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "C",
+      "kunci_final": "C",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Mengevaluasi atribusi ketidakpercayaan dari konsistensi standar dan risiko."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Dugaan benar karena permintaan uji ulang selalu merupakan penghinaan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Dua mobil melewati batas menjadi alasan uji keselamatan yang tidak identik penghinaan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Dugaan benar sebab Lilis pasti ingin timnya menang tanpa lawan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Lilis menyerahkan mobil timnya juga; tidak ada bukti menyingkirkan lawan demi menang."
+        },
+        {
+          "huruf": "C",
+          "teks": "Dugaan belum cukup didukung karena Lilis menerapkan pemeriksaan yang sama pada tim sendiri dan merujuk risiko nyata.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Risiko konkret dan uji setara mendukung keselamatan sehingga atribusi serangan pada tim Ega belum kuat."
+        },
+        {
+          "huruf": "D",
+          "teks": "Dugaan salah karena Lilis tidak mungkin pernah merasa ragu kepada siapa pun.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Bukti kejadian ini tidak menjamin Lilis tidak pernah ragu pada siapa pun."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengevaluasi atribusi motif dengan konsistensi perlakuan dan bukti risiko; membedakan alasan teruji dari jaminan watak mutlak.",
+            "after": "Mengevaluasi atribusi ketidakpercayaan dari konsistensi standar dan risiko."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Uji ulang dapat memiliki tujuan keselamatan; tidak selalu penghinaan.",
+              "Pengujian mobil sendiri tidak sesuai bukti niat memenangkan diri tanpa lawan.",
+              "Perlakuan setara dan dua kejadian melampaui batas mendukung alasan keselamatan.",
+              "Menolak dugaan khusus tidak membenarkan klaim mutlak tentang seluruh perasaan Lilis."
+            ],
+            "after": [
+              "Dua mobil melewati batas menjadi alasan uji keselamatan yang tidak identik penghinaan.",
+              "Lilis menyerahkan mobil timnya juga; tidak ada bukti menyingkirkan lawan demi menang.",
+              "Risiko konkret dan uji setara mendukung keselamatan sehingga atribusi serangan pada tim Ega belum kuat.",
+              "Bukti kejadian ini tidak menjamin Lilis tidak pernah ragu pada siapa pun."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Mengevaluasi atribusi motif dengan konsistensi perlakuan dan bukti risiko; membedakan alasan teruji dari jaminan watak mutlak. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Bukti terkuat bukan sekadar penyangkalan Lilis, melainkan kesediaannya menjalani standar sama dan risiko yang sudah terlihat. Itu melemahkan pembacaan sebagai serangan pribadi.",
+            "after": "C5: Mengevaluasi atribusi ketidakpercayaan dari konsistensi standar dan risiko. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 23,
+      "temuan": "C4 diterima sebagai integrasi objek senyum dan tangis, walau opsi C lebih eksplisit daripada A.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Membedakan emosi pada kesempatan teman dan hilangnya kebersamaan.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "A,C",
+      "kunci_final": "A,C",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Membedakan emosi pada kesempatan teman dan hilangnya kebersamaan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Meli mendukung cita-cita sahabat meskipun sedih menghadapi perpisahan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Senyum atas sekolah impian dan tangis melihat tiket bersama menyangkut dua aspek berbeda dari kepindahan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Tangisan Meli membuktikan bahwa senyumnya pasti merupakan kebohongan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menangis atas perpisahan tidak membatalkan dukungan terhadap cita-cita; tidak ada bukti senyum pasti bohong."
+        },
+        {
+          "huruf": "C",
+          "teks": "Meli ingin mempertahankan hubungan tanpa menuntut sahabat membatalkan kepindahan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Jangan batalkan' digabung 'mencari cara agar tetap dekat' menunjukkan hubungan dipelihara tanpa menghalangi."
+        },
+        {
+          "huruf": "D",
+          "teks": "Meli sudah tidak memiliki harapan untuk tetap berhubungan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Pencarian cara tetap dekat merupakan harapan konkret, bukan keputusasaan hubungan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengintegrasikan emosi yang tampak berlawanan dan menilai alternatif kebohongan dengan membedakan objek masing-masing emosi.",
+            "after": "Membedakan emosi pada kesempatan teman dan hilangnya kebersamaan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Senyum atas cita-cita dan tangis atas rencana bersama mendukung perasaan campuran.",
+              "Dua emosi terhadap aspek berbeda tidak otomatis berarti salah satunya palsu.",
+              "Larangan membatalkan rencana dan pencarian cara tetap dekat mendukung simpulan ini.",
+              "Keinginan mencari cara tetap dekat menunjukkan harapan masih ada."
+            ],
+            "after": [
+              "Senyum atas sekolah impian dan tangis melihat tiket bersama menyangkut dua aspek berbeda dari kepindahan.",
+              "Menangis atas perpisahan tidak membatalkan dukungan terhadap cita-cita; tidak ada bukti senyum pasti bohong.",
+              "'Jangan batalkan' digabung 'mencari cara agar tetap dekat' menunjukkan hubungan dipelihara tanpa menghalangi.",
+              "Pencarian cara tetap dekat merupakan harapan konkret, bukan keputusasaan hubungan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Mengintegrasikan emosi yang tampak berlawanan dan menilai alternatif kebohongan dengan membedakan objek masing-masing emosi. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Meli mendukung kesempatan sahabat sekaligus sedih akan kehilangan kebersamaan. Ia memilih menyesuaikan hubungan, bukan menghalangi cita-cita.",
+            "after": "C4: Membedakan emosi pada kesempatan teman dan hilangnya kebersamaan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 24,
+      "temuan": "Sumber B/C/D dekat dengan urutan peristiwa; final menilai prediksi perubahan dan membatasi generalisasi watak.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C5",
+      "operasi": "Menilai penjelasan perubahan dengan bukti rekaman, permintaan bantuan dan atribusi kredit, termasuk prediksi terbatas.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "B,C,D",
+      "kunci_final": "B,C,D",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": false,
+        "final_diterima": true,
+        "alasan": "Menilai penjelasan perubahan dengan bukti rekaman, permintaan bantuan dan atribusi kredit, termasuk prediksi terbatas."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Penjelasan P lebih kuat karena pengakuan di depan kelompok membuktikan permintaan bantuan sebelumnya hanya pencitraan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Permintaan tanda tempo telah terjadi setelah rekaman; pengakuan publik tidak membuktikan seluruh tindakan sebelumnya pencitraan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Penjelasan Q lebih ditopang urutan koreksi hitungan dan permintaan tanda tempo; perubahan menyasar kekeliruan yang ditemukan, bukan hanya citra diri.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Rekaman menunjukkan hitungan terlambat dan bantuan yang diminta berupa tanda tempo; koreksi spesifik mendukung Q."
+        },
+        {
+          "huruf": "C",
+          "teks": "Jika muncul kesalahan hitungan lain, dugaan Aldi mungkin bersedia memeriksa bukti lebih beralasan daripada dugaan ia pasti menolak, meskipun hasilnya belum terjamin.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Menolak pada hari pertama lalu memeriksa rekaman dan meminta bantuan memberi dasar prediksi keterbukaan terbatas, bukan jaminan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Pengakuan pada Suci memberi bukti tambahan bagi perubahan dari mempertahankan kebenaran diri menuju mengakui peran orang lain; satu pengakuan saja belum membuktikan watak tetap.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Awalnya 'caranya sudah benar', akhirnya menyebut bantuan Suci; perubahan atribusi didukung urutan, tetapi satu episode tidak memastikan watak permanen."
+        }
+      ],
+      "revisi": {
+        "status": "Substantif",
+        "perubahan": [
+          {
+            "field": "pertanyaan",
+            "before": "Pilih semua simpulan yang ditopang oleh perubahan tindakan Aldi.",
+            "after": "Dua pengamat berbeda pendapat: P menyebut Aldi hanya bersikap manis agar namanya baik, sedangkan Q melihat perbaikan sikap setelah memeriksa bukti. Pilih semua penilaian yang layak dipertahankan dari catatan, tanpa menganggap motif batinnya pasti diketahui."
+          },
+          {
+            "field": "options",
+            "before": [
+              "Penolakan awal Aldi membuktikan ia selamanya tidak dapat menerima kritik.",
+              "Aldi mengubah sikap setelah memeriksa bukti penampilannya.",
+              "Aldi kemudian bersedia menerima bantuan orang yang semula ditolaknya.",
+              "Penyebutan bantuan Suci menunjukkan pengakuan terhadap kontribusinya."
+            ],
+            "after": [
+              "Penjelasan P lebih kuat karena pengakuan di depan kelompok membuktikan permintaan bantuan sebelumnya hanya pencitraan.",
+              "Penjelasan Q lebih ditopang urutan koreksi hitungan dan permintaan tanda tempo; perubahan menyasar kekeliruan yang ditemukan, bukan hanya citra diri.",
+              "Jika muncul kesalahan hitungan lain, dugaan Aldi mungkin bersedia memeriksa bukti lebih beralasan daripada dugaan ia pasti menolak, meskipun hasilnya belum terjamin.",
+              "Pengakuan pada Suci memberi bukti tambahan bagi perubahan dari mempertahankan kebenaran diri menuju mengakui peran orang lain; satu pengakuan saja belum membuktikan watak tetap."
+            ]
+          },
+          {
+            "field": "clue",
+            "before": "Bandingkan semua ucapan dan tindakan; uji tafsiran lain serta batas kepastian bukti.",
+            "after": "Bandingkan kekuatan penjelasan terhadap seluruh urutan, bukan hanya pernyataan di depan kelompok."
+          },
+          {
+            "field": "cognitive_level",
+            "before": "C4",
+            "after": "C5"
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Menganalisis perubahan lintas waktu dan menolak generalisasi sifat tetap dari satu kejadian awal.",
+            "after": "Menilai penjelasan perubahan dengan bukti rekaman, permintaan bantuan dan atribusi kredit, termasuk prediksi terbatas."
+          },
+          {
+            "field": "pembahasan",
+            "before": "Rangkaian tiga hari memperlihatkan perubahan dari defensif menjadi terbuka dan menghargai bantuan. Watak Aldi tidak boleh dibekukan pada penolakan pertamanya.",
+            "after": "B: Rekaman menunjukkan hitungan terlambat dan bantuan yang diminta berupa tanda tempo; koreksi spesifik mendukung Q. C: Menolak pada hari pertama lalu memeriksa rekaman dan meminta bantuan memberi dasar prediksi keterbukaan terbatas, bukan jaminan. D: Awalnya 'caranya sudah benar', akhirnya menyebut bantuan Suci; perubahan atribusi didukung urutan, tetapi satu episode tidak memastikan watak permanen."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Kata selamanya bertentangan dengan perubahan pada hari berikutnya.",
+              "Urutan melihat rekaman lalu meminta tanda tempo menunjukkan koreksi sikap berbasis bukti.",
+              "Suci yang semula ditolak kemudian diminta membantu.",
+              "Pengakuan di depan kelompok memberi kredit kepada Suci."
+            ],
+            "after": [
+              "Permintaan tanda tempo telah terjadi setelah rekaman; pengakuan publik tidak membuktikan seluruh tindakan sebelumnya pencitraan.",
+              "Rekaman menunjukkan hitungan terlambat dan bantuan yang diminta berupa tanda tempo; koreksi spesifik mendukung Q.",
+              "Menolak pada hari pertama lalu memeriksa rekaman dan meminta bantuan memberi dasar prediksi keterbukaan terbatas, bukan jaminan.",
+              "Awalnya 'caranya sudah benar', akhirnya menyebut bantuan Suci; perubahan atribusi didukung urutan, tetapi satu episode tidak memastikan watak permanen."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menganalisis perubahan lintas waktu dan menolak generalisasi sifat tetap dari satu kejadian awal. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Rangkaian tiga hari memperlihatkan perubahan dari defensif menjadi terbuka dan menghargai bantuan. Watak Aldi tidak boleh dibekukan pada penolakan pertamanya.",
+            "after": "C5: Menilai penjelasan perubahan dengan bukti rekaman, permintaan bantuan dan atribusi kredit, termasuk prediksi terbatas. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 25,
+      "temuan": "C4 diterima lewat ketegangan izin dan gestur berulang; keselamatan pada D ialah inferensi wajar, bukan kepastian bahaya.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Mengintegrasikan dukungan verbal dan kegelisahan gestural.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "B,D",
+      "kunci_final": "B,D",
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Mengintegrasikan dukungan verbal dan kegelisahan gestural."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ibu sengaja mengusir aku lirik karena membencinya.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Melipat baju, menyisipkan alamat dan meminta kabar merupakan perawatan yang tidak mendukung pengusiran karena benci."
+        },
+        {
+          "huruf": "B",
+          "teks": "Izin berangkat dapat berdampingan dengan kekhawatiran ibu.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Berangkatlah' memberi izin, menyapu lantai bersih berulang dan permintaan telepon mengisyaratkan berat melepas."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kerapian lipatan membuktikan ibu tidak merasakan apa pun.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Lipatan rapi adalah tindakan, tidak membuktikan kosongnya emosi, terlebih ada perilaku berulang di ambang pintu."
+        },
+        {
+          "huruf": "D",
+          "teks": "Alamat dan permintaan kabar menunjukkan kepedulian terhadap keselamatan perjalanan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Alamat menjaga keterhubungan dan telepon saat tiba memungkinkan ibu mengetahui perjalanan selesai dengan baik."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menghubungkan izin verbal dengan gestur dan langkah perlindungan untuk membedakan dukungan yang cemas dari penolakan.",
+            "after": "Mengintegrasikan dukungan verbal dan kegelisahan gestural."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Izin berangkat disertai tindakan merawat, bukan bukti kebencian.",
+              "Kesibukan berulang di ambang pintu dan permintaan kabar memperkuat kemungkinan khawatir meski mengizinkan.",
+              "Kegiatan praktis tidak membuktikan ketiadaan emosi.",
+              "Kedua tindakan membantu anak tetap terhubung dan diketahui keadaannya."
+            ],
+            "after": [
+              "Melipat baju, menyisipkan alamat dan meminta kabar merupakan perawatan yang tidak mendukung pengusiran karena benci.",
+              "'Berangkatlah' memberi izin, menyapu lantai bersih berulang dan permintaan telepon mengisyaratkan berat melepas.",
+              "Lipatan rapi adalah tindakan, tidak membuktikan kosongnya emosi, terlebih ada perilaku berulang di ambang pintu.",
+              "Alamat menjaga keterhubungan dan telepon saat tiba memungkinkan ibu mengetahui perjalanan selesai dengan baik."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menghubungkan izin verbal dengan gestur dan langkah perlindungan untuk membedakan dukungan yang cemas dari penolakan. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Ibu memberi ruang untuk berangkat sambil menjaga keterhubungan. Tindakan berulang menyiratkan berat melepas, tetapi tidak cukup untuk menyimpulkan kebencian atau larangan terselubung.",
+            "after": "C4: Mengintegrasikan dukungan verbal dan kegelisahan gestural. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 26,
+      "temuan": "C5 diterima: tanggung jawab dinilai dari perbaikan berisiko bagi diri, waktu tahu tidak boleh direka.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menimbang diam terhadap bukti aktif koreksi dan risiko pertanggungjawaban.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "A,B,D",
+      "kunci_final": "A,B,D",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menimbang diam terhadap bukti aktif koreksi dan risiko pertanggungjawaban."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Diamnya Kinan belum cukup untuk menyimpulkan ia menikmati pelanggaran itu.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Diam saat pujian ambigu; usulan menghubungi seniman dan mengganti poster membatasi tafsir menikmati pelanggaran."
+        },
+        {
+          "huruf": "B",
+          "teks": "Kinan menunjukkan tanggung jawab dengan mengusulkan perbaikan dan bersedia ikut menjelaskan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Poster pengganti dari gambar sendiri dan kesediaan menjelaskan kepada guru merupakan pemulihan disertai akuntabilitas."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kinan pasti tidak pernah mengetahui asal ilustrasi sebelum acara.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Ia tahu' tidak menyebut kapan pertama tahu; klaim pasti baru tahu setelah acara tidak sah."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kinan menempatkan kejujuran karya di atas kenyamanan menerima pujian tanpa koreksi.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Namanya anggota tim tetapi tetap bersedia menjelaskan; mengoreksi pujian mengandung risiko kenyamanan dan nama diri."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menimbang bukti perilaku yang lebih kuat daripada diam dan membatasi inferensi waktu pengetahuan tokoh.",
+            "after": "Menimbang diam terhadap bukti aktif koreksi dan risiko pertanggungjawaban."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Usulan koreksi dan kesediaan menjelaskan melemahkan tafsiran bahwa diam berarti menikmati.",
+              "Perbaikan karya dan keterlibatan dalam penjelasan merupakan tanggung jawab nyata.",
+              "Waktu pertama kali ia mengetahui asal ilustrasi tidak dijelaskan.",
+              "Ia mengambil risiko turut diperiksa demi memperbaiki penggunaan karya tanpa izin."
+            ],
+            "after": [
+              "Diam saat pujian ambigu; usulan menghubungi seniman dan mengganti poster membatasi tafsir menikmati pelanggaran.",
+              "Poster pengganti dari gambar sendiri dan kesediaan menjelaskan kepada guru merupakan pemulihan disertai akuntabilitas.",
+              "'Ia tahu' tidak menyebut kapan pertama tahu; klaim pasti baru tahu setelah acara tidak sah.",
+              "Namanya anggota tim tetapi tetap bersedia menjelaskan; mengoreksi pujian mengandung risiko kenyamanan dan nama diri."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Menimbang bukti perilaku yang lebih kuat daripada diam dan membatasi inferensi waktu pengetahuan tokoh. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Tindakan setelah acara lebih informatif daripada diam semata. Kinan mengupayakan pemulihan dan tidak mengecualikan dirinya dari pertanggungjawaban; kapan ia pertama tahu tetap tidak pasti.",
+            "after": "C5: Menimbang diam terhadap bukti aktif koreksi dan risiko pertanggungjawaban. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 27,
+      "temuan": "Sumber dapat dipetakan langsung ke dialog. Final menguji implikasi dukungan versus pembukaan informasi pada tindakan baru.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C5",
+      "operasi": "Mengevaluasi konsistensi tindakan hipotetis dengan gabungan privasi, pembelaan dan pilihan teman.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "kunci_final": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": false,
+        "final_diterima": true,
+        "alasan": "Mengevaluasi konsistensi tindakan hipotetis dengan gabungan privasi, pembelaan dan pilihan teman."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Bila ejekan muncul, menolak ejekan tanpa menyebut angka nilai lebih sesuai dengan sikap Hana daripada diam untuk menjaga rahasia.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "'Aku akan menolak ejekannya' bersama 'nilai tetap hakmu' mendukung pembelaan tanpa angka, bukan diam."
+        },
+        {
+          "huruf": "B",
+          "teks": "Menawarkan waktu belajar yang boleh ditolak lebih konsisten dengan dukungan Hana daripada mewajibkan temannya ikut agar dianggap tahu berterima kasih.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "'Kalau kau mau' memberi pilihan, sedangkan kewajiban agar dianggap berterima kasih meniadakan pilihan itu."
+        },
+        {
+          "huruf": "C",
+          "teks": "Karena ingin membela, Hana seharusnya boleh mengumumkan angka nilai tanpa izin untuk membuktikan ejekan itu tidak adil.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Pembelaan tidak membatalkan 'hakmu untuk diceritakan'; tanpa izin, pengumuman mengambil hak teman."
+        },
+        {
+          "huruf": "D",
+          "teks": "Jika Hana tetap merahasiakan nilai, tawaran belajarnya patut dianggap sekadar basa-basi meskipun ia menolak ejekan.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Penolakan ejekan dan tawaran belajar adalah dukungan terpisah dari keterbukaan nilai; kerahasiaan bukan bukti basa-basi."
+        }
+      ],
+      "revisi": {
+        "status": "Substantif",
+        "perubahan": [
+          {
+            "field": "pertanyaan",
+            "before": "Kelompokkan simpulan tentang Hana berdasarkan keseluruhan dialog.",
+            "after": "Seorang pembaca menilai Hana hanya mau menjaga rahasia dan tidak sungguh membela. Kelompokkan penilaian berikut berdasarkan konsistensinya dengan seluruh sikap Hana."
+          },
+          {
+            "field": "options",
+            "before": [
+              "Hana dapat membela temannya tanpa membuka informasi pribadinya.",
+              "Hana menawarkan dukungan sambil menghormati pilihan temannya.",
+              "Hana pasti menganggap nilai temannya memalukan.",
+              "Hana bersikap acuh karena tidak mau mengumumkan hasil tes."
+            ],
+            "after": [
+              "Bila ejekan muncul, menolak ejekan tanpa menyebut angka nilai lebih sesuai dengan sikap Hana daripada diam untuk menjaga rahasia.",
+              "Menawarkan waktu belajar yang boleh ditolak lebih konsisten dengan dukungan Hana daripada mewajibkan temannya ikut agar dianggap tahu berterima kasih.",
+              "Karena ingin membela, Hana seharusnya boleh mengumumkan angka nilai tanpa izin untuk membuktikan ejekan itu tidak adil.",
+              "Jika Hana tetap merahasiakan nilai, tawaran belajarnya patut dianggap sekadar basa-basi meskipun ia menolak ejekan."
+            ]
+          },
+          {
+            "field": "clue",
+            "before": "Bandingkan semua ucapan dan tindakan; uji tafsiran lain serta batas kepastian bukti.",
+            "after": "Uji setiap tindakan terhadap lebih dari satu komitmen Hana, bukan terhadap privasi saja."
+          },
+          {
+            "field": "cognitive_level",
+            "before": "C4",
+            "after": "C5"
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Menguji alternatif acuh dan malu dengan mengintegrasikan batas informasi, pembelaan, serta tawaran bantuan.",
+            "after": "Mengevaluasi konsistensi tindakan hipotetis dengan gabungan privasi, pembelaan dan pilihan teman."
+          },
+          {
+            "field": "pembahasan",
+            "before": "Hana membedakan membela martabat teman dari mengambil hak teman untuk membagikan nilainya. Privasi di sini berdampingan dengan dukungan.",
+            "after": "A: 'Aku akan menolak ejekannya' bersama 'nilai tetap hakmu' mendukung pembelaan tanpa angka, bukan diam. B: 'Kalau kau mau' memberi pilihan, sedangkan kewajiban agar dianggap berterima kasih meniadakan pilihan itu."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Penolakan ejekan dan penjagaan nilai pribadi merupakan dua tindakan yang bisa berjalan bersama.",
+              "Tawaran belajar bersyarat pada kemauan teman, bukan paksaan.",
+              "Menjaga privasi tidak membuktikan penilaian bahwa nilai itu memalukan.",
+              "Pembelaan dan tawaran belajar justru menentang label acuh."
+            ],
+            "after": [
+              "'Aku akan menolak ejekannya' bersama 'nilai tetap hakmu' mendukung pembelaan tanpa angka, bukan diam.",
+              "'Kalau kau mau' memberi pilihan, sedangkan kewajiban agar dianggap berterima kasih meniadakan pilihan itu.",
+              "Pembelaan tidak membatalkan 'hakmu untuk diceritakan'; tanpa izin, pengumuman mengambil hak teman.",
+              "Penolakan ejekan dan tawaran belajar adalah dukungan terpisah dari keterbukaan nilai; kerahasiaan bukan bukti basa-basi."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Menguji alternatif acuh dan malu dengan mengintegrasikan batas informasi, pembelaan, serta tawaran bantuan. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Hana membedakan membela martabat teman dari mengambil hak teman untuk membagikan nilainya. Privasi di sini berdampingan dengan dukungan.",
+            "after": "C5: Mengevaluasi konsistensi tindakan hipotetis dengan gabungan privasi, pembelaan dan pilihan teman. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 28,
+      "temuan": "Sumber dominan parafrasa surat, terutama D. Final meminta evaluasi aturan loyalitas serta prediksi dengan bukti tandingan.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C5",
+      "operasi": "Mengevaluasi ukuran komitmen ketika kehadiran terbatas, menguji prediksi dan batas kepastian.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Sesuai"
+      },
+      "kunci_final": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Sesuai"
+      },
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": false,
+        "final_diterima": true,
+        "alasan": "Mengevaluasi ukuran komitmen ketika kehadiran terbatas, menguji prediksi dan batas kepastian."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ukuran pengurus cukup adil karena panduan alat dan pelatihan pengganti tidak relevan untuk menilai komitmen anggota yang mundur.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Panduan dan pelatihan menunjang pengganti; mengabaikannya mempersempit komitmen pada satu ukuran kehadiran."
+        },
+        {
+          "huruf": "B",
+          "teks": "Panduan dan tawaran melatih pengganti menjadi bukti tandingan terhadap label tidak berkomitmen karena manfaatnya bagi tim tetap ada ketika Rafi tidak ikut lomba.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Panduan sudah disusun dan Minggu pagi ditawarkan untuk pengganti; kontribusi tetap mungkin meski absen lomba."
+        },
+        {
+          "huruf": "C",
+          "teks": "Harapan kembali memperkuat tafsir benturan tanggung jawab dibanding hilangnya minat; penjelasan itu juga sesuai dengan bantuan transisi yang ia siapkan.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Perawatan ayah bentrok latihan; harapan kembali bersama bantuan transisi lebih cocok dengan minat bertahan daripada putus minat."
+        },
+        {
+          "huruf": "D",
+          "teks": "Bila jadwal perawatan menjadi lebih tetap, kemungkinan Rafi ingin kembali lebih ditopang surat daripada kemungkinan ia memutus hubungan, tetapi kesiapan nyata belum dapat dijamin.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "'Setelah jadwal perawatan lebih tetap' dan 'berharap' mendukung keinginan bersyarat, bukan jaminan mampu hadir atau tanggal pasti."
+        }
+      ],
+      "revisi": {
+        "status": "Substantif",
+        "perubahan": [
+          {
+            "field": "pertanyaan",
+            "before": "Tentukan kesesuaian penilaian terhadap sikap Rafi dengan bukti surat.",
+            "after": "Pengurus menyatakan, 'Anggota yang mundur tidak berkomitmen; hanya kehadiran latihan yang membuktikan kepedulian.' Tentukan kesesuaian penilaian berikut setelah seluruh surat Rafi diperhitungkan."
+          },
+          {
+            "field": "options",
+            "before": [
+              "Mundur membuktikan Rafi tidak lagi menghargai klub.",
+              "Rafi berusaha mengurangi dampak pengunduran dirinya terhadap tim.",
+              "Rafi menghadapi keterbatasan keadaan, bukan pasti kehilangan minat.",
+              "Keinginan kembali menunjukkan keterikatan Rafi pada klub masih ada."
+            ],
+            "after": [
+              "Ukuran pengurus cukup adil karena panduan alat dan pelatihan pengganti tidak relevan untuk menilai komitmen anggota yang mundur.",
+              "Panduan dan tawaran melatih pengganti menjadi bukti tandingan terhadap label tidak berkomitmen karena manfaatnya bagi tim tetap ada ketika Rafi tidak ikut lomba.",
+              "Harapan kembali memperkuat tafsir benturan tanggung jawab dibanding hilangnya minat; penjelasan itu juga sesuai dengan bantuan transisi yang ia siapkan.",
+              "Bila jadwal perawatan menjadi lebih tetap, kemungkinan Rafi ingin kembali lebih ditopang surat daripada kemungkinan ia memutus hubungan, tetapi kesiapan nyata belum dapat dijamin."
+            ]
+          },
+          {
+            "field": "clue",
+            "before": "Bandingkan semua ucapan dan tindakan; uji tafsiran lain serta batas kepastian bukti.",
+            "after": "Bedakan ukuran kehadiran, manfaat bagi tim, niat kembali, dan kepastian pelaksanaannya."
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Mengevaluasi label tidak loyal melalui sebab pengunduran, mitigasi dampak, dan orientasi masa depan.",
+            "after": "Mengevaluasi ukuran komitmen ketika kehadiran terbatas, menguji prediksi dan batas kepastian."
+          },
+          {
+            "field": "pembahasan",
+            "before": "Mundur dari satu lomba tidak sama dengan menolak klub. Rafi menetapkan batas atas tanggung jawabnya, tetapi masih membantu transisi dan berharap kembali.",
+            "after": "B: Panduan sudah disusun dan Minggu pagi ditawarkan untuk pengganti; kontribusi tetap mungkin meski absen lomba. C: Perawatan ayah bentrok latihan; harapan kembali bersama bantuan transisi lebih cocok dengan minat bertahan daripada putus minat. D: 'Setelah jadwal perawatan lebih tetap' dan 'berharap' mendukung keinginan bersyarat, bukan jaminan mampu hadir atau tanggal pasti."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Panduan, pelatihan pengganti, dan harapan kembali menentang kesimpulan tidak menghargai.",
+              "Panduan alat serta kesediaan melatih membantu transisi peran.",
+              "Benturan jadwal perawatan adalah alasan spesifik; harapan kembali mendukung minat yang bertahan.",
+              "Harapan bergabung lagi mendukung keterikatan tanpa menjamin tanggal kembali."
+            ],
+            "after": [
+              "Panduan dan pelatihan menunjang pengganti; mengabaikannya mempersempit komitmen pada satu ukuran kehadiran.",
+              "Panduan sudah disusun dan Minggu pagi ditawarkan untuk pengganti; kontribusi tetap mungkin meski absen lomba.",
+              "Perawatan ayah bentrok latihan; harapan kembali bersama bantuan transisi lebih cocok dengan minat bertahan daripada putus minat.",
+              "'Setelah jadwal perawatan lebih tetap' dan 'berharap' mendukung keinginan bersyarat, bukan jaminan mampu hadir atau tanggal pasti."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Mengevaluasi label tidak loyal melalui sebab pengunduran, mitigasi dampak, dan orientasi masa depan. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Mundur dari satu lomba tidak sama dengan menolak klub. Rafi menetapkan batas atas tanggung jawabnya, tetapi masih membantu transisi dan berharap kembali.",
+            "after": "C5: Mengevaluasi ukuran komitmen ketika kehadiran terbatas, menguji prediksi dan batas kepastian. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 29,
+      "temuan": "C4 diterima: penjelasan situasional mengubah atribusi, bukan memastikan Salma selalu baik.",
+      "level_sebelum_independen": "C4",
+      "level_final": "C4",
+      "operasi": "Membandingkan hipotesis sengaja mengabaikan dengan hambatan penglihatan.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Sesuai"
+      },
+      "kunci_final": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Sesuai"
+      },
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Membandingkan hipotesis sengaja mengabaikan dengan hambatan penglihatan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Dewa sejak awal telah memeriksa semua kemungkinan sebelum menilai Salma.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "'Mengira sengaja' dan 'hampir membatalkan' mendahului informasi kacamata; bukan pemeriksaan semua alternatif."
+        },
+        {
+          "huruf": "B",
+          "teks": "Informasi tentang kacamata memberi penjelasan alternatif terhadap perilaku Salma.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Kacamata pecah dan tidak mengenali wajah jauh menjelaskan ketiadaan sapaan tanpa niat buruk."
+        },
+        {
+          "huruf": "C",
+          "teks": "Dewa akhirnya membuktikan Salma pasti selalu ramah kepada semua orang.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Satu kejadian di halte tidak menguji keramahan Salma pada semua orang dan waktu."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kesediaan menunda penilaian menunjukkan Dewa mulai lebih berhati-hati menarik simpulan.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Menanyakan keadaan dan menunda penilaian sampai bertemu memperlihatkan pengurangan kepastian prasangka awal."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Membandingkan atribusi niat dengan penjelasan situasional dan membatasi luas simpulan setelah bukti baru.",
+            "after": "Membandingkan hipotesis sengaja mengabaikan dengan hambatan penglihatan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Dugaan awal langsung dihubungkan dengan niat sengaja tanpa pemeriksaan alternatif.",
+              "Gangguan penglihatan dapat menjelaskan tidak menyapa tanpa niat mengabaikan.",
+              "Satu penjelasan kejadian tidak membuktikan sifat mutlak pada semua situasi.",
+              "Ia memilih bertanya dan menunggu pertemuan, bukan langsung membatalkan."
+            ],
+            "after": [
+              "'Mengira sengaja' dan 'hampir membatalkan' mendahului informasi kacamata; bukan pemeriksaan semua alternatif.",
+              "Kacamata pecah dan tidak mengenali wajah jauh menjelaskan ketiadaan sapaan tanpa niat buruk.",
+              "Satu kejadian di halte tidak menguji keramahan Salma pada semua orang dan waktu.",
+              "Menanyakan keadaan dan menunda penilaian sampai bertemu memperlihatkan pengurangan kepastian prasangka awal."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Membandingkan atribusi niat dengan penjelasan situasional dan membatasi luas simpulan setelah bukti baru. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Bukti baru mengubah ruang kemungkinan Dewa. Ia belum mengetahui semua watak Salma, tetapi sudah mengurangi kepastian prasangka awalnya.",
+            "after": "C4: Membandingkan hipotesis sengaja mengabaikan dengan hambatan penglihatan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 30,
+      "temuan": "Sumber C hanya mengulang pertanyaan ayah dan pengecoh ekstrem; final mewajibkan hubungan simbol dan batas bukti akhir.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C4",
+      "operasi": "Mengintegrasikan kunci bengkel, formulir dan perubahan dialog tanpa menyamakan mendengar dengan persetujuan.",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "kunci_final": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "hots": {
+        "sumber_label": "C4",
+        "sebelum_diterima": false,
+        "final_diterima": true,
+        "alasan": "Mengintegrasikan kunci bengkel, formulir dan perubahan dialog tanpa menyamakan mendengar dengan persetujuan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Karena ayah meminta cerita tentang sekolah, kunci bengkel telah kehilangan makna dan konflik pilihan kedua tokoh dapat dinyatakan selesai.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Ayah hanya meminta cerita, tidak memutuskan nasib bengkel atau menyatakan pilihan sekolah diterima; konflik selesai melampaui bukti."
+        },
+        {
+          "huruf": "B",
+          "teks": "Karena keduanya lama diam, formulir sebaiknya dibaca hanya sebagai benda biasa yang tidak berkaitan dengan kunci bengkel.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Kunci disodorkan ayah dan formulir disodorkan anak pada meja sama; pasangan tindakan mendukung simbol pilihan, bukan menghapus kaitan karena diam."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pertukaran kunci dan formulir menyiratkan perbedaan arah; pertanyaan ayah mengubah kebuntuan menjadi peluang berunding, tetapi belum menentukan pilihan mana yang diterima.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Kunci berhubungan bengkel, formulir dengan beasiswa; tatapan diam lalu permintaan bercerita mengubah cara menghadapi perbedaan tanpa hasil final."
+        },
+        {
+          "huruf": "D",
+          "teks": "Dengan menyodorkan formulir, anak telah menolak hubungan dengan ayah; pertanyaan penutup hanya menegaskan perpisahan mereka.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Keinginan sekolah tidak sama dengan menolak hubungan; 'ceritakan' justru membuka komunikasi yang belum menjadi perpisahan pasti."
+        }
+      ],
+      "revisi": {
+        "status": "Substantif",
+        "perubahan": [
+          {
+            "field": "pertanyaan",
+            "before": "Tentukan kesesuaian tafsiran hubungan tokoh berdasarkan rangkaian puisi.",
+            "after": "Dua pembaca menafsirkan kunci dan formulir sebagai pilihan masa depan yang berbeda. Tentukan kesesuaian pengembangan tafsir mereka dengan seluruh puisi."
+          },
+          {
+            "field": "options",
+            "before": [
+              "Ayah telah memastikan akan menolak semua keinginan anak.",
+              "Diam kedua tokoh memastikan mereka tidak saling menyayangi.",
+              "Pertanyaan terakhir ayah membuka ruang mendengar rencana anak.",
+              "Formulir membuktikan anak membenci bengkel dan ayahnya."
+            ],
+            "after": [
+              "Karena ayah meminta cerita tentang sekolah, kunci bengkel telah kehilangan makna dan konflik pilihan kedua tokoh dapat dinyatakan selesai.",
+              "Karena keduanya lama diam, formulir sebaiknya dibaca hanya sebagai benda biasa yang tidak berkaitan dengan kunci bengkel.",
+              "Pertukaran kunci dan formulir menyiratkan perbedaan arah; pertanyaan ayah mengubah kebuntuan menjadi peluang berunding, tetapi belum menentukan pilihan mana yang diterima.",
+              "Dengan menyodorkan formulir, anak telah menolak hubungan dengan ayah; pertanyaan penutup hanya menegaskan perpisahan mereka."
+            ]
+          },
+          {
+            "field": "clue",
+            "before": "Bandingkan semua ucapan dan tindakan; uji tafsiran lain serta batas kepastian bukti.",
+            "after": "Hubungkan dua benda dengan urutan diam dan pertanyaan penutup; bedakan peluang dialog dari hasilnya."
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Mengintegrasikan simbol pilihan dan perubahan percakapan; membedakan pembukaan dialog dari persetujuan final serta menolak tuduhan kebencian.",
+            "after": "Mengintegrasikan kunci bengkel, formulir dan perubahan dialog tanpa menyamakan mendengar dengan persetujuan."
+          },
+          {
+            "field": "pembahasan",
+            "before": "Kunci dan formulir menyiratkan arah masa depan yang berbeda. Akhir puisi baru mendukung terbukanya dialog, belum membuktikan persetujuan penuh atau putusnya hubungan.",
+            "after": "C: Kunci berhubungan bengkel, formulir dengan beasiswa; tatapan diam lalu permintaan bercerita mengubah cara menghadapi perbedaan tanpa hasil final."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Pertanyaan tentang sekolah menunjukkan keterbukaan, bukan kepastian penolakan.",
+              "Diam dapat menandai ketegangan; kasih sayang tidak dapat dipastikan hilang darinya.",
+              "Permintaan bercerita mengubah kebuntuan menjadi peluang percakapan.",
+              "Keinginan sekolah berbeda dari kebencian pada keluarga atau bengkel."
+            ],
+            "after": [
+              "Ayah hanya meminta cerita, tidak memutuskan nasib bengkel atau menyatakan pilihan sekolah diterima; konflik selesai melampaui bukti.",
+              "Kunci disodorkan ayah dan formulir disodorkan anak pada meja sama; pasangan tindakan mendukung simbol pilihan, bukan menghapus kaitan karena diam.",
+              "Kunci berhubungan bengkel, formulir dengan beasiswa; tatapan diam lalu permintaan bercerita mengubah cara menghadapi perbedaan tanpa hasil final.",
+              "Keinginan sekolah tidak sama dengan menolak hubungan; 'ceritakan' justru membuka komunikasi yang belum menjadi perpisahan pasti."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C4: Mengintegrasikan simbol pilihan dan perubahan percakapan; membedakan pembukaan dialog dari persetujuan final serta menolak tuduhan kebencian. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Kunci dan formulir menyiratkan arah masa depan yang berbeda. Akhir puisi baru mendukung terbukanya dialog, belum membuktikan persetujuan penuh atau putusnya hubungan.",
+            "after": "C4: Mengintegrasikan kunci bengkel, formulir dan perubahan dialog tanpa menyamakan mendengar dengan persetujuan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 31,
+      "temuan": "C5 diterima dari silang catatan subjektif dan pesan; tidak membuktikan semua motif Bara baik.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Mengevaluasi reliabilitas generalisasi narator tanpa meniadakan perasaannya.",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "B",
+      "kunci_final": "B",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Mengevaluasi reliabilitas generalisasi narator tanpa meniadakan perasaannya."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Catatan itu cukup membuktikan Bara egois dalam seluruh hubungan pertemanannya.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tawaran pagi dan rekaman susulan merupakan bukti tandingan terhadap egois di seluruh hubungan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Rasa ditinggalkan Lintang dapat dipahami, tetapi label selalu egois dilemahkan oleh tawaran bantuan dan kendala perawatan ibu.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Catatan mendukung rasa ditinggalkan, tetapi jadwal yang ditolak Lintang, perawatan ibu dan tawaran baru melemahkan 'selalu'."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pesan Bara membuktikan Lintang sengaja berbohong dan tidak pernah merasa kecewa.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Keliru menyimpulkan watak tidak membuktikan sengaja berbohong atau tidak pernah kecewa."
+        },
+        {
+          "huruf": "D",
+          "teks": "Tugas merawat ibu membuktikan Bara pasti memenuhi semua kebutuhan Lintang di kemudian hari.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Merawat ibu adalah kendala khusus, bukan janji dapat memenuhi semua kebutuhan teman kelak."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengevaluasi reliabilitas penilaian narator dengan menyilangkan dokumen, kendala situasional, dan tindak lanjut; membedakan validitas perasaan dari ketepatan tuduhan.",
+            "after": "Mengevaluasi reliabilitas generalisasi narator tanpa meniadakan perasaannya."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Kata selalu melampaui satu konflik jadwal dan bertentangan dengan tawaran latihan.",
+              "Penilaian ini memisahkan pengalaman emosional Lintang dari ketepatan generalisasinya tentang Bara.",
+              "Ketidakakuratan label tidak membuktikan rekayasa seluruh perasaan Lintang.",
+              "Kewajiban keluarga tidak menjadi jaminan perilaku masa depan."
+            ],
+            "after": [
+              "Tawaran pagi dan rekaman susulan merupakan bukti tandingan terhadap egois di seluruh hubungan.",
+              "Catatan mendukung rasa ditinggalkan, tetapi jadwal yang ditolak Lintang, perawatan ibu dan tawaran baru melemahkan 'selalu'.",
+              "Keliru menyimpulkan watak tidak membuktikan sengaja berbohong atau tidak pernah kecewa.",
+              "Merawat ibu adalah kendala khusus, bukan janji dapat memenuhi semua kebutuhan teman kelak."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Mengevaluasi reliabilitas penilaian narator dengan menyilangkan dokumen, kendala situasional, dan tindak lanjut; membedakan validitas perasaan dari ketepatan tuduhan. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Catatan Lintang memberi akses pada rasa kecewanya, tetapi bukan gambaran netral semua tindakan Bara. Tawaran pagi, alasan perawatan ibu, dan rekaman latihan menjadi bukti tandingan terhadap label selalu egois, tanpa meniadakan rasa kecewa Lintang.",
+            "after": "C5: Mengevaluasi reliabilitas generalisasi narator tanpa meniadakan perasaannya. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 32,
+      "temuan": "C5 diterima: posisi pada tujuan berbeda dari posisi pada redaksi; Jalu belum terbukti setuju.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menguji dikotomi palsu dan membatasi tafsir reaksi tokoh kedua.",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "D",
+      "kunci_final": "D",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menguji dikotomi palsu dan membatasi tafsir reaksi tokoh kedua."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Nadia menolak tujuan pelestarian, sedangkan Jalu sudah membatalkan seluruh gerakan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Nadia ikut membersihkan taman; Jalu membuka draf, tidak membatalkan gerakan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Nadia hanya membela Pak Saman dan tidak memedulikan kondisi taman.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Aksi bersih taman serta syarat melindungi taman menunjukkan kepedulian lebih luas dari Pak Saman."
+        },
+        {
+          "huruf": "C",
+          "teks": "Nadia bersedia menandatangani semua isi petisi asalkan namanya ditulis pertama.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Nadia mensyaratkan penghapusan tuduhan menyeluruh, tidak meminta nama pertama."
+        },
+        {
+          "huruf": "D",
+          "teks": "Nadia memisahkan dukungan pada taman dari penolakan tuduhan menyeluruh; tindakan Jalu membuka peluang peninjauan, belum membuktikan ia setuju.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Membersihkan taman dan menolak generalisasi pedagang kompatibel; membuka draf memungkinkan peninjauan tetapi tidak menyatakan persetujuan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengevaluasi dikotomi palsu dukung/tolak, mengintegrasikan aksi dan syarat etis, serta membatasi inferensi atas respons nonverbal tokoh kedua.",
+            "after": "Menguji dikotomi palsu dan membatasi tafsir reaksi tokoh kedua."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Aksi membersihkan taman membantah penolakan pelestarian; pembatalan gerakan tidak dinyatakan.",
+              "Pembersihan dan syarat tuntutan melindungi taman menunjukkan kepedulian yang lebih luas.",
+              "Syaratnya terkait keadilan isi, bukan urutan nama.",
+              "Tindakan dan syarat Nadia konsisten pada dua nilai; membuka draf baru menandakan kemungkinan meninjau."
+            ],
+            "after": [
+              "Nadia ikut membersihkan taman; Jalu membuka draf, tidak membatalkan gerakan.",
+              "Aksi bersih taman serta syarat melindungi taman menunjukkan kepedulian lebih luas dari Pak Saman.",
+              "Nadia mensyaratkan penghapusan tuduhan menyeluruh, tidak meminta nama pertama.",
+              "Membersihkan taman dan menolak generalisasi pedagang kompatibel; membuka draf memungkinkan peninjauan tetapi tidak menyatakan persetujuan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Mengevaluasi dikotomi palsu dukung/tolak, mengintegrasikan aksi dan syarat etis, serta membatasi inferensi atas respons nonverbal tokoh kedua. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Dukungan terhadap tujuan tidak mengharuskan persetujuan pada semua cara. Nadia menolak generalisasi terhadap pedagang sambil tetap peduli taman. Reaksi Jalu belum cukup untuk memastikan perubahan pendapat, hanya membuka kemungkinan revisi.",
+            "after": "C5: Menguji dikotomi palsu dan membatasi tafsir reaksi tokoh kedua. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 33,
+      "temuan": "C5 diterima melalui kriteria relevansi koreksi dan privasi, tanpa memeringkat moral anggota.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Memilih koreksi label yang cukup bukti dan proporsional dalam informasi pribadi.",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "A",
+      "kunci_final": "A",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Memilih koreksi label yang cukup bukti dan proporsional dalam informasi pribadi."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Dini tetap berkontribusi melalui penyuntingan rekaman meskipun tidak tampil; penolakan tampil tidak cukup membuktikan ia tidak peduli.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Menyunting tiap malam menunjukkan kontribusi tanpa panggung; koreksi ini tidak mengungkap latihan bicara pribadi."
+        },
+        {
+          "huruf": "B",
+          "teks": "Dini tidak tampil karena memiliki masalah pribadi yang harus dijelaskan rinci kepada seluruh anggota.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Izin membaca pesan tidak sama dengan izin menyebarkan rincian kepada seluruh anggota; Alma justru membatasi itu."
+        },
+        {
+          "huruf": "C",
+          "teks": "Dini sebenarnya lebih peduli daripada seluruh anggota yang tampil karena bekerja pada malam hari.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Tidak ada data kontribusi dan motif seluruh anggota untuk membandingkan tingkat kepedulian."
+        },
+        {
+          "huruf": "D",
+          "teks": "Dini layak dikeluarkan karena kontribusi hanya dapat dinilai dari keberanian di panggung.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Kerja rekaman diabaikan oleh kriteria panggung tunggal; tidak disebut aturan pengeluaran seperti itu."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menilai kecukupan bukti, merevisi atribusi watak, dan memilih koreksi yang menjaga privasi tanpa menyembunyikan fakta kontribusi yang relevan.",
+            "after": "Memilih koreksi label yang cukup bukti dan proporsional dalam informasi pribadi."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Menggunakan kontribusi yang relevan untuk mengoreksi label tanpa membuka rincian pribadi.",
+              "Izin Alma membaca pesan tidak otomatis menjadi izin menyebarkan rincian.",
+              "Perbandingan tingkat kepedulian semua anggota tidak didukung bukti.",
+              "Bentuk kontribusi rekaman diabaikan dan kriteria panggung saja tidak dinyatakan sebagai aturan."
+            ],
+            "after": [
+              "Menyunting tiap malam menunjukkan kontribusi tanpa panggung; koreksi ini tidak mengungkap latihan bicara pribadi.",
+              "Izin membaca pesan tidak sama dengan izin menyebarkan rincian kepada seluruh anggota; Alma justru membatasi itu.",
+              "Tidak ada data kontribusi dan motif seluruh anggota untuk membandingkan tingkat kepedulian.",
+              "Kerja rekaman diabaikan oleh kriteria panggung tunggal; tidak disebut aturan pengeluaran seperti itu."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Menilai kecukupan bukti, merevisi atribusi watak, dan memilih koreksi yang menjaga privasi tanpa menyembunyikan fakta kontribusi yang relevan. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Alma mengubah penilaian berdasarkan bukti kontribusi yang sebelumnya tak terlihat. Koreksi yang diperlukan menyangkut label tidak peduli, bukan pembukaan seluruh alasan pribadi atau pemeringkatan kepedulian anggota.",
+            "after": "C5: Memilih koreksi label yang cukup bukti dan proporsional dalam informasi pribadi. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 34,
+      "temuan": "C5 kuat: bukti sebelum-sesudah membedakan dua motif, tetap tidak memastikan isi batin Maya.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menilai daya pembeda bukti akses, kesetaraan dan penghentian penundaan.",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "C",
+      "kunci_final": "C",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menilai daya pembeda bukti akses, kesetaraan dan penghentian penundaan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kata mungkin di catatan Nino membuktikan seluruh catatannya tidak berguna.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Mungkin' menandai dugaan Nino, bukan membuat seluruh catatan tak berguna."
+        },
+        {
+          "huruf": "B",
+          "teks": "Hasil jajak pendapat tidak menguntungkan Maya sehingga setiap tindakannya pasti taktis.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Jajak yang merugikan menjelaskan kemungkinan motif taktis, tetapi Maya menerima jadwal saat akses dipenuhi meski masih dirugikan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Permintaan format aksesibel, pemberlakuan waktu setara, dan penerimaan jadwal setelah akses terpenuhi membentuk pola yang konsisten.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Format teks menjawab hambatan pembaca layar, waktu tambahan dua kubu setara dan penundaan selesai setelah akses; ketiganya konsisten dengan kepedulian akses."
+        },
+        {
+          "huruf": "D",
+          "teks": "Permintaan penundaan saja sudah membuktikan Maya paling adil dibanding semua peserta.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menunda saja bisa punya banyak sebab; tidak membandingkan keadilan seluruh peserta."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Membandingkan dua hipotesis motif dengan pola sebelum-sesudah, kesetaraan aturan, dan bukti yang tidak menguntungkan tokoh.",
+            "after": "Menilai daya pembeda bukti akses, kesetaraan dan penghentian penundaan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Kehati-hatian kata mungkin tidak membuat semua isi catatan tidak berguna.",
+              "Hasil sementara memberi kemungkinan motif, tetapi tidak meniadakan bukti konsistensi tindakan.",
+              "Rangkaian ini menghubungkan syarat yang diminta, perlakuan setara, dan titik berhentinya penundaan.",
+              "Satu permintaan tidak cukup untuk memastikan perbandingan watak seluruh peserta."
+            ],
+            "after": [
+              "'Mungkin' menandai dugaan Nino, bukan membuat seluruh catatan tak berguna.",
+              "Jajak yang merugikan menjelaskan kemungkinan motif taktis, tetapi Maya menerima jadwal saat akses dipenuhi meski masih dirugikan.",
+              "Format teks menjawab hambatan pembaca layar, waktu tambahan dua kubu setara dan penundaan selesai setelah akses; ketiganya konsisten dengan kepedulian akses.",
+              "Menunda saja bisa punya banyak sebab; tidak membandingkan keadilan seluruh peserta."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Membandingkan dua hipotesis motif dengan pola sebelum-sesudah, kesetaraan aturan, dan bukti yang tidak menguntungkan tokoh. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Ketakutan kalah mungkin dibayangkan dari situasi persaingan, tetapi pola tindakan Maya lebih mendukung kebutuhan akses: permintaan spesifik, manfaat bagi kedua kubu, dan kesediaan melanjutkan ketika syarat terpenuhi meski risiko kalah bertahan.",
+            "after": "C5: Menilai daya pembeda bukti akses, kesetaraan dan penghentian penundaan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 35,
+      "temuan": "C5 diterima dari evaluasi dua tafsir ekstrem; kesedihan tetap inferensial, tidak dipaksakan sebagai satu-satunya emosi.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menilai tafsir simbol jarak terhadap izin dan perhatian pada pertumbuhan.",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "B",
+      "kunci_final": "B",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menilai tafsir simbol jarak terhadap izin dan perhatian pada pertumbuhan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Pembaca pertama pasti benar karena menghapus angka selalu berarti menolak seluruh perjalanan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menghapus angka hanya satu simbol; 'pergilah' dan pertanyaan belajar menentang penolakan menyeluruh."
+        },
+        {
+          "huruf": "B",
+          "teks": "Aku lirik mendukung perkembangan orang yang pergi sambil mencoba mengelola beratnya jarak; kedua pembaca terlalu menyederhanakan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Garis ke tempat belajar menunjukkan perhatian dan angka jarak dihapus mengisyaratkan pengelolaan beban perpisahan; penutup mendukung perkembangan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pembaca kedua pasti benar karena dukungan hanya mungkin muncul tanpa kesedihan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Izin dan perhatian pada belajar tidak mengharuskan hilangnya rasa berat berpisah."
+        },
+        {
+          "huruf": "D",
+          "teks": "Aku lirik sedang menyusun rencana agar orang itu gagal belajar dan kembali.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Penutup menolak mengutamakan 'kapan kau menyerah dan pulang', berlawanan dengan rencana menggagalkan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Membandingkan dua tafsiran ekstrem terhadap simbol ambigu dengan keseluruhan arah puisi; memilih penjelasan yang mencakup dukungan dan beban emosional.",
+            "after": "Menilai tafsir simbol jarak terhadap izin dan perhatian pada pertumbuhan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Penghapusan angka tidak boleh mengalahkan dukungan pada kegiatan belajar dan penolakan berharap ia menyerah.",
+              "Peta dan jarak menyiratkan beban perpisahan, sedangkan pertanyaan tentang pelajaran menunjukkan dukungan pada pertumbuhan.",
+              "Dukungan dan kesedihan dapat hadir bersama terhadap aspek yang berbeda.",
+              "Larik akhir secara eksplisit tidak mengutamakan menyerah dan pulang."
+            ],
+            "after": [
+              "Menghapus angka hanya satu simbol; 'pergilah' dan pertanyaan belajar menentang penolakan menyeluruh.",
+              "Garis ke tempat belajar menunjukkan perhatian dan angka jarak dihapus mengisyaratkan pengelolaan beban perpisahan; penutup mendukung perkembangan.",
+              "Izin dan perhatian pada belajar tidak mengharuskan hilangnya rasa berat berpisah.",
+              "Penutup menolak mengutamakan 'kapan kau menyerah dan pulang', berlawanan dengan rencana menggagalkan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Membandingkan dua tafsiran ekstrem terhadap simbol ambigu dengan keseluruhan arah puisi; memilih penjelasan yang mencakup dukungan dan beban emosional. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Puisi memadukan izin, perhatian pada tempat belajar, dan upaya menghapus ukuran jarak. Penutup memperkuat keinginan agar orang itu berkembang. Dukungan tidak menghapus kemungkinan sedih, dan kesedihan tidak sama dengan penolakan.",
+            "after": "C5: Menilai tafsir simbol jarak terhadap izin dan perhatian pada pertumbuhan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 36,
+      "temuan": "C5 diterima sebagai evaluasi label pengecut dengan tindakan lintas tahap; pengecoh tetap mudah.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menilai label sosial terhadap penyelidikan, pemulihan dan pencegahan.",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_sebelum": "D",
+      "kunci_final": "D",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menilai label sosial terhadap penyelidikan, pemulihan dan pencegahan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Ia menghindari semua konflik sehingga tidak mau mengambil tindakan apa pun.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Memotret jejak, meminta rekaman dan mengajak memperbaiki adalah tindakan, bukan menghindar total."
+        },
+        {
+          "huruf": "B",
+          "teks": "Ia hanya ingin membela pengangkut barang tanpa memedulikan kerusakan kebun.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Perbaikan bedeng dan permintaan perubahan jalur menunjukkan kepedulian kebun, tidak semata membela pengangkut."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ia selalu mengetahui pelaku sejak awal sehingga tidak membutuhkan penyelidikan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "'Belum tahu' serta pencarian rekaman membantah pengetahuan pelaku sejak awal."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ia berhati-hati menuduh, aktif memulihkan kerusakan, dan mendorong pencegahan berbasis penyebab yang ditemukan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Tidak menuduh sebelum bukti, memperbaiki bedeng dan mengubah jalur setelah rekaman merupakan tiga tahap konsisten yang melemahkan pengecut."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengevaluasi label sosial melalui tiga tahap tindakan dan membedakan kehati-hatian epistemik dari penghindaran konflik.",
+            "after": "Menilai label sosial terhadap penyelidikan, pemulihan dan pencegahan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Pencarian bukti, perbaikan, dan usul penataan jalur adalah tindakan nyata menghadapi masalah.",
+              "Ia memperbaiki kebun dan meminta pencegahan; tidak hanya membela seseorang.",
+              "Ia justru mengakui ketidakpastian lalu mencari bukti.",
+              "Pilihan ini mencakup sikap terhadap tuduhan, respons kerusakan, dan tindak lanjut setelah sebab diketahui."
+            ],
+            "after": [
+              "Memotret jejak, meminta rekaman dan mengajak memperbaiki adalah tindakan, bukan menghindar total.",
+              "Perbaikan bedeng dan permintaan perubahan jalur menunjukkan kepedulian kebun, tidak semata membela pengangkut.",
+              "'Belum tahu' serta pencarian rekaman membantah pengetahuan pelaku sejak awal.",
+              "Tidak menuduh sebelum bukti, memperbaiki bedeng dan mengubah jalur setelah rekaman merupakan tiga tahap konsisten yang melemahkan pengecut."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Mengevaluasi label sosial melalui tiga tahap tindakan dan membedakan kehati-hatian epistemik dari penghindaran konflik. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Label pengecut mengabaikan bahwa Faris tidak menghindari tanggung jawab. Ia menunda tuduhan, bukan tindakan; setelah sebab diketahui ia tetap memperjuangkan perubahan yang mencegah kerusakan berulang.",
+            "after": "C5: Menilai label sosial terhadap penyelidikan, pemulihan dan pencegahan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 37,
+      "temuan": "Sumber sebagian besar mengulang penerimaan maaf eksplisit. Final menguji empat usulan pengumuman dengan dua kriteria sekaligus.",
+      "level_sebelum_independen": "C2",
+      "level_final": "C5",
+      "operasi": "Mengevaluasi usulan tindakan terhadap penerimaan pemulihan, transparansi relevan dan pembatasan rincian keluarga.",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "A,B",
+      "kunci_final": "A,B",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": false,
+        "final_diterima": true,
+        "alasan": "Mengevaluasi usulan tindakan terhadap penerimaan pemulihan, transparansi relevan dan pembatasan rincian keluarga."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Pengumuman singkat bahwa uang dikembalikan dan masalah diselesaikan lebih sesuai daripada pembacaan surat lengkap: penyelesaian tetap diketahui tanpa menyebarkan rincian keluarga.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Pengembalian uang dan penjelasan kepada bendahara mendasari penyelesaian; tawaran kabar singkat memenuhi transparansi tanpa rincian keluarga."
+        },
+        {
+          "huruf": "B",
+          "teks": "Menolak rincian keluarga sambil menyampaikan penyelesaian lebih mendukung tafsir batas pengungkapan daripada tafsir Rika masih menolak memaafkan, karena penerimaan maaf sudah ia nyatakan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Aku menerima permintaan maaf' dan 'tidak berhak membagikannya' membedakan penerimaan orang dari izin publikasi, sehingga batas pengungkapan lebih cocok."
+        },
+        {
+          "huruf": "C",
+          "teks": "Menghapus seluruh kabar penyelesaian dari pengumuman merupakan pilihan paling konsisten karena menjaga privasi mengharuskan semua informasi kas dirahasiakan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Rika menawarkan menyampaikan masalah selesai; privasi keluarga tidak mengharuskan seluruh fakta kas ditutup."
+        },
+        {
+          "huruf": "D",
+          "teks": "Membaca surat lengkap lebih konsisten karena penerimaan maaf memberi Rika hak untuk menentukan sendiri rincian keluarga mana yang boleh diumumkan.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Menerima maaf tidak memindahkan hak atas keadaan keluarga Banu; Rika eksplisit tidak berhak membagikannya."
+        }
+      ],
+      "revisi": {
+        "status": "Substantif",
+        "perubahan": [
+          {
+            "field": "pertanyaan",
+            "before": "Pilih semua penilaian yang paling dapat dipertahankan berdasarkan keseluruhan dialog.",
+            "after": "Empat usulan berikut diajukan setelah dialog. Pilih semua penilaian yang konsisten dengan sikap Rika dalam menyeimbangkan penerimaan maaf, pertanggungjawaban kas, dan rincian keluarga."
+          },
+          {
+            "field": "options",
+            "before": [
+              "Menolak membaca surat tidak sama dengan menolak memaafkan Banu.",
+              "Rika membedakan kebutuhan pertanggungjawaban kas dari penyebaran rincian keluarga.",
+              "Rika ingin menyembunyikan seluruh penyelesaian masalah kas dari semua orang.",
+              "Rika pasti merasa semua perbuatan Banu benar sejak awal."
+            ],
+            "after": [
+              "Pengumuman singkat bahwa uang dikembalikan dan masalah diselesaikan lebih sesuai daripada pembacaan surat lengkap: penyelesaian tetap diketahui tanpa menyebarkan rincian keluarga.",
+              "Menolak rincian keluarga sambil menyampaikan penyelesaian lebih mendukung tafsir batas pengungkapan daripada tafsir Rika masih menolak memaafkan, karena penerimaan maaf sudah ia nyatakan.",
+              "Menghapus seluruh kabar penyelesaian dari pengumuman merupakan pilihan paling konsisten karena menjaga privasi mengharuskan semua informasi kas dirahasiakan.",
+              "Membaca surat lengkap lebih konsisten karena penerimaan maaf memberi Rika hak untuk menentukan sendiri rincian keluarga mana yang boleh diumumkan."
+            ]
+          },
+          {
+            "field": "clue",
+            "before": "Bandingkan semua ucapan dan tindakan; uji tafsiran lain serta batas kepastian bukti.",
+            "after": "Nilai tiap usulan terhadap apa yang perlu diketahui tentang kas dan apa yang tidak berhak dibagikan Rika."
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Menguji implikasi keliru, mengintegrasikan penerimaan maaf dan batas privasi, serta menilai alternatif pengungkapan yang proporsional.",
+            "after": "Mengevaluasi usulan tindakan terhadap penerimaan pemulihan, transparansi relevan dan pembatasan rincian keluarga."
+          },
+          {
+            "field": "pembahasan",
+            "before": "Banu menyamakan batas pengungkapan dengan penolakan maaf. Respons Rika membantah persamaan itu: ia mengakui pemulihan kas dan menawarkan transparansi yang relevan tanpa membuka seluruh informasi keluarga.",
+            "after": "A: Pengembalian uang dan penjelasan kepada bendahara mendasari penyelesaian; tawaran kabar singkat memenuhi transparansi tanpa rincian keluarga. B: 'Aku menerima permintaan maaf' dan 'tidak berhak membagikannya' membedakan penerimaan orang dari izin publikasi, sehingga batas pengungkapan lebih cocok."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Rika menerima permintaan maaf secara eksplisit dan memberikan alasan lain untuk tidak membacakan surat.",
+              "Ia menerima pengembalian serta penjelasan kepada bendahara, sambil membatasi pengungkapan keadaan keluarga.",
+              "Ia justru menawarkan pengumuman bahwa masalah telah diselesaikan.",
+              "Menerima perbaikan kesalahan tidak berarti membenarkan tindakan semula."
+            ],
+            "after": [
+              "Pengembalian uang dan penjelasan kepada bendahara mendasari penyelesaian; tawaran kabar singkat memenuhi transparansi tanpa rincian keluarga.",
+              "'Aku menerima permintaan maaf' dan 'tidak berhak membagikannya' membedakan penerimaan orang dari izin publikasi, sehingga batas pengungkapan lebih cocok.",
+              "Rika menawarkan menyampaikan masalah selesai; privasi keluarga tidak mengharuskan seluruh fakta kas ditutup.",
+              "Menerima maaf tidak memindahkan hak atas keadaan keluarga Banu; Rika eksplisit tidak berhak membagikannya."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Menguji implikasi keliru, mengintegrasikan penerimaan maaf dan batas privasi, serta menilai alternatif pengungkapan yang proporsional. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Banu menyamakan batas pengungkapan dengan penolakan maaf. Respons Rika membantah persamaan itu: ia mengakui pemulihan kas dan menawarkan transparansi yang relevan tanpa membuka seluruh informasi keluarga.",
+            "after": "C5: Mengevaluasi usulan tindakan terhadap penerimaan pemulihan, transparansi relevan dan pembatasan rincian keluarga. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 38,
+      "temuan": "C5 diterima pada revisi atribusi guru; sebagian opsi lokal tetapi tugas keseluruhan menguji perubahan penjelasan dan emosi.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menimbang aturan publikasi dan dukungan guru terhadap atribusi meremehkan.",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "kunci_sebelum": "A,B,D",
+      "kunci_final": "A,B,D",
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menimbang aturan publikasi dan dukungan guru terhadap atribusi meremehkan."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Penolakan pameran tidak cukup membuktikan Bu Lestari meremehkan kemampuan Sari.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Aturan belum dipublikasi tidak dipenuhi dan guru memberi sesi diskusi serta kritik rinci; penolakan bukan bukti cukup meremehkan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Rasa kecewa Sari dapat bertahan walaupun penjelasan tentang penolakan berubah.",
+          "putusan": "Benar",
+          "bukti_spesifik": "'Masih kecewa' hadir setelah mengetahui aturan; penjelasan berubah tanpa keharusan emosi langsung hilang."
+        },
+        {
+          "huruf": "C",
+          "teks": "Sari kini pasti menilai semua keputusan Bu Lestari selalu benar.",
+          "putusan": "Salah",
+          "bukti_spesifik": "Satu revisi penilaian tidak menunjukkan semua keputusan guru selalu dianggap benar."
+        },
+        {
+          "huruf": "D",
+          "teks": "Keinginan menyiapkan karya baru menunjukkan Sari mulai mengarahkan responsnya pada peluang perbaikan.",
+          "putusan": "Benar",
+          "bukti_spesifik": "Ingin bertanya persiapan karya baru menghubungkan pemahaman aturan pada usaha berikutnya, bukan sekadar keluhan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menimbang aturan eksternal dan tindakan dukungan untuk merevisi atribusi, membedakan perubahan keyakinan dari perubahan emosi, serta membatasi generalisasi.",
+            "after": "Menimbang aturan publikasi dan dukungan guru terhadap atribusi meremehkan."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Ketentuan publikasi dan tawaran diskusi memberi alasan alternatif selain meremehkan.",
+              "Sari mengakui tetap kecewa sambil menerima informasi baru; emosi tidak harus langsung hilang.",
+              "Tidak ada dukungan bagi persetujuan mutlak terhadap seluruh keputusan guru.",
+              "Pertanyaan persiapan karya baru mengarah pada tindakan berikutnya, bukan sekadar mempertahankan tuduhan."
+            ],
+            "after": [
+              "Aturan belum dipublikasi tidak dipenuhi dan guru memberi sesi diskusi serta kritik rinci; penolakan bukan bukti cukup meremehkan.",
+              "'Masih kecewa' hadir setelah mengetahui aturan; penjelasan berubah tanpa keharusan emosi langsung hilang.",
+              "Satu revisi penilaian tidak menunjukkan semua keputusan guru selalu dianggap benar.",
+              "Ingin bertanya persiapan karya baru menghubungkan pemahaman aturan pada usaha berikutnya, bukan sekadar keluhan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Menimbang aturan eksternal dan tindakan dukungan untuk merevisi atribusi, membedakan perubahan keyakinan dari perubahan emosi, serta membatasi generalisasi. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Sari merevisi atribusi motif guru setelah mengetahui aturan dan melihat bentuk dukungan lain. Perubahan pemahaman tidak menghapus kecewa secara otomatis, tetapi memungkinkan langkah yang lebih konstruktif.",
+            "after": "C5: Menimbang aturan publikasi dan dukungan guru terhadap atribusi meremehkan. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 39,
+      "temuan": "C5 diterima dari silang catatan dan rekaman; niat menjaga ketepatan paling didukung, bukan kepastian seluruh motif.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Menguji atribusi niat dengan urutan koreksi dan bantuan, lalu menilai revisi narator.",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Sesuai"
+      },
+      "kunci_final": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Sesuai"
+      },
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Menguji atribusi niat dengan urutan koreksi dan bantuan, lalu menilai revisi narator."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Rasa malu ketua tidak otomatis menjadi bukti bahwa Dara berniat menjatuhkan.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Ketua mengakui malu tetapi menulis niat buruk belum terbukti; dampak emosional tidak cukup menentukan motif Dara."
+        },
+        {
+          "huruf": "B",
+          "teks": "Upaya koreksi awal dan bantuan sesudah rapat mendukung penjelasan bahwa Dara menjaga ketepatan proposal.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Koreksi pelan sebelum angka dikirim dan bantuan tabel sesudahnya menunjukkan perhatian pada akurasi, ditambah kredit kerja tim."
+        },
+        {
+          "huruf": "C",
+          "teks": "Dara terbukti tidak pernah melakukan kesalahan dalam seluruh pekerjaannya.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Bukti satu rapat tidak memeriksa seluruh pekerjaan Dara, sehingga tidak membuktikan tanpa kesalahan selamanya."
+        },
+        {
+          "huruf": "D",
+          "teks": "Revisi catatan ketua menunjukkan ia membedakan perasaan pribadi dari kepastian penilaian terhadap orang lain.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Catatan akhir mempertahankan 'aku malu' sambil mencabut kepastian niat buruk; perasaan dan penilaian dipisahkan."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Menguji reliabilitas narasi awal dengan bukti urutan tindakan, membedakan dampak emosional dan motif, serta menilai koreksi metakognitif narator.",
+            "after": "Menguji atribusi niat dengan urutan koreksi dan bantuan, lalu menilai revisi narator."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Perasaan ketua adalah pengalaman nyata, tetapi motif Dara memerlukan bukti tindakan lain.",
+              "Urutan koreksi pelan, risiko pengiriman angka salah, dan perbaikan bersama mendukung tujuan ketepatan.",
+              "Satu rangkaian tindakan tidak membuktikan kesempurnaan seluruh pekerjaan Dara.",
+              "Ketua tetap mengakui malu sambil menarik kepastian tuduhan niat buruk."
+            ],
+            "after": [
+              "Ketua mengakui malu tetapi menulis niat buruk belum terbukti; dampak emosional tidak cukup menentukan motif Dara.",
+              "Koreksi pelan sebelum angka dikirim dan bantuan tabel sesudahnya menunjukkan perhatian pada akurasi, ditambah kredit kerja tim.",
+              "Bukti satu rapat tidak memeriksa seluruh pekerjaan Dara, sehingga tidak membuktikan tanpa kesalahan selamanya.",
+              "Catatan akhir mempertahankan 'aku malu' sambil mencabut kepastian niat buruk; perasaan dan penilaian dipisahkan."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Menguji reliabilitas narasi awal dengan bukti urutan tindakan, membedakan dampak emosional dan motif, serta menilai koreksi metakognitif narator. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Rekaman memberi konteks yang hilang dari catatan pertama. Bukti lebih mendukung upaya mencegah kesalahan ketimbang menjatuhkan ketua, tetapi tidak menjadikan Dara tokoh tanpa cela dalam semua keadaan.",
+            "after": "C5: Menguji atribusi niat dengan urutan koreksi dan bantuan, lalu menilai revisi narator. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    },
+    {
+      "nomor": 40,
+      "temuan": "C5 diterima karena bukti material mengoreksi pembuka; penerima surat tidak boleh dituduh tak menyayangi.",
+      "level_sebelum_independen": "C5",
+      "level_final": "C5",
+      "operasi": "Mengevaluasi tafsir tanpa beban versus kepalsuan dengan tindakan perbaikan dan pengakuan akhir.",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "kunci_sebelum": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "kunci_final": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "hots": {
+        "sumber_label": "C5",
+        "sebelum_diterima": true,
+        "final_diterima": true,
+        "alasan": "Mengevaluasi tafsir tanpa beban versus kepalsuan dengan tindakan perbaikan dan pengakuan akhir."
+      },
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kalimat rumah baik-baik saja membuktikan aku lirik sama sekali tidak terbebani.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Atap bocor, upah tambahan dan 'aku lelah' membatasi pembacaan literal baik-baik tanpa beban."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pengakuan lelah membuktikan seluruh tindakan mandiri aku lirik sebelumnya palsu.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Jadwal tukang dan kuitansi menunjukkan tindakan nyata; lelah tidak menjadikannya palsu."
+        },
+        {
+          "huruf": "C",
+          "teks": "Aku lirik berupaya melindungi kesempatan belajar penerima surat sambil mengurus beban yang tetap dirasakannya.",
+          "putusan": "Sesuai",
+          "bukti_spesifik": "Dokumen perbaikan menunjukkan pengurusan beban, sedangkan 'ujianmu tak perlu kaukorbankan' melindungi kesempatan belajar tanpa menyangkal lelah."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kuitansi dan jadwal tukang membuktikan penerima surat tidak menyayangi aku lirik.",
+          "putusan": "Tidak sesuai",
+          "bukti_spesifik": "Penerima menawarkan pulang meninggalkan ujian, tanda perhatian; dokumen tukang bukan bukti tidak menyayangi."
+        }
+      ],
+      "revisi": {
+        "status": "Dokumentasi independen; stimulus, pertanyaan, opsi, kunci dipertahankan",
+        "perubahan": [
+          {
+            "field": "bukti_hots",
+            "before": "Mengintegrasikan ketegangan antara pernyataan pembuka, bukti material, dan pengakuan akhir; mengevaluasi dua tafsir ekstrem tanpa menyimpulkan ketiadaan kasih.",
+            "after": "Mengevaluasi tafsir tanpa beban versus kepalsuan dengan tindakan perbaikan dan pengakuan akhir."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Atap bocor, upah tambahan, dan pengakuan lelah menentang pembacaan literal tanpa beban.",
+              "Mengurus masalah secara mandiri dapat berlangsung bersamaan dengan kelelahan.",
+              "Bukti tindakan mengurus perbaikan dan penolakan pengorbanan ujian mendukung kepedulian yang tetap mengakui lelah.",
+              "Tawaran pulang justru menunjukkan perhatian; dokumen perbaikan tidak membuktikan ketiadaan kasih."
+            ],
+            "after": [
+              "Atap bocor, upah tambahan dan 'aku lelah' membatasi pembacaan literal baik-baik tanpa beban.",
+              "Jadwal tukang dan kuitansi menunjukkan tindakan nyata; lelah tidak menjadikannya palsu.",
+              "Dokumen perbaikan menunjukkan pengurusan beban, sedangkan 'ujianmu tak perlu kaukorbankan' melindungi kesempatan belajar tanpa menyangkal lelah.",
+              "Penerima menawarkan pulang meninggalkan ujian, tanda perhatian; dokumen tukang bukan bukti tidak menyayangi."
+            ]
+          },
+          {
+            "field": "telaah_hots",
+            "before": "C5: Mengintegrasikan ketegangan antara pernyataan pembuka, bukti material, dan pengakuan akhir; mengevaluasi dua tafsir ekstrem tanpa menyimpulkan ketiadaan kasih. Jawaban memerlukan hubungan antarbukti, bukan pengambilan satu kata emosi atau satu kalimat. Puisi mengoreksi kesan awal serba baik dengan beban konkret dan pengakuan lelah. Aku lirik tidak harus dianggap sepenuhnya tanpa masalah atau sepenuhnya berpura-pura: ia menjalankan perbaikan sekaligus menjaga kesempatan belajar orang yang disayangi.",
+            "after": "C5: Mengevaluasi tafsir tanpa beban versus kepalsuan dengan tindakan perbaikan dan pengakuan akhir. Keputusan memerlukan hubungan antarbukti, bukan format soal atau label."
+          }
+        ]
+      }
+    }
+  ],
+  "ringkasan": {
+    "jumlah_soal": 40,
+    "jumlah_opsi": 160,
+    "hots_final": 30,
+    "non_hots": 10,
+    "hots_sumber_diterima_tanpa_revisi_substantif": 23,
+    "hots_sumber_belum_substantif": 7,
+    "revisi_substantif": [
+      13,
+      17,
+      24,
+      27,
+      28,
+      30,
+      37
+    ],
+    "normalisasi_nama": [
+      2
+    ],
+    "kunci_berubah": 0,
+    "distribusi": {
+      "MUDAH/PG_TUNGGAL": 6,
+      "MUDAH/PGK_MA": 2,
+      "MUDAH/PGK_KATEGORI": 2,
+      "SEDANG/PG_TUNGGAL": 12,
+      "SEDANG/PGK_MA": 4,
+      "SEDANG/PGK_KATEGORI": 4,
+      "SULIT/PG_TUNGGAL": 6,
+      "SULIT/PGK_MA": 2,
+      "SULIT/PGK_KATEGORI": 2
+    },
+    "batasan": "Telaah kualitatif tugas keseluruhan, bukan klaim setiap subopsi setara HOTS atau kesulitan teruji empiris."
+  },
+  "validasi": {
+    "hasil": "LULUS",
+    "pemeriksaan": [
+      "40 soal, 16 field identik schema sumber setiap item",
+      "160 opsi dan bukti individual",
+      "Kuota, kunci, kategori, tema dan topik identik sumber",
+      "30 C4/C5 dan 10 C2",
+      "40 stimulus unik; clue kurang dari 100 kata",
+      "Before/after dihitung dari perbedaan aktual semua field",
+      "Tidak ada fetch HTTP; tidak mengubah aplikasi, group1 atau generator lama"
+    ],
+    "sha256_sumber": {
+      "group2-tokoh.json": "bbf73bc85276896cf7d64bcf8b6b9a1713dac5d25c9c6550adb866d03d833305",
+      "audit2-tokoh.json": "5719f8350d194366aba25f6deca6fa05e15ad48cb6fc15469a812b120bf2d085",
+      "references2-tokoh.json": "b4cc7aa84452afe0872f592b9367f8cb6cb76f416e2b7e01e58dcec2052a44b2"
+    },
+    "sumber_utuh_setelah_penulisan": true
+  }
+}

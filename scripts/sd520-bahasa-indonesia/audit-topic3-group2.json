@@ -1,0 +1,1252 @@
+[
+  {
+    "kode_induk": 1841,
+    "index": 1,
+    "reasoning": "Nisa ingin memiliki penghapus itu, tetapi memilih menyerahkannya agar pemilik dapat ditemukan. Pesannya ialah menghormati hak orang lain dengan mengembalikan barang temuan, bukan mencari imbalan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Menyimpan barang justru berlawanan dengan penyerahan penghapus."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Pengembalian penghapus kepada Dita merupakan hasil tindakan Nisa."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada pertukaran atau permintaan hadiah dalam cerita."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Nisa bertindak tanpa menunggu permintaan guru."
+      }
+    ],
+    "difficulty_review": "MUDAH: amanat ditopang satu keputusan dan akibat langsung.",
+    "ambiguity_review": "Frasa barang yang bukan hak kita dibatasi oleh konteks barang temuan; tidak ada perebutan kepemilikan.",
+    "similarity_review": "Kejujuran melalui barang temuan; berbeda dari pengakuan kesalahan dan pelaporan data pada butir lain. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": [],
+    "reference_review": {
+      "files_read": [
+        "reference-group1.json",
+        "reference-group1-article-body.txt"
+      ],
+      "official_article": "Presiden: Guru Berperan Penting dalam Pendidikan Karakter Bangsa",
+      "use": "Konteks pembiasaan kejujuran, disiplin, kerja keras, kreativitas, dan gotong royong; bukan standar asesmen dan bukan sumber salinan stimulus.",
+      "limitations": "Manifest lokal mencatat dua rujukan Pusmendik gagal diakses. Excerpt pada manifest terpotong; badan artikel lokal dibaca seluruh yang tersedia, tetapi teks sumber itu sendiri berakhir pada frasa sekolah satu ... sehingga kelengkapan artikel asli tidak diklaim. Penanda read_complete pada manifest tidak dipakai untuk mengklaim sumber asli utuh. Kesulitan adalah telaah kualitatif, bukan hasil uji empiris."
+    },
+    "audit_scope": "40 butir dan 160 opsi ditelaah editorial oleh penyusun; bukan audit independen atau uji empiris. Corrections kosong berarti tidak ada revisi pascapenyusunan yang dicatat, bukan jaminan tanpa kekurangan. Kode soal dipetakan berdasarkan urutan array agar skema soal tetap persis."
+  },
+  {
+    "kode_induk": 1842,
+    "index": 2,
+    "reasoning": "Arga menyelesaikan tugas menyiram sebelum bermain. Tindakan itu menunjukkan tanggung jawab; cerita tidak menyebut keinginan dipuji atau tantangan kepada teman.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Arga tidak menantang siapa pun."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Kemampuan bermain tidak dibahas."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Pujian bukan alasan yang dinyatakan dalam cerita."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Ia mendahulukan kewajiban menyiram bibit."
+      }
+    ],
+    "difficulty_review": "MUDAH: nilai terlihat dari pelaksanaan kewajiban eksplisit.",
+    "ambiguity_review": "Penyiraman secukupnya mencegah penafsiran bahwa ia mengabaikan perawatan.",
+    "similarity_review": "Tanggung jawab rutin pada tanaman, bukan perbaikan pelanggaran janji. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1843,
+    "index": 3,
+    "reasoning": "Mila tidak menyerah. Ia meminta petunjuk dan berlatih bertahap hingga berhasil. Amanatnya menggabungkan ketekunan dengan kesediaan menerima bimbingan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Latihan bertahap dan petunjuk guru mendukung keberhasilannya."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Mila tidak mengganti lagu untuk menghindari latihan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Ia melanjutkan usaha setelah dua kegagalan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Peningkatan justru disertai bantuan serta usaha."
+      }
+    ],
+    "difficulty_review": "MUDAH: hubungan usaha dan hasil tersaji berurutan.",
+    "ambiguity_review": "Tidak menyatakan latihan pasti menjamin semua keberhasilan; amanat terbatas pada sikap menghadapi kesulitan.",
+    "similarity_review": "Ketekunan keterampilan musik berbeda dari eksperimen kebun. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1844,
+    "index": 4,
+    "reasoning": "Ranu tidak membawa bekal, dan Bekti menawarkan sebagian makanannya dengan menghormati kesediaan Ranu. Itu merupakan kepedulian, bukan persaingan atau keinginan dipuji.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada adu bekal antara kedua anak."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Harga makanan tidak dijadikan ukuran."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Berbagi menanggapi kebutuhan Ranu yang tidak membawa bekal."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Peristiwa tidak berkaitan dengan lomba."
+      }
+    ],
+    "difficulty_review": "MUDAH: bantuan dan kebutuhan penerimanya dinyatakan langsung.",
+    "ambiguity_review": "Tawaran dan persetujuan menghindari gambaran bantuan yang dipaksakan.",
+    "similarity_review": "Kepedulian kebutuhan makan, berbeda dari akses kegiatan dan privasi bantuan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1845,
+    "index": 5,
+    "reasoning": "Gilang berkata jujur dan ikut menangani akibat kesalahannya bersama Nenek. Cerita tidak melarang seluruh permainan atau membenarkan penyembunyian kerusakan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Larangan bermain selamanya tidak disampaikan dalam cerita."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Pengakuan diikuti usaha mengatasi kerusakan bersama Nenek."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Gilang memilih terbuka, bukan menyembunyikan pecahan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Ia mengaku atas tindakannya sendiri tanpa menunggu orang lain."
+      }
+    ],
+    "difficulty_review": "MUDAH: dua tindakan baik dinyatakan jelas dan berurutan.",
+    "ambiguity_review": "Pembersihan dilakukan bersama orang dewasa dengan alat aman; bukan anjuran anak memegang pecahan.",
+    "similarity_review": "Kejujuran setelah merusak barang, bukan pengembalian temuan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1846,
+    "index": 6,
+    "reasoning": "Sena menolak menyelip dan mengikuti urutan kedatangan. Ia menghargai aturan antrean serta hak peserta yang lebih dahulu datang.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Mengantre di belakang menjaga urutan dan hak peserta lain."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Sena menolak keuntungan yang ditawarkan teman dekatnya."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kekuatan fisik tidak menentukan urutan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Keputusan Sena tidak bergantung pada pengawasan guru."
+      }
+    ],
+    "difficulty_review": "MUDAH: tindakan tertib langsung menunjuk nilai menghargai hak.",
+    "ambiguity_review": "Tidak ada kondisi darurat atau prioritas khusus yang mengubah aturan antrean.",
+    "similarity_review": "Keadilan urutan layanan, berbeda dari pembagian sumber daya terbatas. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1847,
+    "index": 7,
+    "reasoning": "Lusi membimbing Bayu, tim menghargai karya semua anggota, dan Bayu dapat meningkatkan perannya melalui latihan. Tidak ada tindakan mengambil semua pekerjaan demi ketenaran.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Peragaan dan pola sederhana adalah bentuk bimbingan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Lusi justru membagi pekerjaan serta pengakuan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Seluruh hasil anggota ikut ditempel."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Bayu mulai dari pola sederhana lalu membantu memotong sisanya."
+      }
+    ],
+    "difficulty_review": "MUDAH: tiga nilai ditunjukkan melalui tindakan konkret.",
+    "ambiguity_review": "MA dinyatakan eksplisit; kemampuan yang berkembang merujuk latihan Bayu, bukan pembagian tetap.",
+    "similarity_review": "Kerja sama dengan pendampingan keterampilan, tidak sama dengan sekadar pembagian giliran. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1848,
+    "index": 8,
+    "reasoning": "Beni mengembalikan buku tepat waktu walau belum tamat dan baru meminta pinjaman lagi setelah kebutuhan Ayu selesai. Kedua tindakan menunjukkan pemenuhan janji dan penghormatan hak pemilik.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Beni tetap mengembalikan buku meskipun tertarik melanjutkan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Pengembalian Jumat memenuhi janji saat bacaan belum selesai."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Perpanjangan sepihak tidak dilakukan Beni."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Ia menunggu kebutuhan Ayu selesai dan meminta izin kembali."
+      }
+    ],
+    "difficulty_review": "MUDAH: dua amanat dapat dicocokkan dengan dua tindakan eksplisit.",
+    "ambiguity_review": "Tidak mengandaikan semua pinjaman harus singkat; acuannya kesepakatan Jumat.",
+    "similarity_review": "Menepati tenggat pinjaman, berbeda dari tanggung jawab merawat tanaman. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1849,
+    "index": 9,
+    "reasoning": "Mendengarkan, memberi saran khusus, dan mengakui kemajuan menjaga penghargaan kepada Tami. Menertawakan untuk mempermalukan bertentangan dengan cara Nando membantu.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Kesempatan menyelesaikan bacaan dihormati."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Saran jelas dan disampaikan sebagai tawaran mencoba."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Anggukan menandai pengakuan perbaikan suara."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Mempermalukan tidak sama dengan memberi umpan balik yang membantu."
+      }
+    ],
+    "difficulty_review": "MUDAH: kategori bertumpu pada tiga tindakan baik dan satu lawannya.",
+    "ambiguity_review": "Label sesuai berarti selaras dengan nilai cerita, tidak harus kutipan kata demi kata.",
+    "similarity_review": "Penghargaan melalui umpan balik penampilan lisan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1850,
+    "index": 10,
+    "reasoning": "Yuni menghentikan pemborosan dan melaporkan kerusakan. Cerita mendukung penghematan air, bukan membiarkan fasilitas, membongkar sendiri, atau menghapus perlunya pemeriksaan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak didukung",
+        "reason": "Yuni peduli walaupun keran merupakan fasilitas bersama."
+      },
+      {
+        "option": "B",
+        "verdict": "Didukung",
+        "reason": "Menutup aliran pada ember penuh mencegah penggunaan sia-sia."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Yuni melapor dan tidak membongkar sendiri."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak didukung",
+        "reason": "Tulisan pengingat tidak membuktikan pemeriksaan tidak diperlukan."
+      }
+    ],
+    "difficulty_review": "MUDAH: satu pesan sesuai tindakan eksplisit, tiga pesan menyimpang.",
+    "ambiguity_review": "Didukung tidak berarti semua tindakan wajib dilakukan anak; batas keselamatan dinyatakan.",
+    "similarity_review": "Kepedulian fasilitas air dengan pelaporan aman. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1851,
+    "index": 11,
+    "reasoning": "Edo jujur mengakui bimbingan Pak Harun tanpa menyangkal hasil kerjanya. Amanatnya bukan menolak bantuan atau menyerahkan semua penghargaan kepada pembimbing.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Kartu penghargaan dan penjelasan pekerjaan pribadi mendukung keduanya."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Pameran tetap berlangsung walau Edo memperoleh bimbingan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Edo masih menjelaskan sumbangannya sendiri."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Ia memilih mengungkap bantuan yang hampir disembunyikannya."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyimpulkan hubungan kejujuran atribusi dan pengakuan usaha pribadi.",
+    "ambiguity_review": "Bimbingan bukan pengerjaan seluruh miniatur; cakupannya sambungan lambung.",
+    "similarity_review": "Pengakuan kontribusi pembimbing pada karya pribadi. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1852,
+    "index": 12,
+    "reasoning": "Sari menghargai penjelasan narasumber dan menyesuaikan pertanyaan berdasarkan yang telah didengar. Efisiensi terjadi karena menyimak, bukan karena mendominasi atau mempertahankan daftar secara kaku.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Daftar justru diubah sesuai informasi baru."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Sari meminta kelompok mendengarkan, bukan merebut percakapan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Menyimak penjelasan menghargai narasumber dan mencegah pertanyaan berulang."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Jumlah pertanyaan terbanyak tidak menjadi tujuan kelompok."
+      }
+    ],
+    "difficulty_review": "SEDANG: mengaitkan tindakan menyimak dengan penghargaan dan hasil wawancara.",
+    "ambiguity_review": "Terutama dibatasi usulan Sari; bukan menilai seluruh keterampilan wawancara.",
+    "similarity_review": "Penghargaan dalam percakapan dengan narasumber, bukan kritik karya teman. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1853,
+    "index": 13,
+    "reasoning": "Faris mengutamakan kejujuran aturan ketika kemenangan dekat. Ia kehilangan keuntungan sesaat, tetapi membantu menjaga kepercayaan dalam permainan. Keberatan teman tidak mengubah nilai pengakuannya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada kepastian kemenangan setelah pengulangan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Ia mengaku saat pelanggaran tidak dilihat dan keuntungan regu dipertaruhkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Faris menjalankan aturan tanpa bergantung pada pengawasan lawan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Keluhan menunjukkan kekecewaan teman, bukan kesalahan nilai kejujuran."
+      }
+    ],
+    "difficulty_review": "SEDANG: mengenali nilai melalui pertentangan hasil sesaat dan kepercayaan.",
+    "ambiguity_review": "Tidak mengklaim semua kecurigaan pasti hilang selamanya; hasil hanya permainan berikutnya.",
+    "similarity_review": "Sportivitas pengakuan pelanggaran dalam permainan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1854,
+    "index": 14,
+    "reasoning": "Kinan berubah setelah mengenal isi dongeng. Ringkasan dan ajakan membaca membantu teman mengakses warisan bahasa daerah, bukan melarang komik atau menganggap semua buku lama lebih unggul.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Cerita tidak membandingkan mutu seluruh buku lama dan baru."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Kinan dan teman anak-anak juga dapat menikmati dongeng."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada larangan memilih komik."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Pengenalan isi diikuti bantuan ringkasan dan kegiatan membaca bersama."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyimpulkan pelestarian yang terbuka dari perubahan pandangan tokoh.",
+    "ambiguity_review": "Ringkasan bahasa Indonesia merupakan bantuan akses, bukan penggantian seluruh teks asli.",
+    "similarity_review": "Pelestarian bahasa melalui jembatan pemahaman, bukan sekadar pemajangan budaya. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1855,
+    "index": 15,
+    "reasoning": "Laras memiliki alasan penting, tetapi tetap memperhatikan waktu teman. Ia meminta maaf, menyepakati pengganti, dan menyiapkan cara memberi kabar. Amanatnya menggabungkan pengertian terhadap keadaan dengan tanggung jawab kepada kelompok.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Laras tetap berusaha memenuhi kembali kesepakatan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Waktu pengganti disetujui anggota, tidak diputuskan sepihak."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Penjelasan diikuti maaf, pengganti, dan perbaikan komunikasi."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Ia menindaklanjuti permintaan maaf dengan latihan pengganti."
+      }
+    ],
+    "difficulty_review": "SEDANG: menggabungkan alasan yang sah dan tanggung jawab memulihkan dampak.",
+    "ambiguity_review": "Tidak menyalahkan bantuan kepada adik; yang diperbaiki adalah komunikasi dan kesepakatan.",
+    "similarity_review": "Pemulihan janji kelompok dalam kebutuhan keluarga mendesak. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1856,
+    "index": 16,
+    "reasoning": "Rafi memilih mencatat hasil yang tidak mendukung keyakinannya lalu merencanakan perbaikan. Ia menunjukkan kejujuran dan keterbukaan belajar, bukan mempertahankan dugaan dengan mengubah data.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Pencatatan seluruh hasil dan percobaan baru menunjukkan kedua nilai itu."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Ia tidak memaksakan dugaan awal setelah melihat hasil."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Bibit membusuk tetap masuk hasil, bukan disembunyikan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Catatan tidak diubah untuk membuat gambaran keberhasilan palsu."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyimpulkan integritas belajar dari perubahan sikap terhadap bukti.",
+    "ambiguity_review": "Yang diuji nilai tokoh, bukan pengetahuan ilmiah tentang takaran air.",
+    "similarity_review": "Kejujuran hasil pengamatan berbeda dari sportivitas dan atribusi karya. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1857,
+    "index": 17,
+    "reasoning": "Damar memeriksa keadaan papan dan menemukan masukan itu beralasan. Ia memperbaiki pekerjaannya serta mengajak pemeriksaan bersama. Pesannya ialah menilai isi kritik, bukan memburu penulis atau menolak semua kritik anonim.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Damar memperbaiki papan tanpa mengetahui penulis saran."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keadaan papan membuktikan masukan memiliki dasar."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Ia membersihkan bekas tulisan, bukan menyembunyikannya."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Pemeriksaan papan diikuti tindakan perbaikan yang relevan."
+      }
+    ],
+    "difficulty_review": "SEDANG: menafsirkan perubahan emosi menuju penerimaan kritik berbasis bukti.",
+    "ambiguity_review": "Pilihan benar mensyaratkan masukan yang benar, bukan kepatuhan mutlak pada kritik anonim.",
+    "similarity_review": "Penerimaan kritik pada tugas sendiri, berbeda dari memberi saran kepada pembaca puisi. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1858,
+    "index": 18,
+    "reasoning": "Hana belajar bahwa keterampilan yang berbeda juga bernilai dan membantu teman menjelaskannya. Menghargai tidak berarti wajib mempunyai kesukaan yang sama atau merendahkan tradisi keluarganya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Cerita tidak mengukur tingkat kesukaan Hana pada setiap stan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Ia mencoba, belajar, dan membantu keterampilan yang awalnya diremehkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Hana membantu petunjuk stan teman, bukan menggantinya."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Cara membuat roti keluarga tidak dinyatakan lebih rendah."
+      }
+    ],
+    "difficulty_review": "SEDANG: membedakan penghargaan keberagaman dari penyeragaman selera.",
+    "ambiguity_review": "Tidak menuntut pengetahuan asal permainan atau teknik simpul.",
+    "similarity_review": "Keterbukaan lintas keterampilan pada kegiatan berbagi. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1859,
+    "index": 19,
+    "reasoning": "Joko bersedia membantu dengan batas yang mampu ia tanggung dan mengajak semua berperan. Mereka memeriksa kemungkinan memperbaiki sebelum membeli. Kerja sama bukan pemaksaan seluruh beban kepada pemilik tabungan terbanyak.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Permintaan awal diubah menjadi sumbangan bersama."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Joko hanya menawarkan bagian yang mampu disisihkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Perbaikan dan sumbangan sesuai kemampuan melibatkan banyak pihak."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Bola akan diperiksa untuk diperbaiki terlebih dahulu."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyimpulkan kerja sama yang adil dari negosiasi beban.",
+    "ambiguity_review": "Tidak menyatakan sumbangan uang wajib atau menyamakan semua kemampuan.",
+    "similarity_review": "Batas bantuan pribadi dalam kebutuhan barang bersama. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1860,
+    "index": 20,
+    "reasoning": "Awan melihat hambatan yang memengaruhi penyelesaian kerja bersama, lalu membantu mengatasinya. Ia tidak mengambil semua tugas atau menyamakan seluruh pekerjaan; ia mendukung kelancaran bagian lain.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Jalur yang lancar membantu pekerjaan pengangkutan selesai."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Awan mengatasi hambatan bersama, bukan mengerjakan seluruh peran."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kecepatan bagiannya tidak dipakai sebagai ukuran terpenting."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tugas tetap berbeda: mengumpulkan, membuka jalur, dan mengangkut."
+      }
+    ],
+    "difficulty_review": "SEDANG: melihat saling ketergantungan antartugas dari tindakan sukarela.",
+    "ambiguity_review": "Tidak mengharuskan anak mengangkat beban berat; tindakan Awan memindahkan ranting bersama teman.",
+    "similarity_review": "Gotong royong mengatasi hambatan lintas bagian kerja. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1861,
+    "index": 21,
+    "reasoning": "Wulan menghindari membesar-besarkan kebaikan dengan kejadian yang tidak tercatat. Ia tetap dapat membuat tulisan menarik lewat penjelasan tindakan nyata, yaitu mengajarkan tambal ban.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Dalam kisah berdasarkan wawancara ini, tambahan kejadian tidak dapat dipertanggungjawabkan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Bagian menyentuh tetap boleh ada jika sesuai fakta."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada tuntutan menyamakan pengalaman semua tetangga."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Penghapusan adegan rekaan dan penguatan kejadian nyata menjaga kejujuran."
+      }
+    ],
+    "difficulty_review": "SEDANG: menafsirkan integritas penulisan lewat pemilihan detail.",
+    "ambiguity_review": "Konteks orang nyata dan wawancara membedakan tulisan ini dari dongeng fiksi bebas.",
+    "similarity_review": "Kejujuran representasi narasumber, bukan data percobaan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1862,
+    "index": 22,
+    "reasoning": "Intan tidak menolak kegunaan rekaman. Ia mengarahkannya untuk belajar dengan persetujuan Rika, bukan mengejek di grup. Cara itu membantu perbaikan tanpa merusak keberanian tampil.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Rekaman masih digunakan secara terbatas untuk belajar."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Intan menjaga perasaan dan mengarahkan rekaman menjadi alat perbaikan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Rika tetap berlatih dan tampil bersama."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tujuan mempermalukan ditolak demi pembelajaran yang menghargai Rika."
+      }
+    ],
+    "difficulty_review": "SEDANG: membedakan kegunaan alat dari cara penggunaan yang merendahkan.",
+    "ambiguity_review": "Persetujuan Rika dan pembatasan penonton dinyatakan; tidak melarang semua rekaman.",
+    "similarity_review": "Etika rekaman kesalahan berbeda dari privasi penerima bantuan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1863,
+    "index": 23,
+    "reasoning": "Yasa jujur tentang ketidaktahuannya, menuntaskan kebutuhan tamu melalui pemeriksaan, dan belajar untuk tugas berikutnya. Kecepatan tidak dipilih dengan mengorbankan kebenaran.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Yasa menyatakan perlu memeriksa sebelum menjawab."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Ia tidak mengarang jawaban demi kecepatan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Ia mencari kepastian dan kembali kepada penanya."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Catatan panduan ditambah untuk kunjungan selanjutnya."
+      }
+    ],
+    "difficulty_review": "SEDANG: menghubungkan tiga tindakan dengan nilai yang saling melengkapi.",
+    "ambiguity_review": "Tidak ada klaim bahwa semua ketidaktahuan dapat dimaklumi tanpa tindak lanjut.",
+    "similarity_review": "Kerendahan hati intelektual dalam layanan pemanduan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1864,
+    "index": 24,
+    "reasoning": "Tujuan poster ialah menyampaikan pesan yang terbaca. Perpaduan gambar dan huruf memenuhi tujuan itu dengan mengakui semua kontribusi. Popularitas gambar tidak meniadakan perlunya perbaikan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Gambar yang disukai tetap memiliki kelemahan tulisan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Nela menerima perubahan demi pesan poster yang terbaca."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Gambar dan huruf dari anggota berbeda saling melengkapi."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tiga nama dicantumkan, bukan dihapus."
+      }
+    ],
+    "difficulty_review": "SEDANG: menimbang tujuan produk bersama dan penerimaan revisi.",
+    "ambiguity_review": "Perbaikan tidak mengganti seluruh gambar Nela; sumbangannya tetap diakui.",
+    "similarity_review": "Kolaborasi desain berdasarkan uji keterbacaan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1865,
+    "index": 25,
+    "reasoning": "Fikri menolong tanpa mengambil kebebasan membuka barang pribadi. Ia mengikuti amanah dan melaporkan lokasi kotak. Tiga pilihan lain justru menghapus batas yang diminta pemilik.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Pak Salim membatasi bantuan dengan larangan membuka kotak."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Fikri menahan keingintahuan demi amanah."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada izin memamerkan foto keluarga."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Kotak dipindahkan tertutup dan lokasinya dilaporkan."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyimpulkan batas etis dalam bantuan; MA satu kunci disengaja.",
+    "ambiguity_review": "Banjir kecil dan pendampingan kakak tidak mengarahkan anak memasuki arus berbahaya.",
+    "similarity_review": "Amanah barang pribadi dalam bantuan, berbeda dari bantuan uang dan publikasi foto. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1866,
+    "index": 26,
+    "reasoning": "Adit tidak menyembunyikan daun berlubang. Keterangan dan catatan perawatan membantu Sinta memilih secara sadar serta melanjutkan perawatan. Ia tidak memaksa atau membuat catatan palsu.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Kondisi daun ditulis terbuka pada bibit."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Sinta membaca keterangan sebelum bersedia merawat."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Sinta memilih dengan sukarela, bukan dipaksa."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Catatan berasal dari penyiraman yang pernah dilakukan, bukan pemalsuan."
+      }
+    ],
+    "difficulty_review": "SEDANG: menghubungkan kejujuran informasi dan hak memilih penerima.",
+    "ambiguity_review": "Tidak menafsirkan daun berlubang sebagai penyakit tertentu atau menjamin kesembuhan.",
+    "similarity_review": "Transparansi kondisi barang dalam pertukaran bibit. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1867,
+    "index": 27,
+    "reasoning": "Kelompok membersihkan dan melapor, tetapi tidak menyatakan pelaku tanpa bukti. Kepedulian lingkungan berjalan bersama sikap adil terhadap orang lain.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Didukung",
+        "reason": "Mereka membantu lingkungan sambil menghindari tuduhan tak berdasar."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak didukung",
+        "reason": "Keberadaan di lokasi tidak membuktikan tindakan membuang."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Lokasi sampah justru dilaporkan kepada pembina."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak didukung",
+        "reason": "Emosi tidak memberikan bukti identitas pelaku."
+      }
+    ],
+    "difficulty_review": "SEDANG: memisahkan tindakan peduli dari penetapan kesalahan tanpa bukti.",
+    "ambiguity_review": "Sampah dibatasi bungkus makanan dan ditangani dengan sarung tangan; bukan benda berbahaya.",
+    "similarity_review": "Keadilan dalam dugaan pelaku pencemaran. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1868,
+    "index": 28,
+    "reasoning": "Musyawarah memberi kesempatan yang adil dan mempertimbangkan alasan. Memberi giliran kepada Deni tidak berarti seluruh pendapatnya harus diterima tanpa pembahasan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Aturan tanpa sela memulihkan kesempatan Deni."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Permintaan alasan membantu pembahasan yang bertanggung jawab."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Contoh teks menjadi dasar pertimbangan bersama."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Cerita menolak persetujuan otomatis sebagai ganti giliran."
+      }
+    ],
+    "difficulty_review": "SEDANG: membedakan kesetaraan partisipasi dan persetujuan terhadap gagasan.",
+    "ambiguity_review": "Sesuai berarti sejalan dengan musyawarah yang dicontohkan, bukan setiap orang harus sepakat.",
+    "similarity_review": "Musyawarah berbasis alasan, berbeda dari seleksi peserta berkebutuhan akses. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1869,
+    "index": 29,
+    "reasoning": "Iqbal menerima petunjuk, memperbaiki ikatan, dan memperoleh kemajuan terbatas. Catatan serta rencana memeriksa keseimbangan menunjukkan belajar berlanjut; kegagalan awal bukan bukti ketidakmampuan tetap.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Didukung",
+        "reason": "Ia mengubah ikatan setelah menerima penjelasan Pak Darsa."
+      },
+      {
+        "option": "B",
+        "verdict": "Didukung",
+        "reason": "Belum tinggi, tetapi gerak yang berputar sudah teratasi."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak didukung",
+        "reason": "Percobaan berikutnya membaik sehingga simpulan tidak mungkin mampu keliru."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Letak ikatan dicatat dalam proses perbaikan berlanjut."
+      }
+    ],
+    "difficulty_review": "SEDANG: menafsirkan kemajuan parsial serta sikap terhadap bimbingan.",
+    "ambiguity_review": "Tidak menyamakan belum terbang tinggi dengan keberhasilan penuh.",
+    "similarity_review": "Ketekunan mengevaluasi kemajuan parsial pada kerajinan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1870,
+    "index": 30,
+    "reasoning": "Niken tetap menyampaikan pesan dengan bantuan orang tua, membuat pengingat, dan jujur tentang keterlambatannya. Tercapainya hasil tidak membenarkan kebohongan tentang proses.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Berpura-pura menutupi keterlambatan yang nyata."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Bantuan ibu memungkinkan pesan tersampaikan tanpa kunjungan terlalu malam."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Pengingat ditujukan untuk tugas serupa berikutnya."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Niken justru memberi tahu ketua tentang keterlambatan."
+      }
+    ],
+    "difficulty_review": "SEDANG: mengaitkan pemulihan kelalaian, pencegahan, dan kejujuran proses.",
+    "ambiguity_review": "Saluran komunikasi melalui orang tua menjaga kepantasan waktu; tidak menganjurkan kunjungan malam.",
+    "similarity_review": "Kelalaian penyampaian pesan dan pencegahan, bukan keterlambatan karena keadaan darurat. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1871,
+    "index": 31,
+    "reasoning": "Panitia mendahulukan kebutuhan yang menentukan partisipasi Arum, tetapi tidak membuang tujuan keindahan: hiasan dibuat dari bahan sisa. Amanatnya menggabungkan prioritas akses dan kreativitas mengelola sumber terbatas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kemegahan saja tidak mengatasi hambatan membaca Arum."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Pembagian uang sama persis belum tentu menyediakan paket yang dibutuhkan untuk akses."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Keputusan membuka partisipasi dan alternatif hiasan mempertahankan dua kepentingan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Panitia tetap membuat hiasan, sehingga nilai keindahan tidak ditolak mutlak."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan keadilan akses, kelangkaan dana, dan solusi yang menjaga tujuan kedua.",
+    "ambiguity_review": "Hambatan baca huruf kecil dinyatakan; tidak perlu mendiagnosis kondisi Arum.",
+    "similarity_review": "Konflik akses dan kemeriahan pada alokasi uang, bukan giliran antrean. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1872,
+    "index": 32,
+    "reasoning": "Nara tidak meninggalkan Viko, tetapi juga tidak melindungi penyalinan tanpa sumber. Ia melibatkan kelompok dan guru dalam perbaikan serta menerima kemungkinan konsekuensi. Inilah kesetiaan yang tidak mengorbankan integritas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Nara mendampingi perbaikan alih-alih membenarkan atau meninggalkan teman."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Cerita menyebut kemungkinan nilai tepat waktu berkurang."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Sumber akhirnya dicantumkan sehingga aturan justru dipulihkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada pengeluaran Viko; perbaikan dilakukan bersama."
+      }
+    ],
+    "difficulty_review": "SULIT: menginferensi kesetiaan etis dari benturan loyalitas, integritas, dan konsekuensi penilaian.",
+    "ambiguity_review": "Menyalin tanpa sumber dinyatakan jelas; tidak menilai sekadar kemiripan kalimat.",
+    "similarity_review": "Konflik loyalitas teman dan integritas karya kelompok. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1873,
+    "index": 33,
+    "reasoning": "Kelompok tetap mengajak berdonasi dan melaporkan barang, tetapi menahan identitas yang tidak diizinkan. Tujuan baik tidak membenarkan pengorbanan martabat penerima demi daya tarik emosional.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Jumlah barang dan foto paket tetap dilaporkan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Permintaan keluarga menjadi batas cara penggalangan bantuan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Privasi tetap dihormati walaupun tampilan kurang mengharukan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Alternatif menjaga tujuan bantuan tanpa publikasi identitas yang ditolak."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan tujuan sosial, transparansi, privasi, dan biaya daya tarik publikasi.",
+    "ambiguity_review": "Permintaan tidak dipublikasikan eksplisit; tidak mengasumsikan semua foto bantuan selalu dilarang.",
+    "similarity_review": "Konflik penggalangan bantuan dengan privasi penerima. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1874,
+    "index": 34,
+    "reasoning": "Diah tidak menjamin kemenangan Leman. Ia mengusulkan penilaian setara dalam kondisi lomba yang nyata sehingga kekuatan suara tanpa alat bukan satu-satunya dasar. Keputusan akhir mempertimbangkan kemampuan keseluruhan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kriteria sama ditetapkan untuk semua, bukan diubah demi calon tertentu."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Alat yang benar-benar digunakan dan kriteria setara membuat penilaian relevan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kriteria tetap ada dan hanya satu peserta terpilih."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Suara tetap dinilai, tetapi dengan kondisi alat yang sesuai lomba."
+      }
+    ],
+    "difficulty_review": "SULIT: menilai keadilan prosedural dengan membedakan penyesuaian kondisi dan keberpihakan hasil.",
+    "ambiguity_review": "Ketersediaan pengeras suara lomba dinyatakan, bukan diasumsikan sebagai fasilitas tambahan khusus.",
+    "similarity_review": "Keadilan seleksi melalui prosedur relevan, berbeda dari pembiayaan akses baca. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1875,
+    "index": 35,
+    "reasoning": "Wati menjaga tujuan sosial tanpa menipu pembeli atau mengabaikan kelayakan pangan. Ia memilih pemeriksaan, keterangan benar, dan keterbukaan tentang dana. Kue tidak langsung dinyatakan aman maupun berbahaya tanpa pemeriksaan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Pemeriksaan dan keterangan jujur melindungi pembeli sekaligus melanjutkan usaha dana."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tujuan dana tidak membenarkan tanggal yang menyesatkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kekurangan dana justru diumumkan bersama rencana berikutnya."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kelayakan belum diketahui dan akan diperiksa dengan bantuan guru."
+      }
+    ],
+    "difficulty_review": "SULIT: menghubungkan tujuan sosial, kejujuran informasi, keselamatan, dan penerimaan target yang belum tercapai.",
+    "ambiguity_review": "Tidak memberi saran teknis penyimpanan atau memastikan kue layak; guru memeriksa dahulu.",
+    "similarity_review": "Konflik target amal dengan transparansi dan keamanan produk. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1876,
+    "index": 36,
+    "reasoning": "Rosa menghadapi dua kewajiban: menyelesaikan tulisan dan menghormati persetujuan narasumber. Ia membicarakan batas izin serta menyediakan materi pengganti yang diterima redaksi. Tanggung jawab ditempuh melalui perundingan, bukan pemaksaan publikasi.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Rosa tetap menjelaskan keadaan dan menyelesaikan revisi untuk redaksi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Hanya satu bagian dibatasi, sedangkan usaha warung dapat ditulis."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Batas izin dihormati dan tugas dipenuhi melalui kesepakatan baru."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tingkat drama judul tidak otomatis menentukan kebenaran tulisan."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan janji publikasi, persetujuan narasumber, dan pemulihan komitmen lewat negosiasi.",
+    "ambiguity_review": "Batas izin khusus satu bagian; bukan larangan menulis seluruh kisah keluarga.",
+    "similarity_review": "Konflik komitmen redaksi dan izin narasumber, berbeda dari penambahan kejadian rekaan. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1877,
+    "index": 37,
+    "reasoning": "Rima memeriksa kendala yang sah dan merundingkan kontribusi berbeda waktu. Anggota tetap bertanggung jawab melalui persiapan serta pengembalian alat. Adil tidak selalu identik dengan hadir serentak, tetapi juga bukan bebas dari kewajiban.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Persiapan, pembersihan, dan pengembalian dibagi sesuai ketersediaan nyata."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Kehadiran serentak bukan satu-satunya bentuk tanggung jawab pada benturan jadwal resmi."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Pemeriksaan jadwal menggantikan tuduhan malas dengan fakta."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Anggota tetap menyiapkan dan mengembalikan alat."
+      }
+    ],
+    "difficulty_review": "SULIT: menyatukan keadilan kontribusi, kendala resmi, dan bahaya penilaian watak terburu-buru.",
+    "ambiguity_review": "Seluruh anggota menyetujui pembagian; bukan keputusan sepihak yang menambah beban tanpa izin.",
+    "similarity_review": "Keadilan kontribusi lintas waktu pada benturan dua kewajiban sekolah. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1878,
+    "index": 38,
+    "reasoning": "Lia menerima penundaan penampilan adik untuk mengutamakan keselamatan. Ia melapor dan mengusulkan susunan aman sementara pemeriksaan dilakukan petugas, bukan menangani kabel sendiri atau membatalkan semua tujuan acara.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Lia melaporkan bahaya walau adiknya harus menunggu."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Pembukaan tanpa alat menjaga sebagian kegiatan saat keselamatan diperiksa."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kondisi alat menjadi alasan mengubah jadwal."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Guru diberi tahu dan pemeriksaan diserahkan kepada petugas."
+      }
+    ],
+    "difficulty_review": "SULIT: menimbang keselamatan melawan ketepatan waktu dan kepentingan keluarga dengan solusi alternatif.",
+    "ambiguity_review": "Tidak mengarahkan anak menyentuh kabel; menjauhkan peserta dan melapor merupakan batas tindakan.",
+    "similarity_review": "Konflik keselamatan perangkat dan jadwal penampilan keluarga. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1879,
+    "index": 39,
+    "reasoning": "Kesepakatan menyeimbangkan manfaat membaca dengan perlindungan buku. Kerusakan ditangani melalui penjelasan dan perbaikan, bukan kecurigaan terhadap semua orang atau pelarangan menyeluruh.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Selaras",
+        "reason": "Peminjaman menjaga manfaat, sedangkan sampul dan panduan menjaga kondisi."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak selaras",
+        "reason": "Satu buku rusak tidak membuktikan watak semua peminjam."
+      },
+      {
+        "option": "C",
+        "verdict": "Selaras",
+        "reason": "Pencatatan, panduan, dan perbaikan mengiringi akses."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak selaras",
+        "reason": "Peminjaman justru diteruskan dengan pengelolaan kerusakan."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan akses, pelestarian, proporsionalitas tanggapan, dan batas generalisasi.",
+    "ambiguity_review": "Peminjam diminta menjelaskan lebih dahulu; penyebab kerusakan tidak diasumsikan sebagai kesengajaan.",
+    "similarity_review": "Konflik keawetan barang bersama dengan manfaat akses baca. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  },
+  {
+    "kode_induk": 1880,
+    "index": 40,
+    "reasoning": "Dewi memeriksa kabar, menyampaikan fakta penutupan, serta mengoreksi pengirim tanpa memuat tuduhan. Ia mendahulukan ketepatan dan kepercayaan daripada daya tarik berita cepat. Koreksi tetap dilakukan, bukan kesalahan dibiarkan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak didukung",
+        "reason": "Dewi menolak daya tarik yang bertumpu pada tuduhan belum terbukti."
+      },
+      {
+        "option": "B",
+        "verdict": "Didukung",
+        "reason": "Pemeriksaan kepada guru dan pengelola mencegah tuduhan keliru tersebar."
+      },
+      {
+        "option": "C",
+        "verdict": "Didukung",
+        "reason": "Pengirim diberi koreksi, sedangkan berita tidak dijadikan tempat mempermalukannya."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Pemeriksaan sebelum pemuatan mengutamakan keandalan di atas kecepatan."
+      }
+    ],
+    "difficulty_review": "SULIT: menyatukan verifikasi, reputasi, koreksi interpersonal, dan konsekuensi kehilangan kecepatan.",
+    "ambiguity_review": "Pesan D berupa kemungkinan yang masuk akal, bukan klaim empiris bahwa kepercayaan pembaca telah diukur.",
+    "similarity_review": "Konflik kecepatan berita dengan verifikasi dan nama baik; berbeda dari tuduhan sampah di lokasi. Telaah ini bersifat kualitatif dalam paket; bukan pemeriksaan kemiripan seluruh publikasi atau bukti bebas kemiripan global.",
+    "corrections": []
+  }
+]

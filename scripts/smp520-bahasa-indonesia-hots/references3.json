@@ -1,0 +1,273 @@
+{
+  "group": 3,
+  "tanggal_bukti": "2026-12-01",
+  "provenance_integrator": "Integrator hanya membaca bukti lokal parent dan catatan penyusun. Tidak menjalankan fetch HTTP sendiri. Tanggal akses merujuk rekaman sumber, bukan waktu fetch integrator.",
+  "parent": {
+    "file": "web3-access.json",
+    "sha256": "a709226460fbd5de6f67864c8c907c99e989098348cff57b37ce4d393fae0b25",
+    "tanggal": "2026-12-01",
+    "accessed_at": "2026-12-01T05:36:26.872Z",
+    "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+    "status": 200,
+    "post_id": 2842,
+    "cuplikan_dibaca_dari_body_lokal": [
+      "Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) &nbsp; Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? &nbsp; &nbsp; Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) &nbsp; Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? &nbsp; &nbsp; Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Mere",
+      "eras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) &nbsp; Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? &nbsp; &nbsp; Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. &#8212; Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. &#8216;Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)&#8217;, Ke"
+    ],
+    "pemanfaatan": [
+      "Membatasi slogan ikan yang mengklaim faktor tunggal; evaluasi harus menimbang faktor lain.",
+      "Peran gadis kecil bersifat kausal terhadap perubahan tanah liat menjadi berguna; bukan hanya tokoh yang disebut."
+    ],
+    "batas": "Isi gambar dan referensi Kemendikbud yang ditautkan tidak diakses oleh integrator. Klaim faktual belum terbukti tidak otomatis menjadi opini."
+  },
+  "catatan_penyusun": {
+    "sebab": {
+      "file": "references3-sebab.json",
+      "sha256": "4bd6c149c1df760c9366d8c180e05bcad5e7b5df4860a5c9f9ed27533dd7d003",
+      "rekaman_asli": {
+        "tanggal": "2026-12-01",
+        "tujuan": "Membaca contoh internet sebelum menulis 40 soal orisinal kelas 9, tema Menyimpulkan isi bacaan, topik Sebab-akibat dan alur.",
+        "panduan_dibaca": [
+          "TKA_TryOn/AGENTS.md",
+          "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json (struktur awal)",
+          "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json (struktur awal dan penelusuran MA/kategori)"
+        ],
+        "references": [
+          {
+            "url_diambil": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "url_artikel_dari_respons": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+            "judul_dari_respons": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+            "tanggal_akses": "2026-12-01",
+            "metode": "Permintaan fetch langsung melalui Node.js; membaca respons JSON, title, link, dan content.rendered yang dibersihkan dari tag HTML untuk ditampilkan di terminal.",
+            "http_status": 200,
+            "status_bukti_akses": "BERHASIL_DIAMBIL_DAN_DIBACA_LANGSUNG_SEBELUM_PENULISAN",
+            "bukti_terminal": {
+              "artifact_id": "cmd-1796103425795.txt",
+              "hasil": "HTTP 200; exit code 0",
+              "waktu_selesai_akses_sebelum": "2026-12-01T05:37:06.451Z"
+            },
+            "cuplikan_nyata": [
+              "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?",
+              "Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu.",
+              "Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama.",
+              "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar."
+            ],
+            "bagian_dibaca": "Uraian bentuk soal AKM dan contoh literasi: sebab tanah liat lama disimpan, bahaya mengering, evaluasi pentingnya gadis kecil dalam kejadian, serta pembatasan klaim satu-satunya pada contoh ikan. Teks respons tampil di hasil terminal, termasuk pertanyaan dan pembahasan gadis kecil.",
+            "batas_akses": "Endpoint JSON berhasil diambil. Tidak mengklaim membuka artikel HTML, gambar stimulus, sumber Kemendikbud asli, atau tautan lain di artikel. Respons memuat beberapa stimulus sebagai gambar; gambar tidak diunduh maupun dibaca. Pemanfaatan bertumpu pada pertanyaan dan pembahasan teks yang benar-benar terlihat.",
+            "pemanfaatan": [
+              {
+                "prinsip": "Menilai peran tindakan tokoh sebagai penghubung antarkejadian, bukan hanya menyebut tokoh.",
+                "nomor_soal": [
+                  11,
+                  31,
+                  35,
+                  38,
+                  40
+                ],
+                "penerapan": "Bantuan alat, akses halaman, bantuan rute pada dua cerita, cadangan naskah, dan kunci toko dianalisis sebagai kontribusi yang berbeda dari jaminan hasil."
+              },
+              {
+                "prinsip": "Membedakan alasan, hambatan, dan akibat serta menghindari klaim satu-satunya tanpa bukti cukup.",
+                "nomor_soal": [
+                  12,
+                  15,
+                  23,
+                  25,
+                  32,
+                  37,
+                  39
+                ],
+                "penerapan": "Menguji sebab alternatif, kecukupan pembanding, batas transfer, dan perubahan pengukuran."
+              }
+            ],
+            "kejujuran_orisinalitas": "Tidak menyalin cerita tanah liat, gadis kecil, pertanyaan, pilihan, atau pembahasannya ke soal. Semua stimulus dan opsi paket ditulis baru. Sumber digunakan sebagai inspirasi tuntutan inferensi dan evaluasi, bukan bukti empiris atas skenario rekaan. Tidak menggunakan isi group1/group2 sebagai bahan soal."
+          }
+        ]
+      },
+      "status": "Catatan akses penyusun, bukan akses baru integrator; artefak terminal historis tidak difetch ulang."
+    },
+    "puisi": {
+      "file": "references3-puisi.json",
+      "sha256": "a22ce5cde897bca725d95e209891f74bd87e94165dda8a4abed1f1ecfd3e8715",
+      "rekaman_asli": {
+        "tanggal_akses": "2026-12-01",
+        "tujuan": "Membaca contoh format asesmen sebelum penulisan 40 soal orisinal Bahasa kias dan puisi kelas 9.",
+        "sumber_internet": [
+          {
+            "url_diminta": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "metode": "GET dengan curl.exe -L --max-time 60; status diambil dari http_code",
+            "http_status_parent": 200,
+            "hasil": "Berhasil; badan respons JSON pos induk diterima, bukan sekadar header atau cuplikan mesin pencari.",
+            "id_pos": 2842,
+            "judul_respons": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+            "tautan_artikel_dari_respons": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+            "tanggal_publikasi_dari_respons": "2024-08-05T12:00:00",
+            "tanggal_modifikasi_dari_respons": "2025-04-03T08:33:03",
+            "bukti_eksekusi": "Keluaran perintah mencatat HTTP_STATUS:200; exit code 0; badan respons 48820 byte menurut laporan curl. Artefak sesi cmd-1796104108897.txt.",
+            "cuplikan_nyata_dibaca": [
+              "Artikel ini memberikan contoh soal AKM Numerasi dan Literasi, serta pembahasannya untuk Asesmen Nasional 2024.",
+              "Pilihan ganda: memilih satu jawaban benar dari tiap soal.",
+              "Pilihan ganda kompleks: memilih lebih dari satu jawaban benar dalam satu soal.",
+              "Waktu dekomposisi popok sekali pakai lebih lama dari plastik, namun kurang dari kulit sintetis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai?"
+            ],
+            "catatan_cuplikan": "Teks ditranskripsikan dari content.rendered yang tampak pada keluaran fetch; tag HTML dihilangkan. Tidak mengklaim telah membaca seluruh badan respons yang pratinjaunya terpotong.",
+            "pemanfaatan": [
+              "Membedakan satu jawaban benar pada PG_TUNGGAL dari lebih dari satu jawaban benar pada PGK_MA.",
+              "Mengamati pola stimulus, pertanyaan, pilihan, serta pembahasan berbasis informasi yang tersedia.",
+              "Menggunakan prinsip pembatasan simpulan oleh bukti, bukan mengambil tema sampah, angka dekomposisi, atau isi soal sumber."
+            ],
+            "tidak_dimanfaatkan": [
+              "Tidak menyalin atau memparafrasakan stimulus dan opsi internet menjadi soal puisi.",
+              "Tidak menjadikan contoh numerasi sebagai bukti bahwa soal puisi otomatis HOTS.",
+              "Format kategori dua label mengikuti kebutuhan pengguna dan struktur data lokal, bukan diklaim berasal dari cuplikan internet ini."
+            ],
+            "kegagalan_dan_batas_akses": [
+              "Fetch induk tidak gagal: HTTP 200.",
+              "Pratinjau keluaran fetch terpotong; hanya bagian yang benar-benar terlihat dipakai sebagai bukti baca.",
+              "Pencarian lanjutan pada artefak memakai pola Literasi|puisi|HTTP_STATUS mengembalikan No matches found. Hasil ini tidak dipakai untuk mengklaim pembacaan bagian literasi tambahan.",
+              "Tautan artikel HTML, gambar, dan sumber turunan tidak diambil terpisah; tidak ada klaim status HTTP untuk tautan tersebut."
+            ]
+          }
+        ],
+        "rujukan_lokal_dibaca": [
+          {
+            "path": "TKA_TryOn/AGENTS.md",
+            "cakupan": "Seluruh panduan 10 baris; tugas ini hanya data soal, tidak mengubah kode Next.js."
+          },
+          {
+            "path": "TKA_TryOn/docs/materi-topik.csv",
+            "cakupan": "Seluruh daftar; baris 54 menetapkan SMP, Kelas 9, Bahasa Indonesia, Menyimpulkan isi bacaan, Bahasa kias dan puisi."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+            "cakupan": "160 baris awal dibaca untuk struktur; seluruh data diparsing untuk pembandingan stimulus, bukan dipakai ulang isinya."
+          },
+          {
+            "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json",
+            "cakupan": "150 baris awal dibaca untuk struktur; seluruh data diparsing untuk pembandingan stimulus, bukan dipakai ulang isinya."
+          }
+        ],
+        "pernyataan_orisinalitas": "Empat puluh puisi dan pertanyaan ditulis baru untuk paket ini. Tidak ada stimulus identik dengan group1/group2 pada pemeriksaan lokal. Ini bukan bukti keunikan terhadap seluruh karya di internet.",
+        "ruang_lingkup_perubahan": [
+          "part3-puisi.json",
+          "audit3-puisi.json",
+          "references3-puisi.json"
+        ],
+        "larangan_perubahan_dipatuhi": "Tidak mengubah aplikasi, basis data, workbook, generator lama, atau berkas topik lain."
+      },
+      "status": "Catatan akses penyusun, bukan akses baru integrator; artefak terminal historis tidak difetch ulang."
+    },
+    "fakta": {
+      "file": "references3-fakta.json",
+      "sha256": "a9e1f99270ba03d3040e41134630e702bbcd6b7bc3ae3897a5940c55feb28b18",
+      "rekaman_asli": {
+        "tanggal": "2026-12-01",
+        "jenjang": "SMP",
+        "kelas": 9,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Fakta dan opini",
+        "panduan_dibaca": [
+          "TKA_TryOn/AGENTS.md",
+          "TKA_TryOn/docs/materi-topik.csv: baris SMP,Kelas 9,Bahasa Indonesia,Menilai dan menanggapi,Fakta dan opini",
+          "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json: struktur objek awal",
+          "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json: struktur awal serta contoh struktur PGK_MA dan PGK_KATEGORI"
+        ],
+        "batas_perubahan": "Hanya part3-fakta.json, audit3-fakta.json, dan references3-fakta.json. Tidak mengubah aplikasi, basis data, workbook, generator lama, atau berkas topik lain.",
+        "references": [
+          {
+            "url_diambil": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+            "url_artikel_dari_respons": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+            "judul_dari_respons": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+            "tanggal_akses": "2026-12-01",
+            "http_status": 200,
+            "parent_http_status": 200,
+            "arti_parent_http_status": "Status permintaan endpoint induk yang diwajibkan, bukan klaim bahwa halaman HTML artikel dibuka secara terpisah.",
+            "status_bukti_akses": "BERHASIL_DIAMBIL_DAN_DIBACA_SEBELUM_AUTHORING",
+            "metode": "Node.js fetch langsung; respons JSON dibaca, title dan link ditampilkan, content.rendered dibersihkan dari tag HTML lalu ditampilkan di terminal. Bagian literasi ditinjau lagi melalui pembacaan artefak keluaran.",
+            "bukti_terminal": {
+              "artifact_id": "cmd-1796107393113.txt",
+              "hasil": "HTTP 200",
+              "akses_selesai_sebelum": "2026-12-01T06:43:20.202Z",
+              "pembacaan_lanjutan": "Bagian literasi fakta-opini dan evaluasi slogan dibaca dari offset 7000 sepanjang 6500 byte sebelum penulisan soal."
+            },
+            "cuplikan_nyata": [
+              "Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia.",
+              "Pernyataan 1 dan 4 merupakan fakta karena disertai data-data berupa tingkat konsumsi ikan selama dua tahun dan potensi sumber daya ikan.",
+              "Pada teks, tidak terdapat data yang mendukung kedua pernyataan tersebut.",
+              "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar."
+            ],
+            "bagian_dibaca": "Definisi bentuk soal AKM; contoh pengelompokan fakta-opini; pembahasan pernyataan distribusi dan pengawetan ikan; evaluasi keterbatasan slogan tentang manfaat ikan. Contoh cerita tanah liat juga tampil, tetapi tidak dipakai sebagai stimulus atau isi soal.",
+            "pemanfaatan": [
+              {
+                "prinsip": "Memeriksa apakah bukti cukup mendukung cakupan klaim, khususnya kata universal, eksklusif, dan superlatif.",
+                "nomor_soal": [
+                  11,
+                  12,
+                  14,
+                  19,
+                  20,
+                  26,
+                  28,
+                  31,
+                  39
+                ],
+                "penerapan": "Mengembangkan skenario baru tentang sampel kantin, eksklusivitas botol, keterlambatan, manfaat kegiatan, testimoni kursus, disiplin historis, pemeriksaan gigi, larangan ponsel, dan akses museum."
+              },
+              {
+                "prinsip": "Mengevaluasi inferensi dan simpulan, bukan sekadar mengidentifikasi angka atau kata penanda pendapat.",
+                "nomor_soal": [
+                  13,
+                  15,
+                  16,
+                  18,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25,
+                  27,
+                  29,
+                  30,
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  40
+                ],
+                "penerapan": "Menilai indikator, pembanding, alternatif penjelasan, kontradiksi semu, perubahan metode ukur, validitas transfer, dan alasan normatif dalam stimulus individual yang seluruhnya ditulis baru."
+              },
+              {
+                "prinsip": "Membaca sumber secara kritis: tidak menyamakan klaim yang belum didukung dengan opini selera.",
+                "nomor_soal": [
+                  2,
+                  6,
+                  9,
+                  10,
+                  14,
+                  22
+                ],
+                "penerapan": "Membedakan isi yang dapat diuji dari status verifikasinya. Jumlah kebocoran atau perbaikan meja tetap klaim faktual meskipun bukti belum lengkap; perubahan keamanan dapat diuji meskipun indikator langsungnya belum tersedia."
+              }
+            ],
+            "catatan_kritis_sumber": "Pembahasan sumber menggolongkan pernyataan distribusi/pengawetan sebagai opini dengan menekankan ketiadaan data. Alasan itu tidak diadopsi sebagai aturan umum: ketiadaan data saja tidak mengubah klaim faktual menjadi opini. Penilaian tidak berjalan baik atau tertinggal perlu kriteria operasional dan bukti; jenis klaim serta kecukupan dukungannya harus dibedakan.",
+            "batas_akses": "Tidak membuka halaman HTML artikel secara terpisah, tidak mengikuti sumber Kemendikbud atau tautan lain, dan tidak mengunduh atau membaca gambar stimulus. Cuplikan diambil dari teks respons yang benar-benar terlihat. Angka empiris sumber tidak digunakan untuk membuktikan skenario rekaan paket ini.",
+            "kegagalan_akses": [],
+            "kejujuran_kegagalan": "Tidak ada kegagalan fetch pada permintaan sumber wajib dalam pengerjaan ini. Ada kegagalan operasional berbeda: perintah multiline awal untuk menyimpan audit mengembalikan exit code 0 tetapi tidak membuat berkas; keadaan itu diperiksa langsung dan perintah satu baris dijalankan ulang dengan keluaran TERSIMPAN. Ini tidak dilaporkan sebagai kegagalan akses internet.",
+            "orisinalitas": "Tidak menyalin stimulus, pertanyaan, pilihan, atau pembahasan sumber internet maupun isi group1/group2. Struktur berkas lama hanya dijadikan rujukan schema. Semua 40 stimulus merupakan skenario rekaan untuk latihan kelas 9."
+          }
+        ]
+      },
+      "status": "Catatan akses penyusun, bukan akses baru integrator; artefak terminal historis tidak difetch ulang."
+    }
+  },
+  "rujukan_lokal": [
+    "../../AGENTS.md",
+    "../../docs/materi-topik.csv",
+    "group1.json",
+    "group2.json"
+  ],
+  "orisinalitas": "Puisi dinyatakan asli oleh penyusun; integrator menelaah konteks dan mengecek kemiripan lokal. Tidak ada pemeriksaan plagiarisme internet menyeluruh."
+}

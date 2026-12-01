@@ -1,0 +1,42 @@
+{
+  "group": 3,
+  "authorship": "Seluruh soal merupakan karya baru dengan cerita rekaan atau data simulasi. Tidak mengambil fakta nama, angka, atau kalimat artikel. Tidak mengklaim unik terhadap bank lama yang tidak dibaca.",
+  "access_provenance": {
+    "finalizer_read": [
+      "topic1-group3.json",
+      "topic2-group3.json",
+      "topic3-group3.json",
+      "audit-topic1-group3.json",
+      "audit-topic2-group3.json",
+      "audit-topic3-group3.json"
+    ],
+    "inherited_from_parent_and_user": [
+      "reference-group1.json",
+      "reference-group1-article-body.txt",
+      "source3.txt",
+      "source4.txt"
+    ],
+    "limitation": "Induk dilaporkan telah membaca keempat teks referensi. Finalisator tidak membaca ulang berkas referensi; pemanfaatan dicatat berdasarkan informasi pengguna, bukan diklaim sebagai pembacaan mandiri atau fetch baru."
+  },
+  "sources": [
+    {
+      "url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+      "role": "Inspirasi konteks pendidikan karakter saja: guru, kejujuran, disiplin, gotong royong, dan kreativitas.",
+      "use": "Tema umum tersebut dapat hadir dalam konteks rekaan. Bukan dasar kunci soal, tingkat kesulitan, atau kesesuaian standar resmi.",
+      "completeness": "Salinan article-body lokal dilaporkan berakhir elipsis; artikel daring asli tidak diklaim telah dibaca lengkap."
+    },
+    {
+      "source": "source3.txt dan source4.txt",
+      "role": "Beranda/navigasi, bukan dasar pedagogis atau standar asesmen.",
+      "limitation": "Preview read_file induk pada baris panjang terpotong; tidak mengklaim teks utuh beranda telah ditinjau oleh finalisator."
+    },
+    {
+      "source": "Pusmendik TKA/AKM",
+      "access": "Fetch dilaporkan gagal.",
+      "use": "Tidak digunakan sebagai standar atau bukti kesesuaian resmi."
+    }
+  ],
+  "difficulty": "Penetapan kesulitan editorial berdasarkan tuntutan membaca; belum ada uji empiris, kalibrasi psikometrik, atau klaim kesesuaian standar resmi.",
+  "scope_exclusions": "Tidak membaca generator lama, soal kelompok lama, atau materi matematika; tidak mengubah aplikasi, basis data, atau workbook.",
+  "audit_method": "Pembacaan semua isi keenam sumber diikuti pemeriksaan kunci, empat opsi per butir, ambiguitas, tuntutan kesulitan, dan kemiripan internal 120 butir. Pemeriksaan otomatis hanya membuktikan aturan yang diuji; bukan jaminan pedagogis mutlak."
+}

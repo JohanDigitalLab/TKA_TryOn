@@ -1,0 +1,2080 @@
+{
+  "method": "Telaah editorial independen atas 40 stimulus, pertanyaan, kunci, pembahasan, dan 160 opsi; bukti berikut ditulis mandiri, bukan salinan audit. source_index mengikuti urutan final, 1-based. C5 dinilai dari operasi minimum yang diperlukan, bukan kata kerja evaluatif saja. AGENTS.md dan materi-topik.csv baris 52 dibaca: SMP Kelas 9, Bahasa Indonesia, Menyimpulkan isi bacaan, Amanat dan nilai, Kurikulum Merdeka 2026.",
+  "individual": [
+    {
+      "source_index": 1,
+      "verdict": "DITERIMA",
+      "alasan": "C2 tepat: mengenali kejujuran dari pengembalian dompet meski kehilangan angkot.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Dompet dibawa ke guru meski harus naik angkot berikutnya."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Tidak ada syarat imbalan sebelum pengembalian."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Intan tetap menggunakan angkot; bukan larangan transportasi."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Intan aktif membawa temuan, bukan menyerahkan semua urusan tanpa usaha."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 2,
+      "verdict": "DITERIMA",
+      "alasan": "C2: tindakan menggambar ulang tanpa mengejek langsung menunjukkan kesabaran.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Tidak ada perebutan nilai dalam bantuan Dini."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Jadwal les tidak disebut."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Ketika Arga keliru lagi, Dini mengulang gambar tanpa ejekan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Kesulitan pecahan bukan situasi bahaya."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "C"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 3,
+      "verdict": "DITERIMA",
+      "alasan": "B membatasi manfaat pengakuan pada pencegahan salah curiga; C2.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Penyembunyian awal dibatalkan melalui pengakuan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Pengakuan membuat Ibu tidak perlu mencurigai orang lain."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Surat tidak melarang keluarga menggunakan barang kesayangan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Ibu masih sedih, sehingga kesedihan tidak selalu langsung hilang."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 4,
+      "verdict": "DITERIMA",
+      "alasan": "C2: urutan perawatan dan pertumbuhan mendukung ketekunan, bukan hasil instan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Daun muncul seminggu kemudian, bukan satu hari."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Kelembapan diperiksa dan penyiraman dijadwalkan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Saka tidak jadi membuang pot dan melanjutkan perawatan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Perawatan teratur diikuti munculnya dua daun."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "D"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 5,
+      "verdict": "DITERIMA",
+      "alasan": "C2: metafora perlindungan bersama cukup dikenali sebagai kepedulian.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Payung digeser agar bahu orang lain tidak basah."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Harga atau kemewahan payung tidak dibahas."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Kita melangkah bersama menyangkal keinginan berjalan sendiri."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Aku lirik berbagi pertolongan, bukan menolak semuanya."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 6,
+      "verdict": "DITERIMA",
+      "alasan": "C2; amanat tidak menuntut publikasi tidak sama dengan larangan dokumentasi mutlak.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Bantuan tidak diikuti permintaan berpose bersama."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Siswa ikut mendorong, jadi bukan kewajiban orang dewasa saja."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Mereka melanjutkan perjalanan tanpa meminta publikasi sebagai balasan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Telepon disimpan ketika membantu; tidak terbukti selalu menghalangi kebaikan."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "C"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 7,
+      "verdict": "DITERIMA",
+      "alasan": "A,C sesuai bukti kepedulian dan ketepatan informasi; C2.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Huruf besar menjawab kesulitan membaca Nenek."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Takaran obat tidak diubah."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Jadwal mengikuti penjelasan petugas kesehatan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Tempat penempelan disepakati Nenek, bukan semua keputusan diambil alih."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A,C"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 8,
+      "verdict": "DITERIMA",
+      "alasan": "C2; tambahan tenggat pada final benar-benar memperkuat bukti kedisiplinan C.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Yuni memungut bungkus miliknya dan mengakui penggunaan aula."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Ia mengajak teman melipat kursi bersama."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Pengembalian akhir latihan memenuhi tenggat akhir latihan hari itu."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Ucapan terima kasih tidak menunjukkan persaingan hadiah."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A,B,C"
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "stimulus",
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 9,
+      "verdict": "DITERIMA",
+      "alasan": "C2: ucapan dan tindakan Tomi konsisten menjaga martabat siswa baru.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Sesuai",
+          "evidence": "Tomi menolak candaan yang mempermalukan orang."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak sesuai",
+          "evidence": "Menirukan logat sampai ditertawakan bukan penghormatan perbedaan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Ajakan duduk bersama menunjukkan penerimaan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Sesuai",
+          "evidence": "Teguran dan pendampingan sama-sama menjaga perasaan siswa baru."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 10,
+      "verdict": "DITERIMA",
+      "alasan": "C2: pengakuan harus dibaca bersama penyelesaian tugas, bukan sebagai penghapus kewajiban.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Tidak sesuai",
+          "evidence": "Lusi mengakui kelalaian, bukan menyembunyikannya."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak sesuai",
+          "evidence": "Lusi tidak mencoret nama teman untuk menggantikannya; lupa tidak membenarkan pemindahan kesalahan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Tugas diselesaikan kemudian sebagai tanggung jawab."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Datang lebih awal memperbaiki kelalaian, tetapi tidak menggantikan pengakuan yang tetap ditulis dalam buku piket."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Tidak sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Tidak sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C2",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pembahasan",
+          "option_review"
+        ]
+      }
+    },
+    {
+      "source_index": 11,
+      "verdict": "DITERIMA",
+      "alasan": "C4: pengakuan kontribusi dibedakan dari kesamaan besar imbalan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Pujian atas penyerahan tepat waktu tidak membuktikan kontribusi anggota telah terwakili oleh pekerjaan mengetik Reno."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Penambahan nama memperbaiki pengabaian kontribusi tanpa mewajibkan hadiah seragam."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Draf berisi usulan anggota membuktikan persoalan pengakuan kontribusi, bukan sekadar kerapian laporan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Pencantuman semua nama mengakui sumbangan, tetapi tidak membuktikan bagian pekerjaan sama besar."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B"
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 12,
+      "verdict": "PERLU_REVISI",
+      "alasan": "Kunci D benar, tetapi jawabannya hampir memparafrasakan keputusan akhir. Operasi minimum C2, bukan C5; konteks nilai ganda belum otomatis membuatnya HOTS.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Wajah tetap membuka identitas walaupun nama dihilangkan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Total tanpa rincian dan penutupan pemeriksaan mengurangi akuntabilitas."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Bantuan tidak boleh dikondisikan pada persetujuan publikasi wajah."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Rincian bukti dan pemeriksa berwenang mengulang penyelesaian akuntabilitas tanpa publikasi identitas."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "cognitive_level",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 13,
+      "verdict": "DITERIMA",
+      "alasan": "C4: membatasi generalisasi menurut ruang lingkup percobaan teater.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Pergantian kostum cukup dan inti terjaga; yang diuji ialah kecocokan usul ini."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Satu percobaan tidak menjadikan durasi ukuran utama semua pertunjukan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Keberhasilan usul tidak membuktikan Wawan malas."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Tidak ada penggantian pengusul sebagai syarat percobaan."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A"
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "stimulus",
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 14,
+      "verdict": "DITERIMA",
+      "alasan": "C4: penghapusan larik diuji terhadap hilangnya bukti kontribusi tersembunyi.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Menggulung kabel bukan bukti hadiah telah dibagi."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Puisi tidak menolak seluruh prestasi."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Kerja setelah lampu padam memberi bukti nyata tangan yang tidak disorot."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Nama aku lirik justru dicat paling besar, bukan tanda kalah."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "C"
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 15,
+      "verdict": "PERLU_REVISI",
+      "alasan": "B benar; namun urutan memeriksa, membagi tugas, dan menyepakati pengganti sudah eksplisit. Pengulangan pada keadaan serupa cukup C2, belum memerlukan C5.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Menghapus semua tugas tanpa pemeriksaan bukan penyelesaian ketua RT."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Pemeriksaan keadaan, penutupan kebutuhan pagi, dan kesepakatan kontribusi lain mengulang akhir cerita."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Tugas seragam sebelum pemeriksaan mengabaikan sebab dan kemampuan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Kerja pagi tetap berjalan melalui pembagian tugas."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "cognitive_level",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 16,
+      "verdict": "PERLU_REVISI",
+      "alasan": "C5 dapat dipertahankan karena usul diuji dengan tujuan dan akses sekaligus. Namun kemampuan menjelaskan dalam A dan ulasan tidak dinyatakan pada stimulus final; perlu konteks eksplisit.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar dengan catatan bukti",
+          "evidence": "Menjaga tujuan setara dan menguji pengurangan kendala alat tepat, tetapi spesifikasi kemampuan menjelaskan belum punya jangkar stimulus."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Kemudahan membuat tugas tidak menggantikan tujuan penilaian yang sama."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Bentuk video seragam tidak mengatasi pemakaian telepon bergiliran."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Mengabaikan tujuan semula bertentangan dengan tujuan penilaian yang sama."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "stimulus",
+          "pertanyaan",
+          "options",
+          "clue",
+          "cognitive_level",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 17,
+      "verdict": "DITERIMA",
+      "alasan": "C5: dua pendapat diuji dengan pencegahan risiko dan pemenuhan kebutuhan yang berbeda.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Sayap terluka membatasi pelepasan, bukan sekadar jadwal rekaman."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Menutup sangkar belum menggantikan perawatan ahli."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Tampilan melepas atau mengurung tidak cukup menilai kebutuhan burung."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Pembatalan risiko dan pencarian petugas menjawab kekurangan P dan Q."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 18,
+      "verdict": "DITERIMA",
+      "alasan": "C4: memisahkan perbaikan teramati dari sebab tunggal dan klaim keberhasilan total.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Lokasi dan pengingat berubah bersama; sebab kehilangan tidak terisolasi."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Kehilangan tersisa tidak meniadakan kenaikan pengembalian."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Lebih banyak kembali mendukung perbaikan, tetapi beberapa hilang membatasi klaim tuntas."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Tidak terbukti semua peminjam sadar; sisa kehilangan tetap relevan."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "C"
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 19,
+      "verdict": "DITERIMA",
+      "alasan": "C4: keputusan membatasi kritik pada kecocokan peran, bukan seluruh kemampuan seseorang.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Fajar tetap anggota; keterampilan bermain berbeda dari kecakapan memimpin."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Peninjauan kapten menyangkal keterampilan sebagai syarat cukup."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Memotong penjelasan tetap masalah; bukan dialihkan ke tembakan Nino."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Tidak ada urutan kepentingan giliran dan strategi untuk setiap peran."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A"
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 20,
+      "verdict": "DITERIMA",
+      "alasan": "C4: koreksi prasangka dan pengelolaan sirkulasi mempunyai fungsi yang berbeda.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Rak kosong akibat peminjaman bukan bukti minat rendah atau anak bersalah."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Keterangan pedagang mengoreksi label, sedangkan pencatatan mengatur peredaran buku."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Peminjaman belum membuktikan keberhasilan menyeluruh atau kebutuhan pencatatan pujian."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Sumbangan menopang rak baca, bukan mengganti tujuan membaca."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B"
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 21,
+      "verdict": "PERLU_REVISI",
+      "alasan": "D sah, tetapi melapor, penilaian ulang, dan pendampingan karya baru sudah disebut eksplisit. Pemilihan parafrasa cukup C2, bukan otomatis C5.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Menunggu juri bertanya tidak sama dengan inisiatif melapor."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Tanpa penjelasan dan perbaikan karya, persoalan belum ditangani lengkap."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Pengucilan menghapus pendampingan yang dipilih Ina."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Penjelasan kepada juri dan pembuatan karya baru mengulang dua tindakan Ina."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C2"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "cognitive_level",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 22,
+      "verdict": "PERLU_REVISI",
+      "alasan": "C4 dan kunci C tepat. Ulasan B bergeser ke volume suara, padahal opsi mengajukan kurangnya naungan; penolakan distraktor perlu tepat sasaran.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Anak merawat tanpa nama; tidak dinyatakan menjadi pemilik tunggal."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Kurangnya naungan tidak menjelaskan perubahan bobot pertanyaan sesudah perawatan tanpa pengakuan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Perawatan setiap petang menggeser perebutan kebanggaan menuju manfaat bersama."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Tidak ada pembandingan dengan pohon lama atau bukti menanam merugikan."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "C"
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 23,
+      "verdict": "DITERIMA",
+      "alasan": "C5: validitas seleksi diuji dengan relevansi kemampuan dan kesetaraan kesempatan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Catatan menunjukkan kemampuan memperjelas alasan tidak diukur oleh kecepatan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Waktu bicara setara membatasi dominasi kesempatan sebagai pengganggu perbandingan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Peran Rika bukan hasil pengujian semua calon."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Simulasi menguji fasilitasi alasan yang relevan bagi ketua."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A,B,D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 24,
+      "verdict": "DITERIMA",
+      "alasan": "C5: pelestarian dinilai melalui makna dan kelayakan ruang, bukan dikotomi lama-modern.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Panggung sempit belum membuktikan makna pasti tidak bisa dijaga."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Perubahan arah diuji bersama pelatih terhadap makna dan keselamatan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Mempelajari fungsi sebelum mengganti total menjaga pelestarian bermakna."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Jumlah penari sama tidak menjamin makna gerak terjaga."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B,C"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "stimulus",
+          "pertanyaan",
+          "options",
+          "clue",
+          "cognitive_level",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 25,
+      "verdict": "DITERIMA",
+      "alasan": "C5: waktu keterbukaan menentukan keabsahan persetujuan, bukan hanya keberadaan laporan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Q memberi alasan biaya sebelum peserta menyetujui perubahan janji."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Pengumuman sesudah tindakan tidak setara dengan persetujuan sebelumnya."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Laporan rencana lama tidak menggantikan persetujuan perubahan nyata."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Rapat menerima waktu tambahan untuk bertanya dan menyetujui."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A,D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 26,
+      "verdict": "DITERIMA",
+      "alasan": "C5: tiap hasil pemeriksaan mengubah cakupan tuduhan berbeda; putusan global tidak sah.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Kuitansi terselip menuntut penelusuran sebelum tuduhan penyalahgunaan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Kuitansi pertama tidak menyelesaikan kesalahan transaksi kedua."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Angka kedua tetap harus diperbaiki meski bukti transaksi pertama ditemukan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Pemeriksaan bersama memperbaiki pencatatan tanpa menetapkan niat tidak jujur."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A,C,D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 27,
+      "verdict": "DITERIMA",
+      "alasan": "C4: membedakan kejernihan bahasa dari ketuntasan konflik berdasarkan dua versi.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Sesuai",
+          "evidence": "Bahasa jernih dipertahankan dan akhir diperbaiki menurut dampak masing-masing."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak sesuai",
+          "evidence": "Kelemahan versi baru tidak menghapus akhir tergesa versi awal."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Dua hasil baca mengungkap dua dimensi yang perlu dinilai terpisah."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Kata sulit justru mengaburkan siapa meminta maaf."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Tidak sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 28,
+      "verdict": "DITERIMA",
+      "alasan": "C5: penghormatan budaya tidak menghapus pemeriksaan cacat fungsi yang nyata.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Tidak sesuai",
+          "evidence": "Menarik label ceroboh tidak mengharuskan menarik pertanyaan pegangan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Sesuai",
+          "evidence": "Variasi punya alasan fungsi; pegangan lepas adalah masalah berbeda."
+        },
+        {
+          "letter": "C",
+          "verdict": "Tidak sesuai",
+          "evidence": "Cacat satu pegangan tidak membuktikan semua variasi ceroboh."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Penjelasan bentuk tidak menggantikan pemeriksaan pegangan yang mudah lepas."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Tidak sesuai",
+          "B": "Sesuai",
+          "C": "Tidak sesuai",
+          "D": "Tidak sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 29,
+      "verdict": "DITERIMA",
+      "alasan": "C4: perubahan atribusi atas respons anak dihubungkan dengan penyesuaian bantuan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Sesuai",
+          "evidence": "Menutup telinga dipahami sebagai kebutuhan emosional sehingga partisipasi tidak dipaksa."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak sesuai",
+          "evidence": "Persiapan relawan tidak menciptakan kewajiban anak berpartisipasi."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Penjelasan pendamping mengubah dugaan sikap buruk menjadi pemahaman trauma."
+        },
+        {
+          "letter": "D",
+          "verdict": "Sesuai",
+          "evidence": "Menggambar sukarela meneruskan bantuan tanpa menghapus pilihan anak."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C4",
+        "independent_level": "C4"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 30,
+      "verdict": "DITERIMA",
+      "alasan": "C5: contoh tandingan membatasi syarat universal tanpa membuat larangan universal baru.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Sesuai",
+          "evidence": "Menghubungi keluarga menunjukkan kepedulian tanpa pemberian uang."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak sesuai",
+          "evidence": "Satu kasus tidak membuktikan uang tidak pernah sesuai pada kasus lain."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Kebutuhan dan keamanan menilai contoh serta membuka penilaian bantuan lain."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Petugas memenuhi kebutuhan menghubungi keluarga, bukan sekadar membatasi bantuan."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Tidak sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "stimulus",
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 31,
+      "verdict": "DITERIMA",
+      "alasan": "C5: perbaikan diuji terhadap cacat spesifik tanpa menetapkan pemenang prematur.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Izin dan keindahan tidak menggantikan representasi sejarah."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Izin memperbaiki K; warna baru belum memulihkan peran pendatang di L."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Izin baru dapat memperbaiki cacat izin sebelumnya."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Izin tidak menjamin semua sejarah benar atau K pasti terbaik."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 32,
+      "verdict": "DITERIMA",
+      "alasan": "C5: pembaruan data harus menjaga kebutuhan rumah dan perlindungan pos kesehatan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Data penghuni diperbarui sambil menjaga kebutuhan pos dan kecukupan persediaan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Pembekuan meniadakan tujuan pemeriksaan dua hari sekali."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Kebutuhan terbaru tidak otomatis menghapus cadangan pos kesehatan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Jatah per rumah mengabaikan perbedaan jumlah orang."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 33,
+      "verdict": "DITERIMA",
+      "alasan": "C5: rencana harus memenuhi akses nyata, keselamatan, dan kemandirian bersama-sama.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Diangkat bertentangan dengan keinginan lewat dengan tenaga sendiri."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Tukang tidak menggantikan konsultasi pengguna."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Spanduk dan undangan tidak memperbaiki tangga atau papan licin."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Konsultasi dan uji jalur menjawab hambatan awal serta kemandirian penutup."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 34,
+      "verdict": "DITERIMA",
+      "alasan": "C5: konsistensi nilai dibedakan dari kesamaan keputusan dengan pembatasan rekomendasi ahli.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Laporan risiko relevan untuk mengubah keputusan."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Ahli tidak menghapus batas dua batang dan perlindungan enam pohon."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Cakupan terbatas dan pengawasan mempertahankan nilai lingkungan."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Penggantian tanaman tidak membolehkan mengabaikan enam pohon sehat."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "C"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 35,
+      "verdict": "DITERIMA",
+      "alasan": "C5: independensi dan kepastian sebab adalah kriteria berbeda yang keduanya wajib dijaga.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Foto dekat bengkel tidak mengisolasi sumber dari tiga usaha lain."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Penolakan dana tidak menciptakan bukti sebab; gejala tetap dapat diberitakan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Penundaan tuduhan bukan pembebasan bengkel."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Warga tetap mendapat informasi gejala serta permintaan pengujian."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 36,
+      "verdict": "DITERIMA",
+      "alasan": "C5: menggeneralisasi kompensasi menurut hambatan terukur, bukan identitas alat; tambahan enam menit menguatkan batasnya.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Uji enam menit mendukung kompensasi akses dengan standar inti tetap."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Hambatan pengguna lain belum tentu enam menit."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Waktu berpikir setelah tabel dapat diakses tegas tidak ditambah."
+        },
+        {
+          "letter": "D",
+          "verdict": "Salah",
+          "evidence": "Batas nilai sama tidak membenarkan tambahan tanpa batas."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "stimulus",
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 37,
+      "verdict": "DITERIMA",
+      "alasan": "C5: pelaksanaan dinilai dari kebutuhan, keamanan, otonomi, dan keberlanjutan layanan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Benar",
+          "evidence": "Wawancara menunjukkan kebutuhan nomor darurat dan video yang berbeda."
+        },
+        {
+          "letter": "B",
+          "verdict": "Salah",
+          "evidence": "Keamanan alat tidak membenarkan pemaksaan penggunaannya."
+        },
+        {
+          "letter": "C",
+          "verdict": "Benar",
+          "evidence": "Pelatihan mendukung keputusan penerima, bukan mengambil alih karena usia."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Kunjungan yang tetap tersedia membuktikan hak menolak efektif."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "A,C,D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 38,
+      "verdict": "DITERIMA",
+      "alasan": "C5: keterbukaan sejarah harus menjaga isi, privasi, dan kejujuran mengenai suntingan.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Salah",
+          "evidence": "Asli tersimpan tidak menjadikan salinan tersunting sebagai salinan utuh."
+        },
+        {
+          "letter": "B",
+          "verdict": "Benar",
+          "evidence": "Isi tersedia dengan privasi terlindungi dan batas salinan dijelaskan."
+        },
+        {
+          "letter": "C",
+          "verdict": "Salah",
+          "evidence": "Izin isi sejarah tidak meliputi publikasi alamat."
+        },
+        {
+          "letter": "D",
+          "verdict": "Benar",
+          "evidence": "Tanpa keterangan suntingan pembaca tidak tahu batas salinan."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": "B,D"
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 39,
+      "verdict": "DITERIMA",
+      "alasan": "C5: putusan dibatasi per tindakan dan pemulihan tidak boleh mengulang pelanggaran privasi.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Sesuai",
+          "evidence": "Konteks membatalkan tuduhan ejekan, tetapi penyebaran foto tetap salah."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak sesuai",
+          "evidence": "Salah tuduh tidak menghapus tanggung jawab atas foto tanpa izin."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Alasan koreksi bisa dijelaskan tanpa menerbitkan kembali foto."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Niat melapor tidak mengesampingkan privasi korban."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Tidak sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    },
+    {
+      "source_index": 40,
+      "verdict": "DITERIMA",
+      "alasan": "C5: akses dan izin merupakan syarat bersama; penundaan dinilai melalui alasan dan tindak lanjut.",
+      "option_checks": [
+        {
+          "letter": "A",
+          "verdict": "Tidak sesuai",
+          "evidence": "Izin tidak menggantikan uji akses bersama pengguna."
+        },
+        {
+          "letter": "B",
+          "verdict": "Tidak sesuai",
+          "evidence": "Uji berhasil tidak memberi hak memakai lahan tanpa izin."
+        },
+        {
+          "letter": "C",
+          "verdict": "Sesuai",
+          "evidence": "Uji akses dan persetujuan menyelesaikan dua hambatan berbeda."
+        },
+        {
+          "letter": "D",
+          "verdict": "Tidak sesuai",
+          "evidence": "Penundaan untuk uji bukan bukti ketidakpedulian tanpa memeriksa tindak lanjut."
+        }
+      ],
+      "key_check": {
+        "verdict": "SESUAI",
+        "expected": {
+          "A": "Tidak sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Tidak sesuai"
+        }
+      },
+      "hots_review": {
+        "source_label": "C5",
+        "independent_level": "C5"
+      },
+      "revision_check": {
+        "verdict": "SESUAI_LOG",
+        "actual_changed_fields": [
+          "pertanyaan",
+          "options",
+          "clue",
+          "bukti_hots",
+          "pembahasan",
+          "option_review",
+          "telaah_hots"
+        ]
+      }
+    }
+  ],
+  "patches": [
+    {
+      "source_index": 12,
+      "field": "cognitive_level",
+      "before": "C5",
+      "after": "C2",
+      "reason": "Operasi minimum ialah mengenali parafrasa penyelesaian eksplisit, bukan evaluasi mandiri C5."
+    },
+    {
+      "source_index": 12,
+      "field": "bukti_hots",
+      "before": "Menilai alternatif keterbukaan menggunakan dua batas: keterlacakan dana dan perlindungan identitas.",
+      "after": "Pengenalan kembali keseimbangan nilai yang sudah diwujudkan secara eksplisit pada akhir bacaan; tidak memerlukan evaluasi mandiri dengan kriteria baru.",
+      "reason": "Selaraskan uraian operasi dengan tuntutan minimum C2."
+    },
+    {
+      "source_index": 12,
+      "field": "telaah_hots",
+      "before": "C5: Menilai alternatif keterbukaan menggunakan dua batas: keterlacakan dana dan perlindungan identitas. Bukti pembeda dan batas tiap tafsir dijelaskan dalam option_review; bukan pengambilan nasihat eksplisit satu kalimat.",
+      "after": "Non-HOTS (C2) pada bentuk sekarang: opsi benar mengulang penyelesaian eksplisit, sedangkan opsi lain menghilangkan salah satu bagiannya. Bila kuota HOTS wajib, rekonstruksi butir dan lakukan audit ulang.",
+      "reason": "Hilangkan klaim HOTS yang tidak ditopang tuntutan minimum."
+    },
+    {
+      "source_index": 15,
+      "field": "cognitive_level",
+      "before": "C5",
+      "after": "C2",
+      "reason": "Operasi minimum ialah mengenali parafrasa penyelesaian eksplisit, bukan evaluasi mandiri C5."
+    },
+    {
+      "source_index": 15,
+      "field": "bukti_hots",
+      "before": "Mengevaluasi dua alternatif yang sama-sama berempati tetapi berbeda dalam mempertahankan kewajiban bersama.",
+      "after": "Pengenalan kembali keseimbangan nilai yang sudah diwujudkan secara eksplisit pada akhir bacaan; tidak memerlukan evaluasi mandiri dengan kriteria baru.",
+      "reason": "Selaraskan uraian operasi dengan tuntutan minimum C2."
+    },
+    {
+      "source_index": 15,
+      "field": "telaah_hots",
+      "before": "C5: Mengevaluasi dua alternatif yang sama-sama berempati tetapi berbeda dalam mempertahankan kewajiban bersama. Bukti pembeda dan batas tiap tafsir dijelaskan dalam option_review; bukan pengambilan nasihat eksplisit satu kalimat.",
+      "after": "Non-HOTS (C2) pada bentuk sekarang: opsi benar mengulang penyelesaian eksplisit, sedangkan opsi lain menghilangkan salah satu bagiannya. Bila kuota HOTS wajib, rekonstruksi butir dan lakukan audit ulang.",
+      "reason": "Hilangkan klaim HOTS yang tidak ditopang tuntutan minimum."
+    },
+    {
+      "source_index": 21,
+      "field": "cognitive_level",
+      "before": "C5",
+      "after": "C2",
+      "reason": "Operasi minimum ialah mengenali parafrasa penyelesaian eksplisit, bukan evaluasi mandiri C5."
+    },
+    {
+      "source_index": 21,
+      "field": "bukti_hots",
+      "before": "Mengevaluasi respons alternatif yang memenuhi sebagian nilai integritas namun mengabaikan akuntabilitas atau pemulihan.",
+      "after": "Pengenalan kembali keseimbangan nilai yang sudah diwujudkan secara eksplisit pada akhir bacaan; tidak memerlukan evaluasi mandiri dengan kriteria baru.",
+      "reason": "Selaraskan uraian operasi dengan tuntutan minimum C2."
+    },
+    {
+      "source_index": 21,
+      "field": "telaah_hots",
+      "before": "C5: Mengevaluasi respons alternatif yang memenuhi sebagian nilai integritas namun mengabaikan akuntabilitas atau pemulihan. Bukti pembeda dan batas tiap tafsir dijelaskan dalam option_review; bukan pengambilan nasihat eksplisit satu kalimat.",
+      "after": "Non-HOTS (C2) pada bentuk sekarang: opsi benar mengulang penyelesaian eksplisit, sedangkan opsi lain menghilangkan salah satu bagiannya. Bila kuota HOTS wajib, rekonstruksi butir dan lakukan audit ulang.",
+      "reason": "Hilangkan klaim HOTS yang tidak ditopang tuntutan minimum."
+    },
+    {
+      "source_index": 16,
+      "field": "stimulus",
+      "before": "Kepada redaksi sekolah,\nSaya dahulu mendukung aturan semua tugas dikirim lewat video karena dianggap lebih kreatif. Setelah tiga teman bergantian memakai satu telepon keluarga, saya mengusulkan pilihan rekaman suara atau tulisan dengan tujuan penilaian yang sama. \nNadia",
+      "after": "Kepada redaksi sekolah,\nSaya dahulu mendukung aturan semua tugas dikirim lewat video karena dianggap lebih kreatif. Setelah tiga teman bergantian memakai satu telepon keluarga, saya mengusulkan pilihan rekaman suara atau tulisan dengan tujuan penilaian yang sama, yaitu kemampuan menjelaskan gagasan. \nNadia",
+      "reason": "Usulan penambahan konteks agar kemampuan menjelaskan pada opsi A dan ulasan mempunyai jangkar eksplisit; konteks ini belum ada pada sumber."
+    },
+    {
+      "source_index": 22,
+      "field": "option_review",
+      "before": [
+        "Anak tanpa nama merawat, tetapi teks tidak memindahkan hak milik tunggal kepadanya.",
+        "Daun pertama hadir setelah penyiraman; hubungan penutup dengan perebutan pemilik teduh lebih kuat daripada tafsir volume suara akibat ukuran daun.",
+        "Perebutan pemilik teduh dikontraskan dengan air setiap petang saat kering; penutup menurunkan arti kebanggaan, bukan menghapus hak warga.",
+        "Tidak ada perbandingan pohon lama atau kerugian penanaman; daun pertama justru menandai kelanjutan hidup."
+      ],
+      "after": [
+        "Anak tanpa nama merawat, tetapi teks tidak memindahkan hak milik tunggal kepadanya.",
+        "Daun pertama memang belum memberi banyak naungan, tetapi perebutan pemilik teduh dan perawatan oleh anak tanpa nama lebih mendukung mengecilnya bobot perebutan pengakuan, bukan kecilnya pertanyaan karena kurangnya naungan.",
+        "Perebutan pemilik teduh dikontraskan dengan air setiap petang saat kering; penutup menurunkan arti kebanggaan, bukan menghapus hak warga.",
+        "Tidak ada perbandingan pohon lama atau kerugian penanaman; daun pertama justru menandai kelanjutan hidup."
+      ],
+      "reason": "Tanggapi alasan kurangnya naungan pada opsi B, bukan teori volume suara."
+    },
+    {
+      "source_index": 22,
+      "field": "pembahasan",
+      "before": "A: Anak tanpa nama merawat, tetapi teks tidak memindahkan hak milik tunggal kepadanya. B: Daun pertama hadir setelah penyiraman; hubungan penutup dengan perebutan pemilik teduh lebih kuat daripada tafsir volume suara akibat ukuran daun. C: Perebutan pemilik teduh dikontraskan dengan air setiap petang saat kering; penutup menurunkan arti kebanggaan, bukan menghapus hak warga. D: Tidak ada perbandingan pohon lama atau kerugian penanaman; daun pertama justru menandai kelanjutan hidup.",
+      "after": "A: Anak tanpa nama merawat, tetapi teks tidak memindahkan hak milik tunggal kepadanya. B: Daun pertama memang belum memberi banyak naungan, tetapi perebutan pemilik teduh dan perawatan oleh anak tanpa nama lebih mendukung mengecilnya bobot perebutan pengakuan, bukan kecilnya pertanyaan karena kurangnya naungan. C: Perebutan pemilik teduh dikontraskan dengan air setiap petang saat kering; penutup menurunkan arti kebanggaan, bukan menghapus hak warga. D: Tidak ada perbandingan pohon lama atau kerugian penanaman; daun pertama justru menandai kelanjutan hidup.",
+      "reason": "Sinkronkan penolakan opsi B dengan ulasan opsi."
+    }
+  ],
+  "summary": {
+    "verdict": "PERLU_REVISI_TERBATAS",
+    "questions": 40,
+    "option_checks": 160,
+    "keys_agreed": 40,
+    "accepted": 35,
+    "needs_revision": [
+      12,
+      15,
+      16,
+      21,
+      22
+    ],
+    "independent_levels": {
+      "C2": 13,
+      "C4": 9,
+      "C5": 18
+    },
+    "hots": 27,
+    "non_hots": 13,
+    "mismatch_audit": [
+      {
+        "source": "finalaudit2-amanat.json",
+        "indices": [
+          12,
+          15,
+          21
+        ],
+        "claim": "Ketiganya C5, seluruh 30 soal sedang-sulit HOTS.",
+        "finding": "Jawaban dapat dipilih dengan mengenali parafrasa penyelesaian eksplisit; minimum C2. Putusan konservatif ini menghasilkan 27 HOTS, bukan 30, dan bukan temuan psikometrik."
+      },
+      {
+        "source": "finalaudit2-amanat.json",
+        "indices": [
+          16
+        ],
+        "claim": "Konstruk kemampuan menjelaskan diperlakukan sebagai jangkar teks.",
+        "finding": "Stimulus final hanya menyebut tujuan penilaian yang sama. Spesifikasi kemampuan menjelaskan memerlukan konteks tambahan atau istilah lebih umum. Kunci A tetap paling tepat."
+      },
+      {
+        "source": "finalaudit2-amanat.json",
+        "indices": [
+          22
+        ],
+        "claim": "Ulasan B memakai tafsir volume suara akibat ukuran daun.",
+        "finding": "Opsi B mengajukan kurangnya naungan, bukan volume suara. Penolakan harus menanggapi argumen yang benar-benar ditawarkan."
+      },
+      {
+        "source": "audit2-amanat.json",
+        "indices": [],
+        "claim": "Distribusi awal C2=10, C4=14, C5=16; HOTS=30.",
+        "finding": "Ini metadata sumber awal, bukan jaminan tuntutan final. Lima label berubah ke C5 pada final; penerimaan HOTS tidak diwarisi otomatis."
+      }
+    ],
+    "revision_reconciliation": {
+      "actual_changed_fields_counts": {
+        "pembahasan": 40,
+        "option_review": 40,
+        "stimulus": 6,
+        "pertanyaan": 30,
+        "options": 30,
+        "clue": 30,
+        "bukti_hots": 30,
+        "telaah_hots": 30,
+        "cognitive_level": 5
+      },
+      "changed_option_texts": 120,
+      "key_changes": 0,
+      "log_mismatches": [],
+      "conclusion": "Perbandingan programatis seluruh field terhadap seluruh revisi.perubahan mengonfirmasi before/after identik, tanpa perubahan hilang atau entri ekstra. Revisi nyata tidak dengan sendirinya membuktikan HOTS."
+    },
+    "limitations": [
+      "Audit editorial kualitatif berbantuan AI, bukan panel manusia atau validasi psikometrik.",
+      "Kesulitan empiris tidak dapat disimpulkan dari label Bloom atau panjang teks.",
+      "Tidak melakukan fetch ulang referensi eksternal atau pemeriksaan plagiarisme internet; laporan akses Ruangguru tetap bersifat diwariskan.",
+      "Klaim perbandingan group1 tidak diuji ulang; audit substantif difokuskan pada lima berkas yang diminta.",
+      "Jika kuota 30 HOTS wajib, tiga butir perlu direkonstruksi dan diaudit ulang; penurunan metadata saja tidak memenuhi kuota."
+    ],
+    "patch_policy": "Usulan saja, tidak diterapkan. Semua field patch menargetkan field utuh pada final2-amanat.json."
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "sources_before": {
+      "group2-amanat.json": "7cda56806d51f5000504717a22e54bc6187a7b72d0fcd221293c514fa07fb116",
+      "final2-amanat.json": "2046fd8d1ed812386fcd1494426cf23688439661593ef903e939d1bad2e7c763",
+      "audit2-amanat.json": "60011926b87d5b5c5015d7772ddaed0056f4e42a83ee0554affead872e9c70a9",
+      "finalaudit2-amanat.json": "a4746935bd0ff1a1dce251ba22af430e7d5666394fada4f95ac76f521648d8d5",
+      "references2-amanat.json": "0b5b5a6304dd4e3452784c6badb044555cbb8af994ac66ecf8d0f862c23888c4"
+    },
+    "sources_after": {
+      "group2-amanat.json": "7cda56806d51f5000504717a22e54bc6187a7b72d0fcd221293c514fa07fb116",
+      "final2-amanat.json": "2046fd8d1ed812386fcd1494426cf23688439661593ef903e939d1bad2e7c763",
+      "audit2-amanat.json": "60011926b87d5b5c5015d7772ddaed0056f4e42a83ee0554affead872e9c70a9",
+      "finalaudit2-amanat.json": "a4746935bd0ff1a1dce251ba22af430e7d5666394fada4f95ac76f521648d8d5",
+      "references2-amanat.json": "0b5b5a6304dd4e3452784c6badb044555cbb8af994ac66ecf8d0f862c23888c4"
+    },
+    "sources_unchanged": true
+  }
+}

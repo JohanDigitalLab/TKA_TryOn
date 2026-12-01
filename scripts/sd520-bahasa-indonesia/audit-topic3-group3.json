@@ -1,0 +1,1322 @@
+[
+  {
+    "code": 1961,
+    "index": 1,
+    "reasoning": "A sesuai catatan pengembalian. B berisi kesukaan Mira. C merupakan saran, sedangkan D merupakan penilaian kenyamanan tanpa ukuran bersama.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Pengembalian dua buku pada Selasa disebut eksplisit."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Paling mengasyikkan adalah selera membaca."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Sebaiknya memilih adalah anjuran."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Paling nyaman adalah evaluasi tempat."
+      }
+    ],
+    "difficulty_review": "MUDAH: Pisahkan catatan tindakan dari kata penilaian dan anjuran. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Jumlah buku dan hari pada A sama dengan stimulus. Seluruh stimulus rekaan/data simulasi, bukan kutipan resmi. Referensi induk dan article-body digunakan hanya untuk konteks pendidikan karakter. Teks article-body lokal tampak terpotong di akhir, sehingga tidak diklaim sebagai artikel daring lengkap. Source3/4 beranda bukan standar asesmen; fetch Pusmendik gagal. Tidak mengklaim keselarasan standar dari sumber gagal akses.",
+    "similarity_review": "Ciri khusus butir 1: Pisahkan catatan tindakan dari kata penilaian dan anjuran. Konteks awal: Catatan rekaan perpustakaan. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1962,
+    "index": 2,
+    "reasoning": "C menilai keindahan dengan kata paling indah. A, B, dan D menyatakan keadaan yang dapat diperiksa dan disebutkan dalam cerita.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Lokasi belakang kelas adalah keadaan yang dilaporkan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Enam pot adalah jumlah yang dinyatakan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Paling indah adalah isi penilaian estetis Niko."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Rak bambu adalah tempat pot yang dinyatakan."
+      }
+    ],
+    "difficulty_review": "MUDAH: Tentukan apakah isi kalimat melaporkan keadaan atau memberikan penilaian. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Kutipan opini tetap dinilai sebagai opini pada tingkat isi.",
+    "similarity_review": "Ciri khusus butir 2: Tentukan apakah isi kalimat melaporkan keadaan atau memberikan penilaian. Konteks awal: Dalam cerita rekaan, kelas VI membuat kebun kecil di belakang kelas. Ada enam pot cabai di rak bambu. Niko memandang rak itu lalu berkata, ‘Kebun ini paling indah di sekolah kita.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1963,
+    "index": 3,
+    "reasoning": "B tepat karena paling menyenangkan merupakan penilaian pribadi. A dan D tidak sesuai isi kalimat terakhir; C hanya menjelaskan letaknya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kalimat terakhir tidak menyebut waktu; waktu ada pada bagian lain."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Paling menyenangkan adalah penilaian kesenangan yang dapat berbeda."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Letak cetak tidak menentukan status fakta atau opini."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kalimat terakhir tidak menyebut tempat latihan."
+      }
+    ],
+    "difficulty_review": "MUDAH: Perhatikan makna, bukan posisi tulisan. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Alasan harus menjelaskan sifat penilaian dalam kalimat.",
+    "similarity_review": "Ciri khusus butir 3: Perhatikan makna, bukan posisi tulisan. Konteks awal: Pengumuman rekaan. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1964,
+    "index": 4,
+    "reasoning": "D melaporkan tindakan Oki beserta jumlah kursi. A menilai keadilan, B menilai beban tugas secara mutlak, dan C membandingkan kesenangan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Sangat adil adalah penilaian pembagian tugas."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Selalu paling ringan menilai beban tanpa ukuran bersama."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Lebih menyenangkan membandingkan kesenangan subjektif."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Tindakan Oki dan delapan kursi tercantum dalam laporan."
+      }
+    ],
+    "difficulty_review": "MUDAH: Cari tindakan konkret dengan rincian yang tercatat. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Jangan menganggap kata sangat sebagai satu-satunya tanda; periksa juga maknanya.",
+    "similarity_review": "Ciri khusus butir 4: Cari tindakan konkret dengan rincian yang tercatat. Konteks awal: Laporan rekaan piket. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1965,
+    "index": 5,
+    "reasoning": "B memuat selera tentang kelezatan. A, C, dan D merupakan rincian kejadian dalam adegan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Nasi dan telur merupakan rincian bekal."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Lebih lezat adalah isi opini rasa Tia."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Makan bersama Tia adalah kejadian yang dilaporkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Teras kelas adalah lokasi yang disebut."
+      }
+    ],
+    "difficulty_review": "MUDAH: Bedakan kesukaan seseorang dari benda, tempat, dan tindakan yang dilaporkan. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Yang dinilai adalah perbandingan rasa dalam ucapan Tia.",
+    "similarity_review": "Ciri khusus butir 5: Bedakan kesukaan seseorang dari benda, tempat, dan tindakan yang dilaporkan. Konteks awal: Dalam adegan rekaan, Rani membawa bekal nasi dan telur. Ia makan bersama Tia di teras kelas. Tia berkata, ‘Menurutku, bekal buatan rumah lebih lezat daripada makanan kantin.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1966,
+    "index": 6,
+    "reasoning": "A menyebut bahan yang dinyatakan dalam catatan. B adalah saran. C dan D memberikan penilaian keindahan, bukan rincian bahan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Kertas bekas adalah bahan yang dinyatakan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tempat memajang merupakan saran, bukan fakta bahan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Paling menarik adalah penilaian daya tarik."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Pasti indah menggeneralisasi penilaian estetis."
+      }
+    ],
+    "difficulty_review": "MUDAH: Cocokkan informasi konkret dengan pertanyaan tentang bahan. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Jawaban tidak bergantung pada selera terhadap hasil karya.",
+    "similarity_review": "Ciri khusus butir 6: Cocokkan informasi konkret dengan pertanyaan tentang bahan. Konteks awal: Catatan rekaan prakarya. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1967,
+    "index": 7,
+    "reasoning": "A menyebut lokasi temuan, C menyebut tindakan dan penerima, D menyebut waktu. B adalah penilaian kebanggaan; isi penilaian itu tidak berubah menjadi fakta hanya karena diucapkan tokoh.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Di bawah bangku merupakan lokasi temuan tercatat."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Paling membanggakan menilai tindakan, bukan melaporkan rincian kejadian."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Penyerahan kepada wali kelas disebut eksplisit."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Saat istirahat adalah waktu penyerahan yang dilaporkan."
+      }
+    ],
+    "difficulty_review": "MUDAH: Periksa setiap opsi secara terpisah terhadap catatan. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Tiga pilihan melaporkan kejadian; satu menilai perasaan bangga.",
+    "similarity_review": "Ciri khusus butir 7: Periksa setiap opsi secara terpisah terhadap catatan. Konteks awal: Catatan rekaan pos barang temuan. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1968,
+    "index": 8,
+    "reasoning": "B menilai kenyamanan; C menyarankan kegiatan. A dan D menyebut ciri ruangan yang dapat diperiksa.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Dua jendela adalah ciri teramati yang disebut."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Paling nyaman mengevaluasi pengalaman ruang."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Sebaiknya membaca setiap sore adalah anjuran."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Hijau adalah warna karpet yang disebut."
+      }
+    ],
+    "difficulty_review": "MUDAH: Tandai penilaian dan anjuran, lalu bedakan dari ciri benda. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Warna karpet dan jumlah jendela bukan persoalan selera dalam cerita.",
+    "similarity_review": "Ciri khusus butir 8: Tandai penilaian dan anjuran, lalu bedakan dari ciri benda. Konteks awal: Dalam cerita rekaan, ruang baca baru mempunyai dua jendela dan karpet hijau. Ina berkata, ‘Ruangan ini paling nyaman.’ Jodi menambahkan, ‘Sebaiknya kita membaca di sini setiap sore.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1969,
+    "index": 9,
+    "reasoning": "A, B, dan C menyatakan tempat, jumlah pemain, dan bahan boneka. D menilai kelucuan yang dapat berbeda menurut penonton.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Fakta",
+        "reason": "Aula adalah lokasi pentas tercatat."
+      },
+      {
+        "option": "B",
+        "verdict": "Fakta",
+        "reason": "Tiga siswa adalah jumlah pemain yang dilaporkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Fakta",
+        "reason": "Kain adalah bahan boneka yang disebut."
+      },
+      {
+        "option": "D",
+        "verdict": "Opini",
+        "reason": "Paling lucu adalah isi penilaian penonton."
+      }
+    ],
+    "difficulty_review": "MUDAH: Pisahkan rincian pentas dari tanggapan penonton. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Pola tiga fakta dan satu opini sesuai isi, bukan aturan tetap.",
+    "similarity_review": "Ciri khusus butir 9: Pisahkan rincian pentas dari tanggapan penonton. Konteks awal: Catatan rekaan pertunjukan boneka. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1970,
+    "index": 10,
+    "reasoning": "A menilai daya tarik sayap, B menilai mutu foto, D memberikan saran. C melaporkan tindakan dengan tempat yang disebutkan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Opini",
+        "reason": "Sangat menawan menilai daya tarik sayap."
+      },
+      {
+        "option": "B",
+        "verdict": "Opini",
+        "reason": "Paling bagus mengevaluasi mutu foto."
+      },
+      {
+        "option": "C",
+        "verdict": "Fakta",
+        "reason": "Pemotretan di taman sekolah adalah tindakan dan lokasi dalam adegan."
+      },
+      {
+        "option": "D",
+        "verdict": "Opini",
+        "reason": "Sebaiknya dipajang adalah usulan tindakan."
+      }
+    ],
+    "difficulty_review": "MUDAH: Cari peristiwa nyata dalam dunia cerita, kemudian pisahkan tanggapannya. Pembedaan langsung pada informasi eksplisit.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Tiga opini tidak dibenarkan hanya oleh kenyataan bahwa Wira menuliskannya.",
+    "similarity_review": "Ciri khusus butir 10: Cari peristiwa nyata dalam dunia cerita, kemudian pisahkan tanggapannya. Konteks awal: Dalam adegan rekaan, Wira memotret kupu-kupu di taman sekolah. Ia menulis tiga tanggapan di album. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1971,
+    "index": 11,
+    "reasoning": "C mengulang fakta terdukung. A dan B membuat perbandingan yang tidak didukung data kelas lain. D merupakan penilaian kehebatan. Klaim perbandingan A dan B bukan otomatis opini hanya karena belum terbukti.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada pembanding untuk klaim tak tersaingi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Data 18 siswa tidak mendukung perbandingan semua siswa sekota."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Jumlah 18 dan batas Jumat sesuai berita."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Terhebat adalah penilaian, bukan fakta tercatat."
+      }
+    ],
+    "difficulty_review": "SEDANG: Uji dukungan data dan hindari memperluas cakupan berita. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Fakta tentang 18 siswa tidak membuktikan peringkat kedisiplinan sekota.",
+    "similarity_review": "Ciri khusus butir 11: Uji dukungan data dan hindari memperluas cakupan berita. Konteks awal: Berita kelas rekaan menyebut bahwa 18 siswa menyerahkan tugas sebelum Jumat. Penulis ingin menutup berita dengan kalimat, ‘Kelas kami paling disiplin di seluruh kota.’ Tidak ada data kelas lain dalam berita itu.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1972,
+    "index": 12,
+    "reasoning": "A tepat. Keputusan juri tentang keterbacaan tidak membuktikan penilaian kecantikan pengunjung. Pencatatan ucapan hanya membuktikan adanya ucapan, bukan mengubah isi penilaian menjadi fakta. D salah mengenali isi ucapan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Paling cantik adalah isi evaluasi keindahan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keterbacaan sebagai dasar pilihan juri tidak membuktikan kecantikan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Pencatatan ucapan tidak mengubah isi opini menjadi fakta."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Ucapan pengunjung tidak menyebut jumlah peserta."
+      }
+    ],
+    "difficulty_review": "SEDANG: Tetapkan unit yang dinilai dan bedakan dua kriteria penilaian. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Isi kutipan, bukan peristiwa wawancara, menjadi sasaran soal.",
+    "similarity_review": "Ciri khusus butir 12: Tetapkan unit yang dinilai dan bedakan dua kriteria penilaian. Konteks awal: Laporan rekaan bengkel seni. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1973,
+    "index": 13,
+    "reasoning": "D membedakan sifat klaim dan dukungan bukti. Jumlah sepeda dapat diperiksa, tetapi angka 90 belum terkonfirmasi. Kesenangan bersepeda merupakan penilaian selera. A, B, dan C mencampuradukkan jenis pernyataan dengan cara penyampaiannya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Disampaikan dalam rapat tidak menjamin isi semua ucapan fakta."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Ketiadaan pendataan tidak mengubah klaim jumlah menjadi opini."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Perbandingan kesenangan tetap merupakan selera."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Jumlah dapat dihitung tetapi belum diverifikasi; kesenangan merupakan opini."
+      }
+    ],
+    "difficulty_review": "SEDANG: Tanyakan apakah isi dapat diuji, lalu tanyakan apakah bukti pengujiannya tersedia. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Belum terbukti tidak sama dengan opini.",
+    "similarity_review": "Ciri khusus butir 13: Tanyakan apakah isi dapat diuji, lalu tanyakan apakah bukti pengujiannya tersedia. Konteks awal: Dalam rapat rekaan, Luki menyatakan, ‘Sekolah kita memiliki 90 sepeda.’ Notulen hanya memuat ucapan itu; belum ada pendataan sepeda. Sari menyatakan, ‘Bersepeda lebih menyenangkan daripada berjalan kaki.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1974,
+    "index": 14,
+    "reasoning": "B tepat: terlalu singkat merupakan penilaian, tujuh menit merupakan ukuran yang dicatat. A membalik isi kedua ucapan. C dan D menggunakan aturan keliru tentang pembicara dan kata tertentu.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Membalik isi: Bima yang menyebut angka durasi."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Terlalu singkat menilai kecukupan; tujuh menit adalah durasi tercatat."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Penonton dapat menyatakan fakta maupun opini."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kata pementasan tidak menentukan jenis isi kalimat."
+      }
+    ],
+    "difficulty_review": "SEDANG: Bedakan ukuran waktu dari penilaian terhadap ukuran itu. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Angka durasi tidak membuktikan bahwa pementasan terlalu singkat bagi semua orang.",
+    "similarity_review": "Ciri khusus butir 14: Bedakan ukuran waktu dari penilaian terhadap ukuran itu. Konteks awal: Catatan rekaan latihan drama mencatat bahwa kelompok tampil selama tujuh menit. Setelah menonton, Reka berkata, ‘Pementasan itu terlalu singkat.’ Bima berkata, ‘Pementasan berlangsung tujuh menit.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1975,
+    "index": 15,
+    "reasoning": "D memberikan penilaian terbaik tanpa kriteria bersama. A merupakan keterangan waktu, B tindakan dan jumlah anggota, C hasil kegiatan yang dicatat.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kamis adalah keterangan waktu, bukan opini."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Jumlah anggota dan tindakan merupakan laporan peristiwa."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Dua kantong adalah hasil kegiatan tercatat."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Terbaik sepanjang tahun adalah evaluasi; tentu bukan bukti."
+      }
+    ],
+    "difficulty_review": "SEDANG: Periksa fungsi tiap bagian: waktu, tindakan, hasil, atau evaluasi. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Keyakinan penulis bukan ukuran kebenaran objektif.",
+    "similarity_review": "Ciri khusus butir 15: Periksa fungsi tiap bagian: waktu, tindakan, hasil, atau evaluasi. Konteks awal: Draf rekaan majalah dinding berbunyi, ‘Pada Kamis, 12 anggota klub membersihkan kolam. Mereka mengangkat dua kantong sampah. Kegiatan itu tentu merupakan kegiatan terbaik sepanjang tahun.’ Editor meminta satu kalimat opini dihapus.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1976,
+    "index": 16,
+    "reasoning": "A sesuai fungsi kedua pernyataan. B menyimpulkan selera semua pembeli dari transaksi. C menyamakan pengucapan dengan kebenaran isi. D menganggap ketiadaan data sebagai bukti penilaian rasa yang berlawanan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Memisahkan jumlah penjualan tercatat dan evaluasi rasa dengan tepat."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Transaksi tidak membuktikan semua pembeli menyukai rasa."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Identitas pengucap tidak memverifikasi penilaian paling nikmat."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada pembanding bukan bukti rasa tidak nikmat."
+      }
+    ],
+    "difficulty_review": "SEDANG: Pisahkan angka transaksi, penilaian rasa, dan dugaan tentang pelanggan. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Data penjualan tidak cukup untuk simpulan selera universal.",
+    "similarity_review": "Ciri khusus butir 16: Pisahkan angka transaksi, penilaian rasa, dan dugaan tentang pelanggan. Konteks awal: Laporan rekaan kantin mencatat 25 gelas minuman jahe terjual pada Senin. Penjual mengatakan, ‘Minuman jahe kami paling nikmat.’ Tidak ada uji selera atau data penjualan kantin lain.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1977,
+    "index": 17,
+    "reasoning": "B menyarankan pembelian dengan alasan kenyamanan. A, C, dan D melaporkan jumlah, lokasi, dan ciri alat yang tersedia.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tiga sapu adalah ketersediaan, bukan usulan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Perlu membeli menyarankan tindakan untuk kenyamanan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Lemari alat adalah lokasi penyimpanan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Dua gagang pendek adalah ciri inventaris tercatat."
+      }
+    ],
+    "difficulty_review": "SEDANG: Bedakan keadaan sekarang dari tindakan yang disarankan untuk berikutnya. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Saran pembelian tidak menjadi fakta hanya karena didahului data alat.",
+    "similarity_review": "Ciri khusus butir 17: Bedakan keadaan sekarang dari tindakan yang disarankan untuk berikutnya. Konteks awal: Dalam surat rekaan, ketua kelas menulis, ‘Tersedia tiga sapu di lemari alat. Dua sapu bergagang pendek. Menurut saya, kelas perlu membeli sapu bergagang panjang agar lebih nyaman digunakan.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1978,
+    "index": 18,
+    "reasoning": "C tepat. Kedalaman merupakan besaran yang bisa diukur, tetapi angka 80 belum terverifikasi. A terlalu percaya angka, B menyamakan ketiadaan bukti dengan opini, D menghubungkan dua isi yang berbeda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Angka tidak menjamin klaim sudah diukur atau benar."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak membawa alat tidak menjadikan klaim kedalaman opini."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Kedalaman dapat diukur tetapi bukti angka 80 belum tersedia."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Penilaian menenangkan tidak membantah angka kedalaman."
+      }
+    ],
+    "difficulty_review": "SEDANG: Tentukan bukti yang diperlukan untuk menguji klaim faktual. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Tidak ada dasar untuk memastikan benar atau salahnya angka 80 dari percakapan saja.",
+    "similarity_review": "Ciri khusus butir 18: Tentukan bukti yang diperlukan untuk menguji klaim faktual. Konteks awal: Dalam percakapan rekaan, Nara berkata, ‘Kolam sekolah kedalamannya 80 sentimeter.’ Ia belum mengukur dan tidak menunjukkan catatan pengukuran. Dito menjawab, ‘Kolam itu tampak paling menenangkan.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1979,
+    "index": 19,
+    "reasoning": "D sesuai catatan tindakan membaca. A mengangkat opini kemerduan menjadi kepastian. B membuat generalisasi mutu peserta lain. C merupakan anjuran hasil lomba.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Catatan membaca tidak membuktikan penilaian paling merdu."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada bukti mutu semua peserta lain buruk."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Seharusnya juara merupakan usulan keputusan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Tidak melewatkan baris sesuai catatan lomba."
+      }
+    ],
+    "difficulty_review": "SEDANG: Pilih laporan perilaku yang diamati, bukan pujian atau rekomendasi. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Tidak melewatkan baris tidak sendirian menentukan juara.",
+    "similarity_review": "Ciri khusus butir 19: Pilih laporan perilaku yang diamati, bukan pujian atau rekomendasi. Konteks awal: Catatan rekaan lomba membaca nyaring menyebut bahwa peserta nomor 4 membaca tanpa melewatkan baris. Seorang teman menulis, ‘Suaranya paling merdu.’ Panitia tidak melakukan penilaian kemerduan suara.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1980,
+    "index": 20,
+    "reasoning": "B menilai pengalaman berkata jujur dari sudut pandang Faris. A dan C melaporkan kedatangan, D melaporkan penyerahan barang. Kejujuran sebagai nilai tidak membuat seluruh tanggapan subjektif berubah menjadi fakta umum.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kedatangan adalah kejadian, bukan evaluasi kejujuran."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Sulit dan melegakan adalah isi penilaian pengalaman Faris."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "06.40 adalah waktu kedatangan tercatat."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Menyerahkan dompet kepada guru adalah tindakan yang dilaporkan."
+      }
+    ],
+    "difficulty_review": "SEDANG: Pisahkan pengalaman yang dinilai dari kejadian yang dilaporkan dalam jurnal. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Unit penilaian adalah isi kalimat tentang sulit dan melegakan.",
+    "similarity_review": "Ciri khusus butir 20: Pisahkan pengalaman yang dinilai dari kejadian yang dilaporkan dalam jurnal. Konteks awal: Dalam jurnal rekaan, Faris menulis, ‘Aku tiba di sekolah pukul 06.40. Aku menyerahkan dompet temuan kepada guru. Bagiku, berkata jujur kadang terasa sulit, tetapi sangat melegakan.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1981,
+    "index": 21,
+    "reasoning": "C memuat jadwal yang tersedia. A menjamin perasaan setiap anak, B memaksakan kesukaan, D memuji pilihan tanpa kriteria. Ketiganya tidak mengganti judul dengan fakta tercatat.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Jaminan bahagia setiap anak tidak didukung brosur."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Wajib disukai memaksakan selera, bukan jadwal."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "09.00 sesuai informasi waktu mulai."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Terbaik dan hebat merupakan bahasa evaluatif promosi."
+      }
+    ],
+    "difficulty_review": "SEDANG: Ambil rincian terverifikasi dalam teks, bukan menambahkan slogan baru. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Kata semua pada promosi tidak didukung pengukuran pengalaman setiap anak.",
+    "similarity_review": "Ciri khusus butir 21: Ambil rincian terverifikasi dalam teks, bukan menambahkan slogan baru. Konteks awal: Brosur rekaan lokakarya menyebut kegiatan dimulai pukul 09.00 dan setiap peserta mendapat satu lembar kain. Pada judul tertulis, ‘Lokakarya paling seru untuk semua anak!’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1982,
+    "index": 22,
+    "reasoning": "D memisahkan penilaian keindahan dari dugaan keadaan serta sebab kebahagiaan. A menjadikan kepastian bahasa sebagai bukti. B menyamakan keindahan dengan jumlah. C menarik sebab dari satu tindakan tanpa bukti cukup.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kata pasti menyatakan keyakinan, bukan bukti."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Indah bukan ukuran jumlah burung."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Hinggap dua menit tidak membuktikan bahagia atau penyebabnya."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Memisahkan evaluasi keindahan dari dugaan keadaan dan sebab yang belum teruji."
+      }
+    ],
+    "difficulty_review": "SEDANG: Uraikan kalimat campuran sebelum menilai tiap bagiannya. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Klaim tentang keadaan burung yang belum terbukti tidak otomatis seluruhnya opini selera.",
+    "similarity_review": "Ciri khusus butir 22: Uraikan kalimat campuran sebelum menilai tiap bagiannya. Konteks awal: Laporan rekaan observasi taman menyebut seekor burung hinggap di pagar selama dua menit. Dalam kolom tanggapan, Risa menulis, ‘Burung itu pasti bahagia karena taman kita indah.’ Tidak ada pengamatan lain tentang keadaan burung.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1983,
+    "index": 23,
+    "reasoning": "A sesuai jumlah penjualan dan C sesuai harga. B berisi penilaian desain; D berisi usulan waktu kegiatan berikutnya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "14 tas terjual sesuai catatan transaksi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Paling keren adalah penilaian desain."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Rp8.000 adalah harga yang disebut eksplisit."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Sebaiknya diadakan lagi adalah usulan, bukan transaksi."
+      }
+    ],
+    "difficulty_review": "SEDANG: Tandai informasi transaksi yang dinyatakan langsung. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Harga dan jumlah terjual tidak membuktikan desain paling keren.",
+    "similarity_review": "Ciri khusus butir 23: Tandai informasi transaksi yang dinyatakan langsung. Konteks awal: Catatan rekaan bazar mencatat 14 tas kain terjual dari meja kelas VI. Harga tiap tas Rp8.000. Ketua kelas berkata, ‘Desain kita paling keren.’ Ia juga mengusulkan bazar diadakan lagi bulan depan.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1984,
+    "index": 24,
+    "reasoning": "B menilai kecepatan penuturan akhir cerita, D menyarankan cara membaca. A dan C merupakan jumlah yang dapat diperiksa pada buku dan dinyatakan dalam rancangan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "64 halaman adalah jumlah fisik yang dinyatakan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Terlalu terburu-buru adalah evaluasi alur."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Delapan ilustrasi adalah hitungan yang disebut."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Sebaiknya dibaca bersama teman adalah saran."
+      }
+    ],
+    "difficulty_review": "SEDANG: Pisahkan deskripsi fisik dari tanggapan pembaca. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Penilaian alur tidak disamakan dengan jumlah halaman.",
+    "similarity_review": "Ciri khusus butir 24: Pisahkan deskripsi fisik dari tanggapan pembaca. Konteks awal: Dalam rancangan rekaan ulasan buku, Ema menulis bahwa buku berisi 64 halaman dan memiliki delapan ilustrasi. Ia menambahkan, ‘Akhir ceritanya terlalu terburu-buru. Buku ini sebaiknya dibaca bersama teman.’. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1985,
+    "index": 25,
+    "reasoning": "A tepat karena kapasitas dapat diperiksa. C tepat karena kesenangan merupakan selera. D menawarkan bukti yang relevan. B keliru: belum terverifikasi tidak sama dengan opini.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Kapasitas kursi dapat diuji tetapi belum diverifikasi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Belum ada daftar bukan alasan mengubah klaim angka menjadi opini."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Paling menyenangkan adalah isi penilaian Uli."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Daftar kursi merupakan bukti relevan untuk verifikasi kapasitas."
+      }
+    ],
+    "difficulty_review": "SEDANG: Kenali jenis isi ucapan, kemudian pilih cara pemeriksaannya. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Daftar kursi membantu memverifikasi kapasitas, bukan menguji kesenangan Uli.",
+    "similarity_review": "Ciri khusus butir 25: Kenali jenis isi ucapan, kemudian pilih cara pemeriksaannya. Konteks awal: Pada rapat rekaan, Tono berkata, ‘Bus kunjungan mempunyai 40 kursi.’ Belum tersedia foto atau daftar kursi. Uli berkata, ‘Perjalanan dengan bus paling menyenangkan.’ Guru meminta panitia memeriksa rincian kendaraan sebelum memesan.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1986,
+    "index": 26,
+    "reasoning": "B dan C didukung notula. A berisi penilaian kekompakan tanpa ukuran dan perbandingan. D mengklaim keinginan semua peserta tanpa data; klaim batin yang belum terbukti itu tidak otomatis menjadi fakta.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Paling kompak menilai tanpa ukuran dan pembanding."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "10.15 sesuai waktu selesai pada notula."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "16 peserta sesuai catatan kehadiran."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Hadir tidak membuktikan ingin mengulang kegiatan."
+      }
+    ],
+    "difficulty_review": "SEDANG: Periksa dukungan untuk setiap rincian sebelum memasukkannya ke ringkasan. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Kehadiran tidak sama dengan keinginan mengikuti kegiatan lagi.",
+    "similarity_review": "Ciri khusus butir 26: Periksa dukungan untuk setiap rincian sebelum memasukkannya ke ringkasan. Konteks awal: Notula rekaan kerja bakti mencatat 16 peserta hadir dan pekerjaan selesai pukul 10.15. Seorang peserta berpendapat, ‘Kelompok kami paling kompak.’ Tidak ada catatan kegiatan kelompok lain atau ukuran kekompakan.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1987,
+    "index": 27,
+    "reasoning": "A dan C merupakan jumlah, tempat, serta pelabelan yang dilaporkan. B menilai keanggunan. D menyarankan perubahan pencahayaan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Fakta",
+        "reason": "Sembilan mangkuk di meja tengah adalah rincian tercatat."
+      },
+      {
+        "option": "B",
+        "verdict": "Opini",
+        "reason": "Sangat anggun merupakan evaluasi susunan."
+      },
+      {
+        "option": "C",
+        "verdict": "Fakta",
+        "reason": "Label nama pembuat adalah keadaan yang dilaporkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Opini",
+        "reason": "Sebaiknya dibuat lebih lembut adalah usulan pencahayaan."
+      }
+    ],
+    "difficulty_review": "SEDANG: Pisahkan keadaan pameran dari evaluasi dan usulan pengunjung. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. D berupa saran, bukan laporan bahwa pencahayaan sudah diubah.",
+    "similarity_review": "Ciri khusus butir 27: Pisahkan keadaan pameran dari evaluasi dan usulan pengunjung. Konteks awal: Dalam laporan rekaan pameran keramik, terdapat sembilan mangkuk di meja tengah. Setiap mangkuk diberi label nama pembuat. Seorang tamu menilai susunannya sangat anggun dan menyarankan pencahayaan dibuat lebih lembut. Nilailah isi pernyataan, bukan peristiwa tamu berbicara.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1988,
+    "index": 28,
+    "reasoning": "A merupakan evaluasi Olin terhadap keramaian tanpa ukuran bersama. B, C, dan D sesuai jadwal serta jumlah penyiar dan berita dalam catatan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Opini",
+        "reason": "Terlalu ramai mengevaluasi keadaan tanpa satuan dan batas ukur."
+      },
+      {
+        "option": "B",
+        "verdict": "Fakta",
+        "reason": "07.20 adalah waktu mulai tercatat."
+      },
+      {
+        "option": "C",
+        "verdict": "Fakta",
+        "reason": "Dua penyiar adalah jumlah pelaksana tercatat."
+      },
+      {
+        "option": "D",
+        "verdict": "Fakta",
+        "reason": "Tiga berita sesuai jumlah yang dilaporkan."
+      }
+    ],
+    "difficulty_review": "SEDANG: Cari unsur evaluatif dan bandingkan dengan rincian terukur. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Ramai sebagai penilaian dalam konteks ini bukan ukuran kebisingan dalam satuan tertentu.",
+    "similarity_review": "Ciri khusus butir 28: Cari unsur evaluatif dan bandingkan dengan rincian terukur. Konteks awal: Dalam catatan rekaan kegiatan radio sekolah, siaran dimulai pukul 07.20. Dua penyiar membacakan tiga berita kelas. Pendengar bernama Olin menilai bahwa siaran tersebut terlalu ramai. Yang dinilai pada opsi adalah isi masing-masing kalimat.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1989,
+    "index": 29,
+    "reasoning": "A mengevaluasi gaya, C menilai kadar kecolokan, dan D memberikan saran. B menyebut ciri tali yang dapat diperiksa pada sepatu.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Opini",
+        "reason": "Paling bergaya mengevaluasi penampilan."
+      },
+      {
+        "option": "B",
+        "verdict": "Fakta",
+        "reason": "Tali merah adalah ciri teramati yang dinyatakan."
+      },
+      {
+        "option": "C",
+        "verdict": "Opini",
+        "reason": "Terlalu mencolok menilai kepantasan warna."
+      },
+      {
+        "option": "D",
+        "verdict": "Opini",
+        "reason": "Sebaiknya memilih model lain adalah saran."
+      }
+    ],
+    "difficulty_review": "SEDANG: Bedakan deskripsi warna dari penilaian kepantasan warna. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Tidak semua kalimat yang menyebut warna otomatis fakta.",
+    "similarity_review": "Ciri khusus butir 29: Bedakan deskripsi warna dari penilaian kepantasan warna. Konteks awal: Dalam ulasan rekaan sepatu panggung, penulis mencatat bahwa sepatu memiliki tali merah. Ia menilai bentuknya paling bergaya, warnanya terlalu mencolok, dan menyarankan penari memilih model lain. Nilailah isi penilaian dan saran, bukan fakta penulis menuliskannya.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1990,
+    "index": 30,
+    "reasoning": "A dan C belum didukung karena tidak ada hasil pengukuran yang memverifikasi angka. B dan D sesuai informasi eksplisit tentang notula. Angka yang belum terverifikasi tetap berupa klaim faktual, bukan otomatis opini.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Belum didukung",
+        "reason": "Panjang 32 meter belum dibuktikan oleh hasil pengukuran."
+      },
+      {
+        "option": "B",
+        "verdict": "Didukung",
+        "reason": "Notula memuat ucapan Lia disebut eksplisit."
+      },
+      {
+        "option": "C",
+        "verdict": "Belum didukung",
+        "reason": "Tidak ada catatan alat yang mengonfirmasi angka suhu."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Tidak disertakannya pengukuran panjang dinyatakan eksplisit."
+      }
+    ],
+    "difficulty_review": "SEDANG: Periksa apakah sasaran klaim adalah isi dunia atau isi dokumen. Memerlukan analisis fungsi pernyataan atau status buktinya.",
+    "ambiguity_review": "Kategori mengukur dukungan bukti, bukan menyamakan belum terbukti dengan opini. Kategori mengukur dukungan bukti, bukan menamai semua klaim yang belum terbukti sebagai opini.",
+    "similarity_review": "Ciri khusus butir 30: Periksa apakah sasaran klaim adalah isi dunia atau isi dokumen. Konteks awal: Dalam notula rekaan klub sains, Lia menyebut panjang lorong sekolah 32 meter. Notula tidak menyertakan hasil pengukuran. Lia juga menyebut suhu ruang 27 derajat Celsius tanpa catatan alat. Kedua angka dapat diuji, tetapi belum terverifikasi dari notula.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1991,
+    "index": 31,
+    "reasoning": "C sesuai perbandingan catatan sekaligus membatasi sebab dan cakupan. A memperluas dua pengamatan menjadi semua siswa dan semua waktu. B mengubah keterbatasan data menjadi kepastian tidak bermanfaat. D menghapus fakta pengamatan hanya karena simpulannya berlebihan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Dua pengamatan tidak membuktikan semua siswa selalu tertib."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keterbatasan data tidak membuktikan garis pasti tidak bermanfaat."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Dua menjadi nol adalah perubahan tercatat; sebab tunggal dan semua hari belum teruji."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Data pengamatan tetap tersedia meskipun simpulan ketua berlebihan."
+      }
+    ],
+    "difficulty_review": "SULIT: Pisahkan perubahan yang tercatat, dugaan penyebab, dan generalisasi lintas waktu. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Belum terbukti sebagai penyebab tunggal tidak berarti garis terbukti tidak berpengaruh.",
+    "similarity_review": "Ciri khusus butir 31: Pisahkan perubahan yang tercatat, dugaan penyebab, dan generalisasi lintas waktu. Konteks awal: Data simulasi program antre. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1992,
+    "index": 32,
+    "reasoning": "A mengintegrasikan angka peminjaman dan kegiatan lain. B menjadikan jabatan pembicara jaminan kebenaran. C mengabaikan tugas ringkasan. D juga terlalu pasti karena faktor lain belum membuktikan pengaruh gambar nol.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Memisahkan evaluasi daya tarik, kenaikan 20 menjadi 29, dan faktor tugas ringkasan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Jabatan petugas tidak memverifikasi evaluasi dan sebab."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tugas ringkasan merupakan faktor alternatif yang tidak boleh diabaikan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Faktor alternatif tidak membuktikan pengaruh gambar sama dengan nol."
+      }
+    ],
+    "difficulty_review": "SULIT: Uraikan ucapan campuran dan cari kemungkinan penjelasan lain dari data. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Klaim sebab yang belum cukup bukti bukan sekadar opini selera; paling memikat memang evaluatif.",
+    "similarity_review": "Ciri khusus butir 32: Uraikan ucapan campuran dan cari kemungkinan penjelasan lain dari data. Konteks awal: Data simulasi rak buku. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1993,
+    "index": 33,
+    "reasoning": "B menyebut hasil serta dua batas: kelompok sukarelawan tertentu dan hanya satu kriteria. A memperluas populasi serta tujuan. C tidak mengikuti hasil pilihan. D gagal membedakan isi pendapat responden dari fakta jumlah yang memilih.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Sepuluh sukarelawan satu klub tidak mewakili semua siswa dan tujuan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Tujuh pilihan adalah hasil tercatat dengan batas sampel dan kriteria keterbacaan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Pilihan responden tidak membuktikan B sulit bagi setiap anak."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Jumlah pemilih dapat menjadi fakta walaupun isi pilihan merupakan tanggapan."
+      }
+    ],
+    "difficulty_review": "SULIT: Bedakan fakta hasil survei, penilaian responden, populasi, dan kriteria. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Lebih mudah dibaca menurut responden tidak identik dengan terbaik pada semua aspek.",
+    "similarity_review": "Ciri khusus butir 33: Bedakan fakta hasil survei, penilaian responden, populasi, dan kriteria. Konteks awal: Data simulasi uji poster. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1994,
+    "index": 34,
+    "reasoning": "D menggabungkan sumber sesuai fungsinya. A menyamakan jadwal dan pelaksanaan. B menganggap seluruh ulasan terverifikasi oleh catatan yang justru menunjukkan selisih waktu. C menyimpulkan selera tamu dari keterlambatan. Paling tepat waktu, jika dimaksudkan sebagai peringkat waktu, memerlukan data pembanding.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Jadwal adalah rencana; catatan menyebut pelaksanaan 08.12."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Catatan penjaga tidak memverifikasi semua isi ulasan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Terlambat tidak menentukan kesukaan tamu."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Memisahkan rencana, pelaksanaan, opini luar biasa, dan peringkat waktu tanpa pembanding."
+      }
+    ],
+    "difficulty_review": "SULIT: Tentukan apa yang dapat dibuktikan oleh masing-masing dokumen sebelum menilai ulasan. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Satu kejadian terlambat tidak menetapkan peringkat antarpentas atau meniadakan kesukaan tamu.",
+    "similarity_review": "Ciri khusus butir 34: Tentukan apa yang dapat dibuktikan oleh masing-masing dokumen sebelum menilai ulasan. Konteks awal: Dua dokumen rekaan tentang pentas kelas tersedia. Jadwal mencantumkan mulai pukul 08.00. Catatan penjaga pintu menyebut acara mulai pukul 08.12 karena listrik padam. Ulasan tamu berbunyi, ‘Pentas itu luar biasa dan paling tepat waktu.’ Tidak ada data pentas lain.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1995,
+    "index": 35,
+    "reasoning": "B memadukan kecocokan transaksi dengan batas waktu dan identitas. A menggeneralisasi perilaku setiap siswa. C mengisi kekosongan data dengan dugaan pasti. D menolak fakta transaksi karena mencampurkannya dengan penilaian karakter.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tiga hari transaksi tidak membuktikan semua siswa selalu jujur."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Kecocokan pembayaran 30 barang didukung, identitas dan waktu lain tidak tersedia."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Ketiadaan nama tidak membuktikan asal uang dari guru."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Transaksi adalah informasi terukur, berbeda dari simpulan watak."
+      }
+    ],
+    "difficulty_review": "SULIT: Batasi simpulan pada unit yang dicatat, bukan sifat seluruh orang. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Data mendukung kecocokan pembayaran, bukan kepastian watak setiap individu.",
+    "similarity_review": "Ciri khusus butir 35: Batasi simpulan pada unit yang dicatat, bukan sifat seluruh orang. Konteks awal: Data simulasi kotak kejujuran. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1996,
+    "index": 36,
+    "reasoning": "C mengintegrasikan jumlah kehadiran, cakupan komentar, dan sifat pujian. A menyamakan penulis komentar dengan semua pengunjung. B menafsirkan diam sebagai kekecewaan pasti. D menghapus data kehadiran karena ada unsur opini dalam ucapan lain.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "15 penulis komentar tidak sama dengan seluruh 60 pengunjung."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak menulis bukan bukti kecewa."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Mempertahankan fakta isi komentar, mengenali evaluasi, dan membatasi cakupan kepuasan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Opini dalam ucapan panitia tidak membatalkan data kehadiran."
+      }
+    ],
+    "difficulty_review": "SULIT: Pisahkan isi evaluatif, data respons, dan kelompok yang belum memberikan respons. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Klaim semua puas perlu bukti tambahan; belum didukung tidak otomatis berarti salah.",
+    "similarity_review": "Ciri khusus butir 36: Pisahkan isi evaluatif, data respons, dan kelompok yang belum memberikan respons. Konteks awal: Data simulasi pameran karya. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1997,
+    "index": 37,
+    "reasoning": "A benar menurut keempat catatan. B benar karena poster dan pendampingan hadir bersama. C tepat membedakan opini dan batas waktu. D melampaui bukti sebab sekaligus bukti waktu.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "5 dan 4 masing-masing lebih kecil daripada 12 dan 10."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Poster dan pendampingan muncul bersamaan sehingga pengaruhnya belum dipisahkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Paling hebat adalah evaluasi; pengamatan pagi tidak mencakup siang."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Sebab tunggal sepanjang hari tidak ditopang bukti pengamatan."
+      }
+    ],
+    "difficulty_review": "SULIT: Uji setiap simpulan terhadap angka, kemungkinan penyebab lain, dan cakupan pengamatan. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Penurunan teramati tidak sendiri membuktikan sebab tunggal atau keberlanjutan sepanjang hari.",
+    "similarity_review": "Ciri khusus butir 37: Uji setiap simpulan terhadap angka, kemungkinan penyebab lain, dan cakupan pengamatan. Konteks awal: Data simulasi pemilahan sampah. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 1998,
+    "index": 38,
+    "reasoning": "B menggabungkan 24 nama dikurangi dua yang tidak hadir dengan catatan 22 peserta menyelesaikan anyaman; informasi kehadiran dan penyelesaian berasal dari sumber berbeda. C membedakan fakta adanya lima tanggapan dari isi opini dan batas respondennya. A mengabaikan pencoretan. D menganggap tidak diwawancarai sebagai bukti ketidaksukaan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Dua nama tidak datang dicoret sehingga jumlah 24 hadir tidak sesuai koreksi."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Gabungan 24 dikurangi dua dan laporan 22 penyelesai mendukung jumlah pada kedua tahap."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Isi paling menyenangkan adalah opini; lima wawancara tidak membuktikan tanggapan 17 peserta lain."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak diwawancarai bukan bukti pasti tidak menyukai."
+      }
+    ],
+    "difficulty_review": "SULIT: Rekonsiliasi dua dokumen, lalu batasi simpulan tanggapan pada responden yang tersedia. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Tidak ada informasi yang membuktikan kesukaan atau ketidaksukaan 17 peserta lain.",
+    "similarity_review": "Ciri khusus butir 38: Rekonsiliasi dua dokumen, lalu batasi simpulan tanggapan pada responden yang tersedia. Konteks awal: Dua sumber rekaan tentang lokakarya anyaman tersedia. Daftar hadir memuat 24 nama, tetapi dua nama dicoret dengan keterangan tidak datang. Laporan fasilitator mencatat 22 peserta menyelesaikan satu anyaman. Lima peserta yang diwawancarai menyebut kegiatan itu paling menyenangkan. Tidak ada tanggapan 17 peserta lainnya.. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Revisi aktual opsi B dan pembahasan: memperjelas gabungan fungsi dua sumber, bukan menyiratkan setiap sumber sendiri membuktikan kehadiran sekaligus penyelesaian."
+    ]
+  },
+  {
+    "code": 1999,
+    "index": 39,
+    "reasoning": "A didukung perbandingan 29 dan 33 pada waktu sama; D sesuai batas data yang dinyatakan. B melampaui satu pengukuran. C mengubah ukuran suhu menjadi bukti penilaian kenyamanan universal. Isi paling nyaman merupakan opini, sedangkan klaim semua waktu memerlukan data tambahan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Didukung",
+        "reason": "29 lebih rendah daripada 33 pada waktu sama dengan prosedur pemeriksaan setara."
+      },
+      {
+        "option": "B",
+        "verdict": "Belum didukung",
+        "reason": "Satu pengukuran belum cukup untuk setiap jam dan hari."
+      },
+      {
+        "option": "C",
+        "verdict": "Belum didukung",
+        "reason": "Data suhu tidak membuktikan penilaian nyaman seluruh murid."
+      },
+      {
+        "option": "D",
+        "verdict": "Didukung",
+        "reason": "Batas tidak ada pengukuran hari lain disebut eksplisit."
+      }
+    ],
+    "difficulty_review": "SULIT: Bandingkan hasil alat, cakupan waktu, dan jenis penilaian yang hendak disimpulkan. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Kategori mengukur dukungan bukti, bukan menyamakan belum terbukti dengan opini. Belum didukung pada B tidak berarti B otomatis opini atau pasti salah.",
+    "similarity_review": "Ciri khusus butir 39: Bandingkan hasil alat, cakupan waktu, dan jenis penilaian yang hendak disimpulkan. Konteks awal: Data simulasi peneduh halaman. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Tidak ada revisi pascadraf pada butir ini setelah peninjauan; tidak mengklaim ada kesalahan yang diperbaiki."
+    ]
+  },
+  {
+    "code": 2000,
+    "index": 40,
+    "reasoning": "A merupakan opini daya pukau, bukan fakta mutu. B didukung catatan kehadiran. C diperoleh dari 12 ditambah 13 menit karena rekaman berurutan, lengkap, tanpa jeda atau tumpang tindih. D didukung kecocokan rekaman dan daftar acara. Bukti pelaksanaan tidak cukup untuk menetapkan peringkat mutu antarpentas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Opini",
+        "reason": "Paling memukau adalah isi pujian subjektif, bukan fakta peringkat mutu."
+      },
+      {
+        "option": "B",
+        "verdict": "Fakta terdukung",
+        "reason": "Catatan panitia mendukung jumlah 18 pemain hadir."
+      },
+      {
+        "option": "C",
+        "verdict": "Fakta terdukung",
+        "reason": "12 ditambah 13 menghasilkan 25 karena rekaman lengkap berurutan tanpa jeda atau tumpang tindih."
+      },
+      {
+        "option": "D",
+        "verdict": "Fakta terdukung",
+        "reason": "Delapan adegan didukung kesesuaian rekaman dan daftar acara."
+      }
+    ],
+    "difficulty_review": "SULIT: Integrasikan dua durasi dan dua sumber jumlah adegan, lalu batasi simpulan sesuai jenis bukti. Memerlukan integrasi bukti, inferensi, kecukupan data, dan batas simpulan. Tingkat kesulitan belum diuji empiris.",
+    "ambiguity_review": "Unit penilaian dan semua pengecoh ditinjau; isi kutipan dibedakan dari fakta pengucapan. Fakta bahwa penonton mengucapkan pujian tidak mengubah isi pujian menjadi fakta terdukung.",
+    "similarity_review": "Ciri khusus butir 40: Integrasikan dua durasi dan dua sumber jumlah adegan, lalu batasi simpulan sesuai jenis bukti. Konteks awal: Sumber rekaan tentang pentas bayangan. Ditinjau terhadap 39 stimulus dalam berkas ini; kegiatan sekolah dan konsep boleh beririsan, tetapi rangkaian kejadian serta sasaran analisis berbeda, bukan penggantian angka pada satu templat. Tidak membaca atau mengklaim membandingkan soal lama maupun generator lama.",
+    "corrections": [
+      "Revisi aktual stimulus, opsi C, clue, pembahasan, dan strategy: durasi eksplisit diganti dua rekaman lengkap 12 dan 13 menit tanpa jeda atau tumpang tindih agar perlu integrasi bukti dan inferensi."
+    ]
+  }
+]

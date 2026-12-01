@@ -1,0 +1,2408 @@
+[
+  {
+    "code": 2001,
+    "reasoning": "Membersihkan debu, menata buku, dan mengumpulkan kertas merupakan perawatan rak kelas.",
+    "difficulty_review": "MUDAH: kegiatan utama tersurat dan berlangsung pada satu tempat.",
+    "ambiguity_review": "Hanya A mencakup tindakan nyata; pilihan lain menambahkan kegiatan baru.",
+    "similarity_review": "Dalam paket ini fokus perawatan rak berbeda dari layanan membaca 2011 dan pelestarian resep 2022; tidak dilakukan pembandingan seluruh bank lama.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Merawat mencakup mengelap dan menata rak buku kelas."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada kegiatan membeli buku atau latar pasar."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Rak dibersihkan, bukan digambar dalam lomba."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kegiatan berlangsung di kelas, tanpa perjalanan ke perpustakaan kota."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2001,
+            2022
+          ],
+          "jaccard": 0.10714285714285714
+        },
+        {
+          "codes": [
+            2001,
+            2014
+          ],
+          "jaccard": 0.08333333333333333
+        },
+        {
+          "codes": [
+            2001,
+            2032
+          ],
+          "jaccard": 0.08333333333333333
+        }
+      ]
+    }
+  },
+  {
+    "code": 2002,
+    "reasoning": "Urutan pengamanan tepi, pelapisan kertas, dan penghiasan menghasilkan tempat pensil dari kaleng.",
+    "difficulty_review": "MUDAH: bahan dan produk disebutkan langsung.",
+    "ambiguity_review": "B menyebut produk serta bahan; alat atau bahan pendukung tidak menjadi pokok tandingan.",
+    "similarity_review": "Kerajinan kaleng berbeda dari model kardus 2030 karena produk dan tujuan belajarnya berbeda; cakupan tinjauan kemiripan hanya paket ini.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kaleng sudah tersedia sebagai barang bekas; tidak ada penambangan logam."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Kaleng bekas benar-benar diubah menjadi tempat pensil."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Pensil bukan barang yang hilang atau dikumpulkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kertas warna dipakai sebagai pelapis, bukan diproduksi di pabrik."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2002,
+            2042
+          ],
+          "jaccard": 0.18032786885245902
+        },
+        {
+          "codes": [
+            2002,
+            2030
+          ],
+          "jaccard": 0.0967741935483871
+        },
+        {
+          "codes": [
+            2002,
+            2023
+          ],
+          "jaccard": 0.09523809523809523
+        }
+      ]
+    }
+  },
+  {
+    "code": 2003,
+    "reasoning": "Rumi menanam kacang hijau, menyiramnya, dan menjaga pencahayaan sampai muncul daun.",
+    "difficulty_review": "MUDAH: tokoh, objek, dan tindakan eksplisit.",
+    "ambiguity_review": "C mencakup rentang perawatan; pot hanya wadah tanpa transaksi pembelian.",
+    "similarity_review": "Pertumbuhan kacang milik Rumi berbeda dari jadwal liburan 2010 dan penghematan air 2028; penilaian kemiripan terbatas dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tanaman yang ditanam adalah kacang hijau dalam pot, bukan padi di sawah."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Pot digunakan tanpa keterangan membeli pot baru."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Menyebut Rumi dan perawatan kacang hijau sepanjang teks."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Daun baru tumbuh pada tanaman, bukan daun kering di jalan."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2003,
+            2059
+          ],
+          "jaccard": 0.1044776119402985
+        },
+        {
+          "codes": [
+            2003,
+            2009
+          ],
+          "jaccard": 0.1
+        },
+        {
+          "codes": [
+            2003,
+            2010
+          ],
+          "jaccard": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "code": 2004,
+    "reasoning": "Helm, pemeriksaan rem, jalur sepeda, dan kepatuhan lampu merah disatukan oleh tujuan keselamatan.",
+    "difficulty_review": "MUDAH: tujuan keselamatan dinyatakan ayah secara langsung.",
+    "ambiguity_review": "D menjadi payung semua tindakan; kemunculan helm atau lampu tidak mendukung kegiatan mengecat dan menghias.",
+    "similarity_review": "Keselamatan perjalanan individu berbeda dari evaluasi evakuasi kelompok 2040; kemiripan hanya diperiksa dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada lomba atau ukuran kecepatan sepeda."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Lampu adalah pengatur lalu lintas yang ditaati, bukan lampu hias."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Helm dipakai untuk perlindungan, tidak dicat."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Merangkum tindakan Dito yang bertujuan menjaga keselamatan bersepeda."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2004,
+            2118
+          ],
+          "jaccard": 0.13432835820895522
+        },
+        {
+          "codes": [
+            2004,
+            2045
+          ],
+          "jaccard": 0.1111111111111111
+        },
+        {
+          "codes": [
+            2004,
+            2065
+          ],
+          "jaccard": 0.10606060606060606
+        }
+      ]
+    }
+  },
+  {
+    "code": 2005,
+    "reasoning": "Pengulangan bagian lagu dan mengikuti aba-aba membuat permainan angklung makin padu.",
+    "difficulty_review": "MUDAH: usaha dan hasil terhubung eksplisit.",
+    "ambiguity_review": "A merangkum latihan; tidak ada riwayat alat atau peristiwa kehilangan.",
+    "similarity_review": "Latihan musik kolektif berbeda dari latihan suara Aldi 2012 pada masalah dan keterampilannya; tinjauan hanya dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Latihan berulang bertujuan membuat bunyi angklung terdengar bersama."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Teks tidak menjelaskan asal-usul angklung maupun alat musik lain."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Yang tertinggal adalah teman saat memainkan lagu, bukan angklung yang hilang."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Siswa berlatih angklung, bukan menonton lomba tari."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2005,
+            2102
+          ],
+          "jaccard": 0.109375
+        },
+        {
+          "codes": [
+            2005,
+            2072
+          ],
+          "jaccard": 0.10588235294117647
+        },
+        {
+          "codes": [
+            2005,
+            2012
+          ],
+          "jaccard": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "code": 2006,
+    "reasoning": "Sasa tidak mengambil uang, menyerahkan dompet kepada guru, dan dompet kembali kepada pemiliknya.",
+    "difficulty_review": "MUDAH: sifat jujur didukung tindakan langsung.",
+    "ambiguity_review": "B merangkum alur pengembalian melalui guru; tidak mensyaratkan Sasa menyerahkan langsung kepada pemilik.",
+    "similarity_review": "Cerita pengembalian barang unik dalam paket, bukan pengulangan kegiatan perawatan atau latihan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kantin hanya tempat menemukan dompet; Sasa tidak diceritakan berbelanja."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Tidak mengambil uang dan menyerahkan dompet mendukung kejujuran dalam pengembaliannya."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Bangku menjadi lokasi dompet ditemukan, bukan barang baru yang dibahas."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Uang dalam dompet tidak diambil dan tidak menjadi tambahan uang saku Sasa."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2006,
+            2046
+          ],
+          "jaccard": 0.2
+        },
+        {
+          "codes": [
+            2006,
+            2048
+          ],
+          "jaccard": 0.10526315789473684
+        },
+        {
+          "codes": [
+            2006,
+            2115
+          ],
+          "jaccard": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "code": 2007,
+    "reasoning": "Botol pribadi dan air isi ulang menggantikan gelas sekali pakai sehingga sampah gelas berkurang.",
+    "difficulty_review": "MUDAH: hubungan kebiasaan dan hasil disebutkan langsung.",
+    "ambiguity_review": "A dan C adalah dua rumusan gagasan yang didukung; soal meminta semua judul sesuai.",
+    "similarity_review": "Mengurangi kemasan saat kerja bakti berbeda dari porsi nasi 2021 dan ukuran lomba sampah 2032; pembandingan terbatas paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Peserta membawa botol sendiri dan sampah gelas menjadi lebih sedikit."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada kegiatan atau perlombaan menghias gelas."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Hasil kerja bakti kali ini mencakup sampah gelas plastik yang lebih sedikit."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Panitia menyediakan air isi ulang, sehingga tidak melarang minum."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2007,
+            2087
+          ],
+          "jaccard": 0.14
+        },
+        {
+          "codes": [
+            2007,
+            2071
+          ],
+          "jaccard": 0.11764705882352941
+        },
+        {
+          "codes": [
+            2007,
+            2047
+          ],
+          "jaccard": 0.10526315789473684
+        }
+      ]
+    }
+  },
+  {
+    "code": 2008,
+    "reasoning": "Mira mengulang latihan mengikuti contoh kakak sampai berhasil mengikat tali sepatu sendiri.",
+    "difficulty_review": "MUDAH: kegigihan tampak pada mencoba lagi setelah simpul lepas.",
+    "ambiguity_review": "MA boleh memiliki satu jawaban; frasa dapat lebih dari satu tidak mewajibkan beberapa kunci.",
+    "similarity_review": "Keterampilan mandiri mengikat tali berbeda dari lokakarya kancing 2029; kemiripan ditinjau dalam paket saja.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kakak mengajarkan cara mengikat, bukan membeli sepatu."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Sepatu digunakan berlatih dan tidak dilaporkan hilang."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada lomba lari atau kegiatan di lintasan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Mencoba ulang sampai mandiri menunjukkan ketekunan belajar mengikat tali."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2008,
+            2020
+          ],
+          "jaccard": 0.07407407407407407
+        },
+        {
+          "codes": [
+            2008,
+            2022
+          ],
+          "jaccard": 0.07272727272727272
+        },
+        {
+          "codes": [
+            2008,
+            2096
+          ],
+          "jaccard": 0.06666666666666667
+        }
+      ]
+    }
+  },
+  {
+    "code": 2009,
+    "reasoning": "Pembagian tugas mengolah tanah, menanam, dan menyiram menghasilkan taman yang dirawat bersama.",
+    "difficulty_review": "MUDAH: kegiatan gotong royong dan perubahan lahan tersurat.",
+    "ambiguity_review": "Hanya A memuat kegiatan sebenarnya; komposisi kategori sengaja 1/3.",
+    "similarity_review": "Pembuatan taman warga berbeda dari perawatan pot individu 2003; cakupan kemiripan hanya paket baru.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Warga membagi tugas untuk mengubah lahan kosong menjadi taman."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reason": "Lahan ditanami bunga, bukan dibangun gedung."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Bunga ditanam dan dirawat tanpa lomba atau penjualan."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Balai hanya penanda lokasi; tidak ada banjir atau kerusakan."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2009,
+            2057
+          ],
+          "jaccard": 0.11290322580645161
+        },
+        {
+          "codes": [
+            2009,
+            2015
+          ],
+          "jaccard": 0.1111111111111111
+        },
+        {
+          "codes": [
+            2009,
+            2023
+          ],
+          "jaccard": 0.1111111111111111
+        }
+      ]
+    }
+  },
+  {
+    "code": 2010,
+    "reasoning": "Jadwal dan giliran tetangga menjaga tanaman saat keluarga Lala pergi.",
+    "difficulty_review": "MUDAH: sarana dan manfaat perawatan eksplisit.",
+    "ambiguity_review": "A, B, dan C mengambil sudut berbeda dari kegiatan utama yang sama; tidak ada tuntutan satu judul terbaik.",
+    "similarity_review": "Koordinasi perawatan saat liburan berbeda dari penanaman Rumi dan keran hemat air; tinjauan hanya dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Lala menuliskan jadwal penyiraman selama liburan."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Penyiraman dibagi bergiliran dengan dua tetangga."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Kesediaan tetangga membantu membuat tanaman tetap terawat."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Tidak disebutkan tujuan membeli tanaman selama liburan."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Sesuai target akses informasi langsung atau satu aturan eksplisit.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2009,
+            2010
+          ],
+          "jaccard": 0.10638297872340426
+        },
+        {
+          "codes": [
+            2010,
+            2028
+          ],
+          "jaccard": 0.10526315789473684
+        },
+        {
+          "codes": [
+            2003,
+            2010
+          ],
+          "jaccard": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "code": 2011,
+    "reasoning": "Layanan keranjang di lokasi keseharian mengatasi sepinya perpustakaan dan mendorong percobaan membaca.",
+    "difficulty_review": "SEDANG: siswa menghubungkan masalah awal, penempatan layanan, dan perubahan perilaku.",
+    "ambiguity_review": "B memakai mendekatkan sebagai akses fisik dan kesempatan membaca; tidak mengklaim semua siswa berubah.",
+    "similarity_review": "Tema layanan buku berdekatan dengan 2031 dan 2033, tetapi fokusnya lokasi keranjang, bukan batas sebab atau hambatan pulang.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Pohon hanya lokasi keranjang; judul ini mengabaikan layanan dan minat membaca."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Keranjang dekat kantin memudahkan siswa mencoba membaca saat istirahat."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Buku dibaca lalu dikembalikan ke keranjang, bukan dipinjam semalaman."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Siswa mulai membaca beberapa halaman; tidak ada kegiatan menjadi penulis."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2011,
+            2029
+          ],
+          "jaccard": 0.12307692307692308
+        },
+        {
+          "codes": [
+            2011,
+            2081
+          ],
+          "jaccard": 0.12280701754385964
+        },
+        {
+          "codes": [
+            2011,
+            2091
+          ],
+          "jaccard": 0.11475409836065574
+        }
+      ]
+    }
+  },
+  {
+    "code": 2012,
+    "reasoning": "Pelatih mengganti gagasan berteriak dengan teknik napas, artikulasi, dan arah hadap.",
+    "difficulty_review": "SEDANG: membedakan dugaan awal dari solusi aktual dan hasilnya.",
+    "ambiguity_review": "C merangkum keterampilan berbicara tanpa menambahkan kemenangan atau pembatalan.",
+    "similarity_review": "Latihan panggung berbasis teknik suara berbeda dari kepaduan angklung 2005 dan akses puisi 2024; tinjauan internal paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Berteriak hanya dugaan Aldi yang tidak dipilih pelatih."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Bangku belakang menandai pendengar yang kesulitan, tidak dipindahkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Latihan membuat ucapan Aldi lebih jelas dan terdengar di panggung."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Latihan berhasil tanpa sakit tenggorokan; tidak ada pembatalan drama."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2012,
+            2066
+          ],
+          "jaccard": 0.10810810810810811
+        },
+        {
+          "codes": [
+            2005,
+            2012
+          ],
+          "jaccard": 0.1
+        },
+        {
+          "codes": [
+            2012,
+            2101
+          ],
+          "jaccard": 0.09859154929577464
+        }
+      ]
+    }
+  },
+  {
+    "code": 2013,
+    "reasoning": "Tas dipinjamkan, dikembalikan pada kunjungan berikutnya, dan persediaan ditambah sumbangan.",
+    "difficulty_review": "SEDANG: mempertahankan perbedaan peminjaman dan pemberian milik.",
+    "ambiguity_review": "Bergilir sesuai pola pengembalian; tidak berarti semua pembeli meminjam sekaligus.",
+    "similarity_review": "Sistem pakai bergilir berdekatan dengan rak mainan 2026, tetapi objek, aturan, dan konteks layanan berbeda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bacaan secara tegas menyatakan tas bukan dibagikan menjadi milik pribadi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Persediaan berasal dari tas pinjaman dan sumbangan, bukan pabrik baru."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Layanan tas tetap tersedia, tidak ditutup Bu Suri."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Peminjaman dan pengembalian memungkinkan tas digunakan bergiliran di pasar."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2013,
+            2111
+          ],
+          "jaccard": 0.11842105263157894
+        },
+        {
+          "codes": [
+            2013,
+            2119
+          ],
+          "jaccard": 0.0958904109589041
+        },
+        {
+          "codes": [
+            2013,
+            2100
+          ],
+          "jaccard": 0.09523809523809523
+        }
+      ]
+    }
+  },
+  {
+    "code": 2014,
+    "reasoning": "Pencatatan warna dan tanaman dilakukan tanpa menangkap kupu-kupu, dengan foto dari jarak aman.",
+    "difficulty_review": "SEDANG: menggabungkan tujuan pengenalan dan cara yang berhati-hati.",
+    "ambiguity_review": "A mencakup hasil pengetahuan dan batas perilaku; tidak sekadar menyebut kebun.",
+    "similarity_review": "Sikap pengamatan berdekatan dengan 2025, tetapi objek, tugas, dan perubahan cara berbeda; tidak memeriksa bank lama.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Siswa mengenali kupu-kupu sambil menjaga agar hewan tidak terganggu."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Kupu-kupu tidak ditangkap sehingga tidak dibuat koleksi dalam kotak."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Warna sayap diamati, bukan dibuat."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tanaman dicatat sebagai tempat kunjungan kupu-kupu, tidak diganti."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [
+        "Pengamatan hewan berulang; fokus masing-masing judul cara tidak mengganggu, judul perubahan cara merekam, dan pencatatan observasi versus dugaan."
+      ],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2014,
+            2099
+          ],
+          "jaccard": 0.12698412698412698
+        },
+        {
+          "codes": [
+            2014,
+            2021
+          ],
+          "jaccard": 0.12307692307692308
+        },
+        {
+          "codes": [
+            2014,
+            2025
+          ],
+          "jaccard": 0.12121212121212122
+        }
+      ]
+    }
+  },
+  {
+    "code": 2015,
+    "reasoning": "Penundaan bola menimbulkan kecewa, lalu permainan tebak gerak memulihkan kegembiraan bersama.",
+    "difficulty_review": "SEDANG: memerlukan perhatian pada pergeseran rencana dan suasana cerita.",
+    "ambiguity_review": "B mencakup hasil akhir dan sarana pengganti; tidak mengandaikan pertandingan jadi dilaksanakan.",
+    "similarity_review": "Adaptasi bermain saat hujan berbeda dari pembagian tugas pentas 2036; konteks perubahan rencana unik dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Pertandingan bola ditunda karena hujan, bukan berlangsung saat hujan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Tebak gerak menggantikan bola sehingga sore tetap menyenangkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Teras balai menjadi tempat bermain, tanpa keterangan atap bocor."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Anak-anak tetap berkumpul gembira, bukan mengakhiri pertemanan."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2015,
+            2020
+          ],
+          "jaccard": 0.11475409836065574
+        },
+        {
+          "codes": [
+            2015,
+            2066
+          ],
+          "jaccard": 0.11267605633802817
+        },
+        {
+          "codes": [
+            2009,
+            2015
+          ],
+          "jaccard": 0.1111111111111111
+        }
+      ]
+    }
+  },
+  {
+    "code": 2016,
+    "reasoning": "Tiruan boleh disentuh untuk pembelajaran, sedangkan koleksi asli tetap dilindungi.",
+    "difficulty_review": "SEDANG: mengintegrasikan dua fungsi dan membedakan dua jenis benda.",
+    "ambiguity_review": "C tepat mempertahankan pemisahan tiruan dan asli.",
+    "similarity_review": "Penyeimbangan pengalaman dan perlindungan berbeda dari lampu-tukik 2037 yang memerlukan evaluasi hasil; tinjauan internal paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Yang bebas disentuh hanya tiruan, bukan semua koleksi asli."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Petugas memberi penjelasan, tidak menjual benda lama."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Pengunjung belajar dengan tiruan sementara benda asli aman di lemari."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Lemari pelindung tetap dipakai untuk koleksi asli."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2016,
+            2091
+          ],
+          "jaccard": 0.11475409836065574
+        },
+        {
+          "codes": [
+            2016,
+            2090
+          ],
+          "jaccard": 0.10526315789473684
+        },
+        {
+          "codes": [
+            2016,
+            2068
+          ],
+          "jaccard": 0.09333333333333334
+        }
+      ]
+    }
+  },
+  {
+    "code": 2017,
+    "reasoning": "Tania memeriksa rumor kepada guru dan petugas sehingga penutupan permanen terkoreksi menjadi pembatasan dua hari.",
+    "difficulty_review": "SEDANG: membedakan rumor dengan informasi terverifikasi.",
+    "ambiguity_review": "D menonjolkan tindakan utama, bukan hanya objek berita kebun.",
+    "similarity_review": "Verifikasi berita berdekatan dengan 2039, tetapi kasus ini lebih langsung dan tidak menuntut penggabungan bukti foto serta asal sampah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kebun hanya tidak boleh dimasuki selama dua hari, bukan selamanya."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Jalan yang diperbaiki hanya setapak di kebun, bukan seluruh kota."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tania bertanya dan menulis, tidak menanam bibit."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Tania menunda penulisan sampai kabar diperiksa melalui sumber terkait."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2017,
+            2100
+          ],
+          "jaccard": 0.14516129032258066
+        },
+        {
+          "codes": [
+            2014,
+            2017
+          ],
+          "jaccard": 0.11428571428571428
+        },
+        {
+          "codes": [
+            2017,
+            2052
+          ],
+          "jaccard": 0.11392405063291139
+        }
+      ]
+    }
+  },
+  {
+    "code": 2018,
+    "reasoning": "Pembesaran huruf, warna jelas, dan penempatan harga membuat menu mudah dibaca pelanggan.",
+    "difficulty_review": "SEDANG: menghubungkan perubahan tampilan dengan berkurangnya kebutuhan bertanya.",
+    "ambiguity_review": "A menyebut manfaat nyata tanpa menyimpulkan perubahan harga.",
+    "similarity_review": "Perbaikan keterbacaan informasi berbeda dari penambahan akses puisi 2024 karena media dan pengguna berbeda; tinjauan paket saja.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Menu yang lebih jelas membantu pelanggan mengetahui makanan dan harga."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Harga diperiksa kebenarannya, bukan dinyatakan turun."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidak ada penjelasan bahan atau langkah resep."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Siswa membantu papan menu; Pak Jalil tetap mengelola dan memeriksa harga."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2018,
+            2021
+          ],
+          "jaccard": 0.13636363636363635
+        },
+        {
+          "codes": [
+            2018,
+            2051
+          ],
+          "jaccard": 0.12162162162162163
+        },
+        {
+          "codes": [
+            2018,
+            2022
+          ],
+          "jaccard": 0.11940298507462686
+        }
+      ]
+    }
+  },
+  {
+    "code": 2019,
+    "reasoning": "Saling menjawab dan bertanya membuat surat bukan hanya laporan diri, melainkan komunikasi timbal balik.",
+    "difficulty_review": "SEDANG: menafsirkan makna perubahan surat yang lebih panjang dan akrab.",
+    "ambiguity_review": "Percakapan dalam B bermakna saling menanggapi melalui tulisan, bukan harus lisan.",
+    "similarity_review": "Keterampilan komunikasi surat berbeda dari pemeriksaan berita 2017 dan representasi karya 2034; tinjauan internal.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Amplop tidak dibahas atau dibuat."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Pertanyaan dan jawaban melalui surat menumbuhkan pertukaran pengalaman."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Surat lebih panjang sebagai hasil interaksi, bukan objek kegiatan menghitung."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Bacaan secara jelas menyebut balasan berikutnya."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2019,
+            2035
+          ],
+          "jaccard": 0.12987012987012986
+        },
+        {
+          "codes": [
+            2019,
+            2040
+          ],
+          "jaccard": 0.12359550561797752
+        },
+        {
+          "codes": [
+            2019,
+            2109
+          ],
+          "jaccard": 0.11290322580645161
+        }
+      ]
+    }
+  },
+  {
+    "code": 2020,
+    "reasoning": "Pengenalan oleh Pak Umar diteruskan anak-anak kepada teman sehingga congklak dimainkan rutin lagi.",
+    "difficulty_review": "SEDANG: menggabungkan cara pewarisan dan hasil keberlanjutan permainan.",
+    "ambiguity_review": "Hidup kembali pada C berarti kembali dimainkan, sesuai akhir teks.",
+    "similarity_review": "Pelestarian permainan berbeda dari pelestarian resep 2022 karena berlangsung melalui pengajaran antarteman, bukan dokumentasi.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Pos ronda hanya tempat bermain; pengecatan tidak disebutkan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Pak Umar mengenalkan permainan, tanpa mengikuti kejuaraan nasional."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Saling mengajari membuat permainan lama kembali dimainkan hampir setiap sore."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Frekuensi bermain justru bertambah menjadi hampir setiap sore."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2015,
+            2020
+          ],
+          "jaccard": 0.11475409836065574
+        },
+        {
+          "codes": [
+            2020,
+            2023
+          ],
+          "jaccard": 0.11475409836065574
+        },
+        {
+          "codes": [
+            2014,
+            2020
+          ],
+          "jaccard": 0.1076923076923077
+        }
+      ]
+    }
+  },
+  {
+    "code": 2021,
+    "reasoning": "Pengamatan porsi tersisa menghasilkan pilihan porsi kecil yang masih boleh ditambah, lalu sisa nasi berkurang.",
+    "difficulty_review": "SEDANG: mengaitkan data awal, solusi, dan batas tidak membatasi yang lapar.",
+    "ambiguity_review": "Fleksibel didukung dua ukuran konsumsi, yakni porsi awal kecil dan kesempatan menambah.",
+    "similarity_review": "Pengurangan sisa makanan berbeda dari pengurangan kemasan 2007 dan kritik ukuran sampah 2032; pembandingan dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Nasi tetap disajikan, hanya porsi awalnya diubah."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Kesempatan menambah merupakan bagian penting solusi, bukan dihapus."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Sisa nasi diamati dan dikurangi, tidak dipakai sebagai hiasan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Porsi yang dapat ditambah mengurangi sisa tanpa membatasi siswa lapar."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2018,
+            2021
+          ],
+          "jaccard": 0.13636363636363635
+        },
+        {
+          "codes": [
+            2021,
+            2063
+          ],
+          "jaccard": 0.125
+        },
+        {
+          "codes": [
+            2021,
+            2073
+          ],
+          "jaccard": 0.12345679012345678
+        }
+      ]
+    }
+  },
+  {
+    "code": 2022,
+    "reasoning": "Foto, ketikan, klarifikasi ukuran, dan pemeriksaan nenek menghasilkan salinan resep terbaca dengan buku asli tetap disimpan.",
+    "difficulty_review": "SEDANG: menentukan tujuan rangkaian dokumentasi, bukan terpaku pada alat kamera.",
+    "ambiguity_review": "A tidak menyiratkan buku asli dibuang dan mencakup upaya menjaga isi resep.",
+    "similarity_review": "Pelestarian resep keluarga berbeda dari kamus daerah 2027 karena objek serta pemeriksaan sumber berbeda; tinjauan internal.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Salinan membantu resep keluarga tetap tersedia dan mudah dibaca."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Teks secara tegas menyatakan buku asli tidak dibuang."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Ukuran yang belum jelas justru ditanyakan agar takaran tepat."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kamera dipakai memotret halaman, bukan membuka toko."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2018,
+            2022
+          ],
+          "jaccard": 0.11940298507462686
+        },
+        {
+          "codes": [
+            2001,
+            2022
+          ],
+          "jaccard": 0.10714285714285714
+        },
+        {
+          "codes": [
+            2022,
+            2033
+          ],
+          "jaccard": 0.08860759493670886
+        }
+      ]
+    }
+  },
+  {
+    "code": 2023,
+    "reasoning": "Informasi masa bertelur dan larangan terbatas membantu perkembangbiakan ikan melalui kerja sama warga dan anak.",
+    "difficulty_review": "SEDANG: memeriksa tujuan, sarana, serta batas ruang dan waktu pada beberapa judul.",
+    "ambiguity_review": "Tiga judul didukung pada tingkat gagasan utama; D ditolak karena memperluas batas secara eksplisit.",
+    "similarity_review": "Perlindungan ikan melalui kesepakatan berbeda dari pengamatan kupu-kupu dan penataan lampu tukik; tinjauan dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Tujuan kesepakatan adalah memberi kesempatan ikan berkembang biak."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Papan menjelaskan ikan serta masa bertelur dan mendukung perlindungannya."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Warga menyepakati aturan dan anak-anak membantu papan serta pengingat."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Larangan hanya pada bagian dangkal selama masa bertelur, bukan semua tempat selamanya."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2023,
+            2090
+          ],
+          "jaccard": 0.12962962962962962
+        },
+        {
+          "codes": [
+            2020,
+            2023
+          ],
+          "jaccard": 0.11475409836065574
+        },
+        {
+          "codes": [
+            2009,
+            2023
+          ],
+          "jaccard": 0.1111111111111111
+        }
+      ]
+    }
+  },
+  {
+    "code": 2024,
+    "reasoning": "Layar teks ditambahkan setelah konsultasi dengan teman yang sulit mendengar, sementara pembacaan bersuara tetap berlangsung.",
+    "difficulty_review": "SEDANG: menilai hubungan penambahan media dengan akses pertunjukan.",
+    "ambiguity_review": "Satu kunci pada MA sah; pilihan penggantian atau penghapusan bertentangan dengan kata tetap.",
+    "similarity_review": "Akses pentas berbeda dari kejelasan papan menu 2018 dan akses taman baca 2033; tinjauan internal paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Layar mendampingi pembaca yang tetap membacakan puisi, bukan menggantikan semuanya."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Teks mengikuti bait dan membuat lebih banyak siswa memahami pertunjukan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Pembacaan bersuara tetap dipertahankan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada lomba pembuatan pengeras suara; alat itu sudah dipakai sebelumnya."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2024,
+            2038
+          ],
+          "jaccard": 0.12345679012345678
+        },
+        {
+          "codes": [
+            2024,
+            2032
+          ],
+          "jaccard": 0.10256410256410256
+        },
+        {
+          "codes": [
+            2024,
+            2030
+          ],
+          "jaccard": 0.0967741935483871
+        }
+      ]
+    }
+  },
+  {
+    "code": 2025,
+    "reasoning": "Kelompok mengoreksi pendekatan bising menjadi menunggu tenang serta merekam dari jauh tanpa mengejar atau memberi makan.",
+    "difficulty_review": "SEDANG: judul harus mengikuti perbaikan perilaku, bukan langkah awal yang gagal.",
+    "ambiguity_review": "D memakai mengamati sebagai kegiatan mengenali burung termasuk merekam suara; selaras dengan jalur pengamatan.",
+    "similarity_review": "Berbeda dari 2014 karena ada kegagalan awal dan perubahan cara merekam; kesamaan etika satwa diakui dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Teks menegaskan rekaman diperoleh tanpa mengejar burung."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Burung tidak diberi makan sebagai pemancing suara."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Perekam dipakai dari jauh setelah kelompok menunggu tenang."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Cara baru menghindari gangguan yang sebelumnya membuat burung menjauh."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [
+        "Pengamatan hewan berulang; fokus masing-masing judul cara tidak mengganggu, judul perubahan cara merekam, dan pencatatan observasi versus dugaan."
+      ],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2025,
+            2089
+          ],
+          "jaccard": 0.12727272727272726
+        },
+        {
+          "codes": [
+            2014,
+            2025
+          ],
+          "jaccard": 0.12121212121212122
+        },
+        {
+          "codes": [
+            2021,
+            2025
+          ],
+          "jaccard": 0.09230769230769231
+        }
+      ]
+    }
+  },
+  {
+    "code": 2026,
+    "reasoning": "Mainan layak ditukar melalui pencatatan, mainan rusak diperbaiki terpisah, dan anak mendapat pilihan tanpa selalu membeli.",
+    "difficulty_review": "SEDANG: menguji aturan kelayakan serta manfaat sistem pertukaran.",
+    "ambiguity_review": "Baru pada A berarti pilihan baru bagi penerima, tidak mengklaim barang baru dari toko.",
+    "similarity_review": "Pertukaran kepemilikan mainan berbeda dari peminjaman tas 2013 yang wajib dikembalikan; tinjauan hanya paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Pertukaran memberi anak pilihan mainan lain yang baru bagi mereka."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Mainan rusak dipisahkan untuk diperbaiki dan tidak langsung ditaruh di rak."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Anak tidak selalu perlu membeli untuk mendapat pilihan bermain lain."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Rak bersama memungkinkan mainan yang masih layak digunakan kembali."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2015,
+            2026
+          ],
+          "jaccard": 0.109375
+        },
+        {
+          "codes": [
+            2026,
+            2097
+          ],
+          "jaccard": 0.1044776119402985
+        },
+        {
+          "codes": [
+            2026,
+            2030
+          ],
+          "jaccard": 0.09375
+        }
+      ]
+    }
+  },
+  {
+    "code": 2027,
+    "reasoning": "Kamus kelas mengumpulkan kata dan variasi makna dari wawancara, dengan tujuan mengenal keragaman tanpa menentukan pemenang.",
+    "difficulty_review": "SEDANG: mempertahankan sikap menerima perbedaan, bukan hanya mengenali bentuk buku.",
+    "ambiguity_review": "A dan B sesuai tujuan serta proses; C dan D bertentangan dengan penjelasan eksplisit.",
+    "similarity_review": "Dokumentasi bahasa keluarga berbeda dari resep 2022 karena variasi makna dipertahankan; pembandingan terbatas paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Kamus menjadi pengingat keragaman bahasa keluarga."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Siswa mewawancarai orang tua lalu mencatat kata dan maknanya."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Buku bukan alat menentukan keluarga atau bahasanya paling benar."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Makna yang berbeda justru dicatat, tidak dihapus."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2009,
+            2027
+          ],
+          "jaccard": 0.1016949152542373
+        },
+        {
+          "codes": [
+            2027,
+            2072
+          ],
+          "jaccard": 0.09473684210526316
+        },
+        {
+          "codes": [
+            2027,
+            2098
+          ],
+          "jaccard": 0.09090909090909091
+        }
+      ]
+    }
+  },
+  {
+    "code": 2028,
+    "reasoning": "Keran yang berhenti saat dilepas dan penyiraman dekat akar mengurangi air terbuang sambil memenuhi kebutuhan tanaman.",
+    "difficulty_review": "SEDANG: menggabungkan perubahan alat dan kebiasaan serta membedakan hemat dari berhenti menyiram.",
+    "ambiguity_review": "C mencakup kedua upaya; tiga judul lain tidak menggambarkan solusi nyata.",
+    "similarity_review": "Fokus efisiensi air berbeda dari jadwal perawatan 2010 dan pertumbuhan kacang 2003; tinjauan internal.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Tanaman tetap memperoleh air yang cukup melalui penyiraman."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reason": "Selang yang terus mengalir adalah masalah yang diperbaiki, bukan inti solusi."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Menyebut keran tekan dan cara menyiram yang bersama-sama menghemat air."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Kebun tetap digunakan berkebun, tidak diubah menjadi kolam."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2028,
+            2114
+          ],
+          "jaccard": 0.125
+        },
+        {
+          "codes": [
+            2010,
+            2028
+          ],
+          "jaccard": 0.10526315789473684
+        },
+        {
+          "codes": [
+            2021,
+            2028
+          ],
+          "jaccard": 0.09090909090909091
+        }
+      ]
+    }
+  },
+  {
+    "code": 2029,
+    "reasoning": "Alat pemasang benang, kesempatan mencoba, dan dukungan teman membuat lebih banyak siswa mampu memperbaiki kancing.",
+    "difficulty_review": "SEDANG: beberapa dukungan perlu disatukan dengan hasil keterampilan.",
+    "ambiguity_review": "A-C sah sebagai sudut pandang proses utama; D meniadakan pendamping yang nyata.",
+    "similarity_review": "Latihan keterampilan berdekatan dengan 2008, tetapi hambatan alat dan pendampingan kelompok berbeda; tinjauan paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Bantuan alat dan pendamping mendukung kemampuan memperbaiki kancing."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Alat bantu tersedia dan siswa diberi waktu mencoba tanpa tergesa."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Siswa yang sudah bisa mendampingi teman hingga lebih banyak yang terampil."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Kegiatan adalah lokakarya dengan pendamping, bukan lomba tanpa pendamping."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2011,
+            2029
+          ],
+          "jaccard": 0.12307692307692308
+        },
+        {
+          "codes": [
+            2029,
+            2106
+          ],
+          "jaccard": 0.10606060606060606
+        },
+        {
+          "codes": [
+            2029,
+            2035
+          ],
+          "jaccard": 0.1038961038961039
+        }
+      ]
+    }
+  },
+  {
+    "code": 2030,
+    "reasoning": "Kardus kuat dipakai sebagai model bangun ruang sebelum akhirnya dikumpulkan untuk daur ulang.",
+    "difficulty_review": "SEDANG: mempertahankan fungsi model dan urutan pemakaian kembali sebelum daur ulang.",
+    "ambiguity_review": "Rumah pada C dinyatakan model; D sengaja mengubahnya menjadi tempat tinggal sehingga tidak setara.",
+    "similarity_review": "Pemanfaatan barang bekas berdekatan dengan 2002, tetapi tujuan model pelajaran dan tahap daur ulang berbeda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Kardus dimanfaatkan lalu didaur ulang, tidak langsung dibakar."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Model rumah digunakan untuk pelajaran bangun ruang."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Mencakup bentuk model dan urutan sebelum kardus didaur ulang."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Yang dibuat hanya model pembelajaran, bukan rumah untuk dihuni."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi rincian/perbandingan/penerapan; sejumlah pengecoh jelas salah sehingga kesulitan aktual bisa lebih rendah.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2030,
+            2106
+          ],
+          "jaccard": 0.13114754098360656
+        },
+        {
+          "codes": [
+            2030,
+            2049
+          ],
+          "jaccard": 0.11475409836065574
+        },
+        {
+          "codes": [
+            2030,
+            2042
+          ],
+          "jaccard": 0.1111111111111111
+        }
+      ]
+    }
+  },
+  {
+    "code": 2031,
+    "reasoning": "Hiasan saja tidak mengubah peminjaman; paket formulir singkat dan bantuan diikuti kenaikan, tetapi efek masing-masing belum dipisahkan.",
+    "difficulty_review": "SULIT: mengintegrasikan perbandingan pekan dan batas atribusi sebab, bukan sekadar memahami teks panjang.",
+    "ambiguity_review": "C menggunakan diikuti, bukan disebabkan satu faktor; kesulitan konseptual layak namun belum diuji empiris pada siswa.",
+    "similarity_review": "Layanan buku sama bidang dengan 2011, tetapi target inferensi atribusi sebab berbeda; tidak mengklaim bebas kemiripan seluruh bank.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Saat hiasan baru ditambahkan pada pekan pertama, peminjam hampir tidak berubah."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Formulir dipersingkat bersamaan dengan bantuan memilih buku, sehingga sebab tunggal belum diketahui."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Kemudahan layanan secara keseluruhan diikuti kenaikan peminjam tanpa mengisolasi faktor."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Teks tidak membuktikan bantuan petugas tanpa pengaruh; efeknya belum dipisahkan."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2031,
+            2114
+          ],
+          "jaccard": 0.12244897959183673
+        },
+        {
+          "codes": [
+            2031,
+            2035
+          ],
+          "jaccard": 0.11627906976744186
+        },
+        {
+          "codes": [
+            2031,
+            2077
+          ],
+          "jaccard": 0.1134020618556701
+        }
+      ]
+    }
+  },
+  {
+    "code": 2032,
+    "reasoning": "Kelas dengan pencegahan sampah dapat menghasilkan sedikit kantong, sehingga ukuran keberhasilan perlu mencakup pencegahan dan kebersihan.",
+    "difficulty_review": "SULIT: menyimpulkan kelemahan indikator dari dua contoh kelas dan menafsirkan perbaikan ukuran.",
+    "ambiguity_review": "D mempertahankan dua komponen; teks tidak meniadakan kebersihan lantai atau lomba.",
+    "similarity_review": "Tema sampah berdekatan dengan 2007, tetapi yang diuji adalah validitas ukuran penilaian; sejajar konsep evaluasi 2040 dengan bukti berbeda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada hukuman bagi Nuri; sedikit kantong justru dijelaskan oleh pencegahan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Panitia berhenti menyamakan banyak kantong dengan keberhasilan terbaik."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Penilaian ditambah, bukan lomba dihapus."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Kebersihan tetap dinilai dan upaya mencegah sampah ikut dihargai."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2032,
+            2036
+          ],
+          "jaccard": 0.1368421052631579
+        },
+        {
+          "codes": [
+            2032,
+            2071
+          ],
+          "jaccard": 0.125
+        },
+        {
+          "codes": [
+            2032,
+            2038
+          ],
+          "jaccard": 0.11458333333333333
+        }
+      ]
+    }
+  },
+  {
+    "code": 2033,
+    "reasoning": "Kunjungan malam anak yang rendah ditafsirkan ulang setelah diketahui hambatan pendampingan, sementara hasil sesi sore belum tersedia.",
+    "difficulty_review": "SULIT: membedakan perilaku teramati dari minat serta membatasi prediksi hasil intervensi.",
+    "ambiguity_review": "A merangkum perubahan pemahaman, tidak menyatakan semua anak memiliki hambatan sama.",
+    "similarity_review": "Berbeda dari 2031 yang membatasi penyebab perubahan angka; soal ini membatasi tafsir angka sebagai minat dan mempertimbangkan akses.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Percakapan keluarga mengungkap hambatan pulang sehingga angka kunjungan tidak cukup menilai minat."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keengganan membaca hanya dugaan awal yang dikoreksi, bukan bukti untuk semua anak."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Hasil sesi sore belum dihitung sehingga kenaikan dua kali tidak diketahui."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Layanan malam bagi orang dewasa secara tegas dipertahankan."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2032,
+            2033
+          ],
+          "jaccard": 0.10869565217391304
+        },
+        {
+          "codes": [
+            2033,
+            2072
+          ],
+          "jaccard": 0.10476190476190476
+        },
+        {
+          "codes": [
+            2031,
+            2033
+          ],
+          "jaccard": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "code": 2034,
+    "reasoning": "Kritik keterwakilan pekerja ditanggapi melalui wawancara dan panel tambahan, bukan penghapusan karya.",
+    "difficulty_review": "SULIT: menginferensikan prinsip mendengar kelompok terlewat dari rangkaian revisi dan penundaan.",
+    "ambiguity_review": "B mengaitkan kisah pasar dengan sumber suara yang ditambahkan; tidak menyiratkan semua pedagang menolak.",
+    "similarity_review": "Komunikasi bersama berbeda dari surat 2019 karena fokus keterwakilan sosial dan revisi karya; tinjauan internal.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Beberapa pedagang menyukai gambar dan lukisan tidak dihapus."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Wawancara pekerja serta panel suara melengkapi kisah pihak yang semula tidak tampak."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Pembukaan ditunda untuk menyelesaikan tambahan, bukan karena warna habis."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Panel ditambahkan sementara lukisan tetap ada, bukan menggantikannya seluruhnya."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2034,
+            2062
+          ],
+          "jaccard": 0.11494252873563218
+        },
+        {
+          "codes": [
+            2034,
+            2038
+          ],
+          "jaccard": 0.11458333333333333
+        },
+        {
+          "codes": [
+            2014,
+            2034
+          ],
+          "jaccard": 0.1125
+        }
+      ]
+    }
+  },
+  {
+    "code": 2035,
+    "reasoning": "Pengukuran awal membedakan permukaan sekaligus waktu; rencana baru menyamakan waktu agar perbandingan lebih dapat dipercaya.",
+    "difficulty_review": "SULIT: menemukan dua faktor yang bercampur dan memahami alasan perbaikan tanpa hasil baru.",
+    "ambiguity_review": "Adil pada C bermakna kondisi perbandingan setara, bukan pernyataan moral tentang permukaan.",
+    "similarity_review": "Pembatasan sebab mirip ranah 2031, tetapi menggunakan rancangan perbandingan pengukuran dan pengendalian waktu yang berbeda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kesimpulan awal masih bermasalah dan tidak membuktikan semua keadaan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Kelompok sepakat melanjutkan pengukuran pada waktu yang sama selama beberapa hari."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Penyamaan waktu memperbaiki perbandingan suhu dua permukaan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Aspal telah diukur pada tengah hari, sehingga bukan permukaan yang tidak dapat diukur."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [
+        "Berulang pada kontrol perbandingan: suhu permukaan, kompos-air, dan bayangan. Tugas judul, evaluasi lintasteks, dan penerapan petunjuk berbeda; bukan duplikasi stimulus."
+      ],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2035,
+            2114
+          ],
+          "jaccard": 0.14583333333333334
+        },
+        {
+          "codes": [
+            2035,
+            2077
+          ],
+          "jaccard": 0.1368421052631579
+        },
+        {
+          "codes": [
+            2019,
+            2035
+          ],
+          "jaccard": 0.12987012987012986
+        }
+      ]
+    }
+  },
+  {
+    "code": 2036,
+    "reasoning": "Daftar cepat terisi mengabaikan cedera serta waktu pulang; pembagian ulang membuat tugas dapat dijalankan meski persiapan lebih lama.",
+    "difficulty_review": "SULIT: mengintegrasikan dua hambatan individu untuk menyimpulkan kualitas kerja sama melampaui kecepatan administrasi.",
+    "ambiguity_review": "D sesuai refleksi ketua; tidak mengklaim kecepatan selalu buruk, hanya tidak cukup sebagai ukuran.",
+    "similarity_review": "Kritik ukuran kecepatan berdekatan dengan 2040, tetapi konteks penyesuaian tugas pada kemampuan dan waktu berbeda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tugas Reni dan Bima semula tidak cocok walaupun daftar sudah terisi."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keberatan menghasilkan pengaturan ulang, bukan kegagalan seluruh pentas."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kelas justru mendengar kondisi dan menyesuaikan tugas, bukan mengabaikan alasan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Pelaksanaan yang memungkinkan bagi semua lebih bermakna daripada daftar yang cepat selesai."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2036,
+            2040
+          ],
+          "jaccard": 0.14563106796116504
+        },
+        {
+          "codes": [
+            2032,
+            2036
+          ],
+          "jaccard": 0.1368421052631579
+        },
+        {
+          "codes": [
+            2036,
+            2072
+          ],
+          "jaccard": 0.11926605504587157
+        }
+      ]
+    }
+  },
+  {
+    "code": 2037,
+    "reasoning": "Penerangan warga dan orientasi tukik saling berbenturan; penyesuaian terarah menjaga keduanya dengan hasil yang masih harus dicatat.",
+    "difficulty_review": "SULIT: menggabungkan dua kepentingan, tindakan parsial, dan ketidakpastian evaluasi pada empat judul.",
+    "ambiguity_review": "A, C, D menyatakan tujuan atau status langkah, bukan menjamin keberhasilan perlindungan.",
+    "similarity_review": "Perlindungan satwa berdekatan dengan 2023 dan 2025, tetapi konflik kebutuhan serta evaluasi belum selesai khas soal ini.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Cahaya diarahkan dan diredupkan di lokasi tertentu sambil mempertahankan penerangan warga."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Persimpangan tetap diterangi dan keselamatan semua tukik belum dibuktikan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Warga tidak memilih pemadaman total, melainkan menyeimbangkan penerangan dan kebutuhan tukik."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Jumlah tukik salah arah baru akan dicatat pada musim berikutnya."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2037,
+            2073
+          ],
+          "jaccard": 0.13
+        },
+        {
+          "codes": [
+            2037,
+            2040
+          ],
+          "jaccard": 0.12380952380952381
+        },
+        {
+          "codes": [
+            2037,
+            2072
+          ],
+          "jaccard": 0.10909090909090909
+        }
+      ]
+    }
+  },
+  {
+    "code": 2038,
+    "reasoning": "Lama tampil dan akses internet memengaruhi kesempatan dilihat; masa tampil setara serta versi cetak memperbaiki dasar pemungutan suara.",
+    "difficulty_review": "SULIT: menghubungkan dua sumber ketimpangan dengan dua solusi dan membedakan popularitas dari mutu.",
+    "ambiguity_review": "B dan D berbicara kesempatan lebih setara, tidak menjamin hasil pemilihan tanpa bias sama sekali.",
+    "similarity_review": "Tema akses berdekatan dengan 2024 dan 2033, tetapi sasaran evaluasi pemilihan cerita dan durasi paparan berbeda.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Jumlah suka dipengaruhi kesempatan tampil; bacaan tidak membuktikan cerita terpopuler paling bermutu."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Penyamaan masa tampil dan pembacaan cetak memperluas kesempatan cerita dibaca sebelum dipilih."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Redaksi tetap melibatkan pembaca dalam pemungutan suara."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Perbaikan akses daring dan cetak dimaksudkan mengurangi pengaruh kesempatan melihat yang berbeda."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2038,
+            2120
+          ],
+          "jaccard": 0.1485148514851485
+        },
+        {
+          "codes": [
+            2024,
+            2038
+          ],
+          "jaccard": 0.12345679012345678
+        },
+        {
+          "codes": [
+            2036,
+            2038
+          ],
+          "jaccard": 0.1188118811881188
+        }
+      ]
+    }
+  },
+  {
+    "code": 2039,
+    "reasoning": "Foto membuktikan keadaan sesaat, catatan membuktikan kerja bakti, dan penjelasan petugas menunjukkan sumber sampah campuran; berita perlu dikoreksi.",
+    "difficulty_review": "SULIT: menilai batas tiga sumber bukti dan menolak generalisasi lintas waktu maupun asal sampah.",
+    "ambiguity_review": "B tidak menyangkal foto atau kerja bakti; tiga pilihan lain masing-masing melampaui bukti berbeda.",
+    "similarity_review": "Verifikasi berita berdekatan dengan 2017, tetapi membutuhkan integrasi foto, catatan waktu, dan sumber campuran; tinjauan dalam paket.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Catatan kerja bakti dua hari sebelumnya membantah klaim tidak pernah; foto hanya menunjukkan keadaan saat itu."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Foto selokan tetap digunakan, sedangkan berita diperbaiki dengan catatan kerja bakti dan keterangan petugas."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Petugas menyebut sebagian sampah berasal dari sekitar selokan, bukan semuanya dari hulu."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Satu catatan kerja bakti tidak membuktikan kebersihan terus-menerus, dan foto menunjukkan selokan penuh sampah saat hujan."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2039,
+            2075
+          ],
+          "jaccard": 0.1368421052631579
+        },
+        {
+          "codes": [
+            2017,
+            2039
+          ],
+          "jaccard": 0.10843373493975904
+        },
+        {
+          "codes": [
+            2039,
+            2047
+          ],
+          "jaccard": 0.10256410256410256
+        }
+      ]
+    }
+  },
+  {
+    "code": 2040,
+    "reasoning": "Latihan cepat pertama menyisakan dua siswa, sedangkan latihan lebih lama dengan pendamping dan hitungan memastikan semua tiba; ukuran keberhasilan dilengkapi.",
+    "difficulty_review": "SULIT: membandingkan dua latihan dan mengintegrasikan waktu, ketercakupan peserta, serta pencatatan keselamatan.",
+    "ambiguity_review": "A-C tidak menolak kecepatan sepenuhnya, melainkan menolak kecepatan sebagai ukuran tunggal; D memakai jaminan yang dibantah teks.",
+    "similarity_review": "Kritik indikator berdekatan dengan 2032 dan 2036, tetapi bukti evakuasi, dua siswa tertinggal, dan prosedur hitung khas soal ini; tidak mengklaim pemeriksaan seluruh bank.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Waktu cepat pada latihan pertama tidak cukup ketika dua siswa tertinggal."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Pendamping dan pengecekan jumlah memastikan semua siswa tiba serta masuk hitungan."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Kelas menambahkan keselamatan seluruh peserta sebagai pasangan ukuran waktu."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Latihan pertama cepat tetapi dua siswa tertinggal, sehingga waktu singkat tidak menjamin semua aman."
+      }
+    ],
+    "corrections": [],
+    "independent_review": {
+      "scope": "Seluruh stimulus, pertanyaan, empat opsi, kunci, clue, pembahasan, dan strategi dibaca pada finalisasi; audit lama bukan satu-satunya dasar.",
+      "key_result": "Kunci dipertahankan setelah dicocokkan kembali dengan bukti stimulus dan tuntutan pertanyaan.",
+      "difficulty": "Target integrasi batas bukti, beberapa syarat, atau transfer prinsip; pengecoh mutlak/tidak masuk akal memudahkan eliminasi. Label target, belum terkalibrasi empiris.",
+      "ambiguity": "Tidak ditemukan alternatif kunci yang sama kuat dalam batas informasi teks. Pada kategori, tidak didukung bukan otomatis fakta dunia nyata salah.",
+      "similarity": [],
+      "textual_neighbors": [
+        {
+          "codes": [
+            2040,
+            2120
+          ],
+          "jaccard": 0.16346153846153846
+        },
+        {
+          "codes": [
+            2036,
+            2040
+          ],
+          "jaccard": 0.14563106796116504
+        },
+        {
+          "codes": [
+            2040,
+            2071
+          ],
+          "jaccard": 0.14414414414414414
+        }
+      ]
+    }
+  }
+]

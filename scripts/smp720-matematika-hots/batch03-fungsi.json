@@ -1,0 +1,1114 @@
+[
+  {
+    "kode": 1521,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Relasi dari A={1,2,3} ke B={a,b} manakah yang merupakan fungsi?",
+    "opsi": [
+      "{(1,a),(2,a),(3,b)}",
+      "{(1,a),(1,b),(2,a),(3,b)}",
+      "{(1,a),(2,b)}",
+      "{(1,a),(3,b)}"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Setiap anggota A harus mempunyai tepat satu pasangan; hanya pilihan A memenuhi.",
+    "auditOpsi": [
+      "Benar: ketiga masukan muncul sekali.",
+      "Salah: 1 mempunyai dua keluaran.",
+      "Salah: 3 belum dipasangkan.",
+      "Salah: 2 belum dipasangkan."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali definisi fungsi.",
+    "signature": "fungsi-pasangan-tepat-satu"
+  },
+  {
+    "kode": 1522,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Fungsi dari {−2,0,3} ke {0,1,4,9} ditentukan oleh f(x)=x². Daerah hasilnya adalah ...",
+    "opsi": [
+      "{−2,0,3}",
+      "{0,1,4,9}",
+      "{0,4,9}",
+      "{4,9}"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Kuadrat ketiga masukan adalah 4,0,9; angka 1 hanya anggota kodomain.",
+    "auditOpsi": [
+      "Salah: ini domain.",
+      "Salah: 1 tidak dicapai.",
+      "Benar: semua keluaran tepat 0,4,9.",
+      "Salah: keluaran 0 hilang."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; menentukan daerah hasil langsung.",
+    "signature": "range-kuadrat-domain-tiga"
+  },
+  {
+    "kode": 1523,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Mesin f(x)=3x−5 menerima masukan −2. Keluarannya adalah ...",
+    "opsi": [
+      "1",
+      "−11",
+      "−1",
+      "11"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "3(−2)−5=−11.",
+    "auditOpsi": [
+      "Salah: −6−5 bukan 1.",
+      "Benar: hasilnya −11.",
+      "Salah: −6−5 bukan −1.",
+      "Salah: tanda hasil negatif."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi langsung.",
+    "signature": "evaluasi-mesin-negatif"
+  },
+  {
+    "kode": 1524,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Relasi 'merupakan faktor dari' menghubungkan {2,3,5} ke {6,10}. Pasangan yang termasuk relasi adalah ...",
+    "opsi": [
+      "(3,10)",
+      "(5,6)",
+      "(2,5)",
+      "(3,6)"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "6 habis dibagi 3; pasangan lain gagal syarat pembagian atau himpunan tujuan.",
+    "auditOpsi": [
+      "Salah: 10 tidak habis dibagi 3.",
+      "Salah: 6 tidak habis dibagi 5.",
+      "Salah: 5 bukan anggota himpunan tujuan.",
+      "Benar: 6=3×2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca relasi faktor.",
+    "signature": "relasi-faktor-pasangan"
+  },
+  {
+    "kode": 1525,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+    "opsi": [
+      "{2,4,6}",
+      "{7,9}",
+      "{2,4,6,7,9}",
+      "{2,7}"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Domain adalah himpunan komponen pertama setiap pasangan, yaitu {2,4,6}; keluaran yang sama tidak mengubah domain.",
+    "auditOpsi": [
+      "Benar: komponen pertama adalah 2, 4, dan 6.",
+      "Salah: {7,9} merupakan range, bukan domain.",
+      "Salah: gabungan komponen pertama dan kedua bukan domain.",
+      "Salah: pasangan pertama bukan himpunan semua masukan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mengidentifikasi domain dari representasi pasangan berurutan.",
+    "signature": "domain-relasi-diskret-komponen-pertama"
+  },
+  {
+    "kode": 1526,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Banyak fungsi dari himpunan dua anggota ke himpunan tiga anggota adalah ...",
+    "opsi": [
+      "6",
+      "8",
+      "9",
+      "3"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Masing-masing dari dua masukan mempunyai tiga pilihan sehingga 3×3=9.",
+    "auditOpsi": [
+      "Salah: 2×3 bukan aturan pilihan independen.",
+      "Salah: 2³ membalik peran himpunan.",
+      "Benar: 3²=9.",
+      "Salah: hanya menghitung pilihan satu masukan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; aturan perkalian sederhana.",
+    "signature": "jumlah-fungsi-dua-ke-tiga"
+  },
+  {
+    "kode": 1527,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Untuk f(x)=|x| dengan domain {−3,−1,1,3}, pilih semua pernyataan benar.",
+    "opsi": [
+      "Daerah hasilnya {1,3}.",
+      "f(−1)=f(1).",
+      "Ada masukan yang memiliki dua keluaran.",
+      "Semua keluaran bernilai negatif."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Nilai mutlak menghasilkan 3,1,1,3. Keluaran sama untuk dua masukan diperbolehkan.",
+    "auditOpsi": [
+      "Benar: hanya 1 dan 3 dicapai.",
+      "Benar: keduanya bernilai 1.",
+      "Salah: setiap masukan tetap satu keluaran.",
+      "Salah: seluruh keluaran positif."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca nilai mutlak dan fungsi.",
+    "signature": "nilai-mutlak-banyak-ke-satu"
+  },
+  {
+    "kode": 1528,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Diberikan tabel x: 0,1,2 dan y: 4,7,10. Pilih rumus yang cocok pada ketiga pasangan.",
+    "opsi": [
+      "y=3x+4",
+      "y=4x+3",
+      "y=4+3x",
+      "y=3(x+4)"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Kenaikan y adalah 3 dan saat x=0 nilainya 4. A dan C adalah rumus identik.",
+    "auditOpsi": [
+      "Benar: menghasilkan 4,7,10.",
+      "Salah: pada x=0 menghasilkan 3.",
+      "Benar: penjumlahan komutatif memberi rumus yang sama.",
+      "Salah: pada x=0 menghasilkan 12."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mencocokkan rumus tabel.",
+    "signature": "tabel-rumus-ekuivalen"
+  },
+  {
+    "kode": 1529,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Fungsi h dari {a,b,c} ke {1,2,3,4} memiliki panah a→2, b→2, c→4. Tentukan Benar/Salah setiap pernyataan.",
+    "opsi": [
+      "Domainnya {a,b,c}.",
+      "Kodomainnya {2,4}.",
+      "Daerah hasilnya {2,4}.",
+      "h(b)=4."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Domain adalah himpunan asal, kodomain seluruh himpunan tujuan, dan hasil hanya yang terkena panah.",
+    "auditOpsi": [
+      "Benar: a,b,c adalah semua masukan.",
+      "Salah: kodomain juga memuat 1 dan 3.",
+      "Benar: hanya 2 dan 4 dicapai.",
+      "Salah: panah b menuju 2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali unsur pemetaan.",
+    "signature": "panah-domain-kodomain-hasil"
+  },
+  {
+    "kode": 1530,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Diberikan g(x)=10−2x. Tentukan Benar/Salah setiap pernyataan.",
+    "opsi": [
+      "g(0)=10.",
+      "g(3)=6.",
+      "g(5)=0.",
+      "g(−1)=8."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Substitusi menghasilkan g(0)=10, g(3)=4, g(5)=0, dan g(−1)=12.",
+    "auditOpsi": [
+      "Benar: 10−0=10.",
+      "Salah: 10−6=4.",
+      "Benar: 10−10=0.",
+      "Salah: 10+2=12."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; evaluasi nilai fungsi.",
+    "signature": "evaluasi-fungsi-menurun"
+  },
+  {
+    "kode": 1531,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Basis data memuat pasangan (1,4),(2,5),(2,7),(3,7). Agar menjadi fungsi dengan domain {1,2,3}, petugas hanya boleh menghapus satu pasangan. Tindakan mana yang pasti berhasil?",
+    "opsi": [
+      "Menghapus (1,4)",
+      "Menghapus (2,5)",
+      "Menghapus (3,7)",
+      "Menghapus sembarang pasangan"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Konflik hanya pada masukan 2. Menghapus salah satu dari dua pasangannya menghilangkan konflik tanpa kehilangan domain.",
+    "auditOpsi": [
+      "Salah: 1 hilang dan konflik 2 tetap.",
+      "Benar: tersisa satu keluaran untuk setiap 1,2,3.",
+      "Salah: 3 hilang dan konflik 2 tetap.",
+      "Salah: menghapus pasangan 1 merupakan contoh kegagalan."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis konflik data dan mengevaluasi perbaikan dengan domain tetap.",
+    "signature": "perbaikan-minimal-data-konflik"
+  },
+  {
+    "kode": 1532,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Siswa menyatakan tabel (0,1),(1,3),(2,5) membuktikan f(x)=2x+1 untuk semua bilangan real, tanpa asumsi bentuk fungsi. Penilaian yang tepat adalah ...",
+    "opsi": [
+      "Benar, tiga titik selalu menentukan semua fungsi.",
+      "Benar, karena selisih keluaran sama.",
+      "Belum terbukti; 2x+1+x(x−1)(x−2) juga cocok tetapi berbeda pada x=3.",
+      "Salah, sebab tidak ada fungsi yang cocok."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Suku tambahan nol pada 0,1,2 tetapi bernilai 6 pada 3. Data terbatas tidak menjamin rumus global tanpa pembatasan jenis fungsi.",
+    "auditOpsi": [
+      "Salah: banyak fungsi dapat melewati tiga titik.",
+      "Salah: selisih pada sampel tidak mengendalikan masukan lain.",
+      "Benar: rumus alternatif memberi 13, bukan 7, pada 3.",
+      "Salah: 2x+1 sendiri cocok."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi validitas generalisasi melalui fungsi tandingan.",
+    "signature": "bukti-tabel-tidak-menjamin-global"
+  },
+  {
+    "kode": 1533,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tarif A untuk x km adalah 8000+2000x rupiah, tarif B adalah 2000+3500x rupiah. Panitia hanya menempuh jarak bulat 1 sampai 6 km dan ingin memilih A hanya saat benar-benar lebih murah. Daftar jarak yang tepat adalah ...",
+    "opsi": [
+      "1,2,3",
+      "4,5,6",
+      "4 saja",
+      "5,6"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "A<B setara 6000<1500x, yakni x>4. Pada 4 km tarif sama sehingga tidak dipilih.",
+    "auditOpsi": [
+      "Salah: pada 1 sampai 3 tarif A lebih mahal.",
+      "Salah: 4 memberikan seri.",
+      "Salah: pada 4 tidak lebih murah.",
+      "Benar: hanya 5 dan 6 memenuhi ketaksamaan ketat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis dua model tarif dengan batas domain dan syarat ketat.",
+    "signature": "tarif-domain-bulat-tanpa-seri"
+  },
+  {
+    "kode": 1534,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Relasi pada bilangan real ditulis y²=x. Dita ingin membatasi nilai y agar setiap x≥0 mempunyai tepat satu pasangan. Pembatasan mana yang berhasil?",
+    "opsi": [
+      "y≥0",
+      "y≠0",
+      "y boleh semua real",
+      "y>0"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Akar nonnegatif tunggal tersedia untuk setiap x≥0. Syarat y>0 justru menghilangkan pasangan x=0.",
+    "auditOpsi": [
+      "Benar: y=√x tunggal dan selalu tersedia.",
+      "Salah: x=0 tidak terlayani, x>0 masih dua pasangan.",
+      "Salah: x=1 memiliki y=1 dan −1.",
+      "Salah: x=0 tidak mempunyai pasangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pembatasan cabang sekaligus keberadaan pasangan di batas domain.",
+    "signature": "cabang-akar-dan-titik-nol"
+  },
+  {
+    "kode": 1535,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tabel suatu fungsi affine f(x)=ax+b memuat (1,5),(3,9),(5,14). Tepat satu keluaran salah. Pemeriksa menyimpulkan keluaran pada x=5 pasti salah. Penilaian terbaik adalah ...",
+    "opsi": [
+      "Pasti benar karena dua baris pertama selalu benar.",
+      "Tidak pasti; setiap pasangan dua baris menentukan affine dan dapat menempatkan kesalahan pada baris sisanya.",
+      "Pasti salah karena baris x=1 harus salah.",
+      "Tak ada perbaikan satu keluaran yang dapat membuat tabel affine."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dua titik berlainan absis menentukan satu affine. Ketiga titik tidak segaris; mempertahankan pasangan mana pun menghasilkan perbaikan berbeda pada titik ketiga.",
+    "auditOpsi": [
+      "Salah: tidak ada jaminan dua baris pertama benar.",
+      "Benar: kemiringan pasangan adalah 2,9/4,5/2 dan berbeda.",
+      "Salah: mempertahankan dua baris pertama memberi kesalahan pada x=5.",
+      "Salah: mengganti 14 menjadi 13 sudah berhasil."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi keunikan diagnosis kesalahan dari data tidak konsisten.",
+    "signature": "tiga-baris-affine-diagnosis-ambigu"
+  },
+  {
+    "kode": 1536,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Enam siswa masing-masing memilih tepat satu dari empat klub. Koordinator ingin pasangan (klub,siswa) setelah arah panah dibalik tetap menjadi fungsi dari keempat klub ke siswa. Kesimpulan yang tepat adalah ...",
+    "opsi": [
+      "Selalu bisa karena semula merupakan fungsi.",
+      "Bisa jika semua siswa memilih klub sama.",
+      "Mustahil: setiap klub harus mempunyai tepat satu siswa sehingga hanya empat siswa dapat dipasangkan.",
+      "Bisa jika semua klub dipilih minimal sekali."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Fungsi balik pada empat klub menuntut tepat satu siswa per klub. Enam siswa tidak dapat menempati empat klub dengan syarat itu.",
+    "auditOpsi": [
+      "Salah: pembalikan dapat memberi banyak keluaran.",
+      "Salah: satu klub akan mempunyai enam keluaran dan tiga klub kosong.",
+      "Benar: kebutuhan tepat satu per klub bertentangan dengan enam siswa.",
+      "Salah: ketercakupan saja tidak mencegah klub berisi dua siswa."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis syarat pembalikan relasi melalui kendala banyak anggota.",
+    "signature": "balik-klub-prinsip-sarang"
+  },
+  {
+    "kode": 1537,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Mesin P menambah 3 lalu mengalikan 2; mesin Q mengalikan 2 lalu menambah 3. Teknisi menduga ada masukan yang membuat hasil keduanya sama. Evaluasi yang benar adalah ...",
+    "opsi": [
+      "Ada, yaitu 0.",
+      "Ada, yaitu −3.",
+      "Ada, yaitu 3.",
+      "Tidak ada, sebab P(x)−Q(x)=3 untuk setiap x."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "P(x)=2x+6 dan Q(x)=2x+3; selisih tetap 3 sehingga tidak pernah sama.",
+    "auditOpsi": [
+      "Salah: pada 0 hasilnya 6 dan 3.",
+      "Salah: pada −3 hasilnya 0 dan −3.",
+      "Salah: pada 3 hasilnya 12 dan 9.",
+      "Benar: selisih konstan tak nol menolak semua masukan."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan urutan operasi dan membuktikan kemustahilan secara umum.",
+    "signature": "urutan-mesin-selisih-invarian"
+  },
+  {
+    "kode": 1538,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Kode kursi f(n)=2n+1 memakai domain n bilangan bulat 1 sampai 20. Petugas menemukan kode 24 dan 25. Diagnosis yang benar adalah ...",
+    "opsi": [
+      "24 tidak sah; 25 sah untuk kursi 12.",
+      "Keduanya sah karena di antara 3 dan 41.",
+      "24 sah untuk kursi 12; 25 tidak sah.",
+      "Keduanya tidak sah karena bukan anggota domain."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Hasil fungsi adalah bilangan ganjil 3 sampai 41. Prapeta 24 adalah 11,5 yang bukan domain, sedangkan 25 berasal dari 12.",
+    "auditOpsi": [
+      "Benar: paritas dan domain terpenuhi hanya oleh 25.",
+      "Salah: berada dalam interval tidak cukup.",
+      "Salah: f(12)=25, bukan 24.",
+      "Salah: kode adalah keluaran, bukan harus anggota domain."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan interval keluaran dan hasil diskret untuk mendeteksi kode tak sah.",
+    "signature": "kode-kursi-paritas-domain"
+  },
+  {
+    "kode": 1539,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sensor S memberi f(t)=t² untuk suhu t∈{−2,−1,0,1,2}. Agar suhu selalu dapat ditentukan unik dari hasil sensor, domain baru harus tetap memuat 0 dan memiliki anggota sebanyak mungkin. Pilihan mana memenuhi?",
+    "opsi": [
+      "{−2,−1,0,1}",
+      "{−2,0,1}",
+      "{−2,−1,0,1,2}",
+      "{0,2}"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dari setiap pasangan ±1 dan ±2 boleh dipilih paling banyak satu, ditambah 0. Maksimum tiga anggota; pilihan B mencapai batas itu dengan keluaran berbeda.",
+    "auditOpsi": [
+      "Salah: −1 dan 1 bertabrakan.",
+      "Benar: hasil 4,0,1 berbeda dan ukuran tiga maksimal.",
+      "Salah: dua pasang suhu menghasilkan keluaran sama.",
+      "Salah: unik tetapi ukurannya belum maksimal."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengoptimalkan pembatasan domain dengan kendala pemulihan masukan unik.",
+    "signature": "sensor-kuadrat-domain-maksimal"
+  },
+  {
+    "kode": 1540,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Harga sebelum pajak x diproses dengan diskon tetap Rp10.000 lalu pajak 10%, sehingga F(x)=1,1(x−10000). Kasir memakai G(x)=1,1x−10000. Strategi koreksi yang berlaku untuk semua x≥10000 adalah ...",
+    "opsi": [
+      "Menambah hasil G sebesar Rp1.000.",
+      "Mengurangi hasil G sebesar Rp10.000.",
+      "Mengurangi hasil G sebesar Rp1.000.",
+      "Tidak perlu koreksi karena rumus ekuivalen."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "F(x)=1,1x−11000, jadi G selalu Rp1.000 lebih tinggi.",
+    "auditOpsi": [
+      "Salah: penambahan memperbesar kesalahan.",
+      "Salah: selisih hanya 1000.",
+      "Benar: G−1000=F untuk seluruh domain.",
+      "Salah: konstanta −11000 berbeda dari −10000."
+    ],
+    "level": "C4",
+    "alasanHots": "Menentukan koreksi universal dari kesalahan komposisi operasi harga.",
+    "signature": "diskon-pajak-koreksi-universal"
+  },
+  {
+    "kode": 1541,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah aplikasi menyimpan f: {a,b,c}→{1,2,3}. Diketahui f(a)≠f(b), f(b)≠f(c), dan semua tiga nilai tujuan harus terpakai. Kesimpulan mana wajib benar?",
+    "opsi": [
+      "f(a)=f(c).",
+      "f(a)=1.",
+      "f(c)=3.",
+      "f(a)≠f(c)."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Tiga masukan harus mencakup tiga keluaran, sehingga tidak boleh ada dua masukan berbagi keluaran. Nilai spesifik tidak ditentukan.",
+    "auditOpsi": [
+      "Salah: akan menyisakan paling banyak dua keluaran.",
+      "Salah: permutasi (2,1,3) memenuhi syarat.",
+      "Salah: permutasi (1,3,2) memenuhi syarat.",
+      "Benar: semua nilai harus berbeda."
+    ],
+    "level": "C4",
+    "alasanHots": "Menarik konsekuensi wajib dari gabungan kendala ketaksamaan dan cakupan.",
+    "signature": "tiga-keluaran-kendala-wajib"
+  },
+  {
+    "kode": 1542,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk menguji apakah relasi 'x lebih kecil dari y' dari A={1,2,3} ke B={2,3,4} merupakan fungsi, bukti penolakan yang paling tepat adalah ...",
+    "opsi": [
+      "Masukan 1 berpasangan dengan 2,3,4 sehingga keluaran tidak tunggal.",
+      "Dua masukan dapat menuju 4 sehingga pasti bukan fungsi.",
+      "Ada sembilan pasangan karena |A|×|B|=9.",
+      "Domain dan kodomain berbeda sehingga tidak mungkin fungsi."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Relasi mempunyai 6 pasangan, tetapi cukup menunjukkan satu masukan dengan beberapa keluaran untuk menolak fungsi.",
+    "auditOpsi": [
+      "Benar: 1<2,1<3,1<4.",
+      "Salah: banyak-ke-satu diperbolehkan.",
+      "Salah: hanya pasangan yang memenuhi x<y dihitung, jumlahnya 6.",
+      "Salah: domain dan kodomain boleh berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih bukti penolakan yang sah sambil membedakan miskonsepsi banyak-ke-satu.",
+    "signature": "bukti-relasi-kurang-dari"
+  },
+  {
+    "kode": 1543,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua calon model adalah p(x)=x+2 dan q(x)=x²+2. Penguji hanya boleh memilih masukan dari {−1,0,1,2}. Pilih semua masukan yang dapat membedakan kedua model melalui satu pengukuran tepat.",
+    "opsi": [
+      "−1",
+      "0",
+      "1",
+      "2"
+    ],
+    "kunci": [
+      "A",
+      "D"
+    ],
+    "pembahasan": "Kedua model sama jika x²=x, yakni x=0 atau 1. Dua masukan lain memberi hasil berbeda.",
+    "auditOpsi": [
+      "Benar: p(−1)=1, q(−1)=3.",
+      "Salah: keduanya 2.",
+      "Salah: keduanya 3.",
+      "Benar: p(2)=4, q(2)=6."
+    ],
+    "level": "C4",
+    "alasanHots": "Merancang eksperimen pembeda model, bukan sekadar mencari satu nilai fungsi.",
+    "signature": "uji-pembeda-linear-kuadrat"
+  },
+  {
+    "kode": 1544,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Pemetaan awal A={1,2,3} ke B={a,b,c} adalah 1→a,2→a,3→b. Satu panah boleh dipindah tujuan tanpa mengganti masukan. Pilih semua perubahan yang membuat setiap anggota B terpakai.",
+    "opsi": [
+      "Ubah 1→a menjadi 1→c.",
+      "Ubah 3→b menjadi 3→c.",
+      "Ubah 2→a menjadi 2→c.",
+      "Ubah 1→a menjadi 1→b."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Harus mengisi c tanpa mengosongkan b. Salah satu panah menuju a dapat dialihkan karena masih ada panah lain ke a.",
+    "auditOpsi": [
+      "Benar: tujuan menjadi c,a,b.",
+      "Salah: b menjadi kosong.",
+      "Benar: tujuan menjadi a,c,b.",
+      "Salah: c tetap kosong."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi perbaikan pemetaan dengan kendala cakupan dan satu perubahan.",
+    "signature": "alih-panah-cakupan-tunggal"
+  },
+  {
+    "kode": 1545,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Rani mengklaim 'jika f(2)=f(5), maka f bukan fungsi'. Pilih semua contoh yang sah untuk membantah klaim itu pada domain real.",
+    "opsi": [
+      "f(x)=7",
+      "f(x)=x",
+      "f(x)=(x−2)(x−5)",
+      "f(x)=2x+1"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Satu keluaran boleh dimiliki beberapa masukan. Fungsi konstan memberi 7 pada keduanya, sedangkan fungsi hasil kali memberi 0 pada keduanya.",
+    "auditOpsi": [
+      "Benar: f(2)=f(5)=7 dan fungsi tetap tunggal.",
+      "Salah: f(2)=2 berbeda dari 5.",
+      "Benar: kedua masukan menghasilkan 0.",
+      "Salah: hasilnya 5 dan 11, tidak memenuhi premis."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih contoh tandingan yang memenuhi premis dan menolak kesimpulan keliru.",
+    "signature": "tandingan-keluaran-sama-fungsi"
+  },
+  {
+    "kode": 1546,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Biaya penyimpanan C(n)=5000+2000n berlaku untuk n bilangan bulat 0 sampai 4. Petugas menerima empat laporan biaya. Pilih semua laporan yang mustahil berasal dari model ini.",
+    "opsi": [
+      "Rp5.000",
+      "Rp10.000",
+      "Rp13.000",
+      "Rp15.000"
+    ],
+    "kunci": [
+      "B",
+      "D"
+    ],
+    "pembahasan": "Daerah hasilnya 5000,7000,9000,11000,13000. Rp10.000 melanggar langkah diskret dan Rp15.000 melanggar batas domain.",
+    "auditOpsi": [
+      "Salah: dicapai saat n=0.",
+      "Benar: memerlukan n=2,5 yang bukan bilangan bulat.",
+      "Salah: dicapai saat n=4.",
+      "Benar: memerlukan n=5 di luar domain."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis dua jenis pelanggaran model: diskret dan batas kapasitas.",
+    "signature": "biaya-laporan-diskret-kapasitas"
+  },
+  {
+    "kode": 1547,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Untuk f(x)=x² pada domain {−2,0,2}, Bima mengusulkan pemulihan masukan dari keluaran. Tentukan Benar/Salah setiap penilaian.",
+    "opsi": [
+      "Keluaran 0 menentukan masukan secara unik.",
+      "Keluaran 4 menentukan masukan secara unik.",
+      "Membuang −2 dari domain membuat semua masukan dapat dipulihkan unik.",
+      "Menambah 3 ke kodomain menghilangkan ambiguitas keluaran 4."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Prapeta 0 hanya 0, sedangkan prapeta 4 adalah ±2. Pembatasan domain dapat menghapus tabrakan; perluasan kodomain tidak mengubah panah.",
+    "auditOpsi": [
+      "Benar: hanya 0²=0.",
+      "Salah: dua masukan menghasilkan 4.",
+      "Benar: sisa domain {0,2} memberi hasil berbeda.",
+      "Salah: panah dari ±2 tetap sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis strategi pemulihan masukan dan membedakan peran domain dengan kodomain.",
+    "signature": "pemulihan-prapeta-kodomain-tidak-menolong"
+  },
+  {
+    "kode": 1548,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Tabel memuat f(1)=4 dan f(3)=8. Tanpa informasi jenis fungsi, tentukan Benar/Salah penilaian berikut.",
+    "opsi": [
+      "Rumus f(x)=2x+2 cocok dengan data.",
+      "Data itu memaksa f(2)=6.",
+      "Jika dinyatakan f affine, f(2)=6 dapat disimpulkan.",
+      "Rumus f(x)=2x+2+(x−1)(x−3) juga cocok dengan data."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Dua titik menentukan affine, tetapi tidak semua fungsi. Suku tambahan nol di 1 dan 3 namun −1 di 2.",
+    "auditOpsi": [
+      "Benar: menghasilkan 4 dan 8.",
+      "Salah: rumus alternatif menghasilkan 5 pada 2.",
+      "Benar: gradiennya 2 dan konstantanya 2.",
+      "Benar: faktor tambahan nol pada kedua titik data."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan kecocokan model dan konsekuensi logis berdasarkan asumsi affine.",
+    "signature": "asumsi-affine-interpolasi-sah"
+  },
+  {
+    "kode": 1549,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Aturan nomor antrean F(n)=3n−1 berlaku untuk n=1,2,...,10. Tentukan Benar/Salah setiap alasan pemeriksa.",
+    "opsi": [
+      "Nomor 20 sah karena berasal dari n=7.",
+      "Nomor 21 sah karena berada antara keluaran terkecil dan terbesar.",
+      "Dua orang dengan n berbeda tidak mungkin memperoleh nomor sama.",
+      "Nomor 32 tidak sah meskipun memenuhi bentuk 3n−1 untuk suatu bilangan bulat."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Hasil adalah 2,5,...,29. Kesamaan 3n−1=3m−1 memaksa n=m. Nomor 32 membutuhkan n=11 yang melampaui batas.",
+    "auditOpsi": [
+      "Benar: 3(7)−1=20.",
+      "Salah: 21 memerlukan n=22/3.",
+      "Benar: koefisien 3 tak nol menjamin keunikan.",
+      "Benar: prapetanya 11, di luar domain."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi validitas kode memakai kongruensi, batas, dan keunikan.",
+    "signature": "antrean-validitas-bukti-injektif"
+  },
+  {
+    "kode": 1550,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Mesin M memberi 2x, lalu mesin N memberi x+5. Teknisi membandingkan N(M(x)) dengan M(N(x)). Tentukan Benar/Salah setiap klaim.",
+    "opsi": [
+      "Urutan M lalu N menghasilkan 2x+5.",
+      "Urutan N lalu M menghasilkan 2x+10.",
+      "Kedua urutan sama hanya saat x=5.",
+      "Mengurangi hasil urutan N lalu M sebesar 5 menyamai urutan M lalu N untuk semua x."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Kedua urutan berselisih tetap 5, bukan berselisih bergantung masukan.",
+    "auditOpsi": [
+      "Benar: N(2x)=2x+5.",
+      "Benar: M(x+5)=2x+10.",
+      "Salah: tidak ada x yang membuat selisih 5 menjadi nol.",
+      "Benar: 2x+10−5=2x+5."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis komposisi serta menguji klaim kesamaan dan koreksi universal.",
+    "signature": "komposisi-dua-urutan-koreksi"
+  },
+  {
+    "kode": 1551,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Empat sensor x=0,1,2,3 melaporkan keluaran 1,3,6,7. Model sebenarnya affine dan tepat satu laporan salah. Strategi diagnosis mana memberikan kesimpulan yang dapat dibuktikan?",
+    "opsi": [
+      "Ambil dua laporan pertama; laporan x=2 pasti salah tanpa memeriksa yang lain.",
+      "Bandingkan garis dari pasangan laporan; satu-satunya garis yang memuat tiga laporan adalah y=2x+1 sehingga laporan x=2 harus 5.",
+      "Rata-ratakan semua kenaikan lalu gunakan hasilnya sebagai model tepat.",
+      "Tidak mungkin memperbaiki hanya satu laporan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Titik pada x=0,1,3 segaris dengan gradien 2. Tiga pilihan tripel lain tidak segaris. Karena tiga laporan benar wajib segaris, laporan x=2 unik salah.",
+    "auditOpsi": [
+      "Salah: dua titik saja belum membuktikan keduanya benar; laporan keempat diperlukan untuk sertifikasi.",
+      "Benar: tiga titik konsisten dan titik (2,6) menyimpang satu.",
+      "Salah: rata-rata kenaikan 2 tidak membuktikan lokasi kesalahan tanpa uji konsistensi.",
+      "Salah: mengganti 6 dengan 5 sudah menghasilkan empat titik segaris."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi strategi diagnosis dan membuktikan keunikan koreksi melalui konsensus tiga titik.",
+    "signature": "sensor-empat-konsensus-affine"
+  },
+  {
+    "kode": 1552,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Fungsi f memetakan {1,2,3,4} ke {a,b,c}, dengan f(1)=f(2) dan ketiga anggota tujuan wajib terpakai. Banyak pemetaan yang memenuhi adalah ... Pilih jawaban beserta alasan yang sah.",
+    "opsi": [
+      "27, karena ada tiga pilihan untuk setiap 1,3,4.",
+      "18, karena 1 dan 2 boleh berbeda.",
+      "3, karena hanya keluaran bersama yang dipilih.",
+      "6, karena keluaran bersama dipilih 3 cara lalu dua keluaran tersisa ditempatkan 2 cara."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Gabungkan 1 dan 2 sebagai satu blok. Tiga blok harus menggunakan tiga keluaran berbeda, sehingga banyaknya 3×2×1=6.",
+    "auditOpsi": [
+      "Salah: 27 juga menghitung pemetaan yang tidak mencakup semua tujuan.",
+      "Salah: melanggar syarat f(1)=f(2) dan hitungan 18 tidak sesuai.",
+      "Salah: urutan dua keluaran tersisa masih mempunyai dua pilihan.",
+      "Benar: tiga blok membentuk permutasi ketiga tujuan."
+    ],
+    "level": "C4",
+    "alasanHots": "Merestrukturisasi kendala kesamaan menjadi blok lalu menerapkan cakupan untuk menghitung.",
+    "signature": "pemetaan-blok-sama-surjektif"
+  },
+  {
+    "kode": 1553,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Mesin affine f(x)=ax+b memenuhi f(f(x))=4x+3 untuk semua real x. Dua teknisi menawarkan f(x)=2x+1 dan f(x)=−2x−3. Penilaian yang lengkap adalah ...",
+    "opsi": [
+      "Keduanya benar dan tidak ada fungsi affine lain.",
+      "Hanya 2x+1 benar karena a harus positif.",
+      "Hanya −2x−3 benar karena b harus negatif.",
+      "Keduanya salah sebab komposisi affine tidak dapat memiliki konstanta 3."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Komposisi memberi a²x+b(a+1). Syarat a²=4 memberi a=±2; masing-masing memaksa b=1 atau −3. Keduanya menghasilkan 4x+3.",
+    "auditOpsi": [
+      "Benar: dua pilihan tanda a menghasilkan tepat dua solusi.",
+      "Salah: a negatif juga berkuadrat 4.",
+      "Salah: b=1 dengan a=2 memenuhi.",
+      "Salah: konstanta komposisi b(a+1) dapat bernilai 3."
+    ],
+    "level": "C5",
+    "alasanHots": "Memeriksa kelengkapan dua model melalui kendala komposisi dan cabang tanda.",
+    "signature": "akar-komposisi-affine-dua-cabang"
+  },
+  {
+    "kode": 1554,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Fungsi affine tak konstan f memetakan himpunan {0,1,2} tepat ke {1,3,5}, tanpa informasi urutan pasangan. Kesimpulan mana lengkap?",
+    "opsi": [
+      "Hanya f(x)=2x+1.",
+      "Ada enam fungsi karena semua permutasi keluaran diperbolehkan.",
+      "Tepat dua fungsi: f(x)=2x+1 dan f(x)=−2x+5.",
+      "Tidak ada fungsi karena kedua himpunan berbeda."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Nilai tengah affine f(1) harus rata-rata f(0) dan f(2). Dari {1,3,5}, hanya 3 merupakan rata-rata dua lainnya. Ujung bisa berurutan naik atau turun.",
+    "auditOpsi": [
+      "Salah: urutan turun juga memenuhi.",
+      "Salah: empat permutasi tidak memiliki beda keluaran tetap.",
+      "Benar: hanya dua urutan aritmetis dengan himpunan hasil itu.",
+      "Salah: perbedaan himpunan bukan penghalang fungsi."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan struktur affine dan pemetaan himpunan tanpa pasangan yang telah ditentukan.",
+    "signature": "affine-citra-himpunan-tanpa-urutan"
+  },
+  {
+    "kode": 1555,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Relasi R pada {1,2,3,4} memuat pasangan (x,y) jika x+y=5 atau x=y. Petugas boleh menghapus pasangan saja agar tersisa fungsi dari seluruh himpunan ke dirinya dengan semua keluaran berbeda. Banyak hasil fungsi berbeda yang dapat diperoleh adalah ...",
+    "opsi": [
+      "16",
+      "4",
+      "2",
+      "1"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Untuk blok {1,4}, pilihan bijektif hanya keduanya tetap atau keduanya saling bertukar; pilihan campuran membuat keluaran sama. Blok {2,3} juga dua pilihan. Total 2×2=4.",
+    "auditOpsi": [
+      "Salah: 2⁴ menghitung fungsi yang keluarannya bertabrakan.",
+      "Benar: dua pilihan independen pada masing-masing dari dua blok.",
+      "Salah: melupakan pilihan independen blok kedua.",
+      "Salah: identitas bukan satu-satunya hasil; pembalikan penuh juga sah."
+    ],
+    "level": "C4",
+    "alasanHots": "Memecah relasi menjadi blok dan menyaring pilihan dengan kendala keunikan keluaran.",
+    "signature": "relasi-diagonal-antidiagonal-blok"
+  },
+  {
+    "kode": 1556,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Model laba L(x)=−(x−4)²+9 berlaku untuk jumlah produksi bulat x dari 0 sampai 8. Manajer menuntut laba minimal 5 dan memilih domain terbesar agar setiap laba dalam hasil baru menunjukkan tepat satu jumlah produksi. Ukuran maksimum domain tersebut adalah ...",
+    "opsi": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Syarat laba memberi x=2,3,4,5,6 dengan laba 5,8,9,8,5. Hanya tiga laba berbeda, maka paling banyak tiga masukan; contoh {2,3,4} mencapainya.",
+    "auditOpsi": [
+      "Salah: lima masukan layak tetapi dua pasangan mempunyai laba sama.",
+      "Salah: tiga masukan dengan laba berbeda masih mungkin.",
+      "Salah: hanya tersedia tiga nilai laba yang memenuhi batas.",
+      "Benar: batas tiga tercapai oleh {2,3,4}."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengoptimalkan domain di bawah kendala laba dan pemulihan unik, dengan bukti batas atas serta konstruksi.",
+    "signature": "laba-domain-injektif-ambang"
+  },
+  {
+    "kode": 1557,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Fungsi f:{1,2,3}→{1,2,3} memenuhi f(f(x))=x untuk setiap x. Pilih semua daftar [f(1),f(2),f(3)] yang mungkin.",
+    "opsi": [
+      "[1,2,3]",
+      "[2,3,1]",
+      "[2,1,3]",
+      "[3,3,1]"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Syarat dua kali penerapan kembali ke masukan dipenuhi identitas dan pertukaran 1 dengan 2. Siklus panjang tiga tidak kembali setelah dua langkah; daftar dengan keluaran berulang juga gagal.",
+    "auditOpsi": [
+      "Benar: identitas dua kali tetap x.",
+      "Salah: f(f(1))=3, bukan 1.",
+      "Benar: pertukaran dua anggota pulih setelah dua langkah.",
+      "Salah: f(f(2))=f(3)=1, bukan 2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis struktur siklus dan ketergantungan nilai komposisi pada domain hingga.",
+    "signature": "involusi-domain-tiga-siklus"
+  },
+  {
+    "kode": 1558,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Dua rumus P(x)=(x²−1)/(x−1) dengan domain real kecuali 1 dan Q(x)=x+1 dengan domain seluruh real dibandingkan. Pilih semua penilaian yang benar.",
+    "opsi": [
+      "P dan Q merupakan fungsi yang sama termasuk domainnya.",
+      "Pada setiap masukan domain P, keluaran P dan Q sama.",
+      "Menetapkan P(1)=2 menghasilkan perluasan fungsi yang sama dengan Q.",
+      "P(1)=0 karena pembilangnya nol."
+    ],
+    "kunci": [
+      "B",
+      "C"
+    ],
+    "pembahasan": "Penyederhanaan menjadi x+1 sah hanya jika x≠1. Kesamaan fungsi memerlukan domain sama; lubang pada 1 dapat diisi nilai 2 untuk membentuk Q.",
+    "auditOpsi": [
+      "Salah: domain berbeda.",
+      "Benar: faktor x−1 dapat dicoret untuk x≠1.",
+      "Benar: satu-satunya masukan yang kurang diisi dengan Q(1)=2.",
+      "Salah: bentuk 0/0 tidak terdefinisi."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kesetaraan fungsi dengan memperhatikan domain dan perluasan setelah pencoretan faktor.",
+    "signature": "fungsi-rasional-lubang-ekuivalensi"
+  },
+  {
+    "kode": 1559,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Suatu fungsi f dari himpunan A ke A memenuhi f(f(x))=x untuk semua x∈A. Tentukan Benar/Salah setiap kesimpulan beserta alasan yang dinyatakan.",
+    "opsi": [
+      "Jika f(u)=f(v), menerapkan f lagi membuktikan u=v.",
+      "Setiap y∈A tercapai, sebab y=f(f(y)).",
+      "Pasti f(x)=x untuk seluruh x.",
+      "Jika A memiliki lima anggota, setidaknya satu anggota harus dipetakan ke dirinya sendiri."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Komposisi identitas menjamin satu-satu dan mencakup seluruh A. Anggota yang tidak tetap harus berpasangan saling bertukar; jumlah ganjil tidak dapat habis menjadi pasangan.",
+    "auditOpsi": [
+      "Benar: f(f(u))=u dan f(f(v))=v.",
+      "Benar: f(y) adalah prapeta bagi y.",
+      "Salah: pertukaran dua anggota memberi contoh bukan identitas.",
+      "Benar: lima dikurangi kelompok dua-dua menyisakan paling sedikit satu titik tetap."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai bukti umum, membangun tandingan, dan memakai paritas struktur pertukaran.",
+    "signature": "involusi-bukti-injektif-surjektif-paritas"
+  },
+  {
+    "kode": 1560,
+    "topik": "Relasi dan fungsi",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Kartu akses bernomor x∈{0,1,2,3,4,5} dienkripsi menjadi E(x), sisa pembagian 2x oleh 6. Petugas ingin memulihkan nomor kartu secara unik. Tentukan Benar/Salah setiap analisis.",
+    "opsi": [
+      "Domain penuh tidak dapat dipulihkan unik karena E(0)=E(3).",
+      "Mengganti kodomain menjadi {0,2,4} saja membuat pemulihan domain penuh menjadi unik.",
+      "Domain {0,1,2} memungkinkan pemulihan unik.",
+      "Tidak ada domain beranggota empat yang memungkinkan pemulihan unik."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Keluaran berturut-turut 0,2,4,0,2,4. Ada tiga kelas tabrakan {0,3},{1,4},{2,5}; paling banyak satu wakil tiap kelas dapat dipakai.",
+    "auditOpsi": [
+      "Benar: keduanya bersisa 0.",
+      "Salah: perubahan kodomain tidak mengubah tabrakan panah.",
+      "Benar: keluaran 0,2,4 berbeda.",
+      "Benar: empat masukan ke tiga keluaran pasti bertabrakan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis enkripsi modular, menilai perbaikan, dan membuktikan batas kapasitas domain unik.",
+    "signature": "enkripsi-modular-kelas-tabrakan"
+  }
+]

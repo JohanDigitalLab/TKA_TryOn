@@ -1,0 +1,1719 @@
+{
+  "tanggal": "2026-12-01",
+  "status": "LULUS_AUDIT_INTERNAL_SETELAH_REVISI",
+  "lingkup": "40 soal individual, 80 bacaan, 160 opsi; penulisan soal bukan hasil generator template.",
+  "ringkasan": {
+    "jumlah_soal": 40,
+    "jumlah_bacaan": 80,
+    "stimulus_unik": 40,
+    "bacaan_unik": 80,
+    "jumlah_opsi": 160,
+    "hots": 30,
+    "cognitive_level": {
+      "C2": 10,
+      "C5": 27,
+      "C4": 3
+    },
+    "distribusi": {
+      "MUDAH": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      },
+      "SEDANG": {
+        "PG_TUNGGAL": 12,
+        "PGK_MA": 4,
+        "PGK_KATEGORI": 4
+      },
+      "SULIT": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    },
+    "minimum_kata_per_bacaan": 30,
+    "kesalahan_struktur": [],
+    "kesamaan_bacaan_utuh_dengan_group_part_lokal": []
+  },
+  "revisi": [
+    {
+      "nomor": 18,
+      "sebelum": "Puisi empat larik terlalu ringkas untuk kebutuhan stimulus.",
+      "sesudah": "Diperluas menjadi delapan larik dengan hambatan, dialog tetangga, dan tindakan berulang; inferensi tetap belum berhasil secara pasti."
+    },
+    {
+      "nomor": 19,
+      "sebelum": "Istilah ditimbang tidak selaras dengan hitungan karung dan ukuran yang berbeda.",
+      "sesudah": "Diperjelas karung dihitung tanpa ditimbang atau diperiksa isinya."
+    },
+    {
+      "nomor": 10,
+      "sebelum": "Puisi empat larik 19 kata.",
+      "sesudah": "Diperluas menjadi delapan larik suasana kepulangan; tidak menambahkan teknisi atau jumlah lampu sehingga kunci tetap."
+    }
+  ],
+  "variasi": {
+    "ma_dua_jawaban": [
+      7,
+      23,
+      25,
+      38
+    ],
+    "ma_tiga_jawaban": [
+      8,
+      24,
+      26,
+      37
+    ],
+    "kategori": "Dua label setiap soal; rasio 3:1, 1:3, dan 2:2 tersedia."
+  },
+  "telaah_individual": [
+    {
+      "nomor": 1,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; membandingkan dua informasi eksplisit.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Perbandingan langsung dua rincian masih C2.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Gerabah melalui telepon, anyaman di balai desa.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Saluran kedua kelas tertukar.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Gerabah di balai desa, anyaman melalui telepon.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Tempat dalam A dan saluran dalam B cocok.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kedua kelas menerima pendaftaran melalui telepon.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Telepon hanya disebut dalam B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kedua kelas meminta peserta mendaftar di balai desa.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Balai desa hanya menjadi lokasi pendaftaran A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; mengenali tujuan teks yang jelas.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Identifikasi fungsi komunikatif dasar termasuk C2.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "A memberi aturan, B menceritakan pengalaman.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tujuan A dan B terbalik.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "A dan B sama-sama menjual perjalanan.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tidak ada penawaran harga atau penjualan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "A menceritakan pengalaman, B memberi petunjuk kunjungan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Pengalaman pribadi dan petunjuk pengunjung terwakili.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "A menjelaskan mesin, B menggambarkan matahari.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Mesin dan matahari bukan tujuan utama masing-masing teks.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; mengenali kesamaan informasi langsung.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Kesamaan eksplisit tidak menuntut evaluasi bukti.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menanam sayuran dalam wadah untuk dimanfaatkan sebagai makanan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Wadah, sayuran, dan pemanfaatan makanan muncul pada keduanya.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Memanen seluruh tanaman tepat setelah tiga minggu.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tiga minggu hanya ada pada A dan panennya sebagian.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menjual sayuran kepada semua keluarga di kampung.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tidak ada kegiatan penjualan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menggunakan lahan luas untuk percobaan pertanian.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B justru menyebut halaman sempit.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 4,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; mencocokkan tindakan eksplisit dua tokoh.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Kesamaan tindakan dapat dipahami tanpa inferensi kompleks.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menyimpan temuan untuk dibawa pulang.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Keduanya justru menyerahkan temuan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menunggu pemilik di lapangan sampai malam.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tidak ada tokoh menunggu sampai malam.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengabaikan barang karena harus segera pulang.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Nisa tetap berbalik meskipun ingin pulang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menyerahkan barang temuan ke tempat yang dapat membantu pemilik.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Pos dan ruang guru menjadi tempat penyerahan yang membantu pencarian.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 5,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; membedakan struktur yang tampak langsung.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Pengenalan struktur prosedur dan paparan masih C2.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "A menguraikan ciri tanaman, B menceritakan liburan.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Ciri tanaman ada pada B, tanpa cerita liburan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "A menyajikan langkah pembuatan, B menjelaskan ciri dan pemanfaatan tanaman.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Urutan prosedural A berbeda dari paparan B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "A dan B sama-sama menyusun urutan memasak.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B tidak mengurutkan kegiatan memasak.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "A berisi percakapan, B berisi larik puisi.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tidak ada dialog ataupun bait dalam keduanya.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 6,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; mengenali ungkapan evaluatif eksplisit.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Menemukan penilaian eksplisit termasuk C2.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hanya B, karena menyebut dua saudara.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tokoh dua saudara merupakan unsur cerita, bukan penilaian.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Keduanya, karena sama-sama menyebut perjalanan.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kesamaan topik perjalanan tidak membuat sinopsis evaluatif.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Hanya A, karena menilai ilustrasi dan dialog.",
+          "hasil": "Benar",
+          "alasan_spesifik": "A menyatakan kelebihan dan kelemahan buku.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak satu pun, karena keduanya bukan cerita lengkap.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Penilaian tidak mensyaratkan penyajian cerita lengkap.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 7,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; memadankan dua rincian eksplisit.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Jawaban majemuk tidak meningkatkan operasi literal menjadi HOTS.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Peserta diminta membawa buku catatan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Buku catatan disebut dalam A dan B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kedua kegiatan berlangsung malam hari.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B berlangsung Minggu pagi.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tersedia kegiatan atau tempat pengganti saat cuaca tidak mendukung.",
+          "hasil": "Benar",
+          "alasan_spesifik": "A beralih ke kelas, B ke rumah kaca.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Semua peserta wajib membawa jaket.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Jaket hanya diminta dalam A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 8,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; membandingkan cakupan layanan yang dinyatakan langsung.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Tiga jawaban benar tetap didasarkan pada pemahaman C2.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Layanan A berkaitan dengan sepeda, layanan B dengan pakaian.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Sepeda pada A dan jahitan pakaian pada B disebut jelas.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Keduanya menyediakan bantuan tertentu tanpa biaya.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Pemeriksaan rem dan perbaikan jahitan lepas gratis.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Keduanya membagikan nomor antrean di lokasi layanan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Meja petugas dan pintu aula berada di lokasi kegiatan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Semua bahan dan suku cadang pada keduanya gratis.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Suku cadang A serta bahan tambahan B dibayar.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 9,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; klasifikasi kecocokan informasi eksplisit.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Rasio 3:1 tidak mengubah klasifikasi literal menjadi HOTS.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kedua lokakarya berlangsung pada siang hari.",
+          "hasil": "Sesuai",
+          "alasan_spesifik": "Kata siang muncul di kedua jadwal.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kedua tempat menyediakan media untuk latihan.",
+          "hasil": "Sesuai",
+          "alasan_spesifik": "A menyediakan kain dan B menyediakan kertas.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Hasil latihan pada kedua kegiatan boleh dibawa pulang.",
+          "hasil": "Sesuai",
+          "alasan_spesifik": "Keduanya mengizinkan membawa hasil setelah tahap akhir.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kedua kegiatan dijadwalkan pada hari Rabu.",
+          "hasil": "Tidak sesuai",
+          "alasan_spesifik": "B berlangsung Sabtu, bukan Rabu.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 10,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Bukan HOTS; mengenali bentuk serta letak rincian.",
+      "keputusan_hots": "C2; tidak diklaim HOTS",
+      "telaah": "Pembedaan bentuk dasar dan rincian langsung berada pada C2.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Keduanya menyajikan laporan pemasangan lampu dengan jumlah pasti.",
+          "hasil": "Tidak sesuai",
+          "alasan_spesifik": "Jumlah pasti tiga lampu hanya diberikan B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "A berbentuk larik puitis, sedangkan B berupa berita kegiatan warga.",
+          "hasil": "Sesuai",
+          "alasan_spesifik": "Bentuk larik A berbeda dari paragraf berita B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "B memakai rumah yang membuka pintu sebagai gambaran suasana.",
+          "hasil": "Tidak sesuai",
+          "alasan_spesifik": "Gambaran rumah membuka pintu terdapat pada A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "A menyebut teknisi memeriksa kabel sebelum lampu dipasang.",
+          "hasil": "Tidak sesuai",
+          "alasan_spesifik": "Pemeriksaan teknisi ada di B, bukan A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 11,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menguji kecukupan indikator A dengan faktor alternatif B untuk menilai klaim universal.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Jawaban membutuhkan integrasi kenaikan porsi, perubahan akses, dan batas pengukuran, bukan mengambil satu angka.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kenaikan penjualan membuktikan seluruh siswa menyukai menu baru.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Mengabaikan faktor kupon dan cakupan kata semua.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menu baru pasti tidak disukai karena ada pembagian kupon.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B melemahkan kepastian suka, bukan membuktikan tidak suka.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Simpulan terlalu luas karena pembelian dapat dipengaruhi kupon dan tutupnya warung.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Memakai bukti B untuk membatasi klaim A tanpa membaliknya secara berlebihan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "B tidak relevan sebab selera selalu dapat diketahui dari jumlah porsi.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Menyamakan pembelian dengan selera justru masalah penalaran A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 12,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menganalisis hubungan perspektif kebutuhan duduk dan akses bergerak.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa harus membedakan pelengkapan argumen dari pertentangan dengan menimbang pengakuan dan keberatan B.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "B melengkapi dukungan A dengan syarat akses bagi pengguna lain.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Pengakuan manfaat B dan masalah lintasan memperluas perspektif A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "B menolak seluruh manfaat bangku yang dikemukakan A.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Frasa bangku memang membantu membantah penolakan total.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "A dan B berselisih tentang biaya layar informasi.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B tidak membahas biaya layar.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya sepakat bangku harus dibongkar di semua halte.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tidak ada usulan pembongkaran menyeluruh.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 13,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi klaim sebab tunggal melalui variabel pengganggu dari bacaan pembanding.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Operasinya menilai validitas penjelasan kausal lintas sumber dan memilih rumusan dengan cakupan tepat.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kompos Tidak Memiliki Hubungan Apa Pun dengan Panen Cabai.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kelemahan uji tidak membuktikan kompos sama sekali tak berhubungan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Penyiraman Terbukti Menjadi Satu-satunya Penentu Panen.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Data juga belum memisahkan pengaruh air dari kompos.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Waktu Panen Sama Menjamin Percobaan Kompos Adil.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kesamaan hari panen tidak meniadakan perbedaan penyiraman.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Petak Berkompos Berhasil Lebih Banyak, Pengaruh Air Belum Dipisahkan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Memisahkan temuan hasil dari ketidakpastian penyebab.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 14,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi inferensi watak dengan membandingkan bukti sosial dan keluarga.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa menimbang bukti tandingan dan derajat kepastian interpretasi, bukan mencari sifat yang disebut langsung.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tepat, sebab tidak berfoto selalu berarti meremehkan orang lain.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Mengubah tindakan tunggal menjadi arti yang selalu sama.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Terlalu pasti; tindakan di rumah membuka kemungkinan tanggung jawab lain yang diabaikan B.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Mempertimbangkan bukti keluarga tanpa memastikan motif yang tidak dituturkan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Salah seluruhnya karena Bima pasti membenci lomba sekolah.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kebencian terhadap lomba juga tidak dibuktikan A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak dapat dinilai karena cerita tidak memuat tindakan tokoh.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "A memuat beberapa tindakan yang dapat dipakai menguji tafsiran.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 15,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengidentifikasi kebutuhan bukti yang memisahkan kunjungan administratif dan olahraga.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Pemilihan bukti didasarkan pada cacat indikator yang terungkap setelah dua sumber diintegrasikan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Warna seragam petugas yang menjaga pintu taman.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Warna seragam tidak mengukur tujuan kunjungan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Jumlah pohon yang tumbuh di sekitar aula.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Jumlah pohon tidak memisahkan penyebab kenaikan hitungan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jumlah pengunjung unik yang datang untuk berolahraga sebelum dan sesudah jalur dibuka.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Ukuran ini langsung menguji sasaran olahraga sambil menghindari penghitungan berulang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Nama seluruh warga yang menghadiri pembagian dokumen.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Nama saja tidak menunjukkan tujuan olahraga atau perubahan antarbulan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 16,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menilai alternatif dengan mengintegrasikan kecepatan, biaya, dan pemerataan akses.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Tidak ada rekomendasi gabungan yang disebut langsung; siswa mengevaluasi konsekuensi lintas perspektif.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Memakai laman untuk berita cepat dan menyediakan ringkasan cetak yang dapat dibaca bergantian.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Menggunakan kelebihan masing-masing serta menjawab hambatan akses dan biaya.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menghapus cetak karena semua siswa dapat mengakses laman di rumah.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B justru menyebut sebagian siswa tidak memiliki internet di rumah.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menerbitkan cetak setiap jam tanpa mempertimbangkan biaya.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Biaya dan keterbatasan penerbitan A diabaikan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menghentikan laman karena berita cepat tidak memiliki kegunaan.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B memberi alasan nyata bagi pembaruan cepat; penghentian tidak berimbang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 17,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Membandingkan cakupan sampel dan populasi untuk menilai klaim kepastian.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa menilai jangkauan bukti, bukan sekadar mengingat jumlah peserta.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jumlah 18 peserta berarti pelatihan pasti gagal.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "18 dari 20 tidak menunjukkan kegagalan total.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Remaja tidak mungkin memperoleh manfaat latihan berbicara.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B tidak menolak kemungkinan manfaat latihan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Anggota klub debat selalu takut kepada penonton.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Ketakutan semua anggota debat tidak dinyatakan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kelompok sukarelawan berpengalaman tidak cukup mewakili setiap remaja.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Menunjukkan ketidakselarasan sampel khusus dan klaim untuk semua remaja.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 18,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menguji interpretasi keberhasilan mutlak terhadap penanda konsesi dan kemungkinan dalam puisi.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Analisis hubungan antarkata dipakai mengevaluasi tafsiran sumber kedua, bukan hanya mengenali majas.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "B tepat karena setiap benih pasti langsung tumbuh menjadi pohon.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Mengubah kemungkinan pertumbuhan menjadi kepastian segera.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "B mengabaikan kata meski dan barangkali yang menandai hambatan serta ketidakpastian.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Mendasarkan kritik pada dua penanda yang bertentangan dengan tafsiran B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "B keliru sebab puisi melarang pembaca menafsirkan benih secara kiasan.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Puisi tetap dapat ditafsirkan secara kiasan; masalahnya kecocokan bukti.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "B tepat karena setetes air menjamin semua batu menjadi subur.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Air yang sedikit tidak menjadi jaminan perubahan batu.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 19,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengintegrasikan cakupan pencatatan dan ketidaksetaraan satuan untuk membatasi inferensi kuantitatif.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa harus mengurai indikator, cakupan, dan satuan dari dua sumber sebelum menyimpulkan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Seluruh sampah sekolah pasti bertambah empat puluh persen.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tidak ada dasar menghitung kenaikan total empat puluh persen.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Tempat pemilahan tidak pernah memengaruhi sampah campuran.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "A tetap menunjukkan penurunan hitungan karung campuran.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Karung campuran berkurang, tetapi penurunan total sampah sekolah belum dapat dipastikan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Mempertahankan temuan terbatas dan menolak perluasan yang belum didukung.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Empat karung terpisah membuktikan semua sampah telah didaur ulang.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Dikumpulkan terpisah tidak sama dengan sudah didaur ulang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 20,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi kelayakan solusi dengan mempertemukan target latihan dan kendala partisipasi.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Jawaban merupakan evaluasi alternatif kebijakan berdasarkan dua kepentingan, bukan penyalinan jadwal.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Membahas latihan inti singkat dan sesi Jumat lebih panjang sambil memeriksa kebutuhan anggota lain.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Menampung tujuan A dan alternatif B tanpa menganggap jadwal satu orang pasti cocok bagi semua.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menolak semua latihan karena satu anggota memiliki hambatan transportasi.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Hambatan jadwal tidak menuntut penghentian semua latihan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menganggap pengirim pesan tidak peduli pada keberhasilan pentas.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B justru menyatakan keinginan pentas berhasil.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menetapkan pukul lima setiap hari karena keberhasilan satu kelompok berlaku bagi semua.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Mengabaikan batas bus dan menggeneralisasi keberhasilan kelompok lain.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 21,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menganalisis kesamaan respons makna dan perbedaan kriteria kenikmatan menonton.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa mengurai penilaian menjadi dua dimensi agar tidak keliru menyebut kedua ulasan sepenuhnya bertentangan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Keduanya menolak adegan dermaga, tetapi berbeda tentang nama tokoh.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B tidak menolak makna dermaga; nama tokoh tidak dibandingkan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "A menilai film cepat, B menilai film lambat.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "A juga mengakui alur lambat.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "B tidak memahami kesepian yang dipuji A.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B secara jelas memahami kesepian tanpa penjelasan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya menangkap kesepian melalui adegan sunyi, tetapi berbeda dalam menikmati tempo lambat.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Memisahkan kesepakatan tentang efek dengan perbedaan preferensi tempo.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 22,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi kesesuaian konteks waktu dan tujuan perjalanan dengan klaim perubahan moda.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Evaluasi memerlukan pencocokan jenis data dan klaim, bukan sekadar mengetahui jumlah pesepeda.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pakaian olahraga membuktikan semua pesepeda tidak pernah bekerja.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Pakaian olahraga tidak menentukan status pekerjaan seseorang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pengamatan rekreasi akhir pekan tidak langsung mengukur perubahan perjalanan kerja.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Mengidentifikasi lompatan dari rekreasi ke perjalanan kerja.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Penghitungan dua jam pasti menghasilkan angka palsu.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Durasi terbatas membatasi cakupan, bukan membuktikan pemalsuan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jalur bercat tidak mungkin dipakai pada hari kerja.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Tidak ada larangan atau ketidakmungkinan pemakaian hari kerja.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 23,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menilai usulan publikasi dengan menyeimbangkan manfaat sejarah dan risiko data pribadi.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Setiap pilihan diuji terhadap hubungan tujuan, risiko, dan mitigasi dalam dua sumber.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Manfaat akses dalam A dapat dipertahankan sambil menyamarkan rincian pribadi.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Menggabungkan tujuan A dengan perlindungan yang ditawarkan B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Usia foto dengan sendirinya membuktikan semua alamat aman disebarkan.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B justru menolak anggapan bahwa informasi pribadi otomatis aman.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pemeriksaan isi foto diperlukan karena A memuat informasi di luar peristiwa sejarah.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Alamat merupakan contoh informasi tambahan yang perlu diperiksa.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Saran B mewajibkan penghancuran seluruh arsip sekolah.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B menyarankan pengolahan dan pertimbangan izin, bukan penghancuran.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 24,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menguji inferensi kausal melalui seleksi kelompok, kegiatan tambahan, dan absennya kondisi awal.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Tiga keputusan benar menilai kekuatan bukti, bukan mengambil tiga fakta dari satu paragraf.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Perbedaan nilai belum memisahkan pengaruh latihan aplikasi dan kegiatan belajar lain.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Klub dan bacaan rumah merupakan faktor yang belum dipisahkan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Nilai awal diperlukan untuk memeriksa apakah kelompok sudah berbeda sejak awal.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Tanpa nilai awal, keunggulan sebelum pemakaian tidak diketahui.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kata satu-satunya pada A melampaui rancangan pengamatan yang dijelaskan B.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Klaim eksklusif tidak ditopang pengamatan tanpa kontrol tersebut.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "B membuktikan aplikasi sama sekali tidak dapat membantu kosakata.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Ketiadaan bukti sebab tunggal bukan bukti ketiadaan manfaat.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 25,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi atribusi niat dengan bukti urutan tindakan dan ekspresi tokoh.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa membedakan bukti tindakan, motif yang mungkin, dan motif yang dipastikan tanpa dasar.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Wajah tegang dan permintaan maaf tidak cocok dengan gambaran tanpa kegugupan atau masalah hubungan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Dua rincian ini melemahkan gambaran serba tenang dan merendahkan teknisi.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Keberhasilan beradaptasi membuktikan Dara pasti merusak alat sejak awal.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Berhasil merespons tidak membuktikan menyebabkan gangguan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengajak penonton setelah gangguan lebih mendukung kemampuan menyesuaikan diri daripada bukti rencana sempurna.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Urutan sesudah gangguan mendukung adaptasi tanpa memastikan rencana awal.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Permintaan maaf memastikan teknisi bersalah mematikan alat.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Permintaan maaf bukan bukti pelaku kerusakan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 26,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menilai titik temu kebijakan serta kecukupan indikator ekonomi dari perspektif berbeda.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa mengintegrasikan kompromi kepentingan dan keterbatasan bukti ekonomi dalam satu penilaian.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "A dan B tidak harus berlawanan dalam tujuan mempertahankan kegiatan pasar.",
+          "hasil": "Benar",
+          "alasan_spesifik": "B tidak meminta pasar ditutup dan mengakui kebutuhannya.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Mengatur arah suara serta jam selesai dapat diuji tanpa langsung menghapus pertunjukan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Usulan B mempertahankan acara sambil membatasi dampak.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kenaikan pengunjung belum cukup membuktikan kenaikan transaksi semua kios.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Terlihatnya dagangan tidak identik dengan transaksi setiap kios.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "B menuntut larangan seluruh perdagangan malam di wilayah itu.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B secara jelas menolak bahwa tujuannya penutupan pasar.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 27,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Beralasan",
+        "B": "Tidak beralasan",
+        "C": "Beralasan",
+        "D": "Beralasan"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menilai keterwakilan sampel dan proporsionalitas keputusan dengan bukti peminjaman pembanding.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Label ditentukan dengan evaluasi jangkauan kesimpulan, bukan kecocokan kata semata.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Survei A belum mewakili preferensi seluruh siswa sekolah.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Penyebaran hanya di klub mengecualikan banyak siswa.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Catatan B cukup untuk memastikan novel tidak disukai siapa pun.",
+          "hasil": "Tidak beralasan",
+          "alasan_spesifik": "Peminjaman genre lain tidak menghapus kesukaan terhadap novel.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pengalihan seluruh anggaran terlalu luas dibanding cakupan bukti A.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Keputusan seluruh anggaran mengabaikan kebutuhan yang tercatat pada B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Survei lintas kelas dapat memperbaiki keterwakilan dibanding formulir klub saja.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Menjangkau lintas kelas mengurangi pembatasan responden pada satu klub.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 28,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Tidak tepat",
+        "B": "Tidak tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi klaim kesetaraan berdasarkan pengalaman kelompok pengguna yang berbeda.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Rasio 1:3 disertai analisis konsep kesetaraan dan bukti pengguna, bukan klasifikasi fakta tunggal.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Susunan seragam pada A memastikan akses setara bagi setiap pengunjung.",
+          "hasil": "Tidak tepat",
+          "alasan_spesifik": "B memberi contoh pengunjung yang tetap terhambat.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "B membuktikan seluruh karya tidak dapat dilihat oleh siapa pun.",
+          "hasil": "Tidak tepat",
+          "alasan_spesifik": "B menyatakan gambar utama masih dapat dilihat.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "B menguji klaim kesetaraan A dengan membedakan kerapian visual dan akses informasi.",
+          "hasil": "Tepat",
+          "alasan_spesifik": "Membedakan standar tampilan dari hasil akses yang dialami pengguna.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tur audio pasti mengharuskan semua gambar di pameran dihapus.",
+          "hasil": "Tidak tepat",
+          "alasan_spesifik": "Audio merupakan pelengkap informasi, bukan kewajiban menghapus gambar.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 29,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Didukung",
+        "B": "Tidak didukung",
+        "C": "Didukung",
+        "D": "Tidak didukung"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menilai kesesuaian indikator visual dengan klaim kesehatan menggunakan penjelasan pembanding.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Penilaian meminta pemetaan jenis indikator terhadap jenis klaim, bukan hafalan prosedur pengolahan air.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kejernihan saja belum cukup menopang klaim aman diminum dalam A.",
+          "hasil": "Didukung",
+          "alasan_spesifik": "B menyebut bahaya yang tidak dipastikan oleh kejernihan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "B menyatakan kerja bakti sama sekali tidak bermanfaat.",
+          "hasil": "Tidak didukung",
+          "alasan_spesifik": "Kalimat terakhir B tetap mengakui manfaat lingkungan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pengelola sebaiknya membedakan keberhasilan kebersihan visual dari keamanan konsumsi.",
+          "hasil": "Didukung",
+          "alasan_spesifik": "Pemisahan dua jenis keberhasilan mencegah klaim berlebihan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Dasar embung yang terlihat memastikan semua zat terlarut telah hilang.",
+          "hasil": "Tidak didukung",
+          "alasan_spesifik": "Zat terlarut tidak otomatis terdeteksi dari terlihatnya dasar.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 30,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Beralasan",
+        "B": "Beralasan",
+        "C": "Beralasan",
+        "D": "Tidak beralasan"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menguji klaim universal melalui perspektif akses individu dan menilai arah solusi.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa mengevaluasi generalisasi dan konsekuensi kebijakan lintas pengguna.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kemudahan memindahkan alat tidak otomatis berarti kemudahan hadir bagi semua siswa.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Dua jenis kemudahan menyasar kebutuhan berbeda.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "B memberi bukti tandingan terhadap kata semua pada memo A.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Satu siswa yang terhambat cukup melemahkan klaim semua lebih mudah.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pilihan sementara perlu mempertimbangkan akses siswa dan kebutuhan peralatan sekaligus.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Alternatif B tetap mengakui manfaat kedekatan alat.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "B menuntut pelajaran bahasa dihapus dari jadwal sekolah.",
+          "hasil": "Tidak beralasan",
+          "alasan_spesifik": "B meminta akses atau pemindahan alat, bukan penghapusan mata pelajaran.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 31,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi rantai sebab kebijakan–tidur–nilai dengan perubahan pengukuran dan pembanding yang belum setara.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Tiga lapisan inferensi harus diperiksa bersama; mengambil angka kenaikan saja tidak cukup.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tambahan tidur pasti tidak pernah berhubungan dengan kemampuan belajar.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Keterbatasan studi ini tidak meniadakan hubungan tidur dan belajar secara umum.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Selisih nilai delapan angka sepenuhnya disebabkan perubahan bentuk kuis.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kenaikan kelas pembanding menimbulkan penjelasan alternatif, bukan memastikan seluruh sebab.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Keberadaan kelas pembanding otomatis membuktikan dampak jam masuk secara tepat.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Pembanding tetap memerlukan ukuran setara dan kondisi yang diperiksa.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pengaruh penundaan jam masuk belum terpisah dari perubahan tes dan variasi perubahan tidur.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Menggabungkan masalah alat ukur dan mekanisme tidur tanpa melampaui data.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 32,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi dilema semu pelestarian versus keselamatan dengan alternatif reversibel dan perbedaan tenggat.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Jawaban memerlukan penimbangan nilai, urgensi, reversibilitas, dan kesamaan tujuan yang tersembunyi di balik perbedaan usulan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menyetujui pengamanan sementara yang dapat dilepas, sambil mempertahankan unsur sejarah dan melanjutkan kajian.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Menjaga nilai bersama sambil membedakan tindakan darurat dari perubahan permanen.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menunda semua tindakan karena keaslian selalu menuntut risiko keselamatan diterima.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Menganggap pelestarian mensyaratkan semua risiko dibiarkan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Membongkar seluruh pasar karena kekhawatiran keselamatan membatalkan nilai sejarah.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Bahaya tertentu tidak cukup menjadi dasar menghapus seluruh nilai bangunan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menganggap pedagang menolak pelestarian sebab meminta atap aman.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B secara eksplisit ingin ukiran dan lorong dipertahankan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 33,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi generalisasi eksternal A dan validitas bantahan B sambil menimbang beberapa kondisi yang berubah.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa harus mengevaluasi dua pihak secara simetris; menolak generalisasi tidak sama dengan menerima tuduhan pemalsuan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "B membuktikan semua data A direkayasa karena hasil ilmiah wajib sama di semua kondisi.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Perbedaan kondisi dapat memengaruhi hasil tanpa pemalsuan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "A memastikan pupuk efektif bagi semua jenis, sehingga kondisi uji B tidak perlu dibahas.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Cakupan satu jenis tidak menopang klaim semua tanaman.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "A terlalu luas menggeneralisasi, sedangkan B terlalu cepat menuduh kepalsuan tanpa uji pada kondisi sebanding.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Mengenali cacat kedua argumen tanpa menganggap salah satunya otomatis benar seluruhnya.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kedua laporan tidak dapat dipakai membahas pupuk karena sama-sama menyebut musim.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Penyebutan musim justru membantu menilai batas konteks, bukan meniadakan data.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 34,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi reliabilitas perspektif narator dengan bukti isi amplop, mandat, dan pencatatan kas dari sumber lain.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Penilaian membutuhkan pemisahan observasi, inferensi, dan niat serta pembobotan bukti sumber berbeda.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Keyakinannya pasti benar sebab ia melihat tindakan dengan mata sendiri.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Melihat tindakan tidak menjamin tafsiran isi dan niat benar.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ia mencampurkan pengamatan terbatas dengan tuduhan; notula memberi konteks dan bukti yang melemahkan tuduhan itu.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Membedakan pengamatan nyata dari inferensi yang dibantah konteks B.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Notula membuktikan tokoh aku sengaja berbohong sejak awal.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kesalahan tafsir tidak membuktikan niat berbohong.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kedua teks sama-sama memastikan amplop berisi uang yang dicuri.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B menyatakan amplop berisi kuitansi dan tidak melaporkan kekurangan kas.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 35,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi klaim agregat melalui rasio 100 versus 120 liter dan keterbatasan atribusi penggunaan bersama.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Perhitungan hanya langkah awal; HOTS terletak pada evaluasi indikator dan penahanan klaim sebab individual.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Total yang turun otomatis berarti setiap penghuni menghemat jumlah air yang sama.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Total tidak menjelaskan perubahan tiap orang ketika jumlah penghuni berbeda.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pemakaian per penghuni pasti turun karena total turun tiga ribu liter.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Pembagian terhadap penghuni menunjukkan rasio kasar naik, bukan turun.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Data membuktikan poster menyebabkan semua penghuni menjadi lebih boros.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kenaikan rasio bukan bukti poster menyebabkan perilaku boros pada semua orang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Total turun, tetapi rasio kasar per penghuni justru naik; dampak perilaku poster belum dapat dipastikan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Memadukan perbandingan rasio dengan batas atribusi, bukan mengganti satu kepastian dengan kepastian lain.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 36,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Merancang pembandingan yang mengisolasi informasi identitas dari komposisi peserta dan kualitas naskah.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa membedakan indikator pemerataan dan mekanisme bias, lalu mengevaluasi rancangan pembuktian yang relevan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Membandingkan penilaian naskah yang sama dengan dan tanpa identitas melalui pengaturan juri yang menghindari pengenalan ulang.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Menargetkan variabel identitas sambil menjaga objek tulisan sebanding.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menghitung warna seragam pemenang tanpa membaca naskah mereka.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Warna seragam tidak menguji perubahan skor akibat identitas.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Memastikan tiap sekolah mendapat satu juara meskipun mutu tulisan berbeda.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Pembagian juara merata mengganti tujuan penilaian, bukan menguji bias.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mengumumkan anonim gagal hanya karena satu sekolah menang dua kali.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Pengulangan pemenang masih dapat terjadi tanpa bias identitas.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 37,
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,D",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi perubahan mekanisme pelaporan, waktu kejadian, dan atribusi kausal dalam indikator sensitif.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Tiga jawaban benar memerlukan pemisahan konstruk dan kewaspadaan terhadap dua klaim absolut yang berlawanan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kenaikan laporan dapat mencerminkan akses dan keberanian melapor, bukan hanya kenaikan kejadian baru.",
+          "hasil": "Benar",
+          "alasan_spesifik": "B memberikan mekanisme alternatif berupa hambatan pelaporan yang berkurang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Laporan yang membahas kejadian lama perlu dibedakan dari kejadian baru saat menilai perubahan keadaan.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Waktu laporan tidak selalu sama dengan waktu kejadian.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Data yang tersedia memastikan layanan baru tidak memiliki dampak buruk pada seorang siswa pun.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Keterbatasan bukti sebab buruk tidak membuktikan keamanan mutlak bagi setiap siswa.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Klaim memburuk akibat layanan memerlukan ukuran kondisi yang sebanding, bukan jumlah laporan saja.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Ukuran sebanding diperlukan agar perubahan kondisi tidak disamakan dengan perubahan pencatatan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 38,
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,C",
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Menilai kelengkapan perhitungan ekonomi-ekologi serta fungsi uji kebijakan di bawah ketidakpastian.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa mengevaluasi kelengkapan model keputusan dan membedakan usulan pengujian dari klaim keberhasilan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Penolakan A belum menimbang seluruh biaya yang berkaitan dengan kepadatan pengunjung.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Biaya perbaikan akibat kepadatan belum masuk hitungan A.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "B membuktikan setiap pengurangan satu tiket pasti menaikkan pendapatan bersih.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "B justru menyatakan dampak terhadap pendapatan bersih belum diketahui.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Uji yang diusulkan B dapat membandingkan manfaat keuangan dan pemulihan, tanpa menjamin hasilnya sejak awal.",
+          "hasil": "Benar",
+          "alasan_spesifik": "Memandang uji sebagai cara memperoleh bukti, bukan jaminan hasil.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kebutuhan dana perawatan membuat kerusakan jalur tidak perlu masuk perhitungan.",
+          "hasil": "Pengecoh",
+          "alasan_spesifik": "Kerusakan jalur adalah bagian kebutuhan perawatan sehingga relevan terhadap perhitungan.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 39,
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Beralasan",
+        "B": "Beralasan",
+        "C": "Beralasan",
+        "D": "Tidak beralasan"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi tiga klaim berbeda melalui agregat, kesenjangan 30 menjadi 40, dan ketiadaan pembanding kausal.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Klasifikasi memerlukan pembacaan statistik distributif dan penilaian kausal yang tidak boleh dicampur.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Rata-rata keseluruhan yang naik dapat menyembunyikan kesenjangan antarkelompok yang melebar.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Kenaikan kelompok tidak sama besar sehingga agregat menutupi pelebaran selisih.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rincian B melemahkan klaim menutup kesenjangan karena selisih kelompok bertambah.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Selisih awal 75−45 = 30 dan akhir 90−50 = 40.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kedua kelompok mengalami kenaikan skor, tetapi penyebab kenaikan belum dapat dipastikan hanya dari dua bacaan.",
+          "hasil": "Beralasan",
+          "alasan_spesifik": "Kenaikan terlihat pada dua kelompok, sedangkan atribusi tunggal belum terbukti.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Karena tes setara, program pasti menjadi satu-satunya penyebab seluruh kenaikan.",
+          "hasil": "Tidak beralasan",
+          "alasan_spesifik": "Kesetaraan tes tidak mengendalikan semua pengaruh belajar lain.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    },
+    {
+      "nomor": 40,
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Tidak tepat",
+        "B": "Tidak tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "dua_bacaan": "Lulus; masing-masing mempunyai konteks, rincian, dan fungsi; puisi memiliki delapan larik.",
+      "operasi": "Mengevaluasi klaim universal penerjemahan dengan membedakan akses leksikal, kehilangan konteks budaya, dan batas solusi.",
+      "keputusan_hots": "Lulus C4/C5; bukti A dan B harus dihubungkan untuk menilai inferensi, perspektif, atau kecukupan.",
+      "telaah": "Siswa harus menilai kompromi kebahasaan secara multidimensi dan menolak generalisasi absolut di kedua arah.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Karena B meminta istilah setempat, ia menolak seluruh upaya memudahkan pembaca baru.",
+          "hasil": "Tidak tepat",
+          "alasan_spesifik": "B menerima manfaat kata kapal dan menawarkan pelengkap.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pengakuan B bahwa kata kapal membantu sudah membuktikan tidak ada makna yang hilang.",
+          "hasil": "Tidak tepat",
+          "alasan_spesifik": "Mengenali benda belum mencakup fungsi khusus yang hilang.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "B membedakan kemudahan memahami benda dan pemahaman fungsi budaya, sehingga membatasi klaim mutlak A.",
+          "hasil": "Tepat",
+          "alasan_spesifik": "Membedakan dua dimensi makna dan menunjukkan batas kata semua serta tanpa mengurangi.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Penjelasan singkat pasti membuat semua pembaca memahami seluruh budaya secara lengkap.",
+          "hasil": "Tidak tepat",
+          "alasan_spesifik": "Penjelasan singkat dapat membantu tanpa menjamin pemahaman setiap pembaca atas seluruh budaya.",
+          "status": "Selaras dengan stimulus, kunci, dan pembahasan."
+        }
+      ]
+    }
+  ],
+  "batas_jujur": [
+    "Audit internal penyusun, bukan validasi psikometrik, uji lapangan, atau review independen.",
+    "Pemeriksaan kesamaan otomatis terbatas pada bacaan utuh dalam berkas group/part lokal; bukan pencarian plagiarisme seluruh internet.",
+    "Sebagian pengecoh memakai klaim absolut untuk menguji cakupan; tingkat kesulitan yang ditetapkan belum dikalibrasi empiris.",
+    "Percobaan apply_diff kosong sempat ditolak tanpa perubahan; revisi nyata kemudian berhasil disimpan melalui operasi terarah."
+  ],
+  "ruang_perubahan": "Hanya part4-banding.json, references4-banding.json, audit4-banding.json; tidak mengubah aplikasi, DB, workbook, generator lama, atau berkas existing."
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "rows_compared": 520,
+  "columns": 20,
+  "option_reviews": 2080,
+  "audit_snapshots": 520,
+  "old_workbooks_unchanged": 6,
+  "http": {
+    "status": 200,
+    "byte_identical": true,
+    "bytes": 1226709,
+    "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724"
+  },
+  "lint": {
+    "status": "PASS",
+    "eslint": {
+      "exit_code": 0,
+      "files": [
+        "build-final.mjs",
+        "revise-cross.mjs"
+      ]
+    },
+    "node_check": {
+      "exit_code": 0,
+      "files": [
+        "build-final.mjs",
+        "revise-cross.mjs"
+      ]
+    }
+  }
+}

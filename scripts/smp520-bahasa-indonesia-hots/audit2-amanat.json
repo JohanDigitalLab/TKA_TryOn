@@ -1,0 +1,1675 @@
+{
+  "scope": {
+    "jenjang": "SMP",
+    "kelas": 9,
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai"
+  },
+  "metode": "Telaah individual berbasis bukti stimulus, kecukupan kunci, batas generalisasi, dan alasan penerimaan atau penolakan setiap opsi. Pernyataan audit isi bukan hasil uji psikometrik atau penilaian eksternal.",
+  "summary": {
+    "jumlah_soal": 40,
+    "jumlah_opsi_ditelaah": 160,
+    "jumlah_hots": 30,
+    "jumlah_non_hots": 10,
+    "kuota": {
+      "MUDAH/PG_TUNGGAL": 6,
+      "MUDAH/PGK_MA": 2,
+      "MUDAH/PGK_KATEGORI": 2,
+      "SEDANG/PG_TUNGGAL": 12,
+      "SEDANG/PGK_MA": 4,
+      "SEDANG/PGK_KATEGORI": 4,
+      "SULIT/PG_TUNGGAL": 6,
+      "SULIT/PGK_MA": 2,
+      "SULIT/PGK_KATEGORI": 2
+    },
+    "stimulus_unik": 40
+  },
+  "revisi_ambigu": [
+    {
+      "nomor": 6,
+      "sebelum": "Menolong sebaiknya dilakukan tanpa menuntut perhatian sebagai balasan.",
+      "sesudah": "Menolong sebaiknya dilakukan tanpa menuntut publikasi sebagai balasan.",
+      "alasan": "Perhatian dapat berarti kebutuhan emosional umum; publikasi lebih tepat ditopang penolakan meminta pose bersama."
+    },
+    {
+      "nomor": 16,
+      "sebelum": "Keadilan akses dengan tetap mempertahankan tujuan belajar.",
+      "sesudah": "Keadilan akses dengan tetap mempertahankan tujuan penilaian.",
+      "alasan": "Surat secara khusus mempertahankan kemampuan menjelaskan sebagai tujuan penilaian; istilah ini menghindari perluasan ke seluruh tujuan belajar."
+    },
+    {
+      "nomor": 34,
+      "sebelum": "Laras mempertahankan kepedulian lingkungan sambil mengoreksi sikap berdasarkan risiko yang dibuktikan.",
+      "sesudah": "Laras mempertahankan kepedulian lingkungan sambil menyesuaikan keputusan berdasarkan bukti risiko.",
+      "alasan": "Perubahan keputusan tidak perlu dianggap koreksi nilai dasar; bukti risiko menjadi dasar perubahan terbatas."
+    }
+  ],
+  "individual": [
+    {
+      "nomor": 1,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "A",
+      "bukti_spesifik": "Dompet diserahkan, sementara kepulangan ditunda; keduanya mendukung amanat kejujuran.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Utamakan kejujuran meskipun harus mengorbankan sedikit kenyamanan.",
+          "putusan": "Benar",
+          "alasan": "Penyerahan dompet dan kesediaan menunggu angkot menunjukkan kejujuran yang menuntut pengorbanan kecil."
+        },
+        {
+          "huruf": "B",
+          "teks": "Simpan barang temuan sampai pemilik memberi imbalan.",
+          "putusan": "Salah",
+          "alasan": "Intan tidak menuntut imbalan atau menyimpan dompet untuk dirinya."
+        },
+        {
+          "huruf": "C",
+          "teks": "Hindari angkot agar dapat membantu teman.",
+          "putusan": "Salah",
+          "alasan": "Angkot bukan masalah moral cerita; Intan tetap menggunakannya."
+        },
+        {
+          "huruf": "D",
+          "teks": "Serahkan semua urusan kepada guru tanpa berusaha.",
+          "putusan": "Salah",
+          "alasan": "Intan aktif membawa dompet, bukan melepaskan tanggung jawab."
+        }
+      ],
+      "batas_tafsir": "Intan tidak menuntut imbalan atau menyimpan dompet untuk dirinya. Angkot bukan masalah moral cerita; Intan tetap menggunakannya. Intan aktif membawa dompet, bukan melepaskan tanggung jawab.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 2,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "C",
+      "bukti_spesifik": "Menggambar ulang tanpa mengejek merupakan petunjuk langsung kesabaran.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Persaingan untuk memperoleh nilai tertinggi.",
+          "putusan": "Salah",
+          "alasan": "Tidak ada persaingan nilai dalam dialog."
+        },
+        {
+          "huruf": "B",
+          "teks": "Kepatuhan kepada jadwal les.",
+          "putusan": "Salah",
+          "alasan": "Jadwal les tidak disebutkan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kesabaran dalam membantu teman belajar.",
+          "putusan": "Benar",
+          "alasan": "Dini mengulang bantuan tanpa mengejek kesalahan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Keberanian menghadapi bahaya.",
+          "putusan": "Salah",
+          "alasan": "Kesulitan belajar bukan ancaman keselamatan dalam cerita."
+        }
+      ],
+      "batas_tafsir": "Tidak ada persaingan nilai dalam dialog. Jadwal les tidak disebutkan. Kesulitan belajar bukan ancaman keselamatan dalam cerita.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 3,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "B",
+      "bukti_spesifik": "Pengakuan dihubungkan dengan berakhirnya kemungkinan salah menuduh.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kesalahan sebaiknya disembunyikan agar keluarga tenang.",
+          "putusan": "Salah",
+          "alasan": "Penyembunyian justru ditinggalkan oleh penulis surat."
+        },
+        {
+          "huruf": "B",
+          "teks": "Mengakui kesalahan mencegah orang lain menanggung kecurigaan.",
+          "putusan": "Benar",
+          "alasan": "Pengakuan membuat Ibu tidak mencurigai orang lain."
+        },
+        {
+          "huruf": "C",
+          "teks": "Barang kesayangan tidak boleh digunakan keluarga.",
+          "putusan": "Salah",
+          "alasan": "Surat tidak melarang penggunaan cangkir."
+        },
+        {
+          "huruf": "D",
+          "teks": "Permintaan maaf selalu menghapus kesedihan seketika.",
+          "putusan": "Salah",
+          "alasan": "Ibu masih sedih setelah pengakuan."
+        }
+      ],
+      "batas_tafsir": "Penyembunyian justru ditinggalkan oleh penulis surat. Surat tidak melarang penggunaan cangkir. Ibu masih sedih setelah pengakuan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 4,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "D",
+      "bukti_spesifik": "Perubahan dari hampir menyerah menjadi merawat menunjukkan ketekunan sederhana.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Hasil baik selalu diperoleh dalam satu hari.",
+          "putusan": "Salah",
+          "alasan": "Pertumbuhan memerlukan waktu lebih dari satu hari."
+        },
+        {
+          "huruf": "B",
+          "teks": "Tanaman tidak memerlukan perhatian setelah ditanam.",
+          "putusan": "Salah",
+          "alasan": "Saka justru melanjutkan perawatan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kegagalan pertama harus diikuti penghentian usaha.",
+          "putusan": "Salah",
+          "alasan": "Keinginan membuang pot dibatalkan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Ketekunan merawat dapat membantu usaha mencapai hasil.",
+          "putusan": "Benar",
+          "alasan": "Perawatan teratur mendahului munculnya daun."
+        }
+      ],
+      "batas_tafsir": "Pertumbuhan memerlukan waktu lebih dari satu hari. Saka justru melanjutkan perawatan. Keinginan membuang pot dibatalkan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 5,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "A",
+      "bukti_spesifik": "Gambaran berbagi payung dipahami sebagai kepedulian.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kepedulian dengan berbagi perlindungan yang dimiliki.",
+          "putusan": "Benar",
+          "alasan": "Payung digeser untuk melindungi orang lain."
+        },
+        {
+          "huruf": "B",
+          "teks": "Kebanggaan karena memiliki barang paling mahal.",
+          "putusan": "Salah",
+          "alasan": "Harga payung tidak dibicarakan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Keinginan menempuh perjalanan seorang diri.",
+          "putusan": "Salah",
+          "alasan": "Aku lirik justru melangkah bersama."
+        },
+        {
+          "huruf": "D",
+          "teks": "Penolakan terhadap semua pertolongan.",
+          "putusan": "Salah",
+          "alasan": "Berbagi perlindungan tidak menunjukkan penolakan bantuan."
+        }
+      ],
+      "batas_tafsir": "Harga payung tidak dibicarakan. Aku lirik justru melangkah bersama. Berbagi perlindungan tidak menunjukkan penolakan bantuan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 6,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "C",
+      "bukti_spesifik": "Pertolongan dan ketiadaan tuntutan publikasi mendukung ketulusan.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Setiap bantuan perlu diumumkan kepada banyak orang.",
+          "putusan": "Salah",
+          "alasan": "Siswa tidak meminta dokumentasi sebagai balasan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pekerjaan berat hanya menjadi tanggung jawab orang dewasa.",
+          "putusan": "Salah",
+          "alasan": "Siswa ikut membantu pekerjaan berat."
+        },
+        {
+          "huruf": "C",
+          "teks": "Menolong sebaiknya dilakukan tanpa menuntut publikasi sebagai balasan.",
+          "putusan": "Benar",
+          "alasan": "Mereka menolong lalu pergi tanpa meminta pose bersama."
+        },
+        {
+          "huruf": "D",
+          "teks": "Telepon selalu menghalangi perbuatan baik.",
+          "putusan": "Salah",
+          "alasan": "Cerita tidak menyatakan semua penggunaan telepon buruk."
+        }
+      ],
+      "batas_tafsir": "Siswa tidak meminta dokumentasi sebagai balasan. Siswa ikut membantu pekerjaan berat. Cerita tidak menyatakan semua penggunaan telepon buruk.",
+      "revisi": [
+        {
+          "nomor": 6,
+          "sebelum": "Menolong sebaiknya dilakukan tanpa menuntut perhatian sebagai balasan.",
+          "sesudah": "Menolong sebaiknya dilakukan tanpa menuntut publikasi sebagai balasan.",
+          "alasan": "Perhatian dapat berarti kebutuhan emosional umum; publikasi lebih tepat ditopang penolakan meminta pose bersama."
+        }
+      ],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 7,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "A,C",
+      "bukti_spesifik": "Bantuan membaca dan penyalinan tepat menunjukkan kepedulian serta tanggung jawab.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kepedulian terhadap kebutuhan anggota keluarga.",
+          "putusan": "Benar",
+          "alasan": "Huruf besar membantu kebutuhan baca Nenek."
+        },
+        {
+          "huruf": "B",
+          "teks": "Keberanian mengubah resep tanpa bertanya.",
+          "putusan": "Salah",
+          "alasan": "Takaran tidak diubah."
+        },
+        {
+          "huruf": "C",
+          "teks": "Tanggung jawab menyampaikan petunjuk secara tepat.",
+          "putusan": "Benar",
+          "alasan": "Jadwal disalin dari penjelasan petugas tanpa perubahan takaran."
+        },
+        {
+          "huruf": "D",
+          "teks": "Keinginan mengatur semua keputusan Nenek.",
+          "putusan": "Salah",
+          "alasan": "Tempat penempelan disepakati bersama, bukan ditentukan sepihak."
+        }
+      ],
+      "batas_tafsir": "Takaran tidak diubah. Tempat penempelan disepakati bersama, bukan ditentukan sepihak.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 8,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": "A,B,C",
+      "bukti_spesifik": "Tiga tindakan konkret memuat tiga nilai yang berbeda.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Tanggung jawab terhadap ruang yang digunakan.",
+          "putusan": "Benar",
+          "alasan": "Yuni mengaitkan penggunaan ruang dengan kewajiban merapikan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Kerja sama dalam merapikan tempat.",
+          "putusan": "Benar",
+          "alasan": "Ia mengajak teman melipat kursi."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kedisiplinan mengembalikan barang pinjaman.",
+          "putusan": "Benar",
+          "alasan": "Map pinjaman dikembalikan setelah latihan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Persaingan untuk memperoleh hadiah dari penjaga.",
+          "putusan": "Salah",
+          "alasan": "Tidak ada hadiah atau persaingan yang disebutkan."
+        }
+      ],
+      "batas_tafsir": "Tidak ada hadiah atau persaingan yang disebutkan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 9,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": {
+        "A": "Sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Sesuai"
+      },
+      "bukti_spesifik": "Teguran santun dan ajakan berteman memperlihatkan penghormatan.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Perbedaan logat patut dihormati.",
+          "putusan": "Sesuai",
+          "alasan": "Tomi menolak mempermalukan siswa karena logatnya."
+        },
+        {
+          "huruf": "B",
+          "teks": "Bercanda membenarkan segala ejekan.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Tomi justru membatasi candaan yang mempermalukan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Membela teman dapat dilakukan tanpa membalas hinaan.",
+          "putusan": "Sesuai",
+          "alasan": "Tomi menegur tanpa menghina peniru logat."
+        },
+        {
+          "huruf": "D",
+          "teks": "Mengajak teman bergabung merupakan bentuk kepedulian.",
+          "putusan": "Sesuai",
+          "alasan": "Ajakan duduk bersama mengurangi pengucilan."
+        }
+      ],
+      "batas_tafsir": "Tomi justru membatasi candaan yang mempermalukan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 10,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C2",
+      "kunci_ditelaah": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "bukti_spesifik": "Pengakuan dan tindakan perbaikan merupakan satu rangkaian tanggung jawab.",
+      "putusan_hots": "Bukan HOTS; C2 sesuai kuota mudah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Menghindari catatan kesalahan adalah bentuk kejujuran.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Lusi mencatat kesalahannya, bukan menyembunyikannya."
+        },
+        {
+          "huruf": "B",
+          "teks": "Memindahkan kesalahan kepada teman dibenarkan ketika lupa.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Ia tidak mengganti namanya dengan nama teman."
+        },
+        {
+          "huruf": "C",
+          "teks": "Tanggung jawab ditunjukkan dengan mengakui dan memperbaiki kelalaian.",
+          "putusan": "Sesuai",
+          "alasan": "Pengakuan diikuti penyelesaian tugas."
+        },
+        {
+          "huruf": "D",
+          "teks": "Datang lebih awal membuat pengakuan tidak diperlukan.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Lusi tetap mengaku meskipun kemudian memperbaiki tugas."
+        }
+      ],
+      "batas_tafsir": "Lusi mencatat kesalahannya, bukan menyembunyikannya. Ia tidak mengganti namanya dengan nama teman. Lusi tetap mengaku meskipun kemudian memperbaiki tugas.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 11,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "B",
+      "bukti_spesifik": "Bandingkan dasar klaim awal Reno sebagai pengetik dengan catatan usulan dan koreksi setelah pujian; nilai terletak pada pengakuan kontribusi, bukan sekadar ketepatan waktu.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Bandingkan dasar klaim awal Reno sebagai pengetik dengan catatan usulan dan koreksi setelah pujian; nilai terletak pada pengakuan kontribusi, bukan sekadar ketepatan waktu. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Orang yang mengetik berhak mendapat seluruh penghargaan.",
+          "putusan": "Salah",
+          "alasan": "Catatan usulan membuktikan kontribusi selain mengetik."
+        },
+        {
+          "huruf": "B",
+          "teks": "Kejujuran tentang kontribusi lebih penting daripada mempertahankan pujian pribadi.",
+          "putusan": "Benar",
+          "alasan": "Reno mengoreksi daftar nama setelah menerima pujian; ia memilih pengakuan kontribusi."
+        },
+        {
+          "huruf": "C",
+          "teks": "Laporan tepat waktu membebaskan penulis dari kewajiban mencantumkan anggota.",
+          "putusan": "Salah",
+          "alasan": "Reno tetap memperbaiki daftar meskipun laporan tepat waktu."
+        },
+        {
+          "huruf": "D",
+          "teks": "Penghargaan kelompok mengharuskan semua anggota mengerjakan pekerjaan yang sama.",
+          "putusan": "Salah",
+          "alasan": "Cerita menunjukkan kontribusi berbeda, bukan kewajiban tugas seragam."
+        }
+      ],
+      "batas_tafsir": "Catatan usulan membuktikan kontribusi selain mengetik. Reno tetap memperbaiki daftar meskipun laporan tepat waktu. Cerita menunjukkan kontribusi berbeda, bukan kewajiban tugas seragam.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 12,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "D",
+      "bukti_spesifik": "Integrasikan tuntutan transparansi dan permintaan privasi; solusi akhir menolak dua pilihan ekstrem, bukan memilih salah satu nilai secara mutlak.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Integrasikan tuntutan transparansi dan permintaan privasi; solusi akhir menolak dua pilihan ekstrem, bukan memilih salah satu nilai secara mutlak. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kepercayaan hanya dapat dibangun dengan menampilkan wajah penerima.",
+          "putusan": "Salah",
+          "alasan": "Laporan dan kuitansi menjadi alternatif keterbukaan tanpa wajah."
+        },
+        {
+          "huruf": "B",
+          "teks": "Privasi mengharuskan seluruh penggunaan sumbangan dirahasiakan.",
+          "putusan": "Salah",
+          "alasan": "Rincian belanja tetap diterbitkan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Permintaan penyumbang selalu lebih utama daripada kehendak penerima.",
+          "putusan": "Salah",
+          "alasan": "Permintaan keluarga justru membatasi publikasi."
+        },
+        {
+          "huruf": "D",
+          "teks": "Pertanggungjawaban bantuan perlu dijalankan sambil menghormati martabat penerima.",
+          "putusan": "Benar",
+          "alasan": "Keputusan menggabungkan bukti penggunaan dana dan perlindungan identitas."
+        }
+      ],
+      "batas_tafsir": "Laporan dan kuitansi menjadi alternatif keterbukaan tanpa wajah. Rincian belanja tetap diterbitkan. Permintaan keluarga justru membatasi publikasi.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 13,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "A",
+      "bukti_spesifik": "Hubungkan prasangka awal, hambatan objektif, dan hasil uji; simpulan harus membatasi generalisasi pada cara menilai usul.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Hubungkan prasangka awal, hambatan objektif, dan hasil uji; simpulan harus membatasi generalisasi pada cara menilai usul. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Nilailah usul melalui alasan dan pengujian, bukan prasangka terhadap pengusul.",
+          "putusan": "Benar",
+          "alasan": "Dugaan malas dibantah kendala kostum dan keberhasilan percobaan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Setiap pemendekan cerita pasti meningkatkan mutu pertunjukan.",
+          "putusan": "Salah",
+          "alasan": "Hasil satu percobaan tidak mendukung semua pemendekan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pengalaman latihan tidak dapat mengubah penilaian awal.",
+          "putusan": "Salah",
+          "alasan": "Penulis justru mengubah penilaian setelah mencoba."
+        },
+        {
+          "huruf": "D",
+          "teks": "Persetujuan terhadap usul berarti semua keputusan pengusul selalu benar.",
+          "putusan": "Salah",
+          "alasan": "Penerimaan usul tertentu bukan pembenaran semua keputusan Wawan."
+        }
+      ],
+      "batas_tafsir": "Hasil satu percobaan tidak mendukung semua pemendekan. Penulis justru mengubah penilaian setelah mencoba. Penerimaan usul tertentu bukan pembenaran semua keputusan Wawan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 14,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "C",
+      "bukti_spesifik": "Tafsir menuntut penyatuan citra nama besar, kerja seusai lampu padam, dan tindakan akhir; satu larik saja tidak cukup menjelaskan koreksi ketimpangan.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Tafsir menuntut penyatuan citra nama besar, kerja seusai lampu padam, dan tindakan akhir; satu larik saja tidak cukup menjelaskan koreksi ketimpangan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Pekerjaan di belakang panggung tidak memerlukan keterampilan.",
+          "putusan": "Salah",
+          "alasan": "Puisi tidak membicarakan tingkat keterampilan, tetapi ketimpangan pengakuan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pengakuan hanya layak diberikan kepada orang yang tampil.",
+          "putusan": "Salah",
+          "alasan": "Tangan tak disorot justru diberi ruang pada akhir puisi."
+        },
+        {
+          "huruf": "C",
+          "teks": "Penghargaan seharusnya juga menjangkau kontribusi yang tidak terlihat.",
+          "putusan": "Benar",
+          "alasan": "Nama besar dikontraskan dengan penggulung kabel lalu diselesaikan dengan perluasan pengakuan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Papan juara sebaiknya dihapus karena semua prestasi tidak penting.",
+          "putusan": "Salah",
+          "alasan": "Papan dipindahkan untuk memberi ruang, bukan untuk menghapus arti prestasi."
+        }
+      ],
+      "batas_tafsir": "Puisi tidak membicarakan tingkat keterampilan, tetapi ketimpangan pengakuan. Tangan tak disorot justru diberi ruang pada akhir puisi. Papan dipindahkan untuk memberi ruang, bukan untuk menghapus arti prestasi.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 15,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "B",
+      "bukti_spesifik": "Kewajiban kolektif dan keadaan darurat harus dibaca bersama; tugas sore mencegah simpulan keliru bahwa empati sama dengan pembebasan total.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Kewajiban kolektif dan keadaan darurat harus dibaca bersama; tugas sore mencegah simpulan keliru bahwa empati sama dengan pembebasan total. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kesepakatan warga boleh diabaikan tanpa penjelasan.",
+          "putusan": "Salah",
+          "alasan": "Ketua memeriksa alasan dan tetap mengatur kontribusi."
+        },
+        {
+          "huruf": "B",
+          "teks": "Tanggung jawab bersama perlu ditegakkan dengan memahami keadaan dan memberi penyesuaian yang wajar.",
+          "putusan": "Benar",
+          "alasan": "Kabar berobat diverifikasi, pekerjaan dibagi, dan tugas alternatif disepakati."
+        },
+        {
+          "huruf": "C",
+          "teks": "Semua warga yang terlambat harus dipermalukan agar tertib.",
+          "putusan": "Salah",
+          "alasan": "Usul mempermalukan tidak dipakai setelah keadaan diperiksa."
+        },
+        {
+          "huruf": "D",
+          "teks": "Memahami keadaan berarti membebaskan seseorang dari segala kontribusi selamanya.",
+          "putusan": "Salah",
+          "alasan": "Bu Lastri tetap mengambil tugas pencatatan, bukan bebas selamanya."
+        }
+      ],
+      "batas_tafsir": "Ketua memeriksa alasan dan tetap mengatur kontribusi. Usul mempermalukan tidak dipakai setelah keadaan diperiksa. Bu Lastri tetap mengambil tugas pencatatan, bukan bebas selamanya.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 16,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "A",
+      "bukti_spesifik": "Gabungkan perubahan pendirian, kendala berbagi telepon, dan batas tujuan penilaian; nilai keadilan bukan penghapusan standar.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Gabungkan perubahan pendirian, kendala berbagi telepon, dan batas tujuan penilaian; nilai keadilan bukan penghapusan standar. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Keadilan akses dengan tetap mempertahankan tujuan penilaian.",
+          "putusan": "Benar",
+          "alasan": "Pilihan format mengatasi kendala alat sambil menjaga tujuan penilaian."
+        },
+        {
+          "huruf": "B",
+          "teks": "Penolakan semua pemanfaatan teknologi di sekolah.",
+          "putusan": "Salah",
+          "alasan": "Rekaman suara masih memakai teknologi; larangan menyeluruh tidak diusulkan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pemberian nilai sama tanpa menilai kemampuan.",
+          "putusan": "Salah",
+          "alasan": "Nadia mempertahankan penilaian kemampuan menjelaskan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kebebasan memilih tugas tanpa batas tujuan.",
+          "putusan": "Salah",
+          "alasan": "Pilihan dibatasi kesamaan tujuan, bukan kebebasan tanpa syarat."
+        }
+      ],
+      "batas_tafsir": "Rekaman suara masih memakai teknologi; larangan menyeluruh tidak diusulkan. Nadia mempertahankan penilaian kemampuan menjelaskan. Pilihan dibatasi kesamaan tujuan, bukan kebebasan tanpa syarat.",
+      "revisi": [
+        {
+          "nomor": 16,
+          "sebelum": "Keadilan akses dengan tetap mempertahankan tujuan belajar.",
+          "sesudah": "Keadilan akses dengan tetap mempertahankan tujuan penilaian.",
+          "alasan": "Surat secara khusus mempertahankan kemampuan menjelaskan sebagai tujuan penilaian; istilah ini menghindari perluasan ke seluruh tujuan belajar."
+        }
+      ],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 17,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "D",
+      "bukti_spesifik": "Pertentangkan simbol kebebasan dengan kebutuhan pemulihan; perubahan tindakan menunjukkan evaluasi dampak, bukan sekadar nasihat menyayangi hewan.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Pertentangkan simbol kebebasan dengan kebutuhan pemulihan; perubahan tindakan menunjukkan evaluasi dampak, bukan sekadar nasihat menyayangi hewan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Niat baik menjamin semua tindakan tidak membahayakan.",
+          "putusan": "Salah",
+          "alasan": "Luka sayap menunjukkan niat baik dapat menghasilkan risiko jika tidak memahami keadaan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Menolong baru bernilai jika dapat direkam dengan menarik.",
+          "putusan": "Salah",
+          "alasan": "Irfan membatalkan rekaman tetapi tetap mencari bantuan perawatan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Hewan yang dirawat tidak pernah boleh dilepas dalam keadaan apa pun.",
+          "putusan": "Salah",
+          "alasan": "Cerita hanya memberi alasan penundaan karena luka, bukan larangan seumur hidup."
+        },
+        {
+          "huruf": "D",
+          "teks": "Niat menolong perlu disertai pemahaman kebutuhan pihak yang ditolong.",
+          "putusan": "Benar",
+          "alasan": "Perubahan dari membuka sangkar ke mencari petugas mengikuti kebutuhan burung."
+        }
+      ],
+      "batas_tafsir": "Luka sayap menunjukkan niat baik dapat menghasilkan risiko jika tidak memahami keadaan. Irfan membatalkan rekaman tetapi tetap mencari bantuan perawatan. Cerita hanya memberi alasan penundaan karena luka, bukan larangan seumur hidup.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 18,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "C",
+      "bukti_spesifik": "Analisis menggabungkan kegagalan awal, perubahan sistem, dan hasil parsial; amanat tidak boleh digeser menjadi klaim keberhasilan mutlak.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Analisis menggabungkan kegagalan awal, perubahan sistem, dan hasil parsial; amanat tidak boleh digeser menjadi klaim keberhasilan mutlak. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Program yang belum sempurna tidak perlu dievaluasi lagi.",
+          "putusan": "Salah",
+          "alasan": "Wadah yang masih hilang menunjukkan evaluasi masih diperlukan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Setiap kehilangan membuktikan semua siswa tidak dapat dipercaya.",
+          "putusan": "Salah",
+          "alasan": "Kenaikan pengembalian membantah penilaian buruk atas semua siswa."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kepedulian lingkungan perlu disertai perbaikan sistem dan evaluasi berkelanjutan.",
+          "putusan": "Benar",
+          "alasan": "Masalah ditanggapi dengan perubahan tempat serta pengingat; hasil membaik tetapi belum tuntas."
+        },
+        {
+          "huruf": "D",
+          "teks": "Pengingat selalu dapat menghapus seluruh masalah tanggung jawab.",
+          "putusan": "Salah",
+          "alasan": "Masih ada kehilangan, sehingga klaim seluruh masalah selesai terlalu jauh."
+        }
+      ],
+      "batas_tafsir": "Wadah yang masih hilang menunjukkan evaluasi masih diperlukan. Kenaikan pengembalian membantah penilaian buruk atas semua siswa. Masih ada kehilangan, sehingga klaim seluruh masalah selesai terlalu jauh.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 19,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "A",
+      "bukti_spesifik": "Perbandingan dua bentuk kompetensi serta keputusan mempertahankan Fajar membatasi amanat pada syarat kepemimpinan, bukan penolakan prestasi.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Perbandingan dua bentuk kompetensi serta keputusan mempertahankan Fajar membatasi amanat pada syarat kepemimpinan, bukan penolakan prestasi. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Pemimpin perlu kemampuan merangkul anggota, bukan hanya keunggulan teknis.",
+          "putusan": "Benar",
+          "alasan": "Kontras Fajar dan Nino membedakan keterampilan bermain dari kecakapan memimpin."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pemain terampil tidak boleh memimpin dalam keadaan apa pun.",
+          "putusan": "Salah",
+          "alasan": "Tim meninjau keputusan tertentu, bukan melarang semua pemain terampil memimpin."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kerukunan menuntut penghapusan penilaian keterampilan.",
+          "putusan": "Salah",
+          "alasan": "Fajar tetap anggota sehingga keterampilannya tidak ditolak."
+        },
+        {
+          "huruf": "D",
+          "teks": "Pemain cadangan harus menentukan seluruh strategi sendiri.",
+          "putusan": "Salah",
+          "alasan": "Semua anggota diajak memahami, bukan menyerahkan kuasa mutlak pada cadangan."
+        }
+      ],
+      "batas_tafsir": "Tim meninjau keputusan tertentu, bukan melarang semua pemain terampil memimpin. Fajar tetap anggota sehingga keterampilannya tidak ditolak. Semua anggota diajak memahami, bukan menyerahkan kuasa mutlak pada cadangan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 20,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "B",
+      "bukti_spesifik": "Tautkan indikator yang disalahartikan, penjelasan penggunaan buku, dan revisi tindakan; bukan mengambil amanat umum hanya dari rak buku.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Tautkan indikator yang disalahartikan, penjelasan penggunaan buku, dan revisi tindakan; bukan mengambil amanat umum hanya dari rak buku. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Rak kosong selalu membuktikan keberhasilan program membaca.",
+          "putusan": "Salah",
+          "alasan": "Buku dipinjam dalam kasus ini; rak kosong sendiri tidak selalu bermakna berhasil."
+        },
+        {
+          "huruf": "B",
+          "teks": "Penilaian terhadap orang lain perlu memeriksa konteks sebelum menetapkan sikap.",
+          "putusan": "Benar",
+          "alasan": "Informasi pedagang mengoreksi label tidak suka membaca dan mengubah respons Lala."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pencatatan pinjaman menghilangkan kebutuhan mempercayai warga.",
+          "putusan": "Salah",
+          "alasan": "Pencatatan mendukung pengembalian, bukan menghapus kepercayaan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kekecewaan membenarkan pemberian label buruk kepada seluruh warga.",
+          "putusan": "Salah",
+          "alasan": "Label awal dibatalkan setelah konteks diketahui."
+        }
+      ],
+      "batas_tafsir": "Buku dipinjam dalam kasus ini; rak kosong sendiri tidak selalu bermakna berhasil. Pencatatan mendukung pengembalian, bukan menghapus kepercayaan. Label awal dibatalkan setelah konteks diketahui.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 21,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "D",
+      "bukti_spesifik": "Keputusan melapor dan tetap mendampingi harus diintegrasikan; masing-masing membantah ekstrem menutupi kesalahan atau mengucilkan pelaku.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Keputusan melapor dan tetap mendampingi harus diintegrasikan; masing-masing membantah ekstrem menutupi kesalahan atau mengucilkan pelaku. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kesetiaan kelompok mengharuskan menutupi pelanggaran anggota.",
+          "putusan": "Salah",
+          "alasan": "Ina justru memberi tahu juri meski kemenangan kelompok terancam."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pelanggaran karya hanya salah jika diketahui juri.",
+          "putusan": "Salah",
+          "alasan": "Penyalinan diakui bermasalah sebelum juri mengetahuinya."
+        },
+        {
+          "huruf": "C",
+          "teks": "Orang yang berbuat salah harus kehilangan semua dukungan teman.",
+          "putusan": "Salah",
+          "alasan": "Ina tetap mendampingi pembuatan karya baru."
+        },
+        {
+          "huruf": "D",
+          "teks": "Integritas menuntut koreksi pelanggaran tanpa meniadakan kesempatan memperbaiki diri.",
+          "putusan": "Benar",
+          "alasan": "Penilaian ulang menjaga kejujuran, pendampingan menjaga kesempatan belajar."
+        }
+      ],
+      "batas_tafsir": "Ina justru memberi tahu juri meski kemenangan kelompok terancam. Penyalinan diakui bermasalah sebelum juri mengetahuinya. Ina tetap mendampingi pembuatan karya baru.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 22,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "C",
+      "bukti_spesifik": "Tafsir memadukan pertanyaan kepemilikan, ancaman musim kering, pelaku tanpa pengakuan, dan larik penutup yang mengoreksi sikap awal.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Tafsir memadukan pertanyaan kepemilikan, ancaman musim kering, pelaku tanpa pengakuan, dan larik penutup yang mengoreksi sikap awal. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Hak menikmati teduh hanya dimiliki orang yang namanya di papan.",
+          "putusan": "Salah",
+          "alasan": "Anak tanpa nama di papan justru menjadi penjaga bibit."
+        },
+        {
+          "huruf": "B",
+          "teks": "Perdebatan kepemilikan lebih penting daripada perawatan pohon.",
+          "putusan": "Salah",
+          "alasan": "Perawatan saat kering membuat perdebatan kepemilikan tampak kecil."
+        },
+        {
+          "huruf": "C",
+          "teks": "Manfaat bersama lebih layak dijaga melalui tindakan daripada diperebutkan sebagai kebanggaan.",
+          "putusan": "Benar",
+          "alasan": "Kontras perebutan teduh dan penyiraman membentuk kritik terhadap kebanggaan tanpa perawatan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Menanam pohon merupakan tindakan sia-sia karena daunnya sedikit.",
+          "putusan": "Salah",
+          "alasan": "Daun pertama menandai pertumbuhan, bukan kesia-siaan."
+        }
+      ],
+      "batas_tafsir": "Anak tanpa nama di papan justru menjadi penjaga bibit. Perawatan saat kering membuat perdebatan kepemilikan tampak kecil. Daun pertama menandai pertumbuhan, bukan kesia-siaan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 23,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "A,B,D",
+      "bukti_spesifik": "Bandingkan ukuran awal, bukti tiga rapat, dan rancangan seleksi baru untuk membedakan kriteria kepemimpinan dari stereotip kecepatan.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Bandingkan ukuran awal, bukti tiga rapat, dan rancangan seleksi baru untuk membedakan kriteria kepemimpinan dari stereotip kecepatan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kelancaran menjawab tidak cukup menjadi ukuran kemampuan memimpin diskusi.",
+          "putusan": "Benar",
+          "alasan": "Catatan rapat memperlihatkan peran penggalian alasan yang tidak terukur oleh kecepatan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Keadilan proses dapat dibantu dengan memberi kesempatan bicara yang setara.",
+          "putusan": "Benar",
+          "alasan": "Simulasi memberi waktu setara, menanggapi masalah kesempatan menjelaskan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Orang yang lambat menjawab pasti lebih bijaksana daripada orang lain.",
+          "putusan": "Salah",
+          "alasan": "Teks tidak menetapkan hubungan pasti antara kelambatan dan kebijaksanaan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Penilaian calon sebaiknya menggunakan kegiatan yang relevan dengan tugasnya.",
+          "putusan": "Benar",
+          "alasan": "Simulasi rapat menguji pekerjaan ketua lebih langsung daripada lomba kecepatan."
+        }
+      ],
+      "batas_tafsir": "Teks tidak menetapkan hubungan pasti antara kelambatan dan kebijaksanaan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 24,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": "B,C",
+      "bukti_spesifik": "Integrasikan penolakan penggantian total dan pengakuan kendala panggung; keduanya menuntut tafsir pelestarian yang tidak kaku maupun serba bebas.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Integrasikan penolakan penggantian total dan pengakuan kendala panggung; keduanya menuntut tafsir pelestarian yang tidak kaku maupun serba bebas. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Setiap perubahan gerak merupakan penghinaan terhadap tradisi.",
+          "putusan": "Salah",
+          "alasan": "Ayu membuka kemungkinan penyesuaian yang menjaga makna."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pelestarian perlu memahami makna sebelum menentukan penyesuaian.",
+          "putusan": "Benar",
+          "alasan": "Ia meminta penjelasan makna sebelum perubahan ditentukan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pertimbangan kondisi panggung dapat dibicarakan bersama penjaga pengetahuan tari.",
+          "putusan": "Benar",
+          "alasan": "Keterbatasan panggung dan konsultasi pelatih dipertimbangkan bersama."
+        },
+        {
+          "huruf": "D",
+          "teks": "Tampilan modern selalu lebih penting daripada makna gerak.",
+          "putusan": "Salah",
+          "alasan": "Penolakan penggantian seluruh gerak justru membatasi orientasi tampilan."
+        }
+      ],
+      "batas_tafsir": "Ayu membuka kemungkinan penyesuaian yang menjaga makna. Penolakan penggantian seluruh gerak justru membatasi orientasi tampilan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 25,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "A,D",
+      "bukti_spesifik": "Hubungkan tekanan biaya, tawaran menyembunyikan pengurangan, dan konsekuensi waktu dari keterbukaan; amanat harus membedakan efisiensi semu dari akuntabilitas.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Hubungkan tekanan biaya, tawaran menyembunyikan pengurangan, dan konsekuensi waktu dari keterbukaan; amanat harus membedakan efisiensi semu dari akuntabilitas. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Perubahan yang memengaruhi hak peserta perlu dijelaskan secara terbuka.",
+          "putusan": "Benar",
+          "alasan": "Jumlah paket menyangkut janji kepada peserta sehingga perubahan dibuka dan dimintakan persetujuan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Laporan rapi membenarkan perbedaan tersembunyi antara janji dan pelaksanaan.",
+          "putusan": "Salah",
+          "alasan": "Rapat menolak cara membuat laporan tampak sesuai tanpa keterbukaan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Keterbatasan dana harus ditutupi agar pengurus dipercaya.",
+          "putusan": "Salah",
+          "alasan": "Rincian biaya justru dibuka untuk menjaga pertanggungjawaban."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kepercayaan layak dijaga melalui persetujuan yang didasarkan pada informasi.",
+          "putusan": "Benar",
+          "alasan": "Biaya baru serta ruang bertanya memungkinkan persetujuan yang memahami keadaan."
+        }
+      ],
+      "batas_tafsir": "Rapat menolak cara membuat laporan tampak sesuai tanpa keterbukaan. Rincian biaya justru dibuka untuk menjaga pertanggungjawaban.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 26,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "A,C,D",
+      "bukti_spesifik": "Dua pengeluaran menghasilkan temuan berbeda; siswa harus menolak baik tuduhan total maupun pembenaran total serta menilai solusi pemeriksaan bersama.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Dua pengeluaran menghasilkan temuan berbeda; siswa harus menolak baik tuduhan total maupun pembenaran total serta menilai solusi pemeriksaan bersama. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kehati-hatian menilai harus disertai pemeriksaan bukti, bukan tuduhan spontan.",
+          "putusan": "Benar",
+          "alasan": "Kuitansi terselip menunjukkan perlunya pemeriksaan sebelum menyimpulkan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Satu tuduhan yang tidak terbukti berarti semua catatan Bayu pasti benar.",
+          "putusan": "Salah",
+          "alasan": "Angka transaksi kedua tetap salah sehingga pembebasan menyeluruh tidak sah."
+        },
+        {
+          "huruf": "C",
+          "teks": "Mengakui kesalahan yang terbukti merupakan bagian tanggung jawab.",
+          "putusan": "Benar",
+          "alasan": "Bayu memperbaiki angka yang keliru, bukan menyangkal semua masalah."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kepercayaan dapat diperkuat dengan pemeriksaan bersama yang jelas.",
+          "putusan": "Benar",
+          "alasan": "Pemeriksaan bersama menanggapi kelemahan pencatatan tanpa tuduhan liar."
+        }
+      ],
+      "batas_tafsir": "Angka transaksi kedua tetap salah sehingga pembebasan menyeluruh tidak sah.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 27,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": {
+        "A": "Sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "bukti_spesifik": "Pisahkan mutu bahasa dan mutu penyelesaian konflik pada dua versi; amanat revisi selektif lahir dari bukti kelebihan serta kekurangan keduanya.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Pisahkan mutu bahasa dan mutu penyelesaian konflik pada dua versi; amanat revisi selektif lahir dari bukti kelebihan serta kekurangan keduanya. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kritik perlu diolah berdasarkan masalah karya, bukan sekadar kesan bergengsi.",
+          "putusan": "Sesuai",
+          "alasan": "Kata sulit tidak memecahkan masalah akhir cerita dan justru mengaburkan pelaku."
+        },
+        {
+          "huruf": "B",
+          "teks": "Bahasa sederhana menjamin seluruh bagian cerita sudah baik.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Versi awal masih memiliki penyelesaian konflik yang tergesa."
+        },
+        {
+          "huruf": "C",
+          "teks": "Umpan balik pembaca dapat membantu memilih unsur yang perlu diperbaiki.",
+          "putusan": "Sesuai",
+          "alasan": "Perbandingan pemahaman pembaca membantu Mita menjaga kejernihan dan merevisi akhir."
+        },
+        {
+          "huruf": "D",
+          "teks": "Mempertahankan semua bagian versi awal adalah satu-satunya cara menerima kritik.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Mita mempertahankan bahasa tetapi mengubah akhir, bukan membekukan seluruh versi."
+        }
+      ],
+      "batas_tafsir": "Versi awal masih memiliki penyelesaian konflik yang tergesa. Mita mempertahankan bahasa tetapi mengubah akhir, bukan membekukan seluruh versi.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 28,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "bukti_spesifik": "Bedakan variasi fungsional dari cacat pegangan; penghormatan budaya tidak sama dengan meniadakan evaluasi mutu yang berdasar.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Bedakan variasi fungsional dari cacat pegangan; penghormatan budaya tidak sama dengan meniadakan evaluasi mutu yang berdasar. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Menghormati budaya menuntut meniadakan semua pertanyaan mutu.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Pertanyaan tentang pegangan diterima dan berujung perbaikan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Memahami fungsi dan konteks perlu dilakukan sebelum memberi penilaian.",
+          "putusan": "Sesuai",
+          "alasan": "Fungsi membawa hasil kebun menjelaskan variasi yang semula disalahnilai."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kesalahan penilaian awal sebaiknya dipertahankan agar tidak malu.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Siswa justru menarik ucapannya setelah memahami fungsi."
+        },
+        {
+          "huruf": "D",
+          "teks": "Penjelasan tradisi membuktikan setiap produk pasti tanpa cacat.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Pegangan lepas tetap diakui sebagai masalah meskipun variasi bentuk beralasan."
+        }
+      ],
+      "batas_tafsir": "Pertanyaan tentang pegangan diterima dan berujung perbaikan. Siswa justru menarik ucapannya setelah memahami fungsi. Pegangan lepas tetap diakui sebagai masalah meskipun variasi bentuk beralasan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 29,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C4",
+      "kunci_ditelaah": {
+        "A": "Sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Sesuai"
+      },
+      "bukti_spesifik": "Integrasikan prasangka relawan, penjelasan pemicu trauma, dan perubahan bentuk bantuan; jangan menyamakan ketidakikutsertaan dengan ketidakberterimaan kasih.",
+      "putusan_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Integrasikan prasangka relawan, penjelasan pemicu trauma, dan perubahan bentuk bantuan; jangan menyamakan ketidakikutsertaan dengan ketidakberterimaan kasih. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Bantuan yang baik mempertimbangkan respons serta keadaan penerimanya.",
+          "putusan": "Sesuai",
+          "alasan": "Suara diubah setelah kebutuhan emosional anak diketahui."
+        },
+        {
+          "huruf": "B",
+          "teks": "Persiapan relawan memberi hak untuk memaksa penerima berpartisipasi.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Kegiatan akhir justru tidak diwajibkan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Meninjau prasangka setelah memperoleh penjelasan merupakan sikap terbuka.",
+          "putusan": "Sesuai",
+          "alasan": "Dugaan tidak menghargai diganti pemahaman tentang pemicu ketakutan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Menghormati pilihan penerima dapat menjadi bagian kepedulian.",
+          "putusan": "Sesuai",
+          "alasan": "Tawaran menggambar tanpa paksaan memberi ruang bagi kebutuhan berbeda."
+        }
+      ],
+      "batas_tafsir": "Kegiatan akhir justru tidak diwajibkan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 30,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": {
+        "A": "Sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "bukti_spesifik": "Uji klaim universal slogan dengan contoh tandingan lalu nilai cakupan revisinya; kritik terhadap keharusan memberi uang bukan larangan bersedekah.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Uji klaim universal slogan dengan contoh tandingan lalu nilai cakupan revisinya; kritik terhadap keharusan memberi uang bukan larangan bersedekah. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Tulisan awal terlalu sempit karena menyamakan kebaikan dengan satu bentuk bantuan.",
+          "putusan": "Sesuai",
+          "alasan": "Petugas membantu tanpa uang, membantah kata selalu pada ukuran kebaikan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Contoh petugas membuktikan semua pemberian uang pasti berbahaya.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Satu bentuk bantuan tanpa uang tidak membuktikan semua sedekah berbahaya."
+        },
+        {
+          "huruf": "C",
+          "teks": "Tulisan baru mempertahankan kepedulian sambil menambahkan pertimbangan kebutuhan.",
+          "putusan": "Sesuai",
+          "alasan": "Rumusan aman dan sesuai kebutuhan mencakup tindakan petugas tanpa menolak sedekah."
+        },
+        {
+          "huruf": "D",
+          "teks": "Amanat surat adalah menolak membantu orang yang tidak dikenal.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Petugas tetap membantu anak tersesat, bukan menghindarinya."
+        }
+      ],
+      "batas_tafsir": "Satu bentuk bantuan tanpa uang tidak membuktikan semua sedekah berbahaya. Petugas tetap membantu anak tersesat, bukan menghindarinya.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 31,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "B",
+      "bukti_spesifik": "Evaluasi dua alternatif yang masing-masing memenuhi satu nilai tetapi melanggar nilai lain; simpulan harus menjelaskan mengapa keindahan, izin, dan representasi tidak dapat dipertukarkan.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Evaluasi dua alternatif yang masing-masing memenuhi satu nilai tetapi melanggar nilai lain; simpulan harus menjelaskan mengapa keindahan, izin, dan representasi tidak dapat dipertukarkan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Keindahan dapat menggantikan kebutuhan memperoleh izin selama tema mural baik.",
+          "putusan": "Salah",
+          "alasan": "K tetap diminta memperoleh izin; keindahan tidak menghapus hak keluarga."
+        },
+        {
+          "huruf": "B",
+          "teks": "Penghormatan hak dan keadilan representasi perlu dipenuhi bersama, bukan saling menggantikan.",
+          "putusan": "Benar",
+          "alasan": "Usul memperbaiki kekurangan berbeda pada K dan L menjaga dua ukuran yang sama-sama penting."
+        },
+        {
+          "huruf": "C",
+          "teks": "Izin lambang menjamin seluruh isi sejarah sudah adil bagi semua kelompok.",
+          "putusan": "Salah",
+          "alasan": "L memiliki izin tetapi tetap menghapus peran pendatang, sehingga izin bukan jaminan keadilan isi."
+        },
+        {
+          "huruf": "D",
+          "teks": "Karya yang memiliki kekurangan tidak boleh diperbaiki atau dipertimbangkan lagi.",
+          "putusan": "Salah",
+          "alasan": "Anggota meminta perbaikan sebelum pemilihan, bukan penolakan permanen."
+        }
+      ],
+      "batas_tafsir": "K tetap diminta memperoleh izin; keindahan tidak menghapus hak keluarga. L memiliki izin tetapi tetap menghapus peran pendatang, sehingga izin bukan jaminan keadilan isi. Anggota meminta perbaikan sebelum pemilihan, bukan penolakan permanen.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 32,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "A",
+      "bukti_spesifik": "Bandingkan kesamaan per rumah, pembagian berdasarkan penghuni tanpa batas, dan kompromi terverifikasi; nilai adil harus mencakup kebutuhan individual sekaligus layanan bersama.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Bandingkan kesamaan per rumah, pembagian berdasarkan penghuni tanpa batas, dan kompromi terverifikasi; nilai adil harus mencakup kebutuhan individual sekaligus layanan bersama. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Keadilan menuntut pertimbangan kebutuhan yang terverifikasi dan kepentingan bersama, bukan kesamaan angka semata.",
+          "putusan": "Benar",
+          "alasan": "Jatah per orang, cadangan pos kesehatan, dan pemeriksaan berkala menggabungkan kebutuhan serta keberlanjutan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Rumah dengan penghuni terbanyak berhak mengambil persediaan tanpa batas.",
+          "putusan": "Salah",
+          "alasan": "Ancaman pada pos kesehatan justru menjadi alasan menolak pembagian tanpa batas."
+        },
+        {
+          "huruf": "C",
+          "teks": "Aturan yang adil tidak boleh berubah meskipun keadaan penghuninya berubah.",
+          "putusan": "Salah",
+          "alasan": "Verifikasi dua hari sekali mengantisipasi perubahan penghuni."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kebutuhan pos kesehatan menghapus seluruh hak rumah tangga atas air.",
+          "putusan": "Salah",
+          "alasan": "Rumah tangga tetap menerima kebutuhan dasar per orang."
+        }
+      ],
+      "batas_tafsir": "Ancaman pada pos kesehatan justru menjadi alasan menolak pembagian tanpa batas. Verifikasi dua hari sekali mengantisipasi perubahan penghuni. Rumah tangga tetap menerima kebutuhan dasar per orang.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 33,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "D",
+      "bukti_spesifik": "Evaluasi jarak antara slogan, bantuan darurat yang tidak aman, dan perbaikan yang dikonsultasikan; penutup membatasi tafsir kepedulian agar tidak paternalistik.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Evaluasi jarak antara slogan, bantuan darurat yang tidak aman, dan perbaikan yang dikonsultasikan; penutup membatasi tafsir kepedulian agar tidak paternalistik. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Pernyataan penerimaan sudah cukup walaupun hambatan fisik tetap ada.",
+          "putusan": "Salah",
+          "alasan": "Tangga membantah kecukupan pernyataan semua boleh masuk."
+        },
+        {
+          "huruf": "B",
+          "teks": "Semua bantuan orang lain harus ditolak demi kemandirian.",
+          "putusan": "Salah",
+          "alasan": "Aku lirik menerima upaya perbaikan, tetapi menginginkan akses yang tidak bergantung pada pengangkatan."
+        },
+        {
+          "huruf": "C",
+          "teks": "Kegagalan papan pertama membuktikan akses tidak mungkin diperbaiki.",
+          "putusan": "Salah",
+          "alasan": "Tindakan mengukur dan memanggil tukang menunjukkan proses perbaikan, bukan kemustahilan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Kepedulian yang inklusif perlu diwujudkan dalam akses aman yang menghormati kemandirian pengguna.",
+          "putusan": "Benar",
+          "alasan": "Papan gagal dikoreksi melalui konsultasi dan perancangan; penutup menegaskan otonomi pengguna."
+        }
+      ],
+      "batas_tafsir": "Tangga membantah kecukupan pernyataan semua boleh masuk. Aku lirik menerima upaya perbaikan, tetapi menginginkan akses yang tidak bergantung pada pengangkatan. Tindakan mengukur dan memanggil tukang menunjukkan proses perbaikan, bukan kemustahilan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 34,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "C",
+      "bukti_spesifik": "Timbang prinsip perlindungan lingkungan, bukti keselamatan, dan cakupan dua versi petisi; perubahan keputusan tidak otomatis berarti perubahan nilai dasar.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Timbang prinsip perlindungan lingkungan, bukti keselamatan, dan cakupan dua versi petisi; perubahan keputusan tidak otomatis berarti perubahan nilai dasar. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Laras meninggalkan kepedulian lingkungan karena menyetujui penanganan dua pohon.",
+          "putusan": "Salah",
+          "alasan": "Enam pohon sehat dipertahankan dan penggantian diawasi, sehingga kepedulian tidak ditinggalkan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pendapat yang berubah setelah laporan ahli selalu menunjukkan ketiadaan prinsip.",
+          "putusan": "Salah",
+          "alasan": "Perubahan mengikuti bukti risiko dan pembatasan tindakan, bukan perubahan tanpa dasar."
+        },
+        {
+          "huruf": "C",
+          "teks": "Laras mempertahankan kepedulian lingkungan sambil menyesuaikan keputusan berdasarkan bukti risiko.",
+          "putusan": "Benar",
+          "alasan": "Dukungan dibatasi pada dua batang berisiko sesuai ahli sambil melindungi pohon sehat."
+        },
+        {
+          "huruf": "D",
+          "teks": "Laras mendukung penebangan semua pohon asalkan ada janji penggantian.",
+          "putusan": "Salah",
+          "alasan": "Surat tegas membedakan versi baru dari tuntutan menebang semua."
+        }
+      ],
+      "batas_tafsir": "Enam pohon sehat dipertahankan dan penggantian diawasi, sehingga kepedulian tidak ditinggalkan. Perubahan mengikuti bukti risiko dan pembatasan tindakan, bukan perubahan tanpa dasar. Surat tegas membedakan versi baru dari tuntutan menebang semua.",
+      "revisi": [
+        {
+          "nomor": 34,
+          "sebelum": "Laras mempertahankan kepedulian lingkungan sambil mengoreksi sikap berdasarkan risiko yang dibuktikan.",
+          "sesudah": "Laras mempertahankan kepedulian lingkungan sambil menyesuaikan keputusan berdasarkan bukti risiko.",
+          "alasan": "Perubahan keputusan tidak perlu dianggap koreksi nilai dasar; bukti risiko menjadi dasar perubahan terbatas."
+        }
+      ],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 35,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "B",
+      "bukti_spesifik": "Satukan konflik kepentingan, ambiguitas sebab pencemaran, dan kewajiban memberi informasi; ketiga keputusan tidak bisa dijelaskan hanya oleh keberanian atau kehati-hatian semata.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Satukan konflik kepentingan, ambiguitas sebab pencemaran, dan kewajiban memberi informasi; ketiga keputusan tidak bisa dijelaskan hanya oleh keberanian atau kehati-hatian semata. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Dugaan visual boleh diterbitkan sebagai kepastian jika masalahnya mendesak.",
+          "putusan": "Salah",
+          "alasan": "Aliran dari beberapa usaha melemahkan kepastian penyebab tunggal berdasarkan foto."
+        },
+        {
+          "huruf": "B",
+          "teks": "Independensi perlu disertai ketelitian bukti; menolak suap tidak membenarkan tuduhan yang belum teruji.",
+          "putusan": "Benar",
+          "alasan": "Penolakan dana menjaga independensi, penundaan tuduhan menjaga akurasi, dan publikasi gejala menjaga kepentingan warga."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ketidakpastian penyebab mengharuskan semua gejala pencemaran disembunyikan.",
+          "putusan": "Salah",
+          "alasan": "Warna air tetap diberitakan sambil meminta pengujian."
+        },
+        {
+          "huruf": "D",
+          "teks": "Dana dari narasumber dapat diterima selama redaksi tetap memakai judul awal.",
+          "putusan": "Salah",
+          "alasan": "Dana bersyarat pembatalan berita ditolak karena memengaruhi keputusan redaksi."
+        }
+      ],
+      "batas_tafsir": "Aliran dari beberapa usaha melemahkan kepastian penyebab tunggal berdasarkan foto. Warna air tetap diberitakan sambil meminta pengujian. Dana bersyarat pembatalan berita ditolak karena memengaruhi keputusan redaksi.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 36,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "A",
+      "bukti_spesifik": "Bedakan kesamaan perlakuan dari kesetaraan akses dengan menguji fungsi tambahan waktu dan unsur standar yang tetap; protes harus dinilai melalui hasil uji, bukan slogan adil saja.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Bedakan kesamaan perlakuan dari kesetaraan akses dengan menguji fungsi tambahan waktu dan unsur standar yang tetap; protes harus dinilai melalui hasil uji, bukan slogan adil saja. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Penyesuaian yang didasarkan pada hambatan akses dapat menjaga standar tanpa mewajibkan perlakuan identik.",
+          "putusan": "Benar",
+          "alasan": "Uji alat membatasi tambahan pada waktu akses, sementara soal dan batas nilai tetap."
+        },
+        {
+          "huruf": "B",
+          "teks": "Tambahan waktu membuktikan panitia menginginkan Dafa menang tanpa penilaian.",
+          "putusan": "Salah",
+          "alasan": "Tidak ada jaminan menang; standar kelulusan tidak diubah."
+        },
+        {
+          "huruf": "C",
+          "teks": "Penggunaan alat bantu selalu memberi keunggulan sehingga harus dilarang.",
+          "putusan": "Salah",
+          "alasan": "Data justru menunjukkan alat membutuhkan waktu tambahan membaca tabel."
+        },
+        {
+          "huruf": "D",
+          "teks": "Standar kelulusan perlu dihapus agar perbedaan akses tidak terlihat.",
+          "putusan": "Salah",
+          "alasan": "Batas nilai tetap dipertahankan, bukan dihapus."
+        }
+      ],
+      "batas_tafsir": "Tidak ada jaminan menang; standar kelulusan tidak diubah. Data justru menunjukkan alat membutuhkan waktu tambahan membaca tabel. Batas nilai tetap dipertahankan, bukan dihapus.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 37,
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "A,C,D",
+      "bukti_spesifik": "Bandingkan paternalistik serba-memberi dan serba-melarang dengan solusi berbasis kebutuhan, keamanan, serta kebebasan; tiga nilai harus ditarik dari unsur keputusan yang berbeda.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Bandingkan paternalistik serba-memberi dan serba-melarang dengan solusi berbasis kebutuhan, keamanan, serta kebebasan; tiga nilai harus ditarik dari unsur keputusan yang berbeda. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kepedulian perlu mendengar kebutuhan penerima, bukan menyeragamkan bantuan.",
+          "putusan": "Benar",
+          "alasan": "Wawancara menunjukkan kebutuhan berbeda yang tidak terwadahi paket seragam P."
+        },
+        {
+          "huruf": "B",
+          "teks": "Risiko teknologi membuktikan semua lansia sebaiknya dijauhkan dari alat komunikasi.",
+          "putusan": "Salah",
+          "alasan": "Manfaat panggilan video membantah penolakan teknologi secara total oleh Q."
+        },
+        {
+          "huruf": "C",
+          "teks": "Pemberdayaan mencakup dukungan keamanan sekaligus penghormatan terhadap pilihan.",
+          "putusan": "Benar",
+          "alasan": "Latihan keamanan dan pilihan alat menjawab risiko tanpa mengambil alih keputusan penerima."
+        },
+        {
+          "huruf": "D",
+          "teks": "Layanan dasar tidak patut dijadikan tekanan agar penerima menerima alat tertentu.",
+          "putusan": "Benar",
+          "alasan": "Hak menolak tanpa kehilangan kunjungan mencegah pemaksaan melalui layanan."
+        }
+      ],
+      "batas_tafsir": "Manfaat panggilan video membantah penolakan teknologi secara total oleh Q.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 38,
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": "B,D",
+      "bukti_spesifik": "Uji tuntutan transparansi mutlak dan pemusnahan total terhadap izin terbatas keluarga; simpulan mengintegrasikan pelestarian, privasi, serta kejujuran tentang penyuntingan.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Uji tuntutan transparansi mutlak dan pemusnahan total terhadap izin terbatas keluarga; simpulan mengintegrasikan pelestarian, privasi, serta kejujuran tentang penyuntingan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Kejujuran sejarah menuntut membuka setiap data pribadi kepada semua pengunjung.",
+          "putusan": "Salah",
+          "alasan": "Izin keluarga membedakan isi sejarah dari data pribadi; akses utuh tidak diperlukan untuk semua orang."
+        },
+        {
+          "huruf": "B",
+          "teks": "Pelestarian pengetahuan dapat berjalan bersama perlindungan privasi melalui pembatasan yang dijelaskan.",
+          "putusan": "Benar",
+          "alasan": "Asli disimpan dan isi dipamerkan sambil melindungi data yang diminta keluarga."
+        },
+        {
+          "huruf": "C",
+          "teks": "Penyamaran data membuat seluruh peristiwa sejarah otomatis palsu.",
+          "putusan": "Salah",
+          "alasan": "Penyamaran alamat tidak membatalkan peristiwa dan dijelaskan dalam keterangan."
+        },
+        {
+          "huruf": "D",
+          "teks": "Keterbukaan tentang penyuntingan membantu pembaca memahami batas salinan pameran.",
+          "putusan": "Benar",
+          "alasan": "Keterangan suntingan mencegah salinan disalahpahami sebagai reproduksi tanpa perubahan."
+        }
+      ],
+      "batas_tafsir": "Izin keluarga membedakan isi sejarah dari data pribadi; akses utuh tidak diperlukan untuk semua orang. Penyamaran alamat tidak membatalkan peristiwa dan dijelaskan dalam keterangan.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 39,
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": {
+        "A": "Sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "bukti_spesifik": "Integrasikan konteks kutipan, pengakuan pelanggaran lain, dan risiko pengumuman; evaluasi menolak penghakiman cepat maupun pembebasan total.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Integrasikan konteks kutipan, pengakuan pelanggaran lain, dan risiko pengumuman; evaluasi menolak penghakiman cepat maupun pembebasan total. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Keadilan menuntut memisahkan tuduhan yang gugur dari kesalahan lain yang tetap terbukti.",
+          "putusan": "Sesuai",
+          "alasan": "Percakapan lengkap menggugurkan ejekan, sedangkan pengakuan menetapkan penyebaran foto tanpa izin."
+        },
+        {
+          "huruf": "B",
+          "teks": "Batalnya tuduhan mengejek menghapus tanggung jawab atas penyebaran foto.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Kesalahan foto berdiri pada bukti tersendiri sehingga tetap harus diperbaiki."
+        },
+        {
+          "huruf": "C",
+          "teks": "Ketegasan dapat diwujudkan melalui koreksi yang akurat dan pemulihan privasi, bukan sekadar hukuman cepat.",
+          "putusan": "Sesuai",
+          "alasan": "Pembatalan tuduhan dan kewajiban penghapusan serta maaf merespons bukti yang berbeda."
+        },
+        {
+          "huruf": "D",
+          "teks": "Pengumuman koreksi harus memuat foto korban agar pengurus terlihat transparan.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Koreksi justru melindungi identitas agar pelanggaran privasi tidak diulang."
+        }
+      ],
+      "batas_tafsir": "Kesalahan foto berdiri pada bukti tersendiri sehingga tetap harus diperbaiki. Koreksi justru melindungi identitas agar pelanggaran privasi tidak diulang.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    },
+    {
+      "nomor": 40,
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C5",
+      "kunci_ditelaah": {
+        "A": "Tidak sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "bukti_spesifik": "Timbang tiga tuntutan yang tidak dapat saling meniadakan: akses, keselamatan, dan persetujuan pemilik; nilai keputusan ditentukan tindak lanjut berbukti, bukan label maupun penundaan semata.",
+      "putusan_hots": "Evaluasi alternatif dan cakupan klaim: Timbang tiga tuntutan yang tidak dapat saling meniadakan: akses, keselamatan, dan persetujuan pemilik; nilai keputusan ditentukan tindak lanjut berbukti, bukan label maupun penundaan semata. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "teks": "Tujuan inklusi membenarkan penggunaan lahan orang lain tanpa persetujuan.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Rundingan dengan pemilik diperlukan; inklusi tidak menghapus hak lahan."
+        },
+        {
+          "huruf": "B",
+          "teks": "Label ramah semua cukup sah karena tim memiliki niat baik.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Permukaan licin membantah kecukupan niat dan label tanpa uji."
+        },
+        {
+          "huruf": "C",
+          "teks": "Tanggung jawab menuntut menguji klaim akses sambil menghormati keselamatan dan hak pihak lain.",
+          "putusan": "Sesuai",
+          "alasan": "Perbaikan diuji bersama pengguna, izin dirundingkan, dan brosur mengikuti bukti."
+        },
+        {
+          "huruf": "D",
+          "teks": "Menunda peluncuran selalu membuktikan tim menolak menerima pengunjung dengan kebutuhan berbeda.",
+          "putusan": "Tidak sesuai",
+          "alasan": "Penundaan disertai perbaikan serta pelibatan pengguna, bukan penolakan pengunjung."
+        }
+      ],
+      "batas_tafsir": "Rundingan dengan pemilik diperlukan; inklusi tidak menghapus hak lahan. Permukaan licin membantah kecukupan niat dan label tanpa uji. Penundaan disertai perbaikan serta pelibatan pengguna, bukan penolakan pengunjung.",
+      "revisi": [],
+      "hasil": "Lulus telaah isi internal; kunci dan pengecoh memiliki alasan spesifik."
+    }
+  ],
+  "validasi_struktural": {
+    "status": "LULUS",
+    "soal": 40,
+    "opsi": 160,
+    "hots": 30,
+    "stimulus_unik": 40,
+    "stimulus_identik_group1": 0,
+    "cognitive_levels": {
+      "C2": 10,
+      "C4": 14,
+      "C5": 16
+    },
+    "kombinasi_ma": [
+      "A,C",
+      "A,B,C",
+      "A,B,D",
+      "B,C",
+      "A,D",
+      "A,C,D",
+      "A,C,D",
+      "B,D"
+    ],
+    "jumlah_sesuai_kategori": [
+      3,
+      1,
+      2,
+      1,
+      3,
+      2,
+      2,
+      1
+    ],
+    "kuota": {
+      "MUDAH/PG_TUNGGAL": 6,
+      "MUDAH/PGK_MA": 2,
+      "MUDAH/PGK_KATEGORI": 2,
+      "SEDANG/PG_TUNGGAL": 12,
+      "SEDANG/PGK_MA": 4,
+      "SEDANG/PGK_KATEGORI": 4,
+      "SULIT/PG_TUNGGAL": 6,
+      "SULIT/PGK_MA": 2,
+      "SULIT/PGK_KATEGORI": 2
+    },
+    "revisi_ambigu": 3
+  }
+}

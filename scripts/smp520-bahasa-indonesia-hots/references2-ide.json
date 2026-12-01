@@ -1,0 +1,53 @@
+{
+  "subtask": "group2-ide",
+  "tanggal_akses": "2026-12-01",
+  "sasaran": "SMP Kelas 9 / Menyimpulkan isi bacaan / Ide pokok dan simpulan",
+  "sumber_lokal": [
+    {
+      "path": "TKA_TryOn/AGENTS.md",
+      "pemanfaatan": "Dibaca; tidak mengubah kode aplikasi atau memakai API Next.js."
+    },
+    {
+      "path": "TKA_TryOn/docs/materi-topik.csv",
+      "baris": 50,
+      "pemanfaatan": "Memastikan pasangan tema-topik untuk SMP kelas 9."
+    },
+    {
+      "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+      "bagian_dibaca": "Baris 1–210 dan 226–301",
+      "pemanfaatan": "Mempelajari array soal, 17 field, ulasan empat opsi, serta kunci kategori per huruf dan label kategori identik. Tidak memakai ulang stimulus atau soal."
+    }
+  ],
+  "internet": [
+    {
+      "url_akses": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "url_artikel": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+      "judul": "Contoh Soal AKM Numerasi & Literasi di Asesmen Nasional 2024",
+      "penulis": "Shabrina Alfari",
+      "tanggal_akses": "2026-12-01",
+      "status_http": 200,
+      "status": "Berhasil diambil dan bagian contoh literasi serta pembahasannya dibaca sebelum penulisan soal.",
+      "bukti_akses": {
+        "metode": "GET melalui curl.exe, kemudian GET melalui fetch Node untuk menampilkan content.rendered yang dibersihkan dari HTML, tanpa menyimpan berkas sumber tambahan.",
+        "hasil_pertama": "HTTP_STATUS:200; objek JSON id 2842, status publish, title.rendered Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+        "artifact_raw": "cmd-1796095308654.txt",
+        "hasil_kedua": "HTTP 200 POST 2842 TITLE Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+        "artifact_teks": "cmd-1796095323282.txt",
+        "catatan": "Artifact adalah bukti keluaran alat sesi, bukan berkas tambahan dalam direktori subtask. Contoh berbasis gambar tidak diklaim telah dibaca dari gambarnya; yang dipelajari ialah teks pertanyaan dan pembahasan yang tersedia dalam respons."
+      },
+      "cuplikan_nyata": [
+        "Pilihan ganda kompleks: memilih lebih dari satu jawaban benar dalam satu soal.",
+        "Secara keseluruhan, infografisnya membahas berbagai nutrisi yang terkandung dalam ikan beserta manfaatnya.",
+        "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar.",
+        "Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud."
+      ],
+      "pemanfaatan_jujur": [
+        "Contoh ide pokok ikan memperlihatkan perbedaan rincian dan cakupan keseluruhan; prinsip cakupan digunakan dalam perumusan jawaban tanpa mengambil konteks ikan atau opsi sumber.",
+        "Pembahasan slogan ikan memberi contoh pembatas klaim tunggal; digunakan sebagai acuan menilai kecukupan bukti, bukan sebagai bukti bahwa soal baru otomatis HOTS.",
+        "Contoh tanah liat memperlihatkan penarikan makna dari kondisi cerita. Cerpen baru ditulis dengan konflik, tindakan, dan petunjuk yang berbeda.",
+        "Contoh bentuk kompleks menjadi acuan pemilihan beberapa jawaban. Struktur kategori per huruf mengikuti berkas lokal, bukan diklaim berasal dari endpoint."
+      ],
+      "batasan": "Bukan sumber fakta empiris stimulus baru. Semua catatan, data kecil, dialog, surat, cerpen, puisi, dan laporan dalam bank adalah teks asesmen rekaan orisinal; tidak dinyatakan sebagai hasil penelitian nyata. Tidak menyalin pertanyaan, opsi, tokoh, atau narasi sumber."
+    }
+  ]
+}

@@ -1,0 +1,2309 @@
+{
+  "pairsScanned": 258840,
+  "crossBatchPairsScanned": 216000,
+  "method": "Jaccard token pertanyaan dan opsi, angka dimasking, stopword; threshold 0.5 plus 35 lintasbatch tertinggi",
+  "initialReviewed": 58,
+  "totalReviewed": 63,
+  "decisions": [
+    {
+      "a": 1441,
+      "b": 1443,
+      "score": 1,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-persamaan-dasar dibanding linear-pertidaksamaan-negatif. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian 3x+5=20 adalah ...",
+        "opsi": [
+          "5",
+          "15",
+          "25/3",
+          "−5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian −4x≥12 adalah ...",
+        "opsi": [
+          "x≥−3",
+          "x≤−3",
+          "x≤3",
+          "x≥3"
+        ]
+      }
+    },
+    {
+      "a": 1441,
+      "b": 1445,
+      "score": 1,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Sama-sama persamaan linear langsung; dipertahankan sebagai cakupan operasi koefisien bulat versus pecahan. Irisan prosedural dasar diakui, bukan dua strategi unik.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian 3x+5=20 adalah ...",
+        "opsi": [
+          "5",
+          "15",
+          "25/3",
+          "−5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian x/3+2=6 adalah ...",
+        "opsi": [
+          "4/3",
+          "8",
+          "12",
+          "24"
+        ]
+      }
+    },
+    {
+      "a": 1443,
+      "b": 1445,
+      "score": 1,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-pertidaksamaan-negatif dibanding linear-persamaan-sepertiga. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian −4x≥12 adalah ...",
+        "opsi": [
+          "x≥−3",
+          "x≤−3",
+          "x≤3",
+          "x≥3"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian x/3+2=6 adalah ...",
+        "opsi": [
+          "4/3",
+          "8",
+          "12",
+          "24"
+        ]
+      }
+    },
+    {
+      "a": 1483,
+      "b": 1487,
+      "score": 0.8,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: spldv-substitusi-kelipatan dibanding spldv-evaluasi-ekspresi. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua pernyataan benar untuk sistem 2x+y=13 dan x−y=2.",
+        "opsi": [
+          "x=5",
+          "y=2",
+          "x+y=8",
+          "2x−y=7"
+        ]
+      }
+    },
+    {
+      "a": 1487,
+      "b": 1488,
+      "score": 0.625,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: spldv-evaluasi-ekspresi dibanding spldv-pasangan-garis-berimpit. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Pilih semua pernyataan benar untuk sistem 2x+y=13 dan x−y=2.",
+        "opsi": [
+          "x=5",
+          "y=2",
+          "x+y=8",
+          "2x−y=7"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua pasangan (x,y) yang merupakan solusi sistem x+y=6 dan 2x+2y=12.",
+        "opsi": [
+          "(1,5)",
+          "(2,3)",
+          "(0,6)",
+          "(6,6)"
+        ]
+      }
+    },
+    {
+      "a": 1244,
+      "b": 1321,
+      "score": 0.6,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: akar-faktor-kuadrat dibanding rasio-sederhana-12-18. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Bentuk sederhana √72 adalah ...",
+        "opsi": [
+          "6√2",
+          "8√3",
+          "36√2",
+          "12√6"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Perbandingan 12:18 dalam bentuk paling sederhana adalah ...",
+        "opsi": [
+          "2:3",
+          "3:2",
+          "6:9",
+          "1:6"
+        ]
+      }
+    },
+    {
+      "a": 1402,
+      "b": 1483,
+      "score": 0.6,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-koefisien-negatif dibanding spldv-substitusi-kelipatan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Koefisien y dalam 4x−6y+9 adalah ...",
+        "opsi": [
+          "4",
+          "6",
+          "−6",
+          "9"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      }
+    },
+    {
+      "a": 1441,
+      "b": 1442,
+      "score": 0.6,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-persamaan-dasar dibanding linear-pertidaksamaan-positif. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian 3x+5=20 adalah ...",
+        "opsi": [
+          "5",
+          "15",
+          "25/3",
+          "−5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Himpunan penyelesaian 2x−1<7 untuk x real adalah ...",
+        "opsi": [
+          "x<4",
+          "x>4",
+          "x<3",
+          "x≤4"
+        ]
+      }
+    },
+    {
+      "a": 1442,
+      "b": 1443,
+      "score": 0.6,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-pertidaksamaan-positif dibanding linear-pertidaksamaan-negatif. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Himpunan penyelesaian 2x−1<7 untuk x real adalah ...",
+        "opsi": [
+          "x<4",
+          "x>4",
+          "x<3",
+          "x≤4"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian −4x≥12 adalah ...",
+        "opsi": [
+          "x≥−3",
+          "x≤−3",
+          "x≤3",
+          "x≥3"
+        ]
+      }
+    },
+    {
+      "a": 1442,
+      "b": 1445,
+      "score": 0.6,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-pertidaksamaan-positif dibanding linear-persamaan-sepertiga. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Himpunan penyelesaian 2x−1<7 untuk x real adalah ...",
+        "opsi": [
+          "x<4",
+          "x>4",
+          "x<3",
+          "x≤4"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian x/3+2=6 adalah ...",
+        "opsi": [
+          "4/3",
+          "8",
+          "12",
+          "24"
+        ]
+      }
+    },
+    {
+      "a": 1448,
+      "b": 1449,
+      "score": 0.5555555555555556,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-persamaan-solusiempat dibanding linear-kategori-persamaan. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Pilih semua persamaan yang mempunyai solusi x=4.",
+        "opsi": [
+          "x+5=9",
+          "2x−1=7",
+          "3x=15",
+          "10−x=6"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Nilai setiap pernyataan tentang penyelesaian persamaan berikut.",
+        "opsi": [
+          "x−8=1 mempunyai solusi x=9.",
+          "5x=0 mempunyai solusi x=0.",
+          "x+4=4 mempunyai solusi x=4.",
+          "−x=6 mempunyai solusi x=−6."
+        ]
+      }
+    },
+    {
+      "a": 1765,
+      "b": 1806,
+      "score": 0.5454545454545454,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: ruang-tabung-tujuh-lima dibanding luas-lingkaran-keliling-dasar. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Tabung berjari-jari 7 cm dan tinggi 5 cm. Gunakan π = 22/7. Volumenya ...",
+        "opsi": [
+          "770 cm³",
+          "220 cm³",
+          "154 cm³",
+          "385 cm³"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Lingkaran berjari-jari 7 cm. Gunakan π = 22/7. Kelilingnya adalah ...",
+        "opsi": [
+          "22 cm",
+          "44 cm",
+          "49 cm",
+          "154 cm"
+        ]
+      }
+    },
+    {
+      "a": 1887,
+      "b": 1889,
+      "score": 0.5454545454545454,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Keduanya ukuran data dasar; 1887 jumlah genap menguji median rata-rata dua tengah, 1889 jumlah ganjil dan pencilan menguji pemisahan mean dari median. Irisan empat ukuran tetap diakui.",
+      "final_a": {
+        "pertanyaan": "Data banyak bibit: 3, 5, 5, 7. Pilih semua pernyataan benar.",
+        "opsi": [
+          "Rata-rata 5.",
+          "Median 5.",
+          "Modus 7.",
+          "Jangkauan 4."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Data penjualan adalah 1, 2, 2, 3, 7. Tentukan Benar atau Salah tiap pernyataan.",
+        "opsi": [
+          "Rata-rata 3.",
+          "Median 2.",
+          "Modus 3.",
+          "Jangkauan 6."
+        ]
+      }
+    },
+    {
+      "a": 1406,
+      "b": 1482,
+      "score": 0.5384615384615384,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-model-bukupena dibanding spldv-buku-pena-selisih. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Sebuah buku berharga b rupiah. Harga tiga buku dan satu pena seharga Rp2.000 dinyatakan dengan ...",
+        "opsi": [
+          "3+b+2.000",
+          "3b+2.000",
+          "2.003b",
+          "3(b+2.000)"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Dua buku dan satu pena berharga Rp11.000. Satu buku dan satu pena berharga Rp7.000. Harga satu pena adalah ...",
+        "opsi": [
+          "Rp2.000",
+          "Rp4.000",
+          "Rp5.000",
+          "Rp3.000"
+        ]
+      }
+    },
+    {
+      "a": 1642,
+      "b": 1648,
+      "score": 0.5384615384615384,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: pyth-kaki-hilang dibanding pyth-persamaan-sisi. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Segitiga ABC siku-siku di B. AB=5 cm dan AC=13 cm. BC ...",
+        "opsi": [
+          "8 cm",
+          "12 cm",
+          "18 cm",
+          "√194 cm"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "ABC siku-siku di A. Pilih persamaan yang benar.",
+        "opsi": [
+          "BC²=AB²+AC²",
+          "AB²=BC²−AC²",
+          "AC²=AB²+BC²",
+          "AC²=BC²−AB²"
+        ]
+      }
+    },
+    {
+      "a": 1771,
+      "b": 1783,
+      "score": 0.53125,
+      "cross": false,
+      "decision": "REVISI SUBSTANTIF",
+      "reason": "Duplikasi substantif: graf engsel identik dan relasi sisi lawan sama. 1783 diganti tugas kapasitas, kedalaman dan luapan.",
+      "final_a": {
+        "pertanyaan": "Sebuah jaring kubus terdiri atas persegi satuan berpusat A(0,0), B(1,0), C(2,0), D(3,0), E(1,1), F(1,−1). Dua persegi berbagi engsel hanya jika pusatnya berjarak 1 horizontal atau vertikal. Setelah dilipat, sisi yang berhadapan dengan E adalah ...",
+        "opsi": [
+          "A",
+          "C",
+          "D",
+          "F"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Wadah balok berukuran dalam 20 cm × 15 cm × 10 cm mula-mula kosong. Air diisikan menggunakan gelas berisi tepat 250 mL setiap tuang. Abaikan ketebalan wadah dan tumpahan sebelum penuh. Pilih semua analisis yang benar.",
+        "opsi": [
+          "Dua belas gelas mengisi wadah tepat penuh.",
+          "Setelah delapan gelas, kedalaman air adalah 20/3 cm.",
+          "Tuangan ketiga belas akan meluapkan 250 mL air.",
+          "Sepuluh gelas menghasilkan kedalaman air 10 cm."
+        ]
+      }
+    },
+    {
+      "a": 1243,
+      "b": 1282,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: pangkat-nol-negatif dibanding fpb-36-48. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Nilai 5⁰ + 2⁻² adalah ...",
+        "opsi": [
+          "1/4",
+          "5/4",
+          "3/2",
+          "5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "FPB dari 36 dan 48 adalah ...",
+        "opsi": [
+          "6",
+          "12",
+          "18",
+          "144"
+        ]
+      }
+    },
+    {
+      "a": 1243,
+      "b": 1283,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: pangkat-nol-negatif dibanding kpk-8-12. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Nilai 5⁰ + 2⁻² adalah ...",
+        "opsi": [
+          "1/4",
+          "5/4",
+          "3/2",
+          "5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "KPK dari 8 dan 12 adalah ...",
+        "opsi": [
+          "4",
+          "16",
+          "24",
+          "96"
+        ]
+      }
+    },
+    {
+      "a": 1247,
+      "b": 1408,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: tanda-kurung-pangkat dibanding aljabar-identik-distribusi. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Pilih semua bentuk yang bernilai 16.",
+        "opsi": [
+          "2⁴",
+          "(−4)²",
+          "−4²",
+          "√256"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua bentuk yang identik dengan 4(t+2)−t.",
+        "opsi": [
+          "3t+8",
+          "4t+8−t",
+          "3(t+8)",
+          "3t+2"
+        ]
+      }
+    },
+    {
+      "a": 1277,
+      "b": 1407,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: dua-domain-transformasi-pangkat dibanding aljabar-sejenis-abkuadrat. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Untuk bilangan real a, b dengan 0 < a < 1 < b, pilih pernyataan yang selalu benar.",
+        "opsi": [
+          "a² < a < √a",
+          "b⁻¹ < 1 < b²",
+          "ab > 1",
+          "a⁻¹ > a"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua suku yang sejenis dengan 5ab².",
+        "opsi": [
+          "−3ab²",
+          "5a²b",
+          "ab²/2",
+          "7ab"
+        ]
+      }
+    },
+    {
+      "a": 1281,
+      "b": 1405,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: faktorisasi-84 dibanding aljabar-faktorpersekutuan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Faktorisasi prima 84 adalah ...",
+        "opsi": [
+          "2² × 3 × 7",
+          "2 × 3² × 7",
+          "4 × 21",
+          "2² × 21"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Faktorisasi 12m+18 adalah ...",
+        "opsi": [
+          "6(2m+3)",
+          "6(2m+18)",
+          "3(4m+18)",
+          "12(m+6)"
+        ]
+      }
+    },
+    {
+      "a": 1348,
+      "b": 1685,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Konteks foto sebangun sama; 1348 menilai jebakan faktor luas versus panjang dan invariansi rasio, 1685 hanya menentukan satu sisi. Bukan penggantian angka dari tuntutan yang sama.",
+      "final_a": {
+        "pertanyaan": "Foto10 cm×15 cm diperbesar sebangun sehingga sisi pendek menjadi20 cm. Nilai klaim berikut.",
+        "opsi": [
+          "Sisi panjang baru30 cm.",
+          "Faktor pembesaran panjang2.",
+          "Luas foto baru dua kali luas lama.",
+          "Rasio sisi pendek:panjang tetap2:3."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Foto4 cm×6 cm diperbesar sebangun dengan sisi pendek menjadi10 cm. Sisi panjang baru ...",
+        "opsi": [
+          "12 cm",
+          "15 cm",
+          "16 cm",
+          "20 cm"
+        ]
+      }
+    },
+    {
+      "a": 1401,
+      "b": 1441,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-gabung-linear dibanding linear-persamaan-dasar. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Sederhanakan 7x−3x+5.",
+        "opsi": [
+          "4x+5",
+          "9x",
+          "4x²+5",
+          "10x"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian 3x+5=20 adalah ...",
+        "opsi": [
+          "5",
+          "15",
+          "25/3",
+          "−5"
+        ]
+      }
+    },
+    {
+      "a": 1401,
+      "b": 1443,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-gabung-linear dibanding linear-pertidaksamaan-negatif. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Sederhanakan 7x−3x+5.",
+        "opsi": [
+          "4x+5",
+          "9x",
+          "4x²+5",
+          "10x"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian −4x≥12 adalah ...",
+        "opsi": [
+          "x≥−3",
+          "x≤−3",
+          "x≤3",
+          "x≥3"
+        ]
+      }
+    },
+    {
+      "a": 1401,
+      "b": 1445,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-gabung-linear dibanding linear-persamaan-sepertiga. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Sederhanakan 7x−3x+5.",
+        "opsi": [
+          "4x+5",
+          "9x",
+          "4x²+5",
+          "10x"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Penyelesaian x/3+2=6 adalah ...",
+        "opsi": [
+          "4/3",
+          "8",
+          "12",
+          "24"
+        ]
+      }
+    },
+    {
+      "a": 1402,
+      "b": 1410,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-koefisien-negatif dibanding aljabar-substitusi-duavariabel. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Koefisien y dalam 4x−6y+9 adalah ...",
+        "opsi": [
+          "4",
+          "6",
+          "−6",
+          "9"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Nilai setiap pernyataan untuk x=2 dan y=3.",
+        "opsi": [
+          "x+y=5.",
+          "xy=6.",
+          "x²+y²=25.",
+          "2(x+y)=10."
+        ]
+      }
+    },
+    {
+      "a": 1402,
+      "b": 1481,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-koefisien-negatif dibanding spldv-jumlah-selisih-pasangan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Koefisien y dalam 4x−6y+9 adalah ...",
+        "opsi": [
+          "4",
+          "6",
+          "−6",
+          "9"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pasangan (x,y) yang memenuhi x+y=9 dan x−y=3 adalah ...",
+        "opsi": [
+          "(3,6)",
+          "(6,3)",
+          "(5,4)",
+          "(9,3)"
+        ]
+      }
+    },
+    {
+      "a": 1402,
+      "b": 1487,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-koefisien-negatif dibanding spldv-evaluasi-ekspresi. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Koefisien y dalam 4x−6y+9 adalah ...",
+        "opsi": [
+          "4",
+          "6",
+          "−6",
+          "9"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua pernyataan benar untuk sistem 2x+y=13 dan x−y=2.",
+        "opsi": [
+          "x=5",
+          "y=2",
+          "x+y=8",
+          "2x−y=7"
+        ]
+      }
+    },
+    {
+      "a": 1410,
+      "b": 1483,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-substitusi-duavariabel dibanding spldv-substitusi-kelipatan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Nilai setiap pernyataan untuk x=2 dan y=3.",
+        "opsi": [
+          "x+y=5.",
+          "xy=6.",
+          "x²+y²=25.",
+          "2(x+y)=10."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      }
+    },
+    {
+      "a": 1447,
+      "b": 1481,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-uji-solusi-batas dibanding spldv-jumlah-selisih-pasangan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Pilih semua nilai x yang memenuhi 3x+2≤11.",
+        "opsi": [
+          "−1",
+          "3",
+          "4",
+          "0"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pasangan (x,y) yang memenuhi x+y=9 dan x−y=3 adalah ...",
+        "opsi": [
+          "(3,6)",
+          "(6,3)",
+          "(5,4)",
+          "(9,3)"
+        ]
+      }
+    },
+    {
+      "a": 1447,
+      "b": 1487,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-uji-solusi-batas dibanding spldv-evaluasi-ekspresi. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Pilih semua nilai x yang memenuhi 3x+2≤11.",
+        "opsi": [
+          "−1",
+          "3",
+          "4",
+          "0"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua pernyataan benar untuk sistem 2x+y=13 dan x−y=2.",
+        "opsi": [
+          "x=5",
+          "y=2",
+          "x+y=8",
+          "2x−y=7"
+        ]
+      }
+    },
+    {
+      "a": 1481,
+      "b": 1483,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: spldv-jumlah-selisih-pasangan dibanding spldv-substitusi-kelipatan. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Pasangan (x,y) yang memenuhi x+y=9 dan x−y=3 adalah ...",
+        "opsi": [
+          "(3,6)",
+          "(6,3)",
+          "(5,4)",
+          "(9,3)"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      }
+    },
+    {
+      "a": 1483,
+      "b": 1488,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: spldv-substitusi-kelipatan dibanding spldv-pasangan-garis-berimpit. Perbedaan operasi, representasi atau klaim opsi dipertahankan; irisan kompetensi dasar tidak dianggap strategi unik.",
+      "final_a": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua pasangan (x,y) yang merupakan solusi sistem x+y=6 dan 2x+2y=12.",
+        "opsi": [
+          "(1,5)",
+          "(2,3)",
+          "(0,6)",
+          "(6,6)"
+        ]
+      }
+    },
+    {
+      "a": 1485,
+      "b": 1725,
+      "score": 0.5,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: spldv-garis-vertikal dibanding tg-refleksi-diagonal-dasar. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Titik potong garis x+2y=8 dan x=2 adalah ...",
+        "opsi": [
+          "(2,4)",
+          "(3,2)",
+          "(2,6)",
+          "(2,3)"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pencerminan terhadap garis y=x memetakan titik (−6,1) ke ...",
+        "opsi": [
+          "(1,−6)",
+          "(6,−1)",
+          "(−1,6)",
+          "(−6,−1)"
+        ]
+      }
+    },
+    {
+      "a": 1812,
+      "b": 1831,
+      "score": 0.5,
+      "cross": false,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Optimasi luas sama, tetapi sekat mengubah biaya arah lebar dari 2w menjadi 3w; harus membangun kendala baru. Dipertahankan dengan catatan keluarga strategi sama.",
+      "final_a": {
+        "pertanyaan": "Taman persegi panjang menempel sepanjang satu sisinya pada tembok lurus. Pagar 24 m hanya untuk tiga sisi lain. Lebar tegak lurus tembok harus bilangan bulat meter dari 1 sampai 11. Desain dengan luas terbesar adalah ...",
+        "opsi": [
+          "Lebar 4 m, sisi sejajar tembok 16 m.",
+          "Lebar 6 m, sisi sejajar tembok 12 m.",
+          "Lebar 8 m, sisi sejajar tembok 8 m.",
+          "Lebar 5 m, sisi sejajar tembok 14 m."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Kandang persegi panjang menempel sepanjang satu sisi pada tembok. Pagar untuk tiga sisi luar serta satu sekat di dalam yang tegak lurus tembok tersedia 36 m; sekat membagi kandang menjadi dua petak. Lebar tegak lurus tembok dan panjang sejajar tembok harus bilangan bulat positif meter. Luas total maksimum adalah ...",
+        "opsi": [
+          "108 m², pada lebar 6 m dan panjang 18 m.",
+          "162 m², pada lebar 9 m dan panjang 18 m.",
+          "144 m², pada lebar 12 m dan panjang 12 m.",
+          "96 m², pada lebar 4 m dan panjang 24 m."
+        ]
+      }
+    },
+    {
+      "a": 1447,
+      "b": 1557,
+      "score": 0.4444444444444444,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-uji-solusi-batas dibanding involusi-domain-tiga-siklus. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Pilih semua nilai x yang memenuhi 3x+2≤11.",
+        "opsi": [
+          "−1",
+          "3",
+          "4",
+          "0"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Fungsi f:{1,2,3}→{1,2,3} memenuhi f(f(x))=x untuk setiap x. Pilih semua daftar [f(1),f(2),f(3)] yang mungkin.",
+        "opsi": [
+          "[1,2,3]",
+          "[2,3,1]",
+          "[2,1,3]",
+          "[3,3,1]"
+        ]
+      }
+    },
+    {
+      "a": 1643,
+      "b": 1801,
+      "score": 0.4444444444444444,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: pyth-diagonal-persegi dibanding luas-bingkai-empat-sisi. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Diagonal persegi dengan sisi7 cm adalah ...",
+        "opsi": [
+          "14 cm",
+          "49 cm",
+          "7√2 cm",
+          "√14 cm"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Bingkai persegi memiliki sisi 13 cm. Berapa kelilingnya?",
+        "opsi": [
+          "26 cm",
+          "39 cm",
+          "52 cm",
+          "169 cm"
+        ]
+      }
+    },
+    {
+      "a": 1402,
+      "b": 1485,
+      "score": 0.42857142857142855,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-koefisien-negatif dibanding spldv-garis-vertikal. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Koefisien y dalam 4x−6y+9 adalah ...",
+        "opsi": [
+          "4",
+          "6",
+          "−6",
+          "9"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Titik potong garis x+2y=8 dan x=2 adalah ...",
+        "opsi": [
+          "(2,4)",
+          "(3,2)",
+          "(2,6)",
+          "(2,3)"
+        ]
+      }
+    },
+    {
+      "a": 1410,
+      "b": 1481,
+      "score": 0.42857142857142855,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-substitusi-duavariabel dibanding spldv-jumlah-selisih-pasangan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Nilai setiap pernyataan untuk x=2 dan y=3.",
+        "opsi": [
+          "x+y=5.",
+          "xy=6.",
+          "x²+y²=25.",
+          "2(x+y)=10."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pasangan (x,y) yang memenuhi x+y=9 dan x−y=3 adalah ...",
+        "opsi": [
+          "(3,6)",
+          "(6,3)",
+          "(5,4)",
+          "(9,3)"
+        ]
+      }
+    },
+    {
+      "a": 1410,
+      "b": 1487,
+      "score": 0.42857142857142855,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-substitusi-duavariabel dibanding spldv-evaluasi-ekspresi. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Nilai setiap pernyataan untuk x=2 dan y=3.",
+        "opsi": [
+          "x+y=5.",
+          "xy=6.",
+          "x²+y²=25.",
+          "2(x+y)=10."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua pernyataan benar untuk sistem 2x+y=13 dan x−y=2.",
+        "opsi": [
+          "x=5",
+          "y=2",
+          "x+y=8",
+          "2x−y=7"
+        ]
+      }
+    },
+    {
+      "a": 1410,
+      "b": 1530,
+      "score": 0.42857142857142855,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-substitusi-duavariabel dibanding evaluasi-fungsi-menurun. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Nilai setiap pernyataan untuk x=2 dan y=3.",
+        "opsi": [
+          "x+y=5.",
+          "xy=6.",
+          "x²+y²=25.",
+          "2(x+y)=10."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Diberikan g(x)=10−2x. Tentukan Benar/Salah setiap pernyataan.",
+        "opsi": [
+          "g(0)=10.",
+          "g(3)=6.",
+          "g(5)=0.",
+          "g(−1)=8."
+        ]
+      }
+    },
+    {
+      "a": 1248,
+      "b": 1363,
+      "score": 0.4166666666666667,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: interval-akar-pecahan dibanding estimasi-akar70. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Pilih semua bilangan yang terletak di antara 2 dan 3, tidak termasuk batasnya.",
+        "opsi": [
+          "√5",
+          "√9",
+          "5/2",
+          "√3"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Nilai √70 terletak di antara dua bilangan bulat berurutan mana?",
+        "opsi": [
+          "6 dan 7",
+          "7 dan 8",
+          "8 dan 9",
+          "9 dan 10"
+        ]
+      }
+    },
+    {
+      "a": 1264,
+      "b": 1824,
+      "score": 0.40625,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: relasi-dua-persegi-luas dibanding luas-belah-ketupat-dua-rancangan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Luas persegi P adalah 27 cm² dan Q adalah 12 cm². Pilih kesimpulan yang benar tanpa membulatkan panjang sisi.",
+        "opsi": [
+          "Perbandingan sisi P:Q = 3:2.",
+          "Selisih sisi keduanya √15 cm.",
+          "Keliling P lebih besar 4√3 cm daripada Q.",
+          "Jumlah panjang sisi P dan Q adalah 5√3 cm."
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Sebuah belah ketupat memiliki sisi 10 cm. Dua rancangan diagonalnya adalah P: 12 cm dan 16 cm; Q: 10 cm dan 10√3 cm. Pilih semua kesimpulan yang benar.",
+        "opsi": [
+          "Kedua rancangan memenuhi sisi 10 cm.",
+          "Keliling P dan Q sama.",
+          "Luas P lebih besar daripada Q.",
+          "Luas keduanya pasti sama karena sisinya sama."
+        ]
+      }
+    },
+    {
+      "a": 1244,
+      "b": 1403,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: akar-faktor-kuadrat dibanding aljabar-distribusi-dasar. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Bentuk sederhana √72 adalah ...",
+        "opsi": [
+          "6√2",
+          "8√3",
+          "36√2",
+          "12√6"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Bentuk pengembangan 3(2a−5) adalah ...",
+        "opsi": [
+          "6a−5",
+          "6a−15",
+          "5a−15",
+          "6a+15"
+        ]
+      }
+    },
+    {
+      "a": 1249,
+      "b": 1407,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: akar-pangkat-dua-bentuk dibanding aljabar-sejenis-abkuadrat. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Diketahui a = √64 dan b = 2³. Tentukan Benar atau Salah untuk setiap pernyataan pada opsi.",
+        "opsi": [
+          "a = b",
+          "a + b = 16",
+          "ab = 16",
+          "a/b = 1"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua suku yang sejenis dengan 5ab².",
+        "opsi": [
+          "−3ab²",
+          "5a²b",
+          "ab²/2",
+          "7ab"
+        ]
+      }
+    },
+    {
+      "a": 1401,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: aljabar-gabung-linear dibanding spldv-substitusi-kelipatan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Sederhanakan 7x−3x+5.",
+        "opsi": [
+          "4x+5",
+          "9x",
+          "4x²+5",
+          "10x"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      }
+    },
+    {
+      "a": 1401,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true,
+      "decision": "REVISI SUBSTANTIF",
+      "reason": "Telaah tugas dan opsi: aljabar-gabung-linear dibanding domain-relasi-diskret-komponen-pertama. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Sederhanakan 7x−3x+5.",
+        "opsi": [
+          "4x+5",
+          "9x",
+          "4x²+5",
+          "10x"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+        "opsi": [
+          "{2,4,6}",
+          "{7,9}",
+          "{2,4,6,7,9}",
+          "{2,7}"
+        ]
+      }
+    },
+    {
+      "a": 1404,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true,
+      "decision": "REVISI SUBSTANTIF",
+      "reason": "Telaah tugas dan opsi: aljabar-substitusi-kuadrat dibanding domain-relasi-diskret-komponen-pertama. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Nilai 2p²−q untuk p=−3 dan q=4 adalah ...",
+        "opsi": [
+          "−22",
+          "8",
+          "14",
+          "32"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+        "opsi": [
+          "{2,4,6}",
+          "{7,9}",
+          "{2,4,6,7,9}",
+          "{2,7}"
+        ]
+      }
+    },
+    {
+      "a": 1441,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-persamaan-dasar dibanding spldv-substitusi-kelipatan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian 3x+5=20 adalah ...",
+        "opsi": [
+          "5",
+          "15",
+          "25/3",
+          "−5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      }
+    },
+    {
+      "a": 1441,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true,
+      "decision": "REVISI SUBSTANTIF",
+      "reason": "Prapeta affine mereduksi ke persamaan linear sejenis 1441; 1525 diganti identifikasi domain diskret.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian 3x+5=20 adalah ...",
+        "opsi": [
+          "5",
+          "15",
+          "25/3",
+          "−5"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+        "opsi": [
+          "{2,4,6}",
+          "{7,9}",
+          "{2,4,6,7,9}",
+          "{2,7}"
+        ]
+      }
+    },
+    {
+      "a": 1443,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-pertidaksamaan-negatif dibanding spldv-substitusi-kelipatan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian −4x≥12 adalah ...",
+        "opsi": [
+          "x≥−3",
+          "x≤−3",
+          "x≤3",
+          "x≥3"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      }
+    },
+    {
+      "a": 1443,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true,
+      "decision": "REVISI SUBSTANTIF",
+      "reason": "Telaah tugas dan opsi: linear-pertidaksamaan-negatif dibanding domain-relasi-diskret-komponen-pertama. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian −4x≥12 adalah ...",
+        "opsi": [
+          "x≥−3",
+          "x≤−3",
+          "x≤3",
+          "x≥3"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+        "opsi": [
+          "{2,4,6}",
+          "{7,9}",
+          "{2,4,6,7,9}",
+          "{2,7}"
+        ]
+      }
+    },
+    {
+      "a": 1445,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-persamaan-sepertiga dibanding spldv-substitusi-kelipatan. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian x/3+2=6 adalah ...",
+        "opsi": [
+          "4/3",
+          "8",
+          "12",
+          "24"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pada sistem y=2x dan x+y=15, nilai x adalah ...",
+        "opsi": [
+          "5",
+          "10",
+          "3",
+          "7,5"
+        ]
+      }
+    },
+    {
+      "a": 1445,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true,
+      "decision": "REVISI SUBSTANTIF",
+      "reason": "Prapeta affine terlalu dekat prosedur persamaan langsung; 1525 diganti domain diskret.",
+      "final_a": {
+        "pertanyaan": "Penyelesaian x/3+2=6 adalah ...",
+        "opsi": [
+          "4/3",
+          "8",
+          "12",
+          "24"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+        "opsi": [
+          "{2,4,6}",
+          "{7,9}",
+          "{2,4,6,7,9}",
+          "{2,7}"
+        ]
+      }
+    },
+    {
+      "a": 1448,
+      "b": 1488,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: linear-persamaan-solusiempat dibanding spldv-pasangan-garis-berimpit. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Pilih semua persamaan yang mempunyai solusi x=4.",
+        "opsi": [
+          "x+5=9",
+          "2x−1=7",
+          "3x=15",
+          "10−x=6"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Pilih semua pasangan (x,y) yang merupakan solusi sistem x+y=6 dan 2x+2y=12.",
+        "opsi": [
+          "(1,5)",
+          "(2,3)",
+          "(0,6)",
+          "(6,6)"
+        ]
+      }
+    },
+    {
+      "a": 1644,
+      "b": 1802,
+      "score": 0.4,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: pyth-diagonal-persegipanjang dibanding luas-lantai-persegi-panjang. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Persegi panjang bersisi9 m dan12 m memiliki diagonal ...",
+        "opsi": [
+          "21 m",
+          "15 m",
+          "3 m",
+          "√63 m"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Lantai persegi panjang berukuran 8 m × 5 m. Luas lantai adalah ...",
+        "opsi": [
+          "13 m²",
+          "26 m²",
+          "40 m²",
+          "64 m²"
+        ]
+      }
+    },
+    {
+      "a": 1354,
+      "b": 1509,
+      "score": 0.3793103448275862,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Model arus sama; 1354 mencari satu kecepatan dari dua laju, 1509 menguji kesalahan faktor dua, interpretasi mean dan kondisi kontrafaktual arus nol. Irisan model diakui.",
+      "final_a": {
+        "pertanyaan": "Perahu menempuh24 km searah arus dalam2 jam dan24 km melawan arus dalam3 jam. Kecepatan perahu relatif air dan arus dianggap tetap. Kecepatan arus adalah ...",
+        "opsi": [
+          "2 km/jam",
+          "4 km/jam",
+          "10 km/jam",
+          "20 km/jam"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Sebuah kapal menempuh 36 km searah arus dalam 2 jam dan 24 km melawan arus dalam 2 jam. Kecepatan kapal di air tenang v dan arus a dianggap tetap. Tentukan Benar atau Salah atas analisis berikut.",
+        "opsi": [
+          "Modelnya v+a=18 dan v−a=12.",
+          "Mengurangkan dua kecepatan menghasilkan a=6 km/jam.",
+          "Kecepatan kapal di air tenang adalah rata-rata 18 dan 12, yaitu 15 km/jam.",
+          "Jika arus menjadi nol, waktu menempuh 30 km adalah 2 jam."
+        ]
+      }
+    },
+    {
+      "a": 1242,
+      "b": 1885,
+      "score": 0.375,
+      "cross": true,
+      "decision": "DIPERTAHANKAN",
+      "reason": "Telaah tugas dan opsi: pangkat-perkalian-basis-sama dibanding pusat-daun-mediangenap. Objek kompetensi berbeda; kesamaan token/angka bukan kesamaan tuntutan.",
+      "final_a": {
+        "pertanyaan": "Sebuah pita panjangnya 2³ × 2² cm. Panjang pita adalah ...",
+        "opsi": [
+          "10 cm",
+          "16 cm",
+          "32 cm",
+          "64 cm"
+        ]
+      },
+      "final_b": {
+        "pertanyaan": "Enam panjang daun dalam cm adalah 7, 3, 8, 4, 6, 10. Mediannya adalah ...",
+        "opsi": [
+          "5 cm",
+          "6 cm",
+          "6,5 cm",
+          "7 cm"
+        ]
+      }
+    },
+    {
+      "a": 1266,
+      "b": 1447,
+      "score": 0.375,
+      "cross": true,
+      "decision": "DIPERTAHANKAN SETELAH SCAN AKHIR",
+      "reason": "1266 menguji klaim universal pangkat/akar pada interval, 1447 menguji keanggotaan solusi pertidaksamaan linear pada empat nilai; tuntutan berbeda.",
+      "final_a": {
+        "kode": 1266,
+        "topik": "Bilangan real, pangkat, dan akar",
+        "tema": "Bilangan",
+        "difficulty": "Sedang",
+        "type": "PGK",
+        "pertanyaan": "Diketahui 1 < x < 2. Pilih pernyataan yang pasti benar untuk semua x pada interval itu.",
+        "opsi": [
+          "x² > x",
+          "1/x < 1",
+          "√x > x",
+          "x⁻² > 1"
+        ],
+        "kunci": [
+          "A",
+          "B"
+        ],
+        "pembahasan": "Mengalikan x > 1 dengan x positif memberi x² > x. Kebalikan x kurang dari 1; akar x kurang dari x dan x⁻² juga kurang dari 1.",
+        "auditOpsi": [
+          "Benar: x²−x = x(x−1) > 0.",
+          "Benar: membalik x > 1 memberi 1/x < 1.",
+          "Salah: x² > x sehingga x > √x.",
+          "Salah: x² > 1 sehingga 1/x² < 1."
+        ],
+        "level": "C4",
+        "alasanHots": "Menganalisis perubahan urutan akibat operasi pangkat, akar, dan kebalikan pada domain tertentu.",
+        "signature": "interval-sifat-transformasi"
+      },
+      "final_b": {
+        "kode": 1447,
+        "topik": "Persamaan dan pertidaksamaan linear",
+        "tema": "Aljabar",
+        "difficulty": "Mudah",
+        "type": "PGK",
+        "pertanyaan": "Pilih semua nilai x yang memenuhi 3x+2≤11.",
+        "opsi": [
+          "−1",
+          "3",
+          "4",
+          "0"
+        ],
+        "kunci": [
+          "A",
+          "B",
+          "D"
+        ],
+        "pembahasan": "Pertidaksamaan setara x≤3.",
+        "auditOpsi": [
+          "Benar: 3(−1)+2=−1≤11.",
+          "Benar: 3×3+2=11.",
+          "Salah: 3×4+2=14>11.",
+          "Benar: 3×0+2=2≤11."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; memeriksa keanggotaan solusi.",
+        "signature": "linear-uji-solusi-batas"
+      }
+    },
+    {
+      "a": 1410,
+      "b": 1485,
+      "score": 0.375,
+      "cross": true,
+      "decision": "DIPERTAHANKAN SETELAH SCAN AKHIR",
+      "reason": "1410 substitusi dua nilai yang telah diberikan; 1485 mencari perpotongan dua kendala garis. Bukan tugas yang sama meski menggunakan x,y.",
+      "final_a": {
+        "kode": 1410,
+        "topik": "Bentuk aljabar",
+        "tema": "Aljabar",
+        "difficulty": "Mudah",
+        "type": "Kategori",
+        "pertanyaan": "Nilai setiap pernyataan untuk x=2 dan y=3.",
+        "opsi": [
+          "x+y=5.",
+          "xy=6.",
+          "x²+y²=25.",
+          "2(x+y)=10."
+        ],
+        "kunci": [
+          "Benar",
+          "Benar",
+          "Salah",
+          "Benar"
+        ],
+        "pembahasan": "Jumlah 5, hasil kali 6, jumlah kuadrat 4+9=13.",
+        "auditOpsi": [
+          "Benar: 2+3=5.",
+          "Benar: 2×3=6.",
+          "Salah: x²+y²=13; 25 adalah (x+y)².",
+          "Benar: 2×5=10."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; substitusi langsung.",
+        "signature": "aljabar-substitusi-duavariabel"
+      },
+      "final_b": {
+        "kode": 1485,
+        "topik": "Sistem persamaan linear dua variabel",
+        "tema": "Aljabar",
+        "difficulty": "Mudah",
+        "type": "PG",
+        "pertanyaan": "Titik potong garis x+2y=8 dan x=2 adalah ...",
+        "opsi": [
+          "(2,4)",
+          "(3,2)",
+          "(2,6)",
+          "(2,3)"
+        ],
+        "kunci": [
+          "D"
+        ],
+        "pembahasan": "Dengan x=2, diperoleh 2y=6 sehingga y=3.",
+        "auditOpsi": [
+          "Salah: 2+2(4)=10.",
+          "Salah: koordinat x bukan 2.",
+          "Salah: 2+2(6)=14.",
+          "Benar: 2+2(3)=8."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; mencari titik potong langsung.",
+        "signature": "spldv-garis-vertikal"
+      }
+    },
+    {
+      "a": 1448,
+      "b": 1487,
+      "score": 0.375,
+      "cross": true,
+      "decision": "DIPERTAHANKAN SETELAH SCAN AKHIR",
+      "reason": "1448 menguji persamaan satu variabel pada solusi yang diberikan; 1487 terlebih dahulu menyelesaikan sistem dua variabel lalu mengevaluasi ekspresi.",
+      "final_a": {
+        "kode": 1448,
+        "topik": "Persamaan dan pertidaksamaan linear",
+        "tema": "Aljabar",
+        "difficulty": "Mudah",
+        "type": "PGK",
+        "pertanyaan": "Pilih semua persamaan yang mempunyai solusi x=4.",
+        "opsi": [
+          "x+5=9",
+          "2x−1=7",
+          "3x=15",
+          "10−x=6"
+        ],
+        "kunci": [
+          "A",
+          "B",
+          "D"
+        ],
+        "pembahasan": "Substitusi 4 memberi 9=9, 7=7, 12≠15, dan 6=6.",
+        "auditOpsi": [
+          "Benar: 4+5=9.",
+          "Benar: 2×4−1=7.",
+          "Salah: 3×4=12, bukan 15.",
+          "Benar: 10−4=6."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; substitusi solusi langsung.",
+        "signature": "linear-persamaan-solusiempat"
+      },
+      "final_b": {
+        "kode": 1487,
+        "topik": "Sistem persamaan linear dua variabel",
+        "tema": "Aljabar",
+        "difficulty": "Mudah",
+        "type": "PGK",
+        "pertanyaan": "Pilih semua pernyataan benar untuk sistem 2x+y=13 dan x−y=2.",
+        "opsi": [
+          "x=5",
+          "y=2",
+          "x+y=8",
+          "2x−y=7"
+        ],
+        "kunci": [
+          "A",
+          "C",
+          "D"
+        ],
+        "pembahasan": "Penjumlahan memberi 3x=15; x=5, y=3. Jumlahnya 8 dan 2x−y=7.",
+        "auditOpsi": [
+          "Benar: 3x=15.",
+          "Salah: y=3.",
+          "Benar: 5+3=8.",
+          "Benar: 10−3=7."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; substitusi nilai solusi.",
+        "signature": "spldv-evaluasi-ekspresi"
+      }
+    },
+    {
+      "a": 1650,
+      "b": 1804,
+      "score": 0.375,
+      "cross": true,
+      "decision": "DIPERTAHANKAN SETELAH SCAN AKHIR",
+      "reason": "1650 mengevaluasi empat sifat segitiga siku-siku termasuk Pythagoras; 1804 memilih tinggi relevan untuk luas jajargenjang, bukan sisi miring.",
+      "final_a": {
+        "kode": 1650,
+        "topik": "Teorema Pythagoras",
+        "tema": "Geometri dan Pengukuran",
+        "difficulty": "Mudah",
+        "type": "Kategori",
+        "pertanyaan": "Segitiga memiliki kaki9 cm dan12 cm serta sisi miring15 cm. Tentukan Benar/Salah.",
+        "opsi": [
+          "9²+12²=15²",
+          "Kelilingnya36 cm",
+          "Luasnya108 cm²",
+          "Sisi terpanjang15 cm"
+        ],
+        "kunci": [
+          "Benar",
+          "Benar",
+          "Salah",
+          "Benar"
+        ],
+        "pembahasan": "81+144=225; keliling36; luas setengah9×12=54.",
+        "auditOpsi": [
+          "Benar:225=225.",
+          "Benar:9+12+15=36.",
+          "Salah:luas54 bukan108.",
+          "Benar:15 lebih dari9 dan12."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; menghitung besaran langsung dari data lengkap.",
+        "signature": "pyth-luas-keliling-dasar"
+      },
+      "final_b": {
+        "kode": 1804,
+        "topik": "Keliling dan luas",
+        "tema": "Geometri dan Pengukuran",
+        "difficulty": "Mudah",
+        "type": "PG",
+        "pertanyaan": "Jajargenjang memiliki alas 12 cm, tinggi terhadap alas itu 7 cm, dan sisi miring 8 cm. Luasnya adalah ...",
+        "opsi": [
+          "84 cm²",
+          "96 cm²",
+          "42 cm²",
+          "40 cm²"
+        ],
+        "kunci": [
+          "A"
+        ],
+        "pembahasan": "Luas memakai tinggi tegak lurus: 12 × 7 = 84 cm².",
+        "auditOpsi": [
+          "Benar: alas dikalikan tinggi.",
+          "Salah: 96 memakai sisi miring sebagai tinggi.",
+          "Salah: 42 membagi luas jajargenjang dengan dua.",
+          "Salah: 40 adalah nilai keliling dalam cm."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; mengenali tinggi untuk rumus luas.",
+        "signature": "luas-jajargenjang-tinggi"
+      }
+    },
+    {
+      "a": 1665,
+      "b": 1804,
+      "score": 0.3684210526315789,
+      "cross": true,
+      "decision": "DIPERTAHANKAN SETELAH SCAN AKHIR",
+      "reason": "1665 menurunkan tinggi segitiga sama kaki memakai Pythagoras dan menguji kesimpulan; 1804 luas jajargenjang dari tinggi yang sudah diberikan.",
+      "final_a": {
+        "kode": 1665,
+        "topik": "Teorema Pythagoras",
+        "tema": "Geometri dan Pengukuran",
+        "difficulty": "Sedang",
+        "type": "PGK",
+        "pertanyaan": "Sebuah segitiga memiliki sisi10,10,12 cm. Pilih semua kesimpulan yang sah.",
+        "opsi": [
+          "Tinggi ke alas12 cm adalah8 cm",
+          "Segitiga bukan siku-siku karena12²≠10²+10²",
+          "Luasnya48 cm²",
+          "Tinggi ke alas12 cm adalah√(100−144) cm"
+        ],
+        "kunci": [
+          "A",
+          "B",
+          "C"
+        ],
+        "pembahasan": "Tinggi membagi alas menjadi6; tinggi√(100−36)=8. Luas½×12×8=48; sisi terbesar12 tidak memenuhi kebalikan Pythagoras.",
+        "auditOpsi": [
+          "Benar:6-8-10.",
+          "Benar:144≠200.",
+          "Benar: luas segitiga adalah setengah12 dikali8, yaitu48 cm².",
+          "Salah:memakai seluruh alas dan menghasilkan akar negatif."
+        ],
+        "level": "C4",
+        "alasanHots": "Menghubungkan sifat sama kaki, subsegitiga siku-siku, dan klasifikasi segitiga keseluruhan.",
+        "signature": "pyth-sama-kaki-klasifikasi-luas"
+      },
+      "final_b": {
+        "kode": 1804,
+        "topik": "Keliling dan luas",
+        "tema": "Geometri dan Pengukuran",
+        "difficulty": "Mudah",
+        "type": "PG",
+        "pertanyaan": "Jajargenjang memiliki alas 12 cm, tinggi terhadap alas itu 7 cm, dan sisi miring 8 cm. Luasnya adalah ...",
+        "opsi": [
+          "84 cm²",
+          "96 cm²",
+          "42 cm²",
+          "40 cm²"
+        ],
+        "kunci": [
+          "A"
+        ],
+        "pembahasan": "Luas memakai tinggi tegak lurus: 12 × 7 = 84 cm².",
+        "auditOpsi": [
+          "Benar: alas dikalikan tinggi.",
+          "Salah: 96 memakai sisi miring sebagai tinggi.",
+          "Salah: 42 membagi luas jajargenjang dengan dua.",
+          "Salah: 40 adalah nilai keliling dalam cm."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; mengenali tinggi untuk rumus luas.",
+        "signature": "luas-jajargenjang-tinggi"
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "kode": 1525,
+      "reason": "Prapeta fungsi affine terlalu dekat dengan persamaan satu variabel 1441/1445; ganti dengan identifikasi domain relasi diskret.",
+      "before": {
+        "kode": 1525,
+        "topik": "Relasi dan fungsi",
+        "tema": "Aljabar",
+        "difficulty": "Mudah",
+        "type": "PG",
+        "pertanyaan": "Jika f(x)=2x+7 dan f(p)=19, nilai p adalah ...",
+        "opsi": [
+          "6",
+          "12",
+          "26",
+          "13"
+        ],
+        "kunci": [
+          "A"
+        ],
+        "pembahasan": "2p=12 sehingga p=6.",
+        "auditOpsi": [
+          "Benar: 2(6)+7=19.",
+          "Salah: f(12)=31.",
+          "Salah: f(26)=59.",
+          "Salah: f(13)=33."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; mencari prapeta langsung.",
+        "signature": "prapeta-affine-tunggal"
+      },
+      "after": {
+        "kode": 1525,
+        "topik": "Relasi dan fungsi",
+        "tema": "Aljabar",
+        "difficulty": "Mudah",
+        "type": "PG",
+        "pertanyaan": "Fungsi f dinyatakan oleh pasangan berurutan {(2,7), (4,7), (6,9)}. Domain f adalah ...",
+        "opsi": [
+          "{2,4,6}",
+          "{7,9}",
+          "{2,4,6,7,9}",
+          "{2,7}"
+        ],
+        "kunci": [
+          "A"
+        ],
+        "pembahasan": "Domain adalah himpunan komponen pertama setiap pasangan, yaitu {2,4,6}; keluaran yang sama tidak mengubah domain.",
+        "auditOpsi": [
+          "Benar: komponen pertama adalah 2, 4, dan 6.",
+          "Salah: {7,9} merupakan range, bukan domain.",
+          "Salah: gabungan komponen pertama dan kedua bukan domain.",
+          "Salah: pasangan pertama bukan himpunan semua masukan."
+        ],
+        "level": "C3",
+        "alasanHots": "Bukan HOTS; mengidentifikasi domain dari representasi pasangan berurutan.",
+        "signature": "domain-relasi-diskret-komponen-pertama"
+      }
+    },
+    {
+      "kode": 1783,
+      "reason": "Jaring dan pertanyaan sisi berhadapan mengulang tugas 1771; ganti dengan evaluasi kelayakan kapasitas berbasis konversi satuan.",
+      "before": {
+        "kode": 1783,
+        "topik": "Bangun ruang: jaring-jaring dan volume",
+        "tema": "Geometri dan Pengukuran",
+        "difficulty": "Sedang",
+        "type": "PGK",
+        "pertanyaan": "Jaring kubus memiliki pusat persegi A(0,0), B(1,0), C(2,0), D(3,0), E(1,1), F(1,−1); engsel hanya pada jarak satu horizontal/vertikal. Pilih semua pasangan yang berhadapan setelah dilipat.",
+        "opsi": [
+          "A dan C",
+          "B dan D",
+          "E dan F",
+          "A dan D"
+        ],
+        "kunci": [
+          "A",
+          "B",
+          "C"
+        ],
+        "pembahasan": "Empat persegi sebaris menjadi sabuk: yang berselisih dua posisi berlawanan. Dua penutup E dan F saling berlawanan.",
+        "auditOpsi": [
+          "Benar: A dan C memiliki normal berlawanan.",
+          "Benar: B dan D memiliki normal berlawanan.",
+          "Benar: E dan F menutup ujung sabuk berlawanan.",
+          "Salah: ujung sabuk A dan D bertemu pada satu rusuk."
+        ],
+        "level": "C4",
+        "alasanHots": "Merekonstruksi relasi sisi ruang dari graf engsel datar dan membedakan sisi berseberangan dari ujung strip.",
+        "signature": "ruang-net-seluruh-pasangan-lawan"
+      },
+      "after": {
+        "kode": 1783,
+        "topik": "Bangun ruang: jaring-jaring dan volume",
+        "tema": "Geometri dan Pengukuran",
+        "difficulty": "Sedang",
+        "type": "PGK",
+        "pertanyaan": "Wadah balok berukuran dalam 20 cm × 15 cm × 10 cm mula-mula kosong. Air diisikan menggunakan gelas berisi tepat 250 mL setiap tuang. Abaikan ketebalan wadah dan tumpahan sebelum penuh. Pilih semua analisis yang benar.",
+        "opsi": [
+          "Dua belas gelas mengisi wadah tepat penuh.",
+          "Setelah delapan gelas, kedalaman air adalah 20/3 cm.",
+          "Tuangan ketiga belas akan meluapkan 250 mL air.",
+          "Sepuluh gelas menghasilkan kedalaman air 10 cm."
+        ],
+        "kunci": [
+          "A",
+          "B",
+          "C"
+        ],
+        "pembahasan": "Kapasitas 20×15×10=3000 cm³=3000 mL. Dua belas gelas tepat penuh. Delapan gelas berisi 2000 cm³ dengan tinggi 2000/300=20/3 cm. Setelah penuh, satu gelas tambahan meluap seluruhnya. Sepuluh gelas hanya setinggi 2500/300=25/3 cm.",
+        "auditOpsi": [
+          "Benar: 12×250=3000 mL sama dengan kapasitas.",
+          "Benar: 8×250/(20×15)=20/3 cm.",
+          "Benar: wadah telah penuh pada gelas ke-12, sehingga tambahan 250 mL meluap.",
+          "Salah: 2500/300=25/3 cm, belum mencapai 10 cm."
+        ],
+        "level": "C4",
+        "alasanHots": "Menghubungkan volume, konversi mL ke cm³, kedalaman, dan kondisi batas kapasitas untuk mengevaluasi empat klaim.",
+        "signature": "ruang-kapasitas-gelas-kedalaman-luapan"
+      }
+    }
+  ],
+  "finalCandidates": [
+    {
+      "a": 1441,
+      "b": 1443,
+      "score": 1,
+      "cross": false
+    },
+    {
+      "a": 1441,
+      "b": 1445,
+      "score": 1,
+      "cross": false
+    },
+    {
+      "a": 1443,
+      "b": 1445,
+      "score": 1,
+      "cross": false
+    },
+    {
+      "a": 1483,
+      "b": 1487,
+      "score": 0.8,
+      "cross": false
+    },
+    {
+      "a": 1487,
+      "b": 1488,
+      "score": 0.625,
+      "cross": false
+    },
+    {
+      "a": 1244,
+      "b": 1321,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1402,
+      "b": 1483,
+      "score": 0.6,
+      "cross": true
+    },
+    {
+      "a": 1441,
+      "b": 1442,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1442,
+      "b": 1443,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1442,
+      "b": 1445,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1448,
+      "b": 1449,
+      "score": 0.5555555555555556,
+      "cross": false
+    },
+    {
+      "a": 1765,
+      "b": 1806,
+      "score": 0.5454545454545454,
+      "cross": false
+    },
+    {
+      "a": 1887,
+      "b": 1889,
+      "score": 0.5454545454545454,
+      "cross": false
+    },
+    {
+      "a": 1406,
+      "b": 1482,
+      "score": 0.5384615384615384,
+      "cross": true
+    },
+    {
+      "a": 1642,
+      "b": 1648,
+      "score": 0.5384615384615384,
+      "cross": false
+    },
+    {
+      "a": 1243,
+      "b": 1282,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1243,
+      "b": 1283,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1247,
+      "b": 1408,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1277,
+      "b": 1407,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1281,
+      "b": 1405,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1348,
+      "b": 1685,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1401,
+      "b": 1441,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1401,
+      "b": 1443,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1401,
+      "b": 1445,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1402,
+      "b": 1410,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1402,
+      "b": 1481,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1402,
+      "b": 1487,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1483,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1447,
+      "b": 1481,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1447,
+      "b": 1487,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1481,
+      "b": 1483,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1483,
+      "b": 1488,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1485,
+      "b": 1725,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1812,
+      "b": 1831,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1447,
+      "b": 1557,
+      "score": 0.4444444444444444,
+      "cross": true
+    },
+    {
+      "a": 1643,
+      "b": 1801,
+      "score": 0.4444444444444444,
+      "cross": true
+    },
+    {
+      "a": 1402,
+      "b": 1485,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1481,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1487,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1530,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1248,
+      "b": 1363,
+      "score": 0.4166666666666667,
+      "cross": true
+    },
+    {
+      "a": 1264,
+      "b": 1824,
+      "score": 0.40625,
+      "cross": true
+    },
+    {
+      "a": 1244,
+      "b": 1403,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1249,
+      "b": 1407,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1401,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1441,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1443,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1445,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1448,
+      "b": 1488,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1644,
+      "b": 1802,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1354,
+      "b": 1509,
+      "score": 0.3793103448275862,
+      "cross": true
+    },
+    {
+      "a": 1242,
+      "b": 1885,
+      "score": 0.375,
+      "cross": true
+    },
+    {
+      "a": 1266,
+      "b": 1447,
+      "score": 0.375,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1485,
+      "score": 0.375,
+      "cross": true
+    },
+    {
+      "a": 1448,
+      "b": 1487,
+      "score": 0.375,
+      "cross": true
+    },
+    {
+      "a": 1650,
+      "b": 1804,
+      "score": 0.375,
+      "cross": true
+    },
+    {
+      "a": 1665,
+      "b": 1804,
+      "score": 0.3684210526315789,
+      "cross": true
+    }
+  ],
+  "limits": "Heuristik token dengan masking angka, ditambah telaah tugas/opsi kandidat. Bukan embedding atau bukti bebas semua parafrasa; tidak semua 258840 pasangan ditelaah manual. Model/topik dasar beririsan tetap dicatat."
+}

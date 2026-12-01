@@ -1,0 +1,2618 @@
+{
+  "questions": [
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Artikel lingkungan: Akar mangrove menahan lumpur di pesisir. Rimbun akarnya juga menjadi tempat ikan kecil berlindung. Karena itu, penanaman mangrove perlu disertai perlindungan tanaman yang sudah tumbuh.",
+      "pertanyaan": "Ide pokok bacaan tersebut adalah ...",
+      "options": [
+        "Mangrove memiliki peran penting bagi lingkungan pesisir.",
+        "Ikan kecil hanya hidup di kawasan mangrove.",
+        "Lumpur pesisir harus dibuang sebelum penanaman.",
+        "Mangrove dewasa tidak memerlukan perlindungan."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Cari gagasan yang menaungi fungsi akar dan tempat perlindungan ikan.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; merangkum gagasan utama paragraf sederhana.",
+      "pembahasan": "Fungsi menahan lumpur dan melindungi ikan merupakan penjelas peran mangrove di pesisir.",
+      "option_review": [
+        "Menaungi kedua fungsi mangrove dalam bacaan.",
+        "Kata hanya tidak didukung; teks membahas tempat berlindung.",
+        "Pembuangan lumpur tidak dianjurkan dalam teks.",
+        "Bertentangan dengan ajakan melindungi tanaman yang sudah tumbuh."
+      ],
+      "telaah_hots": "Menentukan generalisasi langsung dari dua rincian termasuk C2, bukan analisis bukti bersaing."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Catatan latihan: Senin, pembacaan naskah tersendat karena para pemain belum mengenali tanda jeda. Rabu, kami menandai jeda bersama. Jumat, pembacaan menjadi lebih lancar. Latihan berikutnya akan tetap diawali dengan penandaan jeda.",
+      "pertanyaan": "Simpulan catatan itu adalah ...",
+      "options": [
+        "Latihan hari Jumat harus dibatalkan.",
+        "Penandaan jeda membantu kelancaran pembacaan naskah.",
+        "Pemain tidak perlu lagi membaca naskah.",
+        "Kelancaran hanya ditentukan oleh hari latihan."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Perhatikan perubahan setelah kegiatan menandai jeda.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; menyimpulkan urutan perubahan yang sederhana.",
+      "pembahasan": "Catatan menunjukkan pembacaan lebih lancar setelah jeda ditandai sehingga kegiatan tersebut dipertahankan.",
+      "option_review": [
+        "Tidak ada pembatalan; justru ada rencana latihan berikutnya.",
+        "Sesuai perubahan dari tersendat menjadi lancar setelah penandaan.",
+        "Penandaan dilakukan pada naskah, bukan menggantikan pembacaan.",
+        "Hari hanya menunjukkan urutan, bukan penentu kelancaran."
+      ],
+      "telaah_hots": "Hubungan kegiatan dan hasil disajikan langsung serta tidak memuat penjelasan alternatif; tingkat C2."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Surat untuk pengurus kelas: Teman-teman, papan informasi kita penuh pengumuman yang sudah lewat. Pengumuman baru justru tertutup. Mari sisihkan waktu setiap Jumat untuk melepas informasi kedaluwarsa agar papan mudah dibaca. Salam, Sekar.",
+      "pertanyaan": "Gagasan utama surat Sekar adalah ...",
+      "options": [
+        "Menghentikan seluruh pengumuman kelas.",
+        "Mengganti papan dengan lemari penyimpanan.",
+        "Merawat papan informasi secara berkala agar tetap berguna.",
+        "Memasang semua pengumuman tanpa batas waktu."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Hubungkan masalah pengumuman tertutup dengan usul penulis.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; memahami tujuan utama surat yang jelas.",
+      "pembahasan": "Sekar mengusulkan pembersihan rutin supaya informasi baru mudah dibaca.",
+      "option_review": [
+        "Yang dilepas hanya informasi kedaluwarsa, bukan seluruh pengumuman.",
+        "Lemari tidak diusulkan dalam surat.",
+        "Merangkum masalah dan usul perawatan setiap Jumat.",
+        "Berlawanan dengan usul melepas informasi yang sudah lewat."
+      ],
+      "telaah_hots": "Siswa memparafrasakan ajakan eksplisit; tidak dituntut menguji kelayakan beberapa alternatif."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Dialog di ruang prakarya. Beni: 'Bilah payung ini masih lurus, tetapi kainnya sobek.' Ayu: 'Kainnya bisa kita ganti. Gagangnya juga masih kuat.' Beni: 'Baik, jangan kita buang dahulu. Kita bawa ke tempat reparasi.'",
+      "pertanyaan": "Simpulan percakapan tersebut adalah ...",
+      "options": [
+        "Payung harus dibeli dalam jumlah banyak.",
+        "Kain payung yang sobek tidak bisa diganti.",
+        "Gagang payung merupakan satu-satunya bagian yang rusak.",
+        "Payung akan diperbaiki karena beberapa bagiannya masih layak."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Perhatikan kondisi bagian payung dan keputusan kedua tokoh.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; merangkum keputusan dan alasan yang dinyatakan jelas.",
+      "pembahasan": "Bilah dan gagang masih baik, sehingga kedua tokoh memilih reparasi kain yang sobek.",
+      "option_review": [
+        "Percakapan tidak membahas pembelian banyak payung.",
+        "Ayu justru mengatakan kain bisa diganti.",
+        "Gagang disebut kuat; kainlah yang sobek.",
+        "Sesuai kondisi bilah dan gagang serta keputusan membawa ke reparasi."
+      ],
+      "telaah_hots": "Kesimpulan mengikuti keputusan eksplisit, bukan evaluasi kompleks terhadap bukti."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Puisi: Di jendela, cahaya pagi singgah / kubuka buku yang kemarin terlipat / satu halaman belum kupahami / hari ini kubaca sekali lagi.",
+      "pertanyaan": "Isi utama puisi tersebut adalah ...",
+      "options": [
+        "Tekad melanjutkan belajar meskipun belum memahami bacaan.",
+        "Keinginan menutup jendela sepanjang pagi.",
+        "Kekecewaan karena semua buku rusak.",
+        "Keputusan berhenti membaca selamanya."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Perhatikan tindakan aku terhadap halaman yang belum dipahami.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; memahami isi puisi dengan ungkapan sederhana.",
+      "pembahasan": "Aku kembali membaca halaman yang belum dipahami; tindakan itu menunjukkan ketekunan belajar.",
+      "option_review": [
+        "Didukung oleh tindakan membaca sekali lagi.",
+        "Jendela menjadi latar, tidak ada tindakan menutupnya.",
+        "Buku terlipat bukan berarti semua buku rusak.",
+        "Bertentangan dengan kegiatan membaca kembali."
+      ],
+      "telaah_hots": "Makna dominan diperoleh langsung dari tindakan aku; belum memerlukan perbandingan tafsir kompleks."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan kegiatan: Warga menyiapkan keranjang di dekat lapangan untuk menampung bola yang biasa berserakan. Seusai bermain, anak-anak memasukkan bola ke keranjang. Kini jalan menuju pos ronda tidak lagi terhalang bola.",
+      "pertanyaan": "Simpulan yang paling mencakup isi laporan ialah ...",
+      "options": [
+        "Lapangan sudah tidak dipakai bermain.",
+        "Penyimpanan bola yang tertib membantu menjaga akses jalan.",
+        "Pos ronda dipindahkan ke dalam keranjang.",
+        "Warga melarang anak-anak menggunakan bola."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Cari hubungan kebiasaan menyimpan bola dengan keadaan jalan.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; menyarikan hasil tindakan sederhana.",
+      "pembahasan": "Bola yang disimpan setelah bermain tidak lagi menghalangi jalan ke pos ronda.",
+      "option_review": [
+        "Anak-anak masih bermain sebelum menyimpan bola.",
+        "Mencakup tindakan penyimpanan dan manfaatnya bagi akses.",
+        "Keranjang digunakan untuk bola, bukan pos ronda.",
+        "Tidak ada larangan bermain; yang diatur penyimpanannya."
+      ],
+      "telaah_hots": "Simpulan merupakan parafrasa hubungan yang langsung terlihat dalam laporan, sehingga C2."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "Paparan singkat: Dalam klub merajut, anggota senior mendampingi pemula memegang jarum. Kesalahan simpul dibahas tanpa mengejek. Pemula pun berani meminta bantuan dan kembali mencoba.",
+      "pertanyaan": "Pilih semua simpulan yang sesuai isi bacaan.",
+      "options": [
+        "Pendampingan senior membantu pemula belajar merajut.",
+        "Pemula dilarang bertanya ketika membuat simpul.",
+        "Suasana yang tidak mengejek mendukung keberanian mencoba.",
+        "Semua anggota sudah mahir sejak bergabung."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Ringkas peran pendampingan dan suasana belajar.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; dua simpulan mengikuti penjelasan sederhana.",
+      "pembahasan": "Senior mendampingi pemula dan pembahasan tanpa ejekan membuat mereka berani meminta bantuan serta mencoba lagi.",
+      "option_review": [
+        "Sesuai kegiatan mendampingi cara memegang jarum.",
+        "Bertentangan dengan keberanian meminta bantuan.",
+        "Sesuai urutan pembahasan tanpa ejekan dan keberanian mencoba.",
+        "Adanya pemula serta kesalahan simpul membantah klaim semua mahir."
+      ],
+      "telaah_hots": "Jawaban majemuk tetap C2 karena hubungan antarpernyataan mudah dan eksplisit."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "Selebaran dapur bersama: Makanan sumbangan diberi label waktu memasak. Petugas memisahkan makanan yang kemasannya rusak untuk diperiksa, bukan langsung membagikannya. Catatan penerimaan disimpan agar asal sumbangan dapat ditelusuri.",
+      "pertanyaan": "Pilih semua gagasan yang tercakup dalam simpulan isi selebaran.",
+      "options": [
+        "Seluruh makanan sumbangan harus dibuang.",
+        "Waktu memasak perlu dicatat pada sumbangan makanan.",
+        "Pemeriksaan kemasan menjadi bagian penanganan sumbangan.",
+        "Pencatatan membantu penelusuran asal makanan."
+      ],
+      "kunci": "B,C,D",
+      "categories": [],
+      "clue": "Bedakan penanganan berhati-hati dari penolakan semua sumbangan.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; memilih ringkasan tiga informasi yang jelas.",
+      "pembahasan": "Selebaran mencakup pelabelan waktu, pemeriksaan kemasan, dan penelusuran asal, bukan pembuangan seluruh makanan.",
+      "option_review": [
+        "Tidak ada ketentuan membuang seluruh sumbangan.",
+        "Label waktu memasak dinyatakan sebagai bagian penanganan.",
+        "Kemasan rusak dipisahkan untuk pemeriksaan.",
+        "Tujuan penyimpanan catatan ialah menelusuri asal sumbangan."
+      ],
+      "telaah_hots": "Menggabungkan rincian sejajar dalam ringkasan sederhana termasuk pemahaman C2."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Paragraf pengetahuan: Jamur membantu menguraikan sisa makhluk hidup. Hasil penguraian mengembalikan unsur hara ke tanah. Karena peran tersebut, keberadaan jamur berkaitan dengan daur materi di lingkungan.",
+      "pertanyaan": "Kelompokkan setiap rumusan sebagai Sesuai atau Tidak sesuai untuk merangkum bacaan.",
+      "options": [
+        "Jamur berperan dalam penguraian sisa makhluk hidup.",
+        "Penguraian oleh jamur membantu pengembalian unsur hara.",
+        "Jamur merupakan salah satu bagian daur materi.",
+        "Jamur menghentikan seluruh proses penguraian."
+      ],
+      "kunci": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "categories": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "clue": "Gunakan hubungan jamur, penguraian, dan unsur hara.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; mengelompokkan parafrasa isi paragraf.",
+      "pembahasan": "Tiga rumusan pertama merangkum fungsi jamur; rumusan terakhir membalik fungsi tersebut.",
+      "option_review": [
+        "Sesuai kalimat tentang penguraian sisa makhluk hidup.",
+        "Sesuai keterangan hasil penguraian kembali ke tanah.",
+        "Sesuai hubungan jamur dengan daur materi.",
+        "Bertentangan dengan fungsi membantu, bukan menghentikan penguraian."
+      ],
+      "telaah_hots": "Klasifikasi merupakan pemahaman literal C2, bukan HOTS karena berformat kategori."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Berita kelas: Siswa membuat kamus kecil berisi istilah yang dijumpai dalam bacaan sains. Setiap istilah disertai arti dan contoh kalimat. Kamus itu dipakai bersama ketika diskusi agar istilah tidak hanya dihafalkan bunyinya.",
+      "pertanyaan": "Tentukan kesesuaian rumusan simpulan berikut dengan isi berita.",
+      "options": [
+        "Kamus kecil dibuat untuk menggantikan semua bacaan sains.",
+        "Kamus kecil membantu pemahaman istilah melalui arti dan contoh.",
+        "Diskusi dihentikan setelah kamus selesai dibuat.",
+        "Tujuan utama kegiatan ialah menghafalkan bunyi tanpa memahami arti."
+      ],
+      "kunci": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "categories": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "clue": "Perhatikan fungsi arti dan contoh dalam penggunaan kamus.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Bukan HOTS; membedakan ringkasan yang sejalan dan bertentangan.",
+      "pembahasan": "Kamus digunakan dalam diskusi untuk memahami istilah, bukan mengganti bacaan atau sekadar menghafalkan bunyi.",
+      "option_review": [
+        "Tidak ada penggantian semua bacaan; istilah justru berasal dari bacaan.",
+        "Mencakup arti, contoh, dan tujuan pemahaman.",
+        "Kamus dipakai saat diskusi sehingga diskusi tidak dihentikan.",
+        "Teks secara eksplisit menghindari hafalan bunyi semata."
+      ],
+      "telaah_hots": "Pembedaan sederhana berdasarkan tujuan eksplisit masih berada pada C2."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan perpustakaan keliling: Setelah jadwal kunjungan diumumkan lewat pengeras suara, jumlah peminjam naik. Namun, kenaikan hanya terjadi di dua dusun yang dikunjungi sesudah jam kerja. Di dusun dengan kunjungan siang, warga mengaku mendengar pengumuman tetapi masih berada di sawah.",
+      "pertanyaan": "Simpulan mana yang memperhitungkan seluruh temuan, bukan hanya kenaikan peminjam?",
+      "options": [
+        "Pengumuman menjadi penyebab utama kenaikan; perbedaan jam layanan tidak perlu masuk simpulan.",
+        "Layanan cukup dipindah ke sore sehingga pengumuman jadwal tidak lagi diperlukan.",
+        "Informasi jadwal perlu disertai waktu layanan yang cocok dengan kegiatan warga.",
+        "Hasil dua dusun cukup untuk menyimpulkan efektivitas pengumuman pada seluruh dusun."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Bandingkan dusun yang naik peminjamnya dengan dusun yang warganya masih bekerja.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Membandingkan hasil antardusun: mendengar informasi tidak sama dengan dapat hadir ketika bekerja.",
+      "pembahasan": "Warga dusun siang mendengar informasi tetapi tidak dapat hadir. Keberhasilan pengumuman terkait juga dengan kecocokan waktu layanan.",
+      "option_review": [
+        "Kenaikan hanya pada dua dusun sesudah jam kerja; warga dusun siang mendengar tetapi berada di sawah, sehingga perbedaan waktu tidak boleh dihapus.",
+        "Kebutuhan jam yang sesuai tidak membuktikan informasi dapat ditiadakan; teks menunjukkan keduanya relevan.",
+        "Mengakomodasi bukti informasi diterima tetapi akses waktunya berbeda.",
+        "Dusun siang yang mendengar pengumuman tetapi belum naik membatasi generalisasi dua dusun."
+      ],
+      "telaah_hots": "C4 substantif: Membandingkan hasil antardusun: mendengar informasi tidak sama dengan dapat hadir ketika bekerja. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Catatan kantin: Gelas sekali pakai berkurang setelah sekolah menyediakan stasiun isi ulang. Pada pekan yang sama, kantin berhenti menjual minuman dalam gelas sekali pakai. Ketua kelas menulis, 'Penurunan ini membuktikan seluruh siswa sudah sukarela membawa botol.' Petugas menemukan sebagian siswa justru meminjam gelas kantin.",
+      "pertanyaan": "Perbaikan simpulan ketua kelas yang paling tepat adalah ...",
+      "options": [
+        "Gelas sekali pakai berkurang, tetapi penyebabnya tidak dapat dipersempit menjadi kesukarelaan seluruh siswa membawa botol.",
+        "Stasiun isi ulang menjelaskan penurunan lebih kuat daripada perubahan kebijakan kantin.",
+        "Jumlah gelas sekali pakai cukup untuk mengukur banyaknya siswa yang membawa botol.",
+        "Adanya gelas pinjaman membuat penurunan gelas sekali pakai belum dapat diakui."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Pisahkan hasil yang teramati dari dugaan tentang perilaku semua siswa.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji atribusi perilaku terhadap dua perubahan serentak dan penggunaan gelas pinjaman; hasil bukan ukuran motivasi.",
+      "pembahasan": "Penurunan teramati, tetapi kebijakan penjualan juga berubah dan peminjam gelas menunjukkan tidak semua membawa botol.",
+      "option_review": [
+        "Mempertahankan hasil tanpa mengabaikan dua pembatas klaim.",
+        "Dua perubahan terjadi bersamaan; tidak ada pemisahan efek untuk memperingkat penyebab.",
+        "Sebagian meminjam gelas, sehingga berkurangnya gelas sekali pakai tidak identik bertambahnya pembawa botol.",
+        "Peminjaman gelas pakai ulang tidak membatalkan penurunan gelas sekali pakai yang tercatat."
+      ],
+      "telaah_hots": "C5 substantif: Menguji atribusi perilaku terhadap dua perubahan serentak dan penggunaan gelas pinjaman; hasil bukan ukuran motivasi. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Cerpen: Di rapat, Mira menolak meminjamkan seragam tari peninggalan ibunya. Kawan-kawannya mengira ia tidak mendukung pentas. Malamnya, Mira menjahit delapan selendang untuk mereka. Di saku seragam lama itu terselip catatan ibunya yang belum sanggup ia baca tanpa menangis.",
+      "pertanyaan": "Simpulan yang paling utuh tentang penolakan Mira adalah ...",
+      "options": [
+        "Mira menjahit selendang hanya agar teman tidak lagi meminta seragam.",
+        "Mira mengutamakan kenangan daripada kepentingan pentas dalam setiap keputusannya.",
+        "Bantuan selendang menandakan keterikatan Mira pada seragam telah hilang.",
+        "Penolakannya berkaitan dengan kenangan pribadi, bukan berarti ia menolak mendukung pentas."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Hubungkan penolakan, bantuan selendang, dan catatan ibunya.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Merekonsiliasi penolakan benda emosional dan bantuan pentas; menolak inferensi motif tunggal dari satu tindakan.",
+      "pembahasan": "Bantuan menjahit menolak tafsir tidak mendukung. Catatan ibunya dan tangisan menjelaskan nilai pribadi seragam.",
+      "option_review": [
+        "Tidak ada syarat menghentikan permintaan; bantuan delapan selendang mendukung pentas, sedangkan catatan ibu menjelaskan keterikatan.",
+        "Satu penolakan benda tidak membuktikan pola seluruh keputusan; bantuan menjahit justru mendukung pentas.",
+        "Membuat selendang tidak berarti melepas seragam; catatan ibu masih membuatnya menangis.",
+        "Menggabungkan dukungan nyata dan keterikatan pada peninggalan ibu."
+      ],
+      "telaah_hots": "C4 substantif: Merekonsiliasi penolakan benda emosional dan bantuan pentas; menolak inferensi motif tunggal dari satu tindakan. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Surat pembaca: Jalur sepeda baru membuat perjalanan saya lebih nyaman di ruas utara, tetapi terputus di depan pasar. Catatan uji sekolah: 18 pesepeda yang mencoba ruas utara tidak perlu masuk arus mobil; enam di antaranya melanjutkan melewati pasar dan semuanya harus bergabung dengan mobil. Tidak dicatat keadaan sebelum pembangunan maupun jumlah kecelakaan. Redaksi menerima dua judul: “Jalur baru mengamankan perjalanan sekolah” dan “Jalur baru tidak berguna”.",
+      "pertanyaan": "Redaksi ingin mempertahankan ide pokok surat sekaligus memakai catatan uji secara bertanggung jawab. Penilaian mana paling kuat terhadap dua judul itu?",
+      "options": [
+        "Judul pertama lebih tepat karena 18 pengalaman di utara mengalahkan enam pengalaman di pasar dalam menentukan keamanan rute.",
+        "Kedua judul perlu ditolak: manfaat setempat didukung, tetapi sambungan membatasi keamanan rute utuh; data belum mengukur perubahan kecelakaan.",
+        "Judul kedua lebih tepat karena kegagalan sambungan membuktikan pembangunan tidak memperbaiki bagian perjalanan mana pun.",
+        "Kedua judul dapat digabung menjadi simpulan bahwa jalur menurunkan kecelakaan di utara tetapi menaikkannya di pasar."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bandingkan bukti yang mendukung dan membatasi setiap tafsir; bedakan kriteria, cakupan, serta waktu kejadian.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis cakupan bukti ruas terhadap klaim rute dan membedakan pengamatan akses dari data perubahan kecelakaan.",
+      "pembahasan": "A: Jumlah penguji tidak mengatasi perbedaan cakupan ruas dan rute; keenam pelanjut menghadapi titik sambungan yang sama. B: Pengalaman utara mendukung manfaat lokal dan catatan pasar membatasi klaim menyeluruh; tanpa data sebelum dan kecelakaan, perubahan risiko empiris belum terukur. C: Kegagalan satu sambungan tidak menghapus bukti manfaat ruas utara; judul menyapu seluruh manfaat. D: Kebutuhan masuk arus mobil bukan data perubahan jumlah kecelakaan; kedua arah perubahan ditambahkan tanpa bukti.",
+      "option_review": [
+        "Jumlah penguji tidak mengatasi perbedaan cakupan ruas dan rute; keenam pelanjut menghadapi titik sambungan yang sama.",
+        "Pengalaman utara mendukung manfaat lokal dan catatan pasar membatasi klaim menyeluruh; tanpa data sebelum dan kecelakaan, perubahan risiko empiris belum terukur.",
+        "Kegagalan satu sambungan tidak menghapus bukti manfaat ruas utara; judul menyapu seluruh manfaat.",
+        "Kebutuhan masuk arus mobil bukan data perubahan jumlah kecelakaan; kedua arah perubahan ditambahkan tanpa bukti."
+      ],
+      "telaah_hots": "C4: Menganalisis cakupan bukti ruas terhadap klaim rute dan membedakan pengamatan akses dari data perubahan kecelakaan. Jawaban tidak tersedia sebagai pengulangan keputusan akhir: peserta harus menguji konsekuensi bukti baru dan menolak inferensi yang melampaui dukungan. Penetapan ini editorial AI, bukan hasil uji strategi siswa."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Berita latihan evakuasi: Waktu keluar kelas turun dari tujuh menjadi empat menit. Pengawas mencatat satu siswa pengguna kruk tertinggal karena pintu samping berkunci. Laporan panitia hanya berbunyi, 'Latihan berhasil sepenuhnya karena lebih cepat.'",
+      "pertanyaan": "Simpulan pengganti yang paling bertanggung jawab adalah ...",
+      "options": [
+        "Waktu latihan tidak dapat dipakai sebagai temuan karena seorang peserta tertinggal.",
+        "Membuka pintu samping menjamin keberhasilan latihan berikutnya tanpa pemeriksaan lain.",
+        "Kecepatan membaik, tetapi keberhasilan evakuasi belum utuh karena akses seorang peserta terhambat.",
+        "Waktu yang lebih singkat cukup membuktikan keberhasilan; hambatan satu peserta dinilai terpisah."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Nilai keberhasilan dengan mempertimbangkan waktu dan keselamatan seluruh peserta.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji kelayakan indikator waktu terhadap akses peserta; kemajuan sebagian bukan keberhasilan utuh.",
+      "pembahasan": "Penurunan waktu adalah kemajuan, bukan bukti keberhasilan sepenuhnya ketika seorang peserta tertinggal akibat akses terkunci.",
+      "option_review": [
+        "Tujuh menjadi empat menit tetap hasil tercatat, tetapi bukan ukuran lengkap keselamatan peserta.",
+        "Pintu terkunci adalah hambatan nyata; mengatasinya belum menjamin semua risiko atau hasil berikutnya.",
+        "Mempertahankan kemajuan sekaligus menunjukkan indikator akses belum terpenuhi.",
+        "Evakuasi mencakup keselamatan peserta; memisahkan siswa pengguna kruk mengabaikan syarat keberhasilan."
+      ],
+      "telaah_hots": "C5 substantif: Menguji kelayakan indikator waktu terhadap akses peserta; kemajuan sebagian bukan keberhasilan utuh. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Dialog redaksi. Rafi: 'Pembaca artikel daring kita naik dua kali lipat. Berarti artikel panjang tidak disukai lagi.' Intan: 'Yang kita unggah pekan ini hanya artikel pendek, dan tautannya dibagikan alumni. Artikel panjang belum pernah dipromosikan lewat saluran itu.'",
+      "pertanyaan": "Simpulan yang layak menjadi penutup diskusi adalah ...",
+      "options": [
+        "Preferensi panjang artikel belum dapat dipastikan karena format dan saluran promosi belum dibandingkan secara setara.",
+        "Kenaikan pembaca lebih mendukung selera artikel pendek karena promosi tidak mengubah isi.",
+        "Promosi alumni menjelaskan seluruh kenaikan sehingga panjang artikel tidak perlu diuji.",
+        "Kenaikan pembaca cukup menunjukkan artikel panjang kurang disukai meskipun promosinya berbeda."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Periksa dua hal yang berubah: panjang artikel dan cara penyebarannya.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Memisahkan panjang tulisan dan promosi alumni; tidak mengganti sebab tunggal format dengan sebab tunggal promosi.",
+      "pembahasan": "Artikel pendek mendapat promosi alumni sedangkan artikel panjang belum; kenaikan tidak dapat langsung dijadikan bukti ketidaksukaan pada artikel panjang.",
+      "option_review": [
+        "Mengakui dua variabel dan keterbatasan perbandingan.",
+        "Promosi dapat menambah jangkauan tanpa mengubah isi; jumlah pembaca belum memisahkan preferensi dari distribusi.",
+        "Promosi adalah alternatif yang relevan, bukan sebab tunggal yang sudah dibuktikan.",
+        "Artikel panjang belum dipromosikan lewat alumni; pembanding tidak setara menghalangi inferensi preferensi."
+      ],
+      "telaah_hots": "C4 substantif: Memisahkan panjang tulisan dan promosi alumni; tidak mengganti sebab tunggal format dengan sebab tunggal promosi. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Puisi: Di meja makan kursi Ayah tetap kosong / Ibu menaruh piring, lalu menyimpannya lagi / telepon berdering dari kota seberang / kami tertawa, dan nasi kembali hangat dalam percakapan. Catatan penyair: Ayah sedang bekerja jauh, bukan meninggal.",
+      "pertanyaan": "Simpulan isi puisi yang paling didukung keseluruhan teks adalah ...",
+      "options": [
+        "Tawa saat telepon menunjukkan kerinduan keluarga telah selesai.",
+        "Penyimpanan piring menandakan keluarga memilih berhenti mengenang Ayah.",
+        "Telepon menggantikan kehadiran Ayah sehingga kursi kosong tidak lagi penting bagi isi puisi.",
+        "Kerinduan akibat jarak tetap ada, tetapi komunikasi menjaga kehangatan keluarga."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Padukan citra kursi kosong dengan perubahan suasana setelah telepon.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menghubungkan citra kursi/piring dengan tawa telepon; kehangatan dan jarak fisik dapat berlangsung bersama.",
+      "pembahasan": "Kursi kosong dan gerak Ibu menunjukkan rindu; telepon serta tawa menunjukkan hubungan tetap hangat meski Ayah jauh.",
+      "option_review": [
+        "Kursi tetap kosong dan Ayah di kota seberang; tawa memulihkan suasana, bukan membuktikan kerinduan hilang.",
+        "Gerak menaruh lalu menyimpan piring terkait ketidakhadiran; komunikasi dan tawa tidak mendukung pemutusan kenangan.",
+        "Bagian akhir tidak menghapus jarak fisik pada citra kursi kosong; simpulan harus merangkum keduanya.",
+        "Memadukan ketidakhadiran fisik dan kehangatan dalam percakapan."
+      ],
+      "telaah_hots": "C4 substantif: Menghubungkan citra kursi/piring dengan tawa telepon; kehangatan dan jarak fisik dapat berlangsung bersama. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Ulasan pameran: Pada tata letak awal, 12 dari 20 pengunjung dewasa dapat membaca label, sedangkan semua benda terlihat utuh. Setelah huruf label diperbesar, 19 dari 20 dewasa dapat membacanya, tetapi lima benda tertutup sebagian oleh label. Tim kemudian memindahkan label besar ke atas: seluruh benda terlihat utuh dan 18 dari 20 dewasa dapat membaca, tetapi delapan dari sepuluh anak tidak dapat membaca karena label terlalu tinggi. Penilai hendak menyatakan seluruh persoalan penyajian selesai pada tata letak terakhir.",
+      "pertanyaan": "Simpulan evaluasi yang paling dapat dipertahankan dengan membandingkan ketiga tata letak ialah ...",
+      "options": [
+        "Tata letak terakhir lebih buruk daripada tata letak awal dalam seluruh aspek karena banyak anak tidak dapat membaca.",
+        "Tata letak terakhir memperbaiki keterlihatan benda dibanding tahap kedua dan mempertahankan peningkatan keterbacaan dewasa dibanding awal, tetapi belum memenuhi kebutuhan membaca anak.",
+        "Keberhasilan 18 dewasa dan seluruh benda yang terlihat cukup membuktikan persoalan penyajian selesai bagi semua pengunjung.",
+        "Turunnya pembaca dewasa dari 19 menjadi 18 membuktikan pemindahan label tidak menghasilkan manfaat penyajian."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bandingkan titik awal, hasil pemindahan, dan kelompok yang belum terlayani.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi konfigurasi lintas tahap dan kelompok melalui keterbacaan dan keterlihatan yang tidak saling menggantikan.",
+      "pembahasan": "B benar: dibanding tahap kedua, seluruh benda kembali terlihat; dibanding awal, pembaca dewasa naik dari 12 menjadi 18. Delapan anak yang tidak dapat membaca menolak klaim semua masalah selesai.",
+      "option_review": [
+        "Anak pada tata letak awal tidak diukur; tata terakhir justru menampilkan seluruh benda serta menaikkan pembaca dewasa dari 12 menjadi 18.",
+        "Seluruh benda kembali utuh setelah lima tertutup; 18 pembaca dewasa melampaui 12 pada awal, tetapi delapan dari sepuluh anak belum dapat membaca.",
+        "Data anak langsung menolak klaim semua pengunjung; keberhasilan dewasa tidak mewakili anak.",
+        "Turunnya satu pembaca dewasa disertai pemulihan keterlihatan lima benda; tidak berarti tidak ada manfaat."
+      ],
+      "telaah_hots": "C5: membandingkan tiga konfigurasi pada dua indikator dan dua kelompok. Pembaca harus memilih pembanding waktu yang tepat dan menguji klaim universal dengan hasil anak, bukan mengulang satu kalimat evaluatif."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan kebun percobaan: Bedeng yang ditutup jerami tetap lembap lebih lama daripada bedeng terbuka. Namun, bibit pada sudut bedeng berjerami yang tergenang justru membusuk. Penyusun laporan hendak menulis bahwa jerami selalu meningkatkan pertumbuhan bibit di semua keadaan.",
+      "pertanyaan": "Simpulan mana yang paling sesuai dengan batas temuan?",
+      "options": [
+        "Jerami membantu mempertahankan kelembapan, tetapi manfaat bagi bibit tidak berarti semua kondisi air aman.",
+        "Bibit membusuk menunjukkan jerami lebih buruk daripada bedeng terbuka untuk pertumbuhan.",
+        "Retensi kelembapan membuktikan pertumbuhan membaik selama bibit tidak ditempatkan di sudut.",
+        "Genangan menjelaskan seluruh pembusukan sehingga hubungan jerami dengan kondisi air tidak perlu diuji."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Bedakan kemampuan menjaga lembap dan keadaan terlalu banyak air.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Membedakan retensi air, pertumbuhan, dan genangan; manfaat indikator pertama tidak menjamin hasil bibit.",
+      "pembahasan": "Data mendukung retensi kelembapan, tetapi pembusukan pada area tergenang membantah klaim manfaat tanpa syarat.",
+      "option_review": [
+        "Mencakup hasil lembap dan pembatas dari bibit tergenang.",
+        "Pembusukan hanya tercatat pada sudut tergenang; hasil seluruh bibit kedua bedeng tidak tersedia untuk peringkat umum.",
+        "Tidak ada data pertumbuhan seluruh bibit di luar sudut; retensi air tidak identik peningkatan pertumbuhan.",
+        "Genangan penjelasan relevan, tetapi sebab tunggal dan peran jerami belum dipisahkan."
+      ],
+      "telaah_hots": "C4 substantif: Membedakan retensi air, pertumbuhan, dan genangan; manfaat indikator pertama tidak menjamin hasil bibit. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Berkas sejarah sebuah bangunan: Foto tahun 1960 memperlihatkan karung panen di dalam bangunan. Wawancara tahun 1980 menyebut aula bangunan dipakai pertunjukan sejak 1970. Buku persediaan bertanggal 1975 mencatat hasil panen masih disimpan di sayap timur bangunan. Draf artikel menyebut fungsi penyimpanan pasti berakhir seluruhnya sebelum pertunjukan dimulai karena satu bangunan hanya dapat memiliki satu fungsi.",
+      "pertanyaan": "Simpulan pengganti mana yang paling mampu mengakomodasi tanggal dan cakupan ruang dalam ketiga sumber?",
+      "options": [
+        "Foto 1960 membuktikan ingatan tentang pertunjukan sejak 1970 keliru karena bangunan sudah digunakan sebagai gudang.",
+        "Catatan persediaan 1975 membuktikan seluruh bangunan tetap menjadi gudang sehingga pertunjukan belum mungkin berlangsung.",
+        "Ketiga sumber memastikan penyimpanan dan pertunjukan selalu berlangsung bersamaan di ruang yang sama sejak 1960.",
+        "Sumber mendukung kemungkinan pertunjukan dan penyimpanan berlangsung pada bagian berbeda setelah 1970; pergantian fungsi total sebelum pertunjukan tidak terbukti."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Periksa tanggal tiap penggunaan dan bedakan aula dari sayap timur.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Mengintegrasikan tanggal dan batas ruang untuk menguji asumsi satu fungsi tunggal serta menolak pergantian total.",
+      "pembahasan": "D paling kuat: arsip 1975 menolak kepastian penyimpanan berakhir sebelum 1970, sedangkan perbedaan aula dan sayap timur memungkinkan dua penggunaan tanpa memaksa ruang sama. Foto 1960 tidak membatalkan wawancara masa kemudian.",
+      "option_review": [
+        "Foto awal membuktikan penyimpanan pada 1960, bukan meniadakan penggunaan aula sepuluh tahun kemudian.",
+        "Buku 1975 hanya mencakup sayap timur; fungsi bagian itu tidak menentukan seluruh bangunan atau aula.",
+        "Pertunjukan tidak tercatat pada 1960, dan aula berbeda dari sayap timur; kesamaan ruang maupun kata selalu melampaui bukti.",
+        "Pertunjukan sejak 1970 dan persediaan sayap timur 1975 dapat cocok sebagai fungsi berdampingan; draf pergantian total tidak mencakup arsip 1975."
+      ],
+      "telaah_hots": "C4: merekonsiliasi tiga arsip bertanggal dan cakupan ruang. Urutan pergantian total tampak masuk akal dari dua sumber awal tetapi gagal terhadap catatan 1975; dua fungsi pada bagian berbeda menjadi kemungkinan yang lebih mencakup bukti."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Esai siswa: Saat baru memasang aplikasi pengingat, aku lebih jarang lupa tugas. Bulan berikutnya semua kegiatan kuberi alarm; beberapa bunyi lewat tanpa kuperiksa. Kini hanya tenggat penting yang kuberi pengingat. Catatanku menunjukkan lebih banyak alarm penting kutindaklanjuti, meskipun aplikasinya tetap sama.",
+      "pertanyaan": "Ide pokok yang paling mampu menaungi perubahan pengalaman penulis adalah ...",
+      "options": [
+        "Penambahan jumlah alarm adalah pokok pengalaman karena aplikasi tetap dipakai hingga akhir.",
+        "Dalam pengalaman penulis, manfaat pengingat terkait pemakaian selektif, bukan sekadar keberadaan aplikasi.",
+        "Perbaikan terakhir menunjukkan tenggat penting lebih baik diingat tanpa aplikasi.",
+        "Seleksi tenggat membuktikan aplikasi tidak pernah bermanfaat pada tahap awal."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bandingkan pola respons pada tiga tahap ketika aplikasi tetap sama.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Mengabstraksikan pola tiga tahap ketika aplikasi sama; seleksi cakupan pengingat menjelaskan respons yang berbeda.",
+      "pembahasan": "Aplikasi tetap sama, tetapi respons berubah ketika cakupan pengingat diperluas lalu dibatasi. Prinsip selektivitas menjelaskan tiga tahap, bukan klaim menolak teknologi atau selalu menambah alarm.",
+      "option_review": [
+        "Semua kegiatan diberi alarm justru disertai bunyi yang diabaikan; tetap memakai aplikasi bukan bukti manfaat penambahan alarm.",
+        "Aplikasi sama pada tiga tahap, tetapi respons turun saat semua kegiatan diingatkan dan membaik ketika hanya tenggat penting dipilih.",
+        "Tenggat penting justru diberi pengingat pada tahap terakhir.",
+        "Pada tahap awal penulis lebih jarang lupa tugas; hasil akhir tidak membatalkan temuan awal."
+      ],
+      "telaah_hots": "C4 substantif: Mengabstraksikan pola tiga tahap ketika aplikasi sama; seleksi cakupan pengingat menjelaskan respons yang berbeda. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Laporan forum remaja: Peserta yang berbicara langsung hanya delapan orang. Setelah tersedia kotak pendapat tanpa nama, terkumpul dua puluh usulan, beberapa berisi kekhawatiran berbeda dari pembicara di panggung. Panitia sebelumnya menyamakan diamnya peserta dengan persetujuan bulat.",
+      "pertanyaan": "Simpulan evaluatif yang paling kuat ialah ...",
+      "options": [
+        "Usulan anonim lebih dapat dipercaya sehingga dapat menggantikan semua suara di panggung.",
+        "Delapan pembicara tetap mewakili peserta diam karena dua puluh usulan bukan jumlah orang.",
+        "Diam tidak cukup menjadi bukti persetujuan; saluran lain mengungkap pandangan yang belum terdengar.",
+        "Dua puluh usulan menunjukkan peserta yang menolak lebih banyak daripada yang setuju."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Bandingkan tafsir atas diam dengan keragaman pendapat yang muncul kemudian.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji inferensi dari diam dengan isi usulan, sekaligus membedakan hitungan usulan dari jumlah peserta.",
+      "pembahasan": "Usulan yang berisi kekhawatiran berbeda membantah persetujuan bulat; kotak membuka ruang bagi suara yang sebelumnya tidak muncul.",
+      "option_review": [
+        "Anonimitas membuka kekhawatiran berbeda, bukan bukti semua usulan lebih benar atau mewakili seluruh peserta.",
+        "Usulan bukan jumlah orang, tetapi perbedaan isi kekhawatiran cukup membantah klaim persetujuan bulat.",
+        "Mengoreksi dasar inferensi dan menjelaskan peran saluran tambahan.",
+        "Usulan bukan jumlah peserta dan kekhawatiran bukan otomatis penolakan; proporsi persetujuan belum diukur."
+      ],
+      "telaah_hots": "C5 substantif: Menguji inferensi dari diam dengan isi usulan, sekaligus membedakan hitungan usulan dari jumlah peserta. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Kajian pojok baca: Buku paling sering dipinjam ditempatkan setinggi mata, sedangkan koleksi lain berada di rak bawah. Saat posisi keduanya ditukar, peminjaman koleksi yang semula jarang disentuh meningkat. Jenis buku yang sama belum dibandingkan dalam posisi yang sama selama waktu yang setara.",
+      "pertanyaan": "Pilih semua simpulan yang layak berdasarkan hubungan antarhasil tersebut.",
+      "options": [
+        "Posisi rak mungkin memengaruhi keterjangkauan buku dan angka peminjamannya.",
+        "Peminjaman awal lebih tepat menjelaskan selera isi karena terjadi sebelum penataan diubah.",
+        "Angka peminjaman awal belum cukup untuk menetapkan selera isi pembaca secara pasti.",
+        "Pertukaran posisi sudah cukup memisahkan pengaruh isi dari pengaruh rak."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Periksa apakah angka pinjaman hanya mencerminkan isi atau juga penempatan.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Memisahkan selera isi dan keterjangkauan rak; pertukaran mendukung kemungkinan pengaruh, bukan eksperimen terkontrol penuh.",
+      "pembahasan": "Kenaikan setelah perpindahan mendukung kemungkinan pengaruh posisi. Karena pengujian setara belum dilakukan, selera isi tidak dapat dipastikan dari angka awal.",
+      "option_review": [
+        "Kenaikan setelah posisi ditukar mendukung kemungkinan, bukan kepastian tunggal.",
+        "Sebelum pertukaran, posisi tinggi mata dan rak bawah sudah berbeda; angka awal tidak bebas pengaruh penempatan.",
+        "Keterbatasan pembanding membuat inferensi selera belum pasti.",
+        "Jenis buku yang sama belum dibandingkan dalam posisi dan durasi setara; perubahan belum mengendalikan faktor lain."
+      ],
+      "telaah_hots": "C4 substantif: Memisahkan selera isi dan keterjangkauan rak; pertukaran mendukung kemungkinan pengaruh, bukan eksperimen terkontrol penuh. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Catatan sanggar musik: Pada rekaman sebelum latihan, masuknya bunyi antarpemain tidak serentak dan pendengar menilai lagu seperti dibaca tanpa penekanan. Setelah latihan dengan metronom, bunyi masuk serentak, tetapi pendengar masih memberi penilaian yang sama tentang penekanan. Pelatih belum mengubah latihan ekspresi. Laporan akan menilai kesiapan penampilan, bukan hanya keserentakan.",
+      "pertanyaan": "Pilih semua simpulan yang mempertimbangkan kriteria dalam catatan.",
+      "options": [
+        "Kenaikan kerapian tidak dapat dipakai menggantikan penilaian penghayatan yang masih datar.",
+        "Perbaikan keserentakan masuk bunyi cukup untuk menyimpulkan peningkatan penghayatan meski pendengar belum menangkapnya.",
+        "Perbaikan keserentakan masuk bunyi belum cukup untuk menyatakan penampilan sudah utuh.",
+        "Catatan mendukung latihan lanjutan pada ekspresi tanpa meniadakan kemajuan keserentakan masuk bunyi."
+      ],
+      "kunci": "A,C,D",
+      "categories": [],
+      "clue": "Bandingkan dua hasil rekaman terhadap tujuan menilai kesiapan penampilan.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji kesiapan penampilan dari hasil yang tidak searah: keserentakan membaik, penghayatan belum; perlu prioritas lanjutan.",
+      "pembahasan": "Keserentakan membaik tetapi penekanan lagu belum berubah menurut pendengar. Laporan kesiapan perlu menimbang kedua hasil; latihan ekspresi dapat menanggapi kekurangan tanpa meniadakan kemajuan keserentakan masuk bunyi.",
+      "option_review": [
+        "Rekaman membaik sesudah metronom, tetapi pendengar menilai ekspresi datar; keberhasilan indikator pertama tidak mewakili kedua.",
+        "Penghayatan dinilai datar; ketepatan waktu bunyi bukan bukti ekspresi membaik.",
+        "Keserentakan membaik sesudah metronom, tetapi penekanan tetap dinilai datar; kesiapan utuh belum terbukti.",
+        "Penilaian penekanan tetap datar dan latihan ekspresi belum diubah; fokus ekspresi beralasan tanpa membatalkan kemajuan keserentakan."
+      ],
+      "telaah_hots": "C5 substantif: Menguji kesiapan penampilan dari hasil yang tidak searah: keserentakan membaik, penghayatan belum; perlu prioritas lanjutan. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Cerita pendek: Jalu menyimpan surat beasiswa di bawah tumpukan buku. Ia berkata kepada adiknya bahwa kota tujuan terlalu jauh. Namun, tiap malam ia menyalin jadwal kereta dan menghitung biaya. Ketika ibu menawarkan menemani pendaftaran, Jalu segera mengeluarkan surat yang masih rapi.",
+      "pertanyaan": "Pilih semua simpulan yang didukung gabungan tindakan Jalu.",
+      "options": [
+        "Persiapan jadwal hanya menunjukkan rasa ingin tahu yang tidak berkaitan dengan kemungkinan berangkat.",
+        "Ucapan tentang jarak tidak sepenuhnya mewakili keinginannya; ia tetap menyiapkan kemungkinan berangkat.",
+        "Mengeluarkan surat membuktikan persoalan biaya dan jarak telah selesai.",
+        "Dukungan ibu tampaknya membantu Jalu menampakkan rencana yang semula ia pendam."
+      ],
+      "kunci": "B,D",
+      "categories": [],
+      "clue": "Bandingkan ucapannya dengan persiapan malam hari dan respons terhadap ibu.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menyatukan ucapan jarak, hitung biaya, jadwal, dan respons tawaran ibu; minat bukan bukti persoalan praktis selesai.",
+      "pembahasan": "Jadwal dan perhitungan biaya menunjukkan minat yang belum padam; keluarnya surat setelah tawaran ibu mendukung peran dukungan tersebut.",
+      "option_review": [
+        "Menyalin jadwal sekaligus menghitung biaya dan segera mengeluarkan surat setelah dukungan ibu membentuk pola persiapan, bukan sekadar rasa ingin tahu.",
+        "Menggabungkan keraguan lisan dengan persiapan nyata.",
+        "Tawaran menemani pendaftaran bukan bukti biaya terpenuhi atau jarak hilang; respons menunjukkan keterbukaan rencana.",
+        "Urutan tawaran ibu dan keluarnya surat mendukung inferensi yang dinyatakan hati-hati."
+      ],
+      "telaah_hots": "C4 substantif: Menyatukan ucapan jarak, hitung biaya, jadwal, dan respons tawaran ibu; minat bukan bukti persoalan praktis selesai. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Artikel transportasi: Sejak bus pengumpan beroperasi, halte utama lebih ramai. Pada hari hujan, jumlah pengguna turun tajam; jalan kaki dari permukiman ke titik pengumpan belum memiliki peneduh. Survei singkat hanya dilakukan pada penumpang yang sudah berada di bus dan mayoritas menilai layanan nyaman.",
+      "pertanyaan": "Pilih semua simpulan yang menjaga cakupan bukti artikel.",
+      "options": [
+        "Survei penumpang di bus belum mewakili hambatan orang yang tidak jadi naik.",
+        "Penilaian nyaman dari mayoritas responden cukup mewakili perjalanan seluruh calon penumpang.",
+        "Kenyamanan di dalam bus belum menjamin kemudahan seluruh perjalanan dari rumah.",
+        "Penurunan saat hujan memberi alasan menelaah akses menuju titik pengumpan."
+      ],
+      "kunci": "A,C,D",
+      "categories": [],
+      "clue": "Pisahkan pengalaman penumpang yang terjangkau survei dari hambatan sebelum naik.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji keterwakilan sampel di bus terhadap hambatan sebelum naik dan pola hujan; indikasi akses bukan kepastian sebab.",
+      "pembahasan": "Responden sudah berada di bus sehingga hasil survei tidak mencakup pengalaman orang yang tidak jadi naik. Penurunan pengguna saat hujan dan akses tanpa peneduh memberi alasan memeriksa kemungkinan hambatan perjalanan dari rumah, bukan memastikan penyebab penurunan.",
+      "option_review": [
+        "Sampel di bus mengecualikan orang yang tidak berhasil atau tidak jadi naik.",
+        "Survei hanya mencakup orang yang sudah berada di bus, bukan pengalaman seluruh calon penumpang. Penurunan saat hujan dan jalan tanpa peneduh mengindikasikan kemungkinan hambatan akses, tetapi alasan tidak jadi naik belum dipastikan.",
+        "Penilaian di bus tidak menyelesaikan jalan kaki tanpa peneduh.",
+        "Pola hujan dan kondisi jalan memberi dasar pemeriksaan akses, bukan kepastian sebab tunggal."
+      ],
+      "telaah_hots": "C5 substantif: Menguji keterwakilan sampel di bus terhadap hambatan sebelum naik dan pola hujan; indikasi akses bukan kepastian sebab. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Laporan diskusi daring: Fitur angkat tangan menurunkan jumlah peserta yang saling menyela. Namun, dua peserta dengan sambungan lambat terlambat masuk antrean. Moderator lalu membuka saluran tanggapan tertulis. Rekaman menunjukkan pendapat kedua peserta itu baru muncul melalui saluran tambahan tersebut.",
+      "pertanyaan": "Kategorikan setiap simpulan sebagai Didukung atau Tidak didukung oleh gabungan bukti.",
+      "options": [
+        "Ketertiban giliran membaik, tetapi pemerataan kesempatan belum selesai hanya dengan fitur angkat tangan.",
+        "Saluran tertulis melengkapi mekanisme lisan bagi peserta yang terhambat sambungan.",
+        "Berkurangnya selaan cukup untuk menyimpulkan pemerataan kesempatan meski dua pendapat baru muncul lewat tulisan.",
+        "Menilai keberhasilan hanya dari berkurangnya selaan akan melewatkan hambatan partisipasi."
+      ],
+      "kunci": {
+        "A": "Didukung",
+        "B": "Didukung",
+        "C": "Tidak didukung",
+        "D": "Didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Bandingkan keteraturan bicara dengan kemunculan pendapat peserta bersambungan lambat.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Membedakan ketertiban giliran dari pemerataan suara; rekaman dua pendapat tertulis membatasi indikator selaan.",
+      "pembahasan": "Fitur mengurangi selaan, tetapi dua pendapat baru tersalurkan lewat tulisan. Maka hasil ketertiban tidak sama dengan kesetaraan akses.",
+      "option_review": [
+        "Didukung oleh berkurangnya selaan dan tertundanya dua peserta.",
+        "Pendapat kedua peserta muncul melalui tulisan sehingga saluran itu melengkapi lisan.",
+        "Dua peserta terhambat antrean karena sambungan lambat; indikator ketertiban tidak sama dengan kesempatan menyalurkan suara.",
+        "Ukuran selaan saja tidak menangkap dua suara yang semula belum muncul."
+      ],
+      "telaah_hots": "C4 substantif: Membedakan ketertiban giliran dari pemerataan suara; rekaman dua pendapat tertulis membatasi indikator selaan. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Surat ketua koperasi: Penjualan tas kain meningkat pada bulan pameran. Harga bulan itu didiskon dan setiap pembeli mendapat buku catatan. Data yang kami simpan adalah jumlah tas terjual; pemakaian tas oleh pembeli belum diamati. Kami belum memiliki data pembelian ulang setelah promosi berakhir. Redaksi sedang menimbang judul laporan tentang perubahan kebiasaan warga.",
+      "pertanyaan": "Nilai setiap simpulan sebagai Layak atau Tidak layak berdasarkan bukti yang tersedia.",
+      "options": [
+        "Kenaikan penjualan cukup menjadi bukti kebiasaan mengurangi plastik setelah pameran.",
+        "Diskon tidak relevan karena yang dibeli tetap tas kain.",
+        "Penjualan saat promosi menunjukkan minat saat itu, tetapi belum membuktikan kebiasaan jangka panjang.",
+        "Hadiah membuat seluruh kenaikan dapat dijelaskan tanpa menimbang minat terhadap tas."
+      ],
+      "kunci": {
+        "A": "Tidak layak",
+        "B": "Tidak layak",
+        "C": "Layak",
+        "D": "Tidak layak"
+      },
+      "categories": [
+        "Layak",
+        "Tidak layak"
+      ],
+      "clue": "Bedakan penjualan saat promosi, pemakaian tas, dan kebiasaan sesudahnya.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji beda penjualan saat insentif, pemakaian, dan kebiasaan pascapromosi; tidak menjadikan hadiah sebab tunggal.",
+      "pembahasan": "Diskon dan hadiah menyertai penjualan naik. Tanpa data lanjutan, simpulan harus dibatasi pada respons saat promosi.",
+      "option_review": [
+        "Penjualan terjadi dengan diskon dan hadiah; belum ada data penggunaan atau perilaku setelah promosi.",
+        "Jenis benda tidak menghilangkan insentif harga sebagai penjelasan alternatif kenaikan saat pameran.",
+        "Mempertahankan hasil teramati dan membatasi klaim jangka panjang.",
+        "Hadiah hadir bersamaan, tetapi efeknya belum dipisahkan dari diskon dan minat; sebab tunggal belum terbukti."
+      ],
+      "telaah_hots": "C5 substantif: Menguji beda penjualan saat insentif, pemakaian, dan kebiasaan pascapromosi; tidak menjadikan hadiah sebab tunggal. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Puisi: Jalan baru membelah bukit / lampu kota tampak lebih dekat / di beranda, Nenek memegang segenggam tanah / 'Cepat sampai,' katanya, 'tetapi ke mana suara mata air?' Catatan: Mata air yang biasa dipakai warga tertutup selama pembangunan.",
+      "pertanyaan": "Tentukan apakah setiap simpulan Didukung atau Tidak didukung oleh keseluruhan puisi dan catatan.",
+      "options": [
+        "Puisi mengakui kemudahan akses sekaligus menghadirkan kehilangan sumber air.",
+        "Penyesalan Nenek membuat manfaat akses tidak berperan dalam simpulan puisi.",
+        "Pertanyaan Nenek menggeser perhatian dari kecepatan perjalanan ke dampak yang ditanggung warga.",
+        "Karena mata air tertutup selama pembangunan, puisi memastikan kehilangan itu permanen."
+      ],
+      "kunci": {
+        "A": "Didukung",
+        "B": "Tidak didukung",
+        "C": "Didukung",
+        "D": "Tidak didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Jangan hilangkan salah satu sisi: kota lebih dekat dan mata air tertutup.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menyatukan manfaat akses dan kehilangan air; membatasi kesimpulan waktu pada selama pembangunan.",
+      "pembahasan": "Kota lebih dekat menunjukkan manfaat, sedangkan pertanyaan Nenek dan catatan menunjukkan biaya lingkungan bagi warga.",
+      "option_review": [
+        "Menggabungkan kedekatan kota dan hilangnya akses mata air.",
+        "Lampu kota lebih dekat dan cepat sampai tetap menyatakan manfaat; pertanyaan mata air menambah sisi biaya, bukan menghapus manfaat.",
+        "Kontras cepat sampai dan suara mata air mengalihkan ukuran keberhasilan.",
+        "Catatan hanya menyatakan selama pembangunan; tidak memberi keadaan setelahnya, sehingga permanensi melampaui bukti."
+      ],
+      "telaah_hots": "C4 substantif: Menyatukan manfaat akses dan kehilangan air; membatasi kesimpulan waktu pada selama pembangunan. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Laporan uji petunjuk museum: Pengunjung dewasa dapat mengikuti panah menuju pintu keluar. Anak-anak beberapa kali mengikuti panah yang sama tetapi berhenti di depan pintu gudang karena gambar pintu keluar dipasang terlalu tinggi. Penilai awal menulis bahwa arah panah salah untuk semua pengunjung.",
+      "pertanyaan": "Kelompokkan simpulan sebagai Tepat atau Tidak tepat setelah mempertimbangkan kedua kelompok pengunjung.",
+      "options": [
+        "Masalah tidak cukup dijelaskan sebagai kesalahan arah panah bagi semua orang.",
+        "Penempatan tanda perlu dinilai dari jangkauan pandang kelompok yang berbeda.",
+        "Keberhasilan orang dewasa tidak otomatis membuktikan petunjuk mudah dipakai anak-anak.",
+        "Anak-anak yang salah pintu cukup membuktikan arah panah perlu dibalik untuk seluruh pengunjung."
+      ],
+      "kunci": {
+        "A": "Tepat",
+        "B": "Tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Bandingkan panah yang sama, hasil berbeda, dan tinggi gambar pintu keluar.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji diagnosis arah panah dengan hasil dewasa/anak dan tinggi tanda; membedakan arah dengan keterlihatan.",
+      "pembahasan": "Orang dewasa berhasil mengikuti panah, sedangkan anak mengalami masalah pada identifikasi pintu dan tinggi gambar. Diagnosis salah arah untuk semua terlalu luas.",
+      "option_review": [
+        "Keberhasilan dewasa menjadi bukti tandingan terhadap diagnosis universal.",
+        "Perbedaan tinggi pandangan relevan dengan gambar terlalu tinggi.",
+        "Hasil dewasa dan anak berbeda sehingga keberhasilan tidak dapat dialihkan otomatis.",
+        "Orang dewasa mencapai keluar mengikuti panah sama; tinggi gambar menjelaskan masalah identifikasi tanpa bukti perlu membalik arah."
+      ],
+      "telaah_hots": "C5 substantif: Menguji diagnosis arah panah dengan hasil dewasa/anak dan tinggi tanda; membedakan arah dengan keterlihatan. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Dua laporan renovasi pasar. Laporan pengelola: Lorong lebih lebar dan jumlah pengunjung akhir pekan meningkat. Surat pedagang: Sewa kios naik; sebagian penjual sayur pindah ke luar pagar. Catatan peneliti: Penghitungan pengunjung hanya dilakukan di dalam pagar, dan data pendapatan pedagang lama sebelum renovasi belum tersedia. Judul rancangan: 'Renovasi Terbukti Meningkatkan Kesejahteraan Semua Pedagang.'",
+      "pertanyaan": "Simpulan pengganti yang paling dapat dipertanggungjawabkan adalah ...",
+      "options": [
+        "Naiknya sewa lebih kuat membuktikan kesejahteraan menurun daripada kunjungan yang bertambah.",
+        "Kunjungan di dalam pasar meningkat dan lorong membaik, tetapi manfaat ekonomi bagi seluruh pedagang belum terbukti.",
+        "Pengunjung di dalam pagar cukup menjadi indikator manfaat ekonomi pedagang lama yang masih di dalam.",
+        "Ketiadaan data pendapatan berarti perubahan fasilitas tidak layak dicantumkan dalam simpulan."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bedakan perubahan fasilitas, kunjungan terbatas, dan kesejahteraan seluruh pedagang.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji indikator pengunjung terhadap ekonomi dan cakupan pedagang pindah; sewa bukan pendapatan bersih.",
+      "pembahasan": "Lorong dan kunjungan di dalam pagar merupakan temuan sah. Kesejahteraan semua pedagang memerlukan data pendapatan serta cakupan pedagang yang pindah; kenaikan sewa menambah alasan berhati-hati.",
+      "option_review": [
+        "Biaya sewa bukan pendapatan bersih; tanpa data ekonomi sebelum dan sesudah, arah kesejahteraan belum ditetapkan.",
+        "Mempertahankan perubahan teramati dan membatasi klaim ekonomi sesuai cakupan data.",
+        "Jumlah pengunjung bukan transaksi atau pendapatan; bahkan subkelompok yang tetap di dalam belum memiliki data kesejahteraan.",
+        "Lorong lebih lebar adalah temuan tersendiri yang sah, meskipun tidak cukup untuk klaim kesejahteraan."
+      ],
+      "telaah_hots": "C5 substantif: Menguji indikator pengunjung terhadap ekonomi dan cakupan pedagang pindah; sewa bukan pendapatan bersih. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Cerpen: Arum menerima penghargaan atas peta jalur aman desa. Di panggung ia hanya menyebut nama kelompoknya. Di rumah, ia menempelkan foto Pak Samin di belakang peta. Semasa hidup, penjaga jembatan itu mengajarinya membaca arus; keluarga Pak Samin meminta agar namanya tidak dipakai dalam acara resmi karena sedang berselisih dengan penyelenggara. Arum kemudian menyerahkan salinan peta beserta catatan asal pengetahuannya kepada perpustakaan desa.",
+      "pertanyaan": "Simpulan yang paling mampu menjelaskan ketiga tindakan Arum tanpa mengabaikan konteks ialah ...",
+      "options": [
+        "Arum mengakui Pak Samin hanya secara pribadi sehingga pengetahuan itu tidak memiliki jejak publik.",
+        "Arsip perpustakaan menunjukkan Arum melanggar permintaan agar nama tidak dipakai dalam acara resmi.",
+        "Diam di panggung lebih kuat menunjukkan pengingkaran jasa daripada foto dan arsip menunjukkan penghormatan.",
+        "Arum membatasi penyebutan resmi sesuai permintaan keluarga, tetapi tetap merawat dan mencatat sumber pengetahuannya."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Hubungkan panggung, penghormatan pribadi, arsip publik, dan permintaan keluarga.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "Membedakan ruang acara resmi, penghormatan pribadi, dan arsip publik; batas permintaan tidak diperluas tanpa bukti.",
+      "pembahasan": "Tidak menyebut nama dalam acara sesuai permintaan keluarga. Foto menunjukkan penghormatan pribadi dan catatan perpustakaan menjaga asal pengetahuan, sehingga diam di panggung bukan penghapusan total.",
+      "option_review": [
+        "Catatan asal pengetahuan diserahkan kepada perpustakaan desa; penghormatan tidak terbatas pada foto pribadi.",
+        "Permintaan dibatasi pada acara resmi; penyerahan arsip tidak disebut sebagai acara resmi atau pelanggaran.",
+        "Diam memiliki konteks permintaan keluarga; foto dan catatan asal pengetahuan membatasi tafsir pengingkaran.",
+        "Menjelaskan ketiga ruang tindakan tanpa meniadakan peran guru maupun batas keluarga."
+      ],
+      "telaah_hots": "C4 substantif: Membedakan ruang acara resmi, penghormatan pribadi, dan arsip publik; batas permintaan tidak diperluas tanpa bukti. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Berkas evaluasi belajar: Nilai kuis kelas pengguna video naik lebih besar daripada kelas pembaca modul. Kelas video berlatih kuis tambahan dua kali, sedangkan kelas modul tidak. Pada tugas menerangkan alasan dengan kata sendiri, kedua kelas menunjukkan hasil serupa. Penyusun iklan ingin menyimpulkan, 'Video terbukti lebih unggul untuk semua jenis pemahaman.'",
+      "pertanyaan": "Rumusan simpulan yang paling ketat terhadap bukti adalah ...",
+      "options": [
+        "Kenaikan kuis lebih besar terjadi pada kelas video, tetapi pengaruh latihan tambahan dan hasil tugas penjelasan membatasi klaim keunggulan menyeluruh.",
+        "Hasil penjelasan yang serupa cukup membuktikan kedua media selalu sama efektifnya.",
+        "Kenaikan kuis tetap dapat dikaitkan khusus dengan video karena latihan tambahan memakai materi yang sama.",
+        "Latihan tambahan membatalkan temuan kenaikan kuis, sehingga tidak ada hasil yang dapat dilaporkan."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Uji kesetaraan perlakuan dan kecocokan indikator dengan klaim semua jenis pemahaman.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menguji dua lompatan: atribusi media tanpa kontrol latihan dan perluasan kuis ke semua pemahaman.",
+      "pembahasan": "Hasil kuis tidak memisahkan efek media dari latihan. Tugas penjelasan yang serupa juga membantah perluasan keunggulan ke semua bentuk pemahaman.",
+      "option_review": [
+        "Memelihara hasil kuis sambil menyebut dua pembatas penting.",
+        "Satu tugas penjelasan tidak mewakili seluruh kemampuan atau konteks; kuis juga menunjukkan pola berbeda.",
+        "Kesamaan materi tidak mengendalikan tambahan latihan; paparan latihan merupakan alternatif penyebab kuis.",
+        "Kenaikan kuis tetap teramati; yang dibatasi ialah atribusi khusus media, bukan keberadaan hasil."
+      ],
+      "telaah_hots": "C5 substantif: Menguji dua lompatan: atribusi media tanpa kontrol latihan dan perluasan kuis ke semua pemahaman. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Puisi: Mereka menamai sungai itu halaman belakang / di sanalah segala sisa dilepaskan / ketika air mengetuk ruang tamu / kami menyebutnya tamu tak tahu aturan / seorang anak menulis di lumpur: rumah siapa yang lebih dahulu kami masuki? Catatan: Puisi membicarakan pembuangan limbah dan banjir di permukiman bantaran.",
+      "pertanyaan": "Simpulan isi yang paling menjelaskan hubungan bagian awal dan akhir puisi adalah ...",
+      "options": [
+        "Puisi terutama membela warga sebagai korban sehingga perlakuan terhadap sungai hanya menjadi latar.",
+        "Pertanyaan anak menyamakan rumah manusia dan sungai tanpa menilai kebiasaan membuang sisa.",
+        "Puisi mempertanyakan kecenderungan menyalahkan banjir sambil melupakan perlakuan manusia terhadap ruang sungai.",
+        "Kritik terhadap pembuangan sisa cukup membuktikan penyebab banjir hanya perilaku warga."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Bandingkan siapa yang dianggap mengganggu dan siapa yang lebih dahulu memperlakukan ruang lain sesuka hati.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis pembalikan rumah/tamu dari pembuangan sisa ke pertanyaan anak; kritik tanggung jawab bukan penelitian kausal banjir.",
+      "pembahasan": "Manusia membuang sisa ke sungai, lalu menyebut air sebagai tamu tak tahu aturan. Pertanyaan anak membalik tuduhan dan mengajak mengingat campur tangan manusia.",
+      "option_review": [
+        "Pembuangan sisa di awal dan pertanyaan rumah siapa di akhir membalik tuduhan warga; perlakuan manusia inti kritik.",
+        "Pertanyaan kembali pada siapa lebih dahulu memasuki ruang lain; hubungan dengan pembuangan sisa memuat penilaian perilaku.",
+        "Menjelaskan kontras tindakan manusia dengan tuduhan kepada air.",
+        "Kritik sikap dan tanggung jawab bukan penelitian sebab seluruh banjir; puisi tidak menutup penyebab lain."
+      ],
+      "telaah_hots": "C4 substantif: Menganalisis pembalikan rumah/tamu dari pembuangan sisa ke pertanyaan anak; kritik tanggung jawab bukan penelitian kausal banjir. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Arsip desa memuat tiga catatan. Tahun 1985, sumur bersama dipakai untuk kebutuhan rumah tangga. Tahun 2005, pipa air masuk dan pemakaian sumur menurun. Tahun 2025, warga kembali berkumpul di sumur saat pipa rusak; mereka juga mengadakan pertemuan rutin di sana setelah perbaikan selesai. Artikel siswa menyebut sumur 'tidak pernah berubah fungsi sedikit pun' karena tetap menjadi tempat warga berkumpul.",
+      "pertanyaan": "Simpulan yang paling tepat memperbaiki artikel dengan mempertahankan kesinambungan dan perubahan adalah ...",
+      "options": [
+        "Turunnya pemakaian sejak 2005 berarti fungsi sumur sempat hilang seluruhnya.",
+        "Peran penyedia air berubah menurut keadaan, sedangkan pertemuan rutin tercatat pada masa terbaru; keberlanjutan tempat tidak berarti fungsi identik sepanjang masa.",
+        "Kegiatan berkumpul pada 2025 cukup untuk menyimpulkan fungsi sosial rutin berlanjut sejak 1985.",
+        "Kembalinya pemakaian pada 2025 membuktikan fungsi penyedia air selalu dominan selama empat puluh tahun."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Jangan memindahkan bukti pertemuan terbaru ke masa yang tidak mencatatnya.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menyintesis tiga masa; kesinambungan lokasi tidak menjamin fungsi identik, catatan baru tidak membuktikan rutinitas lama.",
+      "pembahasan": "Pemakaian air turun setelah pipa masuk lalu berguna lagi saat pipa rusak. Pertemuan rutin tercatat pada 2025, sehingga tidak dapat diasumsikan identik sejak 1985.",
+      "option_review": [
+        "Menurun bukan berhenti; arsip tidak menyatakan tidak ada pemakaian dan pada 2025 kembali berguna saat pipa rusak.",
+        "Mengakomodasi perubahan pemakaian air dan batas bukti fungsi sosial.",
+        "1985 hanya mencatat kebutuhan rumah tangga; data terbaru tidak dapat diproyeksikan menjadi rutinitas masa lampau.",
+        "Penurunan sesudah pipa masuk dan pemakaian saat pipa rusak menunjukkan peran bersyarat; dominansi sepanjang waktu tidak tercatat."
+      ],
+      "telaah_hots": "C4 substantif: Menyintesis tiga masa; kesinambungan lokasi tidak menjamin fungsi identik, catatan baru tidak membuktikan rutinitas lama. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Rapat majalah sekolah membahas rubrik anonim. Redaktur menilai rubrik berhasil karena kiriman bertambah. Guru pendamping mencatat bahwa beberapa kiriman memuat tuduhan tanpa bukti. Survei pembaca menunjukkan siswa lebih berani bercerita, tetapi sebagian takut menjadi sasaran tuduhan. Dewan redaksi ingin mempertahankan ruang aman sambil mencegah kerugian bagi pihak lain.",
+      "pertanyaan": "Simpulan rapat yang paling sejalan dengan seluruh bukti dan tujuan dewan redaksi adalah ...",
+      "options": [
+        "Bertambahnya kiriman cukup menjadi ukuran utama keamanan karena rasa takut hanya dialami sebagian pembaca.",
+        "Memeriksa tuduhan akan menghilangkan manfaat anonimitas sehingga seluruh kiriman perlu dimuat.",
+        "Adanya rasa takut cukup untuk menyimpulkan rubrik tidak memberi manfaat bagi pembaca.",
+        "Anonimitas mendukung keberanian bercerita, tetapi keberhasilan rubrik juga bergantung pada penyaringan tuduhan dan perlindungan pihak yang disebut."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Timbang manfaat bagi pengirim dan risiko bagi pihak yang dibicarakan dengan ukuran yang sama.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Menilai keamanan bagi pengirim dan pihak dituduh; kuantitas dan keberanian harus ditimbang bersama risiko tuduhan.",
+      "pembahasan": "Kiriman bertambah dan keberanian merupakan manfaat nyata. Tuduhan tanpa bukti serta rasa takut menunjukkan perlunya perlindungan tambahan agar ruang aman tidak merugikan orang lain.",
+      "option_review": [
+        "Keamanan bagi pihak yang dituduh tetap relevan meski sebagian; kuantitas kiriman tidak menghapus risiko yang tercatat.",
+        "Anonimitas pengirim dan verifikasi isi tidak harus saling meniadakan; tujuan dewan ialah melindungi dua pihak.",
+        "Survei juga menemukan keberanian bercerita; rasa takut adalah risiko nyata, bukan penghapus semua manfaat.",
+        "Menggabungkan manfaat, risiko, dan dua sasaran perlindungan secara proporsional."
+      ],
+      "telaah_hots": "C5 substantif: Menilai keamanan bagi pengirim dan pihak dituduh; kuantitas dan keberanian harus ditimbang bersama risiko tuduhan. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "Dossier taman kota: Penghitung di pintu utama mencatat pengunjung bertambah setelah konser gratis digelar. Penjaga pintu samping melaporkan jalurnya ditutup selama konser sehingga semua orang diarahkan ke pintu utama. Wawancara hanya pada malam konser menyebut suasana meriah. Belum ada hitungan total seluruh pintu sebelum dan sesudah acara atau data kunjungan hari biasa.",
+      "pertanyaan": "Pilih semua simpulan yang dapat dipertanggungjawabkan dari dossier tersebut.",
+      "options": [
+        "Kenaikan hitungan di pintu utama belum memastikan kenaikan total pengunjung taman.",
+        "Kemeriahan konser belum membuktikan taman lebih diminati pada hari biasa.",
+        "Karena semua orang melewati pintu utama, hitungan baru dapat langsung dibandingkan dengan hitungan lama di pintu itu.",
+        "Perubahan jalur masuk merupakan penjelasan alternatif bagi kenaikan hitungan di pintu utama."
+      ],
+      "kunci": "A,B,D",
+      "categories": [],
+      "clue": "Pisahkan total orang, titik penghitungan, dan waktu wawancara.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Memeriksa kesetaraan titik hitung dan waktu sampel; redistribusi pintu dapat menyerupai kenaikan total.",
+      "pembahasan": "Pengalihan semua pintu ke pintu utama dapat menaikkan angka setempat tanpa menaikkan total. Wawancara malam konser tidak mewakili hari biasa.",
+      "option_review": [
+        "Tidak tersedia total lintas pintu untuk membandingkan jumlah keseluruhan.",
+        "Sampel waktu konser tidak mendukung simpulan tentang hari biasa.",
+        "Cakupan pintu berubah: sebelumnya ada pintu samping, kini arus dipusatkan; unit penghitungan tidak setara.",
+        "Semua orang diarahkan ke pintu utama sehingga redistribusi merupakan alternatif yang relevan."
+      ],
+      "telaah_hots": "C5 substantif: Memeriksa kesetaraan titik hitung dan waktu sampel; redistribusi pintu dapat menyerupai kenaikan total. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "Surat terbuka siswa: Panen kebun pangan sekolah dipakai di dapur praktik dan kegiatan itu ingin kami lanjutkan. Daftar kehadiran menyiram memperlihatkan anggota tim olahraga sering absen karena jadwal latihan bersamaan. Daftar kerja pagi mencatat nama mereka pada penyiapan kompos. Dalam rapat, ada yang menyebut mereka tidak peduli. Format laporan kerja pekan depan masih diperdebatkan.",
+      "pertanyaan": "Pilih semua simpulan yang paling kuat setelah kedua daftar kerja dan tujuan siswa dipertimbangkan.",
+      "options": [
+        "Kontribusi kompos membuat pencatatan kehadiran menyiram tidak lagi diperlukan.",
+        "Kehadiran pada satu jenis tugas belum cukup untuk menyimpulkan kepedulian ketika ada kontribusi pengganti yang tercatat.",
+        "Pekerjaan kompos cukup membuktikan semua kebutuhan perawatan tetap terpenuhi meskipun anggota tim absen menyiram.",
+        "Pencatatan berbagai bentuk kontribusi lebih beralasan untuk menilai kerja daripada menyamakan absen menyiram dengan tidak peduli."
+      ],
+      "kunci": "B,D",
+      "categories": [],
+      "clue": "Bandingkan nama pada dua daftar, lalu uji cakupan penilaian tidak peduli.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menggabungkan dua daftar kerja yang berbeda dan dukungan kebun; kontribusi kompos bukan jaminan semua penyiraman tercukupi.",
+      "pembahasan": "Daftar menyiram memperlihatkan absensi karena latihan, sedangkan daftar pagi mencatat kerja kompos oleh siswa yang sama. Kedua bukti perlu digabung untuk menilai kontribusi; kerja pengganti bukan bukti bahwa semua kebutuhan kebun otomatis terpenuhi.",
+      "option_review": [
+        "Kompos perlu diakui, tetapi tidak menghilangkan kebutuhan mencatat pelaksanaan penyiraman; usul memperluas bukan mengganti dengan satu ukuran lain.",
+        "Nama yang absen menyiram tercatat menyiapkan kompos pagi; satu daftar saja tidak mencakup kontribusi keseluruhan.",
+        "Ada kontribusi pengganti, tetapi kecukupan penyiraman dan seluruh kebutuhan kebun tidak dinyatakan.",
+        "Daftar menyiram dan kerja kompos memberi gambaran berbeda tentang orang yang sama; laporan gabungan mengurangi salah penilaian tanpa menghapus tanggung jawab."
+      ],
+      "telaah_hots": "C4 substantif: Menggabungkan dua daftar kerja yang berbeda dan dukungan kebun; kontribusi kompos bukan jaminan semua penyiraman tercukupi. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Telaah program sarapan: Peserta yang rutin hadir melaporkan lebih mudah berkonsentrasi. Namun, mereka juga lebih sering tidur cukup menurut jurnal mingguan. Siswa yang sering terlambat tidak masuk survei karena formulir dibagikan sebelum bel. Nilai tugas sebagian peserta membaik, sebagian tetap. Penyelenggara mengusulkan slogan 'Sarapan program ini menjamin nilai semua siswa meningkat.'",
+      "pertanyaan": "Kategorikan setiap simpulan sebagai Dapat dipertahankan atau Tidak dapat dipertahankan berdasarkan seluruh telaah.",
+      "options": [
+        "Laporan peserta rutin menunjukkan manfaat yang mereka rasakan, tetapi belum memisahkan pengaruh sarapan dari tidur cukup.",
+        "Jaminan nilai semua siswa meningkat melampaui variasi hasil tugas dan cakupan survei.",
+        "Tidak disurveinya siswa terlambat dapat diabaikan karena pengalaman peserta rutin cukup mewakili semua siswa.",
+        "Konsentrasi yang dirasakan peserta rutin belum cukup untuk menyimpulkan nilai seluruh siswa akan naik."
+      ],
+      "kunci": {
+        "A": "Dapat dipertahankan",
+        "B": "Dapat dipertahankan",
+        "C": "Tidak dapat dipertahankan",
+        "D": "Dapat dipertahankan"
+      },
+      "categories": [
+        "Dapat dipertahankan",
+        "Tidak dapat dipertahankan"
+      ],
+      "clue": "Uji sebab, keterwakilan responden, dan perbedaan antara konsentrasi serta nilai.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Memeriksa perancu tidur, eksklusi siswa terlambat, variasi tugas, dan beda konsentrasi subjektif dengan nilai.",
+      "pembahasan": "Peserta melaporkan manfaat konsentrasi, tetapi tidur cukup menyertai kehadiran. Sampel tidak meliputi semua siswa dan hasil tugas bervariasi, sehingga slogan jaminan universal tidak sah.",
+      "option_review": [
+        "Tidur cukup berjalan bersama kehadiran sehingga pengaruh keduanya belum dipisahkan.",
+        "Sebagian nilai tetap dan siswa terlambat tidak disurvei, membatasi jaminan untuk semua.",
+        "Pembagian formulir sebelum bel mengecualikan kelompok terlambat; representativitas seluruh siswa tidak terbukti.",
+        "Indikator pengalaman konsentrasi dan capaian nilai berbeda serta cakupan pesertanya terbatas."
+      ],
+      "telaah_hots": "C5 substantif: Memeriksa perancu tidur, eksklusi siswa terlambat, variasi tugas, dan beda konsentrasi subjektif dengan nilai. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Fragmen cerita dan arsip: Di depan wartawan, penjaga mercusuar berkata bahwa menara lama boleh kosong karena kapal kini memakai navigasi satelit. Malamnya ia tetap menyalakan lampu cadangan. Buku log memuat dua kejadian gangguan alat kapal saat badai, ketika cahaya menara dipakai sebagai penunjuk. Suratnya kepada pemerintah meminta pemeriksaan menara, bukan mengembalikan semua pelayaran ke cara lama.",
+      "pertanyaan": "Tentukan simpulan yang Didukung atau Tidak didukung oleh hubungan fragmen cerita dan arsip.",
+      "options": [
+        "Perawatan menara menunjukkan penjaga lebih memilih mengganti satelit dengan lampu untuk pelayaran rutin.",
+        "Pernyataan kepada wartawan lebih mewakili sikap penjaga daripada tindakan dan catatan lainnya.",
+        "Tindakan dan suratnya lebih mendukung perlunya fungsi cadangan yang terawat daripada penolakan teknologi baru.",
+        "Dua kejadian dalam log cukup untuk menyimpulkan lampu lebih andal daripada satelit secara umum."
+      ],
+      "kunci": {
+        "A": "Tidak didukung",
+        "B": "Tidak didukung",
+        "C": "Didukung",
+        "D": "Tidak didukung"
+      },
+      "categories": [
+        "Didukung",
+        "Tidak didukung"
+      ],
+      "clue": "Uji ucapan dengan tindakan, dua kejadian khusus, dan batas permintaan dalam surat.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menyatukan ucapan, tindakan, log, surat; cadangan bersyarat berbeda dari penggantian sistem atau peringkat keandalan umum.",
+      "pembahasan": "Lampu tetap dinyalakan dan log menunjukkan kegunaan saat gangguan. Surat meminta pemeriksaan, bukan penolakan satelit; dukungannya paling kuat pada cadangan yang terawat.",
+      "option_review": [
+        "Lampu cadangan dan dua gangguan mendukung fungsi pelengkap saat khusus; surat bukan ajakan mengganti semua navigasi.",
+        "Lampu dinyalakan, log mencatat kegunaan saat gangguan, surat meminta pemeriksaan; menilai hanya ucapan menghapus tiga bukti relevan.",
+        "Sesuai tindakan menjaga lampu, kegunaan saat gangguan, dan permintaan pemeriksaan.",
+        "Log hanya mencatat dua kondisi badai, tanpa frekuensi perjalanan atau perbandingan kegagalan kedua sistem."
+      ],
+      "telaah_hots": "C4 substantif: Menyatukan ucapan, tindakan, log, surat; cadangan bersyarat berbeda dari penggantian sistem atau peringkat keandalan umum. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban."
+    }
+  ],
+  "reviews": [
+    {
+      "source_index": 161,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; merangkum gagasan utama paragraf sederhana. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mangrove memiliki peran penting bagi lingkungan pesisir.",
+          "penilaian": "Benar",
+          "bukti": "Menaungi kedua fungsi mangrove dalam bacaan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Ikan kecil hanya hidup di kawasan mangrove.",
+          "penilaian": "Salah",
+          "bukti": "Kata hanya tidak didukung; teks membahas tempat berlindung."
+        },
+        {
+          "opsi": "C",
+          "teks": "Lumpur pesisir harus dibuang sebelum penanaman.",
+          "penilaian": "Salah",
+          "bukti": "Pembuangan lumpur tidak dianjurkan dalam teks."
+        },
+        {
+          "opsi": "D",
+          "teks": "Mangrove dewasa tidak memerlukan perlindungan.",
+          "penilaian": "Salah",
+          "bukti": "Bertentangan dengan ajakan melindungi tanaman yang sudah tumbuh."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 162,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; menyimpulkan urutan perubahan yang sederhana. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Latihan hari Jumat harus dibatalkan.",
+          "penilaian": "Salah",
+          "bukti": "Tidak ada pembatalan; justru ada rencana latihan berikutnya."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penandaan jeda membantu kelancaran pembacaan naskah.",
+          "penilaian": "Benar",
+          "bukti": "Sesuai perubahan dari tersendat menjadi lancar setelah penandaan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pemain tidak perlu lagi membaca naskah.",
+          "penilaian": "Salah",
+          "bukti": "Penandaan dilakukan pada naskah, bukan menggantikan pembacaan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kelancaran hanya ditentukan oleh hari latihan.",
+          "penilaian": "Salah",
+          "bukti": "Hari hanya menunjukkan urutan, bukan penentu kelancaran."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 163,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; memahami tujuan utama surat yang jelas. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Menghentikan seluruh pengumuman kelas.",
+          "penilaian": "Salah",
+          "bukti": "Yang dilepas hanya informasi kedaluwarsa, bukan seluruh pengumuman."
+        },
+        {
+          "opsi": "B",
+          "teks": "Mengganti papan dengan lemari penyimpanan.",
+          "penilaian": "Salah",
+          "bukti": "Lemari tidak diusulkan dalam surat."
+        },
+        {
+          "opsi": "C",
+          "teks": "Merawat papan informasi secara berkala agar tetap berguna.",
+          "penilaian": "Benar",
+          "bukti": "Merangkum masalah dan usul perawatan setiap Jumat."
+        },
+        {
+          "opsi": "D",
+          "teks": "Memasang semua pengumuman tanpa batas waktu.",
+          "penilaian": "Salah",
+          "bukti": "Berlawanan dengan usul melepas informasi yang sudah lewat."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 164,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; merangkum keputusan dan alasan yang dinyatakan jelas. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Payung harus dibeli dalam jumlah banyak.",
+          "penilaian": "Salah",
+          "bukti": "Percakapan tidak membahas pembelian banyak payung."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kain payung yang sobek tidak bisa diganti.",
+          "penilaian": "Salah",
+          "bukti": "Ayu justru mengatakan kain bisa diganti."
+        },
+        {
+          "opsi": "C",
+          "teks": "Gagang payung merupakan satu-satunya bagian yang rusak.",
+          "penilaian": "Salah",
+          "bukti": "Gagang disebut kuat; kainlah yang sobek."
+        },
+        {
+          "opsi": "D",
+          "teks": "Payung akan diperbaiki karena beberapa bagiannya masih layak.",
+          "penilaian": "Benar",
+          "bukti": "Sesuai kondisi bilah dan gagang serta keputusan membawa ke reparasi."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 165,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; memahami isi puisi dengan ungkapan sederhana. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tekad melanjutkan belajar meskipun belum memahami bacaan.",
+          "penilaian": "Benar",
+          "bukti": "Didukung oleh tindakan membaca sekali lagi."
+        },
+        {
+          "opsi": "B",
+          "teks": "Keinginan menutup jendela sepanjang pagi.",
+          "penilaian": "Salah",
+          "bukti": "Jendela menjadi latar, tidak ada tindakan menutupnya."
+        },
+        {
+          "opsi": "C",
+          "teks": "Kekecewaan karena semua buku rusak.",
+          "penilaian": "Salah",
+          "bukti": "Buku terlipat bukan berarti semua buku rusak."
+        },
+        {
+          "opsi": "D",
+          "teks": "Keputusan berhenti membaca selamanya.",
+          "penilaian": "Salah",
+          "bukti": "Bertentangan dengan kegiatan membaca kembali."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 166,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; menyarikan hasil tindakan sederhana. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Lapangan sudah tidak dipakai bermain.",
+          "penilaian": "Salah",
+          "bukti": "Anak-anak masih bermain sebelum menyimpan bola."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penyimpanan bola yang tertib membantu menjaga akses jalan.",
+          "penilaian": "Benar",
+          "bukti": "Mencakup tindakan penyimpanan dan manfaatnya bagi akses."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pos ronda dipindahkan ke dalam keranjang.",
+          "penilaian": "Salah",
+          "bukti": "Keranjang digunakan untuk bola, bukan pos ronda."
+        },
+        {
+          "opsi": "D",
+          "teks": "Warga melarang anak-anak menggunakan bola.",
+          "penilaian": "Salah",
+          "bukti": "Tidak ada larangan bermain; yang diatur penyimpanannya."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 167,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; dua simpulan mengikuti penjelasan sederhana. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pendampingan senior membantu pemula belajar merajut.",
+          "penilaian": "Benar",
+          "bukti": "Sesuai kegiatan mendampingi cara memegang jarum."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pemula dilarang bertanya ketika membuat simpul.",
+          "penilaian": "Salah",
+          "bukti": "Bertentangan dengan keberanian meminta bantuan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Suasana yang tidak mengejek mendukung keberanian mencoba.",
+          "penilaian": "Benar",
+          "bukti": "Sesuai urutan pembahasan tanpa ejekan dan keberanian mencoba."
+        },
+        {
+          "opsi": "D",
+          "teks": "Semua anggota sudah mahir sejak bergabung.",
+          "penilaian": "Salah",
+          "bukti": "Adanya pemula serta kesalahan simpul membantah klaim semua mahir."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 168,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; memilih ringkasan tiga informasi yang jelas. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Seluruh makanan sumbangan harus dibuang.",
+          "penilaian": "Salah",
+          "bukti": "Tidak ada ketentuan membuang seluruh sumbangan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Waktu memasak perlu dicatat pada sumbangan makanan.",
+          "penilaian": "Benar",
+          "bukti": "Label waktu memasak dinyatakan sebagai bagian penanganan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pemeriksaan kemasan menjadi bagian penanganan sumbangan.",
+          "penilaian": "Benar",
+          "bukti": "Kemasan rusak dipisahkan untuk pemeriksaan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Pencatatan membantu penelusuran asal makanan.",
+          "penilaian": "Benar",
+          "bukti": "Tujuan penyimpanan catatan ialah menelusuri asal sumbangan."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 169,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; mengelompokkan parafrasa isi paragraf. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jamur berperan dalam penguraian sisa makhluk hidup.",
+          "penilaian": "Sesuai",
+          "bukti": "Sesuai kalimat tentang penguraian sisa makhluk hidup."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penguraian oleh jamur membantu pengembalian unsur hara.",
+          "penilaian": "Sesuai",
+          "bukti": "Sesuai keterangan hasil penguraian kembali ke tanah."
+        },
+        {
+          "opsi": "C",
+          "teks": "Jamur merupakan salah satu bagian daur materi.",
+          "penilaian": "Sesuai",
+          "bukti": "Sesuai hubungan jamur dengan daur materi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Jamur menghentikan seluruh proses penguraian.",
+          "penilaian": "Tidak sesuai",
+          "bukti": "Bertentangan dengan fungsi membantu, bukan menghentikan penguraian."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 170,
+      "telaah_hots": "NonHOTS C2: Bukan HOTS; membedakan ringkasan yang sejalan dan bertentangan. Operasi cukup berupa pemahaman/parafrasa rincian tersurat; format jawaban tidak menambah kompleksitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kamus kecil dibuat untuk menggantikan semua bacaan sains.",
+          "penilaian": "Tidak sesuai",
+          "bukti": "Tidak ada penggantian semua bacaan; istilah justru berasal dari bacaan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kamus kecil membantu pemahaman istilah melalui arti dan contoh.",
+          "penilaian": "Sesuai",
+          "bukti": "Mencakup arti, contoh, dan tujuan pemahaman."
+        },
+        {
+          "opsi": "C",
+          "teks": "Diskusi dihentikan setelah kamus selesai dibuat.",
+          "penilaian": "Tidak sesuai",
+          "bukti": "Kamus dipakai saat diskusi sehingga diskusi tidak dihentikan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Tujuan utama kegiatan ialah menghafalkan bunyi tanpa memahami arti.",
+          "penilaian": "Tidak sesuai",
+          "bukti": "Teks secara eksplisit menghindari hafalan bunyi semata."
+        }
+      ],
+      "decision": "PERTAHANKAN_NON_HOTS",
+      "changes": []
+    },
+    {
+      "source_index": 171,
+      "telaah_hots": "C4: Membandingkan hasil antardusun: mendengar informasi tidak sama dengan dapat hadir ketika bekerja. Uji konkret: A: Kenaikan hanya pada dua dusun sesudah jam kerja; warga dusun siang mendengar tetapi berada di sawah, sehingga perbedaan waktu tidak boleh dihapus. B: Kebutuhan jam yang sesuai tidak membuktikan informasi dapat ditiadakan; teks menunjukkan keduanya relevan. C: Mengakomodasi bukti informasi diterima tetapi akses waktunya berbeda. D: Dusun siang yang mendengar pengumuman tetapi belum naik membatasi generalisasi dua dusun.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pengumuman menjadi penyebab utama kenaikan; perbedaan jam layanan tidak perlu masuk simpulan.",
+          "penilaian": "Salah",
+          "bukti": "Kenaikan hanya pada dua dusun sesudah jam kerja; warga dusun siang mendengar tetapi berada di sawah, sehingga perbedaan waktu tidak boleh dihapus."
+        },
+        {
+          "opsi": "B",
+          "teks": "Layanan cukup dipindah ke sore sehingga pengumuman jadwal tidak lagi diperlukan.",
+          "penilaian": "Salah",
+          "bukti": "Kebutuhan jam yang sesuai tidak membuktikan informasi dapat ditiadakan; teks menunjukkan keduanya relevan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Informasi jadwal perlu disertai waktu layanan yang cocok dengan kegiatan warga.",
+          "penilaian": "Benar",
+          "bukti": "Mengakomodasi bukti informasi diterima tetapi akses waktunya berbeda."
+        },
+        {
+          "opsi": "D",
+          "teks": "Hasil dua dusun cukup untuk menyimpulkan efektivitas pengumuman pada seluruh dusun.",
+          "penilaian": "Salah",
+          "bukti": "Dusun siang yang mendengar pengumuman tetapi belum naik membatasi generalisasi dua dusun."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 172,
+      "telaah_hots": "C5: Menguji atribusi perilaku terhadap dua perubahan serentak dan penggunaan gelas pinjaman; hasil bukan ukuran motivasi. Uji konkret: A: Mempertahankan hasil tanpa mengabaikan dua pembatas klaim. B: Dua perubahan terjadi bersamaan; tidak ada pemisahan efek untuk memperingkat penyebab. C: Sebagian meminjam gelas, sehingga berkurangnya gelas sekali pakai tidak identik bertambahnya pembawa botol. D: Peminjaman gelas pakai ulang tidak membatalkan penurunan gelas sekali pakai yang tercatat.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Gelas sekali pakai berkurang, tetapi penyebabnya tidak dapat dipersempit menjadi kesukarelaan seluruh siswa membawa botol.",
+          "penilaian": "Benar",
+          "bukti": "Mempertahankan hasil tanpa mengabaikan dua pembatas klaim."
+        },
+        {
+          "opsi": "B",
+          "teks": "Stasiun isi ulang menjelaskan penurunan lebih kuat daripada perubahan kebijakan kantin.",
+          "penilaian": "Salah",
+          "bukti": "Dua perubahan terjadi bersamaan; tidak ada pemisahan efek untuk memperingkat penyebab."
+        },
+        {
+          "opsi": "C",
+          "teks": "Jumlah gelas sekali pakai cukup untuk mengukur banyaknya siswa yang membawa botol.",
+          "penilaian": "Salah",
+          "bukti": "Sebagian meminjam gelas, sehingga berkurangnya gelas sekali pakai tidak identik bertambahnya pembawa botol."
+        },
+        {
+          "opsi": "D",
+          "teks": "Adanya gelas pinjaman membuat penurunan gelas sekali pakai belum dapat diakui.",
+          "penilaian": "Salah",
+          "bukti": "Peminjaman gelas pakai ulang tidak membatalkan penurunan gelas sekali pakai yang tercatat."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 173,
+      "telaah_hots": "C4: Merekonsiliasi penolakan benda emosional dan bantuan pentas; menolak inferensi motif tunggal dari satu tindakan. Uji konkret: A: Tidak ada syarat menghentikan permintaan; bantuan delapan selendang mendukung pentas, sedangkan catatan ibu menjelaskan keterikatan. B: Satu penolakan benda tidak membuktikan pola seluruh keputusan; bantuan menjahit justru mendukung pentas. C: Membuat selendang tidak berarti melepas seragam; catatan ibu masih membuatnya menangis. D: Menggabungkan dukungan nyata dan keterikatan pada peninggalan ibu.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mira menjahit selendang hanya agar teman tidak lagi meminta seragam.",
+          "penilaian": "Salah",
+          "bukti": "Tidak ada syarat menghentikan permintaan; bantuan delapan selendang mendukung pentas, sedangkan catatan ibu menjelaskan keterikatan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Mira mengutamakan kenangan daripada kepentingan pentas dalam setiap keputusannya.",
+          "penilaian": "Salah",
+          "bukti": "Satu penolakan benda tidak membuktikan pola seluruh keputusan; bantuan menjahit justru mendukung pentas."
+        },
+        {
+          "opsi": "C",
+          "teks": "Bantuan selendang menandakan keterikatan Mira pada seragam telah hilang.",
+          "penilaian": "Salah",
+          "bukti": "Membuat selendang tidak berarti melepas seragam; catatan ibu masih membuatnya menangis."
+        },
+        {
+          "opsi": "D",
+          "teks": "Penolakannya berkaitan dengan kenangan pribadi, bukan berarti ia menolak mendukung pentas.",
+          "penilaian": "Benar",
+          "bukti": "Menggabungkan dukungan nyata dan keterikatan pada peninggalan ibu."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 174,
+      "telaah_hots": "C4: Menganalisis cakupan bukti ruas terhadap klaim rute dan membedakan pengamatan akses dari data perubahan kecelakaan. Uji konkret: A: Jumlah penguji tidak mengatasi perbedaan cakupan ruas dan rute; keenam pelanjut menghadapi titik sambungan yang sama. B: Pengalaman utara mendukung manfaat lokal dan catatan pasar membatasi klaim menyeluruh; tanpa data sebelum dan kecelakaan, perubahan risiko empiris belum terukur. C: Kegagalan satu sambungan tidak menghapus bukti manfaat ruas utara; judul menyapu seluruh manfaat. D: Kebutuhan masuk arus mobil bukan data perubahan jumlah kecelakaan; kedua arah perubahan ditambahkan tanpa bukti.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Judul pertama lebih tepat karena 18 pengalaman di utara mengalahkan enam pengalaman di pasar dalam menentukan keamanan rute.",
+          "penilaian": "Salah",
+          "bukti": "Jumlah penguji tidak mengatasi perbedaan cakupan ruas dan rute; keenam pelanjut menghadapi titik sambungan yang sama."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kedua judul perlu ditolak: manfaat setempat didukung, tetapi sambungan membatasi keamanan rute utuh; data belum mengukur perubahan kecelakaan.",
+          "penilaian": "Benar",
+          "bukti": "Pengalaman utara mendukung manfaat lokal dan catatan pasar membatasi klaim menyeluruh; tanpa data sebelum dan kecelakaan, perubahan risiko empiris belum terukur."
+        },
+        {
+          "opsi": "C",
+          "teks": "Judul kedua lebih tepat karena kegagalan sambungan membuktikan pembangunan tidak memperbaiki bagian perjalanan mana pun.",
+          "penilaian": "Salah",
+          "bukti": "Kegagalan satu sambungan tidak menghapus bukti manfaat ruas utara; judul menyapu seluruh manfaat."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kedua judul dapat digabung menjadi simpulan bahwa jalur menurunkan kecelakaan di utara tetapi menaikkannya di pasar.",
+          "penilaian": "Salah",
+          "bukti": "Kebutuhan masuk arus mobil bukan data perubahan jumlah kecelakaan; kedua arah perubahan ditambahkan tanpa bukti."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 175,
+      "telaah_hots": "C5: Menguji kelayakan indikator waktu terhadap akses peserta; kemajuan sebagian bukan keberhasilan utuh. Uji konkret: A: Tujuh menjadi empat menit tetap hasil tercatat, tetapi bukan ukuran lengkap keselamatan peserta. B: Pintu terkunci adalah hambatan nyata; mengatasinya belum menjamin semua risiko atau hasil berikutnya. C: Mempertahankan kemajuan sekaligus menunjukkan indikator akses belum terpenuhi. D: Evakuasi mencakup keselamatan peserta; memisahkan siswa pengguna kruk mengabaikan syarat keberhasilan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Waktu latihan tidak dapat dipakai sebagai temuan karena seorang peserta tertinggal.",
+          "penilaian": "Salah",
+          "bukti": "Tujuh menjadi empat menit tetap hasil tercatat, tetapi bukan ukuran lengkap keselamatan peserta."
+        },
+        {
+          "opsi": "B",
+          "teks": "Membuka pintu samping menjamin keberhasilan latihan berikutnya tanpa pemeriksaan lain.",
+          "penilaian": "Salah",
+          "bukti": "Pintu terkunci adalah hambatan nyata; mengatasinya belum menjamin semua risiko atau hasil berikutnya."
+        },
+        {
+          "opsi": "C",
+          "teks": "Kecepatan membaik, tetapi keberhasilan evakuasi belum utuh karena akses seorang peserta terhambat.",
+          "penilaian": "Benar",
+          "bukti": "Mempertahankan kemajuan sekaligus menunjukkan indikator akses belum terpenuhi."
+        },
+        {
+          "opsi": "D",
+          "teks": "Waktu yang lebih singkat cukup membuktikan keberhasilan; hambatan satu peserta dinilai terpisah.",
+          "penilaian": "Salah",
+          "bukti": "Evakuasi mencakup keselamatan peserta; memisahkan siswa pengguna kruk mengabaikan syarat keberhasilan."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 176,
+      "telaah_hots": "C4: Memisahkan panjang tulisan dan promosi alumni; tidak mengganti sebab tunggal format dengan sebab tunggal promosi. Uji konkret: A: Mengakui dua variabel dan keterbatasan perbandingan. B: Promosi dapat menambah jangkauan tanpa mengubah isi; jumlah pembaca belum memisahkan preferensi dari distribusi. C: Promosi adalah alternatif yang relevan, bukan sebab tunggal yang sudah dibuktikan. D: Artikel panjang belum dipromosikan lewat alumni; pembanding tidak setara menghalangi inferensi preferensi.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Preferensi panjang artikel belum dapat dipastikan karena format dan saluran promosi belum dibandingkan secara setara.",
+          "penilaian": "Benar",
+          "bukti": "Mengakui dua variabel dan keterbatasan perbandingan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kenaikan pembaca lebih mendukung selera artikel pendek karena promosi tidak mengubah isi.",
+          "penilaian": "Salah",
+          "bukti": "Promosi dapat menambah jangkauan tanpa mengubah isi; jumlah pembaca belum memisahkan preferensi dari distribusi."
+        },
+        {
+          "opsi": "C",
+          "teks": "Promosi alumni menjelaskan seluruh kenaikan sehingga panjang artikel tidak perlu diuji.",
+          "penilaian": "Salah",
+          "bukti": "Promosi adalah alternatif yang relevan, bukan sebab tunggal yang sudah dibuktikan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kenaikan pembaca cukup menunjukkan artikel panjang kurang disukai meskipun promosinya berbeda.",
+          "penilaian": "Salah",
+          "bukti": "Artikel panjang belum dipromosikan lewat alumni; pembanding tidak setara menghalangi inferensi preferensi."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 177,
+      "telaah_hots": "C4: Menghubungkan citra kursi/piring dengan tawa telepon; kehangatan dan jarak fisik dapat berlangsung bersama. Uji konkret: A: Kursi tetap kosong dan Ayah di kota seberang; tawa memulihkan suasana, bukan membuktikan kerinduan hilang. B: Gerak menaruh lalu menyimpan piring terkait ketidakhadiran; komunikasi dan tawa tidak mendukung pemutusan kenangan. C: Bagian akhir tidak menghapus jarak fisik pada citra kursi kosong; simpulan harus merangkum keduanya. D: Memadukan ketidakhadiran fisik dan kehangatan dalam percakapan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tawa saat telepon menunjukkan kerinduan keluarga telah selesai.",
+          "penilaian": "Salah",
+          "bukti": "Kursi tetap kosong dan Ayah di kota seberang; tawa memulihkan suasana, bukan membuktikan kerinduan hilang."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penyimpanan piring menandakan keluarga memilih berhenti mengenang Ayah.",
+          "penilaian": "Salah",
+          "bukti": "Gerak menaruh lalu menyimpan piring terkait ketidakhadiran; komunikasi dan tawa tidak mendukung pemutusan kenangan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Telepon menggantikan kehadiran Ayah sehingga kursi kosong tidak lagi penting bagi isi puisi.",
+          "penilaian": "Salah",
+          "bukti": "Bagian akhir tidak menghapus jarak fisik pada citra kursi kosong; simpulan harus merangkum keduanya."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kerinduan akibat jarak tetap ada, tetapi komunikasi menjaga kehangatan keluarga.",
+          "penilaian": "Benar",
+          "bukti": "Memadukan ketidakhadiran fisik dan kehangatan dalam percakapan."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 178,
+      "telaah_hots": "C5: membandingkan tiga konfigurasi pada dua indikator dan dua kelompok. Pembaca harus memilih pembanding waktu yang tepat dan menguji klaim universal dengan hasil anak, bukan mengulang satu kalimat evaluatif.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tata letak terakhir lebih buruk daripada tata letak awal dalam seluruh aspek karena banyak anak tidak dapat membaca.",
+          "penilaian": "Salah",
+          "bukti": "Anak pada tata letak awal tidak diukur; tata terakhir justru menampilkan seluruh benda serta menaikkan pembaca dewasa dari 12 menjadi 18."
+        },
+        {
+          "opsi": "B",
+          "teks": "Tata letak terakhir memperbaiki keterlihatan benda dibanding tahap kedua dan mempertahankan peningkatan keterbacaan dewasa dibanding awal, tetapi belum memenuhi kebutuhan membaca anak.",
+          "penilaian": "Benar",
+          "bukti": "Seluruh benda kembali utuh setelah lima tertutup; 18 pembaca dewasa melampaui 12 pada awal, tetapi delapan dari sepuluh anak belum dapat membaca."
+        },
+        {
+          "opsi": "C",
+          "teks": "Keberhasilan 18 dewasa dan seluruh benda yang terlihat cukup membuktikan persoalan penyajian selesai bagi semua pengunjung.",
+          "penilaian": "Salah",
+          "bukti": "Data anak langsung menolak klaim semua pengunjung; keberhasilan dewasa tidak mewakili anak."
+        },
+        {
+          "opsi": "D",
+          "teks": "Turunnya pembaca dewasa dari 19 menjadi 18 membuktikan pemindahan label tidak menghasilkan manfaat penyajian.",
+          "penilaian": "Salah",
+          "bukti": "Turunnya satu pembaca dewasa disertai pemulihan keterlihatan lima benda; tidak berarti tidak ada manfaat."
+        }
+      ],
+      "decision": "REVISI_SUBSTANTIF: memperkuat operasi HOTS tanpa perubahan kunci, tipe atau kuota",
+      "changes": [
+        {
+          "field": "stimulus",
+          "before": "Ulasan pameran: Label berhuruf besar membuat pengunjung lebih mudah membaca keterangan benda. Akan tetapi, letak label beberapa kali menutupi bagian benda yang dijelaskan. Ulasan awal menyimpulkan bahwa semua persoalan penyajian telah selesai setelah huruf diperbesar.",
+          "after": "Ulasan pameran: Pada tata letak awal, 12 dari 20 pengunjung dewasa dapat membaca label, sedangkan semua benda terlihat utuh. Setelah huruf label diperbesar, 19 dari 20 dewasa dapat membacanya, tetapi lima benda tertutup sebagian oleh label. Tim kemudian memindahkan label besar ke atas: seluruh benda terlihat utuh dan 18 dari 20 dewasa dapat membaca, tetapi delapan dari sepuluh anak tidak dapat membaca karena label terlalu tinggi. Penilai hendak menyatakan seluruh persoalan penyajian selesai pada tata letak terakhir.",
+          "kind": "substantive"
+        },
+        {
+          "field": "pertanyaan",
+          "before": "Simpulan ulasan yang paling proporsional adalah ...",
+          "after": "Simpulan evaluasi yang paling dapat dipertahankan dengan membandingkan ketiga tata letak ialah ...",
+          "kind": "substantive"
+        },
+        {
+          "field": "options",
+          "before": [
+            "Masalah letak label menunjukkan pembesaran huruf tidak menghasilkan kemajuan.",
+            "Keterbacaan meningkat, tetapi penempatan label masih perlu diperbaiki agar benda tidak tertutup.",
+            "Keterbacaan cukup menjadi ukuran keberhasilan karena benda tertutup merupakan masalah terpisah.",
+            "Memindahkan label akan menjamin seluruh kebutuhan pengunjung terpenuhi."
+          ],
+          "after": [
+            "Tata letak terakhir lebih buruk daripada tata letak awal dalam seluruh aspek karena banyak anak tidak dapat membaca.",
+            "Tata letak terakhir memperbaiki keterlihatan benda dibanding tahap kedua dan mempertahankan peningkatan keterbacaan dewasa dibanding awal, tetapi belum memenuhi kebutuhan membaca anak.",
+            "Keberhasilan 18 dewasa dan seluruh benda yang terlihat cukup membuktikan persoalan penyajian selesai bagi semua pengunjung.",
+            "Turunnya pembaca dewasa dari 19 menjadi 18 membuktikan pemindahan label tidak menghasilkan manfaat penyajian."
+          ],
+          "kind": "substantive"
+        },
+        {
+          "field": "clue",
+          "before": "Pisahkan masalah ukuran tulisan dari masalah posisi label.",
+          "after": "Bandingkan titik awal, hasil pemindahan, dan kelompok yang belum terlayani.",
+          "kind": "metadata"
+        },
+        {
+          "field": "bukti_hots",
+          "before": "Menilai penyajian dengan dua kriteria, keterbacaan label dan keterlihatan benda; satu keberhasilan tidak mewakili keduanya.",
+          "after": "Mengevaluasi konfigurasi lintas tahap dan kelompok melalui keterbacaan dan keterlihatan yang tidak saling menggantikan.",
+          "kind": "metadata"
+        },
+        {
+          "field": "pembahasan",
+          "before": "Huruf besar membantu keterbacaan, tetapi belum menyelesaikan posisi label yang menutupi objek.",
+          "after": "B benar: dibanding tahap kedua, seluruh benda kembali terlihat; dibanding awal, pembaca dewasa naik dari 12 menjadi 18. Delapan anak yang tidak dapat membaca menolak klaim semua masalah selesai.",
+          "kind": "substantive"
+        },
+        {
+          "field": "option_review",
+          "before": [
+            "Teks mengakui keterangan lebih mudah dibaca; masalah posisi tidak menghapus kemajuan ukuran.",
+            "Mempertahankan keberhasilan keterbacaan dan mengakui masalah posisi.",
+            "Penyajian mencakup melihat benda dan membaca keterangannya; memisahkan masalah tidak membenarkan klaim semua selesai.",
+            "Pemindahan menanggapi masalah yang terlihat, bukan bukti seluruh kebutuhan atau hasil berikutnya sudah terjamin."
+          ],
+          "after": [
+            "Anak pada tata letak awal tidak diukur; tata terakhir justru menampilkan seluruh benda serta menaikkan pembaca dewasa dari 12 menjadi 18.",
+            "Seluruh benda kembali utuh setelah lima tertutup; 18 pembaca dewasa melampaui 12 pada awal, tetapi delapan dari sepuluh anak belum dapat membaca.",
+            "Data anak langsung menolak klaim semua pengunjung; keberhasilan dewasa tidak mewakili anak.",
+            "Turunnya satu pembaca dewasa disertai pemulihan keterlihatan lima benda; tidak berarti tidak ada manfaat."
+          ],
+          "kind": "substantive"
+        },
+        {
+          "field": "telaah_hots",
+          "before": "C5 substantif: Menilai penyajian dengan dua kriteria, keterbacaan label dan keterlihatan benda; satu keberhasilan tidak mewakili keduanya. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban.",
+          "after": "C5: membandingkan tiga konfigurasi pada dua indikator dan dua kelompok. Pembaca harus memilih pembanding waktu yang tepat dan menguji klaim universal dengan hasil anak, bukan mengulang satu kalimat evaluatif.",
+          "kind": "metadata"
+        }
+      ]
+    },
+    {
+      "source_index": 179,
+      "telaah_hots": "C4: Membedakan retensi air, pertumbuhan, dan genangan; manfaat indikator pertama tidak menjamin hasil bibit. Uji konkret: A: Mencakup hasil lembap dan pembatas dari bibit tergenang. B: Pembusukan hanya tercatat pada sudut tergenang; hasil seluruh bibit kedua bedeng tidak tersedia untuk peringkat umum. C: Tidak ada data pertumbuhan seluruh bibit di luar sudut; retensi air tidak identik peningkatan pertumbuhan. D: Genangan penjelasan relevan, tetapi sebab tunggal dan peran jerami belum dipisahkan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Jerami membantu mempertahankan kelembapan, tetapi manfaat bagi bibit tidak berarti semua kondisi air aman.",
+          "penilaian": "Benar",
+          "bukti": "Mencakup hasil lembap dan pembatas dari bibit tergenang."
+        },
+        {
+          "opsi": "B",
+          "teks": "Bibit membusuk menunjukkan jerami lebih buruk daripada bedeng terbuka untuk pertumbuhan.",
+          "penilaian": "Salah",
+          "bukti": "Pembusukan hanya tercatat pada sudut tergenang; hasil seluruh bibit kedua bedeng tidak tersedia untuk peringkat umum."
+        },
+        {
+          "opsi": "C",
+          "teks": "Retensi kelembapan membuktikan pertumbuhan membaik selama bibit tidak ditempatkan di sudut.",
+          "penilaian": "Salah",
+          "bukti": "Tidak ada data pertumbuhan seluruh bibit di luar sudut; retensi air tidak identik peningkatan pertumbuhan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Genangan menjelaskan seluruh pembusukan sehingga hubungan jerami dengan kondisi air tidak perlu diuji.",
+          "penilaian": "Salah",
+          "bukti": "Genangan penjelasan relevan, tetapi sebab tunggal dan peran jerami belum dipisahkan."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 180,
+      "telaah_hots": "C4: merekonsiliasi tiga arsip bertanggal dan cakupan ruang. Urutan pergantian total tampak masuk akal dari dua sumber awal tetapi gagal terhadap catatan 1975; dua fungsi pada bagian berbeda menjadi kemungkinan yang lebih mencakup bukti.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Foto 1960 membuktikan ingatan tentang pertunjukan sejak 1970 keliru karena bangunan sudah digunakan sebagai gudang.",
+          "penilaian": "Salah",
+          "bukti": "Foto awal membuktikan penyimpanan pada 1960, bukan meniadakan penggunaan aula sepuluh tahun kemudian."
+        },
+        {
+          "opsi": "B",
+          "teks": "Catatan persediaan 1975 membuktikan seluruh bangunan tetap menjadi gudang sehingga pertunjukan belum mungkin berlangsung.",
+          "penilaian": "Salah",
+          "bukti": "Buku 1975 hanya mencakup sayap timur; fungsi bagian itu tidak menentukan seluruh bangunan atau aula."
+        },
+        {
+          "opsi": "C",
+          "teks": "Ketiga sumber memastikan penyimpanan dan pertunjukan selalu berlangsung bersamaan di ruang yang sama sejak 1960.",
+          "penilaian": "Salah",
+          "bukti": "Pertunjukan tidak tercatat pada 1960, dan aula berbeda dari sayap timur; kesamaan ruang maupun kata selalu melampaui bukti."
+        },
+        {
+          "opsi": "D",
+          "teks": "Sumber mendukung kemungkinan pertunjukan dan penyimpanan berlangsung pada bagian berbeda setelah 1970; pergantian fungsi total sebelum pertunjukan tidak terbukti.",
+          "penilaian": "Benar",
+          "bukti": "Pertunjukan sejak 1970 dan persediaan sayap timur 1975 dapat cocok sebagai fungsi berdampingan; draf pergantian total tidak mencakup arsip 1975."
+        }
+      ],
+      "decision": "REVISI_SUBSTANTIF: memperkuat operasi HOTS tanpa perubahan kunci, tipe atau kuota",
+      "changes": [
+        {
+          "field": "stimulus",
+          "before": "Notula kelompok sejarah: Wawancara pertama menyebut bekas gudang sebagai tempat pertunjukan pada masa kecil narasumber. Foto lama bertanggal lebih awal memperlihatkan bangunan itu dipakai menyimpan hasil panen. Anggota kelompok berdebat karena menganggap hanya satu keterangan yang boleh benar.",
+          "after": "Berkas sejarah sebuah bangunan: Foto tahun 1960 memperlihatkan karung panen di dalam bangunan. Wawancara tahun 1980 menyebut aula bangunan dipakai pertunjukan sejak 1970. Buku persediaan bertanggal 1975 mencatat hasil panen masih disimpan di sayap timur bangunan. Draf artikel menyebut fungsi penyimpanan pasti berakhir seluruhnya sebelum pertunjukan dimulai karena satu bangunan hanya dapat memiliki satu fungsi.",
+          "kind": "substantive"
+        },
+        {
+          "field": "pertanyaan",
+          "before": "Simpulan yang paling masuk akal berdasarkan kedua sumber adalah ...",
+          "after": "Simpulan pengganti mana yang paling mampu mengakomodasi tanggal dan cakupan ruang dalam ketiga sumber?",
+          "kind": "substantive"
+        },
+        {
+          "field": "options",
+          "before": [
+            "Foto lebih layak dipercaya karena bukti visual selalu mengalahkan ingatan wawancara.",
+            "Salah satu sumber harus dibuang karena perbedaan fungsi berarti kedua sumber bertentangan.",
+            "Kedua sumber membuktikan penyimpanan panen dan pertunjukan berlangsung bersamaan.",
+            "Kedua sumber mungkin menggambarkan fungsi bangunan pada masa yang berbeda."
+          ],
+          "after": [
+            "Foto 1960 membuktikan ingatan tentang pertunjukan sejak 1970 keliru karena bangunan sudah digunakan sebagai gudang.",
+            "Catatan persediaan 1975 membuktikan seluruh bangunan tetap menjadi gudang sehingga pertunjukan belum mungkin berlangsung.",
+            "Ketiga sumber memastikan penyimpanan dan pertunjukan selalu berlangsung bersamaan di ruang yang sama sejak 1960.",
+            "Sumber mendukung kemungkinan pertunjukan dan penyimpanan berlangsung pada bagian berbeda setelah 1970; pergantian fungsi total sebelum pertunjukan tidak terbukti."
+          ],
+          "kind": "substantive"
+        },
+        {
+          "field": "clue",
+          "before": "Perhatikan perbedaan waktu sumber, bukan hanya perbedaan fungsi bangunan.",
+          "after": "Periksa tanggal tiap penggunaan dan bedakan aula dari sayap timur.",
+          "kind": "metadata"
+        },
+        {
+          "field": "bukti_hots",
+          "before": "Merekonsiliasi sumber melalui kronologi; perubahan fungsi mungkin, bukan serentak atau pasti salah satu palsu.",
+          "after": "Mengintegrasikan tanggal dan batas ruang untuk menguji asumsi satu fungsi tunggal serta menolak pergantian total.",
+          "kind": "metadata"
+        },
+        {
+          "field": "pembahasan",
+          "before": "Foto lebih awal dan kenangan masa kecil dapat sama-sama benar jika fungsi bangunan berubah; simpulan dinyatakan sebagai kemungkinan.",
+          "after": "D paling kuat: arsip 1975 menolak kepastian penyimpanan berakhir sebelum 1970, sedangkan perbedaan aula dan sayap timur memungkinkan dua penggunaan tanpa memaksa ruang sama. Foto 1960 tidak membatalkan wawancara masa kemudian.",
+          "kind": "substantive"
+        },
+        {
+          "field": "option_review",
+          "before": [
+            "Perbedaan waktu membuka kemungkinan perubahan fungsi; medium visual tidak otomatis menggugurkan ingatan.",
+            "Foto bertanggal lebih awal; dua fungsi pada masa berbeda tidak harus saling menyangkal.",
+            "Kronologi berbeda tidak membuktikan pemakaian serentak.",
+            "Menjelaskan perbedaan dengan kronologi yang tersedia tanpa kepastian berlebihan."
+          ],
+          "after": [
+            "Foto awal membuktikan penyimpanan pada 1960, bukan meniadakan penggunaan aula sepuluh tahun kemudian.",
+            "Buku 1975 hanya mencakup sayap timur; fungsi bagian itu tidak menentukan seluruh bangunan atau aula.",
+            "Pertunjukan tidak tercatat pada 1960, dan aula berbeda dari sayap timur; kesamaan ruang maupun kata selalu melampaui bukti.",
+            "Pertunjukan sejak 1970 dan persediaan sayap timur 1975 dapat cocok sebagai fungsi berdampingan; draf pergantian total tidak mencakup arsip 1975."
+          ],
+          "kind": "substantive"
+        },
+        {
+          "field": "telaah_hots",
+          "before": "C4 substantif: Merekonsiliasi sumber melalui kronologi; perubahan fungsi mungkin, bukan serentak atau pasti salah satu palsu. Penyelesaian harus membandingkan bukti dan inferensi pesaing, bukan memilih klaim paling panjang atau sekadar menghitung jawaban.",
+          "after": "C4: merekonsiliasi tiga arsip bertanggal dan cakupan ruang. Urutan pergantian total tampak masuk akal dari dua sumber awal tetapi gagal terhadap catatan 1975; dua fungsi pada bagian berbeda menjadi kemungkinan yang lebih mencakup bukti.",
+          "kind": "metadata"
+        }
+      ]
+    },
+    {
+      "source_index": 181,
+      "telaah_hots": "C4: Mengabstraksikan pola tiga tahap ketika aplikasi sama; seleksi cakupan pengingat menjelaskan respons yang berbeda. Uji konkret: A: Semua kegiatan diberi alarm justru disertai bunyi yang diabaikan; tetap memakai aplikasi bukan bukti manfaat penambahan alarm. B: Aplikasi sama pada tiga tahap, tetapi respons turun saat semua kegiatan diingatkan dan membaik ketika hanya tenggat penting dipilih. C: Tenggat penting justru diberi pengingat pada tahap terakhir. D: Pada tahap awal penulis lebih jarang lupa tugas; hasil akhir tidak membatalkan temuan awal.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Penambahan jumlah alarm adalah pokok pengalaman karena aplikasi tetap dipakai hingga akhir.",
+          "penilaian": "Salah",
+          "bukti": "Semua kegiatan diberi alarm justru disertai bunyi yang diabaikan; tetap memakai aplikasi bukan bukti manfaat penambahan alarm."
+        },
+        {
+          "opsi": "B",
+          "teks": "Dalam pengalaman penulis, manfaat pengingat terkait pemakaian selektif, bukan sekadar keberadaan aplikasi.",
+          "penilaian": "Benar",
+          "bukti": "Aplikasi sama pada tiga tahap, tetapi respons turun saat semua kegiatan diingatkan dan membaik ketika hanya tenggat penting dipilih."
+        },
+        {
+          "opsi": "C",
+          "teks": "Perbaikan terakhir menunjukkan tenggat penting lebih baik diingat tanpa aplikasi.",
+          "penilaian": "Salah",
+          "bukti": "Tenggat penting justru diberi pengingat pada tahap terakhir."
+        },
+        {
+          "opsi": "D",
+          "teks": "Seleksi tenggat membuktikan aplikasi tidak pernah bermanfaat pada tahap awal.",
+          "penilaian": "Salah",
+          "bukti": "Pada tahap awal penulis lebih jarang lupa tugas; hasil akhir tidak membatalkan temuan awal."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 182,
+      "telaah_hots": "C5: Menguji inferensi dari diam dengan isi usulan, sekaligus membedakan hitungan usulan dari jumlah peserta. Uji konkret: A: Anonimitas membuka kekhawatiran berbeda, bukan bukti semua usulan lebih benar atau mewakili seluruh peserta. B: Usulan bukan jumlah orang, tetapi perbedaan isi kekhawatiran cukup membantah klaim persetujuan bulat. C: Mengoreksi dasar inferensi dan menjelaskan peran saluran tambahan. D: Usulan bukan jumlah peserta dan kekhawatiran bukan otomatis penolakan; proporsi persetujuan belum diukur.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Usulan anonim lebih dapat dipercaya sehingga dapat menggantikan semua suara di panggung.",
+          "penilaian": "Salah",
+          "bukti": "Anonimitas membuka kekhawatiran berbeda, bukan bukti semua usulan lebih benar atau mewakili seluruh peserta."
+        },
+        {
+          "opsi": "B",
+          "teks": "Delapan pembicara tetap mewakili peserta diam karena dua puluh usulan bukan jumlah orang.",
+          "penilaian": "Salah",
+          "bukti": "Usulan bukan jumlah orang, tetapi perbedaan isi kekhawatiran cukup membantah klaim persetujuan bulat."
+        },
+        {
+          "opsi": "C",
+          "teks": "Diam tidak cukup menjadi bukti persetujuan; saluran lain mengungkap pandangan yang belum terdengar.",
+          "penilaian": "Benar",
+          "bukti": "Mengoreksi dasar inferensi dan menjelaskan peran saluran tambahan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Dua puluh usulan menunjukkan peserta yang menolak lebih banyak daripada yang setuju.",
+          "penilaian": "Salah",
+          "bukti": "Usulan bukan jumlah peserta dan kekhawatiran bukan otomatis penolakan; proporsi persetujuan belum diukur."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 183,
+      "telaah_hots": "C4: Memisahkan selera isi dan keterjangkauan rak; pertukaran mendukung kemungkinan pengaruh, bukan eksperimen terkontrol penuh. Uji konkret: A: Kenaikan setelah posisi ditukar mendukung kemungkinan, bukan kepastian tunggal. B: Sebelum pertukaran, posisi tinggi mata dan rak bawah sudah berbeda; angka awal tidak bebas pengaruh penempatan. C: Keterbatasan pembanding membuat inferensi selera belum pasti. D: Jenis buku yang sama belum dibandingkan dalam posisi dan durasi setara; perubahan belum mengendalikan faktor lain.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Posisi rak mungkin memengaruhi keterjangkauan buku dan angka peminjamannya.",
+          "penilaian": "Benar",
+          "bukti": "Kenaikan setelah posisi ditukar mendukung kemungkinan, bukan kepastian tunggal."
+        },
+        {
+          "opsi": "B",
+          "teks": "Peminjaman awal lebih tepat menjelaskan selera isi karena terjadi sebelum penataan diubah.",
+          "penilaian": "Salah",
+          "bukti": "Sebelum pertukaran, posisi tinggi mata dan rak bawah sudah berbeda; angka awal tidak bebas pengaruh penempatan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Angka peminjaman awal belum cukup untuk menetapkan selera isi pembaca secara pasti.",
+          "penilaian": "Benar",
+          "bukti": "Keterbatasan pembanding membuat inferensi selera belum pasti."
+        },
+        {
+          "opsi": "D",
+          "teks": "Pertukaran posisi sudah cukup memisahkan pengaruh isi dari pengaruh rak.",
+          "penilaian": "Salah",
+          "bukti": "Jenis buku yang sama belum dibandingkan dalam posisi dan durasi setara; perubahan belum mengendalikan faktor lain."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 184,
+      "telaah_hots": "C5: Menguji kesiapan penampilan dari hasil yang tidak searah: keserentakan membaik, penghayatan belum; perlu prioritas lanjutan. Uji konkret: A: Rekaman membaik sesudah metronom, tetapi pendengar menilai ekspresi datar; keberhasilan indikator pertama tidak mewakili kedua. B: Penghayatan dinilai datar; ketepatan waktu bunyi bukan bukti ekspresi membaik. C: Keserentakan membaik sesudah metronom, tetapi penekanan tetap dinilai datar; kesiapan utuh belum terbukti. D: Penilaian penekanan tetap datar dan latihan ekspresi belum diubah; fokus ekspresi beralasan tanpa membatalkan kemajuan keserentakan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kenaikan kerapian tidak dapat dipakai menggantikan penilaian penghayatan yang masih datar.",
+          "penilaian": "Benar",
+          "bukti": "Rekaman membaik sesudah metronom, tetapi pendengar menilai ekspresi datar; keberhasilan indikator pertama tidak mewakili kedua."
+        },
+        {
+          "opsi": "B",
+          "teks": "Perbaikan keserentakan masuk bunyi cukup untuk menyimpulkan peningkatan penghayatan meski pendengar belum menangkapnya.",
+          "penilaian": "Salah",
+          "bukti": "Penghayatan dinilai datar; ketepatan waktu bunyi bukan bukti ekspresi membaik."
+        },
+        {
+          "opsi": "C",
+          "teks": "Perbaikan keserentakan masuk bunyi belum cukup untuk menyatakan penampilan sudah utuh.",
+          "penilaian": "Benar",
+          "bukti": "Keserentakan membaik sesudah metronom, tetapi penekanan tetap dinilai datar; kesiapan utuh belum terbukti."
+        },
+        {
+          "opsi": "D",
+          "teks": "Catatan mendukung latihan lanjutan pada ekspresi tanpa meniadakan kemajuan keserentakan masuk bunyi.",
+          "penilaian": "Benar",
+          "bukti": "Penilaian penekanan tetap datar dan latihan ekspresi belum diubah; fokus ekspresi beralasan tanpa membatalkan kemajuan keserentakan."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 185,
+      "telaah_hots": "C4: Menyatukan ucapan jarak, hitung biaya, jadwal, dan respons tawaran ibu; minat bukan bukti persoalan praktis selesai. Uji konkret: A: Menyalin jadwal sekaligus menghitung biaya dan segera mengeluarkan surat setelah dukungan ibu membentuk pola persiapan, bukan sekadar rasa ingin tahu. B: Menggabungkan keraguan lisan dengan persiapan nyata. C: Tawaran menemani pendaftaran bukan bukti biaya terpenuhi atau jarak hilang; respons menunjukkan keterbukaan rencana. D: Urutan tawaran ibu dan keluarnya surat mendukung inferensi yang dinyatakan hati-hati.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Persiapan jadwal hanya menunjukkan rasa ingin tahu yang tidak berkaitan dengan kemungkinan berangkat.",
+          "penilaian": "Salah",
+          "bukti": "Menyalin jadwal sekaligus menghitung biaya dan segera mengeluarkan surat setelah dukungan ibu membentuk pola persiapan, bukan sekadar rasa ingin tahu."
+        },
+        {
+          "opsi": "B",
+          "teks": "Ucapan tentang jarak tidak sepenuhnya mewakili keinginannya; ia tetap menyiapkan kemungkinan berangkat.",
+          "penilaian": "Benar",
+          "bukti": "Menggabungkan keraguan lisan dengan persiapan nyata."
+        },
+        {
+          "opsi": "C",
+          "teks": "Mengeluarkan surat membuktikan persoalan biaya dan jarak telah selesai.",
+          "penilaian": "Salah",
+          "bukti": "Tawaran menemani pendaftaran bukan bukti biaya terpenuhi atau jarak hilang; respons menunjukkan keterbukaan rencana."
+        },
+        {
+          "opsi": "D",
+          "teks": "Dukungan ibu tampaknya membantu Jalu menampakkan rencana yang semula ia pendam.",
+          "penilaian": "Benar",
+          "bukti": "Urutan tawaran ibu dan keluarnya surat mendukung inferensi yang dinyatakan hati-hati."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 186,
+      "telaah_hots": "C5: Menguji keterwakilan sampel di bus terhadap hambatan sebelum naik dan pola hujan; indikasi akses bukan kepastian sebab. Uji konkret: A: Sampel di bus mengecualikan orang yang tidak berhasil atau tidak jadi naik. B: Survei hanya mencakup orang yang sudah berada di bus, bukan pengalaman seluruh calon penumpang. Penurunan saat hujan dan jalan tanpa peneduh mengindikasikan kemungkinan hambatan akses, tetapi alasan tidak jadi naik belum dipastikan. C: Penilaian di bus tidak menyelesaikan jalan kaki tanpa peneduh. D: Pola hujan dan kondisi jalan memberi dasar pemeriksaan akses, bukan kepastian sebab tunggal.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Survei penumpang di bus belum mewakili hambatan orang yang tidak jadi naik.",
+          "penilaian": "Benar",
+          "bukti": "Sampel di bus mengecualikan orang yang tidak berhasil atau tidak jadi naik."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penilaian nyaman dari mayoritas responden cukup mewakili perjalanan seluruh calon penumpang.",
+          "penilaian": "Salah",
+          "bukti": "Survei hanya mencakup orang yang sudah berada di bus, bukan pengalaman seluruh calon penumpang. Penurunan saat hujan dan jalan tanpa peneduh mengindikasikan kemungkinan hambatan akses, tetapi alasan tidak jadi naik belum dipastikan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Kenyamanan di dalam bus belum menjamin kemudahan seluruh perjalanan dari rumah.",
+          "penilaian": "Benar",
+          "bukti": "Penilaian di bus tidak menyelesaikan jalan kaki tanpa peneduh."
+        },
+        {
+          "opsi": "D",
+          "teks": "Penurunan saat hujan memberi alasan menelaah akses menuju titik pengumpan.",
+          "penilaian": "Benar",
+          "bukti": "Pola hujan dan kondisi jalan memberi dasar pemeriksaan akses, bukan kepastian sebab tunggal."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 187,
+      "telaah_hots": "C4: Membedakan ketertiban giliran dari pemerataan suara; rekaman dua pendapat tertulis membatasi indikator selaan. Uji konkret: A: Didukung oleh berkurangnya selaan dan tertundanya dua peserta. B: Pendapat kedua peserta muncul melalui tulisan sehingga saluran itu melengkapi lisan. C: Dua peserta terhambat antrean karena sambungan lambat; indikator ketertiban tidak sama dengan kesempatan menyalurkan suara. D: Ukuran selaan saja tidak menangkap dua suara yang semula belum muncul.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Ketertiban giliran membaik, tetapi pemerataan kesempatan belum selesai hanya dengan fitur angkat tangan.",
+          "penilaian": "Didukung",
+          "bukti": "Didukung oleh berkurangnya selaan dan tertundanya dua peserta."
+        },
+        {
+          "opsi": "B",
+          "teks": "Saluran tertulis melengkapi mekanisme lisan bagi peserta yang terhambat sambungan.",
+          "penilaian": "Didukung",
+          "bukti": "Pendapat kedua peserta muncul melalui tulisan sehingga saluran itu melengkapi lisan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Berkurangnya selaan cukup untuk menyimpulkan pemerataan kesempatan meski dua pendapat baru muncul lewat tulisan.",
+          "penilaian": "Tidak didukung",
+          "bukti": "Dua peserta terhambat antrean karena sambungan lambat; indikator ketertiban tidak sama dengan kesempatan menyalurkan suara."
+        },
+        {
+          "opsi": "D",
+          "teks": "Menilai keberhasilan hanya dari berkurangnya selaan akan melewatkan hambatan partisipasi.",
+          "penilaian": "Didukung",
+          "bukti": "Ukuran selaan saja tidak menangkap dua suara yang semula belum muncul."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 188,
+      "telaah_hots": "C5: Menguji beda penjualan saat insentif, pemakaian, dan kebiasaan pascapromosi; tidak menjadikan hadiah sebab tunggal. Uji konkret: A: Penjualan terjadi dengan diskon dan hadiah; belum ada data penggunaan atau perilaku setelah promosi. B: Jenis benda tidak menghilangkan insentif harga sebagai penjelasan alternatif kenaikan saat pameran. C: Mempertahankan hasil teramati dan membatasi klaim jangka panjang. D: Hadiah hadir bersamaan, tetapi efeknya belum dipisahkan dari diskon dan minat; sebab tunggal belum terbukti.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kenaikan penjualan cukup menjadi bukti kebiasaan mengurangi plastik setelah pameran.",
+          "penilaian": "Tidak layak",
+          "bukti": "Penjualan terjadi dengan diskon dan hadiah; belum ada data penggunaan atau perilaku setelah promosi."
+        },
+        {
+          "opsi": "B",
+          "teks": "Diskon tidak relevan karena yang dibeli tetap tas kain.",
+          "penilaian": "Tidak layak",
+          "bukti": "Jenis benda tidak menghilangkan insentif harga sebagai penjelasan alternatif kenaikan saat pameran."
+        },
+        {
+          "opsi": "C",
+          "teks": "Penjualan saat promosi menunjukkan minat saat itu, tetapi belum membuktikan kebiasaan jangka panjang.",
+          "penilaian": "Layak",
+          "bukti": "Mempertahankan hasil teramati dan membatasi klaim jangka panjang."
+        },
+        {
+          "opsi": "D",
+          "teks": "Hadiah membuat seluruh kenaikan dapat dijelaskan tanpa menimbang minat terhadap tas.",
+          "penilaian": "Tidak layak",
+          "bukti": "Hadiah hadir bersamaan, tetapi efeknya belum dipisahkan dari diskon dan minat; sebab tunggal belum terbukti."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 189,
+      "telaah_hots": "C4: Menyatukan manfaat akses dan kehilangan air; membatasi kesimpulan waktu pada selama pembangunan. Uji konkret: A: Menggabungkan kedekatan kota dan hilangnya akses mata air. B: Lampu kota lebih dekat dan cepat sampai tetap menyatakan manfaat; pertanyaan mata air menambah sisi biaya, bukan menghapus manfaat. C: Kontras cepat sampai dan suara mata air mengalihkan ukuran keberhasilan. D: Catatan hanya menyatakan selama pembangunan; tidak memberi keadaan setelahnya, sehingga permanensi melampaui bukti.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Puisi mengakui kemudahan akses sekaligus menghadirkan kehilangan sumber air.",
+          "penilaian": "Didukung",
+          "bukti": "Menggabungkan kedekatan kota dan hilangnya akses mata air."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penyesalan Nenek membuat manfaat akses tidak berperan dalam simpulan puisi.",
+          "penilaian": "Tidak didukung",
+          "bukti": "Lampu kota lebih dekat dan cepat sampai tetap menyatakan manfaat; pertanyaan mata air menambah sisi biaya, bukan menghapus manfaat."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pertanyaan Nenek menggeser perhatian dari kecepatan perjalanan ke dampak yang ditanggung warga.",
+          "penilaian": "Didukung",
+          "bukti": "Kontras cepat sampai dan suara mata air mengalihkan ukuran keberhasilan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Karena mata air tertutup selama pembangunan, puisi memastikan kehilangan itu permanen.",
+          "penilaian": "Tidak didukung",
+          "bukti": "Catatan hanya menyatakan selama pembangunan; tidak memberi keadaan setelahnya, sehingga permanensi melampaui bukti."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 190,
+      "telaah_hots": "C5: Menguji diagnosis arah panah dengan hasil dewasa/anak dan tinggi tanda; membedakan arah dengan keterlihatan. Uji konkret: A: Keberhasilan dewasa menjadi bukti tandingan terhadap diagnosis universal. B: Perbedaan tinggi pandangan relevan dengan gambar terlalu tinggi. C: Hasil dewasa dan anak berbeda sehingga keberhasilan tidak dapat dialihkan otomatis. D: Orang dewasa mencapai keluar mengikuti panah sama; tinggi gambar menjelaskan masalah identifikasi tanpa bukti perlu membalik arah.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Masalah tidak cukup dijelaskan sebagai kesalahan arah panah bagi semua orang.",
+          "penilaian": "Tepat",
+          "bukti": "Keberhasilan dewasa menjadi bukti tandingan terhadap diagnosis universal."
+        },
+        {
+          "opsi": "B",
+          "teks": "Penempatan tanda perlu dinilai dari jangkauan pandang kelompok yang berbeda.",
+          "penilaian": "Tepat",
+          "bukti": "Perbedaan tinggi pandangan relevan dengan gambar terlalu tinggi."
+        },
+        {
+          "opsi": "C",
+          "teks": "Keberhasilan orang dewasa tidak otomatis membuktikan petunjuk mudah dipakai anak-anak.",
+          "penilaian": "Tepat",
+          "bukti": "Hasil dewasa dan anak berbeda sehingga keberhasilan tidak dapat dialihkan otomatis."
+        },
+        {
+          "opsi": "D",
+          "teks": "Anak-anak yang salah pintu cukup membuktikan arah panah perlu dibalik untuk seluruh pengunjung.",
+          "penilaian": "Tidak tepat",
+          "bukti": "Orang dewasa mencapai keluar mengikuti panah sama; tinggi gambar menjelaskan masalah identifikasi tanpa bukti perlu membalik arah."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 191,
+      "telaah_hots": "C5: Menguji indikator pengunjung terhadap ekonomi dan cakupan pedagang pindah; sewa bukan pendapatan bersih. Uji konkret: A: Biaya sewa bukan pendapatan bersih; tanpa data ekonomi sebelum dan sesudah, arah kesejahteraan belum ditetapkan. B: Mempertahankan perubahan teramati dan membatasi klaim ekonomi sesuai cakupan data. C: Jumlah pengunjung bukan transaksi atau pendapatan; bahkan subkelompok yang tetap di dalam belum memiliki data kesejahteraan. D: Lorong lebih lebar adalah temuan tersendiri yang sah, meskipun tidak cukup untuk klaim kesejahteraan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Naiknya sewa lebih kuat membuktikan kesejahteraan menurun daripada kunjungan yang bertambah.",
+          "penilaian": "Salah",
+          "bukti": "Biaya sewa bukan pendapatan bersih; tanpa data ekonomi sebelum dan sesudah, arah kesejahteraan belum ditetapkan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kunjungan di dalam pasar meningkat dan lorong membaik, tetapi manfaat ekonomi bagi seluruh pedagang belum terbukti.",
+          "penilaian": "Benar",
+          "bukti": "Mempertahankan perubahan teramati dan membatasi klaim ekonomi sesuai cakupan data."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pengunjung di dalam pagar cukup menjadi indikator manfaat ekonomi pedagang lama yang masih di dalam.",
+          "penilaian": "Salah",
+          "bukti": "Jumlah pengunjung bukan transaksi atau pendapatan; bahkan subkelompok yang tetap di dalam belum memiliki data kesejahteraan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Ketiadaan data pendapatan berarti perubahan fasilitas tidak layak dicantumkan dalam simpulan.",
+          "penilaian": "Salah",
+          "bukti": "Lorong lebih lebar adalah temuan tersendiri yang sah, meskipun tidak cukup untuk klaim kesejahteraan."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 192,
+      "telaah_hots": "C4: Membedakan ruang acara resmi, penghormatan pribadi, dan arsip publik; batas permintaan tidak diperluas tanpa bukti. Uji konkret: A: Catatan asal pengetahuan diserahkan kepada perpustakaan desa; penghormatan tidak terbatas pada foto pribadi. B: Permintaan dibatasi pada acara resmi; penyerahan arsip tidak disebut sebagai acara resmi atau pelanggaran. C: Diam memiliki konteks permintaan keluarga; foto dan catatan asal pengetahuan membatasi tafsir pengingkaran. D: Menjelaskan ketiga ruang tindakan tanpa meniadakan peran guru maupun batas keluarga.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Arum mengakui Pak Samin hanya secara pribadi sehingga pengetahuan itu tidak memiliki jejak publik.",
+          "penilaian": "Salah",
+          "bukti": "Catatan asal pengetahuan diserahkan kepada perpustakaan desa; penghormatan tidak terbatas pada foto pribadi."
+        },
+        {
+          "opsi": "B",
+          "teks": "Arsip perpustakaan menunjukkan Arum melanggar permintaan agar nama tidak dipakai dalam acara resmi.",
+          "penilaian": "Salah",
+          "bukti": "Permintaan dibatasi pada acara resmi; penyerahan arsip tidak disebut sebagai acara resmi atau pelanggaran."
+        },
+        {
+          "opsi": "C",
+          "teks": "Diam di panggung lebih kuat menunjukkan pengingkaran jasa daripada foto dan arsip menunjukkan penghormatan.",
+          "penilaian": "Salah",
+          "bukti": "Diam memiliki konteks permintaan keluarga; foto dan catatan asal pengetahuan membatasi tafsir pengingkaran."
+        },
+        {
+          "opsi": "D",
+          "teks": "Arum membatasi penyebutan resmi sesuai permintaan keluarga, tetapi tetap merawat dan mencatat sumber pengetahuannya.",
+          "penilaian": "Benar",
+          "bukti": "Menjelaskan ketiga ruang tindakan tanpa meniadakan peran guru maupun batas keluarga."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 193,
+      "telaah_hots": "C5: Menguji dua lompatan: atribusi media tanpa kontrol latihan dan perluasan kuis ke semua pemahaman. Uji konkret: A: Memelihara hasil kuis sambil menyebut dua pembatas penting. B: Satu tugas penjelasan tidak mewakili seluruh kemampuan atau konteks; kuis juga menunjukkan pola berbeda. C: Kesamaan materi tidak mengendalikan tambahan latihan; paparan latihan merupakan alternatif penyebab kuis. D: Kenaikan kuis tetap teramati; yang dibatasi ialah atribusi khusus media, bukan keberadaan hasil.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kenaikan kuis lebih besar terjadi pada kelas video, tetapi pengaruh latihan tambahan dan hasil tugas penjelasan membatasi klaim keunggulan menyeluruh.",
+          "penilaian": "Benar",
+          "bukti": "Memelihara hasil kuis sambil menyebut dua pembatas penting."
+        },
+        {
+          "opsi": "B",
+          "teks": "Hasil penjelasan yang serupa cukup membuktikan kedua media selalu sama efektifnya.",
+          "penilaian": "Salah",
+          "bukti": "Satu tugas penjelasan tidak mewakili seluruh kemampuan atau konteks; kuis juga menunjukkan pola berbeda."
+        },
+        {
+          "opsi": "C",
+          "teks": "Kenaikan kuis tetap dapat dikaitkan khusus dengan video karena latihan tambahan memakai materi yang sama.",
+          "penilaian": "Salah",
+          "bukti": "Kesamaan materi tidak mengendalikan tambahan latihan; paparan latihan merupakan alternatif penyebab kuis."
+        },
+        {
+          "opsi": "D",
+          "teks": "Latihan tambahan membatalkan temuan kenaikan kuis, sehingga tidak ada hasil yang dapat dilaporkan.",
+          "penilaian": "Salah",
+          "bukti": "Kenaikan kuis tetap teramati; yang dibatasi ialah atribusi khusus media, bukan keberadaan hasil."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 194,
+      "telaah_hots": "C4: Menganalisis pembalikan rumah/tamu dari pembuangan sisa ke pertanyaan anak; kritik tanggung jawab bukan penelitian kausal banjir. Uji konkret: A: Pembuangan sisa di awal dan pertanyaan rumah siapa di akhir membalik tuduhan warga; perlakuan manusia inti kritik. B: Pertanyaan kembali pada siapa lebih dahulu memasuki ruang lain; hubungan dengan pembuangan sisa memuat penilaian perilaku. C: Menjelaskan kontras tindakan manusia dengan tuduhan kepada air. D: Kritik sikap dan tanggung jawab bukan penelitian sebab seluruh banjir; puisi tidak menutup penyebab lain.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Puisi terutama membela warga sebagai korban sehingga perlakuan terhadap sungai hanya menjadi latar.",
+          "penilaian": "Salah",
+          "bukti": "Pembuangan sisa di awal dan pertanyaan rumah siapa di akhir membalik tuduhan warga; perlakuan manusia inti kritik."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pertanyaan anak menyamakan rumah manusia dan sungai tanpa menilai kebiasaan membuang sisa.",
+          "penilaian": "Salah",
+          "bukti": "Pertanyaan kembali pada siapa lebih dahulu memasuki ruang lain; hubungan dengan pembuangan sisa memuat penilaian perilaku."
+        },
+        {
+          "opsi": "C",
+          "teks": "Puisi mempertanyakan kecenderungan menyalahkan banjir sambil melupakan perlakuan manusia terhadap ruang sungai.",
+          "penilaian": "Benar",
+          "bukti": "Menjelaskan kontras tindakan manusia dengan tuduhan kepada air."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kritik terhadap pembuangan sisa cukup membuktikan penyebab banjir hanya perilaku warga.",
+          "penilaian": "Salah",
+          "bukti": "Kritik sikap dan tanggung jawab bukan penelitian sebab seluruh banjir; puisi tidak menutup penyebab lain."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 195,
+      "telaah_hots": "C4: Menyintesis tiga masa; kesinambungan lokasi tidak menjamin fungsi identik, catatan baru tidak membuktikan rutinitas lama. Uji konkret: A: Menurun bukan berhenti; arsip tidak menyatakan tidak ada pemakaian dan pada 2025 kembali berguna saat pipa rusak. B: Mengakomodasi perubahan pemakaian air dan batas bukti fungsi sosial. C: 1985 hanya mencatat kebutuhan rumah tangga; data terbaru tidak dapat diproyeksikan menjadi rutinitas masa lampau. D: Penurunan sesudah pipa masuk dan pemakaian saat pipa rusak menunjukkan peran bersyarat; dominansi sepanjang waktu tidak tercatat.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Turunnya pemakaian sejak 2005 berarti fungsi sumur sempat hilang seluruhnya.",
+          "penilaian": "Salah",
+          "bukti": "Menurun bukan berhenti; arsip tidak menyatakan tidak ada pemakaian dan pada 2025 kembali berguna saat pipa rusak."
+        },
+        {
+          "opsi": "B",
+          "teks": "Peran penyedia air berubah menurut keadaan, sedangkan pertemuan rutin tercatat pada masa terbaru; keberlanjutan tempat tidak berarti fungsi identik sepanjang masa.",
+          "penilaian": "Benar",
+          "bukti": "Mengakomodasi perubahan pemakaian air dan batas bukti fungsi sosial."
+        },
+        {
+          "opsi": "C",
+          "teks": "Kegiatan berkumpul pada 2025 cukup untuk menyimpulkan fungsi sosial rutin berlanjut sejak 1985.",
+          "penilaian": "Salah",
+          "bukti": "1985 hanya mencatat kebutuhan rumah tangga; data terbaru tidak dapat diproyeksikan menjadi rutinitas masa lampau."
+        },
+        {
+          "opsi": "D",
+          "teks": "Kembalinya pemakaian pada 2025 membuktikan fungsi penyedia air selalu dominan selama empat puluh tahun.",
+          "penilaian": "Salah",
+          "bukti": "Penurunan sesudah pipa masuk dan pemakaian saat pipa rusak menunjukkan peran bersyarat; dominansi sepanjang waktu tidak tercatat."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 196,
+      "telaah_hots": "C5: Menilai keamanan bagi pengirim dan pihak dituduh; kuantitas dan keberanian harus ditimbang bersama risiko tuduhan. Uji konkret: A: Keamanan bagi pihak yang dituduh tetap relevan meski sebagian; kuantitas kiriman tidak menghapus risiko yang tercatat. B: Anonimitas pengirim dan verifikasi isi tidak harus saling meniadakan; tujuan dewan ialah melindungi dua pihak. C: Survei juga menemukan keberanian bercerita; rasa takut adalah risiko nyata, bukan penghapus semua manfaat. D: Menggabungkan manfaat, risiko, dan dua sasaran perlindungan secara proporsional.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Bertambahnya kiriman cukup menjadi ukuran utama keamanan karena rasa takut hanya dialami sebagian pembaca.",
+          "penilaian": "Salah",
+          "bukti": "Keamanan bagi pihak yang dituduh tetap relevan meski sebagian; kuantitas kiriman tidak menghapus risiko yang tercatat."
+        },
+        {
+          "opsi": "B",
+          "teks": "Memeriksa tuduhan akan menghilangkan manfaat anonimitas sehingga seluruh kiriman perlu dimuat.",
+          "penilaian": "Salah",
+          "bukti": "Anonimitas pengirim dan verifikasi isi tidak harus saling meniadakan; tujuan dewan ialah melindungi dua pihak."
+        },
+        {
+          "opsi": "C",
+          "teks": "Adanya rasa takut cukup untuk menyimpulkan rubrik tidak memberi manfaat bagi pembaca.",
+          "penilaian": "Salah",
+          "bukti": "Survei juga menemukan keberanian bercerita; rasa takut adalah risiko nyata, bukan penghapus semua manfaat."
+        },
+        {
+          "opsi": "D",
+          "teks": "Anonimitas mendukung keberanian bercerita, tetapi keberhasilan rubrik juga bergantung pada penyaringan tuduhan dan perlindungan pihak yang disebut.",
+          "penilaian": "Benar",
+          "bukti": "Menggabungkan manfaat, risiko, dan dua sasaran perlindungan secara proporsional."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 197,
+      "telaah_hots": "C5: Memeriksa kesetaraan titik hitung dan waktu sampel; redistribusi pintu dapat menyerupai kenaikan total. Uji konkret: A: Tidak tersedia total lintas pintu untuk membandingkan jumlah keseluruhan. B: Sampel waktu konser tidak mendukung simpulan tentang hari biasa. C: Cakupan pintu berubah: sebelumnya ada pintu samping, kini arus dipusatkan; unit penghitungan tidak setara. D: Semua orang diarahkan ke pintu utama sehingga redistribusi merupakan alternatif yang relevan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kenaikan hitungan di pintu utama belum memastikan kenaikan total pengunjung taman.",
+          "penilaian": "Benar",
+          "bukti": "Tidak tersedia total lintas pintu untuk membandingkan jumlah keseluruhan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kemeriahan konser belum membuktikan taman lebih diminati pada hari biasa.",
+          "penilaian": "Benar",
+          "bukti": "Sampel waktu konser tidak mendukung simpulan tentang hari biasa."
+        },
+        {
+          "opsi": "C",
+          "teks": "Karena semua orang melewati pintu utama, hitungan baru dapat langsung dibandingkan dengan hitungan lama di pintu itu.",
+          "penilaian": "Salah",
+          "bukti": "Cakupan pintu berubah: sebelumnya ada pintu samping, kini arus dipusatkan; unit penghitungan tidak setara."
+        },
+        {
+          "opsi": "D",
+          "teks": "Perubahan jalur masuk merupakan penjelasan alternatif bagi kenaikan hitungan di pintu utama.",
+          "penilaian": "Benar",
+          "bukti": "Semua orang diarahkan ke pintu utama sehingga redistribusi merupakan alternatif yang relevan."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 198,
+      "telaah_hots": "C4: Menggabungkan dua daftar kerja yang berbeda dan dukungan kebun; kontribusi kompos bukan jaminan semua penyiraman tercukupi. Uji konkret: A: Kompos perlu diakui, tetapi tidak menghilangkan kebutuhan mencatat pelaksanaan penyiraman; usul memperluas bukan mengganti dengan satu ukuran lain. B: Nama yang absen menyiram tercatat menyiapkan kompos pagi; satu daftar saja tidak mencakup kontribusi keseluruhan. C: Ada kontribusi pengganti, tetapi kecukupan penyiraman dan seluruh kebutuhan kebun tidak dinyatakan. D: Daftar menyiram dan kerja kompos memberi gambaran berbeda tentang orang yang sama; laporan gabungan mengurangi salah penilaian tanpa menghapus tanggung jawab.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kontribusi kompos membuat pencatatan kehadiran menyiram tidak lagi diperlukan.",
+          "penilaian": "Salah",
+          "bukti": "Kompos perlu diakui, tetapi tidak menghilangkan kebutuhan mencatat pelaksanaan penyiraman; usul memperluas bukan mengganti dengan satu ukuran lain."
+        },
+        {
+          "opsi": "B",
+          "teks": "Kehadiran pada satu jenis tugas belum cukup untuk menyimpulkan kepedulian ketika ada kontribusi pengganti yang tercatat.",
+          "penilaian": "Benar",
+          "bukti": "Nama yang absen menyiram tercatat menyiapkan kompos pagi; satu daftar saja tidak mencakup kontribusi keseluruhan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Pekerjaan kompos cukup membuktikan semua kebutuhan perawatan tetap terpenuhi meskipun anggota tim absen menyiram.",
+          "penilaian": "Salah",
+          "bukti": "Ada kontribusi pengganti, tetapi kecukupan penyiraman dan seluruh kebutuhan kebun tidak dinyatakan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Pencatatan berbagai bentuk kontribusi lebih beralasan untuk menilai kerja daripada menyamakan absen menyiram dengan tidak peduli.",
+          "penilaian": "Benar",
+          "bukti": "Daftar menyiram dan kerja kompos memberi gambaran berbeda tentang orang yang sama; laporan gabungan mengurangi salah penilaian tanpa menghapus tanggung jawab."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 199,
+      "telaah_hots": "C5: Memeriksa perancu tidur, eksklusi siswa terlambat, variasi tugas, dan beda konsentrasi subjektif dengan nilai. Uji konkret: A: Tidur cukup berjalan bersama kehadiran sehingga pengaruh keduanya belum dipisahkan. B: Sebagian nilai tetap dan siswa terlambat tidak disurvei, membatasi jaminan untuk semua. C: Pembagian formulir sebelum bel mengecualikan kelompok terlambat; representativitas seluruh siswa tidak terbukti. D: Indikator pengalaman konsentrasi dan capaian nilai berbeda serta cakupan pesertanya terbatas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Laporan peserta rutin menunjukkan manfaat yang mereka rasakan, tetapi belum memisahkan pengaruh sarapan dari tidur cukup.",
+          "penilaian": "Dapat dipertahankan",
+          "bukti": "Tidur cukup berjalan bersama kehadiran sehingga pengaruh keduanya belum dipisahkan."
+        },
+        {
+          "opsi": "B",
+          "teks": "Jaminan nilai semua siswa meningkat melampaui variasi hasil tugas dan cakupan survei.",
+          "penilaian": "Dapat dipertahankan",
+          "bukti": "Sebagian nilai tetap dan siswa terlambat tidak disurvei, membatasi jaminan untuk semua."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak disurveinya siswa terlambat dapat diabaikan karena pengalaman peserta rutin cukup mewakili semua siswa.",
+          "penilaian": "Tidak dapat dipertahankan",
+          "bukti": "Pembagian formulir sebelum bel mengecualikan kelompok terlambat; representativitas seluruh siswa tidak terbukti."
+        },
+        {
+          "opsi": "D",
+          "teks": "Konsentrasi yang dirasakan peserta rutin belum cukup untuk menyimpulkan nilai seluruh siswa akan naik.",
+          "penilaian": "Dapat dipertahankan",
+          "bukti": "Indikator pengalaman konsentrasi dan capaian nilai berbeda serta cakupan pesertanya terbatas."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    },
+    {
+      "source_index": 200,
+      "telaah_hots": "C4: Menyatukan ucapan, tindakan, log, surat; cadangan bersyarat berbeda dari penggantian sistem atau peringkat keandalan umum. Uji konkret: A: Lampu cadangan dan dua gangguan mendukung fungsi pelengkap saat khusus; surat bukan ajakan mengganti semua navigasi. B: Lampu dinyalakan, log mencatat kegunaan saat gangguan, surat meminta pemeriksaan; menilai hanya ucapan menghapus tiga bukti relevan. C: Sesuai tindakan menjaga lampu, kegunaan saat gangguan, dan permintaan pemeriksaan. D: Log hanya mencatat dua kondisi badai, tanpa frekuensi perjalanan atau perbandingan kegagalan kedua sistem.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Perawatan menara menunjukkan penjaga lebih memilih mengganti satelit dengan lampu untuk pelayaran rutin.",
+          "penilaian": "Tidak didukung",
+          "bukti": "Lampu cadangan dan dua gangguan mendukung fungsi pelengkap saat khusus; surat bukan ajakan mengganti semua navigasi."
+        },
+        {
+          "opsi": "B",
+          "teks": "Pernyataan kepada wartawan lebih mewakili sikap penjaga daripada tindakan dan catatan lainnya.",
+          "penilaian": "Tidak didukung",
+          "bukti": "Lampu dinyalakan, log mencatat kegunaan saat gangguan, surat meminta pemeriksaan; menilai hanya ucapan menghapus tiga bukti relevan."
+        },
+        {
+          "opsi": "C",
+          "teks": "Tindakan dan suratnya lebih mendukung perlunya fungsi cadangan yang terawat daripada penolakan teknologi baru.",
+          "penilaian": "Didukung",
+          "bukti": "Sesuai tindakan menjaga lampu, kegunaan saat gangguan, dan permintaan pemeriksaan."
+        },
+        {
+          "opsi": "D",
+          "teks": "Dua kejadian dalam log cukup untuk menyimpulkan lampu lebih andal daripada satelit secara umum.",
+          "penilaian": "Tidak didukung",
+          "bukti": "Log hanya mencatat dua kondisi badai, tanpa frekuensi perjalanan atau perbandingan kegagalan kedua sistem."
+        }
+      ],
+      "decision": "PERTAHANKAN_HOTS_SETELAH_TELAAH_BUKTI",
+      "changes": []
+    }
+  ],
+  "limitations": [
+    "Telaah editorial AI, bukan uji psikometrik atau penilaian manusia. Semua 40 stimulus, pertanyaan, kunci dan 160 opsi sumber diperiksa.",
+    "AGENTS.md dan CSV baris 50 dibaca: SMP kelas 9 Bahasa Indonesia, Menyimpulkan isi bacaan, Ide pokok dan simpulan.",
+    "Audit2 bagian ide, audit2-ide, finalaudit2-ide dan integrator-review2-ide dibaca sebagai pembanding. Sebagian temuan lama sudah tidak berlaku: 174 telah memuat catatan uji; 184 memakai keserentakan konsisten; 186 tidak memastikan sebab hujan dalam pembahasan.",
+    "Ulasan opsi yang cocok dengan bukti sumber dipertahankan setelah pemeriksaan individual, bukan diklaim sebagai seluruhnya tulisan baru. Penilaian HOTS menggunakan operasi bukti pada soal saat ini, bukan label audit lama.",
+    "Sebagian distraktor memakai generalisasi universal dan jawaban proporsional cenderung panjang: risiko petunjuk gaya dan kesulitan aktual perlu uji siswa.",
+    "Hanya berkas final-review2-ide.json ditulis. Input, workbook, aplikasi tidak diubah. Tidak ada verifikasi eksternal peristiwa stimulus.",
+    "Revisi substantif diperlukan pada 178 (sebelumnya sekadar parafrasa dua temuan) dan 180 (sebelumnya urutan waktu sederhana); sekarang menuntut evaluasi lintas kelompok dan integrasi arsip waktu-ruang. Metadata tidak dihitung sebagai penguatan isi. Diff dihitung terhadap group2 saat ini, bukan final2 atau draf audit lama.",
+    "Validasi mesin lulus: {\"questions\":40,\"reviews\":40,\"options\":160,\"source_index\":\"161..200\",\"revised_substantive_items\":2,\"substantive_fields\":10,\"metadata_fields\":6,\"key_changes\":0,\"quota\":{\"MUDAH/PG_TUNGGAL\":6,\"MUDAH/PGK_MA\":2,\"MUDAH/PGK_KATEGORI\":2,\"SEDANG/PG_TUNGGAL\":12,\"SEDANG/PGK_MA\":4,\"SEDANG/PGK_KATEGORI\":4,\"SULIT/PG_TUNGGAL\":6,\"SULIT/PGK_MA\":2,\"SULIT/PGK_KATEGORI\":2}}. Semua diff before/after cocok tepat; tidak ada perubahan soal yang tidak tercatat. Field utuh dipakai sebagai unit hitung; 160 ulasan opsi bukan 160 revisi."
+  ]
+}

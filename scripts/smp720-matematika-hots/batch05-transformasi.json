@@ -1,0 +1,1119 @@
+[
+  {
+    "kode": 1721,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Titik P(−2,5) ditranslasi oleh vektor (4,−3). Koordinat bayangannya adalah ...",
+    "opsi": [
+      "(2,2)",
+      "(−6,8)",
+      "(2,8)",
+      "(−2,2)"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tambahkan komponen vektor: (−2+4,5−3)=(2,2).",
+    "auditOpsi": [
+      "Benar: kedua komponen ditambahkan dengan tepat.",
+      "Salah: ini memakai vektor invers.",
+      "Salah: komponen vertikal seharusnya berkurang 3.",
+      "Salah: komponen horizontal juga berubah."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penerapan langsung translasi.",
+    "signature": "tg-translasi-titik-dasar"
+  },
+  {
+    "kode": 1722,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Bayangan Q(3,−4) oleh pencerminan terhadap sumbu y adalah ...",
+    "opsi": [
+      "(3,4)",
+      "(−3,−4)",
+      "(−3,4)",
+      "(−4,3)"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Refleksi sumbu y mengubah tanda absis saja.",
+    "auditOpsi": [
+      "Salah: ini refleksi sumbu x.",
+      "Benar: absis menjadi −3 dan ordinat tetap −4.",
+      "Salah: kedua tanda berubah seperti rotasi 180°.",
+      "Salah: koordinat tidak ditukar."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali aturan refleksi.",
+    "signature": "tg-refleksi-y-dasar"
+  },
+  {
+    "kode": 1723,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Titik (2,5) diputar 90° berlawanan arah jarum jam berpusat O(0,0). Hasilnya ...",
+    "opsi": [
+      "(5,−2)",
+      "(−2,−5)",
+      "(−5,2)",
+      "(5,2)"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Aturan rotasi adalah (x,y) menjadi (−y,x).",
+    "auditOpsi": [
+      "Salah: ini putaran searah jarum jam.",
+      "Salah: ini putaran 180°.",
+      "Benar: (−5,2) mengikuti aturan.",
+      "Salah: menukar koordinat saja merupakan refleksi y=x."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rotasi langsung.",
+    "signature": "tg-rotasi-seperempat-dasar"
+  },
+  {
+    "kode": 1724,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dilatasi berpusat O(0,0) dengan faktor 3 memetakan (−1,2) ke ...",
+    "opsi": [
+      "(2,5)",
+      "(−1,6)",
+      "(−3,2)",
+      "(−3,6)"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Kedua koordinat dikalikan 3.",
+    "auditOpsi": [
+      "Salah: ini penambahan 3, bukan perkalian.",
+      "Salah: absis juga harus dikalikan.",
+      "Salah: ordinat juga harus dikalikan.",
+      "Benar: 3(−1,2)=(−3,6)."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; dilatasi langsung.",
+    "signature": "tg-dilatasi-positif-dasar"
+  },
+  {
+    "kode": 1725,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Pencerminan terhadap garis y=x memetakan titik (−6,1) ke ...",
+    "opsi": [
+      "(1,−6)",
+      "(6,−1)",
+      "(−1,6)",
+      "(−6,−1)"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Refleksi y=x menukar absis dan ordinat.",
+    "auditOpsi": [
+      "Benar: kedua koordinat bertukar tempat.",
+      "Salah: ini perubahan tanda keduanya.",
+      "Salah: ini refleksi terhadap y=−x.",
+      "Salah: ini refleksi sumbu x."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; aturan pencerminan langsung.",
+    "signature": "tg-refleksi-diagonal-dasar"
+  },
+  {
+    "kode": 1726,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Segmen sepanjang 7 cm didilatasi dengan faktor −2. Panjang bayangannya adalah ...",
+    "opsi": [
+      "−14 cm",
+      "14 cm",
+      "5 cm",
+      "9 cm"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Panjang dikalikan nilai mutlak faktor: 7×2=14 cm.",
+    "auditOpsi": [
+      "Salah: panjang tidak negatif.",
+      "Benar: faktor panjang adalah |−2|=2.",
+      "Salah: faktor dilatasi bukan pengurangan panjang.",
+      "Salah: panjang bukan ditambah 2."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; skala panjang langsung.",
+    "signature": "tg-panjang-faktor-negatif"
+  },
+  {
+    "kode": 1727,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua transformasi yang memetakan titik (2,−3) menjadi (−2,3).",
+    "opsi": [
+      "Rotasi 180° berpusat O(0,0).",
+      "Refleksi terhadap sumbu x.",
+      "Dilatasi faktor −1 berpusat O(0,0).",
+      "Refleksi terhadap y=x."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Rotasi 180° dan dilatasi −1 sama-sama menegasikan kedua koordinat.",
+    "auditOpsi": [
+      "Benar: hasil (−2,3).",
+      "Salah: hasil (2,3).",
+      "Benar: hasil (−2,3).",
+      "Salah: hasil (−3,2)."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali dua aturan setara.",
+    "signature": "tg-setara-setengah-putaran"
+  },
+  {
+    "kode": 1728,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua titik yang tetap di tempat saat dicerminkan terhadap garis x=2.",
+    "opsi": [
+      "(2,5)",
+      "(0,2)",
+      "(2,−1)",
+      "(2,0)"
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Setiap titik pada garis cermin x=2 tetap.",
+    "auditOpsi": [
+      "Benar: absis 2.",
+      "Salah: bayangannya (4,2).",
+      "Benar: terletak pada garis cermin.",
+      "Benar: absisnya tepat 2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali titik tetap refleksi.",
+    "signature": "tg-titik-tetap-garis-vertikal"
+  },
+  {
+    "kode": 1729,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Translasi T memakai vektor (−3,4). Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "opsi": [
+      "T(3,0)=(0,4).",
+      "T(0,0)=(3,−4).",
+      "T mempertahankan panjang segmen.",
+      "Invers T memakai vektor (3,−4)."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "T(x,y)=(x−3,y+4); invers menambahkan vektor lawan dan panjang tetap.",
+    "auditOpsi": [
+      "Benar: (3−3,0+4)=(0,4).",
+      "Salah: bayangan asal adalah (−3,4).",
+      "Benar: translasi merupakan isometri.",
+      "Benar: jumlah vektor keduanya nol."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; sifat dasar translasi.",
+    "signature": "tg-sifat-translasi-dasar"
+  },
+  {
+    "kode": 1730,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Persegi bersisi 4 cm didilatasi berpusat salah satu titik sudutnya dengan faktor 1/2. Nilailah pernyataan berikut.",
+    "opsi": [
+      "Sisi bayangan 2 cm.",
+      "Luas bayangan 8 cm².",
+      "Keliling bayangan 8 cm.",
+      "Pusat dilatasi berpindah 2 cm."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Sisi menjadi 2, luas 4, keliling 8, dan pusat tetap.",
+    "auditOpsi": [
+      "Benar: 4×1/2=2.",
+      "Salah: luasnya 16×1/4=4.",
+      "Benar: 4×2=8.",
+      "Salah: pusat selalu tetap pada dilatasi."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; skala langsung.",
+    "signature": "tg-skala-persegi-dasar"
+  },
+  {
+    "kode": 1731,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Operator harus memetakan A(1,2) ke A′(4,1) dan B(3,2) ke B′(6,1) dengan satu translasi. C(2,5) dilaporkan menjadi C′(5,5). Keputusan audit paling tepat adalah ...",
+    "opsi": [
+      "Terima semua karena absis bertambah 3.",
+      "Tolak C′; seharusnya (5,4).",
+      "Tolak B′; seharusnya (6,3).",
+      "Tidak ada translasi yang memenuhi A dan B."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "A dan B memberi vektor sama (3,−1), sehingga C harus menjadi (5,4).",
+    "auditOpsi": [
+      "Salah: ordinat juga wajib berkurang 1.",
+      "Benar: memakai vektor yang konsisten dari dua pasangan.",
+      "Salah: B′(6,1) sudah benar.",
+      "Salah: kedua selisih sama (3,−1)."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis konsistensi beberapa pasangan dan melokalisasi data salah.",
+    "signature": "tg-audit-translasi-tiga-label"
+  },
+  {
+    "kode": 1732,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah refleksi garis tunggal mengirim A(0,1) ke (4,1) dan B(1,3) ke (3,3). Siswa mengusulkan sumbu y karena ordinat tetap. Evaluasi yang benar adalah ...",
+    "opsi": [
+      "Benar, ordinat tetap cukup membuktikan sumbu y.",
+      "Salah, garis cermin harus y=2.",
+      "Salah, garis cermin x=2, yaitu pembagi tegak lurus kedua pasangan.",
+      "Benar, setiap garis vertikal memberi pasangan itu."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Titik tengah kedua pasangan memiliki absis 2 dan segmen penghubung horizontal; sumbu cerminnya x=2.",
+    "auditOpsi": [
+      "Salah: sumbu y akan memetakan (0,1) ke dirinya.",
+      "Salah: y=2 mengubah ordinat, bukan absis.",
+      "Benar: kedua pembagi tegak lurus berimpit di x=2.",
+      "Salah: posisi garis menentukan jarak pasangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai alasan yang tidak cukup dan mengonstruksi garis dari syarat refleksi.",
+    "signature": "tg-inferensi-cermin-pembagi"
+  },
+  {
+    "kode": 1733,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua program bekerja pada seluruh bidang. Program I mencerminkan pada sumbu x lalu mentranslasi (0,4). Program II mentranslasi (0,4) lalu mencerminkan pada sumbu x. Klaim bahwa keduanya sama dapat dibantah dengan ...",
+    "opsi": [
+      "O(0,0), karena hasil I (0,4) dan II (0,−4).",
+      "O(0,0), karena kedua hasil (0,4).",
+      "Titik pada sumbu x tidak bisa menjadi saksi.",
+      "Keduanya sama karena sama-sama memakai dua operasi."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Komposisi I adalah (x,4−y), sedangkan II (x,−y−4). Titik asal sudah membedakannya.",
+    "auditOpsi": [
+      "Benar: satu contoh berbeda cukup membantah kesamaan fungsi.",
+      "Salah: translasi lebih dahulu lalu refleksi menghasilkan ordinat −4.",
+      "Salah: asal justru saksi yang sah.",
+      "Salah: urutan operasi memengaruhi hasil."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih kontra-contoh untuk mengevaluasi klaim komutativitas.",
+    "signature": "tg-kontracontoh-urutan-refleksi-translasi"
+  },
+  {
+    "kode": 1734,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Bangun berlabel dipetakan oleh satu dari empat operasi berikut. Diketahui A(1,0) menjadi (0,1) dan B(0,2) menjadi (−2,0). Operasi yang konsisten dengan kedua data adalah ...",
+    "opsi": [
+      "Refleksi y=x.",
+      "Rotasi 90° searah jarum jam di O.",
+      "Translasi (−1,1).",
+      "Rotasi 90° berlawanan arah jarum jam di O."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Data A saja cocok dengan refleksi y=x dan rotasi positif 90°. Data B membedakannya: rotasi memberi (−2,0).",
+    "auditOpsi": [
+      "Salah: B menjadi (2,0).",
+      "Salah: A menjadi (0,−1).",
+      "Salah: B menjadi (−1,3).",
+      "Benar: aturan (−y,x) memenuhi kedua pasangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan dua kendala untuk menyingkirkan identifikasi ambigu.",
+    "signature": "tg-identifikasi-dua-saksi-rotasi"
+  },
+  {
+    "kode": 1735,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dilatasi berfaktor 2 mengirim A(2,1) ke A′(5,1). Seorang siswa memilih pusat O karena faktor diketahui. Pusat yang memenuhi data dan alasan penolakannya adalah ...",
+    "opsi": [
+      "(1,1), karena pusat adalah titik tengah AA′.",
+      "(−1,1), karena A′=2A−C sehingga C=2A−A′.",
+      "(0,0), karena semua dilatasi berpusat di asal.",
+      "(3,0), karena C=A′−A."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "A′=C+2(A−C)=2A−C; pusat (4,2)−(5,1)=(−1,1).",
+    "auditOpsi": [
+      "Salah: titik tengah sebenarnya (3,5;1), dan pusat bukan titik tengah untuk faktor 2.",
+      "Benar: substitusi menghasilkan (5,1).",
+      "Salah: pusat asal menghasilkan (4,2).",
+      "Salah: selisih pasangan bukan pusat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pusat tak diketahui dan menolak asumsi pusat asal.",
+    "signature": "tg-inferensi-pusat-dilatasi"
+  },
+  {
+    "kode": 1736,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Satu dilatasi berpusat C(1,1) harus memetakan P(3,1) ke (7,1) dan Q(1,2) ke (1,4). Operator menolak karena pertambahan koordinat berbeda. Evaluasi yang benar ...",
+    "opsi": [
+      "Penolakan benar: semua titik wajib berpindah dengan vektor sama.",
+      "Penolakan benar: faktor P adalah 2 dan Q adalah 3.",
+      "Penolakan salah: kedua vektor dari C dikalikan 3.",
+      "Penolakan salah: kedua vektor perpindahannya sama."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "CP=(2,0) menjadi (6,0), CQ=(0,1) menjadi (0,3). Keduanya faktor 3; vektor perpindahan tidak harus sama.",
+    "auditOpsi": [
+      "Salah: syarat vektor sama berlaku pada translasi.",
+      "Salah: rasio dari pusat untuk P adalah 6/2=3.",
+      "Benar: kedua data memenuhi pusat dan faktor yang sama.",
+      "Salah: perpindahan (4,0) dan (0,2) berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kriteria keliru dengan membedakan translasi dan dilatasi.",
+    "signature": "tg-audit-kriteria-faktor-dari-pusat"
+  },
+  {
+    "kode": 1737,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Segitiga berlabel memiliki A(0,0), B(4,0), C(0,3). Bayangan yang dilaporkan A′(2,1), B′(6,1), C′(2,−2). Apakah satu translasi mungkin menjelaskan ketiganya?",
+    "opsi": [
+      "Tidak; vektor untuk C berbeda meskipun panjang sisi terjaga.",
+      "Ya; semua panjang sisi terjaga sehingga pasti translasi.",
+      "Ya; A dan B cukup, C boleh berbeda aturan.",
+      "Tidak; translasi selalu mengubah panjang sisi."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Vektor A dan B (2,1), tetapi C (2,−5). Pemetaan ini refleksi sumbu x diikuti translasi; kekongruenan tidak membuktikan translasi.",
+    "auditOpsi": [
+      "Benar: kesamaan panjang tidak menjamin kesamaan vektor perpindahan.",
+      "Salah: refleksi juga menjaga panjang.",
+      "Salah: satu translasi harus berlaku untuk semua label.",
+      "Salah: translasi mempertahankan panjang."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan syarat perlu kekongruenan dari syarat cukup translasi.",
+    "signature": "tg-kongruen-bukan-translasi"
+  },
+  {
+    "kode": 1738,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Peta persegi panjang berukuran 6×4 hendak diperbesar secara sebangun agar muat dalam bingkai 15×9, dengan sisi sejajar bingkai dan tanpa pemotongan. Faktor positif maksimum dan kendala aktifnya adalah ...",
+    "opsi": [
+      "2,5; lebar 15 menjadi kendala.",
+      "3; luas bingkai saja menentukan faktor.",
+      "2; faktor harus bilangan bulat.",
+      "2,25; tinggi 9 menjadi kendala."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Harus 6k≤15 dan 4k≤9, maka k≤min(2,5;2,25)=2,25. Lebar hasil 13,5 masih muat.",
+    "auditOpsi": [
+      "Salah: tinggi menjadi 10, melebihi 9.",
+      "Salah: kedua dimensi wajib dipenuhi, bukan sekadar luas.",
+      "Salah: tidak ada syarat faktor bulat.",
+      "Benar: tinggi tepat 9 dan lebar 13,5."
+    ],
+    "level": "C4",
+    "alasanHots": "Memodelkan dua kendala skala dan menentukan pembatas optimum.",
+    "signature": "tg-optimasi-skala-bingkai"
+  },
+  {
+    "kode": 1739,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Robot memakai rotasi 180° di pusat C yang belum diketahui. P(1,2) menjadi (5,4). Laporan kedua menyebut Q(0,0) menjadi (6,5). Perbaikan yang tepat tanpa mengubah pasangan P adalah ...",
+    "opsi": [
+      "Ubah bayangan Q menjadi (4,2).",
+      "Ubah bayangan Q menjadi (6,6).",
+      "Terima (6,5) karena jaraknya hampir sama.",
+      "Ubah pusat menjadi (3;2,5) dan pertahankan semua laporan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "C adalah titik tengah PP′=(3,3), sehingga Q′=2C−Q=(6,6).",
+    "auditOpsi": [
+      "Salah: memakai selisih P′−P, bukan dua kali pusat.",
+      "Benar: kedua pasangan lalu memiliki titik tengah (3,3).",
+      "Salah: rotasi menuntut koordinat eksak.",
+      "Salah: pusat (3;2,5) tidak lagi memenuhi P."
+    ],
+    "level": "C4",
+    "alasanHots": "Menemukan pusat bersama dan memperbaiki laporan yang tidak konsisten.",
+    "signature": "tg-audit-pusat-setengah-putaran"
+  },
+  {
+    "kode": 1740,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua refleksi berturut-turut terhadap x=1 lalu x=4 dipakai untuk memindahkan seluruh logo. Desainer ingin menggantinya dengan satu perintah yang setara pada setiap titik. Pilihan tepat ...",
+    "opsi": [
+      "Translasi (3,0).",
+      "Refleksi x=2,5.",
+      "Translasi (6,0).",
+      "Rotasi 180° di (2,5;0)."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Absis berubah x→2−x→8−(2−x)=x+6 dan ordinat tetap.",
+    "auditOpsi": [
+      "Salah: perpindahan dua kali jarak antar garis, bukan satu kali.",
+      "Salah: dua refleksi sejajar tidak setara satu refleksi.",
+      "Benar: rumus umum menghasilkan (x+6,y).",
+      "Salah: rotasi 180° juga menegasikan ordinat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyederhanakan komposisi secara umum, bukan pada satu titik saja.",
+    "signature": "tg-komposisi-cermin-sejajar"
+  },
+  {
+    "kode": 1741,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Segitiga berlabel A(0,0), B(2,0), C(0,1) dipetakan ke A′(0,0), B′(4,0), C′(0,3). Penjual menyebutnya pembesaran sebangun. Argumen penolakan paling kuat adalah ...",
+    "opsi": [
+      "Rasio AB′ terhadap AB adalah 2, tetapi rasio AC′ terhadap AC adalah 3.",
+      "Luas kedua segitiga berbeda, jadi tidak mungkin sebangun.",
+      "Titik A tetap, sehingga pembesaran mustahil.",
+      "Sudut A sama, sehingga klaim pasti benar."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kesebangunan berlabel memerlukan satu rasio panjang yang sama. Rasio 2 dan 3 bertentangan.",
+    "auditOpsi": [
+      "Benar: dua sisi bersesuaian sudah memberi kontradiksi faktor tunggal.",
+      "Salah: bangun sebangun boleh berbeda luas.",
+      "Salah: pusat dilatasi justru tetap.",
+      "Salah: satu sudut sama belum cukup."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih bukti penolakan yang sah terhadap klaim kesebangunan.",
+    "signature": "tg-bantahan-skala-anisotropik"
+  },
+  {
+    "kode": 1742,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah mesin hanya dapat melakukan translasi. Teknisi diminta memetakan seluruh lingkaran berpusat (1,2) berjari-jari 3 menjadi lingkaran berpusat (5,−1) berjari-jari 4. Keputusan tepat adalah ...",
+    "opsi": [
+      "Gunakan vektor (4,−3); semua syarat terpenuhi.",
+      "Gunakan vektor (5,−1); pusat lama diabaikan.",
+      "Cukup menguji satu titik lingkaran.",
+      "Mustahil; perpindahan pusat bisa dipenuhi tetapi jari-jari tidak."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Translasi (4,−3) memindah pusat sesuai target tetapi tetap berjari-jari 3. Tidak ada translasi yang mengubah radius.",
+    "auditOpsi": [
+      "Salah: hanya kendala pusat terpenuhi.",
+      "Salah: pusat hasil (6,1), dan radius tetap 3.",
+      "Salah: kecocokan satu titik tidak membuktikan seluruh lingkaran.",
+      "Benar: invariansi jarak dari pusat menghalangi radius 4."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kelayakan berdasarkan kendala posisi dan invarian ukuran.",
+    "signature": "tg-kelayakan-lingkaran-translasi"
+  },
+  {
+    "kode": 1743,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Untuk semua titik bidang, R adalah refleksi sumbu x dan T translasi vektor (a,b). Pilih semua pernyataan benar tentang syarat R setelah T sama dengan T setelah R.",
+    "opsi": [
+      "Kesamaan berlaku jika b=0.",
+      "Kesamaan selalu berlaku jika a=0.",
+      "Membandingkan ordinat y+b dan y−b sesudah penegasian menunjukkan b harus 0.",
+      "Vektor (3,0) merupakan contoh translasi yang memenuhi kesamaan."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "R(T(x,y))=(x+a,−y−b), T(R(x,y))=(x+a,−y+b), sama tepat ketika b=0.",
+    "auditOpsi": [
+      "Benar: komponen sejajar garis cermin tidak berubah.",
+      "Salah: a=0,b=1 adalah kontra-contoh.",
+      "Benar: −y−b=−y+b memberi 2b=0.",
+      "Benar: b=0 memenuhi syarat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan syarat perlu dan cukup komutativitas dari bentuk umum.",
+    "signature": "tg-syarat-komutasi-refleksi"
+  },
+  {
+    "kode": 1744,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Suatu dilatasi berpusat O memetakan P(2,−1) ke P′(−6,3). Teknisi mengklaim bahwa tanda negatif membuat luas berarah negatif dan dua penerapan selalu saling membatalkan. Pilih semua evaluasi yang benar; luas berarti luas geometris tak bertanda.",
+    "opsi": [
+      "Faktornya −3.",
+      "Setiap titik dan bayangannya berada pada sinar yang sama dari O.",
+      "Luas segitiga tak degenerat dikalikan 9.",
+      "Komposisi dilatasi ini dengan dirinya memetakan (1,2) ke (9,18)."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Faktor −3 teridentifikasi dari kedua komponen. Faktor luas 9; komposisi faktor (−3)²=9.",
+    "auditOpsi": [
+      "Benar: (−6)/2=3/(−1)=−3.",
+      "Salah: titik nonpusat berada pada sinar berlawanan.",
+      "Benar: luas dikalikan kuadrat faktor.",
+      "Benar: dua dilatasi sepusat menghasilkan faktor 9."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi dua generalisasi keliru tentang tanda faktor dan invers melalui inferensi faktor, invarian luas tak bertanda, serta komposisi.",
+    "signature": "tg-inferensi-faktor-negatif-konsekuensi"
+  },
+  {
+    "kode": 1745,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "A(0,0), B(2,0), C(0,2) harus dipetakan berurutan ke A′(1,1), B′(1,3), C′(−1,1). Pilih semua strategi yang benar untuk seluruh tiga titik. O adalah (0,0).",
+    "opsi": [
+      "Rotasi 90° berlawanan arah jarum jam di O, lalu translasi (1,1).",
+      "Translasi (1,1), lalu rotasi 90° berlawanan arah jarum jam di O.",
+      "Translasi (1,−1), lalu rotasi 90° berlawanan arah jarum jam di O.",
+      "Refleksi y=x, lalu translasi (1,1)."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Target memakai F(x,y)=(1−y,1+x). Pada strategi C, rotasi vektor (1,−1) menjadi (1,1), sehingga setara A.",
+    "auditOpsi": [
+      "Benar: rumusnya (1−y,1+x).",
+      "Salah: A menjadi (−1,1), bukan (1,1).",
+      "Benar: (x+1,y−1) diputar menjadi (1−y,x+1).",
+      "Salah: C menjadi (3,1), bukan (−1,1)."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan strategi komposisi dengan koreksi vektor saat urutan ditukar.",
+    "signature": "tg-strategi-setara-rotasi-translasi"
+  },
+  {
+    "kode": 1746,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua titik berbeda P(1,0), Q(3,0) masing-masing tetap oleh transformasi. Pilih semua jenis transformasi berikut yang masih mungkin, tanpa menuntut titik lain tetap.",
+    "opsi": [
+      "Refleksi terhadap garis y=0.",
+      "Rotasi 90° dengan pusat sembarang.",
+      "Translasi vektor nol.",
+      "Dilatasi faktor 2 dengan pusat sembarang."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Refleksi dapat menetapkan seluruh garis PQ dan translasi nol menetapkan bidang. Rotasi 90° serta dilatasi 2 masing-masing hanya memiliki satu titik tetap.",
+    "auditOpsi": [
+      "Benar: P dan Q terletak pada garis cermin.",
+      "Salah: titik tetap rotasi 90° hanya pusatnya.",
+      "Benar: identitas menetapkan keduanya.",
+      "Salah: persamaan X=C+2(X−C) memaksa X=C."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyeleksi jenis transformasi yang mungkin dengan membandingkan struktur himpunan titik tetap: garis, seluruh bidang, atau satu pusat saja; bukan sekadar menghitung bayangan titik.",
+    "signature": "tg-kendala-dua-titik-tetap"
+  },
+  {
+    "kode": 1747,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "F adalah refleksi terhadap y=x, kemudian refleksi terhadap sumbu y. Seorang siswa menduga F adalah refleksi tunggal. Nilailah empat pernyataan berikut.",
+    "opsi": [
+      "F(x,y)=(−y,x).",
+      "F adalah rotasi 90° berlawanan arah jarum jam di O.",
+      "F menetapkan semua titik garis y=x.",
+      "Dugaan refleksi tunggal terbantahkan karena F hanya mempunyai satu titik tetap."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Komposisi (x,y)→(y,x)→(−y,x). Persamaan (−y,x)=(x,y) hanya memberi (0,0), berbeda dari refleksi garis yang menetapkan satu garis.",
+    "auditOpsi": [
+      "Benar: absis hasil pertukaran kemudian dinegasikan.",
+      "Benar: aturan persis rotasi positif 90°.",
+      "Salah: (1,1) menjadi (−1,1).",
+      "Benar: refleksi garis memiliki tak hingga titik tetap segaris."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi klasifikasi transformasi menggunakan bukti titik tetap.",
+    "signature": "tg-bukti-dua-cermin-berpotongan"
+  },
+  {
+    "kode": 1748,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Sebuah logo luasnya 12 cm² didilatasi dengan faktor k>0. Hasil harus memiliki luas 108 cm² dan panjang segmen acuan yang semula 5 cm tidak melebihi 14 cm. Nilailah kesimpulan berikut.",
+    "opsi": [
+      "Syarat luas memaksa k=3.",
+      "Syarat segmen memberi k≤2,8.",
+      "Kedua syarat dapat dipenuhi sekaligus oleh k=3.",
+      "Memilih k=2,8 memenuhi batas segmen tetapi gagal memenuhi luas target."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "12k²=108 memberi k=3, tetapi 5k≤14 memberi k≤2,8. Pada k=2,8 luasnya 94,08 cm².",
+    "auditOpsi": [
+      "Benar: akar positif 108/12 adalah 3.",
+      "Benar: bagi pertidaksamaan dengan 5.",
+      "Salah: panjang hasil 15 melebihi 14.",
+      "Benar: luas 12×7,84=94,08, bukan 108."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji kelayakan dua kendala skala yang saling bertentangan.",
+    "signature": "tg-konflik-luas-batas-panjang"
+  },
+  {
+    "kode": 1749,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Data menunjukkan A(1,1)→(3,3) dan B(2,2)→(6,6). Teknisi menyatakan transformasinya pasti dilatasi faktor 3 di O, tanpa pembatasan jenis transformasi lain. Nilailah pernyataan berikut.",
+    "opsi": [
+      "Dilatasi faktor 3 di O cocok dengan data.",
+      "Dua pasangan pada garis yang sama sudah memaksa aturan pada seluruh bidang.",
+      "Aturan F(x,y)=(3x,2y+x) juga cocok dengan kedua data.",
+      "Menguji (0,1) membedakan F dari dilatasi tersebut."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Pada y=x, F(x,x)=(3x,3x), sehingga dua data tidak membedakan. Pada (0,1), F memberi (0,2), dilatasi memberi (0,3).",
+    "auditOpsi": [
+      "Benar: kedua koordinat data dikalikan 3.",
+      "Salah: aturan F yang berbeda menjadi kontra-contoh.",
+      "Benar: F(1,1)=(3,3), F(2,2)=(6,6).",
+      "Benar: hasil (0,2) dan (0,3) berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kecukupan bukti dan memilih data uji pembeda terhadap aturan alternatif.",
+    "signature": "tg-kecukupan-data-segaris"
+  },
+  {
+    "kode": 1750,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Papan berbentuk persegi panjang adalah himpunan titik 0≤x≤8 dan 0≤y≤6. Paket berbentuk segitiga memiliki titik sudut (1,1),(4,1),(1,3). Paket ditranslasi (a,b) tanpa rotasi dan seluruhnya harus berada di papan, batas boleh disentuh. Nilailah pernyataan berikut.",
+    "opsi": [
+      "Syarat horizontal tepat −1≤a≤4.",
+      "Syarat vertikal tepat −1≤b≤3.",
+      "Vektor (4,3) masih diperbolehkan.",
+      "Memeriksa satu titik sudut saja selalu cukup untuk menjamin seluruh paket muat."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Rentang absis hasil [1+a,4+a] dan ordinat [1+b,3+b]. Batas ekstrem memberi syarat; papan konveks sehingga semua sudut di dalam menjamin segitiga di dalam.",
+    "auditOpsi": [
+      "Benar: 1+a≥0 dan 4+a≤8.",
+      "Benar: 1+b≥0 dan 3+b≤6.",
+      "Benar: titik sudut menjadi (5,4),(8,4),(5,6).",
+      "Salah: (a,b)=(6,0) menjaga titik pertama di papan tetapi titik kedua keluar."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan daerah vektor layak dan menilai kecukupan prosedur pemeriksaan.",
+    "signature": "tg-daerah-layak-translasi-paket"
+  },
+  {
+    "kode": 1751,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Mesin melakukan dilatasi faktor 2 di O lalu translasi vektor v. Urutan hendak ditukar menjadi translasi v dahulu lalu dilatasi faktor 2 dengan pusat C(3,−1), tanpa mengubah hasil pada satu pun titik. Nilai v yang memenuhi adalah ...",
+    "opsi": [
+      "(3,−1)",
+      "(−3,1)",
+      "(6,−2)",
+      "(0,0)"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Urutan awal 2X+v. Urutan baru C+2(X+v−C)=2X+2v−C. Sama pada seluruh bidang jika v=C.",
+    "auditOpsi": [
+      "Benar: 2v−C=v ketika v=C.",
+      "Salah: urutan baru memiliki konstanta −3C, bukan −C.",
+      "Salah: urutan baru memiliki konstanta 3C, bukan 2C.",
+      "Salah: konstanta baru −C tidak nol."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan identitas komposisi dengan pusat berubah dan vektor tak diketahui.",
+    "signature": "tg-rekayasa-urutan-pusat-berubah"
+  },
+  {
+    "kode": 1752,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua refleksi dilakukan pada garis x=p lalu x=q. Hasilnya harus sama dengan translasi (10,0). Selain itu titik tengah antara kedua garis wajib berada pada x=1. Pasangan (p,q) yang mungkin adalah ...",
+    "opsi": [
+      "(−4,6)",
+      "(−1,5;3,5)",
+      "(3,5;−1,5)",
+      "(−2,3)"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Komposisi memberi 2(q−p)=10, jadi q−p=5. Titik tengah memberi p+q=2. Maka p=−1,5 dan q=3,5.",
+    "auditOpsi": [
+      "Salah: selisih 10 menghasilkan translasi 20.",
+      "Benar: selisih 5 dan jumlah 2 memenuhi dua syarat.",
+      "Salah: urutan terbalik menghasilkan translasi −10.",
+      "Salah: titik tengahnya x=0,5, bukan 1."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyintesiskan kendala komposisi dan lokasi garis melalui sistem dua persamaan.",
+    "signature": "tg-desain-cermin-dua-kendala"
+  },
+  {
+    "kode": 1753,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah isometri bidang memetakan tiga titik berlabel A(0,0), B(2,0), C(0,1) ke A′(1,2), B′(1,4), C′(2,2). Teknisi mengklaim cukup rotasi dan translasi, tanpa refleksi. Evaluasi paling kuat ...",
+    "opsi": [
+      "Benar karena semua panjang sisi tetap.",
+      "Salah karena A tidak tetap.",
+      "Salah karena urutan orientasi ABC berbalik, sedangkan rotasi dan translasi mempertahankannya.",
+      "Benar karena luas tidak berubah."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Determinan (B−A,C−A)=2, sedangkan (B′−A′,C′−A′)=−2. Tanda berbalik; rotasi dan translasi saja tidak dapat menghasilkan itu.",
+    "auditOpsi": [
+      "Salah: panjang tetap juga berlaku pada refleksi.",
+      "Salah: translasi boleh memindahkan A.",
+      "Benar: tanda orientasi adalah penghalang yang sah.",
+      "Salah: luas tak bertanda tidak mendeteksi pembalikan."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih invarian orientasi untuk membuktikan ketidakmungkinan strategi.",
+    "signature": "tg-bukti-orientasi-isometri"
+  },
+  {
+    "kode": 1754,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Satu refleksi garis hendak mengirim P(0,0) ke P′(4,0) dan Q(1,1) ke Q′(3,2). Tim hanya memeriksa titik tengah kedua pasangan. Keputusan yang benar ...",
+    "opsi": [
+      "Mungkin; kedua titik tengah memiliki absis 2.",
+      "Mungkin; cukup mencerminkan terhadap x=2.",
+      "Mustahil karena refleksi tidak boleh memindahkan dua titik.",
+      "Mustahil; pasangan P memaksa garis x=2, yang mengirim Q ke (3,1), bukan Q′."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Pembagi tegak lurus PP′ adalah x=2 dan unik. Q′ yang diinginkan tidak simetris terhadap garis tersebut. Segmen QQ′ bahkan tidak horizontal.",
+    "auditOpsi": [
+      "Salah: titik tengah pada garis hanya syarat perlu; tegak lurus juga wajib.",
+      "Salah: ordinat Q tidak berubah di x=2.",
+      "Salah: refleksi dapat memindahkan banyak titik.",
+      "Benar: kendala unik dari P bertentangan dengan Q."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengaudit syarat perlu yang disalahartikan sebagai cukup dan membuktikan ketidaklayakan.",
+    "signature": "tg-refleksi-titik-tengah-tidak-cukup"
+  },
+  {
+    "kode": 1755,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Transformasi F adalah dilatasi faktor 2 berpusat A(1,0), dilanjutkan dilatasi faktor 1/2 berpusat B(5,0). Siswa mengklaim F identitas karena hasil kali faktor 1. Bantahan dan pengganti yang tepat adalah ...",
+    "opsi": [
+      "F translasi (2,0); pusat yang berbeda menyisakan perpindahan tetap.",
+      "F identitas; hasil kali faktor selalu cukup.",
+      "F dilatasi faktor 1 berpusat (3,0) yang memindahkan titik.",
+      "F translasi (−2,0); pusat pertama selalu menarik hasil ke kiri."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tahap pertama 2X−A. Tahap kedua (1/2)(2X−A)+(1/2)B=X+(B−A)/2=X+(2,0).",
+    "auditOpsi": [
+      "Benar: pusat berbeda menimbulkan konstanta (2,0).",
+      "Salah: hasil kali faktor 1 tidak menghapus perbedaan pusat.",
+      "Salah: dilatasi faktor 1 selalu identitas.",
+      "Salah: tanda perpindahan positif, dari A menuju B."
+    ],
+    "level": "C5",
+    "alasanHots": "Membantah generalisasi komposisi sepusat ketika syarat pusat sama tidak terpenuhi.",
+    "signature": "tg-komposisi-resiprokal-beda-pusat"
+  },
+  {
+    "kode": 1756,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Mesin F memutar 90° berlawanan arah jarum jam di O lalu mentranslasi (4,2). Teknisi ingin menggantinya dengan satu rotasi 90° berlawanan arah jarum jam. Pusat pengganti dan alasan validitasnya adalah ...",
+    "opsi": [
+      "(4,2), karena vektor translasi selalu menjadi pusat.",
+      "(1,3), karena C−R(C)=(4,2) sehingga rumus berlaku untuk semua titik.",
+      "(2,1), karena pusat selalu setengah vektor.",
+      "Tidak mungkin karena gabungan rotasi dan translasi tidak pernah rotasi."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Rotasi di C memiliki rumus R(X)+C−R(C). Jika C=(h,k), C−R(C)=(h+k,k−h). Sistem h+k=4 dan k−h=2 memberi (1,3).",
+    "auditOpsi": [
+      "Salah: C−R(C) untuk (4,2) adalah (6,−2).",
+      "Benar: (1,3)−(−3,1)=(4,2).",
+      "Salah: (2,1) memberi konstanta (3,−1).",
+      "Salah: solusi pusat eksplisit membuktikan mungkin."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi pusat rotasi ekuivalen melalui identitas transformasi seluruh bidang.",
+    "signature": "tg-pusat-rotasi-ekuivalen"
+  },
+  {
+    "kode": 1757,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Untuk parameter nyata a, transformasi F_a(x,y)=(x+a,−y+6). Pilih semua pernyataan benar tentang klasifikasinya.",
+    "opsi": [
+      "Jika a=0, F_a adalah refleksi pada y=3.",
+      "Jika a≠0, F_a tidak memiliki titik tetap dan bukan refleksi garis tunggal.",
+      "Untuk semua a, komposisi F_a dengan dirinya adalah identitas.",
+      "Jika a≠0, kuadrat F_a adalah translasi (2a,0)."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Titik tetap memerlukan a=0 dan y=3. Komposisi dua kali memberi (x+2a,y), jadi bukan identitas saat a≠0.",
+    "auditOpsi": [
+      "Benar: y menjadi 2×3−y.",
+      "Benar: x+a=x mustahil jika a≠0; refleksi garis selalu punya titik tetap.",
+      "Salah: a=1 memberi translasi (2,0).",
+      "Benar: komponen vertikal saling meniadakan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis perubahan klasifikasi berdasarkan parameter, titik tetap, dan kuadrat transformasi.",
+    "signature": "tg-klasifikasi-refleksi-geser-parameter"
+  },
+  {
+    "kode": 1758,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Tim menyatakan semua urutan dari operasi berikut memberi hasil sama pada seluruh bidang: D dilatasi faktor 2 di O, R rotasi 90° berlawanan arah jarum jam di O, T translasi (1,0). Pilih semua evaluasi benar.",
+    "opsi": [
+      "D dan R boleh ditukar karena keduanya sepusat dan perkalian skalar komutatif dengan rotasi.",
+      "D dan T boleh ditukar tanpa perubahan vektor.",
+      "R setelah T menghasilkan bayangan O=(0,1), tetapi T setelah R menghasilkan (1,0).",
+      "D setelah T setara T dengan vektor (2,0) setelah D, bukan T semula."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "D(RX)=R(DX). Namun D(X+e)=2X+2e, sedangkan T(DX)=2X+e. Rotasi juga mengubah e=(1,0) menjadi (0,1).",
+    "auditOpsi": [
+      "Benar: kedua rumus sama-sama 2R(X).",
+      "Salah: pada asal hasilnya (2,0) versus (1,0).",
+      "Benar: asal menjadi saksi ketidakkomutatifan.",
+      "Benar: vektor harus ikut dikalikan 2."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi klaim universal urutan melalui identitas dan kontra-contoh serta memberi koreksi strategi.",
+    "signature": "tg-audit-tiga-operasi-komutatif"
+  },
+  {
+    "kode": 1759,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Diketahui tiga titik A(0,0), B(1,0), C(0,1). Dua transformasi F dan G masing-masing merupakan komposisi berhingga translasi, rotasi, refleksi, dan dilatasi dengan faktor tak nol. Diketahui F dan G memberi bayangan sama pada A,B,C. Nilailah argumen berikut.",
+    "opsi": [
+      "Karena komposisi tersebut berbentuk affine, kesamaan pada tiga titik tidak segaris memaksa F=G di seluruh bidang.",
+      "Kesamaan pada A dan B saja selalu cukup.",
+      "Setiap titik (x,y) dapat ditulis A+x(B−A)+y(C−A), sehingga bayangannya ditentukan oleh bayangan A,B,C.",
+      "Mengganti C dengan (2,0) tetap menjamin keunikan transformasi."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Transformasi affine memiliki bentuk MX+t. Bayangan A menentukan t; selisih bayangan B dan C terhadap A menentukan dua kolom M. Dua titik segaris saja tidak membedakan identitas dari refleksi sumbu x.",
+    "auditOpsi": [
+      "Benar: selisih dua aturan affine nol pada basis dan asal.",
+      "Salah: identitas dan refleksi sumbu x sama pada A,B tetapi beda pada C.",
+      "Benar: affine mempertahankan kombinasi affine dengan koefisien berjumlah 1.",
+      "Salah: tiga titik di sumbu x masih tidak membedakan identitas dari refleksi sumbu x."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai bukti kecukupan data berdasarkan basis affine dan kontra-contoh degenerasi.",
+    "signature": "tg-bukti-keunikan-tiga-titik-affine"
+  },
+  {
+    "kode": 1760,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Sebuah transformasi S diperoleh dari komposisi translasi, rotasi, refleksi, dan dilatasi faktor tak nol. S memetakan A(0,0) ke A′(1,1), B(2,0) ke B′(1,5), C(0,1) ke C′(−1,1). Nilailah klaim berikut tentang S.",
+    "opsi": [
+      "Faktor skala panjang S adalah 2.",
+      "S dapat ditulis rotasi 90° berlawanan arah jarum jam di O, lalu dilatasi faktor 2 di O, lalu translasi (1,1).",
+      "S pasti mengandung refleksi dalam setiap representasinya karena absis C′ negatif.",
+      "Untuk setiap titik (x,y), S(x,y)=(1−2y,1+2x)."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Vektor AB=(2,0) menjadi (0,4) dan AC=(0,1) menjadi (−2,0): skala 2 serta rotasi positif 90°. Rumus affine ditentukan oleh tiga titik tidak segaris dan sama dengan (1−2y,1+2x).",
+    "auditOpsi": [
+      "Benar: panjang A′B′/AB=4/2=2, juga A′C′/AC=2.",
+      "Benar: komposisi menghasilkan (−2y,2x)+(1,1).",
+      "Salah: tanda absis bukan orientasi; representasi tanpa refleksi telah diberikan.",
+      "Benar: cocok dengan basis A,B,C dan keunikan affine menjamin seluruh bidang."
+    ],
+    "level": "C5",
+    "alasanHots": "Menyintesis skala, orientasi, dan keunikan affine untuk menilai representasi global.",
+    "signature": "tg-sintesis-kesebangunan-tiga-basis"
+  }
+]

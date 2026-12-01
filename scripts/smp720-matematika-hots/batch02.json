@@ -1,0 +1,3359 @@
+[
+  {
+    "kode": 1361,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Bulatkan 7.846 ke ratusan terdekat.",
+    "opsi": [
+      "7.800",
+      "7.900",
+      "8.000",
+      "7.840"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Angka puluhan 4 sehingga ratusan tetap: 7.800.",
+    "auditOpsi": [
+      "Benar: jarak ke 7.800 adalah 46.",
+      "Salah: jarak ke 7.900 adalah 54, lebih jauh.",
+      "Salah: 8.000 adalah pembulatan ribuan.",
+      "Salah: 7.840 bukan kelipatan seratus."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; menerapkan aturan pembulatan langsung.",
+    "signature": "estimasi-ratusan-7846"
+  },
+  {
+    "kode": 1362,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Untuk menaksir 198 × 31, kedua faktor dibulatkan ke puluhan terdekat. Taksirannya adalah ...",
+    "opsi": [
+      "6.000",
+      "6.200",
+      "5.700",
+      "600"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "198 menjadi 200 dan 31 menjadi 30; hasil taksiran 6.000.",
+    "auditOpsi": [
+      "Benar: 200 × 30 = 6.000.",
+      "Salah: 6.200 memakai 31 tanpa pembulatan.",
+      "Salah: 198 tidak dibulatkan menjadi 190.",
+      "Salah: kehilangan satu faktor sepuluh."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; pembulatan dan perkalian langsung.",
+    "signature": "estimasi-produk-puluhan"
+  },
+  {
+    "kode": 1363,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Nilai √70 terletak di antara dua bilangan bulat berurutan mana?",
+    "opsi": [
+      "6 dan 7",
+      "7 dan 8",
+      "8 dan 9",
+      "9 dan 10"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "64 < 70 < 81 sehingga 8 < √70 < 9.",
+    "auditOpsi": [
+      "Salah: kuadratnya 36 dan 49, keduanya di bawah 70.",
+      "Salah: 70 lebih besar daripada 8².",
+      "Benar: 8² < 70 < 9².",
+      "Salah: 9² sudah melebihi 70."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membatasi akar dengan kuadrat terdekat.",
+    "signature": "estimasi-akar70"
+  },
+  {
+    "kode": 1364,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Harga empat penghapus masing-masing Rp4.950. Jika harga satuan ditaksir ke ribuan terdekat, taksiran totalnya ...",
+    "opsi": [
+      "Rp16.000",
+      "Rp19.000",
+      "Rp20.000",
+      "Rp24.000"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Rp4.950 dibulatkan menjadi Rp5.000; empat buah sekitar Rp20.000.",
+    "auditOpsi": [
+      "Salah: Rp4.950 lebih dekat Rp5.000 daripada Rp4.000.",
+      "Salah: bukan hasil 4 × Rp5.000.",
+      "Benar: 4 × Rp5.000 = Rp20.000.",
+      "Salah: memakai taksiran Rp6.000 yang tidak terdekat."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; taksiran harga langsung.",
+    "signature": "estimasi-penghapus-ribuan"
+  },
+  {
+    "kode": 1365,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dengan bilangan yang mudah dihitung, 598 ÷ 19,8 paling dekat dengan ...",
+    "opsi": [
+      "3",
+      "30",
+      "300",
+      "60"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "598 ≈ 600 dan 19,8 ≈ 20, sehingga hasil sekitar 30.",
+    "auditOpsi": [
+      "Salah: 19,8 × 3 hanya 59,4.",
+      "Benar: 600 ÷ 20 = 30.",
+      "Salah: 19,8 × 300 = 5.940.",
+      "Salah: 19,8 × 60 = 1.188, hampir dua kali pembilang."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; memakai bilangan kompatibel.",
+    "signature": "estimasi-bagi-kompatibel"
+  },
+  {
+    "kode": 1366,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Panjang 12,746 m dibulatkan hingga dua angka di belakang koma menjadi ...",
+    "opsi": [
+      "12,74 m",
+      "12,75 m",
+      "12,70 m",
+      "12,80 m"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Angka perseribuan 6 menaikkan angka perseratus dari 4 menjadi 5.",
+    "auditOpsi": [
+      "Salah: ini pemotongan, bukan pembulatan.",
+      "Benar: 12,746 lebih dekat ke 12,75.",
+      "Salah: ketelitian dua desimal tidak menghapus angka perseratus begitu saja.",
+      "Salah: 12,80 berjarak 0,054, bukan terdekat."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; aturan pembulatan desimal.",
+    "signature": "estimasi-dua-desimal"
+  },
+  {
+    "kode": 1367,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua taksiran yang diperoleh dengan membulatkan setiap bilangan ke ratusan terdekat terlebih dahulu.",
+    "opsi": [
+      "382 + 614 ≈ 1.000",
+      "749 − 218 ≈ 500",
+      "251 + 351 ≈ 600",
+      "891 − 149 ≈ 800"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Pembulatan menghasilkan 400+600, 700−200, 300+400, dan 900−100.",
+    "auditOpsi": [
+      "Benar: 400+600=1.000.",
+      "Benar: 700−200=500.",
+      "Salah: 300+400=700, bukan 600.",
+      "Benar: 900−100=800."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; pembulatan tiap suku secara langsung.",
+    "signature": "estimasi-operasi-ratusan"
+  },
+  {
+    "kode": 1368,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua bilangan yang menjadi 6,3 jika dibulatkan ke satu angka di belakang koma.",
+    "opsi": [
+      "6,26",
+      "6,34",
+      "6,35",
+      "6,24"
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Untuk bilangan positif, rentangnya 6,25 ≤ x < 6,35.",
+    "auditOpsi": [
+      "Benar: perseratus 6 menaikkan 6,2 ke 6,3.",
+      "Benar: perseratus 4 mempertahankan 6,3.",
+      "Salah: 6,35 dibulatkan menjadi 6,4.",
+      "Salah: 6,24 dibulatkan menjadi 6,2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali hasil pembulatan.",
+    "signature": "estimasi-prapeta63"
+  },
+  {
+    "kode": 1369,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Nilai Benar/Salah setiap pernyataan pembulatan berikut; angka 5 dibulatkan naik.",
+    "opsi": [
+      "2.450 ke ratusan terdekat menjadi 2.500.",
+      "8,04 ke satu desimal menjadi 8,1.",
+      "99 ke puluhan terdekat menjadi 100.",
+      "0,678 ke dua desimal menjadi 0,68."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Digit penentu masing-masing adalah 5, 4, 9, dan 8.",
+    "auditOpsi": [
+      "Benar: tepat di tengah, sehingga naik ke 2.500.",
+      "Salah: 8,04 menjadi 8,0.",
+      "Benar: 99 berjarak 1 dari 100.",
+      "Benar: angka 8 menaikkan perseratus 7 menjadi 8."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; memeriksa aturan pembulatan.",
+    "signature": "estimasi-aturan-campuran"
+  },
+  {
+    "kode": 1370,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Untuk menaksir luas persegi panjang 19,7 cm × 10,2 cm, panjang dan lebar dibulatkan ke satuan terdekat. Nilai setiap pernyataan.",
+    "opsi": [
+      "Panjang ditaksir 20 cm.",
+      "Lebar ditaksir 10 cm.",
+      "Luas taksiran 200 cm².",
+      "Luas taksiran pasti sama dengan luas sebenarnya."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Taksiran luas 20×10=200, sedangkan luas asli 200,94 cm².",
+    "auditOpsi": [
+      "Benar: 19,7 lebih dekat 20.",
+      "Benar: 10,2 lebih dekat 10.",
+      "Benar: 20×10=200.",
+      "Salah: 19,7×10,2=200,94, tidak sama dengan 200."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; pembulatan ukuran langsung.",
+    "signature": "estimasi-luas-dasar"
+  },
+  {
+    "kode": 1371,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Panitia membeli 23 kotak seharga Rp19.700 per kotak dengan uang Rp460.000. Tanpa menghitung total tepat, strategi mana membuktikan uang cukup?",
+    "opsi": [
+      "Naikkan harga ke Rp20.000; 23 × Rp20.000 = Rp460.000 adalah batas atas.",
+      "Turunkan harga ke Rp19.000; total di bawah anggaran pasti cukup.",
+      "Bulatkan jumlah kotak turun ke 20 lalu kalikan harga asli.",
+      "Karena harga dekat Rp20.000, total tepat Rp460.000."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Batas atas total sudah tidak melebihi anggaran, maka total asli yang lebih kecil pasti terjangkau.",
+    "auditOpsi": [
+      "Benar: 19.700<20.000, sehingga total asli<460.000.",
+      "Salah: batas bawah di bawah anggaran tidak membatasi total dari atas.",
+      "Salah: mengurangi jumlah kotak memberi batas bawah, bukan jaminan.",
+      "Salah: kedekatan tidak memberi persamaan; selisih total 23×300."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis arah galat untuk memilih bukti kecukupan anggaran, bukan sekadar menaksir total.",
+    "signature": "estimasi-anggaran-batasatas"
+  },
+  {
+    "kode": 1372,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Berat tiap paket ada pada rentang 1,8–2,1 kg. Kurir hendak membawa 15 paket dengan batas 30 kg. Kesimpulan paling sah dari informasi ini?",
+    "opsi": [
+      "Pasti aman karena 15×2=30.",
+      "Pasti berlebih karena ada batas 2,1 kg.",
+      "Belum dapat dipastikan; total dapat 27 hingga 31,5 kg.",
+      "Pasti tepat 30 kg karena 2 kg adalah taksiran."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Rentang total melintasi batas 30 kg, sehingga diperlukan berat aktual atau batas yang lebih ketat.",
+    "auditOpsi": [
+      "Salah: 2 kg bukan batas atas.",
+      "Salah: semua paket 1,8 kg menghasilkan 27 kg.",
+      "Benar: 15×1,8=27 dan 15×2,1=31,5.",
+      "Salah: rentang tidak menentukan berat tunggal."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis ketidakpastian kumulatif dan membedakan kemungkinan dari jaminan.",
+    "signature": "estimasi-kurir-rentang"
+  },
+  {
+    "kode": 1373,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua tim menaksir 49×51. Tim I memakai 50×50; tim II memakai 49×50. Pernyataan evaluasi mana benar?",
+    "opsi": [
+      "Tim I tepat karena galat faktor saling menghapus sempurna.",
+      "Tim I berlebih 1; tim II kurang 49, jadi Tim I lebih teliti.",
+      "Tim II berlebih 49, jadi Tim II lebih teliti.",
+      "Keduanya mempunyai galat sama karena hanya mengubah faktor satu satuan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "(50−1)(50+1)=2.500−1. Tim I memperoleh 2.500; Tim II 2.450, sedangkan hasil asli 2.499.",
+    "auditOpsi": [
+      "Salah: masih ada suku −1 pada produk.",
+      "Benar: galat mutlaknya 1 dan 49.",
+      "Salah: 2.450 di bawah 2.499.",
+      "Salah: perubahan faktor berdampak dikalikan faktor lainnya."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan dua strategi melalui struktur galat produk.",
+    "signature": "estimasi-produk-simetri"
+  },
+  {
+    "kode": 1374,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Papan menunjukkan panjang jalan 12 km setelah pembulatan ke kilometer terdekat. Sita menyimpulkan jarak pergi-pulang pasti 24 km. Kritik terbaik?",
+    "opsi": [
+      "Benar karena pembulatan tidak mengubah panjang.",
+      "Salah; jarak satu arah pasti 12,5 km.",
+      "Salah; jarak pergi-pulang dapat dari 23 km sampai kurang dari 25 km.",
+      "Salah; jarak pergi-pulang selalu kurang dari 24 km."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Panjang asli 11,5 ≤ d <12,5. Penggandaan menghasilkan 23 ≤2d<25.",
+    "auditOpsi": [
+      "Salah: nilai yang ditampilkan sudah kehilangan ketelitian.",
+      "Salah: 12,5 justru dibulatkan ke 13.",
+      "Benar: interval asli digandakan, bukan dianggap satu angka.",
+      "Salah: d=12,2 menghasilkan 24,4 km."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi interval prapembulatan dan menguji kepastian simpulan.",
+    "signature": "estimasi-jalan-pergipulang"
+  },
+  {
+    "kode": 1375,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Resep membutuhkan 0,48 kg tepung per loyang. Untuk 11 loyang tersedia 5 kg. Aldi membulatkan menjadi 0,5×10=5 lalu menyatakan cukup. Analisis mana paling tepat?",
+    "opsi": [
+      "Dua pembulatan berlawanan pasti saling meniadakan.",
+      "Kesimpulan cukup tidak sah; 10 loyang sudah memakai 4,8 kg dan sisa 0,2 kg kurang untuk satu loyang.",
+      "Pasti cukup sebab 0,48<0,5.",
+      "Tidak cukup hanya karena setiap pembulatan harus selalu turun."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Menaikkan kebutuhan satuan tetapi menurunkan jumlah tidak memberi batas total yang jelas; kebutuhan asli 5,28 kg.",
+    "auditOpsi": [
+      "Salah: galat tidak otomatis sama besar.",
+      "Benar: setelah 10 loyang tersisa 0,2<0,48.",
+      "Salah: argumen mengabaikan loyang ke-11.",
+      "Salah: pembulatan naik boleh dipakai untuk batas atas; masalahnya arah gabungan."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis strategi pembulatan campuran dengan kendala persediaan.",
+    "signature": "estimasi-tepung-kesalahan-gabungan"
+  },
+  {
+    "kode": 1376,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah sensor memiliki galat mutlak paling besar 0,3 °C. Tampilan menunjukkan 37,8 °C. Ambang bahaya adalah suhu sebenarnya ≥38 °C. Keputusan mana didukung data?",
+    "opsi": [
+      "Pasti tidak bahaya karena 37,8<38.",
+      "Pasti bahaya karena batas atas 38,1.",
+      "Belum pasti; suhu sebenarnya 37,5–38,1 °C melintasi ambang.",
+      "Suhu sebenarnya hanya dapat 37,5 atau 38,1 °C."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Galat maksimum membentuk interval, bukan hanya dua titik. Interval mencakup kondisi aman dan bahaya.",
+    "auditOpsi": [
+      "Salah: suhu 38,05 masih cocok dengan tampilan dan galat.",
+      "Salah: suhu 37,6 juga mungkin.",
+      "Benar: 37,8±0,3 memberi 37,5 hingga 38,1.",
+      "Salah: suhu di dalam interval juga mungkin."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai keputusan berbasis ambang dengan ketidakpastian pengukuran.",
+    "signature": "estimasi-sensor-ambang"
+  },
+  {
+    "kode": 1377,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk memastikan 317×28 melebihi 8.000 tanpa perkalian panjang, argumen mana sah?",
+    "opsi": [
+      "317>300 dan 28>27 sehingga produknya>8.100.",
+      "317<400 dan 28<30 sehingga produknya<12.000.",
+      "317>300 dan 28<30 sehingga produknya>9.000.",
+      "317 dibulatkan 300, maka produk asli sama dengan 8.400."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Dua batas bawah positif memberi produk batas bawah 300×27=8.100, yang sudah di atas target.",
+    "auditOpsi": [
+      "Benar: kedua faktor asli lebih besar daripada faktor batas bawah.",
+      "Salah: batas atas 12.000 tidak membuktikan melewati 8.000.",
+      "Salah: satu faktor naik dan satu turun tidak menentukan arah produk.",
+      "Salah: pembulatan tidak memberi persamaan tepat."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih pembatas perkalian yang relevan untuk membuktikan ketaksamaan.",
+    "signature": "estimasi-produk-buktibawah"
+  },
+  {
+    "kode": 1378,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Ada 96 penumpang. Setiap minibus memiliki 14 kursi. Rudi menaksir 100÷10=10 minibus. Untuk menentukan jumlah minimal, penilaian terbaik adalah ...",
+    "opsi": [
+      "Taksiran itu membuktikan tepat 10 minibus minimal.",
+      "Taksiran terlalu konservatif; 6 minibus hanya 84 kursi dan 7 memberi 98, jadi minimal 7.",
+      "Cukup 6 karena 96÷14 dekat 6.",
+      "Cukup 5 karena kedua bilangan boleh dibulatkan turun."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kebutuhan kendaraan harus memenuhi kapasitas dan minimalitas; pasangan 6 dan 7 memberi bukti batas.",
+    "auditOpsi": [
+      "Salah: 10 memang cukup tetapi belum minimal.",
+      "Benar: 84<96≤98.",
+      "Salah: enam kendaraan kekurangan 12 kursi.",
+      "Salah: lima hanya memberi 70 kursi."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan taksiran aman dari solusi integer minimal dengan bukti kapasitas.",
+    "signature": "estimasi-minibus-minimal"
+  },
+  {
+    "kode": 1379,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua hasil pengukuran dibulatkan ke sentimeter terdekat: pita P 20 cm dan Q 21 cm. Pernyataan mana pasti benar?",
+    "opsi": [
+      "Q tepat 1 cm lebih panjang.",
+      "Q lebih panjang daripada P, tetapi selisihnya tidak harus 1 cm.",
+      "P mungkin lebih panjang daripada Q.",
+      "P dan Q mungkin sama panjang."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "P∈[19,5;20,5), Q∈[20,5;21,5), sehingga Q>P dengan selisih positif yang kurang dari 2.",
+    "auditOpsi": [
+      "Salah: P=20,4 dan Q=20,6 memberi selisih 0,2.",
+      "Benar: P<20,5≤Q.",
+      "Salah: interval kedua selalu di atas interval pertama.",
+      "Salah: batas 20,5 tidak termasuk interval P."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan interval setengah terbuka, bukan mengurangkan angka tampilan saja.",
+    "signature": "estimasi-pita-urutan-pasti"
+  },
+  {
+    "kode": 1380,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Laporan menyatakan 30 dari 49 siswa setuju. Untuk menilai klaim 'lebih dari 60%', argumen mana paling kuat?",
+    "opsi": [
+      "49≈50 sehingga tepat 60%, maka klaim salah.",
+      "60% dari 50 adalah 30; penyebut asli lebih kecil sehingga 30/49>60%.",
+      "30<49 sehingga persentasenya pasti di bawah 60%.",
+      "Semua pembulatan persentase selalu memberi batas bawah."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dengan pembilang tetap positif, penyebut yang lebih kecil menaikkan pecahan. Jadi 30/49>30/50=0,6.",
+    "auditOpsi": [
+      "Salah: nilai taksiran tidak sama dengan proporsi asli.",
+      "Benar: arah perubahan penyebut membuktikan klaim.",
+      "Salah: 30<49 hanya membuktikan kurang dari 100%.",
+      "Salah: arah pembulatan bergantung pada perubahan pembilang dan penyebut."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis arah galat rasio untuk menilai klaim persentase.",
+    "signature": "estimasi-persetujuan-rasio"
+  },
+  {
+    "kode": 1381,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah aula berukuran sekitar 18,9 m × 10,9 m. Tono memakai 19×11=209 m² lalu membeli cat yang cukup untuk 205 m². Tanpa luas tepat, evaluasi yang sah?",
+    "opsi": [
+      "Pasti cukup karena 205 dekat 209.",
+      "Pasti kurang sebab luas asli>18,8×10,9=204,92 saja.",
+      "Belum terbukti dari batas 209; perlu batas bawah yang melebihi 205 atau perhitungan lebih teliti.",
+      "Pasti cukup karena pembulatan kedua sisi ke atas selalu memperkecil luas."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Batas atas 209 yang melebihi kapasitas tidak sendiri membuktikan kekurangan. Misalnya hitungan lebih teliti memberi 206,01>205.",
+    "auditOpsi": [
+      "Salah: kedekatan tidak menjamin kecukupan.",
+      "Salah: batas bawah 204,92 masih di bawah 205 dan tidak cukup membuktikan.",
+      "Benar: jenis batas harus cocok dengan klaim kekurangan.",
+      "Salah: menaikkan dua faktor positif menaikkan produk."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kecukupan sebuah bukti batas, bukan hanya jawaban numeriknya.",
+    "signature": "estimasi-cat-bukti-tidakcukup"
+  },
+  {
+    "kode": 1382,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dina mengukur 40 batang dengan galat setiap batang paling besar 0,2 cm, lalu menjumlahkan hasil. Ia mengklaim galat total paling besar 0,2 cm. Perbaikan mana sah tanpa asumsi galat acak?",
+    "opsi": [
+      "Galat total paling besar 8 cm karena semua galat bisa searah.",
+      "Galat total selalu nol karena galat saling meniadakan.",
+      "Galat total tepat 8 cm untuk semua pengukuran.",
+      "Galat total paling besar 0,005 cm karena dibagi 40."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Batas terburuk jumlah galat mutlak adalah 40×0,2=8 cm; ini maksimum, bukan nilai wajib.",
+    "auditOpsi": [
+      "Benar: kemungkinan semua galat +0,2 mencapai +8.",
+      "Salah: tidak ada jaminan arah galat berlawanan.",
+      "Salah: galat bisa nol atau nilai lain dalam batas.",
+      "Salah: yang dihitung jumlah, bukan rata-rata; bahkan rata-rata berbatas 0,2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis akumulasi galat terburuk dan menolak asumsi pembatalan tanpa dasar.",
+    "signature": "estimasi-akumulasi-galat"
+  },
+  {
+    "kode": 1383,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Waktu dua tahap berturut-turut masing-masing 18–22 menit dan 27–31 menit. Target selesai paling lama 50 menit. Pilih simpulan yang sah.",
+    "opsi": [
+      "Waktu total minimal 45 menit.",
+      "Waktu total maksimal 53 menit.",
+      "Target pasti tercapai karena titik tengah total 49 menit.",
+      "Target mungkin tercapai, tetapi tidak terjamin."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Rentang total [45,53] memuat nilai di kedua sisi target 50.",
+    "auditOpsi": [
+      "Benar: 18+27=45.",
+      "Benar: 22+31=53.",
+      "Salah: titik tengah bukan batas atas.",
+      "Benar: total 45 memenuhi, total 53 tidak."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan interval waktu dan memisahkan kemungkinan dari kepastian target.",
+    "signature": "estimasi-duatahap-target"
+  },
+  {
+    "kode": 1384,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Harga positif p dibulatkan ke ribuan menjadi Rp8.000 dan banyak barang tepat 12. Pilih pernyataan yang pasti benar, dengan aturan setengah dibulatkan naik.",
+    "opsi": [
+      "p minimal Rp7.500.",
+      "Total pembelian kurang dari Rp102.000.",
+      "Total pasti Rp96.000.",
+      "Galat total terhadap Rp96.000 paling besar Rp6.000."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "7.500≤p<8.500; total 90.000≤12p<102.000 dan selisih mutlak dari 96.000 paling besar 6.000.",
+    "auditOpsi": [
+      "Benar: 7.500 adalah batas bawah prapembulatan.",
+      "Benar: 12p<12×8.500.",
+      "Salah: p=7.600 memberi Rp91.200.",
+      "Benar: tiap harga berselisih paling besar 500, dikali 12."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan batas total dan galat dari informasi harga yang dibulatkan.",
+    "signature": "estimasi-harga-prapembulatan"
+  },
+  {
+    "kode": 1385,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Untuk menilai apakah 68×39<2.800 tanpa menghitung produk tepat, pilih semua bukti yang valid.",
+    "opsi": [
+      "68<70 dan 39<40, maka produk<70×40=2.800.",
+      "68>60 dan 39>30, maka produk>1.800, sehingga pasti<2.800.",
+      "68×39<68×40=2.720<2.800.",
+      "68×39<70×39<70×40=2.800."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Batas atas di bawah atau sama dengan target membuktikan klaim; batas bawah 1.800 tidak membuktikannya.",
+    "auditOpsi": [
+      "Benar: perkalian positif mempertahankan arah batas.",
+      "Salah: bilangan lebih besar dari 1.800 bisa juga melebihi 2.800.",
+      "Benar: menaikkan 39 ke 40 memberi batas atas 2.720.",
+      "Benar: kedua langkah menaikkan produk secara ketat."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi beberapa rantai pembuktian dan mendeteksi inferensi dari batas yang salah arah.",
+    "signature": "estimasi-produk-rantai-bukti"
+  },
+  {
+    "kode": 1386,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah bilangan x positif ditaksir dengan 20. Diketahui 19≤x≤21. Pilih klaim yang terjamin.",
+    "opsi": [
+      "Galat mutlak taksiran paling besar 1.",
+      "Galat relatif terhadap x paling besar 1/19.",
+      "Galat relatif pasti 5%.",
+      "Taksiran dapat lebih besar maupun lebih kecil daripada nilai asli."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "|20−x|≤1 dan x≥19, maka |20−x|/x≤1/19. Pada x=20 galat nol.",
+    "auditOpsi": [
+      "Benar: jarak ke titik tengah maksimal 1.",
+      "Benar: pembilang≤1 dan penyebut≥19.",
+      "Salah: x=20 memberi galat 0%.",
+      "Benar: x=19 memberi taksiran berlebih dan x=21 memberi kekurangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan galat absolut, relatif, dan arah galat pada satu interval.",
+    "signature": "estimasi-galat-relatif"
+  },
+  {
+    "kode": 1387,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Panjang sisi persegi sebenarnya s dengan 9,5≤s<10,5 cm, ditampilkan sebagai 10 cm. Nilai setiap klaim.",
+    "opsi": [
+      "Kelilingnya dapat 38 cm.",
+      "Luasnya pasti 100 cm².",
+      "Luas sebenarnya kurang dari 110,25 cm².",
+      "Galat luas terhadap 100 cm² pasti sama dengan empat kali galat sisi."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Keliling 4s dan luas s²; batas luas 90,25≤s²<110,25. Galat luas tidak linear terhadap galat sisi.",
+    "auditOpsi": [
+      "Benar: s=9,5 memberi keliling 38.",
+      "Salah: s=9,5 memberi luas 90,25.",
+      "Benar: s positif dan s<10,5 sehingga s²<110,25.",
+      "Salah: s=9,5 memberi galat sisi 0,5 tetapi galat luas 9,75, bukan 2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis dampak ketidakpastian ukuran pada keliling dan luas yang bersifat berbeda.",
+    "signature": "estimasi-persegi-propagasi"
+  },
+  {
+    "kode": 1388,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Kapasitas tangki 500 L. Debit masuk selama 8 menit berada antara 58 dan 64 L/menit, tanpa air keluar dan tangki mula-mula kosong. Nilai klaim berikut.",
+    "opsi": [
+      "Volume masuk minimal 464 L.",
+      "Tangki pasti tidak meluap.",
+      "Debit tetap 64 L/menit dapat menyebabkan luapan.",
+      "Memakai titik tengah 61 L/menit membuktikan semua keadaan aman."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Volume berada pada [464,512] L. Rata-rata taksiran 488 L tidak menutup kemungkinan 512 L.",
+    "auditOpsi": [
+      "Benar: 8×58=464.",
+      "Salah: 8×64=512>500.",
+      "Benar: kelebihan masuk 12 L jika debit maksimum terus berlangsung.",
+      "Salah: 488 L hanya satu skenario, bukan batas atas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji keselamatan terhadap rentang debit dan membantah jaminan berdasarkan titik tengah.",
+    "signature": "estimasi-tangki-luapan"
+  },
+  {
+    "kode": 1389,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Nina menaksir jumlah 47,8+52,3 dengan 48+52=100. Nilai evaluasi berikut.",
+    "opsi": [
+      "Suku pertama dinaikkan 0,2.",
+      "Suku kedua diturunkan 0,3.",
+      "Total taksiran lebih besar daripada jumlah asli.",
+      "Galat total dapat ditemukan dari 0,2−0,3 tanpa menjumlahkan dua bilangan asli."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Galat taksiran dikurangi nilai asli adalah +0,2−0,3=−0,1, jadi taksiran kurang 0,1.",
+    "auditOpsi": [
+      "Benar: 48−47,8=0,2.",
+      "Benar: 52,3−52=0,3.",
+      "Salah: jumlah asli 100,1 melebihi taksiran 100.",
+      "Benar: galat penjumlahan adalah jumlah galat bertanda."
+    ],
+    "level": "C4",
+    "alasanHots": "Melacak galat bertanda untuk menilai arah dan besar kesalahan strategi.",
+    "signature": "estimasi-galat-bertanda-jumlah"
+  },
+  {
+    "kode": 1390,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Laporan menyebut 4.000 pengunjung setelah pembulatan ke ribuan terdekat. Tiket seharga Rp10.000, semua pengunjung membayar satu tiket. Nilai klaim berikut.",
+    "opsi": [
+      "Jumlah sebenarnya dapat 3.500 orang.",
+      "Pendapatan pasti Rp40.000.000.",
+      "Pendapatan kurang dari Rp45.000.000.",
+      "Jumlah 4.500 orang sesuai dengan laporan itu."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jumlah bulat n memenuhi 3.500≤n≤4.499. Pendapatan karena itu dari Rp35 juta sampai Rp44,99 juta.",
+    "auditOpsi": [
+      "Benar: 3.500 dibulatkan naik menjadi 4.000.",
+      "Salah: n=3.500 memberi Rp35.000.000.",
+      "Benar: n<4.500 sehingga 10.000n<45.000.000.",
+      "Salah: 4.500 dibulatkan menjadi 5.000."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan interval pembulatan dengan kendala bilangan bulat dan pendapatan.",
+    "signature": "estimasi-pengunjung-pendapatan"
+  },
+  {
+    "kode": 1391,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Jarak rute 99–101 km dan kecepatan konstan 48–52 km/jam. Sopir ingin jaminan tiba dalam 2 jam tanpa berhenti. Evaluasi mana tepat?",
+    "opsi": [
+      "Terjamin sebab 100÷50=2.",
+      "Tidak terjamin; skenario 101÷48>2, meskipun beberapa skenario seperti 99÷52<2 memenuhi.",
+      "Pasti terlambat karena batas atas waktu melebihi 2.",
+      "Terjamin karena jarak maksimum dibagi kecepatan maksimum kurang dari 2."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Waktu meningkat saat jarak meningkat dan menurun saat kecepatan meningkat; kasus terburuk memakai jarak maksimum dan kecepatan minimum.",
+    "auditOpsi": [
+      "Salah: titik tengah tidak mewakili kasus terburuk.",
+      "Benar: 101>96 memberi 101/48>2; 99<104 memberi 99/52<2.",
+      "Salah: batas atas berlebih tidak berarti semua waktu berlebih.",
+      "Salah: 101/52 bukan batas atas waktu."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi jaminan waktu dari dua ketidakpastian dengan pengaruh berlawanan pada rasio.",
+    "signature": "estimasi-rute-kecepatan-terburuk"
+  },
+  {
+    "kode": 1392,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Panjang dan lebar taman masing-masing dilaporkan 20 m dan 10 m setelah pembulatan ke meter terdekat. Kapasitas pupuk satu kantong 105 m². Berapa kantong minimal yang menjamin cukup untuk semua ukuran yang sesuai laporan?",
+    "opsi": [
+      "1, karena luas tampilan 200 m² dibagi 105 kurang dari 2.",
+      "2, karena dua kantong menutup 210 m².",
+      "3, sebab luas mungkin melebihi 210 m² meskipun selalu kurang dari 215,25 m².",
+      "4, sebab masing-masing sisi memiliki dua kemungkinan pembulatan."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Luas <20,5×10,5=215,25. Dua kantong tidak menjamin: 20,4×10,4=212,16>210; tiga menutup 315.",
+    "auditOpsi": [
+      "Salah: satu hanya menutup 105, bahkan luas minimum 19,5×9,5=185,25.",
+      "Salah: contoh luas 212,16 melampaui 210.",
+      "Benar: tiga cukup dan contoh di atas membuktikan dua tidak menjamin.",
+      "Salah: empat cukup tetapi bukan minimal; jumlah kasus pembulatan tidak menentukan kantong."
+    ],
+    "level": "C5",
+    "alasanHots": "Menggabungkan batas produk, contoh penyangkal, dan pembuktian minimalitas keputusan robust.",
+    "signature": "estimasi-pupuk-robust-minimal"
+  },
+  {
+    "kode": 1393,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua mesin mengisi kemasan dengan berat aktual A∈[98,102] g dan B∈[49,51] g, independen. Operator ingin menjamin A/B≥2. Pernyataan mana tepat?",
+    "opsi": [
+      "Terjamin karena titik tengah 100/50=2.",
+      "Terjamin karena 98/49=2.",
+      "Tidak terjamin; A=98 dan B=51 merupakan contoh penyangkal yang sah.",
+      "Selalu gagal karena 102/49>2."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Rasio minimum adalah 98/51<2; pasangan ujung searah bukan cukup untuk menjamin semua pasangan independen.",
+    "auditOpsi": [
+      "Salah: titik tengah tidak memberi minimum rasio.",
+      "Salah: 49 adalah penyebut minimum, bukan maksimum.",
+      "Benar: 98<2×51=102.",
+      "Salah: 102/49>2 justru contoh yang memenuhi."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji klaim universal pada rasio interval independen menggunakan pasangan ekstrem yang benar.",
+    "signature": "estimasi-mesin-rasio-independen"
+  },
+  {
+    "kode": 1394,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tagihan terdiri atas 25 biaya. Masing-masing dibulatkan ke rupiah terdekat, lalu dijumlahkan menjadi Rp1.000. Batas galat mutlak terhadap jumlah biaya asli mana yang terjamin dan paling kecil di antara pilihan ini?",
+    "opsi": [
+      "Rp0,50",
+      "Rp5",
+      "Rp12,50",
+      "Rp25"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Setiap galat mutlak≤0,5; total≤25×0,5=12,5. Jika semua biaya berakhir ,50, semua dibulatkan naik dan batas itu tercapai.",
+    "auditOpsi": [
+      "Salah: Rp0,50 hanya batas untuk satu biaya.",
+      "Salah: 25 galat searah 0,5 menghasilkan 12,5.",
+      "Benar: ketaksamaan segitiga memberi 12,5 dan semua pecahan ,50 dapat mencapainya.",
+      "Salah: 25 memang batas aman tetapi bukan yang paling kecil dari pilihan."
+    ],
+    "level": "C5",
+    "alasanHots": "Menentukan ketajaman batas galat agregat dengan konstruksi kasus ekstrem, bukan asumsi pembatalan.",
+    "signature": "estimasi-tagihan-batas-tajam"
+  },
+  {
+    "kode": 1395,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Nilai positif a dan b masing-masing dibulatkan ke satuan menjadi 8 dan 3. Beni menyatakan a−b pasti dibulatkan menjadi 5. Sanggahan terkuat adalah ...",
+    "opsi": [
+      "Pernyataan pasti benar sebab pembulatan selalu komutatif dengan pengurangan.",
+      "Ambil a=8,4 dan b=2,6; selisih 5,8 dibulatkan menjadi 6, padahal laporan tetap 8 dan 3.",
+      "Ambil a=8 dan b=3; selisih 5 membuktikan klaim salah.",
+      "Selisih pasti negatif karena ada galat pembulatan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "a∈[7,5;8,5), b∈[2,5;3,5); selisih dapat mendekati 4 hingga 6. Pembulatan pengurangan tidak identik dengan pengurangan pembulatan.",
+    "auditOpsi": [
+      "Salah: operasi pembulatan dan pengurangan tidak selalu saling tukar.",
+      "Benar: kedua data memenuhi laporan, tetapi hasil pembulatan selisih bukan 5.",
+      "Salah: contoh itu justru memenuhi klaim dan bukan penyangkal.",
+      "Salah: a≥7,5 dan b<3,5 menjamin selisih>4."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih contoh penyangkal valid untuk sifat operasi pembulatan yang keliru.",
+    "signature": "estimasi-pembulatan-pengurangan"
+  },
+  {
+    "kode": 1396,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah laporan menyatakan waktu proses 2,0 jam, dibulatkan ke satu desimal. Biaya Rp80.000 per jam dihitung proporsional tanpa pembulatan waktu tambahan. Manajer menyiapkan Rp164.000. Apakah jumlah itu menjamin cukup?",
+    "opsi": [
+      "Tidak, karena waktu bisa tepat 2,1 jam.",
+      "Ya, karena waktu asli kurang dari 2,05 jam, sehingga biaya kurang dari Rp164.000.",
+      "Tidak, karena biaya minimum Rp168.000.",
+      "Ya, karena biaya pasti tepat Rp160.000."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "1,95≤t<2,05. Maka 156.000≤80.000t<164.000; titik batas 2,05 tidak termasuk.",
+    "auditOpsi": [
+      "Salah: 2,1 tidak dibulatkan menjadi 2,0.",
+      "Benar: dana sama dengan supremum biaya dan semua biaya aktual di bawahnya.",
+      "Salah: minimum 1,95×80.000=156.000.",
+      "Salah: t=2,04 memberi Rp163.200, bukan Rp160.000."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai jaminan anggaran dengan batas interval terbuka dan biaya proporsional.",
+    "signature": "estimasi-biaya-waktu-batas-terbuka"
+  },
+  {
+    "kode": 1397,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Sebuah tim membandingkan 1.001/499 dengan 2 tanpa pembagian desimal. Pilih semua argumen yang valid.",
+    "opsi": [
+      "Karena 2×499=998<1.001, rasio asli lebih dari 2.",
+      "Karena 1.001/500>1.000/500=2 dan 499<500, rasio asli lebih dari 2.",
+      "Karena 1.001≈1.000 dan 499≈500, rasio asli pasti tepat 2.",
+      "Selisih rasio asli terhadap 2 adalah 3/499, jadi positif."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Pembandingan silang dan dekomposisi 1.001=2×499+3 memberi bukti ketat; taksiran 2 saja tidak memberi kesamaan.",
+    "auditOpsi": [
+      "Benar: pembagian oleh 499 positif mempertahankan arah.",
+      "Benar: rasio asli>1.001/500>2.",
+      "Salah: pembulatan menghilangkan sisa 3 terhadap dua kali penyebut.",
+      "Benar: 1.001/499−2=(1.001−998)/499."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi tiga bentuk bukti rasio dan membedakannya dari kesamaan semu akibat pembulatan.",
+    "signature": "estimasi-rasio-bukti-setara"
+  },
+  {
+    "kode": 1398,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Kawat 10 m dipotong menjadi bagian-bagian yang masing-masing panjangnya antara 0,94 dan 1,02 m. Sisa boleh dibuang dan tidak ada kehilangan karena pemotongan. Pilih semua keputusan yang terjamin.",
+    "opsi": [
+      "Sembilan bagian selalu dapat dibuat untuk setiap panjang yang diizinkan.",
+      "Sepuluh bagian selalu dapat dibuat.",
+      "Sebelas bagian mustahil dibuat.",
+      "Sepuluh bagian mungkin dibuat."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "9×1,02=9,18≤10; 10×1,02=10,2>10 tetapi 10×0,94=9,4≤10; 11×0,94=10,34>10.",
+    "auditOpsi": [
+      "Benar: bahkan sembilan potong terpanjang hanya 9,18 m.",
+      "Salah: sepuluh potong 1,02 m membutuhkan 10,2 m.",
+      "Benar: sebelas potong terpendek pun melebihi 10 m.",
+      "Benar: sepuluh potong 1 m tepat memakai 10 m."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan keputusan robust, layak, dan mustahil melalui batas kebutuhan serta integritas jumlah potongan.",
+    "signature": "estimasi-kawat-robust-layak"
+  },
+  {
+    "kode": 1399,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Dua harga positif masing-masing ditampilkan Rp10.000 setelah pembulatan ke ribuan. Harga sebenarnya p dan q dapat berbeda. Nilai klaim berikut.",
+    "opsi": [
+      "|p−q| pasti kurang dari Rp1.000.",
+      "p/q pasti sama dengan 1.",
+      "p+q selalu kurang dari Rp21.000.",
+      "Jika p+q=Rp20.000 maka p=q."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "p,q∈[9.500,10.500). Selisih mutlak<1.000 dan jumlah<21.000; jumlah tetap tidak mengharuskan dua harga sama.",
+    "auditOpsi": [
+      "Benar: rentang lebarnya 1.000 dengan ujung atas tidak termasuk.",
+      "Salah: p=9.500,q=10.000 memberi rasio 0,95.",
+      "Benar: masing-masing kurang dari 10.500.",
+      "Salah: 9.600+10.400=20.000 tetapi kedua harga berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai beberapa klaim universal dan implikasi balik menggunakan batas terbuka serta contoh penyangkal.",
+    "signature": "estimasi-duaharga-implikasi"
+  },
+  {
+    "kode": 1400,
+    "topik": "Estimasi",
+    "tema": "Bilangan",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Nilai u dibulatkan ke satu desimal menjadi 4,0 dan v menjadi 2,0; keduanya positif dan independen. Nilai setiap klaim tentang estimasi u/v dengan 2.",
+    "opsi": [
+      "Rasio minimum yang mungkin adalah 3,95/2,05.",
+      "Semua rasio sebenarnya lebih besar daripada 3,95/2,05.",
+      "Rasio sebenarnya bisa kurang dari 2.",
+      "Galat absolut rasio terhadap 2 selalu kurang dari 0,1."
+    ],
+    "kunci": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "3,95≤u<4,05 dan 1,95≤v<2,05. Maka 3,95/2,05<u/v<4,05/1,95; batasnya sekitar 1,9268 dan 2,0769, keduanya di dalam (1,9;2,1).",
+    "auditOpsi": [
+      "Salah: v=2,05 tidak diizinkan sehingga batas bawah hanya infimum, tidak tercapai.",
+      "Benar: u≥3,95 dan v<2,05 membuat rasio ketat lebih besar daripada batas itu.",
+      "Benar: u=3,96,v=2,04 memberi u<2v.",
+      "Benar: 3,95>1,9×2,05 dan 4,05<2,1×1,95, sehingga 1,9<u/v<2,1."
+    ],
+    "level": "C5",
+    "alasanHots": "Menganalisis ekstrem rasio setengah terbuka, ketercapaian batas, dan jaminan galat sekaligus.",
+    "signature": "estimasi-rasio-infimum-galat"
+  },
+  {
+    "kode": 1401,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Sederhanakan 7x−3x+5.",
+    "opsi": [
+      "4x+5",
+      "9x",
+      "4x²+5",
+      "10x"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Suku x sejenis sehingga koefisiennya dikurangi: 7−3=4.",
+    "auditOpsi": [
+      "Benar: (7−3)x+5=4x+5.",
+      "Salah: konstanta 5 tidak sejenis dengan x.",
+      "Salah: pengurangan tidak menaikkan pangkat x.",
+      "Salah: konstanta tidak boleh digabung ke koefisien x."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; penggabungan suku sejenis langsung.",
+    "signature": "aljabar-gabung-linear"
+  },
+  {
+    "kode": 1402,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Koefisien y dalam 4x−6y+9 adalah ...",
+    "opsi": [
+      "4",
+      "6",
+      "−6",
+      "9"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Suku y adalah −6y sehingga koefisiennya −6.",
+    "auditOpsi": [
+      "Salah: 4 adalah koefisien x.",
+      "Salah: tanda negatif merupakan bagian koefisien.",
+      "Benar: −6y=(−6)×y.",
+      "Salah: 9 adalah konstanta."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; identifikasi koefisien.",
+    "signature": "aljabar-koefisien-negatif"
+  },
+  {
+    "kode": 1403,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Bentuk pengembangan 3(2a−5) adalah ...",
+    "opsi": [
+      "6a−5",
+      "6a−15",
+      "5a−15",
+      "6a+15"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Faktor 3 dikalikan ke kedua suku dalam kurung.",
+    "auditOpsi": [
+      "Salah: −5 juga harus dikali 3.",
+      "Benar: 3×2a−3×5=6a−15.",
+      "Salah: 3×2a=6a, bukan 5a.",
+      "Salah: hasil kali positif dan negatif tetap negatif."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; distribusi langsung.",
+    "signature": "aljabar-distribusi-dasar"
+  },
+  {
+    "kode": 1404,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Nilai 2p²−q untuk p=−3 dan q=4 adalah ...",
+    "opsi": [
+      "−22",
+      "8",
+      "14",
+      "32"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "(−3)²=9 sehingga 2×9−4=14.",
+    "auditOpsi": [
+      "Salah: kuadrat bilangan negatif bernilai positif.",
+      "Salah: mengalikan p dengan 2 sebelum menguadratkan tidak mengikuti bentuk.",
+      "Benar: 18−4=14.",
+      "Salah: (2p)²−q=32 berbeda dari 2p²−q."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi nilai langsung.",
+    "signature": "aljabar-substitusi-kuadrat"
+  },
+  {
+    "kode": 1405,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Faktorisasi 12m+18 adalah ...",
+    "opsi": [
+      "6(2m+3)",
+      "6(2m+18)",
+      "3(4m+18)",
+      "12(m+6)"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Faktor persekutuan terbesar koefisien 12 dan 18 adalah 6.",
+    "auditOpsi": [
+      "Benar: 6×2m+6×3=12m+18.",
+      "Salah: konstanta hasil pengembangan 108.",
+      "Salah: konstanta hasil pengembangan 54.",
+      "Salah: konstanta hasil pengembangan 72."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mengeluarkan faktor persekutuan.",
+    "signature": "aljabar-faktorpersekutuan"
+  },
+  {
+    "kode": 1406,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Sebuah buku berharga b rupiah. Harga tiga buku dan satu pena seharga Rp2.000 dinyatakan dengan ...",
+    "opsi": [
+      "3+b+2.000",
+      "3b+2.000",
+      "2.003b",
+      "3(b+2.000)"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Tiga buku berharga 3b dan hanya satu pena ditambahkan.",
+    "auditOpsi": [
+      "Salah: tiga buku berarti tiga kali harga, bukan b+3.",
+      "Benar: total 3b+2.000.",
+      "Salah: Rp2.000 bukan koefisien harga buku.",
+      "Salah: bentuk itu membeli tiga pena."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerjemahkan model biaya sederhana.",
+    "signature": "aljabar-model-bukupena"
+  },
+  {
+    "kode": 1407,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua suku yang sejenis dengan 5ab².",
+    "opsi": [
+      "−3ab²",
+      "5a²b",
+      "ab²/2",
+      "7ab"
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Suku sejenis harus memiliki bagian variabel ab² yang sama, koefisien boleh berbeda.",
+    "auditOpsi": [
+      "Benar: variabel a berpangkat 1 dan b berpangkat 2.",
+      "Salah: pangkat a dan b tertukar.",
+      "Benar: koefisiennya 1/2 dengan bagian ab².",
+      "Salah: b berpangkat 1, bukan 2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali suku sejenis.",
+    "signature": "aljabar-sejenis-abkuadrat"
+  },
+  {
+    "kode": 1408,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua bentuk yang identik dengan 4(t+2)−t.",
+    "opsi": [
+      "3t+8",
+      "4t+8−t",
+      "3(t+8)",
+      "3t+2"
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Distribusi memberi 4t+8−t=3t+8.",
+    "auditOpsi": [
+      "Benar: koefisien t adalah 4−1=3.",
+      "Benar: ini bentuk setelah distribusi.",
+      "Salah: konstanta hasil distribusi 24, bukan 8.",
+      "Salah: konstanta 2 harus dikali 4 menjadi 8."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menyederhanakan bentuk langsung.",
+    "signature": "aljabar-identik-distribusi"
+  },
+  {
+    "kode": 1409,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Untuk bentuk 2x²−5x+7, tentukan Benar/Salah setiap pernyataan.",
+    "opsi": [
+      "Terdapat tiga suku.",
+      "Konstantanya 7.",
+      "Koefisien x adalah 5.",
+      "Derajat bentuk ini adalah 2."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Sukunya 2x², −5x, dan 7; pangkat tertinggi x adalah 2.",
+    "auditOpsi": [
+      "Benar: ada tiga bagian yang dijumlahkan.",
+      "Benar: 7 tidak memuat variabel.",
+      "Salah: koefisien x adalah −5.",
+      "Benar: suku 2x² menentukan derajat 2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca komponen bentuk aljabar.",
+    "signature": "aljabar-komponen-polinom"
+  },
+  {
+    "kode": 1410,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Nilai setiap pernyataan untuk x=2 dan y=3.",
+    "opsi": [
+      "x+y=5.",
+      "xy=6.",
+      "x²+y²=25.",
+      "2(x+y)=10."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Jumlah 5, hasil kali 6, jumlah kuadrat 4+9=13.",
+    "auditOpsi": [
+      "Benar: 2+3=5.",
+      "Benar: 2×3=6.",
+      "Salah: x²+y²=13; 25 adalah (x+y)².",
+      "Benar: 2×5=10."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi langsung.",
+    "signature": "aljabar-substitusi-duavariabel"
+  },
+  {
+    "kode": 1411,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Raka menyederhanakan 5x+3 menjadi 8x. Bukti mana paling tepat menunjukkan kesalahan konsepnya?",
+    "opsi": [
+      "Ambil x=1; kedua bentuk bernilai 8, maka selalu sama.",
+      "Suku 3 tidak sejenis dengan 5x; pada x=0 bentuk asli 3 tetapi usulan 0.",
+      "Semua penjumlahan aljabar dilarang.",
+      "5x+3 seharusnya 15x karena variabel harus dikalikan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Koefisien hanya dijumlahkan untuk suku sejenis. Satu contoh berbeda cukup membantah identitas.",
+    "auditOpsi": [
+      "Salah: kesamaan pada satu nilai tidak membuktikan identitas.",
+      "Benar: konsep suku sejenis dan contoh x=0 sama-sama membantah.",
+      "Salah: 5x+3x boleh menjadi 8x.",
+      "Salah: penjumlahan tidak berubah menjadi perkalian."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis penggabungan suku tak sejenis dan memilih contoh penyangkal.",
+    "signature": "aljabar-diagnosis-sukutaksejenis"
+  },
+  {
+    "kode": 1412,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua paket data memiliki biaya A=12.000+2.000g dan B=5.000+3.000g untuk pemakaian g GB. Tanpa menentukan g tertentu, bentuk mana paling berguna untuk menganalisis perbedaan biaya?",
+    "opsi": [
+      "A+B=17.000+5.000g karena jumlah menentukan paket termurah.",
+      "A−B=7.000−1.000g; selisih turun Rp1.000 tiap tambahan GB.",
+      "A−B=7.000+1.000g; A selalu makin mahal relatif B.",
+      "A/B=7.000/1.000 karena konstanta dan koefisien boleh dibagi terpisah."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Selisih mempertahankan informasi urutan; biaya tetap A lebih tinggi tetapi laju tambahannya lebih kecil.",
+    "auditOpsi": [
+      "Salah: jumlah tidak menentukan tanda perbedaan A dan B.",
+      "Benar: (12.000−5.000)+(2.000−3.000)g.",
+      "Salah: koefisien selisih seharusnya −1.000.",
+      "Salah: rasio jumlah tidak sama dengan rasio selisih komponennya."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih representasi selisih dan menafsirkan komponennya untuk strategi perbandingan biaya.",
+    "signature": "aljabar-paketdata-selisih"
+  },
+  {
+    "kode": 1413,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk −2(3x−4), Sari memperoleh −6x−8. Bagian manakah yang salah dan apa perbaikannya?",
+    "opsi": [
+      "Koefisien x salah; harus 6x−8.",
+      "Perkalian (−2)(−4) salah; seharusnya +8 sehingga hasil −6x+8.",
+      "Kedua tanda harus negatif karena faktor luar negatif.",
+      "Distribusi tidak boleh dilakukan pada pengurangan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Distribusi ke 3x benar, tetapi hasil kali dua bilangan negatif adalah positif.",
+    "auditOpsi": [
+      "Salah: (−2)(3x)=−6x sudah benar.",
+      "Benar: (−2)(−4)=8.",
+      "Salah: tanda faktor dalam ikut menentukan hasil.",
+      "Salah: distribusi berlaku pada penjumlahan maupun pengurangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Melokalisasi kesalahan tanda pada langkah distribusi, bukan sekadar menghitung ekspresi.",
+    "signature": "aljabar-diagnosis-distribusi-negatif"
+  },
+  {
+    "kode": 1414,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tiga meja berderet membutuhkan 8 kursi dan empat meja 10 kursi. Tiap meja persegi menyumbang empat sisi, tetapi sisi yang bertemu tidak diberi kursi. Model mana sesuai untuk n meja berderet?",
+    "opsi": [
+      "4n",
+      "2n+2",
+      "3n−1",
+      "n+5"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Ada n−1 sambungan, masing-masing menghilangkan dua tempat kursi: 4n−2(n−1)=2n+2.",
+    "auditOpsi": [
+      "Salah: mengabaikan sisi yang saling menempel.",
+      "Benar: model menurunkan dua kursi per sambungan.",
+      "Salah: cocok untuk n=3 tetapi memberi 11 saat n=4.",
+      "Salah: cocok untuk n=3 tetapi memberi 9 saat n=4."
+    ],
+    "level": "C4",
+    "alasanHots": "Membangun bentuk umum dari struktur sambungan dan menolak kecocokan satu data saja.",
+    "signature": "aljabar-mejaberderet-struktur"
+  },
+  {
+    "kode": 1415,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Toko memberi diskon Rp5.000 untuk setiap barang dari harga x. Pelanggan membeli 3 barang. Kasir menulis 3x−5.000. Analisis mana benar?",
+    "opsi": [
+      "Benar karena diskon cukup ditulis satu kali.",
+      "Seharusnya 3(x−5.000)=3x−15.000 karena diskon berlaku per barang.",
+      "Seharusnya x−15.000 karena hanya diskonnya yang dikalikan.",
+      "Seharusnya 3x+15.000 karena tanda kurung menambah biaya."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Setiap barang dikenai pengurangan sendiri; total potongan tiga kali Rp5.000.",
+    "auditOpsi": [
+      "Salah: ini model diskon satu transaksi, bukan tiap barang.",
+      "Benar: tiga harga setelah diskon dijumlahkan.",
+      "Salah: harga tiga barang tetap 3x.",
+      "Salah: diskon mengurangi, bukan menambah."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi kecocokan model aljabar dengan lingkup diskon per unit.",
+    "signature": "aljabar-diskon-perbarang"
+  },
+  {
+    "kode": 1416,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Lina mengklaim (x+3)²=x²+9 untuk setiap x. Alasan mana paling tepat membantah?",
+    "opsi": [
+      "Pada x=0 kedua ruas 9, jadi klaim selalu benar.",
+      "Perkalian (x+3)(x+3) memunculkan dua suku 3x sehingga selisih ruas 6x.",
+      "Pangkat dua selalu boleh dibagikan pada penjumlahan.",
+      "Klaim salah hanya karena konstanta 9 seharusnya 6."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Pengembangan memberi x²+6x+9; suku silang tidak dapat dihilangkan sebagai identitas.",
+    "auditOpsi": [
+      "Salah: satu titik cocok tidak cukup membuktikan semua x.",
+      "Benar: dua hasil kali silang masing-masing 3x.",
+      "Salah: aturan itu berlaku untuk perkalian, bukan penjumlahan.",
+      "Salah: 3²=9 sudah benar; yang hilang adalah 6x."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis sumber suku silang dan membedakan identitas dari kesamaan khusus.",
+    "signature": "aljabar-kuadrat-sukusilang"
+  },
+  {
+    "kode": 1417,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Seseorang menyatakan x²−x selalu genap untuk setiap bilangan bulat x. Bukti mana sah?",
+    "opsi": [
+      "Benar pada x=2 dan x=3, jadi berlaku umum.",
+      "x²−x=x(x−1), produk dua bilangan berurutan yang salah satunya genap.",
+      "x² dan x selalu genap secara terpisah.",
+      "Semua hasil pengurangan dua bilangan bulat selalu genap."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Pemfaktoran mengungkap dua faktor berurutan; paritas keduanya berbeda sehingga produknya genap.",
+    "auditOpsi": [
+      "Salah: beberapa contoh tidak membuktikan klaim universal.",
+      "Benar: salah satu dari x dan x−1 pasti kelipatan 2.",
+      "Salah: x=3 memberi x dan x² keduanya ganjil.",
+      "Salah: 3−2=1 adalah penyangkal."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih bukti umum berbasis pemfaktoran dan paritas, bukan uji angka terbatas.",
+    "signature": "aljabar-paritas-produkberurutan"
+  },
+  {
+    "kode": 1418,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Keliling persegi panjang dengan panjang x+5 dan lebar x−2 ditulis Dodi sebagai 2x+3. Diagnosis yang tepat?",
+    "opsi": [
+      "Ia hanya menghitung panjang+lebar; keliling seharusnya 2(2x+3)=4x+6.",
+      "Ia salah mengurangkan 5 dan 2; keliling seharusnya 2x+7.",
+      "Tidak salah, keliling selalu jumlah dua sisi berdekatan.",
+      "Keliling seharusnya (x+5)(x−2)."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jumlah dua sisi berdekatan adalah setengah keliling; harus ada dua panjang dan dua lebar.",
+    "auditOpsi": [
+      "Benar: 2[(x+5)+(x−2)]=4x+6.",
+      "Salah: 5+(−2)=3 sudah benar.",
+      "Salah: dua sisi lainnya belum dihitung.",
+      "Salah: hasil kali sisi adalah luas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesalahan model geometri dan mengenali kuantitas yang sebenarnya dihitung.",
+    "signature": "aljabar-keliling-setengah"
+  },
+  {
+    "kode": 1419,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk x≠0, Tika menyederhanakan (x²+3x)/x menjadi x+3. Rino menyederhanakan (x²+3)/x menjadi x+3. Evaluasi mana benar?",
+    "opsi": [
+      "Keduanya benar karena x boleh dicoret di mana saja.",
+      "Hanya Tika benar; pembatalan memerlukan faktor x pada seluruh pembilang.",
+      "Hanya Rino benar karena konstanta tidak terpengaruh pembagian.",
+      "Keduanya salah karena bentuk pecahan tidak dapat disederhanakan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Pembilang pertama x(x+3), sedangkan bentuk kedua menjadi x+3/x.",
+    "auditOpsi": [
+      "Salah: pencoretan bukan operasi terhadap satu suku saja.",
+      "Benar: faktor persekutuan seluruh pembilang dapat dibatalkan untuk x≠0.",
+      "Salah: 3 juga dibagi x.",
+      "Salah: bentuk pertama sah difaktorkan dan disederhanakan."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan syarat pembatalan faktor dengan pencoretan pada penjumlahan.",
+    "signature": "aljabar-pecahan-faktorversussuku"
+  },
+  {
+    "kode": 1420,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua rancangan pagar mempunyai biaya P=4(x+2)+3x dan Q=7x+6, dalam juta rupiah. Pernyataan mana benar untuk semua x yang diizinkan?",
+    "opsi": [
+      "P lebih mahal 2 juta, karena P−Q=2.",
+      "Q lebih mahal 2 juta, karena 8−6=2.",
+      "Biaya sama saat x besar karena suku tetap dapat diabaikan dalam persamaan tepat.",
+      "P−Q=x+2 sehingga selisih bergantung x."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "P=7x+8; koefisien variabel kedua rancangan sama sehingga selisih hanya konstanta 2.",
+    "auditOpsi": [
+      "Benar: 7x+8−(7x+6)=2.",
+      "Salah: konstanta P yang lebih tinggi, bukan Q.",
+      "Salah: selisih tetap 2 meski relatif kecil pada x besar.",
+      "Salah: suku 7x habis seluruhnya."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis invariansi selisih biaya melalui kesamaan koefisien variabel.",
+    "signature": "aljabar-pagar-selisih-invarian"
+  },
+  {
+    "kode": 1421,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Bentuk ax+6 identik dengan 3(2x+b) untuk semua x. Cara menentukan parameter yang dapat dipertanggungjawabkan adalah ...",
+    "opsi": [
+      "Pilih x=0 saja; itu menentukan a dan b sekaligus.",
+      "Samakan koefisien x dan konstanta sehingga a=6 dan b=2.",
+      "Ambil a=3 dan b=6 karena angka luar tidak didistribusikan.",
+      "Karena ada dua parameter, tidak mungkin ada identitas."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Ruas kanan 6x+3b. Identitas memerlukan koefisien sama: a=6 dan 3b=6.",
+    "auditOpsi": [
+      "Salah: x=0 hanya memberi 6=3b dan tidak memuat a.",
+      "Benar: kedua komponen bentuk linear harus cocok.",
+      "Salah: distribusi mengalikan 2x dan b dengan 3.",
+      "Salah: a=6,b=2 memberi identitas yang sah."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai syarat identitas dan kecukupan informasi untuk membandingkan koefisien.",
+    "signature": "aljabar-identitas-parameter"
+  },
+  {
+    "kode": 1422,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Baris ke-n mosaik memiliki n ubin merah dan dua kelompok ubin biru, masing-masing n+1. Dua model diajukan: M=n+2(n+1) dan N=3(n+1). Analisis mana benar?",
+    "opsi": [
+      "Keduanya identik karena sama-sama memuat 3n.",
+      "M benar; N menghitung satu ubin tambahan karena kelompok merah hanya n.",
+      "N benar; semua kelompok pasti sama besar.",
+      "M lebih besar dari N sebesar 1."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "M=3n+2 sedangkan N=3n+3; model N mengasumsikan kelompok merah juga n+1.",
+    "auditOpsi": [
+      "Salah: konstanta 2 dan 3 berbeda.",
+      "Benar: N−M=1 sesuai kelebihan pada kelompok merah.",
+      "Salah: informasi menyebut kelompok merah n, bukan n+1.",
+      "Salah: M−N=−1, bukan +1."
+    ],
+    "level": "C4",
+    "alasanHots": "Mencocokkan komponen model dengan struktur kelompok dan melacak kelebihan hitung.",
+    "signature": "aljabar-mosaik-kelompok"
+  },
+  {
+    "kode": 1423,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Siswa hendak membuktikan 2(x+4)+3(x−1)=5x+5 untuk semua x. Pilih langkah atau penilaian yang sah.",
+    "opsi": [
+      "Distribusi memberi 2x+8+3x−3.",
+      "Penggabungan suku memberi 5x+5.",
+      "Cukup menguji x=1 untuk membuktikan semua x.",
+      "Kesamaan koefisien dan konstanta kedua bentuk linear membuktikan identitas."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Transformasi distributif dan penggabungan menghasilkan identitas; satu contoh tidak membuktikan universalitas.",
+    "auditOpsi": [
+      "Benar: 2×4=8 dan 3×(−1)=−3.",
+      "Benar: 2x+3x=5x dan 8−3=5.",
+      "Salah: kecocokan satu nilai masih bisa terjadi untuk bentuk berbeda.",
+      "Benar: dua bentuk linear dengan koefisien dan konstanta sama identik."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilah bukti simbolik yang umum dari pengujian contoh yang tidak mencukupi.",
+    "signature": "aljabar-bukti-identitas-langkah"
+  },
+  {
+    "kode": 1424,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Untuk bilangan bulat n, bentuk 4n+2 digunakan untuk menyelidiki paritas. Pilih klaim yang dapat dibuktikan.",
+    "opsi": [
+      "Nilainya selalu genap karena 4n+2=2(2n+1).",
+      "Nilainya tidak pernah kelipatan 4.",
+      "Nilainya selalu positif.",
+      "Setengah nilainya selalu ganjil."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Bentuk faktornya 2 kali bilangan ganjil; untuk n negatif nilainya bisa negatif.",
+    "auditOpsi": [
+      "Benar: 2n+1 bilangan bulat, sehingga faktor 2 menjamin genap.",
+      "Benar: sisa pembagian 4 adalah 2.",
+      "Salah: n=−1 memberi −2.",
+      "Benar: (4n+2)/2=2n+1 ganjil."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan sifat umum dari struktur faktor dan menguji klaim tanda dengan domain bulat.",
+    "signature": "aljabar-paritas-4nplus2"
+  },
+  {
+    "kode": 1425,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Seorang siswa menulis (a+b)²=a²+b². Pilih pernyataan yang benar dalam evaluasi klaim untuk a,b real.",
+    "opsi": [
+      "Selisih ruas kiri dan kanan adalah 2ab.",
+      "Persamaan benar jika a=0 atau b=0.",
+      "Persamaan benar untuk semua a=b.",
+      "a=b=1 merupakan contoh penyangkal."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Pengembangan menghasilkan a²+2ab+b²; kesamaan berlaku tepat saat ab=0.",
+    "auditOpsi": [
+      "Benar: suku silang total 2ab.",
+      "Benar: salah satu nol membuat 2ab=0.",
+      "Salah: a=b=1 memberi 4≠2.",
+      "Benar: ruas kiri 4 dan kanan 2."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan identitas universal, kondisi khusus benar, dan contoh penyangkal.",
+    "signature": "aljabar-kuadrat-kondisi-valid"
+  },
+  {
+    "kode": 1426,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Tiket rombongan n siswa berbiaya 15.000n+50.000 rupiah. Dua pengantar gratis, dan biaya tetap Rp50.000 dikenakan sekali per rombongan. Pilih evaluasi model yang benar.",
+    "opsi": [
+      "Menambah satu siswa menaikkan biaya Rp15.000.",
+      "Dua pengantar harus menambah Rp30.000 pada model.",
+      "Menggabungkan dua rombongan dengan total siswa sama dapat menghemat Rp50.000 biaya tetap.",
+      "Biaya rata-rata per siswa adalah 15.000+50.000/n untuk n>0."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Biaya tetap tidak bergantung banyak pengantar gratis. Dua rombongan membayar dua biaya tetap, satu rombongan hanya satu.",
+    "auditOpsi": [
+      "Benar: T(n+1)−T(n)=15.000.",
+      "Salah: pengantar dinyatakan gratis.",
+      "Benar: 100.000 biaya tetap menjadi 50.000.",
+      "Benar: membagi seluruh total dengan n memberi bentuk tersebut."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis biaya marginal, penggabungan kelompok, dan rata-rata dari satu model berbiaya tetap.",
+    "signature": "aljabar-rombongan-biayatetap"
+  },
+  {
+    "kode": 1427,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Nisa menulis 6x−(2x−5)=4x−5. Nilai setiap diagnosis.",
+    "opsi": [
+      "Tanda negatif di depan kurung harus mengubah kedua tanda di dalamnya.",
+      "Pengurangan koefisien x menjadi 4x sudah benar.",
+      "Konstanta hasil yang benar adalah +5.",
+      "Kesalahan Nisa hilang untuk suatu nilai x tertentu."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Bentuk benar 6x−2x+5=4x+5. Usulan selalu kurang 10, sehingga tidak pernah sama untuk x real mana pun.",
+    "auditOpsi": [
+      "Benar: −(2x−5)=−2x+5.",
+      "Benar: 6−2=4.",
+      "Benar: mengurangkan −5 memberi +5.",
+      "Salah: (4x+5)−(4x−5)=10 untuk semua x."
+    ],
+    "level": "C4",
+    "alasanHots": "Melokalisasi kesalahan dan membuktikan apakah perbedaan dapat hilang pada nilai khusus.",
+    "signature": "aljabar-kurung-selisihkonstan"
+  },
+  {
+    "kode": 1428,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Sisi persegi bertambah dari x ke x+2 dengan x>0. Nilai klaim perubahan luas.",
+    "opsi": [
+      "Luas baru adalah x²+4x+4.",
+      "Tambahan luas selalu 4 cm² jika x dalam cm.",
+      "Tambahan luas dapat dimodelkan sebagai dua strip berluas 2x dan satu sudut berluas 4.",
+      "Tambahan luas bertambah ketika x bertambah."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Luas baru (x+2)²; selisih terhadap x² adalah 4x+4 yang meningkat bersama x.",
+    "auditOpsi": [
+      "Benar: pengembangan kuadrat memberi tiga suku.",
+      "Salah: ada tambahan 4x selain 4.",
+      "Benar: 2x+2x+4=4x+4.",
+      "Benar: koefisien perubahan terhadap x adalah 4 positif."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan pengembangan simbolik dengan dekomposisi geometris dan pola pertumbuhan.",
+    "signature": "aljabar-persegi-strip"
+  },
+  {
+    "kode": 1429,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Untuk x≠2, F=(x²−4)/(x−2). Nilai klaim berikut.",
+    "opsi": [
+      "F dapat disederhanakan menjadi x+2 pada domain asal.",
+      "F semula terdefinisi di x=2.",
+      "Pemfaktoran pembilang yang relevan adalah (x−2)(x+2).",
+      "Setelah penyederhanaan, pembatas x≠2 tetap diperlukan jika menyatakan fungsi yang sama."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Pembatalan faktor sah hanya saat faktor tidak nol; bentuk ringkas harus tetap membawa domain asal.",
+    "auditOpsi": [
+      "Benar: faktor x−2 dapat dibatalkan untuk x≠2.",
+      "Salah: penyebut nol di x=2.",
+      "Benar: selisih kuadrat x²−2².",
+      "Benar: tanpa pembatas, bentuk baru memiliki satu nilai domain tambahan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesetaraan bentuk beserta domain, bukan hanya pencoretan faktor.",
+    "signature": "aljabar-domain-selisihkuadrat"
+  },
+  {
+    "kode": 1430,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Diberikan P=3a+2b dan Q=2a+3b. Nilai klaim untuk a,b real.",
+    "opsi": [
+      "P−Q=a−b.",
+      "Jika a=b maka P=Q.",
+      "P selalu lebih besar daripada Q karena koefisien a pada P lebih besar.",
+      "Jika a bertambah 1 dan b tetap, selisih P−Q bertambah 1."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Selisih bergantung pada a−b; koefisien satu variabel saja tidak menentukan urutan keseluruhan.",
+    "auditOpsi": [
+      "Benar: (3−2)a+(2−3)b=a−b.",
+      "Benar: a−b=0.",
+      "Salah: a=0,b=1 memberi P=2<Q=3.",
+      "Benar: (a+1−b)−(a−b)=1."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pengaruh dua variabel dan kondisi kesamaan melalui selisih simbolik.",
+    "signature": "aljabar-duamodel-selisih"
+  },
+  {
+    "kode": 1431,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua program menghitung P=(x+1)²−x² dan Q=2x+1. Penguji mencoba x=1,2,3 dan hasil sama. Alasan terbaik untuk menyatakan semua x real memberi hasil sama adalah ...",
+    "opsi": [
+      "Tiga uji selalu cukup untuk program apa pun.",
+      "Selisih kuadrat memberi P=[(x+1)−x][(x+1)+x]=2x+1 secara identik.",
+      "Karena x selalu positif dalam semua pengujian, klaim semua real terbukti.",
+      "Karena kedua program memiliki banyak simbol yang sama."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Bukti struktur simbolik berlaku pada seluruh domain real dan tidak bergantung pada keterbatasan sampel uji.",
+    "auditOpsi": [
+      "Salah: bentuk lain bisa cocok di tiga titik tetapi berbeda di titik lain.",
+      "Benar: faktor pertama 1 dan kedua 2x+1 untuk setiap real.",
+      "Salah: uji positif tidak mencakup seluruh real.",
+      "Salah: kemiripan simbol tidak membuktikan kesamaan fungsi."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kekuatan pengujian empiris dibanding bukti identitas melalui struktur selisih kuadrat.",
+    "signature": "aljabar-program-bukti-universal"
+  },
+  {
+    "kode": 1432,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah bentuk linear L=ax+b sama dengan 2x+3 saat x=0 dan x=2. Budi mengklaim L identik dengan 2x+3. Evaluasi mana paling tepat?",
+    "opsi": [
+      "Klaim sah karena x=0 menentukan b=3, lalu x=2 menentukan a=2.",
+      "Klaim salah karena berapa pun banyak titik tidak pernah membuktikan kesamaan bentuk linear.",
+      "Klaim sah untuk semua bentuk, termasuk bentuk kuadrat atau kubik, hanya dari dua titik.",
+      "Hanya b diketahui; a tidak dapat ditentukan dari x=2."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Informasi derajat linear membatasi bentuk. Dua titik berbeda menentukan koefisiennya; ini tidak otomatis berlaku untuk bentuk berderajat lebih tinggi.",
+    "auditOpsi": [
+      "Benar: b=3 dan 2a+3=7 memberi a=2.",
+      "Salah: dua titik berbeda cukup untuk bentuk linear.",
+      "Salah: tambahan x(x−2) tidak mengubah dua titik itu tetapi mengubah fungsi.",
+      "Salah: dengan b diketahui, persamaan pada x=2 menentukan a."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kecukupan bukti dengan memperhatikan kelas bentuk yang dibatasi, bukan aturan uji titik secara mutlak.",
+    "signature": "aljabar-linear-duatitik-cukup"
+  },
+  {
+    "kode": 1433,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Taman berbentuk persegi panjang memiliki sisi x+4 dan x−4, x>4. Perancang menyatakan luasnya sama dengan persegi sisi x karena penambahan dan pengurangan 4 saling meniadakan. Evaluasi mana tepat?",
+    "opsi": [
+      "Benar karena keliling kedua bangun sama.",
+      "Salah; (x+4)(x−4)=x²−16 sehingga luas taman selalu kurang 16 satuan luas.",
+      "Salah; luas taman lebih besar 16 karena 4² positif.",
+      "Selisih luas bergantung pada 8x."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Suku silang memang hilang tetapi hasil kali +4 dan −4 menyisakan −16; kesamaan keliling tidak mengharuskan luas sama.",
+    "auditOpsi": [
+      "Salah: keduanya berkeliling 4x, namun luas berbeda.",
+      "Benar: identitas selisih kuadrat memberi kekurangan tetap 16.",
+      "Salah: hasil kali 4×(−4) negatif.",
+      "Salah: +4x dan −4x saling menghapus."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi argumen kompensasi ukuran dan membedakan invariansi keliling dari perubahan luas.",
+    "signature": "aljabar-taman-kompensasi"
+  },
+  {
+    "kode": 1434,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Untuk x>0, seorang siswa membandingkan A=(x+1)/x dan B=x/(x+1). Bukti mana menunjukkan A>B untuk seluruh domain itu?",
+    "opsi": [
+      "Pembilang A lebih besar, jadi pasti benar tanpa memeriksa penyebut.",
+      "A−B=((x+1)²−x²)/(x(x+1))=(2x+1)/(x(x+1))>0.",
+      "A−B=1 karena semua x boleh dicoret pada penjumlahan.",
+      "Cukup menguji x=1 sebab semua x positif mempunyai nilai sama."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Penyamaan penyebut menghasilkan pecahan dengan pembilang dan penyebut positif untuk semua x>0.",
+    "auditOpsi": [
+      "Salah: perbandingan pembilang saja umumnya tidak cukup jika penyebut berbeda.",
+      "Benar: 2x+1>0 dan x(x+1)>0.",
+      "Salah: misalnya x=1 memberi selisih 3/2, bukan 1.",
+      "Salah: nilai rasio berubah terhadap x dan satu uji tidak membuktikan seluruh domain."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih pembuktian urutan ekspresi rasional yang memperhitungkan tanda penyebut dan domain.",
+    "signature": "aljabar-rasional-bukti-urutan"
+  },
+  {
+    "kode": 1435,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua bilangan real memiliki jumlah tetap 10 dan ditulis 5+t serta 5−t. Klaim mana disertai alasan umum yang benar tentang hasil kalinya?",
+    "opsi": [
+      "Produk selalu 25 karena perubahan saling menghapus.",
+      "Produk paling besar 25 karena (5+t)(5−t)=25−t²≤25.",
+      "Produk paling kecil 25 karena t²≥0.",
+      "Produk selalu positif karena jumlah kedua bilangan positif."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Bentuk parameter mengungkap penalti kuadrat t²; nilai maksimum tercapai saat t=0.",
+    "auditOpsi": [
+      "Salah: t=1 memberi produk 24.",
+      "Benar: t²≥0 dan t=0 mencapai 25.",
+      "Salah: pengurangan kuadrat memberi batas atas, bukan bawah.",
+      "Salah: t=6 memberi 11×(−1)=−11."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai klaim optimasi melalui representasi simetris dan sifat kuadrat nonnegatif.",
+    "signature": "aljabar-produk-jumlahtetap"
+  },
+  {
+    "kode": 1436,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tiga bilangan bulat berurutan ditulis n−1,n,n+1. Seorang siswa menyatakan jumlah kuadratnya selalu bersisa 2 ketika dibagi 3. Bukti mana benar?",
+    "opsi": [
+      "Karena ada tiga bilangan, jumlah kuadratnya pasti kelipatan 3.",
+      "Jumlah kuadratnya 3n²+2, sehingga sisanya 2 untuk setiap n bulat.",
+      "Jumlah kuadratnya 3n², karena −1 dan +1 hilang termasuk kuadratnya.",
+      "Uji n=1 sudah membuktikan seluruh bilangan bulat."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Pengembangan menghasilkan n²−2n+1+n²+n²+2n+1=3n²+2.",
+    "auditOpsi": [
+      "Salah: n=1 memberi 0²+1²+2²=5, bukan kelipatan 3.",
+      "Benar: 3n² kelipatan 3 dan tambahan 2 menentukan sisa.",
+      "Salah: dua konstanta +1 berasal dari kuadrat dan tidak saling menghapus.",
+      "Salah: satu contoh hanya mengonfirmasi satu n."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi pembuktian sifat sisa pembagian melalui pengembangan umum dan pembatalan suku silang.",
+    "signature": "aljabar-tigaberurutan-sisa"
+  },
+  {
+    "kode": 1437,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Untuk x real, D=(x−2)²+3. Pilih klaim yang memiliki dasar matematis sah.",
+    "opsi": [
+      "D≥3 untuk semua x karena kuadrat tidak negatif.",
+      "D=3 hanya jika x=2.",
+      "D>3 untuk semua x karena ada tambahan 3.",
+      "Bentuk x²−4x+7 memiliki nilai minimum yang sama karena identik dengan D."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Bentuk kuadrat lengkap memperlihatkan batas bawah dan ketercapaiannya; bentuk pengembangan tidak mengubah nilai.",
+    "auditOpsi": [
+      "Benar: (x−2)²≥0.",
+      "Benar: kuadrat nol tepat saat x−2=0.",
+      "Salah: x=2 memberi tepat 3.",
+      "Benar: pengembangan (x−2)²+3=x²−4x+7."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai batas minimum, kasus kesamaan, dan representasi ekuivalen melalui kuadrat lengkap.",
+    "signature": "aljabar-kuadratlengkap-minimum"
+  },
+  {
+    "kode": 1438,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Identitas (a+b)(a−b)=a²−b² dipakai untuk menilai dua bilangan a,b real. Pilih simpulan yang sah.",
+    "opsi": [
+      "Jika a+b=0 maka a²=b².",
+      "Jika a²=b² maka a=b atau a=−b.",
+      "Jika a²=b² maka a=b saja.",
+      "Jika a>b>0 maka a²>b² karena kedua faktor a−b dan a+b positif."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Produk nol terjadi jika salah satu faktor nol. Dengan a>b>0, selisih kuadrat positif.",
+    "auditOpsi": [
+      "Benar: faktor a+b nol membuat selisih kuadrat nol.",
+      "Benar: (a−b)(a+b)=0 memberi dua kemungkinan.",
+      "Salah: a=1,b=−1 memberi kuadrat sama tetapi bilangan berbeda.",
+      "Benar: hasil kali dua faktor positif adalah positif."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi implikasi dan implikasi balik serta syarat tanda dari identitas faktor.",
+    "signature": "aljabar-selisihkuadrat-implikasi"
+  },
+  {
+    "kode": 1439,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Bentuk F=(x²−1)/(x−1) dan G=x+1 dibandingkan sebagai fungsi real. Nilai setiap klaim.",
+    "opsi": [
+      "F dan G bernilai sama untuk setiap x≠1.",
+      "F dan G mempunyai domain yang sama tanpa pembatas tambahan.",
+      "Mengisi nilai F(1)=2 adalah perluasan fungsi, bukan hasil evaluasi pecahan asal.",
+      "Uji x=0 saja cukup membuktikan kesamaan pada seluruh domain asal tanpa menggunakan struktur bentuk."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "F menyederhana menjadi x+1 hanya untuk x≠1; G terdefinisi juga pada 1. Pengisian lubang mengubah domain.",
+    "auditOpsi": [
+      "Benar: x²−1=(x−1)(x+1) dan faktor dapat dibatalkan di luar 1.",
+      "Salah: domain F mengecualikan 1, domain G tidak.",
+      "Benar: pecahan asal di 1 menghasilkan 0/0 yang tidak terdefinisi.",
+      "Salah: satu data tidak membuktikan identitas rasional tanpa argumen tambahan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kesetaraan fungsi, domain, dan status perluasan setelah penyederhanaan.",
+    "signature": "aljabar-fungsi-lubang-domain"
+  },
+  {
+    "kode": 1440,
+    "topik": "Bentuk aljabar",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Untuk a,b real dengan a+b=12, tetapkan a=6+t dan b=6−t. Nilai klaim berikut.",
+    "opsi": [
+      "a²+b²=72+2t².",
+      "Jumlah kuadrat minimal 72 dan tercapai saat a=b.",
+      "Jika a dan b berbeda, jumlah kuadrat masih dapat tepat 72.",
+      "Syarat jumlah tetap saja menjamin hasil kali ab tidak melebihi 36."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Jumlah kuadrat 72+2t² dan hasil kali 36−t²; keduanya dikendalikan t²≥0, dengan kesamaan saat t=0.",
+    "auditOpsi": [
+      "Benar: suku +12t dan −12t saling menghapus.",
+      "Benar: 2t²≥0 dan t=0 setara a=b=6.",
+      "Salah: a≠b berarti t≠0 sehingga 2t²>0.",
+      "Benar: ab=36−t²≤36 untuk seluruh real t."
+    ],
+    "level": "C5",
+    "alasanHots": "Menganalisis dua ekstrem terkait di bawah kendala jumlah tetap dan syarat tercapainya kesamaan.",
+    "signature": "aljabar-jumlahtetap-duaekstrem"
+  },
+  {
+    "kode": 1441,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Penyelesaian 3x+5=20 adalah ...",
+    "opsi": [
+      "5",
+      "15",
+      "25/3",
+      "−5"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kurangi kedua ruas dengan 5 lalu bagi 3, sehingga x=5.",
+    "auditOpsi": [
+      "Benar: 3×5+5=20.",
+      "Salah: 3×15+5=50.",
+      "Salah: 3×25/3+5=30.",
+      "Salah: 3×(−5)+5=−10."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penyelesaian persamaan langsung.",
+    "signature": "linear-persamaan-dasar"
+  },
+  {
+    "kode": 1442,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Himpunan penyelesaian 2x−1<7 untuk x real adalah ...",
+    "opsi": [
+      "x<4",
+      "x>4",
+      "x<3",
+      "x≤4"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tambahkan 1 lalu bagi 2 positif: x<4.",
+    "auditOpsi": [
+      "Benar: 2x<8 setara x<4.",
+      "Salah: pembagian positif tidak membalik tanda.",
+      "Salah: ruas kanan setelah tambah 1 adalah 8, bukan 6.",
+      "Salah: x=4 memberi 7<7 yang salah."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; transformasi pertidaksamaan langsung.",
+    "signature": "linear-pertidaksamaan-positif"
+  },
+  {
+    "kode": 1443,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Penyelesaian −4x≥12 adalah ...",
+    "opsi": [
+      "x≥−3",
+      "x≤−3",
+      "x≤3",
+      "x≥3"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Membagi kedua ruas dengan −4 membalik tanda: x≤−3.",
+    "auditOpsi": [
+      "Salah: tanda wajib dibalik saat dibagi negatif.",
+      "Benar: −4x≥12 setara x≤−3.",
+      "Salah: batas hasil bagi adalah −3, bukan 3.",
+      "Salah: x=3 memberi −12≥12 yang salah."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; aturan pembagian negatif.",
+    "signature": "linear-pertidaksamaan-negatif"
+  },
+  {
+    "kode": 1444,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua kali suatu bilangan dikurangi 7 sama dengan 11. Model persamaannya adalah ...",
+    "opsi": [
+      "2(x−7)=11",
+      "2x−7=11",
+      "x/2−7=11",
+      "2x+7=11"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dua kali bilangan adalah 2x, kemudian dikurangi 7.",
+    "auditOpsi": [
+      "Salah: ini dua kali selisih bilangan dengan 7.",
+      "Benar: urutan operasi sesuai kalimat.",
+      "Salah: x/2 berarti setengah bilangan.",
+      "Salah: kalimat menyebut dikurangi, bukan ditambah."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; menerjemahkan kalimat langsung.",
+    "signature": "linear-model-kalimat"
+  },
+  {
+    "kode": 1445,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Penyelesaian x/3+2=6 adalah ...",
+    "opsi": [
+      "4/3",
+      "8",
+      "12",
+      "24"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "x/3=4 sehingga x=12.",
+    "auditOpsi": [
+      "Salah: 4 harus dikali 3, bukan dibagi 3.",
+      "Salah: 8/3+2 tidak sama dengan 6.",
+      "Benar: 12/3+2=6.",
+      "Salah: 24/3+2=10."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; persamaan pecahan sederhana.",
+    "signature": "linear-persamaan-sepertiga"
+  },
+  {
+    "kode": 1446,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dalam garis bilangan, titik 2 diberi lingkaran kosong dan arsiran ke kanan. Pernyataannya adalah ...",
+    "opsi": [
+      "x≥2",
+      "x≤2",
+      "x>2",
+      "x<2"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Lingkaran kosong mengecualikan 2 dan arah kanan menunjukkan nilai lebih besar.",
+    "auditOpsi": [
+      "Salah: ≥ memasukkan titik 2.",
+      "Salah: ≤ mengarsir ke kiri dan memasukkan 2.",
+      "Benar: tepat menunjukkan lebih dari 2 tanpa 2.",
+      "Salah: < mengarsir ke kiri."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca representasi garis bilangan.",
+    "signature": "linear-garisbilangan-terbuka"
+  },
+  {
+    "kode": 1447,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua nilai x yang memenuhi 3x+2≤11.",
+    "opsi": [
+      "−1",
+      "3",
+      "4",
+      "0"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Pertidaksamaan setara x≤3.",
+    "auditOpsi": [
+      "Benar: 3(−1)+2=−1≤11.",
+      "Benar: 3×3+2=11.",
+      "Salah: 3×4+2=14>11.",
+      "Benar: 3×0+2=2≤11."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; memeriksa keanggotaan solusi.",
+    "signature": "linear-uji-solusi-batas"
+  },
+  {
+    "kode": 1448,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua persamaan yang mempunyai solusi x=4.",
+    "opsi": [
+      "x+5=9",
+      "2x−1=7",
+      "3x=15",
+      "10−x=6"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Substitusi 4 memberi 9=9, 7=7, 12≠15, dan 6=6.",
+    "auditOpsi": [
+      "Benar: 4+5=9.",
+      "Benar: 2×4−1=7.",
+      "Salah: 3×4=12, bukan 15.",
+      "Benar: 10−4=6."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi solusi langsung.",
+    "signature": "linear-persamaan-solusiempat"
+  },
+  {
+    "kode": 1449,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Nilai setiap pernyataan tentang penyelesaian persamaan berikut.",
+    "opsi": [
+      "x−8=1 mempunyai solusi x=9.",
+      "5x=0 mempunyai solusi x=0.",
+      "x+4=4 mempunyai solusi x=4.",
+      "−x=6 mempunyai solusi x=−6."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Gunakan operasi kebalikan; persamaan ketiga justru memberi x=0.",
+    "auditOpsi": [
+      "Benar: 9−8=1.",
+      "Benar: 5×0=0.",
+      "Salah: 4+4=8, sedangkan solusi yang tepat 0.",
+      "Benar: −(−6)=6."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penyelesaian satu langkah.",
+    "signature": "linear-kategori-persamaan"
+  },
+  {
+    "kode": 1450,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Untuk pertidaksamaan x≥−2, nilai setiap pernyataan.",
+    "opsi": [
+      "−2 termasuk solusi.",
+      "−3 termasuk solusi.",
+      "0 termasuk solusi.",
+      "Semua bilangan positif termasuk solusi."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Solusinya semua bilangan dari −2 ke kanan, termasuk titik batas.",
+    "auditOpsi": [
+      "Benar: kesamaan diizinkan oleh ≥.",
+      "Salah: −3<−2.",
+      "Benar: 0>−2.",
+      "Benar: setiap bilangan positif lebih besar dari −2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali himpunan solusi.",
+    "signature": "linear-kategori-interval"
+  },
+  {
+    "kode": 1451,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dari −3x<12, Bayu memperoleh x<−4. Diagnosis dan koreksi mana tepat?",
+    "opsi": [
+      "Pembagian −3 harus membalik tanda, sehingga x>−4; x=0 menjadi uji penyangkal jawaban Bayu.",
+      "Jawaban Bayu benar karena pembagian tidak pernah mengubah tanda.",
+      "Seharusnya x>4 karena tanda negatif di ruas kanan dihapus.",
+      "Tidak ada solusi karena koefisien x negatif."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Pembagian negatif membalik urutan. Nilai 0 memenuhi bentuk asal tetapi tidak memenuhi usulan Bayu.",
+    "auditOpsi": [
+      "Benar: 0<12 benar dan 0<−4 salah.",
+      "Salah: operasi bagi negatif membalik ketaksamaan.",
+      "Salah: 12/(−3)=−4.",
+      "Salah: x=0 adalah salah satu solusi."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis kesalahan transformasi dan memvalidasi koreksi memakai contoh penyangkal.",
+    "signature": "linear-diagnosis-tandabalik"
+  },
+  {
+    "kode": 1452,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sewa sepeda Rp12.000 biaya awal ditambah Rp8.000 per jam penuh. Anggaran Rp50.000. Teman mengusulkan 5 jam karena 50.000/8.000>6. Kritik dan keputusan yang benar?",
+    "opsi": [
+      "Abaikan biaya awal; 6 jam pasti cukup.",
+      "Maksimal 4 jam, sebab 12.000+4×8.000=44.000 tetapi 5 jam menjadi 52.000.",
+      "Maksimal 5 jam karena selisih Rp2.000 boleh diabaikan.",
+      "Maksimal 3 jam karena semua hasil bagi harus dikurangi dua."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kendala yang benar 12.000+8.000h≤50.000; jam penuh maksimal 4, dibuktikan dengan batas 4 dan 5.",
+    "auditOpsi": [
+      "Salah: 6 jam berbiaya Rp60.000.",
+      "Benar: empat layak, lima tidak; biaya bertambah terhadap jam.",
+      "Salah: anggaran adalah batas pasti, bukan taksiran.",
+      "Salah: empat jam terbukti masih layak."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis biaya tetap yang diabaikan dan membuktikan optimalitas integer terhadap anggaran.",
+    "signature": "linear-sepeda-biayatetap"
+  },
+  {
+    "kode": 1453,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk persamaan 4(x−2)=4x−8, Sinta memperoleh 0=0 lalu menulis x=0 sebagai satu-satunya solusi. Evaluasi mana tepat?",
+    "opsi": [
+      "Benar karena ruas akhir nol.",
+      "Semua x real adalah solusi karena kedua ruas identik; 0=0 tidak membatasi x.",
+      "Tidak ada solusi karena x menghilang.",
+      "Hanya x=2 yang membuat tanda kurung nol."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Identitas benar untuk seluruh x real; menghilangnya variabel dengan pernyataan benar menunjukkan tak hingga solusi.",
+    "auditOpsi": [
+      "Salah: nol pada kedua ruas bukan penetapan nilai x.",
+      "Benar: distribusi kiri tepat sama dengan kanan.",
+      "Salah: x=1 memberi −4=−4, sehingga setidaknya ada solusi.",
+      "Salah: x=3 memberi 4=4 juga."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis makna persamaan identitas dan kesalahan interpretasi hasil eliminasi variabel.",
+    "signature": "linear-identitas-semua-solusi"
+  },
+  {
+    "kode": 1454,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Persamaan 2(x+3)=2x+9 disederhanakan menjadi 6=9. Kesimpulan mana beserta alasan yang benar?",
+    "opsi": [
+      "x=3 karena 9−6=3.",
+      "Semua x real karena koefisien x sama.",
+      "Tidak ada solusi karena selisih kedua ruas selalu −3.",
+      "x=0 karena variabel hilang."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Bentuk kiri 2x+6 selalu kurang 3 dari kanan; tidak ada nilai x yang dapat menghilangkan selisih konstan itu.",
+    "auditOpsi": [
+      "Salah: x=3 memberi 12≠15.",
+      "Salah: koefisien sama tetapi konstanta berbeda menimbulkan kontradiksi.",
+      "Benar: (2x+6)−(2x+9)=−3 untuk seluruh x.",
+      "Salah: x=0 memberi 6≠9."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan kontradiksi dari identitas melalui invariansi selisih ruas.",
+    "signature": "linear-kontradiksi-selisih"
+  },
+  {
+    "kode": 1455,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Lift menampung paling banyak 450 kg. Lima orang masing-masing 72 kg masuk bersama kotak-kotak 18 kg. Petugas membolehkan 6 kotak karena 450/72>6. Evaluasi yang benar?",
+    "opsi": [
+      "Enam kotak aman karena orang dan kotak dihitung terpisah.",
+      "Maksimal 5 kotak; sisa kapasitas 90 kg, dan kotak keenam melampaui batas.",
+      "Maksimal 4 kotak karena batas paling banyak tidak mengizinkan tepat 450.",
+      "Tidak ada kotak yang boleh masuk karena lima orang sudah 450 kg."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Beban orang 360 kg. Kendala 360+18k≤450 memberi k≤5; kesamaan diizinkan.",
+    "auditOpsi": [
+      "Salah: enam kotak memberi 360+108=468 kg.",
+      "Benar: 5×18=90 dan total tepat 450.",
+      "Salah: 'paling banyak' memasukkan batas 450.",
+      "Salah: 5×72=360, bukan 450."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis model kapasitas gabungan dan makna batas inklusif untuk keputusan integer.",
+    "signature": "linear-lift-kapasitasgabungan"
+  },
+  {
+    "kode": 1456,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Lomba mensyaratkan usia lebih dari 12 tetapi paling tinggi 15 tahun pada hari lomba. Peserta berusia bilangan bulat. Panitia menulis 12≤u<15. Perbaikan mana tepat?",
+    "opsi": [
+      "12<u≤15, sehingga usia yang diterima 13,14,15.",
+      "12≤u≤15, sehingga usia 12 tetap diterima.",
+      "12<u<15, sehingga usia 15 ditolak.",
+      "u≥12 saja karena batas atas tidak penting."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Frasa 'lebih dari' mengecualikan 12, sedangkan 'paling tinggi' memasukkan 15.",
+    "auditOpsi": [
+      "Benar: kedua ujung dan domain bulat ditafsirkan sesuai syarat.",
+      "Salah: memasukkan batas bawah yang dilarang.",
+      "Salah: mengecualikan batas atas yang diizinkan.",
+      "Salah: usia 16 akan diterima padahal melanggar batas atas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesalahan model batas ganda dan konsekuensinya pada peserta yang diterima.",
+    "signature": "linear-usia-ujunginterval"
+  },
+  {
+    "kode": 1457,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua tarif kirim A=10.000+4.000k dan B=22.000+2.000k, k kg. Untuk memilih A yang tidak lebih mahal daripada B, simpulan mana tepat?",
+    "opsi": [
+      "Pilih A untuk k≤6; pada 6 kg kedua tarif sama.",
+      "Pilih A untuk k≥6 sebab biaya awalnya lebih rendah.",
+      "A selalu lebih murah karena 10.000<22.000.",
+      "B selalu lebih murah karena 2.000<4.000."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "A≤B setara 2.000k≤12.000. Biaya tetap yang lebih rendah kalah oleh laju lebih tinggi setelah titik 6.",
+    "auditOpsi": [
+      "Benar: selisih A−B=2.000k−12.000≤0 saat k≤6.",
+      "Salah: untuk k=7, A=38.000>B=36.000.",
+      "Salah: mengabaikan biaya tambahan per kg.",
+      "Salah: untuk k=1, A=14.000<B=24.000."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis trade-off biaya tetap dan laju untuk membentuk aturan pemilihan tarif.",
+    "signature": "linear-tarif-titikimpas"
+  },
+  {
+    "kode": 1458,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dari 5x+2=3x+10, Edo mengurangi kedua ruas dengan 3x lalu menulis 2x+2=10. Nia menolak karena x belum diketahui. Penilaian mana tepat?",
+    "opsi": [
+      "Nia benar; operasi yang memuat variabel selalu tidak sah.",
+      "Edo benar; mengurangi kedua ruas dengan ekspresi yang sama mempertahankan kesamaan untuk setiap calon x.",
+      "Edo benar hanya jika x positif.",
+      "Persamaan harus dibagi x terlebih dahulu, meskipun x bisa nol."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Penjumlahan atau pengurangan ekspresi sama pada kedua ruas adalah transformasi ekuivalen tanpa perlu mengetahui nilainya.",
+    "auditOpsi": [
+      "Salah: operasi simetris dengan 3x sah.",
+      "Benar: (5x+2)−3x=(3x+10)−3x.",
+      "Salah: pengurangan tetap sah untuk x nol atau negatif.",
+      "Salah: pembagian x perlu x≠0 dan tidak wajib dilakukan."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi validitas transformasi simbolik dan syarat operasinya, bukan hanya menyelesaikan x.",
+    "signature": "linear-validitas-kurangvariabel"
+  },
+  {
+    "kode": 1459,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Rata-rata empat nilai awal adalah 72. Siswa ingin rata-rata lima nilai paling sedikit 75. Temannya menulis (72+s)/2≥75. Kritik terbaik?",
+    "opsi": [
+      "Model itu memberi bobot sama pada rata-rata empat nilai dan satu nilai; seharusnya (4×72+s)/5≥75.",
+      "Model benar karena hanya ada dua jenis data.",
+      "Seharusnya (72+s)/5≥75 karena angka 72 sudah total.",
+      "Target mustahil karena semua nilai lama kurang dari 75 secara individual."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Rata-rata awal mewakili empat data sehingga total awal 288; dibutuhkan s≥87, yang masih mungkin pada skala 0–100.",
+    "auditOpsi": [
+      "Benar: bobot empat nilai lama harus dipertahankan.",
+      "Salah: jumlah kelompok bukan jumlah data.",
+      "Salah: 72 adalah rata-rata, bukan total.",
+      "Salah: rata-rata 72 tidak menentukan masing-masing nilai dan s=87 memenuhi target."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis kesalahan pembobotan rata-rata dalam model pertidaksamaan target.",
+    "signature": "linear-nilai-ratarata-bobot"
+  },
+  {
+    "kode": 1460,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk mengubah 7−2x≤1, Rani mengurangkan 7 lalu memperoleh −2x≤−6. Ia ingin menghindari pembagian negatif. Langkah mana sah?",
+    "opsi": [
+      "Tambahkan 2x+6 ke kedua ruas sehingga 6≤2x, lalu x≥3.",
+      "Hilangkan kedua tanda negatif tanpa membalik ≤ sehingga x≤3.",
+      "Ganti ≤ dengan = karena ruas negatif.",
+      "Bagi dengan 2 saja dan hilangkan tanda negatif x."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Penambahan ekspresi sama tidak mengubah arah: −2x+2x+6≤−6+2x+6 menjadi 6≤2x.",
+    "auditOpsi": [
+      "Benar: langkah ekuivalen hanya memakai penambahan dan pembagian positif.",
+      "Salah: menegatifkan kedua ruas harus membalik tanda.",
+      "Salah: pertidaksamaan tidak boleh dipersempit menjadi hanya batas.",
+      "Salah: pembagian 2 memberi −x≤−3, bukan x≤3."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis strategi alternatif ekuivalen untuk menghindari sumber kesalahan tanda.",
+    "signature": "linear-strategi-tanpabaginegatif"
+  },
+  {
+    "kode": 1461,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Budi menyelesaikan 2(x+4)=18 dengan membagi hanya 2x di ruas kiri menjadi x+8=9. Kesalahan utama dan perbaikannya?",
+    "opsi": [
+      "Saat membagi kedua ruas dengan 2, seluruh ruas kiri harus dibagi sehingga x+4=9.",
+      "Konstanta 8 tidak boleh pernah dibagi karena bukan variabel.",
+      "Ruas kanan tidak boleh dibagi karena 2 berada di kiri.",
+      "Jawaban tetap benar karena semua persamaan boleh mengubah satu suku saja."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Distribusi kiri 2x+8. Pembagian satu ruas berarti (2x+8)/2=x+4, bukan x+8.",
+    "auditOpsi": [
+      "Benar: operasi diterapkan ke keseluruhan dua ruas.",
+      "Salah: setiap suku dalam jumlah ikut dibagi.",
+      "Salah: untuk ekuivalensi, ruas kanan juga dibagi menjadi 9.",
+      "Salah: usulan memberi x=1, yang tidak memenuhi persamaan asal."
+    ],
+    "level": "C4",
+    "alasanHots": "Melacak lingkup operasi pembagian dalam transformasi persamaan dan menguji dampaknya.",
+    "signature": "linear-lingkup-pembagian"
+  },
+  {
+    "kode": 1462,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah tangki mula-mula berisi 140 L dan dikuras 12 L/menit. Pompa harus dihentikan sebelum volume kurang dari 32 L. Operator memilih 10 menit karena 140/12>11. Keputusan terbaik untuk menit bulat?",
+    "opsi": [
+      "Maksimal 9 menit, sebab 140−12t≥32 memberi t≤9.",
+      "Maksimal 10 menit karena 10<11.",
+      "Maksimal 11 menit karena tangki belum kosong.",
+      "Harus berhenti saat 8 menit karena tepat 32 L dilarang."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kendala volume cadangan berbeda dari syarat belum kosong. Pada 9 menit tersisa 32 L; pada 10 hanya 20 L.",
+    "auditOpsi": [
+      "Benar: 140−108=32 dan kesamaan diperbolehkan.",
+      "Salah: setelah 10 menit cadangan di bawah 32.",
+      "Salah: belum kosong bukan syarat yang cukup.",
+      "Salah: larangan berlaku untuk volume kurang dari 32, bukan sama dengan 32."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kendala cadangan yang diabaikan dan membedakannya dari kendala tangki kosong.",
+    "signature": "linear-tangki-cadangan"
+  },
+  {
+    "kode": 1463,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Anggaran Rp90.000 digunakan untuk ongkos tetap Rp15.000 dan x tiket Rp12.000 per tiket, x bulat nonnegatif. Pilih penilaian yang benar.",
+    "opsi": [
+      "Model 15.000+12.000x≤90.000 sesuai kendala.",
+      "Enam tiket layak karena total Rp87.000.",
+      "Tujuh tiket layak karena hanya harga tiketnya Rp84.000.",
+      "Enam adalah maksimum karena tujuh memerlukan Rp99.000."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Biaya tetap harus ditambahkan pada semua jumlah tiket; biaya meningkat, sehingga uji 6 dan 7 membuktikan maksimum.",
+    "auditOpsi": [
+      "Benar: total tidak boleh melebihi anggaran.",
+      "Benar: 15.000+72.000=87.000.",
+      "Salah: Rp84.000 belum memasukkan Rp15.000.",
+      "Benar: 99.000>90.000 dan enam masih layak."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi model dan bukti optimalitas integer dengan biaya tetap.",
+    "signature": "linear-tiket-anggaran-optimal"
+  },
+  {
+    "kode": 1464,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Tinjau pertidaksamaan 3(x−2)≤3x+1. Pilih semua simpulan yang sah.",
+    "opsi": [
+      "Penyederhanaan menghasilkan −6≤1.",
+      "Semua x real memenuhi.",
+      "Hanya x≤7/3 yang memenuhi.",
+      "Menghilangnya x tidak selalu berarti tidak ada solusi."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Selisih dua ruas tetap −7 sehingga pertidaksamaan selalu benar.",
+    "auditOpsi": [
+      "Benar: kurangi 3x pada kedua ruas.",
+      "Benar: −6≤1 benar tanpa syarat x.",
+      "Salah: batas x itu tidak berasal dari transformasi ekuivalen.",
+      "Benar: kasus ini justru memiliki seluruh real sebagai solusi."
+    ],
+    "level": "C4",
+    "alasanHots": "Menafsirkan hasil eliminasi variabel dan menilai generalisasi keliru mengenai himpunan solusi.",
+    "signature": "linear-pertidaksamaan-identitas"
+  },
+  {
+    "kode": 1465,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Untuk x real, solusi 5−x>2 adalah x<3. Pilih transformasi atau uji yang valid.",
+    "opsi": [
+      "Tambahkan x−2 pada kedua ruas sehingga 3>x.",
+      "Dari −x>−3, kalikan −1 dan balik tanda menjadi x<3.",
+      "Dari −x>−3, kalikan −1 tanpa membalik tanda sehingga x>3.",
+      "x=3 tidak termasuk karena menghasilkan 2>2."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Dua strategi ekuivalen memberi batas ketat; titik batas tidak memenuhi.",
+    "auditOpsi": [
+      "Benar: 5−x+x−2>2+x−2 memberi 3>x.",
+      "Benar: perkalian negatif membalik arah.",
+      "Salah: tanda harus dibalik.",
+      "Benar: 2>2 adalah salah."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan strategi transformasi dan memverifikasi sifat titik batas.",
+    "signature": "linear-duastrategi-batasketat"
+  },
+  {
+    "kode": 1466,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Suatu bilangan bulat n harus memenuhi 2n+1>9 dan 3n≤21. Pilih simpulan yang benar.",
+    "opsi": [
+      "Syarat pertama setara n>4.",
+      "Syarat kedua setara n≤7.",
+      "n=4 diterima karena dekat dengan batas.",
+      "Nilai yang diizinkan tepat 5,6,7."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Gabungan kendala adalah irisan 4<n≤7, kemudian dibatasi ke bilangan bulat.",
+    "auditOpsi": [
+      "Benar: 2n>8 sehingga n>4.",
+      "Benar: pembagian 3 positif mempertahankan ≤.",
+      "Salah: 2×4+1=9 tidak lebih dari 9.",
+      "Benar: hanya tiga bilangan bulat berada pada irisan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan dua kendala dan domain diskret, bukan memperlakukan masing-masing secara terpisah.",
+    "signature": "linear-irisan-integer"
+  },
+  {
+    "kode": 1467,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Di kantin, uang Rp40.000 digunakan membeli satu minuman Rp7.000 dan roti Rp6.000 per buah. Pembeli juga harus menyisakan paling sedikit Rp3.000. Nilai klaim berikut.",
+    "opsi": [
+      "Modelnya 7.000+6.000r≤37.000.",
+      "Lima roti memenuhi semua syarat.",
+      "Enam roti memenuhi karena 36.000≤40.000.",
+      "Mengabaikan sisa uang dapat menghasilkan keputusan yang melanggar syarat."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Belanja maksimal 40.000−3.000=37.000. Lima roti total 37.000; enam roti total 43.000.",
+    "auditOpsi": [
+      "Benar: sisa minimal mengurangi batas belanja.",
+      "Benar: belanja 7.000+30.000=37.000 dan sisa 3.000.",
+      "Salah: perbandingan itu mengabaikan minuman dan cadangan.",
+      "Benar: batas belanja yang benar 37.000, bukan 40.000."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis beberapa komponen pengeluaran dan kendala sisa uang dalam satu keputusan.",
+    "signature": "linear-kantin-sisaminimum"
+  },
+  {
+    "kode": 1468,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Persamaan 6x+4=2(3x+2) dibandingkan dengan 6x+4=2(3x+3). Nilai klaim berikut.",
+    "opsi": [
+      "Persamaan pertama mempunyai semua x real sebagai solusi.",
+      "Persamaan kedua tidak mempunyai solusi.",
+      "Kedua persamaan memiliki solusi sama karena koefisien x sama.",
+      "Pada persamaan kedua, selisih ruas kiri dan kanan selalu −2."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Ruas kanan pertama 6x+4, kedua 6x+6. Kesamaan koefisien tidak cukup jika konstanta berbeda.",
+    "auditOpsi": [
+      "Benar: identitas setelah distribusi.",
+      "Benar: persamaan kedua menyatakan 4=6.",
+      "Salah: yang pertama seluruh real, kedua himpunan kosong.",
+      "Benar: 6x+4−(6x+6)=−2."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan struktur identitas dan kontradiksi serta mengkritik kriteria koefisien yang tidak lengkap.",
+    "signature": "linear-duapersamaan-identitas-kontradiksi"
+  },
+  {
+    "kode": 1469,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Seorang siswa menyelesaikan x/2+3=7 dengan mengalikan kedua ruas dengan 2 dan menulis x+3=14. Nilai setiap evaluasi.",
+    "opsi": [
+      "Konstanta 3 di ruas kiri juga harus dikalikan 2.",
+      "Persamaan yang benar setelah pengalian adalah x+6=14.",
+      "Usulan siswa menghasilkan x=11, yang memenuhi persamaan asal.",
+      "Perbaikan menghasilkan x=8 dan dapat diverifikasi melalui substitusi."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Faktor pengali berlaku pada seluruh ruas; x=11 memberi 8,5, sedangkan x=8 memberi 7.",
+    "auditOpsi": [
+      "Benar: 2(x/2+3)=x+6.",
+      "Benar: ruas kanan 2×7=14.",
+      "Salah: 11/2+3=8,5≠7.",
+      "Benar: 8/2+3=7."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis lingkup operasi dan menggunakan verifikasi independen untuk menilai hasil.",
+    "signature": "linear-pecahan-lingkup-kali"
+  },
+  {
+    "kode": 1470,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Usaha menjual produk dengan pendapatan 25.000q dan biaya 100.000+15.000q rupiah, q bilangan bulat nonnegatif. Nilai klaim berikut.",
+    "opsi": [
+      "Laba dapat ditulis 10.000q−100.000.",
+      "Pada q=10 usaha tepat impas.",
+      "Agar laba positif cukup q≥10.",
+      "Minimal 11 produk harus terjual agar laba positif."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Laba positif memerlukan q>10; dengan q bulat, nilai terkecil 11. Impas tidak sama dengan laba positif.",
+    "auditOpsi": [
+      "Benar: pendapatan dikurangi seluruh biaya.",
+      "Benar: 100.000−100.000=0.",
+      "Salah: q=10 memberi nol, bukan positif.",
+      "Benar: q=11 memberi laba 10.000 dan q≤10 tidak positif."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan impas dari laba ketat dan menerjemahkannya ke batas integer minimum.",
+    "signature": "linear-laba-impas-ketat"
+  },
+  {
+    "kode": 1471,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Panitia memiliki Rp300.000. Sewa alat Rp60.000 dan paket makan Rp18.000 per peserta. Sponsor menanggung Rp5.000 untuk setiap peserta, dibayarkan langsung untuk mengurangi tagihan. Panitia wajib menyisakan Rp32.000. Berapa peserta maksimal beserta bukti yang benar?",
+    "opsi": [
+      "16; biaya bersih 60.000+13.000×16=268.000, sedangkan 17 peserta memerlukan 281.000 melebihi batas belanja 268.000.",
+      "18; cukup memakai 300.000/18.000 lalu menambah sponsor.",
+      "20; sponsor menghapus seluruh biaya tetap.",
+      "13; biaya sponsor harus ditambahkan menjadi Rp23.000 per peserta."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kendala bersih 60.000+(18.000−5.000)n≤300.000−32.000. Maka n≤16; pasangan 16 dan 17 membuktikan maksimum.",
+    "auditOpsi": [
+      "Benar: 208.000/13.000=16 dan peserta berikutnya melanggar cadangan.",
+      "Salah: mengabaikan biaya tetap serta sisa uang.",
+      "Salah: bantuan per peserta tidak menghapus biaya tetap.",
+      "Salah: sponsor mengurangi, bukan menambah biaya; 16 peserta terbukti layak."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengintegrasikan subsidi per unit, biaya tetap, cadangan, dan bukti optimalitas integer.",
+    "signature": "linear-panitia-subsidi-cadangan"
+  },
+  {
+    "kode": 1472,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Persamaan a(x−2)=3x−6 memiliki parameter real a. Klasifikasi solusi mana lengkap dan benar?",
+    "opsi": [
+      "Jika a≠3 hanya x=2; jika a=3 semua x real.",
+      "Jika a=3 tidak ada solusi; selain itu semua x real.",
+      "Untuk setiap a hanya x=2.",
+      "Jika a=0 tidak ada solusi karena faktor kiri nol."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Persamaan menjadi (a−3)(x−2)=0. Bila a−3 tidak nol, x=2; bila nol, identitas.",
+    "auditOpsi": [
+      "Benar: pemisahan kasus mencakup seluruh nilai parameter.",
+      "Salah: a=3 membuat kedua ruas identik, bukan kontradiksi.",
+      "Salah: pada a=3, x=0 juga memenuhi.",
+      "Salah: a=0 memberi 0=3x−6 dengan solusi x=2."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengklasifikasikan perubahan himpunan solusi berdasarkan koefisien parameter yang dapat nol.",
+    "signature": "linear-parameter-klasifikasi"
+  },
+  {
+    "kode": 1473,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Nilai ujian akhir s berada pada 0–100. Rata-rata tiga tugas 68, dan nilai rapor memakai bobot 40% rata-rata tugas serta 60% ujian akhir. Untuk lulus perlu rapor≥75. Teman mengusulkan s=79 karena (68+79)/2=73,5 'dekat 75'. Penilaian yang benar?",
+    "opsi": [
+      "s=79 cukup karena 0,4×68+0,6×79=74,6 dibulatkan otomatis menjadi 75 meski tidak ada aturan pembulatan.",
+      "Untuk skor ujian bulat minimal 80; syarat tepat adalah 27,2+0,6s≥75, sehingga s≥79⅔.",
+      "Minimal 82 karena tiga tugas harus masing-masing dihitung 40%.",
+      "Lulus mustahil karena rata-rata tugas di bawah 75."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Bobot diberikan pada rata-rata tugas sebagai satu komponen. Tanpa aturan pembulatan rapor, 74,6 tidak mencapai 75; skor bulat minimum 80.",
+    "auditOpsi": [
+      "Salah: pembulatan tidak dinyatakan dan 74,6<75.",
+      "Benar: (75−27,2)/0,6=79⅔, lalu syarat integer memberi 80.",
+      "Salah: bobot 40% tidak diterapkan tiga kali; 80 sudah menghasilkan 75,2.",
+      "Salah: s=80 memenuhi dan berada dalam 0–100."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi model pembobotan, ambang ketat data asli, dan pembulatan solusi integer tanpa mengada-adakan aturan.",
+    "signature": "linear-rapor-bobot-ambang"
+  },
+  {
+    "kode": 1474,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah pabrik dapat memilih kemasan A dengan biaya 120.000+4.000n atau B dengan 40.000+6.000n. Produksi minimal 30 dan maksimal 60 unit, n bulat. Kebijakan termurah mana benar untuk seluruh rentang?",
+    "opsi": [
+      "Selalu A karena biaya per unit lebih rendah.",
+      "Selalu B karena biaya tetap lebih rendah.",
+      "B untuk 30≤n<40, sama pada n=40, A untuk 40<n≤60.",
+      "A untuk n<40 dan B untuk n>40."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Selisih A−B=80.000−2.000n berubah tanda pada 40; batas produksi hanya membatasi interval aturan.",
+    "auditOpsi": [
+      "Salah: pada n=30, A=240.000>B=220.000.",
+      "Salah: pada n=60, A=360.000<B=400.000.",
+      "Benar: selisih positif di bawah 40, nol di 40, negatif di atas 40.",
+      "Salah: arah pilihan berlawanan dengan tanda selisih."
+    ],
+    "level": "C5",
+    "alasanHots": "Merancang kebijakan keputusan lengkap dari perubahan tanda selisih dan batas produksi.",
+    "signature": "linear-kebijakan-kemasan"
+  },
+  {
+    "kode": 1475,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah jembatan latihan membatasi total beban 420 kg. Empat peserta masing-masing berbobot antara 60 dan 75 kg. Perlengkapan tambahan berbobot 15 kg per set. Banyak set maksimal yang menjamin aman untuk semua bobot peserta yang diizinkan adalah ...",
+    "opsi": [
+      "12, memakai bobot minimum peserta.",
+      "8, memakai batas terburuk 4×75+15k≤420 dan menunjukkan 9 set gagal saat semua peserta 75 kg.",
+      "10, memakai bobot tengah 67,5 kg.",
+      "7, karena beban tepat 420 kg selalu dilarang."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jaminan semua keadaan memerlukan bobot peserta maksimum 300 kg, menyisakan 120 kg atau 8 set. Sembilan memberi 435 kg pada keadaan terburuk.",
+    "auditOpsi": [
+      "Salah: 12 set dengan peserta terberat memberi 480 kg.",
+      "Benar: delapan menutup semua kasus, sembilan memiliki contoh melanggar.",
+      "Salah: titik tengah tidak menjamin bobot maksimum.",
+      "Salah: batas 420 diizinkan; delapan terbukti aman."
+    ],
+    "level": "C5",
+    "alasanHots": "Membentuk pertidaksamaan robust dan membuktikan maksimalitas melalui skenario ekstrem yang sah.",
+    "signature": "linear-jembatan-robust"
+  },
+  {
+    "kode": 1476,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Baterai berdaya 100 unit berkurang 7 unit per jam, sedangkan cadangan wajib 16 unit. Saat mulai digunakan ada proses aktivasi yang menghabiskan 9 unit sekali saja. Pengelola mengizinkan 12 jam karena (100−16)/7=12. Evaluasi yang tepat untuk jam bulat?",
+    "opsi": [
+      "12 jam tetap aman karena aktivasi tidak terkait waktu.",
+      "Maksimal 10 jam; 100−9−7h≥16 memberi h≤75/7, dan 11 jam menyisakan 14 unit.",
+      "Maksimal 9 jam karena cadangan dan aktivasi harus dikurangkan dari jumlah jam.",
+      "Maksimal 11 jam karena 75/7 dibulatkan ke terdekat."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Energi aktivasi mengurangi daya tersedia walaupun hanya sekali. Batas integer harus dibulatkan turun untuk mempertahankan cadangan.",
+    "auditOpsi": [
+      "Salah: setelah 12 jam tersisa 7 unit, kurang dari 16.",
+      "Benar: 10 jam menyisakan 21, 11 jam menyisakan 14.",
+      "Salah: unit energi tidak boleh langsung dikurangi dari jam; 10 jam masih aman.",
+      "Salah: pembulatan terdekat dapat melanggar pertidaksamaan kapasitas."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi pengabaian konsumsi tetap, konsistensi satuan, dan arah pembulatan keputusan diskret.",
+    "signature": "linear-baterai-aktivasi"
+  },
+  {
+    "kode": 1477,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Persamaan (m−2)x=m−2 memiliki parameter m real. Pilih klaim yang benar dan memperhatikan kasus pembagian nol.",
+    "opsi": [
+      "Jika m≠2, satu-satunya solusi x=1.",
+      "Jika m=2, semua x real memenuhi.",
+      "Membagi kedua ruas dengan m−2 tanpa pemisahan kasus membuktikan x=1 untuk semua m.",
+      "Tidak ada nilai m yang menyebabkan himpunan solusi kosong."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Untuk m≠2 faktor dapat dibagi. Untuk m=2 persamaan 0x=0 adalah identitas, bukan kontradiksi.",
+    "auditOpsi": [
+      "Benar: pembagian oleh koefisien tidak nol memberi 1.",
+      "Benar: 0=0 berlaku untuk seluruh x.",
+      "Salah: pembagi nol saat m=2 membuat langkah tidak sah dan membuang solusi.",
+      "Benar: x=1 selalu memenuhi, apa pun m."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi pembagian parameter dan mengklasifikasikan semua kasus tanpa kehilangan solusi.",
+    "signature": "linear-parameter-pembagi-nol"
+  },
+  {
+    "kode": 1478,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Perusahaan membayar Rp80.000 biaya tetap dan Rp9.000 per barang. Barang dijual Rp14.000 per buah. Target laba paling sedikit Rp45.000, dengan kapasitas maksimal 30 barang dan seluruh barang terjual. Pilih klaim yang sah.",
+    "opsi": [
+      "Kendala laba adalah 5.000q−80.000≥45.000.",
+      "Nilai q yang memenuhi seluruh syarat adalah bilangan bulat 25 sampai 30.",
+      "q=24 cukup karena pendapatan sudah melebihi biaya tetap.",
+      "Jika kapasitas diturunkan menjadi 24, target mustahil tercapai."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Pendapatan dikurangi biaya variabel dan tetap memberi laba 5.000q−80.000; target memerlukan q≥25, lalu diiriskan dengan kapasitas.",
+    "auditOpsi": [
+      "Benar: (14.000−9.000)q−80.000≥45.000.",
+      "Benar: 125.000/5.000=25 dan q≤30.",
+      "Salah: laba q=24 hanya Rp40.000, di bawah target.",
+      "Benar: q≥25 dan q≤24 tidak memiliki irisan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengintegrasikan model laba, target minimum, dan kapasitas untuk menilai kelayakan serta perubahan kendala.",
+    "signature": "linear-laba-kapasitas-kelayakan"
+  },
+  {
+    "kode": 1479,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Pertidaksamaan (a−1)x≤a−1 mempunyai parameter real a. Nilai klaim berikut.",
+    "opsi": [
+      "Jika a>1 maka solusinya x≤1.",
+      "Jika a<1 maka solusinya x≥1.",
+      "Jika a=1 maka tidak ada solusi karena koefisien x nol.",
+      "x=1 memenuhi untuk setiap nilai a."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Arah pembagian bergantung tanda a−1. Jika nol, bentuknya 0≤0 dan semua x memenuhi.",
+    "auditOpsi": [
+      "Benar: a−1 positif sehingga arah tetap.",
+      "Benar: a−1 negatif sehingga arah berbalik.",
+      "Salah: 0≤0 benar untuk semua x real.",
+      "Benar: kedua ruas menjadi a−1 sehingga kesamaan berlaku."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengklasifikasikan solusi pertidaksamaan parameter menurut tanda koefisien dan kasus degenerat.",
+    "signature": "linear-parameter-tigakasus-tanda"
+  },
+  {
+    "kode": 1480,
+    "topik": "Persamaan dan pertidaksamaan linear",
+    "tema": "Aljabar",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Perpustakaan mengemas n kotak buku, n bulat nonnegatif. Biaya tetap Rp25.000 dan biaya per kotak Rp7.000. Tersedia Rp130.000, tetapi Rp14.000 harus disisakan. Kurir hanya menerima paling banyak 12 kotak. Nilai setiap evaluasi.",
+    "opsi": [
+      "Kendala anggaran memberi n≤13.",
+      "Gabungan kendala memberi maksimal 12 kotak.",
+      "Tiga belas kotak memenuhi seluruh kendala karena menghabiskan tepat Rp116.000.",
+      "Jika kapasitas kurir dinaikkan menjadi 15, maksimum yang layak menjadi 13 kotak."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Batas belanja 116.000; 25.000+7.000n≤116.000 memberi n≤13. Batas kurir awal 12 lebih ketat; setelah dinaikkan ke 15, anggaran menjadi kendala aktif.",
+    "auditOpsi": [
+      "Benar: 91.000/7.000=13.",
+      "Benar: irisan n≤13 dan n≤12 adalah n≤12 untuk n nonnegatif.",
+      "Salah: anggaran terpenuhi tetapi kapasitas kurir 12 dilanggar.",
+      "Benar: irisan batas 13 dan 15 memberi 13, dan 14 memerlukan 123.000 melebihi batas belanja."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kelayakan multikendala dan perubahan kendala aktif, bukan hanya menghitung batas tunggal.",
+    "signature": "linear-perpustakaan-kendalaaktif"
+  }
+]

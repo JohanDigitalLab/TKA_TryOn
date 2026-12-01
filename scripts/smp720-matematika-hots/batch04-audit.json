@@ -1,0 +1,6766 @@
+{
+  "tanggal": "2026-12-01",
+  "waktuAudit": "2026-12-01T02:22:15.130Z",
+  "file": "batch04.json",
+  "sha256": "55fe72dbb617cd1e7eb09d42f8e1d50b1a7bb756f9aee18f993b1eabd10f8f9d",
+  "status": "LULUS pemeriksaan struktur, konsistensi opsi, dan rekalkulasi terlampir",
+  "jumlah": 120,
+  "jumlahOpsi": 480,
+  "distribusi": [
+    {
+      "topik": "Sudut dan garis",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Sudut dan garis",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Sudut dan garis",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    }
+  ],
+  "totalTipe": {
+    "PG": 72,
+    "PGK": 24,
+    "Kategori": 24
+  },
+  "totalLevel": {
+    "C2": 13,
+    "C3": 17,
+    "C4": 43,
+    "C5": 47
+  },
+  "hotsSedangSulit": 90,
+  "referensi": [
+    {
+      "url": "https://www.mathsisfun.com/geometry/parallel-lines.html",
+      "status": 200,
+      "berhasil": true
+    },
+    {
+      "url": "https://www.mathsisfun.com/pythagoras.html",
+      "status": 200,
+      "berhasil": true
+    },
+    {
+      "url": "https://www.mathsisfun.com/geometry/triangles-similar.html",
+      "status": 200,
+      "berhasil": true
+    }
+  ],
+  "metode": {
+    "penulisan": "120 objek literal individual,tanpa generator soal atau variasi parameter. Referensi diambil lebih dahulu melalui Node fetch.",
+    "otomatis": "Skema dibanding batch01,CSV,kode,urutan,distribusi,unik teks,empat opsi,kardinalitas,kunci dan label audit,rekalkulasi numerik terpilih dan bukti konseptual untuk sisanya.",
+    "matematika": "480 opsi ditelaah penyusun dengan alasan spesifik per opsi. Mesin memeriksa konsistensi label,tidak menafsirkan atau membuktikan semua teks opsi.",
+    "hots": "90 sedang/sulit ditelaah penyusun untuk diagnosis,evaluasi argumen,kecukupan data,kendala,optimasi,atau hubungan lintas konfigurasi. Label Bloom dan difficulty belum dikalibrasi empiris."
+  },
+  "perbaikan": [
+    {
+      "kode": 1712,
+      "tindakan": "Perjelas koordinat A,B dan sinar BC untuk dua solusi SSA;hilangkan deskripsi sinar dari A yang tidak ditetapkan."
+    }
+  ],
+  "rekalkulasi": [
+    {
+      "kode": 1601,
+      "uraian": "pelurus",
+      "hasil": 133,
+      "harapan": 133,
+      "lulus": true
+    },
+    {
+      "kode": 1602,
+      "uraian": "bertolak dan pelurus",
+      "hasil": [
+        68,
+        112
+      ],
+      "harapan": [
+        68,
+        112
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1603,
+      "uraian": "penyiku",
+      "hasil": 58,
+      "harapan": 58,
+      "lulus": true
+    },
+    {
+      "kode": 1604,
+      "uraian": "sepihak",
+      "hasil": 36,
+      "harapan": 36,
+      "lulus": true
+    },
+    {
+      "kode": 1605,
+      "uraian": "jam tepat",
+      "hasil": 90,
+      "harapan": 90,
+      "lulus": true
+    },
+    {
+      "kode": 1606,
+      "uraian": "bisektor",
+      "hasil": 42,
+      "harapan": 42,
+      "lulus": true
+    },
+    {
+      "kode": 1607,
+      "uraian": "jumlah pasangan",
+      "hasil": [
+        180,
+        180,
+        90,
+        190
+      ],
+      "harapan": [
+        180,
+        180,
+        90,
+        190
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1611,
+      "uraian": "bukti suplementer",
+      "hasil": 180,
+      "harapan": 180,
+      "lulus": true
+    },
+    {
+      "kode": 1612,
+      "uraian": "hasil kebetulan",
+      "hasil": [
+        90,
+        90
+      ],
+      "harapan": [
+        90,
+        90
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1613,
+      "uraian": "sehadap dan lancip",
+      "hasil": [
+        25,
+        65
+      ],
+      "harapan": [
+        25,
+        65
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1614,
+      "uraian": "tumpul",
+      "hasil": 142,
+      "harapan": 142,
+      "lulus": true
+    },
+    {
+      "kode": 1615,
+      "uraian": "arah bertanda",
+      "hasil": 110,
+      "harapan": 110,
+      "lulus": true
+    },
+    {
+      "kode": 1616,
+      "uraian": "jumlah selisih",
+      "hasil": [
+        76,
+        104
+      ],
+      "harapan": [
+        76,
+        104
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1617,
+      "uraian": "luar",
+      "hasil": [
+        65,
+        115
+      ],
+      "harapan": [
+        65,
+        115
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1618,
+      "uraian": "tiga garis",
+      "hasil": [
+        30,
+        60,
+        90
+      ],
+      "harapan": [
+        30,
+        60,
+        90
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1619,
+      "uraian": "jam kontinu",
+      "hasil": 20,
+      "harapan": 20,
+      "lulus": true
+    },
+    {
+      "kode": 1621,
+      "uraian": "robot",
+      "hasil": 75,
+      "harapan": 75,
+      "lulus": true
+    },
+    {
+      "kode": 1622,
+      "uraian": "data eksak",
+      "hasil": 179,
+      "harapan": 179,
+      "lulus": true
+    },
+    {
+      "kode": 1624,
+      "uraian": "rantai bisektor",
+      "hasil": [
+        116,
+        58,
+        122
+      ],
+      "harapan": [
+        116,
+        58,
+        122
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1627,
+      "uraian": "empat sudut lancip dan tumpul",
+      "hasil": [
+        130,
+        4
+      ],
+      "harapan": [
+        130,
+        4
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1629,
+      "uraian": "sama kaki luar",
+      "hasil": 110,
+      "harapan": 110,
+      "lulus": true
+    },
+    {
+      "kode": 1630,
+      "uraian": "sehadap suplementer",
+      "hasil": 90,
+      "harapan": 90,
+      "lulus": true
+    },
+    {
+      "kode": 1631,
+      "uraian": "konflik",
+      "hasil": [
+        22,
+        76,
+        104
+      ],
+      "harapan": [
+        22,
+        76,
+        104
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1632,
+      "uraian": "invarian bisektor; seluruh derajat bulat",
+      "hasil": true,
+      "harapan": true,
+      "lulus": true
+    },
+    {
+      "kode": 1633,
+      "uraian": "total putaran",
+      "hasil": 125,
+      "harapan": 125,
+      "lulus": true
+    },
+    {
+      "kode": 1634,
+      "uraian": "cabang lebih mendatar",
+      "hasil": 15,
+      "harapan": 15,
+      "lulus": true
+    },
+    {
+      "kode": 1635,
+      "uraian": "identitas pusat dalam",
+      "hasil": true,
+      "harapan": true,
+      "lulus": true
+    },
+    {
+      "kode": 1636,
+      "uraian": "transitif",
+      "hasil": [
+        25,
+        70
+      ],
+      "harapan": [
+        25,
+        70
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1638,
+      "uraian": "identitas seluruh derajat lancip",
+      "hasil": true,
+      "harapan": true,
+      "lulus": true
+    },
+    {
+      "kode": 1639,
+      "uraian": "luar dan dalam",
+      "hasil": [
+        105,
+        75
+      ],
+      "harapan": [
+        105,
+        75
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1640,
+      "uraian": "contoh penyangkal",
+      "hasil": 160,
+      "harapan": 160,
+      "lulus": true
+    },
+    {
+      "kode": 1641,
+      "uraian": "sisi miring",
+      "hasil": 10,
+      "harapan": 10,
+      "lulus": true
+    },
+    {
+      "kode": 1642,
+      "uraian": "kaki",
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1643,
+      "uraian": "persegi",
+      "hasil": 9.899494936611665,
+      "harapan": 9.899494936611665,
+      "lulus": true
+    },
+    {
+      "kode": 1644,
+      "uraian": "persegi panjang",
+      "hasil": 15,
+      "harapan": 15,
+      "lulus": true
+    },
+    {
+      "kode": 1645,
+      "uraian": "jarak titik",
+      "hasil": 5,
+      "harapan": 5,
+      "lulus": true
+    },
+    {
+      "kode": 1646,
+      "uraian": "empat calon kuadrat",
+      "hasil": [
+        5,
+        32,
+        0,
+        -39
+      ],
+      "harapan": [
+        5,
+        32,
+        0,
+        -39
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1647,
+      "uraian": "tripel",
+      "hasil": [
+        0,
+        0,
+        0,
+        -12
+      ],
+      "harapan": [
+        0,
+        0,
+        0,
+        -12
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1650,
+      "uraian": "luas dan keliling",
+      "hasil": [
+        36,
+        54
+      ],
+      "harapan": [
+        36,
+        54
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1651,
+      "uraian": "target tangga",
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1652,
+      "uraian": "biaya",
+      "hasil": [
+        120,
+        112
+      ],
+      "harapan": [
+        120,
+        112
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1653,
+      "uraian": "bukti7-24-25",
+      "hasil": 625,
+      "harapan": 625,
+      "lulus": true
+    },
+    {
+      "kode": 1654,
+      "uraian": "batas pintu",
+      "hasil": 150,
+      "harapan": 150,
+      "lulus": true
+    },
+    {
+      "kode": 1655,
+      "uraian": "kapal",
+      "hasil": [
+        15,
+        21
+      ],
+      "harapan": [
+        15,
+        21
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1656,
+      "uraian": "eksistensi dan tumpul",
+      "hasil": [
+        true,
+        true
+      ],
+      "harapan": [
+        true,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1657,
+      "uraian": "beda puncak",
+      "hasil": 15,
+      "harapan": 15,
+      "lulus": true
+    },
+    {
+      "kode": 1658,
+      "uraian": "tinggi sama kaki",
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1659,
+      "uraian": "tinggi layar",
+      "hasil": 15,
+      "harapan": 15,
+      "lulus": true
+    },
+    {
+      "kode": 1660,
+      "uraian": "batas penghematan",
+      "hasil": true,
+      "harapan": true,
+      "lulus": true
+    },
+    {
+      "kode": 1661,
+      "uraian": "tiga kuadrat jarak",
+      "hasil": [
+        20,
+        32,
+        36
+      ],
+      "harapan": [
+        20,
+        32,
+        36
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1662,
+      "uraian": "tinggi sebelum sesudah",
+      "hasil": [
+        8,
+        6
+      ],
+      "harapan": [
+        8,
+        6
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1663,
+      "uraian": "diagonal tetap",
+      "hasil": 10,
+      "harapan": 10,
+      "lulus": true
+    },
+    {
+      "kode": 1665,
+      "uraian": "tinggi luas klasifikasi",
+      "hasil": [
+        8,
+        48,
+        false
+      ],
+      "harapan": [
+        8,
+        48,
+        false
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1666,
+      "uraian": "koordinat simetris",
+      "hasil": [
+        5,
+        6,
+        12,
+        false
+      ],
+      "harapan": [
+        5,
+        6,
+        12,
+        false
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1668,
+      "uraian": "contoh lancip4-5-6",
+      "hasil": [
+        true,
+        true
+      ],
+      "harapan": [
+        true,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1669,
+      "uraian": "kabel berubah",
+      "hasil": [
+        10,
+        12.806248474865697,
+        true
+      ],
+      "harapan": [
+        10,
+        12.806248474865697,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1670,
+      "uraian": "akar dan degenerasi",
+      "hasil": [
+        5,
+        true
+      ],
+      "harapan": [
+        5,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1671,
+      "uraian": "batas zona",
+      "hasil": 8,
+      "harapan": 8,
+      "lulus": true
+    },
+    {
+      "kode": 1672,
+      "uraian": "dua desain",
+      "hasil": [
+        34,
+        13,
+        34,
+        145
+      ],
+      "harapan": [
+        34,
+        13,
+        34,
+        145
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1673,
+      "uraian": "pembelian",
+      "hasil": [
+        17,
+        19
+      ],
+      "harapan": [
+        17,
+        19
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1674,
+      "uraian": "kandidat",
+      "hasil": [
+        289,
+        17
+      ],
+      "harapan": [
+        289,
+        17
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1675,
+      "uraian": "optimum pencerminan",
+      "hasil": [
+        12.806248474865697,
+        12.806248474865697,
+        true
+      ],
+      "harapan": [
+        12.806248474865697,
+        12.806248474865697,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1676,
+      "uraian": "dua titik tetap",
+      "hasil": 50,
+      "harapan": 50,
+      "lulus": true
+    },
+    {
+      "kode": 1677,
+      "uraian": "jumlah selisih sisi",
+      "hasil": [
+        17,
+        7
+      ],
+      "harapan": [
+        17,
+        7
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1678,
+      "uraian": "optimum",
+      "hasil": [
+        14.142135623730951,
+        14.142135623730951
+      ],
+      "harapan": [
+        14.142135623730951,
+        14.142135623730951
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1679,
+      "uraian": "belah ketupat",
+      "hasil": [
+        17,
+        68
+      ],
+      "harapan": [
+        17,
+        68
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1680,
+      "uraian": "potong sisi",
+      "hasil": [
+        true,
+        true,
+        true
+      ],
+      "harapan": [
+        true,
+        true,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1681,
+      "uraian": "faktor",
+      "hasil": 2.5,
+      "harapan": 2.5,
+      "lulus": true
+    },
+    {
+      "kode": 1682,
+      "uraian": "sisi pasangan",
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1685,
+      "uraian": "foto",
+      "hasil": 15,
+      "harapan": 15,
+      "lulus": true
+    },
+    {
+      "kode": 1690,
+      "uraian": "persegi",
+      "hasil": [
+        0.5,
+        0.25
+      ],
+      "harapan": [
+        0.5,
+        0.25
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1692,
+      "uraian": "skala berbeda",
+      "hasil": [
+        1.5,
+        1.3333333333333333
+      ],
+      "harapan": [
+        1.5,
+        1.3333333333333333
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1693,
+      "uraian": "rasio B",
+      "hasil": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "harapan": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1694,
+      "uraian": "bayangan",
+      "hasil": 6,
+      "harapan": 6,
+      "lulus": true
+    },
+    {
+      "kode": 1695,
+      "uraian": "sudut hilang",
+      "hasil": [
+        80,
+        65
+      ],
+      "harapan": [
+        80,
+        65
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1696,
+      "uraian": "utuh bagian",
+      "hasil": 12.5,
+      "harapan": 12.5,
+      "lulus": true
+    },
+    {
+      "kode": 1699,
+      "uraian": "luas skala",
+      "hasil": 9,
+      "harapan": 9,
+      "lulus": true
+    },
+    {
+      "kode": 1700,
+      "uraian": "luas ke sisi",
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1701,
+      "uraian": "luas sama bentuk beda",
+      "hasil": [
+        24,
+        24,
+        false
+      ],
+      "harapan": [
+        24,
+        24,
+        false
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1705,
+      "uraian": "miring kaki",
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1706,
+      "uraian": "rotasi dan luas",
+      "hasil": 9,
+      "harapan": 9,
+      "lulus": true
+    },
+    {
+      "kode": 1708,
+      "uraian": "luas bagian",
+      "hasil": [
+        0.25,
+        0.75
+      ],
+      "harapan": [
+        0.25,
+        0.75
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1709,
+      "uraian": "keliling penyangkal",
+      "hasil": [
+        12,
+        12,
+        true
+      ],
+      "harapan": [
+        12,
+        12,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1710,
+      "uraian": "selisih luas",
+      "hasil": [
+        72,
+        128
+      ],
+      "harapan": [
+        72,
+        128
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1711,
+      "uraian": "rasio ruas dari luas",
+      "hasil": [
+        0.6666666666666666,
+        1.9999999999999998
+      ],
+      "harapan": [
+        0.6666666666666666,
+        2
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1712,
+      "uraian": "SSA dua solusi positif",
+      "hasil": [
+        true,
+        true,
+        true
+      ],
+      "harapan": [
+        true,
+        true,
+        true
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1713,
+      "uraian": "cover minimum",
+      "hasil": [
+        1.6666666666666667,
+        5
+      ],
+      "harapan": [
+        1.6666666666666667,
+        5
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1714,
+      "uraian": "rasio diagonal",
+      "hasil": 0.4,
+      "harapan": 0.4,
+      "lulus": true
+    },
+    {
+      "kode": 1715,
+      "uraian": "sudut sama pelurus",
+      "hasil": 90,
+      "harapan": 90,
+      "lulus": true
+    },
+    {
+      "kode": 1716,
+      "uraian": "luas dari keliling",
+      "hasil": [
+        75.00000000000001,
+        48.000000000000014
+      ],
+      "harapan": [
+        75,
+        48
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1717,
+      "uraian": "uji identitas tinggi pada3-4-5",
+      "hasil": [
+        0,
+        0,
+        -8.881784197001252e-16
+      ],
+      "harapan": [
+        0,
+        0,
+        0
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1718,
+      "uraian": "contoh luas sama",
+      "hasil": [
+        12,
+        12,
+        false
+      ],
+      "harapan": [
+        12,
+        12,
+        false
+      ],
+      "lulus": true
+    },
+    {
+      "kode": 1719,
+      "uraian": "rasio lengkap",
+      "hasil": [
+        0.16000000000000003,
+        0.84,
+        15
+      ],
+      "harapan": [
+        0.16,
+        0.84,
+        15
+      ],
+      "lulus": true
+    }
+  ],
+  "auditPerSoal": [
+    {
+      "kode": 1601,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menerapkan jumlah sudut lurus secara langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1601,
+          "uraian": "pelurus",
+          "hasil": 133,
+          "harapan": 133,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "43°",
+          "putusan": "Salah",
+          "alasan": "Salah: 43 adalah komplemen 47."
+        },
+        {
+          "label": "B",
+          "teks": "47°",
+          "putusan": "Salah",
+          "alasan": "Salah: sudut tidak harus sama."
+        },
+        {
+          "label": "C",
+          "teks": "133°",
+          "putusan": "Benar",
+          "alasan": "Benar: 47+133=180."
+        },
+        {
+          "label": "D",
+          "teks": "143°",
+          "putusan": "Salah",
+          "alasan": "Salah: 47+143=190."
+        }
+      ]
+    },
+    {
+      "kode": 1602,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali pasangan sudut bertolak belakang.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1602,
+          "uraian": "bertolak dan pelurus",
+          "hasil": [
+            68,
+            112
+          ],
+          "harapan": [
+            68,
+            112
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "∠BOD=68°",
+          "putusan": "Benar",
+          "alasan": "Benar: pasangan bertolak belakang sama besar."
+        },
+        {
+          "label": "B",
+          "teks": "∠AOD=68°",
+          "putusan": "Salah",
+          "alasan": "Salah: AOD berpelurus, besarnya 112°."
+        },
+        {
+          "label": "C",
+          "teks": "∠BOC=68°",
+          "putusan": "Salah",
+          "alasan": "Salah: BOC juga 112°."
+        },
+        {
+          "label": "D",
+          "teks": "∠BOD=112°",
+          "putusan": "Salah",
+          "alasan": "Salah: BOD bukan sudut pelurus AOC."
+        }
+      ]
+    },
+    {
+      "kode": 1603,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung komplemen sebuah sudut.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1603,
+          "uraian": "penyiku",
+          "hasil": 58,
+          "harapan": 58,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "148°",
+          "putusan": "Salah",
+          "alasan": "Salah: itu pelurus 32°."
+        },
+        {
+          "label": "B",
+          "teks": "58°",
+          "putusan": "Benar",
+          "alasan": "Benar: 32+58=90."
+        },
+        {
+          "label": "C",
+          "teks": "62°",
+          "putusan": "Salah",
+          "alasan": "Salah: jumlahnya 94°."
+        },
+        {
+          "label": "D",
+          "teks": "122°",
+          "putusan": "Salah",
+          "alasan": "Salah: jumlahnya 154°."
+        }
+      ]
+    },
+    {
+      "kode": 1604,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menerapkan relasi dalam sepihak langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1604,
+          "uraian": "sepihak",
+          "hasil": 36,
+          "harapan": 36,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "18",
+          "putusan": "Salah",
+          "alasan": "Salah: menghasilkan jumlah 90°."
+        },
+        {
+          "label": "B",
+          "teks": "30",
+          "putusan": "Salah",
+          "alasan": "Salah: menghasilkan jumlah 150°."
+        },
+        {
+          "label": "C",
+          "teks": "36",
+          "putusan": "Benar",
+          "alasan": "Benar: 108+72=180."
+        },
+        {
+          "label": "D",
+          "teks": "60",
+          "putusan": "Salah",
+          "alasan": "Salah: menghasilkan jumlah 300°."
+        }
+      ]
+    },
+    {
+      "kode": 1605,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; membaca sudut jam pada waktu bulat.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1605,
+          "uraian": "jam tepat",
+          "hasil": 90,
+          "harapan": 90,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "30°",
+          "putusan": "Salah",
+          "alasan": "Salah: hanya satu interval."
+        },
+        {
+          "label": "B",
+          "teks": "60°",
+          "putusan": "Salah",
+          "alasan": "Salah: hanya dua interval."
+        },
+        {
+          "label": "C",
+          "teks": "90°",
+          "putusan": "Benar",
+          "alasan": "Benar: 3×30=90."
+        },
+        {
+          "label": "D",
+          "teks": "120°",
+          "putusan": "Salah",
+          "alasan": "Salah: empat interval."
+        }
+      ]
+    },
+    {
+      "kode": 1606,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menggunakan definisi pembagi sudut.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1606,
+          "uraian": "bisektor",
+          "hasil": 42,
+          "harapan": 42,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "42°",
+          "putusan": "Benar",
+          "alasan": "Benar: 84/2=42."
+        },
+        {
+          "label": "B",
+          "teks": "84°",
+          "putusan": "Salah",
+          "alasan": "Salah: itu seluruh sudut."
+        },
+        {
+          "label": "C",
+          "teks": "96°",
+          "putusan": "Salah",
+          "alasan": "Salah: itu pelurus sudut awal."
+        },
+        {
+          "label": "D",
+          "teks": "168°",
+          "putusan": "Salah",
+          "alasan": "Salah: menggandakan sudut."
+        }
+      ]
+    },
+    {
+      "kode": 1607,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; memeriksa definisi sudut berpelurus.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1607,
+          "uraian": "jumlah pasangan",
+          "hasil": [
+            180,
+            180,
+            90,
+            190
+          ],
+          "harapan": [
+            180,
+            180,
+            90,
+            190
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "65° dan 115°",
+          "putusan": "Benar",
+          "alasan": "Benar: jumlah 180°."
+        },
+        {
+          "label": "B",
+          "teks": "90° dan 90°",
+          "putusan": "Benar",
+          "alasan": "Benar: jumlah 180°."
+        },
+        {
+          "label": "C",
+          "teks": "40° dan 50°",
+          "putusan": "Salah",
+          "alasan": "Salah: jumlah 90°."
+        },
+        {
+          "label": "D",
+          "teks": "120° dan 70°",
+          "putusan": "Salah",
+          "alasan": "Salah: jumlah 190°."
+        }
+      ]
+    },
+    {
+      "kode": 1608,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali sifat dasar garis sejajar.",
+      "buktiKonseptual": "Teorema sudut sehadap,berseberangan,sepihak; transversal miring menyangkal D.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sudut sehadap sama besar",
+          "putusan": "Benar",
+          "alasan": "Benar: sifat sehadap."
+        },
+        {
+          "label": "B",
+          "teks": "Sudut dalam berseberangan sama besar",
+          "putusan": "Benar",
+          "alasan": "Benar: sifat dalam berseberangan."
+        },
+        {
+          "label": "C",
+          "teks": "Sudut dalam sepihak berjumlah 180°",
+          "putusan": "Benar",
+          "alasan": "Benar: sifat dalam sepihak."
+        },
+        {
+          "label": "D",
+          "teks": "Semua sudut yang terbentuk 90°",
+          "putusan": "Salah",
+          "alasan": "Salah: transversal boleh miring."
+        }
+      ]
+    },
+    {
+      "kode": 1609,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; klasifikasi besar sudut langsung.",
+      "buktiKonseptual": "Definisi rentang sudut.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "89° adalah sudut lancip",
+          "putusan": "Benar",
+          "alasan": "Benar: 0<89<90."
+        },
+        {
+          "label": "B",
+          "teks": "90° adalah sudut tumpul",
+          "putusan": "Salah",
+          "alasan": "Salah: 90° siku-siku."
+        },
+        {
+          "label": "C",
+          "teks": "180° adalah sudut lurus",
+          "putusan": "Benar",
+          "alasan": "Benar: definisi sudut lurus."
+        },
+        {
+          "label": "D",
+          "teks": "270° adalah sudut refleks",
+          "putusan": "Benar",
+          "alasan": "Benar: 180<270<360."
+        }
+      ]
+    },
+    {
+      "kode": 1610,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; membaca konfigurasi dua garis tegak lurus.",
+      "buktiKonseptual": "Empat sudut90 pada dua garis tegak lurus.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "∠AOC=90°",
+          "putusan": "Benar",
+          "alasan": "Benar: definisi tegak lurus."
+        },
+        {
+          "label": "B",
+          "teks": "∠AOD=180°",
+          "putusan": "Salah",
+          "alasan": "Salah: AOD=90°."
+        },
+        {
+          "label": "C",
+          "teks": "OA dan OB berlawanan arah",
+          "putusan": "Benar",
+          "alasan": "Benar: O di antara A dan B."
+        },
+        {
+          "label": "D",
+          "teks": "∠BOC dan ∠BOD sama besar",
+          "putusan": "Benar",
+          "alasan": "Benar: keduanya 90°."
+        }
+      ]
+    },
+    {
+      "kode": 1611,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membedakan validitas kesimpulan dengan validitas alasan pembuktian kesejajaran.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1611,
+          "uraian": "bukti suplementer",
+          "hasil": 180,
+          "harapan": 180,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Kesimpulan benar, alasan salah; jumlahnya 180°",
+          "putusan": "Benar",
+          "alasan": "Benar: 72+108=180 tetapi nilainya berbeda."
+        },
+        {
+          "label": "B",
+          "teks": "Kesimpulan salah karena 72≠108",
+          "putusan": "Salah",
+          "alasan": "Salah: kesamaan bukan syarat sepihak."
+        },
+        {
+          "label": "C",
+          "teks": "Kesimpulan benar karena semua sudut sepihak sama",
+          "putusan": "Salah",
+          "alasan": "Salah: sepihak tidak harus sama."
+        },
+        {
+          "label": "D",
+          "teks": "Data tidak dapat membuktikan kesejajaran",
+          "putusan": "Salah",
+          "alasan": "Salah: pasangan sepihak suplementer mencukupi."
+        }
+      ]
+    },
+    {
+      "kode": 1612,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai metode yang menghasilkan jawaban benar secara kebetulan melalui dekomposisi konfigurasi.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1612,
+          "uraian": "hasil kebetulan",
+          "hasil": [
+            90,
+            90
+          ],
+          "harapan": [
+            90,
+            90
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah, harus 180−35−55=90°",
+          "putusan": "Benar",
+          "alasan": "Benar: dekomposisi sudut lurus sah."
+        },
+        {
+          "label": "B",
+          "teks": "Benar, karena kedua sudut mengapit COD",
+          "putusan": "Salah",
+          "alasan": "Salah: hasil kebetulan sama tidak membenarkan penjumlahan pengapit."
+        },
+        {
+          "label": "C",
+          "teks": "Salah, harus 55−35=20°",
+          "putusan": "Salah",
+          "alasan": "Salah: selisih mengabaikan sudut lurus."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat ditentukan tanpa panjang OA",
+          "putusan": "Salah",
+          "alasan": "Salah: panjang sinar tidak relevan."
+        }
+      ]
+    },
+    {
+      "kode": 1613,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memadukan kebalikan relasi sehadap dengan pemeriksaan batas sudut yang disyaratkan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1613,
+          "uraian": "sehadap dan lancip",
+          "hasil": [
+            25,
+            65
+          ],
+          "harapan": [
+            25,
+            65
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "25, karena kedua sudut 65°",
+          "putusan": "Benar",
+          "alasan": "Benar: kesamaan dan batas lancip terpenuhi."
+        },
+        {
+          "label": "B",
+          "teks": "35, karena jumlah sudut 180°",
+          "putusan": "Salah",
+          "alasan": "Salah: sudut 85° dan95° tidak sehadap sama."
+        },
+        {
+          "label": "C",
+          "teks": "5, karena selisih koefisien satu",
+          "putusan": "Salah",
+          "alasan": "Salah: sudut25° dan5° berbeda."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak ada, karena koefisien berbeda",
+          "putusan": "Salah",
+          "alasan": "Salah: ekspresi berbeda dapat bernilai sama."
+        }
+      ]
+    },
+    {
+      "kode": 1614,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mendiagnosis pemakaian komplemen yang keliru pada rantai kesejajaran dan pelurus.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1614,
+          "uraian": "tumpul",
+          "hasil": 142,
+          "harapan": 142,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "142°, memakai pelurus sudut sehadap",
+          "putusan": "Benar",
+          "alasan": "Benar: 180−38=142."
+        },
+        {
+          "label": "B",
+          "teks": "52°, sebab garis sejajar tegak lurus",
+          "putusan": "Salah",
+          "alasan": "Salah: sejajar bukan tegak lurus."
+        },
+        {
+          "label": "C",
+          "teks": "38°, sebab semua sudut sama",
+          "putusan": "Salah",
+          "alasan": "Salah:38° bukan tumpul."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak ada sudut tumpul",
+          "putusan": "Salah",
+          "alasan": "Salah: transversal miring menghasilkan pasangan tumpul."
+        }
+      ]
+    },
+    {
+      "kode": 1615,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis arah putaran bertanda sebelum memilih operasi besar sudut.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1615,
+          "uraian": "arah bertanda",
+          "hasil": 110,
+          "harapan": 110,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah, karena kedua sinar di sisi berbeda; sudutnya110°",
+          "putusan": "Benar",
+          "alasan": "Benar:70−(−40)=110."
+        },
+        {
+          "label": "B",
+          "teks": "Benar, sudutnya30°",
+          "putusan": "Salah",
+          "alasan": "Salah: pengurangan besar menganggap sisi sama."
+        },
+        {
+          "label": "C",
+          "teks": "Salah, sudutnya250° sebagai sudut kecil",
+          "putusan": "Salah",
+          "alasan": "Salah:250° adalah refleks."
+        },
+        {
+          "label": "D",
+          "teks": "Benar hanya jika OB lebih panjang",
+          "putusan": "Salah",
+          "alasan": "Salah: panjang sinar tidak mengubah sudut."
+        }
+      ]
+    },
+    {
+      "kode": 1616,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membangun relasi jumlah dan selisih untuk membongkar salah tafsir besaran.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1616,
+          "uraian": "jumlah selisih",
+          "hasil": [
+            76,
+            104
+          ],
+          "harapan": [
+            76,
+            104
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sudut kecil76° sebab dua kali sudut kecil ditambah28° adalah180°",
+          "putusan": "Benar",
+          "alasan": "Benar:76+104=180 dan104−76=28."
+        },
+        {
+          "label": "B",
+          "teks": "Sudut kecil152° sebab180−28=152",
+          "putusan": "Salah",
+          "alasan": "Salah:152° bukan sudut kecil dan pasangannya28° berselisih124°."
+        },
+        {
+          "label": "C",
+          "teks": "Sudut kecil14° sebab28/2=14",
+          "putusan": "Salah",
+          "alasan": "Salah:14° dan166° berselisih152°."
+        },
+        {
+          "label": "D",
+          "teks": "Sudut kecil90° karena berpelurus selalu sama",
+          "putusan": "Salah",
+          "alasan": "Salah:selisihnya menjadi0°."
+        }
+      ]
+    },
+    {
+      "kode": 1617,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai identifikasi sudut sasaran melalui hubungan segitiga dan perpanjangan garis.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1617,
+          "uraian": "luar",
+          "hasil": [
+            65,
+            115
+          ],
+          "harapan": [
+            65,
+            115
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sari tertukar sudut dalam dan luar; ACD=115°",
+          "putusan": "Benar",
+          "alasan": "Benar: membedakan interior dan eksterior."
+        },
+        {
+          "label": "B",
+          "teks": "Sari benar karena jumlah sudut segitiga180°",
+          "putusan": "Salah",
+          "alasan": "Salah:65° adalah ACB."
+        },
+        {
+          "label": "C",
+          "teks": "ACD=19° karena67−48",
+          "putusan": "Salah",
+          "alasan": "Salah:selisih tidak menjadi sudut luar."
+        },
+        {
+          "label": "D",
+          "teks": "ACD tidak ditentukan karena CD tidak diketahui",
+          "putusan": "Salah",
+          "alasan": "Salah:panjang perpanjangan tidak dibutuhkan."
+        }
+      ]
+    },
+    {
+      "kode": 1618,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan urutan sudut pada setengah bidang dan simetri sudut berlawanan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1618,
+          "uraian": "tiga garis",
+          "hasil": [
+            30,
+            60,
+            90
+          ],
+          "harapan": [
+            30,
+            60,
+            90
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "a=30° sehingga ada sudut30°,60°,90°",
+          "putusan": "Benar",
+          "alasan": "Benar: nilai berbeda menyangkal laporan."
+        },
+        {
+          "label": "B",
+          "teks": "Enam sudut harus masing-masing30°",
+          "putusan": "Salah",
+          "alasan": "Salah:enam kali30 hanya180."
+        },
+        {
+          "label": "C",
+          "teks": "Tiga garis selalu membentuk60°",
+          "putusan": "Salah",
+          "alasan": "Salah:garis tidak diwajibkan berjarak arah sama."
+        },
+        {
+          "label": "D",
+          "teks": "a=60° sehingga sudut terbesar180°",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah tiga sudut menjadi360°."
+        }
+      ]
+    },
+    {
+      "kode": 1619,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi asumsi model gerak satu jarum yang diabaikan dalam perbandingan arah.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1619,
+          "uraian": "jam kontinu",
+          "hasil": 20,
+          "harapan": 20,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah; jarum jam bergerak10°, sehingga sudut20°",
+          "putusan": "Benar",
+          "alasan": "Benar: memperhitungkan kedua gerak."
+        },
+        {
+          "label": "B",
+          "teks": "Benar; jarum jam hanya bergerak tiap jam",
+          "putusan": "Salah",
+          "alasan": "Salah:jarum jam bergerak kontinu."
+        },
+        {
+          "label": "C",
+          "teks": "Salah; sudut selalu120° pada menit20",
+          "putusan": "Salah",
+          "alasan": "Salah:120° hanya arah jarum menit."
+        },
+        {
+          "label": "D",
+          "teks": "Salah; sudut40° karena jarum jam mundur",
+          "putusan": "Salah",
+          "alasan": "Salah:jarum jam maju, bukan mundur."
+        }
+      ]
+    },
+    {
+      "kode": 1620,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membandingkan dua inferensi dan memakai syarat sebidang serta garis berbeda.",
+      "buktiKonseptual": "Dua garis berbeda sebidang tegak lurus garis sama sejajar.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Aldi benar untuk p dan q yang berbeda",
+          "putusan": "Benar",
+          "alasan": "Benar: sudut sehadap90° menjamin sejajar."
+        },
+        {
+          "label": "B",
+          "teks": "Beni benar karena sama-sama90°",
+          "putusan": "Salah",
+          "alasan": "Salah:arah keduanya sama, bukan berselisih90°."
+        },
+        {
+          "label": "C",
+          "teks": "Keduanya benar",
+          "putusan": "Salah",
+          "alasan": "Salah:garis berbeda tidak sekaligus sejajar dan tegak lurus."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak ada hubungan yang dapat disimpulkan",
+          "putusan": "Salah",
+          "alasan": "Salah:syarat cukup untuk kesejajaran."
+        }
+      ]
+    },
+    {
+      "kode": 1621,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Merekonsiliasi besar dan orientasi putaran untuk menemukan kesalahan tanda program.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1621,
+          "uraian": "robot",
+          "hasil": 75,
+          "harapan": 75,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "75° ke kanan dari utara",
+          "putusan": "Benar",
+          "alasan": "Benar:resultan75° searah jarum jam."
+        },
+        {
+          "label": "B",
+          "teks": "145° ke kanan dari utara",
+          "putusan": "Salah",
+          "alasan": "Salah:menjumlahkan putaran berlainan arah."
+        },
+        {
+          "label": "C",
+          "teks": "75° ke kiri dari selatan",
+          "putusan": "Salah",
+          "alasan": "Salah:arah itu105° ke kanan dari utara."
+        },
+        {
+          "label": "D",
+          "teks": "35° ke kanan dari utara",
+          "putusan": "Salah",
+          "alasan": "Salah:mengabaikan putaran awal."
+        }
+      ]
+    },
+    {
+      "kode": 1622,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi klaim pendekatan terhadap syarat teorema eksak dan asumsi alat ukur.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1622,
+          "uraian": "data eksak",
+          "hasil": 179,
+          "harapan": 179,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tidak sah;179° bukan180° sehingga garis tidak sejajar",
+          "putusan": "Benar",
+          "alasan": "Benar: menggunakan ketepatan asumsi pengukuran."
+        },
+        {
+          "label": "B",
+          "teks": "Sah;selisih1° selalu diabaikan dalam geometri eksak",
+          "putusan": "Salah",
+          "alasan": "Salah:tidak diberi toleransi."
+        },
+        {
+          "label": "C",
+          "teks": "Tidak sah;sejajar justru memerlukan jumlah90°",
+          "putusan": "Salah",
+          "alasan": "Salah:syaratnya180°, bukan90°."
+        },
+        {
+          "label": "D",
+          "teks": "Sah karena keduanya kurang180°",
+          "putusan": "Salah",
+          "alasan": "Salah:batas masing-masing tidak cukup."
+        }
+      ]
+    },
+    {
+      "kode": 1623,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memilah syarat cukup lintas dua perpotongan dari identitas lokal yang tidak informatif.",
+      "buktiKonseptual": "Tiga kebalikan teorema sejajar; bertolak belakang hanya lokal.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sepasang sudut sehadap sama besar",
+          "putusan": "Benar",
+          "alasan": "Benar:kebalikan sehadap."
+        },
+        {
+          "label": "B",
+          "teks": "Sepasang sudut dalam sepihak berjumlah180°",
+          "putusan": "Benar",
+          "alasan": "Benar:kebalikan sepihak."
+        },
+        {
+          "label": "C",
+          "teks": "Sepasang sudut bertolak belakang di satu titik sama besar",
+          "putusan": "Salah",
+          "alasan": "Salah:tidak menghubungkan dua titik potong."
+        },
+        {
+          "label": "D",
+          "teks": "Sepasang sudut dalam berseberangan sama besar",
+          "putusan": "Benar",
+          "alasan": "Benar:kebalikan berseberangan."
+        }
+      ]
+    },
+    {
+      "kode": 1624,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengurai sudut bertingkat untuk membedakan bagian bisektor dan sudut gabungan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1624,
+          "uraian": "rantai bisektor",
+          "hasil": [
+            116,
+            58,
+            122
+          ],
+          "harapan": [
+            116,
+            58,
+            122
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "∠COB=116°",
+          "putusan": "Benar",
+          "alasan": "Benar:pelurus64."
+        },
+        {
+          "label": "B",
+          "teks": "∠COD=58°",
+          "putusan": "Benar",
+          "alasan": "Benar:setengah116."
+        },
+        {
+          "label": "C",
+          "teks": "∠AOD=122°",
+          "putusan": "Benar",
+          "alasan": "Benar:gabungan64 dan58."
+        },
+        {
+          "label": "D",
+          "teks": "∠AOD=58°",
+          "putusan": "Salah",
+          "alasan": "Salah:58 adalah COD atau DOB."
+        }
+      ]
+    },
+    {
+      "kode": 1625,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai implikasi terbalik dengan membangun contoh penyangkal berbasis posisi.",
+      "buktiKonseptual": "Sudut di titik berbeda menyangkal keharusan bersebelahan.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sudut100° di titik P dan80° di titik Q dapat berjumlah180° tanpa berbagi titik",
+          "putusan": "Benar",
+          "alasan": "Benar:contoh tanpa titik sudut bersama."
+        },
+        {
+          "label": "B",
+          "teks": "Jumlah besar sudut tidak menentukan letak sinarnya",
+          "putusan": "Benar",
+          "alasan": "Benar:informasi metrik tidak menentukan insidensi."
+        },
+        {
+          "label": "C",
+          "teks": "Dua sudut berpelurus justru berjumlah90°",
+          "putusan": "Salah",
+          "alasan": "Salah:berpelurus berjumlah180°."
+        },
+        {
+          "label": "D",
+          "teks": "Dua sudut siku-siku pada titik berbeda juga menjadi contoh penyangkal",
+          "putusan": "Benar",
+          "alasan": "Benar:90+90=180 namun tidak bersebelahan."
+        }
+      ]
+    },
+    {
+      "kode": 1626,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memisahkan konsekuensi insidensi dan urutan titik dari dugaan kesamaan panjang.",
+      "buktiKonseptual": "Sudut lurus pada B menentukan sinar berlawanan,bukan jarak.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "A,B,C segaris",
+          "putusan": "Benar",
+          "alasan": "Benar:sinar berlawanan ada pada satu garis."
+        },
+        {
+          "label": "B",
+          "teks": "B berada di antara A dan C",
+          "putusan": "Benar",
+          "alasan": "Benar:B adalah titik sudut di antara kedua ujung."
+        },
+        {
+          "label": "C",
+          "teks": "AB=BC",
+          "putusan": "Salah",
+          "alasan": "Salah:misalnya AB1 danBC2 tetap mungkin."
+        },
+        {
+          "label": "D",
+          "teks": "Sinar BA dan BC berlawanan",
+          "putusan": "Benar",
+          "alasan": "Benar:definisi sudut180°."
+        }
+      ]
+    },
+    {
+      "kode": 1627,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan pola sudut lokal, jumlah lintas titik, dan invariansi terhadap pergeseran.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1627,
+          "uraian": "empat sudut lancip dan tumpul",
+          "hasil": [
+            130,
+            4
+          ],
+          "harapan": [
+            130,
+            4
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Semua sudut tumpul yang terbentuk130°",
+          "putusan": "Benar",
+          "alasan": "Benar:180−50=130."
+        },
+        {
+          "label": "B",
+          "teks": "Sudut dalam sepihak selalu masing-masing90°",
+          "putusan": "Salah",
+          "alasan": "Salah:pasangannya50 dan130."
+        },
+        {
+          "label": "C",
+          "teks": "Ada empat sudut50° pada dua titik potong",
+          "putusan": "Benar",
+          "alasan": "Benar:dua per titik, totalempat."
+        },
+        {
+          "label": "D",
+          "teks": "Mengubah jarak p dan q tanpa mengubah arah garis tidak mengubah sudut",
+          "putusan": "Benar",
+          "alasan": "Benar:sudut bergantung arah bukan jarak."
+        }
+      ]
+    },
+    {
+      "kode": 1628,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis perubahan dan memilah syarat sudut dari panjang yang tidak relevan.",
+      "buktiKonseptual": "Definisi bisektor dan linearitas setengah sudut.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "∠AOB=∠BOC",
+          "putusan": "Benar",
+          "alasan": "Benar:definisi bisektor."
+        },
+        {
+          "label": "B",
+          "teks": "Jika ∠AOC naik20° dan OB tetap pembagi, masing-masing bagian naik10°",
+          "putusan": "Benar",
+          "alasan": "Benar:20/2=10."
+        },
+        {
+          "label": "C",
+          "teks": "OA harus tegak lurus OC",
+          "putusan": "Salah",
+          "alasan": "Salah:misalnya AOC60°."
+        },
+        {
+          "label": "D",
+          "teks": "Kesamaan OA dan OC sebagai panjang ruas diperlukan untuk pembagian sudut",
+          "putusan": "Salah",
+          "alasan": "Salah:sinar tidak mempunyai panjang terbatas."
+        }
+      ]
+    },
+    {
+      "kode": 1629,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji pernyataan umum menggunakan relasi sudut dan contoh penyangkal terikat.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1629,
+          "uraian": "sama kaki luar",
+          "hasil": 110,
+          "harapan": 110,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "∠CBD=180°−∠ABC",
+          "putusan": "Benar",
+          "alasan": "Benar:BA danBD berlawanan."
+        },
+        {
+          "label": "B",
+          "teks": "∠CBD=∠A+∠C",
+          "putusan": "Benar",
+          "alasan": "Benar:teorema sudut luar."
+        },
+        {
+          "label": "C",
+          "teks": "∠CBD pasti dua kali∠A",
+          "putusan": "Salah",
+          "alasan": "Salah:contoh A70,C40 menghasilkan110 bukan140."
+        },
+        {
+          "label": "D",
+          "teks": "Jika ∠C=40°, maka ∠CBD=110°",
+          "putusan": "Benar",
+          "alasan": "Benar:(180−40)/2=70 lalu180−70=110."
+        }
+      ]
+    },
+    {
+      "kode": 1630,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menentukan kasus khusus ketika dua relasi sudut berbeda berimpit dan menguji generalisasi.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1630,
+          "uraian": "sehadap suplementer",
+          "hasil": 90,
+          "harapan": 90,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Garis sejajar tepat ketika x=90",
+          "putusan": "Benar",
+          "alasan": "Benar:persamaan memberi90."
+        },
+        {
+          "label": "B",
+          "teks": "Untuk x=60 kedua garis pasti tidak sejajar",
+          "putusan": "Benar",
+          "alasan": "Benar:60≠120."
+        },
+        {
+          "label": "C",
+          "teks": "Kedua sudut selalu berjumlah180 sehingga garis selalu sejajar",
+          "putusan": "Salah",
+          "alasan": "Salah:tercampur dengan kriteria dalam sepihak."
+        },
+        {
+          "label": "D",
+          "teks": "Jika sejajar maka transversal tegak lurus keduanya",
+          "putusan": "Benar",
+          "alasan": "Benar:kedua sudut sehadap90°."
+        }
+      ]
+    },
+    {
+      "kode": 1631,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menguji konsistensi sistem syarat dan menolak kesimpulan melalui kontradiksi sudut.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1631,
+          "uraian": "konflik",
+          "hasil": [
+            22,
+            76,
+            104
+          ],
+          "harapan": [
+            22,
+            76,
+            104
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Mustahil: kesejajaran memberi x22 sehingga sudut76° dan104°",
+          "putusan": "Benar",
+          "alasan": "Benar:menunjukkan konflik syarat konkret."
+        },
+        {
+          "label": "B",
+          "teks": "Mungkin: x22 membuat keduanya lancip",
+          "putusan": "Salah",
+          "alasan": "Salah:104° bukan lancip."
+        },
+        {
+          "label": "C",
+          "teks": "Mustahil karena sudut sepihak harus sama",
+          "putusan": "Salah",
+          "alasan": "Salah:sepihak boleh berbeda."
+        },
+        {
+          "label": "D",
+          "teks": "Mungkin: x2 membuat keduanya lancip dan sejajar",
+          "putusan": "Salah",
+          "alasan": "Salah:x2 memberi16° dan4°, jumlah20°."
+        }
+      ]
+    },
+    {
+      "kode": 1632,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membuktikan invariansi terhadap parameter melalui dekomposisi dua pembagi sudut berpelurus.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1632,
+          "uraian": "invarian bisektor; seluruh derajat bulat",
+          "hasil": true,
+          "harapan": true,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah; POQ selalu90° karena setengah jumlah sudut pelurus",
+          "putusan": "Benar",
+          "alasan": "Benar:invarian90° untuk seluruh rentang."
+        },
+        {
+          "label": "B",
+          "teks": "Benar; POQ=θ/2",
+          "putusan": "Salah",
+          "alasan": "Salah:hanya POC yangθ/2."
+        },
+        {
+          "label": "C",
+          "teks": "Benar; POQ=180−θ",
+          "putusan": "Salah",
+          "alasan": "Salah:itu COB."
+        },
+        {
+          "label": "D",
+          "teks": "Salah; POQ selalu180°",
+          "putusan": "Salah",
+          "alasan": "Salah:bisektor tidak berlawanan."
+        }
+      ]
+    },
+    {
+      "kode": 1633,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi model navigasi dengan membedakan sudut dalam dan total perubahan arah lintasan tertutup.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1633,
+          "uraian": "total putaran",
+          "hasil": 125,
+          "harapan": 125,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Gunakan360−110−125=125° karena total putaran satu putaran penuh",
+          "putusan": "Benar",
+          "alasan": "Benar:menjaga penutupan arah."
+        },
+        {
+          "label": "B",
+          "teks": "Gunakan55° karena jumlah sudut dalam180°",
+          "putusan": "Salah",
+          "alasan": "Salah:55° adalah sudut dalam ketiga."
+        },
+        {
+          "label": "C",
+          "teks": "Gunakan−55° sehingga robot berbelok kiri",
+          "putusan": "Salah",
+          "alasan": "Salah:memakai jumlah dalam pada belokan luar."
+        },
+        {
+          "label": "D",
+          "teks": "Gunakan235° agar sama dengan jumlah dua putaran",
+          "putusan": "Salah",
+          "alasan": "Salah:total menjadi470°."
+        }
+      ]
+    },
+    {
+      "kode": 1634,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memilih cabang konfigurasi sudut menggunakan posisi pita dan syarat kemiringan agar tidak ambigu.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1634,
+          "uraian": "cabang lebih mendatar",
+          "hasil": 15,
+          "harapan": 15,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "15°, karena arah kiri-atas BA35° di atas arah kiri dikurangi20°",
+          "putusan": "Benar",
+          "alasan": "Benar:35−20=15 dengan cabang arah ditentukan."
+        },
+        {
+          "label": "B",
+          "teks": "55°, karena selalu menjumlah35 dan20",
+          "putusan": "Salah",
+          "alasan": "Salah:55° memberi BC lebih curam, melanggar syarat."
+        },
+        {
+          "label": "C",
+          "teks": "145°, karena pelurus35",
+          "putusan": "Salah",
+          "alasan": "Salah:145° bukan sudut lancip."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat ditentukan tanpa panjang AB",
+          "putusan": "Salah",
+          "alasan": "Salah:arah cukup, panjang tidak diperlukan."
+        }
+      ]
+    },
+    {
+      "kode": 1635,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Merekonstruksi bukti lintas dua segitiga untuk mengoreksi generalisasi pembagian sudut.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1635,
+          "uraian": "identitas pusat dalam",
+          "hasil": true,
+          "harapan": true,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Pada BIC, jumlah dua sudut di B,C=(180−A)/2; maka BIC=90+A/2",
+          "putusan": "Benar",
+          "alasan": "Benar:menjumlahkan sudut pada segitiga BIC."
+        },
+        {
+          "label": "B",
+          "teks": "BIC=A karena dua pembagian saling meniadakan",
+          "putusan": "Salah",
+          "alasan": "Salah:tidak ada prinsip saling meniadakan demikian."
+        },
+        {
+          "label": "C",
+          "teks": "BIC=90−A/2 karena sudut I lancip",
+          "putusan": "Salah",
+          "alasan": "Salah:BIC justru lebih90 karena A positif."
+        },
+        {
+          "label": "D",
+          "teks": "BIC tidak bergantung pada A dan selalu90",
+          "putusan": "Salah",
+          "alasan": "Salah:ada suku A/2."
+        }
+      ]
+    },
+    {
+      "kode": 1636,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menggabungkan kebalikan teorema sehadap dan transitivitas sambil memeriksa admissibilitas sudut.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1636,
+          "uraian": "transitif",
+          "hasil": [
+            25,
+            70
+          ],
+          "harapan": [
+            25,
+            70
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "x25; sehadap70° membuktikan r sejajar p, lalu transitif dengan q",
+          "putusan": "Benar",
+          "alasan": "Benar:syarat sudut dan transitivitas dipenuhi."
+        },
+        {
+          "label": "B",
+          "teks": "x5; sudut30° dan−10° membuktikan sejajar",
+          "putusan": "Salah",
+          "alasan": "Salah:selain berbeda,−10° tidak sah."
+        },
+        {
+          "label": "C",
+          "teks": "Semua x; karena p sejajar q otomatis r sejajar",
+          "putusan": "Salah",
+          "alasan": "Salah:r tidak otomatis berarah sama."
+        },
+        {
+          "label": "D",
+          "teks": "x35; sudut90° dan110° sama-sama tidak lancip",
+          "putusan": "Salah",
+          "alasan": "Salah:90≠110 sehingga tidak sehadap sama."
+        }
+      ]
+    },
+    {
+      "kode": 1637,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menguji batas berlakunya teorema dengan membedakan syarat metrik dan konfigurasi geometris.",
+      "buktiKonseptual": "Translasi dua sudut siku-siku memberi bisektor sejajar.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Jumlah180° saja tidak cukup menentukan arah dua pembagi",
+          "putusan": "Benar",
+          "alasan": "Benar:posisi diperlukan."
+        },
+        {
+          "label": "B",
+          "teks": "Dua sudut90° pada titik berbeda dapat memiliki pembagi sejajar",
+          "putusan": "Benar",
+          "alasan": "Benar:translasi mempertahankan arah bisektor."
+        },
+        {
+          "label": "C",
+          "teks": "Jika bersebelahan berpelurus, sudut antarpembagi90°",
+          "putusan": "Benar",
+          "alasan": "Benar:setengah180=90."
+        },
+        {
+          "label": "D",
+          "teks": "Untuk semua penempatan pembagi pasti berpotongan90°",
+          "putusan": "Salah",
+          "alasan": "Salah:contoh pembagi sejajar menyangkalnya."
+        }
+      ]
+    },
+    {
+      "kode": 1638,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menurunkan identitas dan ketaksamaan universal lalu menolak rasio konstan dengan contoh.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1638,
+          "uraian": "identitas seluruh derajat lancip",
+          "hasil": true,
+          "harapan": true,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "P−Q=90°",
+          "putusan": "Benar",
+          "alasan": "Benar:sukuθ hilang."
+        },
+        {
+          "label": "B",
+          "teks": "P selalu lebih dari dua kali Q",
+          "putusan": "Benar",
+          "alasan": "Benar:selisih P dengan2Q adalahθ positif."
+        },
+        {
+          "label": "C",
+          "teks": "P+Q=270°−2θ",
+          "putusan": "Benar",
+          "alasan": "Benar:menjumlahkan kedua ekspresi."
+        },
+        {
+          "label": "D",
+          "teks": "P/Q selalu2",
+          "putusan": "Salah",
+          "alasan": "Salah:θ30 memberi150/60=2,5."
+        }
+      ]
+    },
+    {
+      "kode": 1639,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memeriksa kemungkinan global dan konsistensi data dengan invarian jumlah sudut luar.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1639,
+          "uraian": "luar dan dalam",
+          "hasil": [
+            105,
+            75
+          ],
+          "harapan": [
+            105,
+            75
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Jumlah ketiga sudut luar360°",
+          "putusan": "Benar",
+          "alasan": "Benar:3×180−180=360."
+        },
+        {
+          "label": "B",
+          "teks": "Ketiganya dapat sekaligus lancip",
+          "putusan": "Salah",
+          "alasan": "Salah:bertentangan jumlah360."
+        },
+        {
+          "label": "C",
+          "teks": "Jika dua sudut luar120° dan135°, sudut dalam ketiga75°",
+          "putusan": "Benar",
+          "alasan": "Benar:180−(360−120−135)=75."
+        },
+        {
+          "label": "D",
+          "teks": "Jika satu sudut luar90°, dua lainnya berjumlah270°",
+          "putusan": "Benar",
+          "alasan": "Benar:360−90=270."
+        }
+      ]
+    },
+    {
+      "kode": 1640,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi syarat yang tidak cukup dan menentukan tambahan yang membuatnya valid.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1640,
+          "uraian": "contoh penyangkal",
+          "hasil": 160,
+          "harapan": 160,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Syarat a=b saja belum cukup",
+          "putusan": "Benar",
+          "alasan": "Benar:contoh80 dan80 gagal suplementer."
+        },
+        {
+          "label": "B",
+          "teks": "Jika ditambah a+b=180°, maka a=b=90°",
+          "putusan": "Benar",
+          "alasan": "Benar:2a=180."
+        },
+        {
+          "label": "C",
+          "teks": "Jika a=b=80°, garis tidak sejajar",
+          "putusan": "Benar",
+          "alasan": "Benar:jumlah160 bukan180."
+        },
+        {
+          "label": "D",
+          "teks": "Jika a=b, t pasti tegak lurus p dan q meskipun a+b tidak diketahui",
+          "putusan": "Salah",
+          "alasan": "Salah:kesamaan80 tidak memberi tegak lurus."
+        }
+      ]
+    },
+    {
+      "kode": 1641,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; penerapan langsung teorema Pythagoras.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1641,
+          "uraian": "sisi miring",
+          "hasil": 10,
+          "harapan": 10,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "10 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:10²=100."
+        },
+        {
+          "label": "B",
+          "teks": "14 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:menjumlah panjang kaki."
+        },
+        {
+          "label": "C",
+          "teks": "7 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:49 bukan100."
+        },
+        {
+          "label": "D",
+          "teks": "√28 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:selisih kuadrat bukan sisi miring."
+        }
+      ]
+    },
+    {
+      "kode": 1642,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; mencari satu kaki dari sisi miring.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1642,
+          "uraian": "kaki",
+          "hasil": 12,
+          "harapan": 12,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "8 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:13−5 bukan panjang kaki."
+        },
+        {
+          "label": "B",
+          "teks": "12 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:25+144=169."
+        },
+        {
+          "label": "C",
+          "teks": "18 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:lebih panjang dari sisi miring."
+        },
+        {
+          "label": "D",
+          "teks": "√194 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:menjumlah bukan mengurangi kuadrat."
+        }
+      ]
+    },
+    {
+      "kode": 1643,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung diagonal persegi langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1643,
+          "uraian": "persegi",
+          "hasil": 9.899494936611665,
+          "harapan": 9.899494936611665,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "14 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah sisi bukan diagonal."
+        },
+        {
+          "label": "B",
+          "teks": "49 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:49 luas, bukan panjang."
+        },
+        {
+          "label": "C",
+          "teks": "7√2 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:(7√2)²=98."
+        },
+        {
+          "label": "D",
+          "teks": "√14 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:14 bukan jumlah kuadrat."
+        }
+      ]
+    },
+    {
+      "kode": 1644,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; penggunaan langsung diagonal persegi panjang.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1644,
+          "uraian": "persegi panjang",
+          "hasil": 15,
+          "harapan": 15,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "21 m",
+          "putusan": "Salah",
+          "alasan": "Salah:itu jumlah sisi."
+        },
+        {
+          "label": "B",
+          "teks": "15 m",
+          "putusan": "Benar",
+          "alasan": "Benar:225=15²."
+        },
+        {
+          "label": "C",
+          "teks": "3 m",
+          "putusan": "Salah",
+          "alasan": "Salah:itu selisih sisi."
+        },
+        {
+          "label": "D",
+          "teks": "√63 m",
+          "putusan": "Salah",
+          "alasan": "Salah:selisih kuadrat tidak dipakai."
+        }
+      ]
+    },
+    {
+      "kode": 1645,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung jarak dua titik langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1645,
+          "uraian": "jarak titik",
+          "hasil": 5,
+          "harapan": 5,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "3 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:hanya selisih mendatar."
+        },
+        {
+          "label": "B",
+          "teks": "4 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:hanya selisih tegak."
+        },
+        {
+          "label": "C",
+          "teks": "5 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:segitiga3-4-5."
+        },
+        {
+          "label": "D",
+          "teks": "7 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:panjang lintasan siku-siku bukan jarak langsung."
+        }
+      ]
+    },
+    {
+      "kode": 1646,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali tripel Pythagoras.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1646,
+          "uraian": "empat calon kuadrat",
+          "hasil": [
+            5,
+            32,
+            0,
+            -39
+          ],
+          "harapan": [
+            5,
+            32,
+            0,
+            -39
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "4,5,6",
+          "putusan": "Salah",
+          "alasan": "Salah:16+25≠36."
+        },
+        {
+          "label": "B",
+          "teks": "7,8,9",
+          "putusan": "Salah",
+          "alasan": "Salah:49+64≠81."
+        },
+        {
+          "label": "C",
+          "teks": "8,15,17",
+          "putusan": "Benar",
+          "alasan": "Benar:64+225=289."
+        },
+        {
+          "label": "D",
+          "teks": "5,6,10",
+          "putusan": "Salah",
+          "alasan": "Salah:25+36≠100."
+        }
+      ]
+    },
+    {
+      "kode": 1647,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; pemeriksaan identitas kuadrat langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1647,
+          "uraian": "tripel",
+          "hasil": [
+            0,
+            0,
+            0,
+            -12
+          ],
+          "harapan": [
+            0,
+            0,
+            0,
+            -12
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "3,4,5",
+          "putusan": "Benar",
+          "alasan": "Benar:9+16=25."
+        },
+        {
+          "label": "B",
+          "teks": "5,12,13",
+          "putusan": "Benar",
+          "alasan": "Benar:25+144=169."
+        },
+        {
+          "label": "C",
+          "teks": "6,8,10",
+          "putusan": "Benar",
+          "alasan": "Benar:36+64=100."
+        },
+        {
+          "label": "D",
+          "teks": "4,6,8",
+          "putusan": "Salah",
+          "alasan": "Salah:16+36=52 bukan64."
+        }
+      ]
+    },
+    {
+      "kode": 1648,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali persamaan dasar dan bentuk setaranya.",
+      "buktiKonseptual": "BC sisi di depan sudut A90; penataan persamaan.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "BC²=AB²+AC²",
+          "putusan": "Benar",
+          "alasan": "Benar:rumus pokok."
+        },
+        {
+          "label": "B",
+          "teks": "AB²=BC²−AC²",
+          "putusan": "Benar",
+          "alasan": "Benar:penataan ulang rumus."
+        },
+        {
+          "label": "C",
+          "teks": "AC²=AB²+BC²",
+          "putusan": "Salah",
+          "alasan": "Salah:AC bukan sisi miring."
+        },
+        {
+          "label": "D",
+          "teks": "AC²=BC²−AB²",
+          "putusan": "Benar",
+          "alasan": "Benar:penataan ulang untuk AC."
+        }
+      ]
+    },
+    {
+      "kode": 1649,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; pengenalan sifat segitiga siku-siku.",
+      "buktiKonseptual": "Definisi kaki dan sisi miring.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sisi miring berhadapan dengan sudut90°",
+          "putusan": "Benar",
+          "alasan": "Benar:definisi sisi miring."
+        },
+        {
+          "label": "B",
+          "teks": "Sisi miring adalah sisi terpendek",
+          "putusan": "Salah",
+          "alasan": "Salah:sisi miring paling panjang."
+        },
+        {
+          "label": "C",
+          "teks": "Dua kaki saling tegak lurus",
+          "putusan": "Benar",
+          "alasan": "Benar:kaki mengapit90°."
+        },
+        {
+          "label": "D",
+          "teks": "Jumlah kuadrat kaki sama dengan kuadrat sisi miring",
+          "putusan": "Benar",
+          "alasan": "Benar:teorema Pythagoras."
+        }
+      ]
+    },
+    {
+      "kode": 1650,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung besaran langsung dari data lengkap.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1650,
+          "uraian": "luas dan keliling",
+          "hasil": [
+            36,
+            54
+          ],
+          "harapan": [
+            36,
+            54
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "9²+12²=15²",
+          "putusan": "Benar",
+          "alasan": "Benar:225=225."
+        },
+        {
+          "label": "B",
+          "teks": "Kelilingnya36 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:9+12+15=36."
+        },
+        {
+          "label": "C",
+          "teks": "Luasnya108 cm²",
+          "putusan": "Salah",
+          "alasan": "Salah:luas54 bukan108."
+        },
+        {
+          "label": "D",
+          "teks": "Sisi terpanjang15 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:15 lebih dari9 dan12."
+        }
+      ]
+    },
+    {
+      "kode": 1651,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mendiagnosis model linear keliru dan mengevaluasi kebutuhan perubahan desain.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1651,
+          "uraian": "target tangga",
+          "hasil": 12,
+          "harapan": 12,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tidak perlu; tinggi√(13²−5²)=12 m",
+          "putusan": "Benar",
+          "alasan": "Benar:169−25=144."
+        },
+        {
+          "label": "B",
+          "teks": "Perlu tambahan4 m karena12−8=4",
+          "putusan": "Salah",
+          "alasan": "Salah:berdasar model linear keliru."
+        },
+        {
+          "label": "C",
+          "teks": "Tidak perlu karena13+5=18",
+          "putusan": "Salah",
+          "alasan": "Salah:penjumlahan tidak menunjukkan tinggi."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat dinilai tanpa sudut tangga",
+          "putusan": "Salah",
+          "alasan": "Salah:dua sisi dan sudut siku-siku cukup."
+        }
+      ]
+    },
+    {
+      "kode": 1652,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membandingkan tujuan biaya dengan jarak dan menolak asumsi rute terpendek selalu termurah.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1652,
+          "uraian": "biaya",
+          "hasil": [
+            120,
+            112
+          ],
+          "harapan": [
+            120,
+            112
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Lewat B,112 juta dibanding lurus120 juta",
+          "putusan": "Benar",
+          "alasan": "Benar:14×8=112 dan10×12=120."
+        },
+        {
+          "label": "B",
+          "teks": "Lurus, karena selalu lebih pendek maka pasti lebih murah",
+          "putusan": "Salah",
+          "alasan": "Salah:tarif berbeda membatalkan inferensi."
+        },
+        {
+          "label": "C",
+          "teks": "Lewat B, karena panjangnya10 km",
+          "putusan": "Salah",
+          "alasan": "Salah:10 adalah panjang lurus."
+        },
+        {
+          "label": "D",
+          "teks": "Biayanya sama karena ujung sama",
+          "putusan": "Salah",
+          "alasan": "Salah:tarif dan panjang berbeda."
+        }
+      ]
+    },
+    {
+      "kode": 1653,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai perbedaan syarat perlu dan syarat cukup dalam pembuktian geometri.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1653,
+          "uraian": "bukti7-24-25",
+          "hasil": 625,
+          "harapan": 625,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Kesimpulan benar tetapi bukti hanya menjamin segitiga; gunakan49+576=625",
+          "putusan": "Benar",
+          "alasan": "Benar:membedakan eksistensi dan klasifikasi."
+        },
+        {
+          "label": "B",
+          "teks": "Kesimpulan salah karena7+24 bukan25",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah kaki tidak harus sama sisi miring."
+        },
+        {
+          "label": "C",
+          "teks": "Bukti benar karena semua segitiga siku-siku memenuhi ketaksamaan",
+          "putusan": "Salah",
+          "alasan": "Salah:syarat perlu tidak otomatis cukup."
+        },
+        {
+          "label": "D",
+          "teks": "Data tidak cukup karena sudut belum diukur",
+          "putusan": "Salah",
+          "alasan": "Salah:tiga sisi cukup lewat kebalikan teorema."
+        }
+      ]
+    },
+    {
+      "kode": 1654,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Memilih batas geometris yang tepat untuk mengevaluasi kelayakan dengan syarat bidang eksplisit.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1654,
+          "uraian": "batas pintu",
+          "hasil": 150,
+          "harapan": 150,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tidak muat; bentang maksimum diagonal150 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:batas diagonal relevan."
+        },
+        {
+          "label": "B",
+          "teks": "Muat karena keliling420 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:keliling bukan bentang lurus."
+        },
+        {
+          "label": "C",
+          "teks": "Muat karena151<210",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah sisi bukan bentang."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak muat karena lebih tinggi dari120 saja",
+          "putusan": "Salah",
+          "alasan": "Salah:batang di atas120 bisa muat secara diagonal; alasan tidak cukup."
+        }
+      ]
+    },
+    {
+      "kode": 1655,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis dua ukuran perjalanan yang tertukar dalam laporan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1655,
+          "uraian": "kapal",
+          "hasil": [
+            15,
+            21
+          ],
+          "harapan": [
+            15,
+            21
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Keduanya tertukar: jarak15 km, lintasan21 km",
+          "putusan": "Benar",
+          "alasan": "Benar:memisahkan lintasan dan jarak langsung."
+        },
+        {
+          "label": "B",
+          "teks": "Keduanya21 km",
+          "putusan": "Salah",
+          "alasan": "Salah:jarak langsung bukan21."
+        },
+        {
+          "label": "C",
+          "teks": "Keduanya15 km",
+          "putusan": "Salah",
+          "alasan": "Salah:lintasan bukan15."
+        },
+        {
+          "label": "D",
+          "teks": "Jarak3 km, lintasan21 km",
+          "putusan": "Salah",
+          "alasan": "Salah:selisih sisi tidak menjadi perpindahan tegak lurus."
+        }
+      ]
+    },
+    {
+      "kode": 1656,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memeriksa eksistensi dan klasifikasi secara terpisah untuk menolak kemiripan pola angka.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1656,
+          "uraian": "eksistensi dan tumpul",
+          "hasil": [
+            true,
+            true
+          ],
+          "harapan": [
+            true,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tumpul, sebab11²>6²+8²",
+          "putusan": "Benar",
+          "alasan": "Benar:perbandingan kuadrat mengklasifikasi."
+        },
+        {
+          "label": "B",
+          "teks": "Siku-siku, sebab6 dan8 sudah menentukan nama",
+          "putusan": "Salah",
+          "alasan": "Salah:sisi ketiga juga harus cocok."
+        },
+        {
+          "label": "C",
+          "teks": "Lancip, sebab11<6+8",
+          "putusan": "Salah",
+          "alasan": "Salah:ketaksamaan segitiga bukan kriteria lancip."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak membentuk segitiga",
+          "putusan": "Salah",
+          "alasan": "Salah:semua ketaksamaan segitiga terpenuhi."
+        }
+      ]
+    },
+    {
+      "kode": 1657,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mendiagnosis pemilihan komponen vertikal pada konfigurasi dua objek berbeda tinggi.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1657,
+          "uraian": "beda puncak",
+          "hasil": 15,
+          "harapan": 15,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Gunakan selisih tinggi9 m; kabel15 m",
+          "putusan": "Benar",
+          "alasan": "Benar:memilih komponen perpindahan antarpuncak."
+        },
+        {
+          "label": "B",
+          "teks": "Gunakan jumlah tinggi19 m; kabel√505 m",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah tinggi bukan selisih vertikal."
+        },
+        {
+          "label": "C",
+          "teks": "Gunakan14 m saja; kabel√340 m",
+          "putusan": "Salah",
+          "alasan": "Salah:menganggap puncak pertama di tanah."
+        },
+        {
+          "label": "D",
+          "teks": "Kabel12 m karena kaki tiang berjarak12 m",
+          "putusan": "Salah",
+          "alasan": "Salah:kabel miring lebih panjang12."
+        }
+      ]
+    },
+    {
+      "kode": 1658,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Memilih subsegitiga yang benar melalui sifat simetri sebelum mengevaluasi rumus.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1658,
+          "uraian": "tinggi sama kaki",
+          "hasil": 12,
+          "harapan": 12,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah; tinggi membagi alas menjadi5 cm, sehingga tingginya12 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:memakai simetri untuk memilih setengah alas."
+        },
+        {
+          "label": "B",
+          "teks": "Benar; tinggi√69 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:10 bukan kaki segitiga kecil."
+        },
+        {
+          "label": "C",
+          "teks": "Salah; tinggi13−10=3 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:panjang tidak dikurang linear."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat ditentukan tanpa sudut puncak",
+          "putusan": "Salah",
+          "alasan": "Salah:tiga sisi cukup menentukan tinggi."
+        }
+      ]
+    },
+    {
+      "kode": 1659,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membedakan jawaban numerik benar dari justifikasi yang sah di antara prosedur bersaing.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1659,
+          "uraian": "tinggi layar",
+          "hasil": 15,
+          "harapan": 15,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "15, sebab20²+15²=25²;5 hanya selisih panjang",
+          "putusan": "Benar",
+          "alasan": "Benar:identitas kuadrat memenuhi."
+        },
+        {
+          "label": "B",
+          "teks": "5, sebab25−20=5",
+          "putusan": "Salah",
+          "alasan": "Salah:selisih bukan tinggi."
+        },
+        {
+          "label": "C",
+          "teks": "15, sebab25+20=45 dan45/3=15",
+          "putusan": "Salah",
+          "alasan": "Salah:hasil benar tetapi alasan rata-rata tak relevan."
+        },
+        {
+          "label": "D",
+          "teks": "Keduanya mungkin tergantung kemiringan layar",
+          "putusan": "Salah",
+          "alasan": "Salah:dimensi ditetapkan dua data."
+        }
+      ]
+    },
+    {
+      "kode": 1660,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengevaluasi klaim penghematan dengan membedakan jarak baru dan selisih rute serta batas hasil.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1660,
+          "uraian": "batas penghematan",
+          "hasil": true,
+          "harapan": true,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah; hemat20−10√2 m, antara5 dan6 m",
+          "putusan": "Benar",
+          "alasan": "Benar:selisih dua rute sekitar5,86."
+        },
+        {
+          "label": "B",
+          "teks": "Benar; diagonal sama dengan satu sisi",
+          "putusan": "Salah",
+          "alasan": "Salah:diagonal lebih panjang sisi."
+        },
+        {
+          "label": "C",
+          "teks": "Salah; hemat10√2 m",
+          "putusan": "Salah",
+          "alasan": "Salah:itu panjang diagonal bukan selisih."
+        },
+        {
+          "label": "D",
+          "teks": "Salah; tidak ada penghematan",
+          "putusan": "Salah",
+          "alasan": "Salah:14,14<20."
+        }
+      ]
+    },
+    {
+      "kode": 1661,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji klaim visual dengan tiga jarak kuadrat tanpa bergantung gambar.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1661,
+          "uraian": "tiga kuadrat jarak",
+          "hasil": [
+            20,
+            32,
+            36
+          ],
+          "harapan": [
+            20,
+            32,
+            36
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah; AC²20,BC²32,AB²36 tidak memenuhi Pythagoras",
+          "putusan": "Benar",
+          "alasan": "Benar:20+32≠36."
+        },
+        {
+          "label": "B",
+          "teks": "Benar; setiap titik di atas AB memberi sudut siku-siku",
+          "putusan": "Salah",
+          "alasan": "Salah:posisi di atas bukan syarat siku-siku."
+        },
+        {
+          "label": "C",
+          "teks": "Benar;6²=2²+4²",
+          "putusan": "Salah",
+          "alasan": "Salah: kuadrat AB adalah36, sedangkan2²+4² hanya20."
+        },
+        {
+          "label": "D",
+          "teks": "Salah; ketiga titik segaris",
+          "putusan": "Salah",
+          "alasan": "Salah:C memiliki ordinat4 sedangkan AB pada0."
+        }
+      ]
+    },
+    {
+      "kode": 1662,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menganalisis perubahan dua komponen dengan kendala panjang tetap dan membantah hubungan searah.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1662,
+          "uraian": "tinggi sebelum sesudah",
+          "hasil": [
+            8,
+            6
+          ],
+          "harapan": [
+            8,
+            6
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah; tinggi turun dari8 ke6 m",
+          "putusan": "Benar",
+          "alasan": "Benar:turun2 bukan naik2."
+        },
+        {
+          "label": "B",
+          "teks": "Benar; tinggi berubah dari8 ke10 m",
+          "putusan": "Salah",
+          "alasan": "Salah:tinggi10 dengan kaki8 memerlukan tangga lebih panjang."
+        },
+        {
+          "label": "C",
+          "teks": "Salah; tinggi tetap8 m",
+          "putusan": "Salah",
+          "alasan": "Salah:kuadrat jumlah menjadi128."
+        },
+        {
+          "label": "D",
+          "teks": "Benar; kedua perubahan selalu searah",
+          "putusan": "Salah",
+          "alasan": "Salah:hubungannya berlawanan untuk sisi miring tetap."
+        }
+      ]
+    },
+    {
+      "kode": 1663,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menilai kelayakan dan invariansi panjang di bawah batas pemasangan yang tetap.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1663,
+          "uraian": "diagonal tetap",
+          "hasil": 10,
+          "harapan": 10,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Batang10 m tepat cocok",
+          "putusan": "Benar",
+          "alasan": "Benar:√100=10."
+        },
+        {
+          "label": "B",
+          "teks": "Batang9 m terlalu pendek",
+          "putusan": "Benar",
+          "alasan": "Benar: batang9 m lebih pendek daripada diagonal10 m."
+        },
+        {
+          "label": "C",
+          "teks": "Batang11 m dapat tepat cocok hanya dengan mengubah kemiringan dalam bingkai yang sama",
+          "putusan": "Salah",
+          "alasan": "Salah:ujung diagonal tetap berjarak10."
+        },
+        {
+          "label": "D",
+          "teks": "Panjang diagonal tidak berubah bila bingkai diputar kaku",
+          "putusan": "Benar",
+          "alasan": "Benar:jarak invarian pada putaran."
+        }
+      ]
+    },
+    {
+      "kode": 1664,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menurunkan ketaksamaan dan hubungan monoton dari identitas kuadrat umum.",
+      "buktiKonseptual": "c²−a²=b²>0;(a+b)²−c²=2ab>0;monoton akar.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "c>a dan c>b",
+          "putusan": "Benar",
+          "alasan": "Benar:kuadrat positif kaki lain menambah."
+        },
+        {
+          "label": "B",
+          "teks": "c<a+b",
+          "putusan": "Benar",
+          "alasan": "Benar: (a+b)²−c²=2ab positif, sehingga a+b lebih panjang c."
+        },
+        {
+          "label": "C",
+          "teks": "c=a+b",
+          "putusan": "Salah",
+          "alasan": "Salah:bertentangan2ab positif."
+        },
+        {
+          "label": "D",
+          "teks": "Jika a tetap dan b bertambah maka c bertambah",
+          "putusan": "Benar",
+          "alasan": "Benar:akar meningkat pada bilangan positif."
+        }
+      ]
+    },
+    {
+      "kode": 1665,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan sifat sama kaki, subsegitiga siku-siku, dan klasifikasi segitiga keseluruhan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1665,
+          "uraian": "tinggi luas klasifikasi",
+          "hasil": [
+            8,
+            48,
+            false
+          ],
+          "harapan": [
+            8,
+            48,
+            false
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tinggi ke alas12 cm adalah8 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:6-8-10."
+        },
+        {
+          "label": "B",
+          "teks": "Segitiga bukan siku-siku karena12²≠10²+10²",
+          "putusan": "Benar",
+          "alasan": "Benar:144≠200."
+        },
+        {
+          "label": "C",
+          "teks": "Luasnya48 cm²",
+          "putusan": "Benar",
+          "alasan": "Benar: luas segitiga adalah setengah12 dikali8, yaitu48 cm²."
+        },
+        {
+          "label": "D",
+          "teks": "Tinggi ke alas12 cm adalah√(100−144) cm",
+          "putusan": "Salah",
+          "alasan": "Salah:memakai seluruh alas dan menghasilkan akar negatif."
+        }
+      ]
+    },
+    {
+      "kode": 1666,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis koordinat simetris untuk menguji sekaligus panjang, luas, dan klaim sudut.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1666,
+          "uraian": "koordinat simetris",
+          "hasil": [
+            5,
+            6,
+            12,
+            false
+          ],
+          "harapan": [
+            5,
+            6,
+            12,
+            false
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "PR=QR=5",
+          "putusan": "Benar",
+          "alasan": "Benar:9+16=25."
+        },
+        {
+          "label": "B",
+          "teks": "PQ=6",
+          "putusan": "Benar",
+          "alasan": "Benar:3−(−3)=6."
+        },
+        {
+          "label": "C",
+          "teks": "PQR siku-siku di R",
+          "putusan": "Salah",
+          "alasan": "Salah: jumlah kuadrat dua sisi5 adalah50, bukan kuadrat alas36."
+        },
+        {
+          "label": "D",
+          "teks": "Luas PQR=12",
+          "putusan": "Benar",
+          "alasan": "Benar:½×6×4=12."
+        }
+      ]
+    },
+    {
+      "kode": 1667,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan pengaruh penskalaan pada panjang, kuadrat panjang, dan luas.",
+      "buktiKonseptual": "Skala2 pada dua kaki memberi sisi2 dan luas4.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sisi miring menjadi dua kali",
+          "putusan": "Benar",
+          "alasan": "Benar:faktor2 keluar akar."
+        },
+        {
+          "label": "B",
+          "teks": "Kuadrat sisi miring menjadi empat kali",
+          "putusan": "Benar",
+          "alasan": "Benar:(2c)²=4c²."
+        },
+        {
+          "label": "C",
+          "teks": "Luas menjadi dua kali",
+          "putusan": "Salah",
+          "alasan": "Salah:luas menjadi4 kali."
+        },
+        {
+          "label": "D",
+          "teks": "Perbandingan kedua kaki tetap",
+          "putusan": "Benar",
+          "alasan": "Benar:2a/2b=a/b."
+        }
+      ]
+    },
+    {
+      "kode": 1668,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menggabungkan kriteria eksistensi, pengurutan sisi, dan klasifikasi sudut tanpa menganggap kesamaan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1668,
+          "uraian": "contoh lancip4-5-6",
+          "hasil": [
+            true,
+            true
+          ],
+          "harapan": [
+            true,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Segitiga dapat dibentuk",
+          "putusan": "Benar",
+          "alasan": "Benar:dua ketaksamaan lain otomatis oleh urutan positif."
+        },
+        {
+          "label": "B",
+          "teks": "Sudut terbesar lancip",
+          "putusan": "Benar",
+          "alasan": "Benar:kriteria segitiga lancip."
+        },
+        {
+          "label": "C",
+          "teks": "Segitiga pasti sama sisi",
+          "putusan": "Salah",
+          "alasan": "Salah:4,5,6 memenuhi tetapi tidak sama sisi."
+        },
+        {
+          "label": "D",
+          "teks": "Memeriksa sisi c sebagai calon sisi miring tepat karena c terpanjang",
+          "putusan": "Benar",
+          "alasan": "Benar:sisi di depan sudut terbesar adalah c."
+        }
+      ]
+    },
+    {
+      "kode": 1669,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji perubahan nonlinier dan batas panjang tanpa menyamakan pertambahan komponen.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1669,
+          "uraian": "kabel berubah",
+          "hasil": [
+            10,
+            12.806248474865697,
+            true
+          ],
+          "harapan": [
+            10,
+            12.806248474865697,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Kabel awal10 m",
+          "putusan": "Benar",
+          "alasan": "Benar:6-8-10."
+        },
+        {
+          "label": "B",
+          "teks": "Kabel baru√164 m",
+          "putusan": "Benar",
+          "alasan": "Benar:64+100=164."
+        },
+        {
+          "label": "C",
+          "teks": "Tambahan kabel tepat4 m",
+          "putusan": "Salah",
+          "alasan": "Salah:perubahan mendatar tidak sama perubahan miring."
+        },
+        {
+          "label": "D",
+          "teks": "Kabel baru lebih pendek14 m",
+          "putusan": "Benar",
+          "alasan": "Benar:√164<√196."
+        }
+      ]
+    },
+    {
+      "kode": 1670,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mendiagnosis kesalahan aljabar serta memverifikasi ketidaklayakan hasil lewat prinsip geometri lain.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1670,
+          "uraian": "akar dan degenerasi",
+          "hasil": [
+            5,
+            true
+          ],
+          "harapan": [
+            5,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Rina keliru karena√(4+9) tidak sama dengan√4+√9",
+          "putusan": "Benar",
+          "alasan": "Benar: akar jumlah13 adalah√13, bukan jumlah akar4 dan9 yang bernilai5."
+        },
+        {
+          "label": "B",
+          "teks": "Hasil benar adalah√13 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:2²+3²=13."
+        },
+        {
+          "label": "C",
+          "teks": "Nilai5 cm bahkan melanggar ketaksamaan segitiga untuk sisi2,3,5",
+          "putusan": "Benar",
+          "alasan": "Benar:harus2+3>c bukan sama."
+        },
+        {
+          "label": "D",
+          "teks": "Rumus Rina berlaku untuk semua kaki positif",
+          "putusan": "Salah",
+          "alasan": "Salah:untuk kaki positif ada suku silang2ab pada(a+b)²."
+        }
+      ]
+    },
+    {
+      "kode": 1671,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai kelayakan dua kendala berlawanan melalui batas kuadrat dan membedakan bukti yang sah.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1671,
+          "uraian": "batas zona",
+          "hasil": 8,
+          "harapan": 8,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tidak mungkin; tinggi≥15 menuntut jarak kaki≤8, bertentangan≥9",
+          "putusan": "Benar",
+          "alasan": "Benar:kontradiksi kendala eksplisit."
+        },
+        {
+          "label": "B",
+          "teks": "Mungkin;geser kaki1 m dan tinggi tetap15",
+          "putusan": "Salah",
+          "alasan": "Salah:tinggi turun bila kaki menjauh."
+        },
+        {
+          "label": "C",
+          "teks": "Mungkin;17−9=8 adalah tinggi yang cukup",
+          "putusan": "Salah",
+          "alasan": "Salah:8<15 dan rumus linear keliru."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak mungkin karena17<15+9 saja sudah menjadi kriteria tepat",
+          "putusan": "Salah",
+          "alasan": "Salah:17<24 bukan kriteria ketidakmungkinan siku-siku."
+        }
+      ]
+    },
+    {
+      "kode": 1672,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengevaluasi calon desain berdasarkan kendala linear dan kuadrat secara bersamaan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1672,
+          "uraian": "dua desain",
+          "hasil": [
+            34,
+            13,
+            34,
+            145
+          ],
+          "harapan": [
+            34,
+            13,
+            34,
+            145
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Hanya5 dan12; jumlah17 dan jumlah kuadrat169",
+          "putusan": "Benar",
+          "alasan": "Benar:dua kendala serentak."
+        },
+        {
+          "label": "B",
+          "teks": "Hanya8 dan9; jumlah17 cukup",
+          "putusan": "Salah",
+          "alasan": "Salah:mengabaikan diagonal."
+        },
+        {
+          "label": "C",
+          "teks": "Keduanya karena keliling sama",
+          "putusan": "Salah",
+          "alasan": "Salah:keliling tidak menetapkan diagonal yang sama."
+        },
+        {
+          "label": "D",
+          "teks": "Tak satu pun karena diagonal harus17",
+          "putusan": "Salah",
+          "alasan": "Salah:diagonal bukan jumlah sisi."
+        }
+      ]
+    },
+    {
+      "kode": 1673,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengaudit keputusan pembelian melalui model selisih tinggi, cadangan proporsional, dan pembulatan satuan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1673,
+          "uraian": "pembelian",
+          "hasil": [
+            17,
+            19
+          ],
+          "harapan": [
+            17,
+            19
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tepat minimum; panjang lurus17 m, kebutuhan18,7 m dibulatkan19",
+          "putusan": "Benar",
+          "alasan": "Benar:komponen dan pembulatan memenuhi aturan."
+        },
+        {
+          "label": "B",
+          "teks": "Berlebih; panjang lurus15 m sehingga cukup17",
+          "putusan": "Salah",
+          "alasan": "Salah:mengabaikan beda tinggi."
+        },
+        {
+          "label": "C",
+          "teks": "Kurang; gunakan jumlah tinggi20 m dan jarak15 sehingga perlu28",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah tinggi bukan beda tinggi."
+        },
+        {
+          "label": "D",
+          "teks": "Tepat karena6+14−15=5 lalu ditambah14",
+          "putusan": "Salah",
+          "alasan": "Salah:hasil19 kebetulan dengan prosedur tak sah."
+        }
+      ]
+    },
+    {
+      "kode": 1674,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menguji kandidat pada relasi selisih dan kuadrat serta menilai alasan numerik yang kebetulan.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1674,
+          "uraian": "kandidat",
+          "hasil": [
+            289,
+            17
+          ],
+          "harapan": [
+            289,
+            17
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "8, karena8²+15²=17²; kandidat10 memberi sisi17 sebagai kaki sehingga mustahil",
+          "putusan": "Benar",
+          "alasan": "Benar:uji identitas dan syarat sisi terpanjang."
+        },
+        {
+          "label": "B",
+          "teks": "10, karena10+7=17 sesuai sisi miring",
+          "putusan": "Salah",
+          "alasan": "Salah:17 adalah kaki panjang menurut model itu, bukan solusi."
+        },
+        {
+          "label": "C",
+          "teks": "8, karena17−7−2=8 merupakan aturan umum",
+          "putusan": "Salah",
+          "alasan": "Salah:prosedur ad hoc tidak menjadi bukti."
+        },
+        {
+          "label": "D",
+          "teks": "Keduanya dapat dipakai dengan sudut berbeda",
+          "putusan": "Salah",
+          "alasan": "Salah:siku-siku dan tiga sisi tidak bebas sudutnya."
+        }
+      ]
+    },
+    {
+      "kode": 1675,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membuktikan optimalitas dengan pencerminan, ketaksamaan lintasan, dan Pythagoras bukan sekadar mencoba angka.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1675,
+          "uraian": "optimum pencerminan",
+          "hasil": [
+            12.806248474865697,
+            12.806248474865697,
+            true
+          ],
+          "harapan": [
+            12.806248474865697,
+            12.806248474865697,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "x5; cerminkan B ke B′=(10,8), panjang minimum AB′=√164 tercapai di P=(5,4)",
+          "putusan": "Benar",
+          "alasan": "Benar:memberi batas bawah dan titik pencapai."
+        },
+        {
+          "label": "B",
+          "teks": "x0; satu ruas menjadi vertikal sehingga pasti minimum",
+          "putusan": "Salah",
+          "alasan": "Salah:x0 memberi4+√116≈14,77 lebih besar12,81."
+        },
+        {
+          "label": "C",
+          "teks": "x5; jumlah jarak selalu10 untuk semua P",
+          "putusan": "Salah",
+          "alasan": "Salah:jarak minimal lebih10 karena tinggi4."
+        },
+        {
+          "label": "D",
+          "teks": "x0 danx5 sama karena ketinggian sama",
+          "putusan": "Salah",
+          "alasan": "Salah:nilai berbeda sebagaimana perhitungan."
+        }
+      ]
+    },
+    {
+      "kode": 1676,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membedakan jarak Euclidean dua titik tetap dari lintasan yang harus berada pada bahan tersisa.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1676,
+          "uraian": "dua titik tetap",
+          "hasil": 50,
+          "harapan": 50,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah; jarak dua titik asli tetap50 cm meskipun lintasan pada papan berubah",
+          "putusan": "Benar",
+          "alasan": "Benar:jarak titik tidak dipengaruhi penghilangan bahan."
+        },
+        {
+          "label": "B",
+          "teks": "Benar; semua panjang berkurang10 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:pemotongan tidak mentranslasi titik."
+        },
+        {
+          "label": "C",
+          "teks": "Salah; jaraknya menjadi√(20²+30²)",
+          "putusan": "Salah",
+          "alasan": "Salah:koordinat kedua ujung tidak berubah demikian."
+        },
+        {
+          "label": "D",
+          "teks": "Benar jika luas potongan100 cm²",
+          "putusan": "Salah",
+          "alasan": "Salah:luas potongan tidak menentukan jarak tersebut."
+        }
+      ]
+    },
+    {
+      "kode": 1677,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Merekonstruksi sisi dari kendala hasil kali dan kuadrat melalui identitas aljabar yang saling terkait.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1677,
+          "uraian": "jumlah selisih sisi",
+          "hasil": [
+            17,
+            7
+          ],
+          "harapan": [
+            17,
+            7
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "ab=60 dan a²+b²=169",
+          "putusan": "Benar",
+          "alasan": "Benar:luas dan Pythagoras."
+        },
+        {
+          "label": "B",
+          "teks": "(a+b)²=289 sehingga a+b=17",
+          "putusan": "Benar",
+          "alasan": "Benar:169+120=289."
+        },
+        {
+          "label": "C",
+          "teks": "(a−b)²=49 sehingga selisih sisi7",
+          "putusan": "Benar",
+          "alasan": "Benar:169−120=49."
+        },
+        {
+          "label": "D",
+          "teks": "a+b=13 karena diagonal menjumlah sisi",
+          "putusan": "Salah",
+          "alasan": "Salah:diagonal bukan jumlah sisi."
+        }
+      ]
+    },
+    {
+      "kode": 1678,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membuktikan optimum global menggunakan batas hasil kali dan syarat kesamaan, bukan hitung rutin.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1678,
+          "uraian": "optimum",
+          "hasil": [
+            14.142135623730951,
+            14.142135623730951
+          ],
+          "harapan": [
+            14.142135623730951,
+            14.142135623730951
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "c²=400−2ab",
+          "putusan": "Benar",
+          "alasan": "Benar:identitas kuadrat jumlah."
+        },
+        {
+          "label": "B",
+          "teks": "c paling kecil saat a=b=10",
+          "putusan": "Benar",
+          "alasan": "Benar:hasil kali maksimum100 meminimalkan c²."
+        },
+        {
+          "label": "C",
+          "teks": "c minimum10√2 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:√200=10√2."
+        },
+        {
+          "label": "D",
+          "teks": "c selalu20 cm karena jumlah kaki tetap",
+          "putusan": "Salah",
+          "alasan": "Salah:untuk kaki positif c<20 dan berubah menurut ab."
+        }
+      ]
+    },
+    {
+      "kode": 1679,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memilih subkonfigurasi yang tepat dan mengevaluasi efek skala pada jaringan diagonal.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1679,
+          "uraian": "belah ketupat",
+          "hasil": [
+            17,
+            68
+          ],
+          "harapan": [
+            17,
+            68
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Setiap sisi17 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:64+225=289."
+        },
+        {
+          "label": "B",
+          "teks": "Menggunakan16²+30² untuk satu sisi berarti memakai diagonal utuh secara keliru",
+          "putusan": "Benar",
+          "alasan": "Benar:sisi menghubungkan ujung setengah diagonal."
+        },
+        {
+          "label": "C",
+          "teks": "Keliling68 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:4×17=68."
+        },
+        {
+          "label": "D",
+          "teks": "Jika kedua diagonal digandakan, sisi menjadi empat kali",
+          "putusan": "Salah",
+          "alasan": "Salah:sisi menjadi34 bukan68."
+        }
+      ]
+    },
+    {
+      "kode": 1680,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai perubahan eksistensi, klasifikasi, dan luas ketika hanya satu sisi diubah.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1680,
+          "uraian": "potong sisi",
+          "hasil": [
+            true,
+            true,
+            true
+          ],
+          "harapan": [
+            true,
+            true,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Segitiga baru masih dapat dibentuk",
+          "putusan": "Benar",
+          "alasan": "Benar:5+12>12."
+        },
+        {
+          "label": "B",
+          "teks": "Segitiga baru tetap siku-siku karena dua batang tetap",
+          "putusan": "Salah",
+          "alasan": "Salah:144≠144+25."
+        },
+        {
+          "label": "C",
+          "teks": "Segitiga baru lancip sebab12²<12²+5²",
+          "putusan": "Benar",
+          "alasan": "Benar:perbandingan kuadrat sisi terbesar."
+        },
+        {
+          "label": "D",
+          "teks": "Luas baru pasti sama dengan luas lama karena dua sisi tetap",
+          "putusan": "Salah",
+          "alasan": "Salah:sudut apit berubah sehingga luas tidak tetap."
+        }
+      ]
+    },
+    {
+      "kode": 1681,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung faktor skala langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1681,
+          "uraian": "faktor",
+          "hasil": 2.5,
+          "harapan": 2.5,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "0,4",
+          "putusan": "Salah",
+          "alasan": "Salah:itu faktor arah sebaliknya."
+        },
+        {
+          "label": "B",
+          "teks": "2,5",
+          "putusan": "Benar",
+          "alasan": "Benar:4×2,5=10."
+        },
+        {
+          "label": "C",
+          "teks": "6",
+          "putusan": "Salah",
+          "alasan": "Salah:selisih bukan faktor."
+        },
+        {
+          "label": "D",
+          "teks": "14",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah bukan faktor."
+        }
+      ]
+    },
+    {
+      "kode": 1682,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; proporsi sisi bersesuaian diberikan eksplisit.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1682,
+          "uraian": "sisi pasangan",
+          "hasil": 12,
+          "harapan": 12,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "10",
+          "putusan": "Salah",
+          "alasan": "Salah:rasio10/8 bukan1,5."
+        },
+        {
+          "label": "B",
+          "teks": "12",
+          "putusan": "Benar",
+          "alasan": "Benar:12/8=9/6."
+        },
+        {
+          "label": "C",
+          "teks": "14",
+          "putusan": "Salah",
+          "alasan": "Salah:rasio14/8 bukan1,5."
+        },
+        {
+          "label": "D",
+          "teks": "16",
+          "putusan": "Salah",
+          "alasan": "Salah:faktor2 bukan1,5."
+        }
+      ]
+    },
+    {
+      "kode": 1683,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali pengertian kongruensi.",
+      "buktiKonseptual": "Definisi kongruensi tidak mensyaratkan posisi sama.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Hanya luasnya sama",
+          "putusan": "Salah",
+          "alasan": "Salah:kongruensi memberi lebih dari kesamaan luas saja."
+        },
+        {
+          "label": "B",
+          "teks": "Sisi dan sudut bersesuaian sama",
+          "putusan": "Benar",
+          "alasan": "Benar:definisi kongruensi."
+        },
+        {
+          "label": "C",
+          "teks": "Sisinya selalu dua kali",
+          "putusan": "Salah",
+          "alasan": "Salah:faktor skala1 bukan2."
+        },
+        {
+          "label": "D",
+          "teks": "Posisinya harus sama",
+          "putusan": "Salah",
+          "alasan": "Salah:bangun boleh bergeser atau berputar."
+        }
+      ]
+    },
+    {
+      "kode": 1684,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; sifat skala keliling secara langsung.",
+      "buktiKonseptual": "Penjumlahan sisi mempertahankan satu skala.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "2:3",
+          "putusan": "Benar",
+          "alasan": "Benar:semua sisi berskala sama."
+        },
+        {
+          "label": "B",
+          "teks": "4:9",
+          "putusan": "Salah",
+          "alasan": "Salah:itu rasio luas."
+        },
+        {
+          "label": "C",
+          "teks": "8:27",
+          "putusan": "Salah",
+          "alasan": "Salah:itu rasio volume bangun ruang."
+        },
+        {
+          "label": "D",
+          "teks": "1:1",
+          "putusan": "Salah",
+          "alasan": "Salah:ukuran tidak sama."
+        }
+      ]
+    },
+    {
+      "kode": 1685,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menerapkan perbesaran sebangun langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1685,
+          "uraian": "foto",
+          "hasil": 15,
+          "harapan": 15,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "12 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:faktor2 bukan2,5."
+        },
+        {
+          "label": "B",
+          "teks": "15 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:10:15=4:6."
+        },
+        {
+          "label": "C",
+          "teks": "16 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:penambahan10 tidak seragam sebagai faktor."
+        },
+        {
+          "label": "D",
+          "teks": "20 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:rasio1:2 berbeda."
+        }
+      ]
+    },
+    {
+      "kode": 1686,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; membaca korespondensi kongruensi eksplisit.",
+      "buktiKonseptual": "Urutan Q-Y diberikan eksplisit.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "∠X",
+          "putusan": "Salah",
+          "alasan": "Salah:X berpasangan P."
+        },
+        {
+          "label": "B",
+          "teks": "∠Y",
+          "putusan": "Benar",
+          "alasan": "Benar:Y bersesuaian Q."
+        },
+        {
+          "label": "C",
+          "teks": "∠Z",
+          "putusan": "Salah",
+          "alasan": "Salah:Z berpasangan R."
+        },
+        {
+          "label": "D",
+          "teks": "Semua sudut XYZ",
+          "putusan": "Salah",
+          "alasan": "Salah:tidak dinyatakan sama sisi."
+        }
+      ]
+    },
+    {
+      "kode": 1687,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali kriteria kongruensi dasar.",
+      "buktiKonseptual": "SSS,SAS,ASA cukup;AAA tidak menetapkan ukuran.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tiga sisi bersesuaian sama",
+          "putusan": "Benar",
+          "alasan": "Benar:kriteria SSS."
+        },
+        {
+          "label": "B",
+          "teks": "Dua sisi dan sudut apit bersesuaian sama",
+          "putusan": "Benar",
+          "alasan": "Benar:kriteria SAS."
+        },
+        {
+          "label": "C",
+          "teks": "Tiga sudut bersesuaian sama saja",
+          "putusan": "Salah",
+          "alasan": "Salah:ukuran masih dapat berbeda."
+        },
+        {
+          "label": "D",
+          "teks": "Dua sudut dan sisi apit bersesuaian sama",
+          "putusan": "Benar",
+          "alasan": "Benar:kriteria ASA."
+        }
+      ]
+    },
+    {
+      "kode": 1688,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali keluarga bentuk sebangun.",
+      "buktiKonseptual": "Keluarga bentuk tetap;persegi panjang2×3 versus2×4.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Dua persegi sebarang",
+          "putusan": "Benar",
+          "alasan": "Benar:rasio semua sisi1 dan sudut90."
+        },
+        {
+          "label": "B",
+          "teks": "Dua lingkaran sebarang",
+          "putusan": "Benar",
+          "alasan": "Benar:radius menjadi satu faktor skala."
+        },
+        {
+          "label": "C",
+          "teks": "Dua segitiga sama sisi sebarang",
+          "putusan": "Benar",
+          "alasan": "Benar:semua sudut60."
+        },
+        {
+          "label": "D",
+          "teks": "Dua persegi panjang sebarang",
+          "putusan": "Salah",
+          "alasan": "Salah:2×3 dan2×4 tidak sebangun."
+        }
+      ]
+    },
+    {
+      "kode": 1689,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali sifat definisional kesebangunan.",
+      "buktiKonseptual": "Definisi sudut sama dan sisi proporsional.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sudut bersesuaian sama besar",
+          "putusan": "Benar",
+          "alasan": "Benar:syarat sudut kesebangunan."
+        },
+        {
+          "label": "B",
+          "teks": "Sisi bersesuaian mempunyai rasio tetap",
+          "putusan": "Benar",
+          "alasan": "Benar:satu faktor skala."
+        },
+        {
+          "label": "C",
+          "teks": "Semua sisi dua bangun harus sama panjang",
+          "putusan": "Salah",
+          "alasan": "Salah:skala dapat bukan1."
+        },
+        {
+          "label": "D",
+          "teks": "Bangun kongruen pasti sebangun",
+          "putusan": "Benar",
+          "alasan": "Benar:rasio sisi1."
+        }
+      ]
+    },
+    {
+      "kode": 1690,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung rasio pada dua persegi langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1690,
+          "uraian": "persegi",
+          "hasil": [
+            0.5,
+            0.25
+          ],
+          "harapan": [
+            0.5,
+            0.25
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Keduanya sebangun",
+          "putusan": "Benar",
+          "alasan": "Benar:semua persegi sebangun."
+        },
+        {
+          "label": "B",
+          "teks": "Keduanya kongruen",
+          "putusan": "Salah",
+          "alasan": "Salah: sisi3 cm dan6 cm berbeda, sehingga kedua persegi tidak kongruen."
+        },
+        {
+          "label": "C",
+          "teks": "Perbandingan keliling1:2",
+          "putusan": "Benar",
+          "alasan": "Benar:12:24=1:2."
+        },
+        {
+          "label": "D",
+          "teks": "Perbandingan luas1:4",
+          "putusan": "Benar",
+          "alasan": "Benar:9:36=1:4."
+        }
+      ]
+    },
+    {
+      "kode": 1691,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi kekuatan data sudut dan menentukan informasi tambahan yang cukup.",
+      "buktiKonseptual": "AAA membiarkan skala bebas;satu sisi sama memaksa1.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Hanya sebangun; satu panjang bersesuaian masih diperlukan untuk memastikan kongruen",
+          "putusan": "Benar",
+          "alasan": "Benar:ukuran belum ditentukan."
+        },
+        {
+          "label": "B",
+          "teks": "Pasti kongruen menurut AAA",
+          "putusan": "Salah",
+          "alasan": "Salah:AAA bukan kriteria kongruensi."
+        },
+        {
+          "label": "C",
+          "teks": "Tidak sebangun karena sisi tidak diketahui",
+          "putusan": "Salah",
+          "alasan": "Salah:kesamaan sudut cukup untuk sebangun."
+        },
+        {
+          "label": "D",
+          "teks": "Pasti berbeda luas",
+          "putusan": "Salah",
+          "alasan": "Salah:luas bisa sama bila skala1."
+        }
+      ]
+    },
+    {
+      "kode": 1692,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mendiagnosis kekeliruan skala aditif dan keterbatasan kesamaan sudut pada segiempat.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1692,
+          "uraian": "skala berbeda",
+          "hasil": [
+            1.5,
+            1.3333333333333333
+          ],
+          "harapan": [
+            1.5,
+            1.3333333333333333
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tidak sebangun; faktor sisi1,5 dan4/3 berbeda",
+          "putusan": "Benar",
+          "alasan": "Benar:30/20≠40/30."
+        },
+        {
+          "label": "B",
+          "teks": "Sebangun karena selisih sisi tetap10",
+          "putusan": "Salah",
+          "alasan": "Salah:selisih tetap bukan kriteria."
+        },
+        {
+          "label": "C",
+          "teks": "Sebangun karena semua sudut siku-siku",
+          "putusan": "Salah",
+          "alasan": "Salah:kesamaan sudut saja tidak cukup untuk segiempat."
+        },
+        {
+          "label": "D",
+          "teks": "Kongruen karena bentuk persegi panjang",
+          "putusan": "Salah",
+          "alasan": "Salah:ukuran berbeda."
+        }
+      ]
+    },
+    {
+      "kode": 1693,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membandingkan dua kandidat dengan rasio semua sisi dan menolak indikator peningkatan semata.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1693,
+          "uraian": "rasio B",
+          "hasil": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "harapan": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Hanya B; rasio1,5 seragam sedangkan C tidak",
+          "putusan": "Benar",
+          "alasan": "Benar:uji SSS kesebangunan."
+        },
+        {
+          "label": "B",
+          "teks": "Hanya C; semua sisinya genap",
+          "putusan": "Salah",
+          "alasan": "Salah:keparitasan tidak relevan."
+        },
+        {
+          "label": "C",
+          "teks": "Keduanya; urutan sisi meningkat",
+          "putusan": "Salah",
+          "alasan": "Salah:urutan panjang bukan rasio seragam."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak satu pun; harus ada sisi sama",
+          "putusan": "Salah",
+          "alasan": "Salah:kesebangunan tidak menuntut sisi sama."
+        }
+      ]
+    },
+    {
+      "kode": 1694,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mendiagnosis korespondensi proporsi berdasarkan kondisi fisik yang menjamin sudut sama.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1694,
+          "uraian": "bayangan",
+          "hasil": 6,
+          "harapan": 6,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tinggi6 m; pasangkan tinggi dengan tinggi dan bayangan dengan bayangan",
+          "putusan": "Benar",
+          "alasan": "Benar:korespondensi konsisten."
+        },
+        {
+          "label": "B",
+          "teks": "Tinggi0,375 m; rasio Bima benar",
+          "putusan": "Salah",
+          "alasan": "Salah:mencampur besaran yang tidak bersesuaian."
+        },
+        {
+          "label": "C",
+          "teks": "Tinggi10,67 m; balik semua rasio secara sepihak",
+          "putusan": "Salah",
+          "alasan": "Salah:8×2/1,5 bukan model tepat."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat digunakan karena ukuran berbeda",
+          "putusan": "Salah",
+          "alasan": "Salah:perbedaan ukuran justru ditangani kesebangunan."
+        }
+      ]
+    },
+    {
+      "kode": 1695,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Merekonstruksi korespondensi dari informasi sudut sebelum menggunakan rasio sisi.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1695,
+          "uraian": "sudut hilang",
+          "hasil": [
+            80,
+            65
+          ],
+          "harapan": [
+            80,
+            65
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "A-Q,B-R,C-P sehingga AB bersesuaian QR",
+          "putusan": "Benar",
+          "alasan": "Benar:35 ke35,65 ke65,80 ke80."
+        },
+        {
+          "label": "B",
+          "teks": "A-P,B-Q,C-R sehingga AB bersesuaian PQ",
+          "putusan": "Salah",
+          "alasan": "Salah:35≠80 dan65≠35."
+        },
+        {
+          "label": "C",
+          "teks": "AB dapat berpasangan sisi mana saja",
+          "putusan": "Salah",
+          "alasan": "Salah:pasangan ditentukan sudut berbeda."
+        },
+        {
+          "label": "D",
+          "teks": "Data sudut bertentangan sehingga tidak sebangun",
+          "putusan": "Salah",
+          "alasan": "Salah:kumpulan sudut sama."
+        }
+      ]
+    },
+    {
+      "kode": 1696,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membedakan keseluruhan dan bagian sisa dalam proporsi segitiga bersarang.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1696,
+          "uraian": "utuh bagian",
+          "hasil": 12.5,
+          "harapan": 12.5,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Salah;rasio kecil terhadap besar4/10 sehingga AC12,5 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:5×10/4=12,5."
+        },
+        {
+          "label": "B",
+          "teks": "Benar;AC7,5 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:mencampur sisi penuh dengan bagian sisa."
+        },
+        {
+          "label": "C",
+          "teks": "Salah;AC harus5+6=11 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:panjang sisa pada dua sisi tidak sama otomatis."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak cukup karena BC belum diketahui",
+          "putusan": "Salah",
+          "alasan": "Salah:AA dan rasio sudah cukup."
+        }
+      ]
+    },
+    {
+      "kode": 1697,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi pemakaian kriteria pembuktian dan membedakan data yang hilang dari syarat yang gagal.",
+      "buktiKonseptual": "Sudut apit50≠70 menggagalkan SAS.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tidak sah karena sudut apit berbeda",
+          "putusan": "Benar",
+          "alasan": "Benar:syarat apit gagal."
+        },
+        {
+          "label": "B",
+          "teks": "Sah karena dua sisi cukup",
+          "putusan": "Salah",
+          "alasan": "Salah:dua sisi tanpa sudut tidak cukup."
+        },
+        {
+          "label": "C",
+          "teks": "Sah karena keduanya sudut lancip",
+          "putusan": "Salah",
+          "alasan": "Salah:jenis lancip bukan kesamaan besar."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak sah hanya karena sisi ketiga belum diukur",
+          "putusan": "Salah",
+          "alasan": "Salah:SAS tidak memerlukan pengukuran sisi ketiga jika syaratnya terpenuhi."
+        }
+      ]
+    },
+    {
+      "kode": 1698,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai peran orientasi terhadap kongruensi dan membedakan refleksi dari perubahan skala panjang.",
+      "buktiKonseptual": "Refleksi isometri,SSS tetap berlaku.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tetap kongruen menurut SSS; pencerminan tidak mengubah ukuran",
+          "putusan": "Benar",
+          "alasan": "Benar:semua sisi bersesuaian sama."
+        },
+        {
+          "label": "B",
+          "teks": "Tidak kongruen karena harus ditumpuk tanpa dibalik",
+          "putusan": "Salah",
+          "alasan": "Salah:kongruensi mengizinkan refleksi."
+        },
+        {
+          "label": "C",
+          "teks": "Hanya sebangun dengan skala−1",
+          "putusan": "Salah",
+          "alasan": "Salah:rasio panjang positif1."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat dibandingkan tanpa sudut",
+          "putusan": "Salah",
+          "alasan": "Salah:SSS cukup."
+        }
+      ]
+    },
+    {
+      "kode": 1699,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengaudit anggaran berdasarkan dimensi besaran dan alasan kuadrat faktor skala.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1699,
+          "uraian": "luas skala",
+          "hasil": 9,
+          "harapan": 9,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Kurang;luas menjadi9 kali karena dua dimensi sama-sama dikali3",
+          "putusan": "Benar",
+          "alasan": "Benar: faktor luas adalah kuadrat faktor panjang, yakni3²=9."
+        },
+        {
+          "label": "B",
+          "teks": "Tepat;semua besaran dikali3",
+          "putusan": "Salah",
+          "alasan": "Salah:mencampur panjang dan luas."
+        },
+        {
+          "label": "C",
+          "teks": "Berlebih;luas tetap karena bentuk sama",
+          "putusan": "Salah",
+          "alasan": "Salah:kesamaan bentuk tidak mempertahankan ukuran."
+        },
+        {
+          "label": "D",
+          "teks": "Kurang;luas menjadi27 kali",
+          "putusan": "Salah",
+          "alasan": "Salah:menggunakan pangkat tiga pada luas."
+        }
+      ]
+    },
+    {
+      "kode": 1700,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Merekonstruksi faktor panjang dari informasi luas untuk mengoreksi penggunaan rasio langsung.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1700,
+          "uraian": "luas ke sisi",
+          "hasil": 12,
+          "harapan": 12,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "12 cm;faktor panjang akar4=2",
+          "putusan": "Benar",
+          "alasan": "Benar:12²/6²=4."
+        },
+        {
+          "label": "B",
+          "teks": "24 cm;rasio luas sama dengan rasio sisi",
+          "putusan": "Salah",
+          "alasan": "Salah:24 memberi skala4 dan luas16 kali."
+        },
+        {
+          "label": "C",
+          "teks": "3 cm;faktor panjang1/2 dari kecil ke besar",
+          "putusan": "Salah",
+          "alasan": "Salah:arah skala dibalik."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat ditentukan walaupun sisi bersesuaian jelas",
+          "putusan": "Salah",
+          "alasan": "Salah:rasio luas dan kesebangunan cukup."
+        }
+      ]
+    },
+    {
+      "kode": 1701,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menggunakan contoh penyangkal untuk membedakan luas sama, kesebangunan, dan kongruensi.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1701,
+          "uraian": "luas sama bentuk beda",
+          "hasil": [
+            24,
+            24,
+            false
+          ],
+          "harapan": [
+            24,
+            24,
+            false
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sisi terurut berbeda dan rasionya4/3≠6/8;bahkan tidak sebangun",
+          "putusan": "Benar",
+          "alasan": "Benar:ukuran dan proporsi tidak cocok."
+        },
+        {
+          "label": "B",
+          "teks": "Tetap kongruen karena semua sudut90°",
+          "putusan": "Salah",
+          "alasan": "Salah:kesamaan sudut segiempat tidak cukup."
+        },
+        {
+          "label": "C",
+          "teks": "Tidak kongruen hanya karena luas berbeda",
+          "putusan": "Salah",
+          "alasan": "Salah:luas justru sama."
+        },
+        {
+          "label": "D",
+          "teks": "Sebangun karena hasil kali sisi sama",
+          "putusan": "Salah",
+          "alasan": "Salah:hasil kali tidak menentukan rasio."
+        }
+      ]
+    },
+    {
+      "kode": 1702,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Merekonstruksi pembuktian kebalikan teorema perbandingan menggunakan sudut bersama dan SAS.",
+      "buktiKonseptual": "SAS kesebangunan dengan sudut A bersama lalu sudut sehadap.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Dina benar; sudut A sama dan dua sisi pengapit proporsional memberi kesebangunan",
+          "putusan": "Benar",
+          "alasan": "Benar:rantai pembuktian lengkap."
+        },
+        {
+          "label": "B",
+          "teks": "Beni benar; proporsi tidak pernah membuktikan sejajar",
+          "putusan": "Salah",
+          "alasan": "Salah:proporsi sisi di kedua sinar cukup dengan sudut bersama."
+        },
+        {
+          "label": "C",
+          "teks": "Dina benar karena AD=AE pasti",
+          "putusan": "Salah",
+          "alasan": "Salah:rasio sama tidak mengharuskan AD=AE."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak dapat disimpulkan karena panjang BC tidak ada",
+          "putusan": "Salah",
+          "alasan": "Salah:BC tidak diperlukan untuk membuktikan arah."
+        }
+      ]
+    },
+    {
+      "kode": 1703,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengklasifikasi besaran yang berubah linear,kuadratik,atau tetap dalam perbesaran.",
+      "buktiKonseptual": "Skala panjang2,luas4,sudut tetap.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Rasio keliling besar:kecil2:1",
+          "putusan": "Benar",
+          "alasan": "Benar:keliling linear."
+        },
+        {
+          "label": "B",
+          "teks": "Rasio luas besar:kecil4:1",
+          "putusan": "Benar",
+          "alasan": "Benar:luas kuadratik."
+        },
+        {
+          "label": "C",
+          "teks": "Sudut besar dua kali sudut kecil",
+          "putusan": "Salah",
+          "alasan": "Salah:sudut bersesuaian sama."
+        },
+        {
+          "label": "D",
+          "teks": "Jika satu sisi kecil7 cm,sisi pasangannya14 cm",
+          "putusan": "Benar",
+          "alasan": "Benar:7×2=14."
+        }
+      ]
+    },
+    {
+      "kode": 1704,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengevaluasi kecukupan informasi dan menghindari asumsi korespondensi yang tidak dinyatakan.",
+      "buktiKonseptual": "Satu sisi satu sudut tidak menentukan bentuk atau posisi apit.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Data belum cukup untuk menyimpulkan kongruen",
+          "putusan": "Benar",
+          "alasan": "Benar:masih banyak konfigurasi."
+        },
+        {
+          "label": "B",
+          "teks": "Data belum cukup untuk menyimpulkan sebangun",
+          "putusan": "Benar",
+          "alasan": "Benar:dua sudut lain dapat berbeda."
+        },
+        {
+          "label": "C",
+          "teks": "Jika ditambah dua sisi lain bersesuaian sama,maka SSS memberi kongruen",
+          "putusan": "Benar",
+          "alasan": "Benar:kriteria SSS."
+        },
+        {
+          "label": "D",
+          "teks": "Sudut40° pasti berhadapan dengan sisi10 cm",
+          "putusan": "Salah",
+          "alasan": "Salah:tidak ada informasi insidensi itu."
+        }
+      ]
+    },
+    {
+      "kode": 1705,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menurunkan kriteria kongruensi khusus dari penentuan sisi ketiga,bukan sekadar menghafal nama.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1705,
+          "uraian": "miring kaki",
+          "hasil": 12,
+          "harapan": 12,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "BC=EF=12",
+          "putusan": "Benar",
+          "alasan": "Benar:12²=144."
+        },
+        {
+          "label": "B",
+          "teks": "Kedua segitiga kongruen",
+          "putusan": "Benar",
+          "alasan": "Benar:tiga sisi sama."
+        },
+        {
+          "label": "C",
+          "teks": "Kesamaan sisi miring dan satu kaki cukup dalam kasus siku-siku ini",
+          "putusan": "Benar",
+          "alasan": "Benar:kriteria sisi miring-kaki diturunkan dari Pythagoras."
+        },
+        {
+          "label": "D",
+          "teks": "Kedua segitiga bisa mempunyai sisi ketiga berbeda",
+          "putusan": "Salah",
+          "alasan": "Salah:kaki lain sudah unik12."
+        }
+      ]
+    },
+    {
+      "kode": 1706,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memisahkan efek perbesaran dan rotasi dalam komposisi perubahan bangun.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1706,
+          "uraian": "rotasi dan luas",
+          "hasil": 9,
+          "harapan": 9,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Hasil tetap sebangun dengan asli",
+          "putusan": "Benar",
+          "alasan": "Benar:rotasi mempertahankan kesebangunan."
+        },
+        {
+          "label": "B",
+          "teks": "Faktor panjang3 walaupun orientasi berubah",
+          "putusan": "Benar",
+          "alasan": "Benar:6/2=15/5=3."
+        },
+        {
+          "label": "C",
+          "teks": "Luas hasil9 kali luas asli",
+          "putusan": "Benar",
+          "alasan": "Benar:90/10=9."
+        },
+        {
+          "label": "D",
+          "teks": "Hasil menjadi kongruen asli karena diputar",
+          "putusan": "Salah",
+          "alasan": "Salah:rotasi tidak mengecilkan hasil."
+        }
+      ]
+    },
+    {
+      "kode": 1707,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis peran tiap data dengan menghapus satu syarat dan menilai kekuatan kesimpulan.",
+      "buktiKonseptual": "ASA memberi kongruensi;hapus sisi hanya memberi AA.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "C=F",
+          "putusan": "Benar",
+          "alasan": "Benar:180−A−B sama."
+        },
+        {
+          "label": "B",
+          "teks": "Keduanya kongruen menurut ASA",
+          "putusan": "Benar",
+          "alasan": "Benar:AB diapit A,B."
+        },
+        {
+          "label": "C",
+          "teks": "Keduanya hanya bisa disimpulkan sebangun,bukan kongruen",
+          "putusan": "Salah",
+          "alasan": "Salah:ada sisi bersesuaian sama sehingga kongruen."
+        },
+        {
+          "label": "D",
+          "teks": "Jika AB=DE dihapus,kongruensi tidak lagi dijamin",
+          "putusan": "Benar",
+          "alasan": "Benar:AAA membiarkan ukuran bebas."
+        }
+      ]
+    },
+    {
+      "kode": 1708,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan titik tengah,skala panjang,dan luas bagian komplemen.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1708,
+          "uraian": "luas bagian",
+          "hasil": [
+            0.25,
+            0.75
+          ],
+          "harapan": [
+            0.25,
+            0.75
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "ΔADE sebangun ΔABC dengan faktor1/2",
+          "putusan": "Benar",
+          "alasan": "Benar:dua sisi pengapit dan sudut A memberi SAS."
+        },
+        {
+          "label": "B",
+          "teks": "DE=BC/2",
+          "putusan": "Benar",
+          "alasan": "Benar:sisi bersesuaian berskala1/2."
+        },
+        {
+          "label": "C",
+          "teks": "Luas ADE setengah luas ABC",
+          "putusan": "Salah",
+          "alasan": "Salah:luas seperempat."
+        },
+        {
+          "label": "D",
+          "teks": "Luas trapesium DBCE adalah3/4 luas ABC",
+          "putusan": "Benar",
+          "alasan": "Benar:1−1/4=3/4."
+        }
+      ]
+    },
+    {
+      "kode": 1709,
+      "type": "Kategori",
+      "kunci": [
+        "Salah",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menguji implikasi umum dengan contoh penyangkal lalu menemukan syarat tambahan yang mencukupi.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1709,
+          "uraian": "keliling penyangkal",
+          "hasil": [
+            12,
+            12,
+            true
+          ],
+          "harapan": [
+            12,
+            12,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Keduanya pasti kongruen",
+          "putusan": "Salah",
+          "alasan": "Salah:keliling tidak menentukan semua sisi."
+        },
+        {
+          "label": "B",
+          "teks": "Keduanya pasti sebangun",
+          "putusan": "Salah",
+          "alasan": "Salah:rasio sisi dapat berbeda."
+        },
+        {
+          "label": "C",
+          "teks": "Jika juga sebangun,maka kongruen",
+          "putusan": "Benar",
+          "alasan": "Benar:faktor skala dipaksa1."
+        },
+        {
+          "label": "D",
+          "teks": "Contoh sisi3,4,5 dan2,5,5 membantah klaim kongruensi umum",
+          "putusan": "Benar",
+          "alasan": "Benar:kedua tripel valid dan keliling12,tetapi sisi berbeda."
+        }
+      ]
+    },
+    {
+      "kode": 1710,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan selisih relatif panjang dari selisih relatif luas serta menentukan acuan persentase.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1710,
+          "uraian": "selisih luas",
+          "hasil": [
+            72,
+            128
+          ],
+          "harapan": [
+            72,
+            128
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Luas kecil9/25 dari luas besar",
+          "putusan": "Benar",
+          "alasan": "Benar:(3/5)²=9/25."
+        },
+        {
+          "label": "B",
+          "teks": "Selisih luas16/25 dari luas besar",
+          "putusan": "Benar",
+          "alasan": "Benar:25/25−9/25=16/25."
+        },
+        {
+          "label": "C",
+          "teks": "Selisih luas2/5 dari luas besar",
+          "putusan": "Salah",
+          "alasan": "Salah:2/5 adalah selisih relatif panjang,bukan luas."
+        },
+        {
+          "label": "D",
+          "teks": "Jika luas besar200,maka selisih luas128",
+          "putusan": "Benar",
+          "alasan": "Benar:200−72=128."
+        }
+      ]
+    },
+    {
+      "kode": 1711,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menganalisis rasio bagian terhadap sisa melalui total,akar skala,dan pengurangan panjang.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1711,
+          "uraian": "rasio ruas dari luas",
+          "hasil": [
+            0.6666666666666666,
+            1.9999999999999998
+          ],
+          "harapan": [
+            0.6666666666666666,
+            2
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "AD:DB=2:1;luas kecil:total4:9 memberi panjang2:3",
+          "putusan": "Benar",
+          "alasan": "Benar:dua tahap total dan akar lalu selisih."
+        },
+        {
+          "label": "B",
+          "teks": "AD:DB=4:5;rasio luas langsung menjadi panjang",
+          "putusan": "Salah",
+          "alasan": "Salah:luas tidak linear terhadap panjang."
+        },
+        {
+          "label": "C",
+          "teks": "AD:DB=2:√5;akar masing-masing luas bagian memberi sisi sisa",
+          "putusan": "Salah",
+          "alasan": "Salah:trapesium bukan segitiga sebangun yang dapat diakar langsung."
+        },
+        {
+          "label": "D",
+          "teks": "AD:DB=4:9;gunakan luas total saja",
+          "putusan": "Salah",
+          "alasan": "Salah:4:9 masih rasio luas,bukan AD:DB."
+        }
+      ]
+    },
+    {
+      "kode": 1712,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menjelaskan ambiguitas SSA melalui tinggi,perpotongan lingkaran,dan pemeriksaan dua solusi positif.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1712,
+          "uraian": "SSA dua solusi positif",
+          "hasil": [
+            true,
+            true,
+            true
+          ],
+          "harapan": [
+            true,
+            true,
+            true
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Tinggi dari A ke garis BC=5<AC8<AB10,sehingga lingkaran pusat A radius8 memotong sinar BC dua kali",
+          "putusan": "Benar",
+          "alasan": "Benar:tinggi5 dan proyeksi5√3 menghasilkan dua perpotongan positif."
+        },
+        {
+          "label": "B",
+          "teks": "AB+AC=18 sehingga ada18 segitiga",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlah panjang tidak menghitung konfigurasi."
+        },
+        {
+          "label": "C",
+          "teks": "Karena30° lancip,semua data SSA pasti ambigu",
+          "putusan": "Salah",
+          "alasan": "Salah:SSA lancip tidak selalu ambigu;bergantung hubungan sisi dan tinggi."
+        },
+        {
+          "label": "D",
+          "teks": "AC<AB sehingga tidak ada segitiga",
+          "putusan": "Salah",
+          "alasan": "Salah:5<8<10 justru memungkinkan dua solusi."
+        }
+      ]
+    },
+    {
+      "kode": 1713,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengoptimalkan faktor skala dengan dua kendala cakupan dan membedakan menutup dari sekadar memuat.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1713,
+          "uraian": "cover minimum",
+          "hasil": [
+            1.6666666666666667,
+            5
+          ],
+          "harapan": [
+            1.6666666666666667,
+            5
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Faktor itu kurang;minimum20/12=5/3,hasil20×30 lalu pangkas5 cm pada arah panjang",
+          "putusan": "Benar",
+          "alasan": "Benar:memenuhi dua kendala minimum."
+        },
+        {
+          "label": "B",
+          "teks": "Faktor25/18 cukup karena panjang tepat25",
+          "putusan": "Salah",
+          "alasan": "Salah:sisi pendek belum20."
+        },
+        {
+          "label": "C",
+          "teks": "Minimum faktor2 agar kedua sisi lebih besar",
+          "putusan": "Salah",
+          "alasan": "Salah:2 memenuhi tetapi bukan minimum."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak mungkin menutupi karena rasio berbeda meskipun boleh dipangkas",
+          "putusan": "Salah",
+          "alasan": "Salah:pemangkasan mengatasi perbedaan rasio."
+        }
+      ]
+    },
+    {
+      "kode": 1714,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Merekonstruksi kesebangunan pada segitiga berhadapan dan menolak transfer sifat dari keluarga bangun lain.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1714,
+          "uraian": "rasio diagonal",
+          "hasil": 0.4,
+          "harapan": 0.4,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "ΔAOB sebangun ΔCOD dari sudut berlawanan dan sejajar,sehingga AO:OC=6:15=2:5",
+          "putusan": "Benar",
+          "alasan": "Benar:AA menentukan proporsi diagonal."
+        },
+        {
+          "label": "B",
+          "teks": "Diagonal selalu saling membagi dua,sehingga1:1",
+          "putusan": "Salah",
+          "alasan": "Salah:sifat membagi dua berlaku jajargenjang,bukan trapesium umum."
+        },
+        {
+          "label": "C",
+          "teks": "AO:OC=√(6:15) karena semua rasio harus diakar",
+          "putusan": "Salah",
+          "alasan": "Salah:6:15 sudah rasio panjang."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak cukup sebab tinggi trapesium tidak diketahui",
+          "putusan": "Salah",
+          "alasan": "Salah:tinggi tidak dibutuhkan untuk rasio ini."
+        }
+      ]
+    },
+    {
+      "kode": 1715,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengaudit rantai bukti kongruensi menuju tegak lurus dan memastikan tidak ada penalaran melingkar.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1715,
+          "uraian": "sudut sama pelurus",
+          "hasil": 90,
+          "harapan": 90,
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Sah;SSS memberi ADB=ADC,keduanya berpelurus sehingga masing-masing90°",
+          "putusan": "Benar",
+          "alasan": "Benar:bukti tidak melingkar."
+        },
+        {
+          "label": "B",
+          "teks": "Tidak sah karena sisi bersama tidak boleh dipakai",
+          "putusan": "Salah",
+          "alasan": "Salah:kesamaan refleksif sisi sah."
+        },
+        {
+          "label": "C",
+          "teks": "Sah tetapi sudut sama itu masing-masing60°",
+          "putusan": "Salah",
+          "alasan": "Salah:jumlahnya harus180 bukan120."
+        },
+        {
+          "label": "D",
+          "teks": "Tidak sah karena harus mengasumsikan AD tegak lurus dahulu",
+          "putusan": "Salah",
+          "alasan": "Salah:SSS cukup sebelum mengetahui sudut."
+        }
+      ]
+    },
+    {
+      "kode": 1716,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Memvalidasi target luas dari rasio keliling serta membedakan alasan sah dari kecocokan aritmetis.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1716,
+          "uraian": "luas dari keliling",
+          "hasil": [
+            75.00000000000001,
+            48.000000000000014
+          ],
+          "harapan": [
+            75,
+            48
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Benar;skala5/3,luas besar75,selisih48",
+          "putusan": "Benar",
+          "alasan": "Benar:menggunakan kuadrat skala."
+        },
+        {
+          "label": "B",
+          "teks": "Salah;luas besar45,selisih18",
+          "putusan": "Salah",
+          "alasan": "Salah:mengalikan luas dengan faktor panjang."
+        },
+        {
+          "label": "C",
+          "teks": "Benar;selisih keliling12 dikali4 selalu memberi selisih luas",
+          "putusan": "Salah",
+          "alasan": "Salah:hasil48 kebetulan tanpa prinsip dimensi yang sah."
+        },
+        {
+          "label": "D",
+          "teks": "Salah;luas besar125 karena skala dipangkatkan tiga",
+          "putusan": "Salah",
+          "alasan": "Salah:volume memakai pangkat tiga,bukan luas."
+        }
+      ]
+    },
+    {
+      "kode": 1717,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Melacak korespondensi pada tiga segitiga dengan orientasi berbeda untuk menurunkan identitas produk.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1717,
+          "uraian": "uji identitas tinggi pada3-4-5",
+          "hasil": [
+            0,
+            0,
+            -8.881784197001252e-16
+          ],
+          "harapan": [
+            0,
+            0,
+            0
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "AC²=AB×AD",
+          "putusan": "Benar",
+          "alasan": "Benar:AC/AB=AD/AC."
+        },
+        {
+          "label": "B",
+          "teks": "BC²=AB×BD",
+          "putusan": "Benar",
+          "alasan": "Benar:BC/AB=BD/BC."
+        },
+        {
+          "label": "C",
+          "teks": "CD²=AD×BD",
+          "putusan": "Benar",
+          "alasan": "Benar:perkalian silang rasio tinggi."
+        },
+        {
+          "label": "D",
+          "teks": "CD=AD+BD",
+          "putusan": "Salah",
+          "alasan": "Salah:AD+BD=AB sisi miring,lebih panjang tinggi."
+        }
+      ]
+    },
+    {
+      "kode": 1718,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membuktikan klaim bersyarat secara simbolik dan menilai pentingnya syarat lewat contoh penyangkal.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1718,
+          "uraian": "contoh luas sama",
+          "hasil": [
+            12,
+            12,
+            false
+          ],
+          "harapan": [
+            12,
+            12,
+            false
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Jika faktor panjang k>0,maka k²=1 sehingga k=1",
+          "putusan": "Benar",
+          "alasan": "Benar:faktor panjang positif menolak−1."
+        },
+        {
+          "label": "B",
+          "teks": "Segitiga siku-siku berkaki3 dan8 serta4 dan6 sama-sama luas12 tetapi tidak kongruen",
+          "putusan": "Benar",
+          "alasan": "Benar:½×3×8=½×4×6=12,tetapi tripel sisi berbeda."
+        },
+        {
+          "label": "C",
+          "teks": "Kesamaan luas saja memaksa semua sisi sama",
+          "putusan": "Salah",
+          "alasan": "Salah:contoh B menyangkal."
+        },
+        {
+          "label": "D",
+          "teks": "Dengan kesebangunan,sudut sama dan faktor1 memberi sisi bersesuaian sama",
+          "putusan": "Benar",
+          "alasan": "Benar:syarat kongruensi terpenuhi."
+        }
+      ]
+    },
+    {
+      "kode": 1719,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan rasio ruas bagian,sisi bersesuaian,luas kuadrat,dan luas sisa secara konsisten.",
+      "buktiKonseptual": null,
+      "rekalkulasi": [
+        {
+          "kode": 1719,
+          "uraian": "rasio lengkap",
+          "hasil": [
+            0.16000000000000003,
+            0.84,
+            15
+          ],
+          "harapan": [
+            0.16,
+            0.84,
+            15
+          ],
+          "lulus": true
+        }
+      ],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Luas ADE:luas ABC=4:25",
+          "putusan": "Benar",
+          "alasan": "Benar:(2/5)²=4/25."
+        },
+        {
+          "label": "B",
+          "teks": "Luas DBCE:luas ABC=21:25",
+          "putusan": "Benar",
+          "alasan": "Benar:1−4/25=21/25."
+        },
+        {
+          "label": "C",
+          "teks": "Luas ADE:luas DBCE=2:3",
+          "putusan": "Salah",
+          "alasan": "Salah:4:21 adalah rasio luas bagian."
+        },
+        {
+          "label": "D",
+          "teks": "Jika DE=6 maka BC=15",
+          "putusan": "Benar",
+          "alasan": "Benar:skala besar/kecil5/2."
+        }
+      ]
+    },
+    {
+      "kode": 1720,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengaudit ketergantungan kriteria pada posisi sudut dan membedakan akibat dari syarat pembuktian.",
+      "buktiKonseptual": "SAS memerlukan sudut apit;luas sama adalah konsekuensi bukan konvers umum.",
+      "rekalkulasi": [],
+      "opsi": [
+        {
+          "label": "A",
+          "teks": "Kongruensi sah karena sudut yang sama diapit dua sisi yang sama",
+          "putusan": "Benar",
+          "alasan": "Benar:syarat SAS tepat."
+        },
+        {
+          "label": "B",
+          "teks": "BC=EF mengikuti kongruensi",
+          "putusan": "Benar",
+          "alasan": "Benar:sisi ketiga bersesuaian."
+        },
+        {
+          "label": "C",
+          "teks": "Jika sudut60° diganti menjadi informasi ∠B=∠E saja,kriteria SAS yang sama tetap langsung berlaku",
+          "putusan": "Salah",
+          "alasan": "Salah:posisi sudut berubah menjadi bukan apit."
+        },
+        {
+          "label": "D",
+          "teks": "Kesamaan luas kedua segitiga mengikuti kongruensi,tetapi kesamaan luas saja bukan pengganti SAS",
+          "putusan": "Benar",
+          "alasan": "Benar:kongruensi menjaga luas,konversnya tidak umum."
+        }
+      ]
+    }
+  ],
+  "batasan": [
+    "Telaah matematis dan pedagogis oleh penyusun,belum editor independen.",
+    "Rekalkulasi mencakup data numerik atau contoh uji,bukan pembuktian formal otomatis semua klaim universal.",
+    "Tidak ada klaim lolos uji plagiarisme seluruh internet;referensi hanya konsep.",
+    "Kemiripan konsep dasar masih ada antarbutir;signature unik bukan bukti keragaman empiris.",
+    "Tidak membaca workbook lama atau math.mjs;tidak mengubah app/server."
+  ],
+  "kesalahan": []
+}

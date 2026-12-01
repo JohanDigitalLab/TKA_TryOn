@@ -1,0 +1,2151 @@
+{
+  "tanggal": "2026-12-01",
+  "berkas": "part3-sebab.json",
+  "cakupan": "Audit internal penulis, bukan penilaian independen atau uji empiris siswa.",
+  "ringkasan": {
+    "jumlah_soal": 40,
+    "jumlah_opsi": 160,
+    "jumlah_hots_substantif": 30,
+    "jumlah_mudah_nonhots": 10,
+    "distribusi": {
+      "MUDAH": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      },
+      "SEDANG": {
+        "PG_TUNGGAL": 12,
+        "PGK_MA": 4,
+        "PGK_KATEGORI": 4
+      },
+      "SULIT": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    },
+    "revisi_diterapkan": [
+      24
+    ]
+  },
+  "metode": [
+    "Membaca panduan dan schema group1/group2 tanpa menggunakan isi sebagai soal.",
+    "Mengambil dan membaca contoh web sebelum penulisan; bukti di references3-sebab.json.",
+    "Menelaah setiap stimulus, kunci, pembahasan dan keempat opsi beserta bukti spesifik.",
+    "Memeriksa 30 soal sedang/sulit untuk operasi analisis atau evaluasi yang melampaui pengambilan kalimat.",
+    "Validasi mesin: parse JSON, exact fields, jumlah, distribusi, tipe kunci, label kategori, clue kurang dari 100 kata, keunikan stimulus dan tidak ada stimulus atau pertanyaan identik group1/group2."
+  ],
+  "batas_validasi": "Pemeriksaan identik otomatis tidak membuktikan keunikan semantik seluruh internet; orisinalitas juga ditelaah secara internal. Tidak menjalankan aplikasi, mengubah database, workbook, atau generator.",
+  "variasi_ma": [
+    {
+      "nomor": 7,
+      "jumlah_benar": 2
+    },
+    {
+      "nomor": 8,
+      "jumlah_benar": 3
+    },
+    {
+      "nomor": 23,
+      "jumlah_benar": 2
+    },
+    {
+      "nomor": 24,
+      "jumlah_benar": 3
+    },
+    {
+      "nomor": 25,
+      "jumlah_benar": 2
+    },
+    {
+      "nomor": 26,
+      "jumlah_benar": 3
+    },
+    {
+      "nomor": 37,
+      "jumlah_benar": 3
+    },
+    {
+      "nomor": 38,
+      "jumlah_benar": 2
+    }
+  ],
+  "variasi_kategori": [
+    {
+      "nomor": 9,
+      "rasio": "1:3"
+    },
+    {
+      "nomor": 10,
+      "rasio": "3:1"
+    },
+    {
+      "nomor": 27,
+      "rasio": "1:3"
+    },
+    {
+      "nomor": 28,
+      "rasio": "3:1"
+    },
+    {
+      "nomor": 29,
+      "rasio": "2:2"
+    },
+    {
+      "nomor": 30,
+      "rasio": "2:2"
+    },
+    {
+      "nomor": 39,
+      "rasio": "2:2"
+    },
+    {
+      "nomor": 40,
+      "rasio": "3:1"
+    }
+  ],
+  "audit_individual": [
+    {
+      "nomor": 1,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "B",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Ban bocor cukup menjadi sebab perubahan angkutan; tanpa klaim HOTS.",
+      "bukti_spesifik": "Udara yang keluar dari lubang menandakan ban bocor. Keadaan itu membuat Sinta meminta jemputan untuk menggantikan sepeda.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; menyimpulkan satu hubungan sebab-akibat yang dekat dan sederhana.",
+        "telaah": "Hubungan lubang ban dan permintaan jemputan cukup dipahami melalui satu inferensi lokal; tingkat C2, bukan HOTS.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kue yang dibuatnya belum matang.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Teks tidak menyebut masalah kematangan kue.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ban sepedanya bocor.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Lubang yang mengeluarkan udara menjelaskan perubahan alat angkut.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Bibinya melarangnya bersepeda.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada larangan dari bibi; Sinta sendiri meminta dijemput.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Teras rumahnya sedang diperbaiki.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Teras hanya tempat menyimpan sepeda, bukan penyebab keputusan.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 2,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Tiga tahap pita konsisten; tidak tertukar dengan tahap mengepel.",
+      "bukti_spesifik": "Pita telah dipasang ketika siswa datang. Siswa menunggu sampai pita diangkat, lalu melanjutkan perjalanan.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; mengurutkan tiga kejadian yang disajikan secara kronologis.",
+        "telaah": "Tidak ada lompatan waktu atau bukti yang bertentangan. Siswa hanya memahami alur maju sederhana pada C2.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Siswa berjalan, pita diangkat, siswa berhenti.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Siswa berhenti sebelum melanjutkan berjalan, bukan sesudahnya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pita diangkat, lantai dipel, siswa berhenti.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pengepelan mendahului pemasangan dan pengangkatan pita.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Siswa berhenti, pita dipasang, lantai dipel.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pita sudah ada ketika siswa berhenti.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pita dipasang, siswa berhenti, pita diangkat.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Urutan pemasangan, penantian, dan pengangkatan mengikuti teks.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 3,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "A",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Angin dan tempat terlindung mendukung sebab pindah; makanan tidak diasumsikan.",
+      "bukti_spesifik": "Landak mencari tempat terlindung setelah daun sarangnya berulang kali diterbangkan angin.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; memahami masalah dan tindakan penyelesaiannya secara langsung.",
+        "telaah": "Sebab perpindahan tersaji jelas melalui masalah angin dan ciri tempat baru; tidak memerlukan evaluasi alternatif.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Daun sarang terus diterbangkan angin.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kejadian berulang ini langsung mendahului dan menjelaskan perpindahan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Celah batu dipenuhi makanan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada keterangan makanan di celah batu.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pohon tempatnya tinggal ditebang.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pohon tidak dikisahkan ditebang.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Ia hendak mendekati sungai.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Sungai tidak menjadi tujuan dalam cerita.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 4,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "C",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Dua tahap dingin dan kering dibedakan; pengeringan menjadi tahap perantara.",
+      "bukti_spesifik": "Tabung yang selesai dicuci diletakkan di rak pengering sebelum disimpan ke lemari pada pagi berikutnya.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; mengenali tahap dalam urutan kegiatan yang eksplisit.",
+        "telaah": "Tahap pengeringan ditemukan langsung dari alur maju; operasi pemahaman C2.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Memulai percobaan baru.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada percobaan baru dalam urutan perawatan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menunggu tabung panas kembali.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Menunggu dingin terjadi sebelum pencucian, bukan menunggu panas sesudahnya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengeringkan tabung di rak.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Rak pengering menjadi tahap antara pencucian dan penyimpanan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Memindahkan lemari laboratorium.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Yang dipindahkan tabung, bukan lemari.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 5,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "B",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Kerusakan koleksi menjelaskan prosedur baru; bukan penolakan seluruh donasi.",
+      "bukti_spesifik": "Pengalaman kerusakan akibat buku lembap mendasari pemeriksaan dan penganginan sebelum penempatan di rak.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; memahami alasan perubahan prosedur yang dijelaskan narasumber.",
+        "telaah": "Perubahan prosedur memiliki alasan eksplisit; soal tidak menuntut pengujian penyebab yang bersaing.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Agar semua sumbangan dapat ditolak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pemeriksaan bukan penolakan seluruh sumbangan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Agar buku lembap tidak merusak koleksi lain.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pencegahan kerusakan sesuai masalah yang disebut pengelola.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Agar rak selalu tampak kosong.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Rak kosong tidak menjadi tujuan prosedur.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Agar penyumbang membeli rak baru.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pembelian rak oleh penyumbang tidak dibahas.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 6,
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Kabut menunda keberangkatan tanpa membuktikan perubahan jumlah peserta.",
+      "bukti_spesifik": "Pemandu menunggu pandangan membaik sehingga keberangkatan tertunda, bukan dibatalkan atau diubah tujuannya.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; mengenali akibat langsung kondisi pandangan jalan.",
+        "telaah": "Siswa menghubungkan kondisi dan tindakan yang berurutan secara langsung; tingkat C2.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jumlah peserta langsung berkurang.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pemeriksaan jumlah tidak berarti peserta berkurang.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rombongan mengganti pemandu.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pemandu yang sama tetap memimpin.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tujuan perjalanan dipindah ke pantai.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada pemindahan tujuan ke pantai.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Waktu keberangkatan ditunda.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Penundaan disebut sebagai respons terhadap kabut.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 7,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "A,C",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Arah sebab genting ke air tidak dibalik; tepat dua jawaban benar.",
+      "bukti_spesifik": "Retaknya genting menjadi jalan masuk air. Meja yang basah kemudian dipindah ke sudut kering sebagai respons terhadap masalah.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; memilih dua hubungan langsung dalam kejadian rumah tangga sederhana.",
+        "telaah": "Menyeleksi sebab dan akibat eksplisit belum memerlukan analisis kompleks; secara jujur C2.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Genting retak memungkinkan air hujan masuk.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Keretakan genting dihubungkan langsung dengan masuknya hujan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Meja digeser menyebabkan genting retak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Genting retak lebih dahulu; penggeseran meja merupakan akibat, bukan penyebabnya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Meja yang terkena air mendorong pemindahan tempat belajar.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Sudut kering dipilih setelah meja terkena air.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Buku di dalam kotak menyebabkan hujan turun.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Penyimpanan buku tidak menimbulkan cuaca hujan.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 8,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": "B,C,D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Penurunan dan penjahitan mendahului pemasangan; tepat tiga benar.",
+      "bukti_spesifik": "Panitia menurunkan layar untuk menjahitnya, lalu memasang kembali. Rangkaian perbaikan menunda dimulainya pertunjukan.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; memahami urutan tindakan dan akibat yang dinyatakan dalam berita.",
+        "telaah": "Ketiga jawaban benar merupakan parafrasa rangkaian eksplisit; level C2, bukan HOTS.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pertunjukan dimulai sebelum layar diperbaiki.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Teks menyatakan pertunjukan terlambat karena perbaikan, bukan berlangsung lebih dahulu.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Layar diturunkan sebelum dijahit.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Penurunan layar mendahului penjahitan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Layar dipasang kembali setelah dijahit.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pemasangan ulang dilakukan setelah penjahitan selesai.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Perbaikan layar membuat pertunjukan terlambat dimulai.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Keterlambatan sepuluh menit dihubungkan dengan perbaikan.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 9,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Pagar terbuka menjadi pemicu; kategori sesuai hanya B.",
+      "bukti_spesifik": "Pagar yang terlepas memungkinkan kambing masuk dan merusak bibit. Pengikatan pagar serta pemindahan bibit terjadi sebagai tindakan sesudahnya.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; mengelompokkan pernyataan berdasarkan urutan dan sebab langsung.",
+        "telaah": "Klasifikasi hanya membutuhkan pemahaman alur maju yang singkat; rasio kategori 1:3 tidak menjadikan soal HOTS.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Bibit dipindahkan sebelum kambing masuk.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Pemindahan berada di akhir, bukan sebelum kedatangan kambing.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pagar terlepas memberi jalan bagi kambing.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Celah pagar menjadi jalan masuk kambing menurut teks.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kambing memakan daun setelah pagar diikat kembali.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Daun dimakan sebelum pemilik mengikat pagar.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pemindahan bibit menyebabkan pagar terlepas.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Pagar sudah terlepas sebelum bibit dipindahkan; arah sebabnya terbalik.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 10,
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C2",
+      "kunci_terverifikasi": {
+        "A": "Sesuai",
+        "B": "Tidak sesuai",
+        "C": "Sesuai",
+        "D": "Sesuai"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Pengeringan daun dan lem terpisah; kategori sesuai A,C,D.",
+      "bukti_spesifik": "Daun dikeringkan setelah dicuci, baru direkatkan. Sesudah itu lem juga perlu kering sebelum kartu dimasukkan ke amplop.",
+      "penilaian_hots": {
+        "hots": false,
+        "operasi": "Bukan HOTS; memahami dua tahap pengeringan dan tujuan eksplisitnya.",
+        "telaah": "Penerapan kategori pada urutan tertulis masih C2; tidak ada sebab alternatif yang harus ditimbang.",
+        "bukan_retrieval": false
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pencucian daun mendahului pengeringan daun.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Daun dicuci lebih dahulu sebelum ditekan sampai kering.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Perekatan daun dilakukan sebelum daun dicuci.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Perekatan justru mengikuti pencucian dan pengeringan daun.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kartu dimasukkan ke amplop sesudah lem kering.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Pengeringan lem menjadi syarat sebelum pengamplopan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menunggu lem kering mencegah kartu menempel pada amplop.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Petunjuk menyebut pencegahan kartu menempel sebagai alasannya.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 11,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "C",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Kilas balik menjelaskan bantuan dan terima kasih, bukan jaminan kemenangan.",
+      "bukti_spesifik": "Tanpa kilas balik, tindakan mencari penjaga tampak terpisah dari kemenangan. Informasi alat pinjaman dan perbaikan menjelaskan utang bantuan Raka, tetapi tidak membuktikan bantuan itu sendirian menjamin kemenangan.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengintegrasikan kilas balik dan adegan kini untuk menganalisis fungsi bantuan sebagai penghubung kerusakan, perbaikan, dan keikutsertaan lomba.",
+        "telaah": "Jawaban menuntut analisis fungsi sisipan waktu terhadap adegan pembuka, bukan sekadar menyebut siapa meminjamkan alat. Klaim kemenangan tidak digeneralisasi menjadi akibat pasti bantuan.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Bagian itu membuktikan penjaga sekolah membuat seluruh miniatur.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Raka sendiri bekerja memperbaiki; penjaga menyediakan akses dan alat, bukan membuat seluruh karya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Bagian itu mengubah pengembalian alat menjadi penyebab miniatur patah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Penjepit dikembalikan sesudah lomba; kerusakan terjadi tiga hari sebelumnya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Bagian itu menjelaskan bahwa pencarian penjaga berkaitan dengan bantuan yang memungkinkan Raka melanjutkan lomba.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menghubungkan dua waktu serta fungsi bantuan dalam mempertahankan keikutsertaan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Bagian itu menunjukkan kemenangan terjadi sebelum kerusakan miniatur.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kilas balik menunjukkan kerusakan mendahului kemenangan, bukan sebaliknya.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 12,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "A",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Akses mobil berbeda dari motor; pembanding motor tidak mengisolasi tarif.",
+      "bukti_spesifik": "Tarif mungkin berpengaruh, tetapi mobil juga mengalami hambatan akses. Data yang tersedia belum memisahkan pengaruh keduanya sehingga kata satu-satunya tidak dapat dipertahankan.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi atribusi sebab tunggal dengan menimbang penjelasan alternatif yang berubah pada waktu sama serta perbedaan akses kendaraan.",
+        "telaah": "Siswa harus menguji kekuatan klaim kausal dan kesetaraan pembanding mobil–motor; menemukan angka penurunan saja tidak cukup.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Simpulan terlalu pasti karena penutupan jembatan juga dapat memengaruhi kedatangan mobil.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Penutupan jembatan merupakan sebab alternatif yang relevan bagi mobil.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Simpulan pasti benar karena tarif berubah sebelum pencatatan berakhir.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Urutan waktu tidak memisahkan pengaruh tarif dari hambatan perjalanan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Simpulan pasti salah karena biaya tidak pernah memengaruhi perjalanan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Menolak kemungkinan pengaruh biaya secara mutlak juga tidak didukung.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Simpulan menjadi pasti benar jika jumlah motor tidak berubah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Motor memiliki jalur alternatif berbeda sehingga bukan pembanding yang menghapus masalah akses mobil.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 13,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Pesan sebelum permainan mengurangi dugaan sabotase; tidak memastikan seluruh motif batin.",
+      "bukti_spesifik": "Permintaan salinan sudah dibuat sebelum permainan. Bersama peta yang luntur, bukti itu lebih mendukung adanya kendala peta daripada rencana membuat Mira gagal, sehingga perubahan sikapnya masuk akal.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Menganalisis kontradiksi antara tuduhan motif dan jejak tindakan sebelum konflik untuk menjelaskan perubahan interaksi tokoh.",
+        "telaah": "Soal menuntut revisi penjelasan sebab konflik berdasarkan bukti yang membatasi tuduhan; bukan mengambil kalimat dialog secara literal.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kedatangan panitia membuktikan Mira memang ingin gagal.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Panitia datang memenuhi permintaan salinan, tidak mengungkap keinginan Mira untuk gagal.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Tinta luntur membuktikan Danu sengaja merusak peta.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kerusakan menunjukkan kondisi peta, bukan kesengajaan Danu.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ajakan berangkat membuat pesan lama Danu baru terkirim.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pesan sudah terkirim sebelum ajakan; pilihan membalik urutan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pesan sebelum permainan melemahkan dugaan sabotase sehingga Mira meninjau tuduhannya.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menggabungkan waktu pesan, kondisi peta, dan pelunakan sikap Mira.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 14,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "B",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Biaya telah selesai; tulisan terakhir adalah penghambat halaman dan penerimaan pesanan.",
+      "bukti_spesifik": "Biaya telah disetujui dan waktu percetakan tersedia. Satu tulisan belum selesai disunting menghalangi penetapan jumlah halaman, padahal jumlah halaman menjadi syarat penerimaan pesanan.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Menganalisis jaringan prasyarat untuk menemukan penghambat yang tersisa dan urutan tindakan yang dapat mengatasinya.",
+        "telaah": "Jawaban diperoleh dari pemetaan syarat berantai dan status tiap syarat, bukan pengulangan langkah prosedur tunggal.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Meminta persetujuan biaya kedua tanpa menyelesaikan tulisan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Persetujuan biaya sudah diperoleh; pengulangan tidak mengatasi halaman yang belum pasti.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menyelesaikan penyuntingan terakhir lalu menetapkan jumlah halaman.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mengatasi penghambat awal dan langsung menghasilkan syarat pesanan yang masih kurang.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengirim tulisan mentah karena percetakan mempunyai waktu kosong.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Jadwal kosong tidak menghapus persyaratan jumlah halaman.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mengumumkan tanggal peluncuran sebelum jumlah halaman ditentukan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pengumuman peluncuran tidak menyelesaikan ketergantungan penyuntingan–halaman–pesanan.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 15,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "C",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Kunjungan tetap saat retakan ditutup memberi pembanding relevan; tuduhan tidak terbukti.",
+      "bukti_spesifik": "Tanah basah di bawah retakan menunjukkan jalur kehilangan air. Setelah retakan ditambal, kehilangan berhenti meskipun pengunjung yang dituduh tetap datang. Bukti ini lebih kuat untuk kebocoran.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Membandingkan dua penjelasan melalui petunjuk fisik dan perubahan hasil setelah satu kondisi diubah sementara kunjungan tetap berlangsung.",
+        "telaah": "Siswa menguji tuduhan melalui pembanding yang mempertahankan kunjungan tetapi mengubah kebocoran; ini analisis kausal C4.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pengunjung terakhir selalu bertanggung jawab atas barang yang hilang.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Urutan menjadi pengunjung terakhir tidak membuktikan tindakan menghabiskan air.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kura-kura berhenti minum sehingga retakan menutup sendiri.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Retakan ditambal, bukan menutup sendiri akibat perilaku minum.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kebocoran lebih didukung sebagai penyebab berkurangnya air daripada tuduhan berdasarkan pengunjung terakhir.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menyatukan bukti tanah basah dengan perbandingan sebelum dan sesudah penambalan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kunjungan Kura-kura menimbulkan tanah basah hanya setelah penambalan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tanah basah ditemukan sebelum penambalan, bukan baru sesudahnya.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 16,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "A",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Belum tiba berbeda dari belum dijahit; catatan penyerahan dan foto saling menguatkan.",
+      "bukti_spesifik": "Kostum belum diterima tidak sama dengan kostum belum dijahit. Penyerahan pukul 08.00 serta foto dengan label sesuai mengalihkan penjelasan keterlambatan ke tahap pengantaran.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi simpulan dari akibat akhir dengan menyilangkan catatan waktu dan bukti tahap perantara dalam rantai pengiriman.",
+        "telaah": "Siswa tidak hanya mengurutkan jam, tetapi menilai lompatan sebab dari belum tiba ke belum selesai serta memperbaikinya berdasarkan dua sumber.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Keterlambatan tiba tidak membuktikan jahitan belum selesai; bukti penyerahan dan pengalihan jalan menunjukkan hambatan pengiriman.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memisahkan tahap produksi dan pengiriman serta menimbang bukti waktu penyerahan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Penjahit baru selesai setelah kurir memotret paket pukul 11.00.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Foto pukul 11.00 menunjukkan posisi paket, bukan waktu selesainya jahitan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Foto paket membuktikan panitia salah menulis alamat, meskipun label sesuai.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Label sesuai tidak mendukung dugaan kesalahan alamat.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kostum yang belum tiba pasti belum pernah diserahkan kepada kurir.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pernyataan bertentangan dengan catatan dan waktu penyerahan pada label.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 17,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Adegan pembuka dan penutup sama; urutan kausal bukan dua pengembalian.",
+      "bukti_spesifik": "Kesalahan pencatatan mendahului pemberian medali. Hana kemudian melihat rekaman yang memicu pemeriksaan dan pengembalian. Pembuka dan penutup menggambarkan kejadian pengembalian yang sama, bukan dua kali pengembalian.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Merekonstruksi alur campuran dengan mempertahankan ketergantungan kesalahan pencatatan, pemberian medali, penemuan bukti, dan pengembalian.",
+        "telaah": "Rekonstruksi menuntut pelepasan urutan penyajian dari urutan sebab serta pengenalan adegan bingkai yang sama; bukan alur maju literal.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Medali dikembalikan → pencatat salah → rekaman diperiksa → medali diterima.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Menempatkan akibat pengembalian sebelum pemicunya dan penerimaan medali di akhir.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rekaman diperiksa → medali dikembalikan → pencatat salah → medali diterima.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Rekaman baru dilihat setelah menerima medali, bukan sebelum kesalahan terjadi.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Medali diterima → medali dikembalikan → pencatat salah → rekaman diperiksa.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kesalahan harus mendahului pemberian medali dan pemeriksaan mendahului pengembalian.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pencatat salah → medali diterima → rekaman diperiksa → medali dikembalikan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memenuhi hubungan pemicu, penghargaan keliru, penemuan bukti, dan koreksi.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 18,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "B",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Transfer contoh format bersyarat; tidak dijanjikan menyelesaikan seluruh kesalahan.",
+      "bukti_spesifik": "Di sekolah, kesalahan berkurang setelah contoh ditambahkan sementara petugas dan pemeriksaan tetap. Sanggar memiliki masalah format serupa tanpa antrean panjang, sehingga pengujian contoh lebih beralasan daripada penambahan petugas. Hasilnya tetap perlu diamati.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mentransfer inferensi penyebab kesalahan format ke konteks baru dengan mencocokkan mekanisme dan menolak penjelasan antrean yang tidak sesuai.",
+        "telaah": "Siswa membangun analogi berdasarkan hubungan mekanistik, membatasi kepastian transfer, dan menyingkirkan kesamaan permukaan yang tidak relevan.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menambah petugas terlebih dahulu karena semua kesalahan disebabkan antrean.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Antrean sanggar pendek dan jumlah petugas bukan perubahan yang menghasilkan perbaikan pada uji sekolah.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menguji penambahan contoh tanggal karena kesamaan masalah menunjuk pada kejelasan format, bukan panjang antrean.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mencocokkan jenis kesalahan dan mempertahankan sifat usulan sebagai pengujian, bukan jaminan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menghapus semua kolom tanggal karena contoh pasti menyelesaikan setiap jenis kesalahan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Keberhasilan pada tanggal tidak membuktikan contoh menyelesaikan seluruh kesalahan atau perlunya menghapus kolom.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Memperpanjang antrean agar peserta mempunyai lebih banyak waktu menebak format.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Menambah antrean tidak memperjelas format tanggal.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 19,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "A",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Surat belum dikirim menutup alternatif balasan ibu; perubahan respons ditopang kabar longsor.",
+      "bukti_spesifik": "Kabar kereta tertahan menawarkan penyebab ketidakhadiran yang bukan penolakan ibu. Surat marah disimpan dan air dipanaskan lagi menggambarkan perubahan respons menuju menunggu, bukan hasil balasan surat.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengintegrasikan citraan tindakan dan sisipan waktu untuk menyimpulkan revisi sebab ketidakhadiran serta peralihan respons tokoh.",
+        "telaah": "Makna kausal tidak dinyatakan sebagai kalimat penjelas; pembaca harus menautkan empat petunjuk dan menolak pembalikan sebab.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Informasi tentang hambatan perjalanan mengubah tafsir ketidakhadiran ibu sehingga aku beralih dari menyiapkan kemarahan menjadi melanjutkan penantian.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memadukan informasi longsor, penyimpanan surat, dan pemanasan air sebagai rangkaian perubahan respons.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ibu membaca surat dan membalasnya sehingga aku memanaskan air.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Surat belum pernah diberikan sehingga tidak ada dasar balasan ibu.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Dua cangkir menyebabkan longsor menahan kereta ibu.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Cangkir adalah benda dalam penantian, tidak menyebabkan peristiwa longsor.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Aku mengembalikan surat karena mengetahui ibu sengaja membatalkan kunjungan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kabar menyebut hambatan kereta, bukan pembatalan sengaja.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 20,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "C",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Penayang lokal menghindari login tanpa mengklaim mencegah putus jaringan.",
+      "bukti_spesifik": "Masalah bukan ketiadaan foto, melainkan kewajiban masuk akun melalui jaringan. Penayang lokal menghindari ketergantungan tersebut; kamera baru tidak menyentuh penyebab yang diidentifikasi.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi dua intervensi berdasarkan lokasi hambatan dalam rantai berkas–akses aplikasi–tayangan, bukan berdasarkan kebaruan alat.",
+        "telaah": "Pilihan perlu dinilai terhadap mekanisme kegagalan yang melibatkan dua kondisi, sehingga tidak dapat dijawab hanya dengan mencari alat yang disebut.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Penayang lokal akan membuat jaringan internet tidak pernah putus lagi.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Usul kedua mengurangi dampak jaringan putus, bukan mencegah semua gangguan jaringan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kamera baru selalu menghasilkan berkas yang lebih kecil.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Ukuran berkas atau sifat kamera tidak disebut sebagai penyebab.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Usul itu memutus ketergantungan pembukaan pameran pada masuk akun daring, sementara berkas sudah tersedia.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menunjuk ketergantungan yang benar-benar menghalangi penayangan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Berkas yang disimpan di komputer tidak dapat digunakan untuk pameran.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Berkas lokal tersedia; hambatannya ada pada persyaratan aplikasi.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 21,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Air naik sebelum peringatan; sirene memicu respons warga bukan kenaikan air.",
+      "bukti_spesifik": "Sirene merespons laporan kenaikan air, bukan menyebabkan air naik. Sirene kemudian menjadi tanda yang direspons warga dengan menuju lapangan.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Merekonstruksi arah hubungan sebab dengan menyilangkan kesaksian urutan yang terlihat dan catatan kejadian sebelum sirene.",
+        "telaah": "Siswa membedakan kejadian pemicu, penyampaian informasi, dan respons; perlu koreksi terhadap penalaran sebab terbalik, bukan sekadar membaca jam.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Sirene → air naik → petugas menerima laporan → warga berlari.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kenaikan air tercatat sebelum sirene, sehingga tidak disebabkan sirene.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Warga berlari → sirene → air naik → laporan pengukur.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Warga berlari setelah sirene, bukan memicunya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Laporan pengukur → warga berlari → air naik → sirene.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Air telah melewati batas sebelum laporan dan sirene; susunan ini menempatkannya terlalu akhir.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Air melewati batas → laporan diterima → sirene → warga menuju lapangan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memisahkan penyebab aktivasi peringatan dari akibat peringatan bagi warga.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 22,
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "B",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Kerusakan mendahului pembeli; rekaman menyediakan mekanisme rak sebagai alternatif.",
+      "bukti_spesifik": "Pot jatuh sebelum pembeli datang sehingga jejak pembeli tidak menjelaskan kejatuhan itu. Pelepasan penyangga diikuti kemiringan rak menawarkan rangkaian penyebab yang didukung rekaman.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Menggunakan batas waktu untuk menolak atribusi pelaku dan mengintegrasikan petunjuk struktural rak sebagai penjelasan kausal pengganti.",
+        "telaah": "Menjawab memerlukan eliminasi sebab yang mustahil secara temporal dan pemilihan penjelasan alternatif, bukan sekadar menyebut waktu pot jatuh.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Membuktikan semua jejak berlumpur dibuat oleh pembersih rak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Rekaman tidak memindahkan kepemilikan jejak pembeli kepada pembersih.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menunjukkan pot jatuh mendahului kedatangan pembeli serta mengungkap rangkaian lain yang lebih sesuai sebagai penyebab.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menggabungkan kontradiksi waktu dengan bukti penyangga dan rak miring.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menunjukkan bel pintu pasti tidak berfungsi pada pagi itu.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Bel berbunyi saat pembeli datang; kegagalannya tidak ditunjukkan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Memastikan pembeli memerintahkan pelepasan penyangga.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada bukti hubungan perintah antara pembeli dan pelepasan penyangga.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 23,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "A,C",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Poster dan ongkir berubah serentak; kurang catatan bukan bukti paparan nol.",
+      "bukti_spesifik": "Poster dan ongkos kirim berubah bersamaan. Data belum mengisolasi warna. Membandingkan poster pada kondisi ongkos kirim sama membantu pengujian; kurangnya catatan tautan bukan bukti nihilnya paparan poster.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi atribusi kenaikan pesanan dengan dua perubahan bersamaan dan memilih pembandingan yang mengendalikan penyebab alternatif.",
+        "telaah": "Siswa menilai kecukupan bukti dan rancangan pembandingan; dua pilihan benar menuntut operasi evaluasi, bukan pengambilan informasi tersurat.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Gratis ongkos kirim merupakan penjelasan alternatif yang belum dipisahkan dari perubahan poster.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Promosi ongkos kirim dapat mengubah keputusan membeli dan terjadi bersamaan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Karena pesanan meningkat sesudah poster berubah, pengaruh warna sudah terbukti sendiri.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Hubungan sesudah tidak memisahkan dua perubahan yang bersamaan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Perbandingan poster pada ongkos kirim yang sama akan lebih membantu menguji pengaruh warna.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menahan ongkos kirim tetap mengurangi salah satu penyebab alternatif.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak adanya catatan asal tautan membuktikan poster sama sekali tidak dilihat.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Ketiadaan catatan tidak sama dengan bukti poster tidak dilihat.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 24,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "B,C,D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Revisi memperjelas kelelawar terakhir telah lewat; C tidak lagi bergantung dugaan dari suara saja.",
+      "bukti_spesifik": "Petunjuk siang hari mendahului adegan gua. Kilas balik memberi dasar untuk memaknai pemadaman dan penantian sebagai rangkaian terencana sampai kelelawar lewat, bukan kerusakan senter.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Menganalisis fungsi kilas balik, prasyarat melanjutkan perjalanan, dan akibat penghilangan informasi terhadap pemahaman motif tindakan.",
+        "telaah": "Ketiga analisis memerlukan penghubungan lapisan waktu dan fungsi informasi, termasuk pengujian kontrafaktual penghilangan sisipan.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Penjelasan pemandu terjadi setelah rombongan menyelesaikan perjalanan di lorong.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Waktu siang dalam ingatan mendahului adegan menunggu, meski diceritakan belakangan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Sisipan siang hari menjelaskan bahwa pemadaman senter merupakan tindakan terencana, bukan bukti alat rusak.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Petunjuk menggelapkan lorong menjelaskan pemadaman yang kemudian dibalik dengan menyalakan kembali.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menunggu kepakan berlalu menjadi penghubung antara menggelapkan lorong dan melanjutkan perjalanan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Rombongan melanjutkan setelah kepakan terdengar dan kelelawar lewat.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika sisipan dihilangkan, alasan Lala mematikan senter menjadi kurang jelas bagi pembaca.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Tanpa petunjuk pemandu, hubungan tindakan dengan keluarnya kelelawar kehilangan landasan penjelas.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": true,
+        "masalah": "Kepakan saja belum eksplisit menunjukkan semua kelelawar lewat.",
+        "perbaikan": "Stimulus menambahkan bahwa kelelawar terakhir sudah melewati mulut gua sebelum rombongan masuk.",
+        "hasil": "Bukti opsi C dan pembahasan kini eksplisit serta konsisten."
+      }
+    },
+    {
+      "nomor": 25,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "B,D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Penjemputan mengubah akses; tidak mengklaim papan tak berguna universal.",
+      "bukti_spesifik": "Layanan jemput menurunkan hambatan membuang sampah. Pengaruh papan belum terpisah. Transfer perlu mempertimbangkan kondisi akses setempat, tanpa menyatakan papan pasti efektif ataupun pasti tidak berguna.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Menilai sebab alternatif dan batas transfer kebijakan berdasarkan mekanisme akses pembuangan, bukan hanya urutan pemasangan tanda.",
+        "telaah": "Dua jawaban benar menggabungkan evaluasi atribusi dan transfer bersyarat. Menemukan bahwa sampah turun saja tidak menyelesaikan tugas.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Judul layak karena benda yang paling mudah dilihat pasti penyebab utama.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kemudahan melihat papan tidak menunjukkan besarnya pengaruhnya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Layanan jemput perlu dipertimbangkan karena mengubah kemudahan membuang sampah dengan benar.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Penjemputan mengubah hambatan yang dijelaskan dalam buletin.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Papan terbukti tidak berguna di semua lingkungan karena layanan datang lebih dahulu.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Urutan layanan lebih dahulu tidak membuktikan efek papan nihil di semua tempat.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Sebelum membawa cara yang sama ke wilayah lain, perlu memeriksa apakah hambatan akses pembuangan di sana juga ada.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kesamaan hambatan akses relevan untuk menentukan apakah mekanisme perbaikan dapat diterapkan.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 26,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "A,B,D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Pemulihan tanpa mengganti sensor melemahkan hipotesis awal; sumber dan akibat dipisah.",
+      "bukti_spesifik": "Pipa merembes menjelaskan kelembapan; bacaan kembali normal tanpa alat diganti melemahkan hipotesis kerusakan sensor. Penutupan air menghentikan sumber, sementara pengeringan mengurangi air yang sudah berada di ruang.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengintegrasikan perubahan sebelum–sesudah intervensi untuk membandingkan hipotesis sensor rusak dan kebocoran serta mengurai peran dua tindakan.",
+        "telaah": "Siswa membandingkan hipotesis terhadap hasil intervensi dan membedakan sumber dari dampak; bukan sekadar mencatat tindakan petugas.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kembalinya bacaan normal tanpa penggantian sensor melemahkan dugaan bahwa kerusakan sensor merupakan penjelasan utama.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Sensor dapat kembali normal setelah kondisi ruang ditangani tanpa diperbaiki, sehingga dugaan awal melemah.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Temuan pipa memberi jalur penjelasan antara sumber air dan alarm kelembapan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Rembesan pipa menyediakan mekanisme nyata bagi meningkatnya kelembapan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pemisahan dokumen basah membuktikan alarm membuat pipa pecah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pemisahan arsip adalah penanganan kerusakan; tidak menunjukkan alarm menyebabkan pipa pecah.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menutup aliran menyasar sumber masalah, sedangkan mengeringkan ruangan menangani akibat air yang sudah masuk.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Dua tindakan berada pada bagian berbeda dalam rantai kebocoran dan kelembapan.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 27,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": {
+        "A": "Tidak didukung",
+        "B": "Didukung",
+        "C": "Tidak didukung",
+        "D": "Tidak didukung"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Kapal kembali dari titik kumpul bukan selesai latihan; cuaca tidak diasumsikan.",
+      "bukti_spesifik": "Retakan ditemukan sebelum latihan; kapal hanya dipindah ke titik kumpul lalu kembali. Perbaikan terhambat suku cadang. Terpenuhinya perbaikan tidak memberi informasi tentang cuaca yang tidak dibahas.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Merekonstruksi kronologi bingkai cerita dan menganalisis hambatan prasyarat sambil menolak akibat kontrafaktual di luar bukti.",
+        "telaah": "Siswa perlu menyelesaikan potensi salah baca bahwa kembali berarti sudah selesai latihan, lalu menghubungkan syarat perbaikan dan batas kontrafaktual.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kapal kembali karena kerusakan baru terjadi setelah latihan selesai.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Latihan tidak diteruskan; retakan ditemukan pagi sebelum keberangkatan, bukan seusai latihan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ketiadaan suku cadang menghalangi pemenuhan perbaikan sebelum latihan.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Suku cadang diperlukan untuk penggantian yang diminta instruktur.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pembukaan dan paragraf pagi harus dibaca sesuai urutan tampil agar penyebabnya tepat.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Paragraf kedua adalah kilas balik; urutan penyajian berbeda dari urutan sebab.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika sambungan tersedia, teks menjamin cuaca pasti baik untuk latihan.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Ketersediaan komponen tidak menentukan cuaca dalam teks.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 28,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": {
+        "A": "Layak",
+        "B": "Layak",
+        "C": "Tidak layak",
+        "D": "Layak"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Nilai sudah ditandatangani sebelum mikrofon mati; perbaikan latihan bukan jaminan menang.",
+      "bukti_spesifik": "Gangguan datang setelah nilai ditandatangani sehingga tidak menjelaskan nilai debat yang terekam jelas. Catatan tentang sanggahan lebih relevan, tetapi memperbaiki mikrofon atau sanggahan tidak otomatis menjamin kemenangan.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi penjelasan kekalahan melalui batas temporal, bukti penilaian independen, dan relevansi tindak lanjut terhadap penyebab yang didukung.",
+        "telaah": "Penilaian tiap opsi harus menghubungkan kronologi, jenis bukti, dan sasaran perbaikan; bukan hanya mengulang ucapan teknisi.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menolak mikrofon mati sebagai penyebab nilai debat karena gangguan terjadi sesudah penilaian selesai.",
+          "putusan": "Layak",
+          "alasan_bukti_spesifik": "Penyebab yang diusulkan datang setelah hasil ditetapkan sehingga atribusinya tidak cocok.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menggunakan lembar juri sebagai penjelasan yang lebih relevan daripada gangguan saat pengumuman.",
+          "putusan": "Layak",
+          "alasan_bukti_spesifik": "Lembar juri menunjuk kekurangan dalam sesi yang dinilai, bukan peristiwa pengumuman.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menyimpulkan bahwa mikrofon yang normal pasti menjamin kemenangan tim.",
+          "putusan": "Tidak layak",
+          "alasan_bukti_spesifik": "Mikrofon normal tidak menghapus kekurangan menanggapi sanggahan dan tidak menjamin menang.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mengarahkan evaluasi latihan pada tanggapan atas sanggahan, bukan hanya mengganti mikrofon.",
+          "putusan": "Layak",
+          "alasan_bukti_spesifik": "Latihan tanggapan menyasar kelemahan yang tercatat dalam penilaian.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 29,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": {
+        "A": "Didukung",
+        "B": "Tidak didukung",
+        "C": "Didukung",
+        "D": "Tidak didukung"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Lonceng setelah mulai surut membatasi kausalitas; satu jembatan bukan hukum universal.",
+      "bukti_spesifik": "Pengangkatan batang menghilangkan hambatan pada tiang sebelum banjir. Lonceng dibunyikan setelah air mulai surut, sehingga tidak tepat diposisikan sebagai pemicu awal surut. Bukti satu kisah tidak menjamin semua jembatan selamat.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Menganalisis bagaimana kilas balik menawarkan mekanisme alternatif dan bagaimana urutan waktu membatasi penjelasan warga tanpa memperluasnya menjadi hukum universal.",
+        "telaah": "Siswa menimbang hubungan waktu dan mekanisme dari dua lapisan cerita serta membatasi generalisasi; rasio jawaban 2:2 tidak dapat ditebak dari bentuk soal.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kilas balik memberi penjelasan fisik alternatif bagi keselamatan jembatan.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Batang yang disingkirkan dan aliran yang tidak tertahan membentuk mekanisme alternatif.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Bunyi lonceng pasti mengangkat batang yang menyangkut pada malam sebelumnya.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Batang diangkat lebih awal oleh pemuda, bukan oleh bunyi sesudahnya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Waktu lonceng memperlemah anggapan bahwa bunyinya memulai surutnya air.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Air sudah mulai surut saat lonceng diputuskan untuk dibunyikan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kisah membuktikan bahwa setiap jembatan di mana pun pasti selamat jika batang diangkat.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Keadaan jembatan lain, kekuatan banjir, dan faktor lain tidak tersedia.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 30,
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": {
+        "A": "Tidak tepat",
+        "B": "Tepat",
+        "C": "Tidak tepat",
+        "D": "Tepat"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Pemicu listrik dan penghambat pelindung berada pada fase berbeda; kabel tidak diganti.",
+      "bukti_spesifik": "Pulihnya listrik tidak memenuhi syarat pelindung tertutup. Penutupan pelindung diikuti keberhasilan tanpa penggantian kabel atau pisau, sehingga kondisi pelindung menjelaskan hambatan lanjutan.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Membedakan pemicu awal dan penghambat lanjutan serta menafsirkan hasil intervensi untuk menilai hipotesis kerusakan kabel atau pisau.",
+        "telaah": "Analisis harus memisahkan dua fase gangguan yang berurutan, bukan menyamakan kejadian pertama dengan satu-satunya penyebab seluruh durasi berhenti.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Lampu menyala kembali sudah cukup untuk memastikan semua syarat menjalankan mesin terpenuhi.",
+          "putusan": "Tidak tepat",
+          "alasan_bukti_spesifik": "Syarat pelindung tertutup masih belum terpenuhi walaupun lampu sudah menyala.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pelindung terbuka menjelaskan mengapa mesin belum bisa dijalankan setelah listrik pulih.",
+          "putusan": "Tepat",
+          "alasan_bukti_spesifik": "Aturan pengaman dan urutan pemulihan mendukung penjelasan ini.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Penggantian pisau merupakan tindakan yang terbukti memulihkan mesin kemarin.",
+          "putusan": "Tidak tepat",
+          "alasan_bukti_spesifik": "Pisau tidak diganti, sehingga pemulihan tidak dapat diatribusikan pada penggantian pisau.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pemulihan mesin setelah pelindung ditutup melemahkan dugaan bahwa kabel harus diganti agar mesin berjalan.",
+          "putusan": "Tepat",
+          "alasan_bukti_spesifik": "Mesin berhasil tanpa kabel baru sehingga klaim keharusan mengganti kabel melemah.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 31,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Alat disiapkan sebelum pembatalan; akses dan uji tetap dibutuhkan, klaim sendirian ditolak.",
+      "bukti_spesifik": "Alat sudah disiapkan sebelum pembatalan, tetapi alat saja tidak membuka gerbang atau memastikan suara dapat digunakan. Kontak penjaga dan pengujian menjadi penghubung penting sebelum pengumuman dan pementasan. Tepuk tangan adalah hasil yang ditampilkan lebih dahulu.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi klaim sebab tunggal dengan merekonstruksi kilas balik, memisahkan kesiapan alat dari akses lokasi dan kelayakan teknis, serta menilai kontribusi tiap penghubung.",
+        "telaah": "Kesulitan berasal dari integrasi tiga waktu dan beberapa syarat, bukan panjang teks. Siswa harus memperbaiki klaim pengulas, bukan hanya menyebut tindakan Runi.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tepuk tangan menyebabkan izin aula dibatalkan dan Runi menyiapkan alat.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Membalik urutan penyajian menjadi urutan sebab; tepuk tangan terjadi setelah pemindahan berhasil.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Penyiapan alat merupakan akibat pembatalan izin, sehingga semua tindakan baru dimulai setelah pukul 16.00.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Catatan pukul 15.00 mendahului pembatalan pukul 16.00 sehingga alat bukan akibat pembatalan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pemindahan cukup diumumkan tanpa akses halaman karena alat telah disiapkan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kunci gerbang menunjukkan akses belum tersedia otomatis; pengumuman tidak menggantikan akses.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Alat cadangan mendukung pemindahan, tetapi akses halaman dan uji suara menghubungkannya dengan pementasan yang benar-benar terlaksana.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menjaga kontribusi alat tanpa menghapus dua syarat perantara yang didukung buku pengarah.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 32,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "B",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Pembanding tidak seragam belum mengukur efek; transfer musim dibatasi tanpa klaim efek nol.",
+      "bukti_spesifik": "Pemangkasan dan perubahan hujan adalah sebab alternatif. Perbaikan petak tanpa semprot melemahkan atribusi tunggal, tetapi pencatatan tidak setara belum memungkinkan ukuran efek ramuan. Transfer ke musim hujan perlu mempertimbangkan kondisi yang berbeda.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi beberapa sebab yang bersamaan, kualitas pembanding yang belum seragam, dan batas transfer antarmusim tanpa mengubah ketidakpastian menjadi bukti efek nol.",
+        "telaah": "Diperlukan penilaian berlapis: confounding, kesetaraan pengukuran, dan transfer konteks. Jawaban bukan sekadar menyatakan ada penyebab lain.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Mewajibkan ramuan karena semua penurunan sesudah penyemprotan pasti berasal dari ramuan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Mengabaikan pemangkasan, hujan, dan perbaikan petak tanpa semprot.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Tidak menganggap efek ramuan telah terpisah; membandingkan petak dengan pemangkasan dan pencatatan setara serta memperhitungkan perbedaan musim sebelum transfer.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mengakui keterbatasan bukti sekaligus mengusulkan pembandingan yang relevan untuk keputusan transfer.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Melarang ramuan selamanya karena petak tanpa semprot juga membaik.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Perbaikan tanpa ramuan tidak membuktikan ramuan sama sekali tidak bermanfaat atau berbahaya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mengabaikan curah hujan karena kebun lain menanam jenis tanaman yang sama.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kesamaan tanaman tidak menyamakan kondisi hujan yang tercatat berubah.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 33,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C4",
+      "kunci_terverifikasi": "A",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Berat karung kurang spesifik daripada jejak waktu dan isi; tidak digeneralisasi ke seluruh perilaku.",
+      "bukti_spesifik": "Lonceng telah dipindah melalui jalur petugas sebelum Togar terlihat. Rekaman juga memberi penjelasan lain atas karung. Kesan berat tidak menghubungkan karung dengan lonceng dan tidak membantah dua bukti tersebut, sehingga permintaan maaf masuk akal.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Merekonstruksi alur balik dan mengintegrasikan jejak benda serta isi karung untuk menilai daya jelas petunjuk lemah terhadap kontradiksi kronologis.",
+        "telaah": "Siswa harus membobot petunjuk menurut kekhususannya sekaligus memulihkan kronologi; soal tidak berhenti pada siapa membawa karung.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Bukti waktu dan jalur lonceng mematahkan hubungan karung dengan kehilangan; berat karung tidak mengatasi kontradiksi itu.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menggabungkan kronologi lonceng dan bukti isi karung, lalu menilai keterbatasan petunjuk berat.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Karung berat membuktikan lonceng ada di dalamnya meskipun tercatat berada di bengkel.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Berat karung tidak spesifik pada lonceng dan tidak mengalahkan jejak pemindahan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Permintaan maaf menyebabkan petugas menurunkan lonceng dua jam lebih awal.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Permintaan maaf merupakan hasil sidang, bukan penyebab tindakan petugas pada malam sebelumnya.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Rekaman selimut membuktikan Togar tidak pernah melakukan kesalahan apa pun sepanjang hidupnya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Bukti hanya menyangkut tuduhan kehilangan lonceng, tidak seluruh kehidupan Togar.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 34,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "C",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Rekaman berbeda dari keluaran; intervensi gagal dan berhasil serta klaim internet diaudit.",
+      "bukti_spesifik": "Rekaman membuktikan suara masuk sistem, sedangkan musik yang terdengar menunjukkan jalur siaran tidak sepenuhnya putus. Kabel baru tidak memperbaiki masalah. Penghubungan kanal memulihkan suara penyiar tanpa perubahan internet, sehingga klaim kepala klub tidak sesuai jejak tindakan.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi klaim pemulihan dengan membedakan subsistem, hasil intervensi gagal dan berhasil, serta tindakan yang benar-benar tercatat dari tindakan yang diklaim.",
+        "telaah": "Analisis menuntut lokalisasi hambatan dalam rantai bercabang dan audit klaim tindakan, bukan urutan perbaikan yang dibaca secara mekanis.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Seluruh jaringan putus karena satu kanal tidak terdengar.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Musik tetap diterima sehingga bukti tidak mendukung putusnya seluruh jaringan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Perekaman suara membuktikan keluaran siaran pasti sudah menerima kanal mikrofon.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Masuk rekaman dan masuk keluaran siaran adalah tahap berbeda yang justru dibedakan kasus.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jalur mikrofon ke keluaran siaran merupakan penghambat yang didukung hasil tindakan; pergantian kabel gagal dan perbaikan internet tidak dicatat.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mencocokkan hasil tiap tindakan dan menolak penambahan perbaikan internet yang tidak terjadi dalam catatan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Musik yang terdengar membuktikan mikrofon tidak pernah menghasilkan suara.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Suara penyiar terekam; musik tidak membuktikan mikrofon tidak menghasilkan suara.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 35,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Analogi anak diuji pada syarat yang berbeda; bantuan rute tidak mengesahkan pelepasan obat.",
+      "bukti_spesifik": "Anak di A penting karena membuka rute ketika obat dan kendaraan siap. Di B, rute alternatif tidak membuat apotek boleh melepaskan obat sebelum alamat terkonfirmasi. Kontribusi tindakan serupa tidak menjamin akhir serupa pada prasyarat berbeda.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi transfer inferensi peran tokoh antara dua cerita dengan membandingkan struktur prasyarat, bukan kemiripan tindakan di permukaan.",
+        "telaah": "Soal memindahkan evaluasi pentingnya tokoh ke dua struktur kejadian berbeda. Pembaca harus menguji kecocokan mekanisme dan syarat, bukan mengingat tindakan anak.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Benar, kesamaan satu tindakan menjamin kesamaan hasil akhir meskipun prasyarat berbeda.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kesamaan tindakan tidak menghapus syarat pelepasan obat yang belum terpenuhi di B.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Benar, menunjukkan jalan samping otomatis mengonfirmasi alamat pada resep.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Petunjuk jalan menyangkut rute fisik, bukan verifikasi alamat resep oleh apotek.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Salah, sebab bantuan anak tidak memiliki peran apa pun dalam cerita A.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Bantuan anak di A justru mengatasi hambatan jalan utama terendam.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak cukup beralasan; bantuan jalan mengatasi hambatan rute, tetapi pada B masih ada hambatan pelepasan obat yang tidak diselesaikan bantuan itu.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Membedakan fungsi bantuan rute dari penghambat lain pada cerita B tanpa meniadakan kontribusi di A.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 36,
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "B",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Jadwal rumah sakit mendahului konflik; pergi ke kota bukan bukti tampil atau perasaan nihil.",
+      "bukti_spesifik": "Keberangkatan ke kota tidak membuktikan kembalinya Sari ke panggung. Penjemputan adik sudah dijadwalkan sebelum konflik, sedangkan tidak ada bukti ia mengubah pembatalan tampil. Namun, teks juga tidak memungkinkan kepastian bahwa permintaan maaf sama sekali tidak memengaruhi perasaannya.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi atribusi motivasi melalui alur tidak linear, membandingkan dua tujuan perjalanan, serta membatasi simpulan tentang akibat permintaan maaf.",
+        "telaah": "Siswa harus memisahkan indikator tindakan, motif, dan efek emosional sambil memulihkan urutan waktu yang tersebar; ini evaluasi inferensi, bukan retrieval.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tiket kereta cukup membuktikan semua tujuan perjalanan Sari adalah konser.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tiket menunjukkan perjalanan, bukan satu-satunya tujuan; ada jadwal rumah sakit.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Simpulan mengabaikan tujuan perjalanan yang sudah dijadwalkan dan tidak memiliki bukti perubahan keputusan tampil setelah permintaan maaf.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memadukan urutan jadwal dan perbedaan tujuan sambil menunjukkan bukti perubahan tampil yang hilang.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pembakaran undangan menyebabkan jadwal rumah sakit dibuat sebulan sebelumnya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Jadwal sebulan sebelumnya tidak disebabkan pembakaran undangan yang lebih kemudian.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Permintaan maaf pasti tidak pernah memengaruhi perasaan Sari sedikit pun.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak kembali tampil tidak sama dengan tidak mengalami perubahan perasaan apa pun.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 37,
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "A,B,D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Sampel pos, kronologi pengosongan, dan jalur tanpa sinyal dinilai secara terpisah.",
+      "bukti_spesifik": "Sampel pos hanya memuat warga yang berhasil tiba. Pengosongan sebelum pesan memiliki pemicu lain yang dicatat relawan. Rumah tanpa sinyal membutuhkan jalur alternatif; keberhasilan gabungan tidak membuktikan pesan saja memadai di desa lain.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi klaim efektivitas dengan menggabungkan keterbatasan sampel, kontradiksi temporal, dan ketergantungan akses untuk menilai transfer kebijakan satu saluran.",
+        "telaah": "Tiga pilihan benar menuntut evaluasi tiga kelemahan yang berbeda dan saling melengkapi; tidak cukup hanya menemukan bahwa pesan pernah dikirim.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Wawancara di pos belum mewakili warga yang tidak tiba di sana atau tidak menerima pesan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pemilihan responden di pos menghilangkan pengalaman pihak yang tidak terjangkau atau belum tiba.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rumah yang sudah kosong sebelum pesan tidak dapat dipakai sebagai bukti bahwa pengosongannya disebabkan pesan tersebut.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Akibat tidak dapat diatribusikan pada pesan yang dikirim sesudah rumah itu dikosongkan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kesamaan kata peringatan menjamin semua warga desa lain menerima dan menindaklanjutinya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Isi sama tidak menjamin akses sinyal atau respons sama.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menghapus kunjungan berisiko menghilangkan jalur informasi bagi rumah tanpa sinyal, sehingga penerimaan dan respons perlu diperiksa.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kunjungan menyediakan jalur yang tidak bergantung sinyal dan akan hilang pada rencana baru.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 38,
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": "B,D",
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Revisi harus membuktikan pemindaian selesai dan penggunaan berkas; pemulihan bukan vonis pelaku.",
+      "bukti_spesifik": "Permintaan pemindaian belum membuktikan cadangan tersedia. Catatan penyelesaian atau jejak pengiriman sebelum kehilangan, disertai penggunaan berkas di akhir, mengisi mata rantai yang hilang. Cadangan memulihkan bahan pentas tanpa otomatis membuktikan siapa menghilangkan naskah asli.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi revisi alur dengan kriteria ketergantungan kejadian, pelunasan petunjuk kilas balik, dan pemisahan penyelesaian kendala praktis dari pembuktian pelaku.",
+        "telaah": "Siswa menilai kualitas dua revisi berdasarkan tiga kriteria sekaligus; tugas evaluasi rancangan bukan permintaan membuat cerita atau mengambil fakta.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menulis bahwa Nara pasti pencuri karena map merah terakhir terlihat di tangannya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Membawa map terakhir tidak membuktikan pencurian dan tidak menjelaskan asal salinan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menambahkan catatan bertanggal sebelum naskah hilang bahwa pemindaian selesai, lalu menunjukkan petugas membuka hasil pindai dan mencetaknya pada akhir cerita.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menambahkan bukti cadangan selesai sebelum dibutuhkan serta tindakan yang menghasilkan salinan akhir.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengungkap bahwa salinan jatuh dari langit tanpa kaitan dengan petunjuk sebelumnya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kebetulan tanpa penghubung tidak melunasi petunjuk pemindaian dan membiarkan masalah kausal.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menampilkan jejak pengiriman hasil pindai kepada pengarah sebelum kehilangan dan pengarah menggunakan berkas itu; penyelidikan naskah asli tetap dipisahkan dari pemulihan bahan pentas.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menghubungkan cadangan dengan penggunaan sambil menjaga perbedaan antara pemulihan dan penentuan pelaku.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 39,
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": {
+        "A": "Tidak dapat dipertahankan",
+        "B": "Dapat dipertahankan",
+        "C": "Tidak dapat dipertahankan",
+        "D": "Dapat dipertahankan"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Titik awal waktu berubah; formulir dan bantuan lansia membatasi atribusi serta transfer.",
+      "bukti_spesifik": "Angka sebelum–sesudah memakai awal waktu berbeda sehingga belum sebanding. Formulir lebih singkat juga mungkin berpengaruh. Lansia yang menunggu bantuan sebelum pendaftaran tidak tercakup penuh pada data sesudah, sehingga sistem tanpa pendamping belum layak dianggap mempersingkat seluruh pengalaman antre mereka.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi perubahan definisi hasil, sebab alternatif pemendekan formulir, dan risiko transfer pada kelompok yang hambatannya terlewat pengukuran.",
+        "telaah": "Evaluasi menyilangkan validitas ukuran, atribusi sebab, dan kesesuaian kelompok sasaran. Opsi benar tidak dapat diperoleh dari satu rincian saja.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Angka sebelum dan sesudah sudah cukup untuk mengisolasi pengaruh nomor digital terhadap seluruh waktu sejak pasien tiba.",
+          "putusan": "Tidak dapat dipertahankan",
+          "alasan_bukti_spesifik": "Titik awal tidak sama dan ada perubahan formulir, sehingga pengaruh tunggal nomor digital belum terisolasi.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Perbedaan titik mulai pencatatan dapat menyembunyikan waktu menunggu sebelum pendaftaran.",
+          "putusan": "Dapat dipertahankan",
+          "alasan_bukti_spesifik": "Penantian di depan mesin sebelum pendaftaran hilang dari ukuran sesudah program.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pemendekan formulir tidak perlu diperiksa karena terjadi pada bulan yang sama dengan nomor digital.",
+          "putusan": "Tidak dapat dipertahankan",
+          "alasan_bukti_spesifik": "Kebersamaan waktu justru membuat formulir menjadi sebab alternatif yang perlu diperiksa.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menyalin sistem tanpa pendamping berisiko mempertahankan hambatan yang justru tidak masuk pengukuran sesudah program.",
+          "putusan": "Dapat dipertahankan",
+          "alasan_bukti_spesifik": "Cabang banyak lansia dapat mengalami hambatan bantuan yang tidak terlihat dalam ukuran baru.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    },
+    {
+      "nomor": 40,
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "cognitive_level": "C5",
+      "kunci_terverifikasi": {
+        "A": "Didukung",
+        "B": "Didukung",
+        "C": "Tidak didukung",
+        "D": "Didukung"
+      },
+      "status": "LULUS_TELAAH_INTERNAL",
+      "catatan_individual": "Keputusan Kamis, surat Jumat, dan kunci Minggu dipisah; penerimaan bantuan bukan bukti maaf penuh.",
+      "bukti_spesifik": "Keputusan Kamis mendahului surat Jumat, sehingga surat tidak tepat dianggap memulai keputusan itu. Kunci Minggu membantu pelaksanaan ketika kunci utama patah. Penerimaan bantuan tidak sama dengan perdamaian penuh, apalagi Arman menunda pembicaraan pertengkaran. Adegan pembuka adalah hasil yang disajikan lebih dahulu.",
+      "penilaian_hots": {
+        "hots": true,
+        "operasi": "Mengevaluasi dugaan narator dengan bukti waktu yang bertentangan, membedakan motif awal dari sarana pelaksanaan, dan membatasi inferensi emosional dari bantuan praktis.",
+        "telaah": "Soal memerlukan pemisahan tiga jenis sebab—motif, pemungkin, dan dugaan emosional—serta penilaian keandalan narator melalui arsip internal cerita.",
+        "bukan_retrieval": true
+      },
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Catatan Kamis memperlemah anggapan bahwa surat Jumat memulai keputusan membuka toko.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Keputusan tertulis sebelum surat datang, sehingga atribusi awal pada surat melemah.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Bantuan kunci merupakan penghubung praktis menuju pembukaan, tanpa otomatis membuktikan perdamaian emosional.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Kunci cadangan mengatasi hambatan akses, sedangkan ucapan Arman membatasi kesimpulan emosional.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Penerimaan pinjaman kunci membuktikan Arman telah sepenuhnya memaafkan paman sebelum Senin.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Penerimaan bantuan praktis tidak membuktikan maaf penuh dan berbenturan dengan penundaan pembicaraan.",
+          "status": "LULUS"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Letak kilas balik setelah adegan pembukaan tidak mengubah urutan Kamis–Jumat–Minggu–Senin dalam rekonstruksi kejadian.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Penanda hari memungkinkan rekonstruksi kronologis terlepas dari urutan penyajian novel.",
+          "status": "LULUS"
+        }
+      ],
+      "revisi": {
+        "dilakukan": false,
+        "alasan": "Tidak ditemukan masalah yang memerlukan perubahan setelah pemeriksaan individual."
+      }
+    }
+  ]
+}

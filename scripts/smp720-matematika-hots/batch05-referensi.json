@@ -1,0 +1,56 @@
+{
+  "tanggal": "2026-12-01",
+  "metode": "Node fetch sebelum penulisan; referensi konsep bukan salinan soal",
+  "referensi": [
+    {
+      "url": "https://www.mathsisfun.com/geometry/transformations.html",
+      "urlAkhir": "https://www.mathsisfun.com/geometry/transformations.html",
+      "status": 200,
+      "berhasil": true,
+      "waktuAkses": "2026-12-01T01:18:19.903Z",
+      "sha256": "9608ff6a553da175959c3f5bfdf5d964befd68ea7dd6684fe46e7ac38586fcdb",
+      "judul": "Transformations",
+      "cuplikan": " Transformations Transformations Three of the most important transformations are: Rotation Turn! Reflection Flip! Translation Slide! After any of those transformations (turn, flip or slide), the shape still has the same size , area , angles and line lengths. Resizing The other important Transformation is Resizing (also called dilation, contraction, compression, enlargement or even expansion ). The shape becomes bigger or smaller: Resizing Congruent or Similar? If one shape can become another using only a turn, flip and/or slide , the shapes are Congruent . If a resize is also needed (along with any turns, flips and/or slides), the shapes are Similar . In other words: When one shape becomes another ... &nbsp; The shapes are ... ... using only rotate, reflect and/or translate Congruent ... using a resize (may also rotate, reflect and/or translate) Similar Congruent shapes are also similar! They just have a resize scale of 1:1. Congruent is simply a special case of similar. Rotation Reflection Translation Isometry Resizing Congruent Similar Symmetry Index Geometry Index Copyright &copy; 2026 Rod Pierce "
+    },
+    {
+      "url": "https://www.mathsisfun.com/geometry/polyhedron-nets.html",
+      "urlAkhir": "https://www.mathsisfun.com/geometry/polyhedron-nets.html",
+      "status": 404,
+      "berhasil": false,
+      "waktuAkses": "2026-12-01T01:18:20.270Z",
+      "sha256": "8efccea54d15a624fb486756d0799248c2aa16fe112af1e4f4efd61cb35db812",
+      "judul": "Sorry We Can't Find It (404)",
+      "cuplikan": " Sorry We Can't Find It (404) We can't find the file &quot; &quot; Try the search above ... ... or try another name: https://www.mathsisfun.com/ Go Copyright &copy; 2026 Rod Pierce "
+    },
+    {
+      "url": "https://www.mathsisfun.com/area.html",
+      "urlAkhir": "https://www.mathsisfun.com/area.html",
+      "status": 200,
+      "berhasil": true,
+      "waktuAkses": "2026-12-01T01:18:20.569Z",
+      "sha256": "807ad5231e73d8a34130e8ffad55a4258aabc161c84c3378d1fb29bf2c18b118",
+      "judul": "Area of Plane Shapes",
+      "cuplikan": " Area of Plane Shapes Area of Plane Shapes Area is the size of a surface! Learn more about Area , or try the Area Calculator . Triangle Area = ½ × b × h b = base h = vertical height Square Area = a 2 a = length of side Rectangle Area = w × h w = width h = height Parallelogram Area = b × h b = base h = vertical height Trapezoid (US) Trapezium (UK) Area = ½(a+b) × h h = vertical height Circle Area = π r 2 r = radius Ellipse Area = π ab Sector Area = ½ × r 2 × θ r = radius θ = angle in radians Note: h is at right angles to b Example: What's the area of this rectangle? The formula is: Area = w × h w = width h = height We know w = 5 and h = 3 , so: Area = 5 × 3 = 15 Example: What's the area of this circle? Radius = r = 3 Area &nbsp; = π × r 2 &nbsp; &nbsp; = π × 3 2 &nbsp; &nbsp; = π × (3 × 3) &nbsp; &nbsp; = 3.14159... × 9 &nbsp; &nbsp; = 28.27 (to 2 decimal places) Example: What's the area of this triangle? Height = h = 12 Base = b = 20 Area = ½ × b × h = ½ × 20 × 12 = 120 A harder example: Example: Sam cuts grass at $0.10 per square meter How much does Sam earn cutting this area: Let's break the area into two parts: Part A is a square: Area of A = a 2 = 20m × 20m = 400m 2 Part B is a triangle. Viewed sideways it has a base of 20m and a height of 14m. Area of B = ½b × h = ½ × 20m × 14m = 140m 2 So the total area is: Area = Area of A + Area of B = 400m 2 + 140m 2 = 540m 2 Sam earns $0.10 per square meter Sam earns = $0.10 × 540m 2 = $54 1754, 1755, 1756, 1757, 1758, 1759, 1760, 1761, 3250, 3251 Area Calculation Tool Area Area of Irregular Polygons Geometry Index Copyright &copy; 2026 Rod Pierce "
+    },
+    {
+      "url": "https://www.mathsisfun.com/geometry/cube.html",
+      "urlAkhir": "https://www.mathsisfun.com/geometry/cube.html",
+      "status": 404,
+      "berhasil": false,
+      "waktuAkses": "2026-12-01T01:18:32.790Z",
+      "sha256": "8efccea54d15a624fb486756d0799248c2aa16fe112af1e4f4efd61cb35db812",
+      "judul": "Sorry We Can't Find It (404)",
+      "cuplikan": " Sorry We Can't Find It (404) We can't find the file &quot; &quot; Try the search above ... ... or try another name: https://www.mathsisfun.com/ Go Copyright &copy; 2026 Rod Pierce "
+    },
+    {
+      "url": "https://www.mathsisfun.com/geometry/prisms.html",
+      "urlAkhir": "https://www.mathsisfun.com/geometry/prisms.html",
+      "status": 200,
+      "berhasil": true,
+      "waktuAkses": "2026-12-01T01:18:33.189Z",
+      "sha256": "b182cb3aaae1bb0dc0acb38ff50d2ca6f10ed14ce5c9a6360fcde48204f5e65a",
+      "judul": "Prisms",
+      "cuplikan": " Prisms Prisms Go to Surface Area or Volume . A prism is a solid object with: identical ends flat faces and the same cross section all along its length ! A cross section is the shape made by cutting straight across an object. The cross section of this object is a triangle ... .. it has the same cross section all along its length ... ... so it's a triangular prism. images/prism-grow.js Try drawing a shape on a piece of paper (using straight lines) Then imagine it extending up from the sheet of paper ... ... that's a prism ! No Curves! A prism is a polyhedron , which means all faces are flat! No curved sides. For example, a cylinder isn't a prism , because it has curved sides. Bases The ends of a prism are parallel and each one is called a base. Sides The side faces of a prism are parallelograms (4-sided shapes with opposite sides parallel) These are all Prisms: Square Prism: Cross-Section: Cube: Cross-Section: (yes, a cube is a prism, because it is a square all along its length) (Also see Rectangular Prisms ) Triangular Prism: Cross-Section: Pentagonal Prism: Cross-Section: and more! Example:&nbsp;Honeycomb Bees store honey in hexagonal prisms . The ends are hexagons and the 6 sides are rectangles. Example: This hexagonal ice crystal. It looks like a hexagon, but because it has some thickness it is actually a hexagonal prism! Photograph by NASA / Alexey Kljatov. Regular vs Irregular Prisms All the previous examples are Regular Prisms, because the cross section is regular (in other words it is a shape with equal edge lengths, and equal angles.) Here's an example of an Irregular Prism : Irregular Pentagonal Prism: &nbsp; &nbsp; &nbsp; &nbsp; Cross-Section It is \"irregular\" because the cross-section isn't \"regular\" in shape. Right vs Oblique Prism When the two ends are perfectly aligned it is a Right Prism otherwise it is an Oblique Prism: Surface Area of a Prism Surface Area = &nbsp; 2 × Base Area + Base Perimeter × Length Example: What's the surface area of a prism where the base area is 25&nbsp;m 2 , the base perimeter is 24 m, and the length is 12 m: Surface Area = 2 × Base Area + Base Perimeter × Length = 2 × 25 m 2 + 24 m × 12 m = 50 m 2 + 288 m 2 = 338 m 2 (Note: we have an Area Calculation Tool ) Volume of a Prism The volume of a prism is the base area times the height at right angles to the base . Volume = Base Area × Height Example: What's the volume of a prism where the base area is 25&nbsp;m 2 and which is 12 m high: Volume = Base Area × Height = 25 m 2 × 12 m = 300 m 3 For a right prism , the height and the length are the same. Note that the base doesn't have to be on the ground! Play with it below. The formula also works when it \"leans over\" ( oblique ) but remember that the height is at right angles to the base: images/geom-oblique-3d.js?mode=pri4 And this is why: The stack can lean over, but still has the same volume More About The Side Faces The side faces of a prism are parallelograms ( 4-sided shape with opposites sides parallel ) A prism can lean to one side, making it an oblique prism , but the two ends are still parallel, and the side faces are still parallelograms! But if the two ends are not parallel it is not a prism . 639,640,863, 1826, 1827,864, 3379, 3377, 3378, 7649 Prism vs Cylinder Polyhedron Cuboids / Rectangular Prisms Platonic Solids Cylinder Cone Sphere Torus Copyright &copy; 2026 Rod Pierce "
+    }
+  ]
+}

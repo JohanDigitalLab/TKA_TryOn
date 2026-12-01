@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+const p=fileURLToPath(new URL('./finish-semantic-revision.mjs',import.meta.url));let t=fs.readFileSync(p,'utf8');
+t=t.replace('Paling sedikit berapa rusuk yang harus dilalui semut?','Pilih semua pernyataan yang benar.').replace("options:['2 rusuk','3 rusuk','4 rusuk','6 rusuk'],answers:['B']","options:['Rute A–B–C–G melalui tiga rusuk.','Jarak minimum A ke G adalah tiga rusuk.','Semut dapat mencapai G dari A hanya melalui dua rusuk.','Ruas lurus A–G merupakan rusuk kubus.'],answers:['A','B']");
+const start=t.indexOf('const reasons='),end=t.indexOf(';',start);t=t.slice(0,start)+"const reasons=['A–B, B–C dan C–G semuanya rusuk kubus.','Tiga arah posisi harus berubah dan rute tiga rusuk tersedia.','Dua langkah hanya mengubah paling banyak dua arah posisi.','A–G adalah diagonal ruang, bukan rusuk.']"+t.slice(end);
+t=t.replace("verdict:i===1?'memenuhi':'tidak_memenuhi'","verdict:i<2?'memenuhi':'tidak_memenuhi'").replace('A: dua langkah hanya mengubah paling banyak dua arah. B: A–B–C–G memakai tiga rusuk. C: empat bukan minimum karena tersedia rute tiga. D: enam bukan minimum karena tersedia rute tiga.','A: A–B–C–G memakai tiga rusuk. B: jarak minimum tiga. C: dua tidak cukup. D: A–G diagonal ruang.');fs.writeFileSync(p,t);
+const v=fileURLToPath(new URL('./verify-final.mjs',import.meta.url));t=fs.readFileSync(v,'utf8').replace("1464:['B']","1464:['A','B']");fs.writeFileSync(v,t);

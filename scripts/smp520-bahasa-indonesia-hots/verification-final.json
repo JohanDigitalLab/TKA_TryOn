@@ -1,0 +1,97 @@
+{
+  "status": "LULUS",
+  "at": "2026-12-01T11:35:10.127Z",
+  "output": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+  "bytes": 1824732,
+  "sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+  "http": {
+    "url": "http://localhost:3000/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "cache-control": "public, max-age=0",
+      "connection": "keep-alive",
+      "content-length": "1824732",
+      "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "date": "Tue, 01 Dec 2026 11:35:09 GMT",
+      "etag": "W/\"1bd7dc-1a23162ef5a\"",
+      "keep-alive": "timeout=5",
+      "last-modified": "Tue, 01 Dec 2026 11:34:57 GMT"
+    },
+    "bytes": 1824732,
+    "sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+    "byteIdentical": true,
+    "evidence": "http-download-final.xlsx",
+    "serverRestarted": false
+  },
+  "checks": [
+    {
+      "name": "node-check",
+      "exit": 0,
+      "log": "node-check-final.log",
+      "sha256": "461937b10680055dab9c2b4baa1d297ea55a9c5d0610679936fc583dd2357b32"
+    },
+    {
+      "name": "lint",
+      "exit": 0,
+      "log": "lint-final.log",
+      "sha256": "728c85217bafd4bc32ae4936b41f8a9f5a2205016fad642109168c64e4b709a4"
+    }
+  ],
+  "existing_unchanged": [
+    {
+      "file": "public/downloads/bank-soal-AI-20261130-2280-soal.xlsx",
+      "bytes": 4035123,
+      "sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+      "bytes": 1226709,
+      "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+      "bytes": 649249,
+      "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+      "bytes": 320288,
+      "sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/bank-soal-smp-matematika-hots-720-20261130.xlsx",
+      "bytes": 1306799,
+      "sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+      "unchanged": true
+    },
+    {
+      "file": "public/downloads/soal-sd6-bilangan-operasi-40-20261130.xlsx",
+      "bytes": 41967,
+      "sha256": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/sd520-original/history-before-semantic-revision/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+      "bytes": 618550,
+      "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+      "unchanged": true
+    },
+    {
+      "file": "bank-soal-tka-20261130.xlsx",
+      "bytes": 1489541,
+      "sha256": "579bb0d267cc65fb7bb80881af0191de295b17da44c91150c3ee2b75e536d80c",
+      "unchanged": true
+    }
+  ],
+  "snapshot_unchanged": true,
+  "sources_unchanged": true,
+  "app_changed": false,
+  "db_imported": false,
+  "server_restarted": false,
+  "validation_sha256": "0738b1bdb414af19d98cd2ad8d576645298d844d532116b2e36af65d1ec9830b"
+}

@@ -1,0 +1,438 @@
+{
+  "created_at": "2026-11-30T16:49:01.078Z",
+  "sources": [
+    {
+      "file": "group1.json",
+      "sha256": "313bdfbe5e3e973f1f9c102c98c8c684a2b011c8ad4ab1b787347f3b06728aa2"
+    },
+    {
+      "file": "group2.json",
+      "sha256": "184b73de1f567ed9900e65d241970d66bd62da2f55accfccd8ffdde0258ff5ae"
+    },
+    {
+      "file": "group3.json",
+      "sha256": "954ec3710d3c7d3aa37c35bf672863c94a576100adc8f506e1fd7e916c546fbc"
+    },
+    {
+      "file": "group4.json",
+      "sha256": "d1ede682433c0dbc4ecba8e0141782c029e8d8935f4a03098326a78b7cea675f"
+    }
+  ],
+  "csv": {
+    "file": "docs/materi-topik.csv",
+    "sha256": "736b0cfd356c0ae7e1f7c0c3c1ab9da7ba172d13c5234450b3620493d4913d51",
+    "rows": "2–14",
+    "theme_header": "Tema"
+  },
+  "output": "public/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+  "count": 520,
+  "code_range": [
+    "AI-20261130-SD-1081",
+    "AI-20261130-SD-1600"
+  ],
+  "structural_validation": "PASS",
+  "distribution": [
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung bilangan cacah",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung bilangan cacah",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung bilangan cacah",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Kelipatan, faktor, KPK, dan FPB",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Kelipatan, faktor, KPK, dan FPB",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Kelipatan, faktor, KPK, dan FPB",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan senilai dan urutan pecahan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan senilai dan urutan pecahan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan senilai dan urutan pecahan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung pecahan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung pecahan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung pecahan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan, desimal, dan persen",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan, desimal, dan persen",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan, desimal, dan persen",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Satuan panjang, berat, dan volume",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Satuan panjang, berat, dan volume",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Satuan panjang, berat, dan volume",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Waktu dan kecepatan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Waktu dan kecepatan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Waktu dan kecepatan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Keliling dan luas bangun datar",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Keliling dan luas bangun datar",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Keliling dan luas bangun datar",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Volume kubus dan balok",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Volume kubus dan balok",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Volume kubus dan balok",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Bangun datar dan bangun ruang",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Bangun datar dan bangun ruang",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Bangun datar dan bangun ruang",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Sudut",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Sudut",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Sudut",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Data",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Data",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    }
+  ],
+  "roundtrip": {
+    "status": "PASS",
+    "sheets": [
+      "SOAL",
+      "REFERENSI",
+      "PETUNJUK",
+      "RINGKASAN"
+    ],
+    "cells": 11838,
+    "comparison": "Seluruh nilai sel, tipe nilai, baris, kolom, dan nama sheet sama setelah baca ulang; bukan perbandingan style."
+  },
+  "references": {
+    "successful": 7,
+    "unique_urls": 6,
+    "all_status_200": true,
+    "read_notes": {
+      "fractions": "Dibaca: 1/4 + 1/4 = 2/4 = 1/2; penyebut tidak dijumlahkan; pecahan senilai menyatakan nilai sama.",
+      "percentage": "Dibaca: persen berarti per 100; 25% dari 80 = 20; 50% = 0,5 = 1/2.",
+      "gcf": "Dibaca: faktor bersama terbesar 12 dan 30 adalah 6; 12/30 disederhanakan menjadi 2/5.",
+      "geometry": "Dibaca: luas persegi panjang 5 × 3 = 15; luas segitiga 1/2 × 20 × 12 = 120.",
+      "units": "Dibaca: kilo berarti seribu; 1 m³ = 1.000 liter; volume memakai satuan kubik.",
+      "time": "Dibaca pada halaman sistem metrik yang sama: 1 jam = 60 menit = 3.600 detik; kecepatan jarak per waktu; 1 km/jam = 1/3,6 m/detik.",
+      "data": "Dibaca: mean adalah jumlah data dibagi banyak data; 6 + 11 + 7 = 24, lalu 24/3 = 8."
+    },
+    "initial_failed_urls": [
+      "https://www.mathsisfun.com/metric-units.html",
+      "https://www.mathsisfun.com/measure/time.html"
+    ]
+  },
+  "semantic_review": {
+    "pattern_groups": 0,
+    "candidates": 13,
+    "file": "semantic-review-candidates.json",
+    "claim": "Kandidat untuk review, bukan kesimpulan semantik otomatis"
+  },
+  "corrections": [],
+  "limits": [
+    "Tidak ada telaah guru yang diklaim",
+    "Validasi struktur bukan bukti semua kunci benar secara matematis"
+  ],
+  "bytes": 320288,
+  "sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+  "http": {
+    "url": "http://localhost:3000/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+    "status": 200,
+    "bytes": 320288,
+    "sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+    "byte_identical": true,
+    "server_restarted": false
+  },
+  "overall": "PASS"
+}

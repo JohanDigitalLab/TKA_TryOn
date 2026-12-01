@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-01",
+  "status": "LULUS",
+  "method": [
+    "Validasi parser, kesamaan urutan dan nama field terhadap group1, jumlah opsi serta ulasan, format kunci semua tipe.",
+    "Telaah editorial individual terhadap 40 stimulus, 160 opsi dan ulasan, penalaran kunci, serta bukti_hots dan telaah_hots.",
+    "Pemeriksaan duplikasi stimulus persis terhadap paket group1/2/3 dan part1/2/3 yang tersedia; bukan pemeriksaan kemiripan semantik global."
+  ],
+  "counts": {
+    "questions": 40,
+    "options": 160,
+    "option_reviews": 160,
+    "unique_stimuli": 40,
+    "hots": 30,
+    "cognitive_levels": {
+      "C2": 10,
+      "C5": 20,
+      "C4": 10
+    }
+  },
+  "distribution": {
+    "MUDAH": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    "SEDANG": {
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    "SULIT": {
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    }
+  },
+  "ma_keys": [
+    {
+      "nomor": 7,
+      "kunci": "A,C"
+    },
+    {
+      "nomor": 8,
+      "kunci": "A,B,D"
+    },
+    {
+      "nomor": 23,
+      "kunci": "A,B"
+    },
+    {
+      "nomor": 24,
+      "kunci": "A,C,D"
+    },
+    {
+      "nomor": 25,
+      "kunci": "B,C"
+    },
+    {
+      "nomor": 26,
+      "kunci": "A,B,D"
+    },
+    {
+      "nomor": 37,
+      "kunci": "A,C,D"
+    },
+    {
+      "nomor": 38,
+      "kunci": "B,D"
+    }
+  ],
+  "category_ratios": [
+    {
+      "nomor": 9,
+      "distribusi": [
+        1,
+        3
+      ]
+    },
+    {
+      "nomor": 10,
+      "distribusi": [
+        3,
+        1
+      ]
+    },
+    {
+      "nomor": 27,
+      "distribusi": [
+        2,
+        2
+      ]
+    },
+    {
+      "nomor": 28,
+      "distribusi": [
+        1,
+        3
+      ]
+    },
+    {
+      "nomor": 29,
+      "distribusi": [
+        3,
+        1
+      ]
+    },
+    {
+      "nomor": 30,
+      "distribusi": [
+        2,
+        2
+      ]
+    },
+    {
+      "nomor": 39,
+      "distribusi": [
+        3,
+        1
+      ]
+    },
+    {
+      "nomor": 40,
+      "distribusi": [
+        1,
+        3
+      ]
+    }
+  ],
+  "exact_local_stimulus_duplicates": [],
+  "errors": [],
+  "revisions": [
+    {
+      "nomor": 4,
+      "issue": "Rujukan pronomina pada ongkos pinjaman tidak jelas dan menambah beban baca yang tidak terkait judul.",
+      "action": "Memisahkan kalimat penolakan imbalan dan memperjelas bahwa adik meminjam ongkos milik Saka.",
+      "status": "Diterapkan sebelum validasi akhir."
+    }
+  ],
+  "item_review": [
+    {
+      "nomor": 1,
+      "kunci": "A",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Rem dan ban merupakan bagian sepeda yang diperbaiki, sehingga judul A mencakup pokok pengumuman.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 2,
+      "kunci": "B",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Perjalanan melalui papan kayu digunakan untuk mengenal akar dan fungsi bakau.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 3,
+      "kunci": "C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Langkah membasahi kain, mengusap, dan mengeringkan bertujuan membersihkan papan.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 4,
+      "kunci": "D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Penemuan dan pengembalian dompet menjadi pusat cerita, sedangkan ongkos pulang hanya rincian akhir.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 5,
+      "kunci": "A",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Kegiatan menghasilkan peta tempat teduh berdasarkan posisi pohon dan bangku.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 6,
+      "kunci": "B",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Seluruh jawaban membicarakan perawatan, bukan pementasan atau sejarah tokoh.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 7,
+      "kunci": "A,C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "A merangkum layanan, sedangkan C menyebut kedua bentuk bantuan. Pembagian pakaian dan pameran tidak ada.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 8,
+      "kunci": "A,B,D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "A, B, dan D memuat pengenalan atau pembuatan takir. C menambahkan keunggulan yang tidak dibahas.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 9,
+      "kunci": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Hanya B mencakup pengenalan bunyi dan percobaan memainkan angklung.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 10,
+      "kunci": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Tiga judul pertama mencerminkan penataan dan identifikasi foto. D bertentangan dengan tidak adanya foto yang dibuang.",
+      "hots": "Bukan HOTS; C2 secara jujur."
+    },
+    {
+      "nomor": 11,
+      "kunci": "B",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Masih ada tiga keterlambatan dan pengingat juga baru diterapkan. B menjaga batas kelas, hasil pengamatan, dan dua perubahan tanpa menetapkan penyebab tunggal.",
+      "hots": "Mengevaluasi klaim absolut dan atribusi penyebab dengan menggabungkan sisa kasus serta intervensi bersamaan."
+    },
+    {
+      "nomor": 12,
+      "kunci": "C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Keberhasilan cahaya dan dialog tidak menghapus terhentinya adegan. Ungkapan tanpa cela bertentangan dengan catatan gangguan tersebut.",
+      "hots": "Menganalisis pertentangan penilaian menyeluruh dengan satu kelemahan yang relevan."
+    },
+    {
+      "nomor": 13,
+      "kunci": "D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "D mengakui manfaat jalur landai serta keterbatasan menuju kursi dan toilet. Judul awal memperluas satu kemajuan menjadi akses menyeluruh.",
+      "hots": "Menilai keseimbangan cakupan judul dengan mengintegrasikan keberhasilan sebagian dan dua hambatan."
+    },
+    {
+      "nomor": 14,
+      "kunci": "A",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Satu kolam dan pagi cerah tidak mewakili semua kolam serta cuaca. Lebih sedikit capung juga tidak sama dengan penghindaran tanpa pengecualian.",
+      "hots": "Menganalisis perluasan lokasi, kondisi, dan makna frekuensi menjadi perilaku mutlak."
+    },
+    {
+      "nomor": 15,
+      "kunci": "B",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Mira tidak membawa piala. Pilihannya mendahulukan bantuan dan hubungan pertemanan justru menggerakkan penyelesaian cerita.",
+      "hots": "Mengintegrasikan perubahan orientasi tokoh dan akhir cerita untuk menilai fokus judul."
+    },
+    {
+      "nomor": 16,
+      "kunci": "C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Kesepakatan hanya mencakup survei. Fungsi halaman dan anggaran belum diputuskan.",
+      "hots": "Membedakan status usulan, keputusan prosedural, dan pelaksanaan untuk menguji judul berita."
+    },
+    {
+      "nomor": 17,
+      "kunci": "D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Data menunjukkan pengurangan tanah terbawa pada petak uji, sedangkan penjelasan membahas akar dan daun. D tidak meluas ke seluruh bencana.",
+      "hots": "Mengevaluasi kesepadanan cakupan dengan membedakan erosi dari seluruh jenis bencana dan kepastian pencegahan."
+    },
+    {
+      "nomor": 18,
+      "kunci": "A",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Riwayat atlet memang benar, tetapi porsinya kecil. Judul menggeser pusat profil dari perbaikan komunikasi menuju latar belakang sampingan.",
+      "hots": "Menganalisis hierarki informasi untuk membedakan fakta benar dari fokus representatif."
+    },
+    {
+      "nomor": 19,
+      "kunci": "B",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Hasil hanya berlaku sebagai laporan preferensi 25 dari 32 responden klub. Tidak ada bukti pendapat semua siswa ataupun kebulatan di dalam klub.",
+      "hots": "Menguji representativitas sampel dan klaim kebulatan dengan dua batas data."
+    },
+    {
+      "nomor": 20,
+      "kunci": "C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "C menyertakan keunggulan sekaligus kendala istilah. Kemudahan bagi setiap pembaca tidak dijamin oleh ilustrasi dan alur saja.",
+      "hots": "Menilai revisi yang menjaga keseimbangan antara daya tarik dan keterbatasan akses pemahaman."
+    },
+    {
+      "nomor": 21,
+      "kunci": "D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Adegan hanya menunjukkan langkah awal mengatasi takut dengan teman. Keberhasilan di panggung sekolah belum ditampilkan.",
+      "hots": "Menganalisis selisih antara perkembangan awal dan capaian akhir yang diasumsikan judul."
+    },
+    {
+      "nomor": 22,
+      "kunci": "A",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Esai memberi kelebihan berbeda pada kedua media dan menyarankan pemilihan sesuai kebutuhan. Penggantian total bertentangan dengan struktur argumennya.",
+      "hots": "Menganalisis distorsi hubungan komplementer menjadi dominasi mutlak."
+    },
+    {
+      "nomor": 23,
+      "kunci": "A,B",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "A menunjukkan faktor lain yang belum diperiksa; B tetap melaporkan perbedaan yang ada tanpa memastikan penyebab tunggal.",
+      "hots": "Mengevaluasi kendali variabel dan memilih revisi deskriptif yang sesuai cakupan uji."
+    },
+    {
+      "nomor": 24,
+      "kunci": "A,C,D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Tidak ada data pembanding untuk termurah. Struktur tulisan berpusat pada keluarga dan keberlangsungan produksi, bukan daftar harga.",
+      "hots": "Menilai dukungan bagi superlatif dan menimbang bobot tiga bagian tulisan terhadap rincian harga."
+    },
+    {
+      "nomor": 25,
+      "kunci": "B,C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Pidato mengakui fasilitas awal tetapi menekankan perbaikan dua tahap yang bermasalah. B dan C sesuai struktur tersebut.",
+      "hots": "Menguraikan struktur masalah-solusi untuk menilai ketuntasan dan fokus judul."
+    },
+    {
+      "nomor": 26,
+      "kunci": "A,B,D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Foto menunjukkan tanda sekolah pada 1955 tetapi tidak menyatakan kapan penetapan terjadi. Judul yang tidak memaksakan tahun dan status resmi lebih jujur.",
+      "hots": "Mengevaluasi inferensi waktu dan status resmi dari jenis bukti yang berbeda."
+    },
+    {
+      "nomor": 27,
+      "kunci": {
+        "A": "Beralasan",
+        "B": "Beralasan",
+        "C": "Tidak beralasan",
+        "D": "Tidak beralasan"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Surat dan mangkuk yang tetap disediakan mendukung penantian. Catatan menolak kematian, sedangkan bunyi kereta tidak menetapkan lokasi pemakaman.",
+      "hots": "Mengintegrasikan citraan dan catatan konteks untuk membedakan tafsir sah dari asumsi literal."
+    },
+    {
+      "nomor": 28,
+      "kunci": {
+        "A": "Tidak beralasan",
+        "B": "Beralasan",
+        "C": "Tidak beralasan",
+        "D": "Tidak beralasan"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Makan dan transportasi awal menjadi pengeluaran di luar paket, sehingga klaim tanpa biaya tambahan apa pun tidak tepat. B hanya menyebut dua kegiatan yang benar.",
+      "hots": "Mengevaluasi kejujuran janji iklan dengan membandingkan komponen termasuk dan dikecualikan."
+    },
+    {
+      "nomor": 29,
+      "kunci": {
+        "A": "Beralasan",
+        "B": "Beralasan",
+        "C": "Beralasan",
+        "D": "Tidak beralasan"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Beberapa perubahan berlangsung bersamaan sehingga penyebab tunggal belum terisolasi. Hasil kenaikan tetap boleh dilaporkan secara deskriptif.",
+      "hots": "Menilai klaim kausal serta membedakan belum terbukti dari terbukti tidak berpengaruh."
+    },
+    {
+      "nomor": 30,
+      "kunci": {
+        "A": "Tidak beralasan",
+        "B": "Beralasan",
+        "C": "Tidak beralasan",
+        "D": "Beralasan"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Keberhasilan memerlukan peta Landak dan tenaga Kijang. Tidak ada lomba atau pemenang tunggal.",
+      "hots": "Menganalisis hubungan karakter awal, hambatan, dan kerja sama untuk menguji fokus judul."
+    },
+    {
+      "nomor": 31,
+      "kunci": "C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Jumlah tercatat memang turun, tetapi populasi pengendara juga turun dan cakupan pemeriksaan berubah. Karena kondisi tidak sebanding, judul harus membatasi diri pada laporan deskriptif dan menyebut keterbatasan.",
+      "hots": "Mengintegrasikan dua sumber untuk mengevaluasi atribusi kausal ketika jumlah pengendara dan cakupan pencatatan berubah."
+    },
+    {
+      "nomor": 32,
+      "kunci": "A",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Dua warga mendukung pameran bersyarat, sedangkan satu keluarga menuntut benda tertentu. B membuka ruang perawatan dan pemeriksaan hak tanpa menghapus perbedaan itu.",
+      "hots": "Mengevaluasi dua judul melalui representasi suara yang beragam dan batas tuntutan kepemilikan."
+    },
+    {
+      "nomor": 33,
+      "kunci": "D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Hasil berupa rata-rata laporan kelompok yang memilih sendiri, bukan jaminan tambahan 35 menit bagi tiap remaja. Perbedaan olahraga dan pengukuran mandiri menambah batas inferensi.",
+      "hots": "Menilai validitas kausal, generalisasi individual, dan kualitas pengukuran sebelum memilih revisi terkalibrasi."
+    },
+    {
+      "nomor": 34,
+      "kunci": "B",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Cerita mengubah pemaknaan ketidakhadiran fisik menjadi kepedulian yang tidak dilihat anak. Judul usulan mempertahankan tuduhan yang justru dikoreksi akhir cerita.",
+      "hots": "Mengevaluasi keterandalan perspektif awal dengan merekonstruksi fungsi kilas balik, surat, dan koreksi penutup."
+    },
+    {
+      "nomor": 35,
+      "kunci": "C",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Editorial mendukung perluasan dengan syarat perbaikan keselamatan. Judul kedua memuat capaian dan pekerjaan tersisa; gagal total mengubah posisi menjadi penolakan menyeluruh.",
+      "hots": "Menilai kesetiaan judul terhadap posisi bernuansa dan rekomendasi yang tidak mengikuti penolakan total."
+    },
+    {
+      "nomor": 36,
+      "kunci": "A",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Artikel tidak memastikan sampah hilang; ia meminta penilaian berdasarkan penggunaan ulang. Data pengembalian harus dipertahankan agar pembaca dapat menilai keterbatasan sistem.",
+      "hots": "Mengevaluasi integritas editorial dan mensintesis syarat manfaat dari hasil awal, kendala, serta simpulan artikel."
+    },
+    {
+      "nomor": 37,
+      "kunci": "A,C,D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Data menunjukkan hitungan masuk, bukan warga unik atau rasa aman. Festival bersamaan membatasi atribusi kenaikan kepada lampu.",
+      "hots": "Menguji tiga lompatan inferensi: kausalitas, orang unik dari jumlah kunjungan, dan rasa aman dari aktivitas masuk."
+    },
+    {
+      "nomor": 38,
+      "kunci": "B,D",
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Glosarium tidak meniadakan metafora berlapis; kalimat pendek tidak meniadakan kebutuhan pengetahuan sejarah. Data belum mendukung peringkat untuk semua siswa maupun kesulitan yang sama.",
+      "hots": "Mengevaluasi klaim peringkat universal dari atribut yang berlawanan dan memilih bingkai komparasi tanpa peringkat yang belum teruji."
+    },
+    {
+      "nomor": 39,
+      "kunci": {
+        "A": "Beralasan",
+        "B": "Beralasan",
+        "C": "Beralasan",
+        "D": "Tidak beralasan"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Ketiga sumber memberi petunjuk, tetapi belum mengikat banjir dalam ingatan kepada berita 1962. Judul harus menyatakan penelusuran, bukan kepastian tanggal.",
+      "hots": "Mengevaluasi triangulasi tiga sumber dengan ketidakpastian lokasi rinci, waktu pergantian jembatan, dan identitas peristiwa."
+    },
+    {
+      "nomor": 40,
+      "kunci": {
+        "A": "Tidak beralasan",
+        "B": "Tidak beralasan",
+        "C": "Beralasan",
+        "D": "Tidak beralasan"
+      },
+      "opsi_ditelaah": 4,
+      "status": "LULUS",
+      "dasar": "Keluhan lima siswa merupakan alasan kajian yang sah, tetapi belum membuktikan bahaya, sikap semua siswa, atau keputusan penggantian. C menyatakan tahap dan cakupan yang benar.",
+      "hots": "Mengevaluasi gabungan klaim kesehatan, generalisasi suara, dan lompatan prosedur sambil memilih formulasi yang menjaga keluhan sebagai fakta."
+    }
+  ],
+  "limits": [
+    "Telaah oleh penulis yang sama, belum uji panel independen atau uji empiris siswa.",
+    "Kesulitan dan estimasi waktu adalah penilaian editorial, bukan hasil kalibrasi statistik.",
+    "Sebagian pengecoh sengaja memuat klaim absolut; tidak diklaim memiliki daya beda empiris."
+  ],
+  "integration": {
+    "format": "Array JSON berisi 40 objek; tanpa wrapper, id, atau metadata tambahan pada objek soal.",
+    "target": "Kandidat bagian topik Kesesuaian judul dan isi, theme Menilai dan menanggapi, SMP Kelas 9.",
+    "keys": {
+      "PG_TUNGGAL": "Huruf A-D sebagai string",
+      "PGK_MA": "String huruf dipisahkan koma tanpa spasi, misalnya A,C atau A,B,D",
+      "PGK_KATEGORI": "Objek A/B/C/D bernilai label yang persis terdaftar pada categories"
+    },
+    "non_category_categories": "Array kosong",
+    "order": "10 MUDAH, 20 SEDANG, 10 SULIT; pada setiap kelompok PG_TUNGGAL lalu PGK_MA lalu PGK_KATEGORI.",
+    "execution": "Belum digabungkan ke group, workbook, aplikasi, generator, atau database. Pengintegrasi dapat membaca array dan menggabungkannya setelah persetujuan."
+  },
+  "sha256": "edc7943ad53139d0466b32acb9b2e2950ad814b955a017aca3956007988d2ad3"
+}

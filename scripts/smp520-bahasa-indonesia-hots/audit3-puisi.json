@@ -1,0 +1,1841 @@
+{
+  "tanggal": "2026-12-01",
+  "ruang_lingkup": "Audit isi individual oleh penulis disertai validasi struktural; bukan penilaian pakar independen atau uji empiris siswa.",
+  "target": {
+    "jenjang": "SMP",
+    "kelas": 9,
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Bahasa kias dan puisi"
+  },
+  "ringkasan": {
+    "jumlah_soal": 40,
+    "jumlah_opsi_ditelaah": 160,
+    "jumlah_hots_substantif": 30,
+    "jumlah_non_hots": 10,
+    "revisi_diterapkan": 3
+  },
+  "revisi_nyata": [
+    {
+      "nomor": 24,
+      "field": "stimulus",
+      "sebelum": "Biola baru itu mengilap di pangkuanku,",
+      "sesudah": "Biola baru yang mahal mengilap di pangkuanku,",
+      "alasan": "Menautkan klaim alat mahal pada bukti eksplisit, bukan asumsi dari kilau.",
+      "status": "Diterapkan"
+    },
+    {
+      "nomor": 25,
+      "field": "stimulus",
+      "sebelum": "Rodanya tak dapat menaiki undakan.",
+      "sesudah": "Kursi rodanya tak dapat menaiki undakan.",
+      "alasan": "Memperjelas kebutuhan akses Dini tanpa menuntut tebakan mengenai roda.",
+      "status": "Diterapkan"
+    },
+    {
+      "nomor": 33,
+      "field": "pembahasan",
+      "sebelum": "meski hasil pertemuan belum dinyatakan.",
+      "sesudah": "meski hasil pertemuan dan koreksi nilai resmi belum dinyatakan.",
+      "alasan": "Memisahkan arah pemulihan etis dari hasil administratif yang belum terbukti.",
+      "status": "Diterapkan"
+    }
+  ],
+  "audit_individual": [
+    {
+      "nomor": 1,
+      "judul": "Puisi asli: Saku Ibu",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "cognitive_level": "C2",
+      "catatan_individual": "Kasih ditopang jahitan dan pesan; suhu literal ditolak.",
+      "kecukupan_konteks": "Jahitan dan pesan belajar memperlihatkan perhatian ibu. Kehangatan merujuk pada kasih yang diingat aku, bukan suhu benda.",
+      "penilaian_hots": "Pemaknaan dibantu konteks perhatian yang jelas; tidak ada penafsiran bersaing yang perlu dievaluasi. C2 tepat.",
+      "operasi_bukti": "Bukan HOTS; memahami ungkapan kasih sayang dalam konteks langsung.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kasih sayang ibu yang tetap dirasakan aku.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Perhatian berupa jahitan dan pesan mendukung makna kasih sayang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Panas setrika yang membakar saku seragam.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Setrika dan luka bakar tidak muncul dalam puisi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tangan ibu yang dimasukkan ke dalam tas.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tangan tidak dibawa secara fisik; aku membawa kesan perhatian.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Cuaca kelas yang lebih panas daripada rumah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada perbandingan suhu rumah dan kelas.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 2,
+      "judul": "Puisi asli: Perahu Lipatan",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "cognitive_level": "C2",
+      "catatan_individual": "Percobaan ulang tidak menjamin perahu berikutnya berhasil.",
+      "kecukupan_konteks": "Aku mengakui kecewa, lalu melipat lembar baru dan mencoba lagi. Puisi menonjolkan ketekunan setelah kegagalan.",
+      "penilaian_hots": "Simpulan mengikuti urutan eksplisit perahu koyak lalu mencoba lagi. Ini pemahaman C2, bukan analisis alternatif.",
+      "operasi_bukti": "Bukan HOTS; merangkum tindakan mencoba kembali yang disampaikan jelas.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Aku menyalahkan batu atas semua kegagalannya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Batu disebut sebagai rintangan, tetapi tidak ada tindakan menyalahkan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Aku kembali mencoba setelah mengalami kegagalan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Melipat lembar baru dan mencoba lagi mendukung simpulan ini.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Aku berhenti bermain karena tidak memiliki kertas.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Lembar baru tersedia dan aku tidak berhenti.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Aku berhasil membuat perahu yang tidak mungkin rusak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Puisi tidak menjamin perahu berikutnya kebal kerusakan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 3,
+      "judul": "Puisi asli: Wajah Keran",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "cognitive_level": "C2",
+      "catatan_individual": "Tetesan dan ulir memastikan konteks bocor.",
+      "kecukupan_konteks": "Tetesan saat keran tidak dipakai dan perbaikan ulir menjelaskan bahwa keran bocor. Menangis merupakan penggambaran kias.",
+      "penilaian_hots": "Petunjuk kebocoran tersedia secara langsung; soal tidak diklaim sebagai HOTS hanya karena menggunakan personifikasi.",
+      "operasi_bukti": "Bukan HOTS; memaknai personifikasi dengan petunjuk langsung.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "penjaga yang sedih melihat halaman.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Yang digambarkan menangis ialah keran, bukan penjaga.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "bak yang sengaja dikosongkan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Bak justru digunakan menampung air.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "keran bocor sehingga air terus menetes.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Tetesan dan ulir yang dirapatkan menunjukkan kebocoran.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "air yang berubah menjadi air mata manusia.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Puisi tidak menyatakan perubahan zat menjadi air mata.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 4,
+      "judul": "Puisi asli: Pita Suara",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "cognitive_level": "C2",
+      "catatan_individual": "Getaran tubuh ditautkan kegugupan, bukan iri tanpa tokoh pembanding.",
+      "kecukupan_konteks": "Perbandingan lutut dengan daun tertiup angin, kertas bergetar, serta tarikan napas menunjukkan kegugupan menjelang membaca.",
+      "penilaian_hots": "Siswa menghubungkan tanda tubuh dengan perasaan yang jelas. Operasinya C2 tanpa penilaian terhadap klaim kompleks.",
+      "operasi_bukti": "Bukan HOTS; memahami tanda kegugupan yang lazim dan langsung.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "marah karena namanya salah disebut.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak disebut kesalahan penyebutan nama atau kemarahan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "bosan karena sudah sering tampil.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Getaran menjelang tampil bukan petunjuk kebosanan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "iri kepada pembaca sebelumnya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada pembaca lain yang menjadi sasaran iri.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "gugup ketika akan tampil di panggung.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Getaran dan usaha mengatur napas mendukung perasaan gugup.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 5,
+      "judul": "Puisi asli: Jarak di Meja",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "cognitive_level": "C2",
+      "catatan_individual": "Gunung diam menghalangi komunikasi, bukan pekerjaan.",
+      "kecukupan_konteks": "Pertengkaran menyebabkan diam di antara dua teman. Peminjaman penghapus dan senyum mulai membuka percakapan, sehingga gunung melambangkan penghalang hubungan.",
+      "penilaian_hots": "Penghalang komunikasi langsung diterangkan oleh pertengkaran dan percakapan pertama. Soal ini C2.",
+      "operasi_bukti": "Bukan HOTS; memahami lambang jarak komunikasi dengan konteks eksplisit.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "jarak hubungan karena keduanya tidak saling berbicara.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Diam setelah pertengkaran menunjukkan renggangnya komunikasi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "gunung sungguhan yang tumbuh di antara meja.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Meja kelas tidak benar-benar dipisahkan gunung.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "tumpukan tugas yang belum selesai dikerjakan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada keterangan tugas menumpuk.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "suara pertengkaran yang semakin keras.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kata diam berlawanan dengan suara yang semakin keras.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 6,
+      "judul": "Puisi asli: Tanda pada Kalender",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "cognitive_level": "C2",
+      "catatan_individual": "Waktu subjektif dijelaskan rindu dan persiapan menyambut.",
+      "kecukupan_konteks": "Persiapan cangkir dan lingkaran tanggal menunjukkan penantian. Kerinduan membuat waktu terasa lambat seperti gerak siput.",
+      "penilaian_hots": "Menjelaskan perbandingan ini cukup dengan memahami penantian dan rindu; tidak memerlukan evaluasi bukti bersaing.",
+      "operasi_bukti": "Bukan HOTS; menafsirkan perbandingan sederhana yang dijelaskan larik penutup.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kakak pulang dengan membawa siput.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Siput digunakan sebagai pembanding kecepatan waktu, bukan bawaan kakak.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Penanti merasakan waktu berjalan lambat karena rindu.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Larik terakhir secara jelas menghubungkan rindu dengan sore yang panjang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kalender di rumah tidak memiliki angka tanggal.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tanggal kepulangan justru dapat dilingkari pada kalender.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Aku ingin menunda kepulangan kakak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Persiapan menyambut menunjukkan harapan kakak segera pulang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 7,
+      "judul": "Puisi asli: Biji di Pot Retak",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,C",
+      "cognitive_level": "C2",
+      "catatan_individual": "Dua benar: perawatan dan tunas yang dikias sebagai pengangkat topi.",
+      "kecukupan_konteks": "Penyiraman tiap pagi membuktikan perawatan. Tunas mengangkat topi tanah merupakan ungkapan kias bagi tunas yang menembus permukaan tanah.",
+      "penilaian_hots": "Dua jawaban benar diperoleh dari pemahaman langsung terhadap tindakan dan kias yang sederhana; level C2.",
+      "operasi_bukti": "Bukan HOTS; memahami tindakan dan ungkapan sederhana dalam satu puisi.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Aku merawat tanaman secara rutin.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kusiram tiap pagi menyatakan perawatan rutin.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pot yang retak langsung dibuang oleh aku.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pot ditambal dan masih dipakai, bukan dibuang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tunas yang muncul digambarkan seolah dapat mengangkat topi.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Tindakan mengangkat topi diberikan kepada tunas.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Halaman sudah penuh pohon besar sejak awal.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Hijau pertama tidak mendukung keadaan sudah penuh pohon besar.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 8,
+      "judul": "Puisi asli: Payung di Gerbang",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,C",
+      "cognitive_level": "C2",
+      "catatan_individual": "Tiga benar; bahu basah menegaskan biaya berbagi.",
+      "kecukupan_konteks": "Aku menyatakan tidak membawa payung. Benang air menggambarkan garis-garis hujan, sedangkan ajakan dan bahu basah menunjukkan kesediaan berbagi.",
+      "penilaian_hots": "Tiga pernyataan mengikuti informasi dan kias yang langsung terbaca, sehingga tidak diberi label HOTS.",
+      "operasi_bukti": "Bukan HOTS; mengenali situasi dan makna ungkapan dalam konteks jelas.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Aku tidak membawa payung ketika hujan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Tak membawa payung tertulis dalam larik kedua.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Benang air merupakan gambaran kias bagi hujan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Hujan dilukiskan sebagai benang yang menjahit halaman.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Teman bersedia berbagi perlindungan meski ikut basah.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Ajakan berjalan bersama dan bahu basah menunjukkan berbagi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Teman membiarkan aku berjalan sendirian tanpa perlindungan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Langkah kami tetap bersama membantah keadaan ditinggalkan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 9,
+      "judul": "Puisi asli: Setelah Latihan",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Sesuai",
+        "B": "Tidak sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "cognitive_level": "C2",
+      "catatan_individual": "Kategori 1:3; urutan penguncian tetap sesudah latihan.",
+      "kecukupan_konteks": "Sepatu mengunyah debu menggambarkan gerak di lapangan. Bola ditata, lelah disebut, dan gerbang dikunci menjelang mereka pulang.",
+      "penilaian_hots": "Klasifikasi 1:3 ini memeriksa pemahaman langsung. Format kategori tidak dengan sendirinya menjadikan soal HOTS.",
+      "operasi_bukti": "Bukan HOTS; memeriksa pemahaman kias dan peristiwa yang disampaikan langsung.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Sepatu mengunyah debu berarti para pemain bergerak di lapangan berdebu.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Gerak mengejar bola di lapangan mendukung makna kias ini.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pemain meninggalkan bola berserakan ketika pulang.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Menata bola kembali berlawanan dengan membiarkannya berserakan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tidak ada rasa lelah setelah latihan.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Lelah menggantung secara jelas menunjukkan kelelahan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Gerbang sudah dikunci sebelum latihan dimulai.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Penguncian muncul sesudah latihan, bukan sebelum mulai.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 10,
+      "judul": "Puisi asli: Jendela Nenek",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "cognitive_level": "C2",
+      "catatan_individual": "Kategori 3:1; tersesat bukan perpindahan jarum keluar rumah.",
+      "kecukupan_konteks": "Aku belajar menyulam, mendapat bimbingan saat salah mengarahkan jarum, dan akhirnya membuat bentuk daun. Cahaya menari bukan gerak manusia sungguhan.",
+      "penilaian_hots": "Kategori 3:1 didasarkan pada pemahaman eksplisit serta makna kias kontekstual; tetap C2.",
+      "operasi_bukti": "Bukan HOTS; mengerti kegiatan dan ungkapan yang konteksnya sederhana.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Aku sedang belajar menyulam bersama nenek.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Belajar menyilang benang dilakukan di dekat nenek yang menyulam.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Cahaya menari merupakan ungkapan kias.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Menari menghidupkan gambaran cahaya pada kain.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Nenek membantu ketika aku kesulitan.",
+          "putusan": "Sesuai",
+          "alasan_bukti_spesifik": "Nenek membimbing sesudah jarumku tersesat.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jarum benar-benar berjalan meninggalkan rumah.",
+          "putusan": "Tidak sesuai",
+          "alasan_bukti_spesifik": "Tersesat menunjuk kesulitan menyulam, bukan jarum pergi dari rumah.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 11,
+      "judul": "Puisi asli: Jam di Dinding Pos",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "cognitive_level": "C4",
+      "catatan_individual": "Pujian parsial diuji terhadap ketimpangan dan persetujuan jadwal.",
+      "kecukupan_konteks": "Dua kursi hangat berlawanan dengan pengakuan milik bersama. Kolom persetujuan menandai usaha membagi tanggung jawab melalui kesediaan, sehingga pujian kepada dua penjaga saja belum mencakup gerak puisi.",
+      "penilaian_hots": "Siswa harus menguji tafsir parsial terhadap tiga bagian: slogan kebersamaan, kehadiran terbatas, dan cara membentuk jadwal. Analisis hubungan ini substantif C4.",
+      "operasi_bukti": "Menguji kecukupan tafsir pujian dengan mengintegrasikan ironi partisipasi dan solusi persetujuan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tepat, sebab jam berlari membuktikan semua warga sudah berjaga.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Jam berlari menunjukkan waktu berjalan, bukan kehadiran semua warga.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kurang lengkap, sebab kontras ucapan bersama dengan dua kursi mengarah pada perlunya tanggung jawab yang disepakati.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mencakup kontras rapat-malam dan fungsi persetujuan pada penutup.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Keliru, sebab dua penjaga pasti ingin menguasai kampung.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada bukti motif menguasai kampung pada kedua penjaga.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tepat, sebab kolom persetujuan tidak berkaitan dengan masalah jaga.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Persetujuan justru menjawab ketimpangan partisipasi yang ditampilkan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 12,
+      "judul": "Puisi asli: Pagar Kebun",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "cognitive_level": "C4",
+      "catatan_individual": "Undangan dan pintu tidak terkunci membantah penolakan total.",
+      "kecukupan_konteks": "Puisi membedakan membatasi gangguan terhadap bibit dari menolak tetangga. Pintu terbuka dan undangan bersyarat menjadi bukti langsung bahwa batas dapat melindungi tanpa memutus hubungan.",
+      "penilaian_hots": "Jawaban memerlukan pemilihan bukti pembantah yang relevan, bukan sekadar menyebut pagar sebagai simbol. Siswa membedakan batas terhadap gangguan dan terhadap manusia.",
+      "operasi_bukti": "Membandingkan lambang penolakan dengan bukti akses terbuka dan tujuan perlindungan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tinggi pagar hanya setinggi dada sehingga tidak mungkin bermakna apa pun.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tinggi pagar tidak meniadakan kemungkinan makna simbolis.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Bibit cabai pernah dimakan kambing sehingga tetangga pasti bersalah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kambing pemakan bibit tidak membuktikan kesalahan tetangga.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pintu tidak dikunci dan ada undangan masuk dengan syarat menjaga tunas.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Dua bukti akses terbuka membantah penolakan total sekaligus menjelaskan batas.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pagar baru dibangun sehingga hubungan tetangga pasti makin buruk.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kebaruan pagar tidak membuktikan memburuknya hubungan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 13,
+      "judul": "Puisi asli: Foto yang Diputar",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "cognitive_level": "C4",
+      "catatan_individual": "Transfer mempertahankan pemeriksaan konteks, bukan alasan rumah sakit untuk semua.",
+      "kecukupan_konteks": "Foto pertama tidak memuat alasan ketidakhadiran Raka. Maknanya bukan melarang penilaian, melainkan memeriksa konteks sebelum menghakimi; tindakan A mempertahankan prinsip tersebut.",
+      "penilaian_hots": "Siswa menyarikan relasi bukti terbatas-putusannya lalu menguji penerapannya. Transfer memerlukan analisis prinsip, bukan menyalin pesan literal.",
+      "operasi_bukti": "Mentransfer hubungan antara potongan bukti dan putusan ke konteks keterlambatan, sambil menolak generalisasi baru.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Memastikan konteks keterlambatan teman sebelum menyebutnya tidak disiplin dari satu foto gerbang.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pemeriksaan konteks menghindari putusan dari satu potongan informasi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menghapus seluruh foto kegiatan agar tidak ada orang yang dapat menilai apa pun.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Puisi menambah foto berkonteks, bukan melarang seluruh dokumentasi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menyimpulkan teman malas dari satu tangkapan layar tanpa bertanya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Putusan dari satu tangkapan layar mengulangi kesalahan komentar.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menganggap semua teman yang absen pasti sedang menjaga orang sakit.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Satu alasan Raka tidak boleh digeneralisasi kepada semua yang absen.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 14,
+      "judul": "Puisi asli: Lampu Bengkel",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "cognitive_level": "C5",
+      "catatan_individual": "Tanggung jawab dinilai bersama risiko baut dan komunikasi penundaan.",
+      "kecukupan_konteks": "Kesalahan baut menunjukkan batas tenaga. Mengabari pemilik untuk pesanan yang bisa ditunda menjaga tanggung jawab melalui komunikasi, bukan pengabaian.",
+      "penilaian_hots": "Evaluasi memerlukan penimbangan ketekunan terhadap keselamatan kerja dan kewajiban komunikasi; bukan sekadar memaknai lampu.",
+      "operasi_bukti": "Menilai dua bentuk tanggung jawab berdasarkan risiko dan tindakan penutup.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Ya, tanggung jawab selalu berarti bekerja tanpa tidur.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kerja tanpa tidur justru terkait kesalahan baut.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ya, memberi kabar sama dengan membatalkan semua pekerjaan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Penundaan terbatas dengan kabar bukan pembatalan semua pesanan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tidak, sebab semua pesanan terbukti telah selesai.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak dinyatakan bahwa semua pesanan selesai.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak, penjadwalan terbuka menjawab risiko kesalahan tanpa mengabaikan pemilik pesanan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menggabungkan bukti risiko dengan solusi penjadwalan yang terbuka.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 15,
+      "judul": "Puisi asli: Peta Tanpa Jembatan",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "cognitive_level": "C4",
+      "catatan_individual": "Kontradiksi peta dan kondisi tidak berarti semua peta salah.",
+      "kecukupan_konteks": "Jembatan utuh hanya pada peta, sedangkan kenyataannya runtuh. Tanggal dan pertanyaan kepada warga mengarah pada verifikasi informasi, bukan penolakan semua peta.",
+      "penilaian_hots": "Analisis memisahkan kualitas estetis dari keandalan informasi dengan menggunakan kontradiksi spesifik dalam puisi.",
+      "operasi_bukti": "Menguji klaim jaminan dengan pertentangan representasi dan kenyataan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Ditolak karena semua peta berwarna selalu menyesatkan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Satu peta tidak mutakhir tidak membuktikan semua peta berwarna menyesatkan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Diterima karena pita biru berarti sungai dangkal.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pita biru menggambarkan bentuk sungai, bukan kedalamannya.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ditolak karena gambaran lama perlu diperiksa terhadap keadaan jembatan sekarang.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menggunakan kontradiksi jembatan kertas dan jembatan nyata sebagai bukti relevan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Diterima karena bertanya kepada warga menghilangkan kebutuhan melihat jalan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Bertanya menambah pemeriksaan, bukan menghapus perhatian terhadap jalan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 16,
+      "judul": "Puisi asli: Akar Dua Pohon",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "cognitive_level": "C4",
+      "catatan_individual": "Transfer bantuan wajib berbasis pemeriksaan, bukan perbedaan acak.",
+      "kecukupan_konteks": "Perubahan bukan sekadar memberi perlakuan berbeda, melainkan memeriksa tanah masing-masing sebelum menyiram. Pemeriksaan pekerjaan sebelum latihan tambahan mempertahankan relasi itu.",
+      "penilaian_hots": "Siswa harus mempertahankan struktur alasan saat berpindah dari tanaman ke pembelajaran; jawaban bukan penggantian kata air menjadi bantuan semata.",
+      "operasi_bukti": "Mentransfer kritik keseragaman menuju bantuan berbasis bukti kebutuhan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Memberi latihan tambahan menurut kesulitan tiap siswa setelah memeriksa pekerjaannya.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pemeriksaan kesulitan berpadanan dengan meraba tanah sebelum membagi air.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Memberi semua siswa tugas berbeda secara acak tanpa pemeriksaan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Keacakan tidak memiliki dasar kebutuhan seperti tanah masing-masing.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menyamakan jumlah bantuan meskipun kebutuhan siswa terbukti berbeda.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Keseragaman kalender justru menjadi cara lama yang dikoreksi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menghentikan bantuan kepada siswa yang hasilnya belum meningkat.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Puisi mengubah cara merawat, bukan menghentikan perawatan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 17,
+      "judul": "Puisi asli: Tepuk di Aula",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "cognitive_level": "C4",
+      "catatan_individual": "Apresiasi dan koreksi dapat dipertahankan sekaligus.",
+      "kecukupan_konteks": "Aku memeriksa lalu memperbaiki angka, tetapi tetap menyimpan penghargaan. Keduanya menunjukkan penerimaan pujian yang tidak membebaskan isi dari pemeriksaan.",
+      "penilaian_hots": "Menyelesaikan ketegangan antara apresiasi dan akuntabilitas membutuhkan sintesis bukti dua tindakan, bukan pelabelan perasaan.",
+      "operasi_bukti": "Mengintegrasikan dua sikap yang tampak berlawanan dan menolak tafsir ekstrem.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pujian membuktikan semua isi pidato benar.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Angka tertukar membantah bahwa tepuk menjamin kebenaran.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Koreksi membuat semua penghargaan harus ditolak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tepuk tetap disimpan sehingga penghargaan tidak ditolak total.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kawan ingin merusak keberhasilan pembicara.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Koreksi terbukti benar setelah catatan diperiksa; niat merusak tidak didukung.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Penghargaan dapat diterima tanpa menjadikannya alasan menutup kesalahan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mencakup penerimaan tepuk dan pengiriman koreksi sekaligus.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 18,
+      "judul": "Puisi asli: Surat di Laci",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "cognitive_level": "C4",
+      "catatan_individual": "Bukti pengaruh surat harus menghubungkan pesan dengan tindakan.",
+      "kecukupan_konteks": "Surat berpengaruh karena prinsipnya dijalankan: aku tidak langsung menghukum adik, melainkan mendengar pihak yang hadir. Hasil penyelidikan memperlihatkan pentingnya tindakan itu.",
+      "penilaian_hots": "Siswa menyeleksi bukti kausal yang relevan di antara rincian benar tetapi kurang menentukan. Ini analisis fungsi lambang surat.",
+      "operasi_bukti": "Memilih bukti hubungan pengaruh pesan dan tindakan untuk menguji tafsir benda kenangan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tinta memudar sehingga surat pasti sudah lama disimpan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Usia surat tidak membuktikan pengaruhnya pada keputusan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Penundaan marah dan pemeriksaan saksi menjalankan pesan mendengarkan sebelum memutuskan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kesamaan prinsip surat dan prosedur aku membantah klaim tidak berpengaruh.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Laci menjadi tempat penyimpanan benda berharga.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Nilai tempat penyimpanan tidak menunjukkan penerapan pesan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kucing berada di dekat jendela ketika gelas pecah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kucing menjelaskan penyebab gelas pecah, tetapi bukan hubungan surat dengan tindakan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 19,
+      "judul": "Puisi asli: Jalan Memutar",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "cognitive_level": "C5",
+      "catatan_individual": "Keamanan dipadukan dengan jadwal; generalisasi semua jalan pintas ditolak.",
+      "kecukupan_konteks": "Jalan panjang dipilih karena papan rapuh, tetapi obat tetap sampai sebelum jadwal. Puisi tidak menolak kecepatan secara mutlak atau menyatakan semua jalan pintas berbahaya.",
+      "penilaian_hots": "Penilaian judul menuntut batas generalisasi serta penggabungan keamanan dan ketepatan waktu, bukan sekadar memilih kata yang muncul.",
+      "operasi_bukti": "Mengevaluasi generalisasi dalam judul berdasarkan alasan dan hasil perjalanan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Semua Jalan Pintas Selalu Membahayakan Siapa Saja.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Semua jalan pintas melampaui satu kondisi papan rapuh.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kecepatan Tidak Pernah Diperlukan dalam Pengantaran Obat.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Batas jadwal minum menunjukkan waktu tetap penting.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Memilih Rute Aman agar Tujuan Tepat Waktu Tercapai.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mengakomodasi alasan aman dan keberhasilan memenuhi jadwal.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keberuntungan Menyelamatkan Obat yang Terjatuh ke Parit.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Obat tetap kering dan tidak diceritakan jatuh ke parit.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 20,
+      "judul": "Puisi asli: Kursi Pendengar",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "cognitive_level": "C4",
+      "catatan_individual": "Jeda mengurangi dominasi tanpa menghilangkan rencana lampu.",
+      "kecukupan_konteks": "Aku masih menyampaikan rencana lampu. Yang berubah adalah dominasi, bukan keberanian; jeda membuka kesempatan munculnya usul Nina.",
+      "penilaian_hots": "Siswa membedakan berkurangnya dominasi dari hilangnya partisipasi melalui kontras awal dan akhir puisi.",
+      "operasi_bukti": "Menguji tafsir kehilangan keberanian melalui bukti partisipasi yang tetap ada dan perubahan pembagian ruang.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tidak; ia tetap berpendapat sambil memberi ruang yang memungkinkan usul Nina terdengar.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memakai bukti rencana lampu serta dampak jeda secara bersamaan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ya; setiap jeda menandakan tidak mempunyai gagasan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Jeda diberikan sengaja setelah bertanya, bukan bukti ketiadaan gagasan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tidak; ia sudah menyerahkan seluruh keputusan kepada Nina.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Aku tetap mengemukakan rencana sehingga tidak menyerahkan seluruh keputusan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Ya; penghematan biaya membuktikan rencana lampunya salah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Hubungan penghematan dan kesalahan rencana lampu tidak dinyatakan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 21,
+      "judul": "Puisi asli: Kaca Etalase",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "cognitive_level": "C4",
+      "catatan_individual": "Kata sebelum membedakan urutan pengakuan dari pengingkaran diri.",
+      "kecukupan_konteks": "Golku tetap disebut, hanya sesudah kontribusi orang lain. Foto dan daftar peran memperluas pengakuan atas kemenangan tanpa menghapus peran aku.",
+      "penilaian_hots": "Analisis diperlukan untuk membedakan dua tafsir yang berdekatan: pengakuan kolektif dan pengingkaran prestasi pribadi.",
+      "operasi_bukti": "Menganalisis urutan pengakuan untuk membedakan kerendahan hati dan penyangkalan diri.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "piala yang berkilau pasti dimenangkan sendirian.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kilau piala tidak membuktikan kemenangan tanpa tim.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "foto tim membuktikan semua anggota mencetak gol sama banyak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Foto bersama tidak menunjukkan jumlah gol tiap orang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "nama pada piala membuat peran orang lain tidak penting.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pengumpan, penjaga, dan pelatih justru diberi tempat dalam ingatan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "aku tetap mengakui golnya, tetapi menempatkannya dalam rangkaian kontribusi tim.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kata sebelum menunjukkan urutan pengakuan, bukan penghapusan gol sendiri.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 22,
+      "judul": "Puisi asli: Papan Pengumuman Air",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "cognitive_level": "C4",
+      "catatan_individual": "Slogan tetap ada; perbaikan dan meter melengkapi, bukan dihapus.",
+      "kecukupan_konteks": "Tulisan tetap dipertahankan. Perubahan terletak pada perbaikan sambungan dan pemeriksaan meter sehingga ajakan memperoleh dukungan tindakan serta ukuran hasil.",
+      "penilaian_hots": "Siswa menganalisis fungsi penutup sebagai jawaban atas kritik awal dan membedakan korelasi naratif dari klaim sebab tunggal.",
+      "operasi_bukti": "Mengaitkan ironi janji bocor dengan tindakan dan indikator hasil, sambil menolak sebab tunggal tanpa bukti.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Penutup membuktikan semua tulisan larangan harus dilepas.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tulisan tetap di sana membantah usul menghapus semua larangan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Penutup melengkapi ajakan dengan perbaikan dan pemantauan yang hasilnya dapat diperiksa.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memadukan laporan kerusakan, giliran pemeriksaan, dan penurunan angka.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Penutup menunjukkan angka meter lebih indah daripada puisi.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Keindahan angka tidak menjadi persoalan puisi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Penutup menyatakan pemakaian air turun hanya karena dinding penuh tulisan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Teks menampilkan tindakan tambahan, bukan bukti slogan sebagai satu-satunya sebab.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 23,
+      "judul": "Puisi asli: Jaring di Pantai",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,C",
+      "cognitive_level": "C4",
+      "catatan_individual": "Dua benar; foto tidak memastikan semua sumber sampah berhenti.",
+      "kecukupan_konteks": "Jaring digunakan mengumpulkan plastik. Catatan asal dan rencana menemui penjual melampaui dokumentasi kebersihan, tetapi tidak membuktikan semua sumber berhenti.",
+      "penilaian_hots": "Dua pilihan benar membutuhkan integrasi tujuan alat, bukti kerja, dan tindak lanjut; dua pengecoh menguji lompatan generalisasi serta dikotomi palsu.",
+      "operasi_bukti": "Menilai cakupan simpulan dan hubungan tindakan sesaat dengan penelusuran sumber.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jaring dialihkan fungsinya untuk menangani sampah, bukan mencari hasil tangkap.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Larik bukan untuk menangkap ikan menjelaskan perubahan fungsi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Foto bersih membuktikan seluruh sumber sampah laut sudah berhenti.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Satu foto tidak menunjukkan berhentinya seluruh sumber sampah.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Penimbangan dan pertemuan dengan penjual memperluas kegiatan dari tampilan bersih ke penanganan sumber.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Berat karung dan tindak lanjut ke penjual mendukung penanganan lebih dari tampilan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Rencana bertemu penjual menunjukkan pemilahan hari ini tidak berguna.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tindak lanjut melengkapi pemilahan, bukan meniadakan kegunaannya.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 24,
+      "judul": "Puisi asli: Nada Ketiga",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,C",
+      "cognitive_level": "C5",
+      "catatan_individual": "Tiga benar; konteks harga diperjelas sebelum menetapkan klaim otomatis.",
+      "kecukupan_konteks": "Biola mengilap tidak mencegah nada sumbang. Rekaman menunjukkan tekanan jari yang perlu diperbaiki, sehingga mencoba perbaikan teknik lebih beralasan daripada langsung membeli senar; kualitas alat secara umum tidak diputuskan.",
+      "penilaian_hots": "Evaluasi mengharuskan membedakan bantahan atas kepastian otomatis dari klaim ekstrem bahwa alat sama sekali tidak relevan.",
+      "operasi_bukti": "Mengevaluasi klaim otomatis melalui bukti kegagalan, diagnosis, dan batas generalisasi.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Nada sumbang pada biola baru menjadi bukti bahwa tampilan alat bukan jaminan hasil.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kontras mengilap dan sumbang membantah jaminan dari penampilan alat.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pemeriksaan rekaman mengarahkan perbaikan pada cara bermain yang dapat diamati.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Rekaman menjadi dasar mengamati kesalahan teknik.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menunda pembelian senar masuk akal karena ditemukan masalah tekanan jari.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Tekanan jari yang ditemukan memberi alasan mencoba koreksi sebelum belanja.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Puisi membuktikan kualitas alat tidak pernah berpengaruh dalam keadaan apa pun.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada perbandingan semua alat atau seluruh keadaan yang mendukung kata tidak pernah.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 25,
+      "judul": "Puisi asli: Pintu Ruang Baca",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "B,D",
+      "cognitive_level": "C4",
+      "catatan_individual": "Dua benar; akses yang diuji dibedakan dari undangan simbolis.",
+      "kecukupan_konteks": "Pintu terbuka tidak cukup ketika ada undakan dan lorong sempit. Penerapan yang sesuai harus menguji dan mengatasi hambatan nyata, seperti formulir aksesibel dan jalur yang dapat dipakai.",
+      "penilaian_hots": "Pemilihan menuntut pemetaan hambatan fisik ke akses layanan dan pembeda tindakan nyata versus perubahan penampilan.",
+      "operasi_bukti": "Mentransfer perbedaan undangan simbolis dan akses fungsional ke dua layanan berbeda.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Mengumumkan lomba terbuka tetapi menolak memeriksa hambatan pendaftaran.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pengumuman tanpa pemeriksaan hambatan mengulangi masalah pintu terbuka.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menyediakan formulir ramah pembaca layar serta menguji penggunaannya bersama calon peserta.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pengujian pembaca layar berpadanan dengan uji kekuatan papan dan kegunaan akses.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Memperbesar tulisan selamat datang sambil membiarkan akses utama terhalang.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tulisan besar tidak menghilangkan halangan seperti undakan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Memeriksa jalur masuk dan ruang bergerak sebelum menyatakan fasilitas dapat dipakai semua pengunjung.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pemeriksaan jalan dan ruang mempertahankan fokus pada penggunaan nyata.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 26,
+      "judul": "Puisi asli: Benang yang Putus",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,C",
+      "cognitive_level": "C4",
+      "catatan_individual": "Tiga benar; diagnosis koordinasi tidak menghapus tanggung jawab.",
+      "kecukupan_konteks": "Potongan memperlihatkan pola yang berbeda, sehingga tuduhan gunting saja tidak memadai. Kesepakatan ukuran dan contoh bersama memperbaiki koordinasi; perbaikan tidak menghapus tanggung jawab.",
+      "penilaian_hots": "Siswa menganalisis hubungan bukti material, diagnosis alternatif, dan rancangan perbaikan, bukan hanya memahami kain sebagai lambang kerja sama.",
+      "operasi_bukti": "Menghubungkan perubahan diagnosis dengan solusi koordinasi dan pengujian acuan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Bentangan potongan menyediakan bukti untuk mengoreksi tuduhan yang hanya saling menunjuk.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Bukti potongan mengalihkan pembahasan dari tuduhan tanpa pemeriksaan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Perbedaan pola menunjukkan masalah koordinasi yang tak cukup diselesaikan dengan mencari pemilik gunting.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pola berbeda sejak awal menunjukkan sumber masalah pada ketidakselarasan rencana.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Contoh bersama menjadi acuan agar kesepakatan ukuran dapat diperiksa selama bekerja.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Contoh di meja memungkinkan ukuran hasil dibandingkan dengan acuan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menjahit ulang membuktikan tidak seorang pun perlu bertanggung jawab atas proses sebelumnya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tidak ada pernyataan pembebasan tanggung jawab atas proses lama.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 27,
+      "judul": "Puisi asli: Bayang Menara",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Didukung",
+        "B": "Didukung",
+        "C": "Tidak didukung",
+        "D": "Tidak didukung"
+      },
+      "cognitive_level": "C4",
+      "catatan_individual": "Kategori 2:2; kritik ukuran tidak berubah menjadi peruntuhan menara.",
+      "kecukupan_konteks": "Menara dan antrean memperlihatkan ketimpangan ukuran kemajuan. Aku memasukkan gang ke peta rapat, bukan menyerukan peruntuhan atau menganggap foto sebagai bukti kesejahteraan menyeluruh.",
+      "penilaian_hots": "Klasifikasi 2:2 memerlukan pembatasan kritik: menambah ukuran kebutuhan dasar berbeda dari menolak seluruh pembangunan.",
+      "operasi_bukti": "Menguji empat tafsir melalui kontras kemegahan, kebutuhan dasar, dan usul anggaran.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Puisi mempermasalahkan ukuran kemajuan yang mengabaikan kebutuhan dasar.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Kontras menara dan antrean serta satu-satunya ukuran mendukung kritik ini.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Aku mengusulkan agar kebutuhan gang masuk pembahasan anggaran.",
+          "putusan": "Didukung",
+          "alasan_bukti_spesifik": "Peta rapat anggaran memberi saluran konkret bagi kebutuhan gang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Aku menuntut semua bangunan tinggi diruntuhkan.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Larik tidak meminta menara diruntuhkan secara langsung membantahnya.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Foto menara cukup membuktikan kebutuhan air semua warga terpenuhi.",
+          "putusan": "Tidak didukung",
+          "alasan_bukti_spesifik": "Antrean air menjadi bukti tandingan terhadap kecukupan foto.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 28,
+      "judul": "Puisi asli: Sepatu Warisan",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Beralasan",
+        "B": "Tidak beralasan",
+        "C": "Tidak beralasan",
+        "D": "Tidak beralasan"
+      },
+      "cognitive_level": "C4",
+      "catatan_individual": "Kategori 1:3; penambalan bukan jaminan aman selamanya.",
+      "kecukupan_konteks": "Sol diperbaiki dan pijakan diuji sebelum sepatu dipakai. Puisi secara eksplisit menolak anggapan semua yang lama baik; kapal adalah kias pengalaman pemakaian, bukan riwayat pelayaran.",
+      "penilaian_hots": "Kategori 1:3 menguji kemampuan membedakan bukti kelayakan terbatas dari jaminan universal dan fakta literal yang tidak disediakan.",
+      "operasi_bukti": "Membedakan keputusan berbasis kondisi dari pembacaan literal dan generalisasi berlebihan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Aku menerima barang lama setelah menilai dan memperbaiki kelayakannya.",
+          "putusan": "Beralasan",
+          "alasan_bukti_spesifik": "Urutan pemeriksaan, penambalan, dan uji pijakan mendukung penerimaan bersyarat.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kias kapal membuktikan sepatu pernah dibawa melintasi samudra.",
+          "putusan": "Tidak beralasan",
+          "alasan_bukti_spesifik": "Seperti kapal merupakan perbandingan, tidak memberi data perjalanan laut.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Penambalan menjamin sepatu aman dipakai selamanya tanpa pemeriksaan lagi.",
+          "putusan": "Tidak beralasan",
+          "alasan_bukti_spesifik": "Satu penambalan tidak menjadi jaminan untuk selamanya.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Puisi menganjurkan menolak semua barang baru karena barang lama selalu lebih kuat.",
+          "putusan": "Tidak beralasan",
+          "alasan_bukti_spesifik": "Bukan karena semua yang lama pasti baik menolak generalisasi itu.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 29,
+      "judul": "Puisi asli: Suara dari Belakang",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Kuat",
+        "B": "Kuat",
+        "C": "Kuat",
+        "D": "Lemah"
+      },
+      "cognitive_level": "C5",
+      "catatan_individual": "Kategori 3:1; bukti jarak belum menetapkan diagnosis medis.",
+      "kecukupan_konteks": "Edo lancar dari dekat sehingga tuduhan malas melemah. Tempat duduk disesuaikan sambil mengundang pemeriksaan; puisi tidak memastikan penyebab medis ataupun pencahayaan tunggal.",
+      "penilaian_hots": "Kategori 3:1 menuntut evaluasi dugaan dengan bukti pembanding serta pembedaan antara respons praktis dan diagnosis pasti.",
+      "operasi_bukti": "Mengevaluasi kekuatan dugaan dan batas kepastian berdasarkan perbandingan kemampuan dari dua jarak.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kelancaran membaca dari dekat melemahkan dugaan bahwa tidak menyalin semata-mata karena malas.",
+          "putusan": "Kuat",
+          "alasan_bukti_spesifik": "Perubahan kelancaran menurut jarak menjadi bukti alternatif terhadap kemalasan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Perubahan tempat duduk merupakan respons sementara terhadap hambatan yang terlihat.",
+          "putusan": "Kuat",
+          "alasan_bukti_spesifik": "Penyesuaian posisi menjawab kesulitan melihat yang diperlihatkan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ajakan pemeriksaan menunjukkan guru belum menganggap penyebab medis sudah pasti.",
+          "putusan": "Kuat",
+          "alasan_bukti_spesifik": "Pemeriksaan yang masih direncanakan menunjukkan perlunya konfirmasi lebih lanjut.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kias matahari membuktikan cahaya kelas adalah satu-satunya penyebab masalah Edo.",
+          "putusan": "Lemah",
+          "alasan_bukti_spesifik": "Matahari merupakan pusat perhatian secara kias, bukan hasil pengukuran penyebab.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 30,
+      "judul": "Puisi asli: Pasar Pagi Kembali",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Memadai",
+        "B": "Tidak memadai",
+        "C": "Memadai",
+        "D": "Tidak memadai"
+      },
+      "cognitive_level": "C4",
+      "catatan_individual": "Kategori 2:2; senyum tidak menetapkan seluruh kerugian terganti.",
+      "kecukupan_konteks": "Transaksi kembali berlangsung, tetapi jejak banjir tidak dihapus dari ingatan. Jalur evakuasi mengubah ingatan menjadi kesiapsiagaan; senyum tidak memuat data pelunasan kerugian.",
+      "penilaian_hots": "Kategori 2:2 membutuhkan hubungan lintas larik dan pengujian apakah suatu tanda emosional cukup untuk simpulan ekonomi.",
+      "operasi_bukti": "Menganalisis pemulihan sebagai proses berlapis dan menguji kesimpulan berlebihan dari simbol senyum.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pulih mencakup kembalinya kegiatan sekaligus persiapan menghadapi risiko.",
+          "putusan": "Memadai",
+          "alasan_bukti_spesifik": "Menggabungkan perdagangan yang kembali dan penyusunan jalur evakuasi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Senyum pedagang berarti seluruh kerugian pasti telah terganti.",
+          "putusan": "Tidak memadai",
+          "alasan_bukti_spesifik": "Ekspresi senyum tidak membuktikan keadaan seluruh kerugian.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Garis lumpur dan jalur evakuasi menjaga ingatan bencana agar memandu tindakan.",
+          "putusan": "Memadai",
+          "alasan_bukti_spesifik": "Jejak di dinding berhubungan dengan tindakan kesiapsiagaan yang direncanakan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pasar bangun berarti para pedagang baru pertama kali mengenal perdagangan.",
+          "putusan": "Tidak memadai",
+          "alasan_bukti_spesifik": "Bangun dari tidur banjirnya menunjuk kegiatan yang terhenti lalu pulih, bukan awal pengetahuan berdagang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 31,
+      "judul": "Puisi asli: Dua Termometer",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "cognitive_level": "C5",
+      "catatan_individual": "Lokasi pengukuran tidak mewakili semua ruang; alat tidak otomatis rusak.",
+      "kecukupan_konteks": "Alat pertama tidak dituduh berdusta. Masalahnya data beranda dipakai untuk semua ruang, padahal kamar seng mungkin berbeda. Pengukuran kedua menguji kecocokan dasar kebijakan dengan keadaan adik.",
+      "penilaian_hots": "Penalaran berlapis memisahkan validitas angka dari keterwakilan datanya, kemudian menilai penerapan kebijakan; tafsir tidak dapat dijawab dengan parafrasa satu larik.",
+      "operasi_bukti": "Mengevaluasi hubungan representasi data, perbedaan kondisi, dan kelayakan kebijakan dengan menolak diagnosis kerusakan tanpa bukti.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Aku menolak semua pengukuran karena perasaan selalu lebih benar daripada angka.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Aku tetap menggunakan alat kedua, sehingga tidak menolak semua pengukuran.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Aku menguji keterwakilan pengukuran sebelum kebijakan seragam diterapkan pada ruang yang kondisinya berbeda.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mengintegrasikan perbedaan ruang, usul seragam, dan pemeriksaan lokasi sasaran.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Aku membuktikan termometer pertama rusak karena adik merasa panas.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Perbedaan lokasi dapat menjelaskan hasil tanpa menyatakan alat rusak.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Aku pasti ingin memenangkan perdebatan karena membawa alat lebih banyak.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Motif memenangkan perdebatan tidak diberikan dalam puisi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 32,
+      "judul": "Puisi asli: Nama pada Batu",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "cognitive_level": "C5",
+      "catatan_individual": "Dua tafsir diadili lewat mempertahankan nama dan menambah catatan.",
+      "kecukupan_konteks": "Aku secara tegas tidak menghapus nama pemberi tanah. Catatan perawatan ditambahkan agar penciptaan taman dan keberlangsungannya sama-sama terlihat, tanpa menetapkan nilai kontribusi identik.",
+      "penilaian_hots": "Siswa harus menimbang dua tafsir yang tampak berakar pada ketimpangan pengakuan dan memutuskan berdasarkan koreksi yang tidak eksklusif.",
+      "operasi_bukti": "Mengadili dua tafsir dengan bukti tindakan dan membedakan perluasan pengakuan dari pembalikan eksklusivitas.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "I lebih kuat karena nama penyiram tidak diukir pada batu.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Ketidakhadiran nama Sari memulai kritik, tetapi tindakan akhir tidak menghapus penyumbang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Keduanya sama kuat karena semua bentuk sumbangan dipastikan sama besarnya.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pengakuan keduanya tidak berarti besarnya sumbangan telah diukur sama.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "II lebih kuat karena nama awal dipertahankan sambil kerja perawatan dibuat terlihat.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Memakai bukti mempertahankan nama dan menambah catatan untuk memilih tafsir II.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya ditolak karena puisi hanya membicarakan teknik mengukir batu.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Tindakan mencatat perawatan dan rumput saat kemarau melampaui soal teknik ukiran.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 33,
+      "judul": "Puisi asli: Akuarium Prestasi",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "A",
+      "cognitive_level": "C4",
+      "catatan_individual": "Pengakuan dan pertemuan menunjukkan arah perbaikan, bukan bukti nilai resmi dikoreksi.",
+      "kecukupan_konteks": "Masalahnya bukan kemampuan yang pasti rendah, melainkan nilai yang mengandung jawaban salinan. Menemui guru dan menghendaki prestasi tanpa pinjaman menunjukkan arah memperbaiki kejujuran, meski hasil pertemuan dan koreksi nilai resmi belum dinyatakan.",
+      "penilaian_hots": "Analisis harus memilih rangkaian bukti yang membedakan dua penjelasan psikologis dan menjaga batas: niat perbaikan belum berarti nilai telah resmi dikoreksi.",
+      "operasi_bukti": "Membedakan penyesalan etis dari penilaian diri rendah melalui rangkaian pengakuan, tindakan, dan orientasi prestasi.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Aku mengakui jawaban salinan dalam narasi, menemui guru, dan menginginkan capaian berikutnya tanpa pinjaman.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Menghubungkan bukti pelanggaran, tindakan menemui guru, dan tujuan capaian mandiri.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Nilai tertinggi dipajang sehingga aku pasti paling pandai di semua bidang.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Satu nilai tidak membuktikan keunggulan di semua bidang, apalagi ada salinan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Wajah memantul di kaca sehingga tidak ada orang lain yang melihat pajangan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pantulan wajah tidak membuktikan tidak adanya penonton lain.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pajangan ditutup sehingga nilai sebelumnya otomatis tidak pernah tercatat.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Menutup pajangan tidak sama dengan menghapus catatan nilai.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 34,
+      "judul": "Puisi asli: Jembatan Kata",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "D",
+      "cognitive_level": "C5",
+      "catatan_individual": "Transfer sumber campuran menuntut pengujian rincian, bukan menyamakan semua sumber.",
+      "kecukupan_konteks": "Tanggal diuji lalu dikoreksi, sedangkan informasi letak tanah tetap dipakai. Prinsipnya menguji klaim per rincian, bukan memenangkan satu jenis sumber atau menyembunyikan pertentangan.",
+      "penilaian_hots": "Evaluasi rancangan baru membutuhkan pemetaan sikap epistemik terhadap sumber, cara menangani kontradiksi, dan batas penolakan suatu kesaksian.",
+      "operasi_bukti": "Mentransfer integrasi kritis dua pengetahuan sambil menolak penghormatan tanpa uji maupun penolakan menyeluruh.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menerima semua cerita lisan tanpa pemeriksaan agar narasumber merasa dihormati.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Penghormatan tidak menggantikan pemeriksaan tanggal yang dilakukan dalam puisi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Mengganti seluruh cerita warga dengan tabel karena satu tanggal ingatan pernah keliru.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kesalahan satu tanggal tidak menghapus ketepatan informasi tanah.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menggabungkan sumber hanya ketika semuanya sepakat, lalu membuang semua pertentangan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pertentangan justru mendorong pemeriksaan buku tani, bukan dibuang.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Membandingkan kesaksian dan arsip, memeriksa selisih tertentu, serta mempertahankan rincian masing-masing yang terbukti berguna.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mempertahankan integrasi sumber dan verifikasi spesifik sesuai jembatan dua tepi.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 35,
+      "judul": "Puisi asli: Ruang Tunggu Hujan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "B",
+      "cognitive_level": "C5",
+      "catatan_individual": "Bantuan pribadi dan usul struktural saling melengkapi, bukan saling meniadakan.",
+      "kecukupan_konteks": "Bantuan langsung dilakukan dan tetap bernilai, tetapi foto tidak boleh menyembunyikan hambatan naik bus. Surat pengelola memperluas kepedulian tanpa menghapus pertolongan pribadi atau menjamin hasil seketika.",
+      "penilaian_hots": "Penilaian memerlukan penyelesaian dikotomi palsu, analisis bingkai foto, serta pembatasan klaim hasil advokasi yang belum terjadi.",
+      "operasi_bukti": "Mengevaluasi dikotomi pertolongan pribadi dan perubahan layanan melalui urutan tindakan serta keterbatasan representasi foto.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Karena foto sudah cukup membuktikan seluruh kota ramah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Anak tangga tinggi di luar gambar membantah kesimpulan kota sudah ramah secara menyeluruh.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Karena aku tetap memberi kursi dan bantuan, lalu menambah tuntutan perbaikan akses yang belum terjawab.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Rangkaian memberi kursi, membantu tangan, dan mengirim surat menunjukkan hubungan pelengkap.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Karena menulis kepada pengelola menjamin bus langsung berubah.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Pengiriman surat belum memberi bukti perubahan bus.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Karena kesulitan naik bus membuktikan orang tua menolak pertolongan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Kesulitan berasal dari tangga tinggi, bukan penolakan bantuan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 36,
+      "judul": "Puisi asli: Dua Kebun Sepulang Hujan",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "kunci_diperiksa": "C",
+      "cognitive_level": "C5",
+      "catatan_individual": "Perbandingan membedakan indikator dan waktu; A tetap diakui rimbun pada awal.",
+      "kecukupan_konteks": "A rimbun pada foto awal tetapi kemudian ditinggalkan. B lebih terbatas namun menghasilkan panen berkala. Perbandingan yang adil menyatakan jenis keberhasilan dan rentang waktu, bukan menghapus bukti awal A atau menggeneralisasi cara B.",
+      "penilaian_hots": "Siswa menimbang indikator, waktu pengamatan, dan batas generalisasi sekaligus; bukan hanya memilih kebun yang digambarkan positif.",
+      "operasi_bukti": "Mengevaluasi dua rangkaian bukti dengan indikator keberhasilan dan jangka waktu yang berbeda.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "A pasti lebih berhasil karena foto awalnya lebih rimbun.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Foto awal mengabaikan kerusakan selang dan ditinggalkannya A.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "B membuktikan penanaman banyak benih selalu keliru di semua tempat.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Satu perbandingan tidak membuktikan larangan universal menanam banyak benih.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "A menunjukkan keberhasilan tampilan awal, sedangkan B memberi bukti keberlangsungan hasil; keduanya tidak boleh dinilai hanya dari satu foto.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Mengakui bukti awal A dan bukti kesinambungan B sambil membatasi indikator.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "A dan B tidak dapat dibandingkan dalam hal apa pun karena jumlah petaknya berbeda.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Perbedaan petak menuntut kehati-hatian, tetapi tidak menghalangi perbandingan keberlangsungan yang diceritakan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 37,
+      "judul": "Puisi asli: Arsip yang Berlubang",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B",
+      "cognitive_level": "C5",
+      "catatan_individual": "Dua benar; beda definisi selesai tetap hipotesis untuk diperiksa.",
+      "kecukupan_konteks": "Puisi menjaga catatan Mei sambil menandai kebutuhan verifikasi. Foto Juni belum menetapkan tanggal selesai, dan ketidakjelasan bisa berkaitan dengan arti selesai. Kesaksian kakek tetap dapat ditelusuri, bukan langsung dihapus.",
+      "penilaian_hots": "Siswa mengadili pilihan editorial terhadap bukti yang belum selaras dan harus membedakan usulan pemeriksaan dari kesimpulan fakta.",
+      "operasi_bukti": "Mengevaluasi pengelolaan ketidakpastian, kemungkinan beda definisi selesai, dan kecukupan bukti untuk penetapan tanggal.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menampilkan perbedaan bukti dengan status kepastian yang dibatasi, bukan memilih tanggal hanya agar cerita rapi.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Penanda perlu diperiksa dan pencarian dokumen mempertahankan transparansi ketidakpastian.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menelusuri apakah selesai pada arsip berarti peresmian atau penyelesaian fisik sebelum menyimpulkan arsip palsu.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pemeriksaan arti selesai merupakan hipotesis investigasi, bukan klaim bahwa beda definisi sudah terbukti.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menetapkan Juni sebagai tanggal selesai yang pasti karena ada foto papan sementara.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Papan sementara pada Juni tidak menentukan hari atau bulan penyelesaian final secara pasti.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menghapus kesaksian kakek seluruhnya karena ia tidak mengingat tanggal.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Lupa tanggal membatasi ketepatan, tetapi tidak otomatis meniadakan informasi peresmian setelah panen.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 38,
+      "judul": "Puisi asli: Mahkota di Lapangan",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "kunci_diperiksa": "A,B,C",
+      "cognitive_level": "C5",
+      "catatan_individual": "Tiga benar; dua umpan salah tidak membuktikan semua perintah salah.",
+      "kecukupan_konteks": "Kapten meninggalkan lambang pemujaan, bukan tugas mengatur. Rekaman menunjukkan keputusan yang menghilangkan dua peluang, lalu diakui; tidak ada bukti semua perintah sebelumnya salah.",
+      "penilaian_hots": "Evaluasi harus menghubungkan lambang, bukti permainan, dan keberlanjutan tugas; klaim total tentang kegagalan sengaja diuji sebagai simpulan berlebihan.",
+      "operasi_bukti": "Menimbang tafsir pelepasan kuasa, koreksi berbukti, dan kelanjutan peran sekaligus membatasi generalisasi kesalahan.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menaruh mahkota di bangku tidak sama dengan meninggalkan peran, sebab ia tetap membagi tugas.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Pembagian tugas sesudah jeda membantah tafsir berhenti memimpin.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rekaman dan pengakuan kesalahan memberi dasar konkret bagi koreksi dominasi, bukan sekadar perubahan citra.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Rekaman dan pengakuan keputusan tertentu menjadi bukti perbaikan yang lebih dari simbol.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Puisi membedakan status yang dipuja dari tanggung jawab yang tetap dijalankan.",
+          "putusan": "Benar",
+          "alasan_bukti_spesifik": "Kontras mahkota di bangku dan tanggung jawab dibawa masuk menyatakan pembedaan ini.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pengakuan kesalahan membuktikan seluruh perintah kapten sebelum jeda pasti merugikan.",
+          "putusan": "Salah",
+          "alasan_bukti_spesifik": "Dua umpan terlewat tidak membuktikan kerugian dari seluruh perintah.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 39,
+      "judul": "Puisi asli: Sunyi Dua Rumah",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Dapat dipertahankan",
+        "B": "Dapat dipertahankan",
+        "C": "Tidak dapat dipertahankan",
+        "D": "Tidak dapat dipertahankan"
+      },
+      "cognitive_level": "C4",
+      "catatan_individual": "Kategori 2:2; simbol sunyi berlawanan fungsi menurut respons keluarga.",
+      "kecukupan_konteks": "Rumah pertama memberi ruang cerita, rumah kedua mengabaikan pertanyaan. Dua kias menunjukkan sunyi yang menerima dan yang menutup; tidak tersedia ukuran desibel atau hukum tentang semua televisi.",
+      "penilaian_hots": "Kategori 2:2 menuntut analisis relasional atas simbol yang identik secara kata namun berlawanan fungsi; bukan identifikasi jenis majas.",
+      "operasi_bukti": "Menganalisis perubahan nilai simbol sama dalam dua konteks dan membatasi inferensi akustik serta universal.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Arti sunyi ditentukan juga oleh hubungan dan respons, bukan oleh ketiadaan bunyi semata.",
+          "putusan": "Dapat dipertahankan",
+          "alasan_bukti_spesifik": "Ketiadaan gaduh sama, tetapi respons berbeda sehingga nilai sunyi berbeda.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Mangkuk dan pintu tanpa gagang menggambarkan fungsi yang bertentangan: menampung cerita dan menghalangi hubungan.",
+          "putusan": "Dapat dipertahankan",
+          "alasan_bukti_spesifik": "Mangkuk menampung suara sedangkan pintu tanpa gagang menutup jalan hubungan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Rumah kedua pasti memiliki tingkat kebisingan lebih tinggi berdasarkan hasil pengukuran suara.",
+          "putusan": "Tidak dapat dipertahankan",
+          "alasan_bukti_spesifik": "Tidak ada data pengukuran, bahkan keduanya dinyatakan tak gaduh.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Semua penggunaan televisi selalu membuat anak diabaikan menurut puisi.",
+          "putusan": "Tidak dapat dipertahankan",
+          "alasan_bukti_spesifik": "Kasus dua rumah tidak membuktikan semua penggunaan televisi selalu berakibat sama.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    },
+    {
+      "nomor": 40,
+      "judul": "Puisi asli: Tanggul dan Kebun Hilir",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "kunci_diperiksa": {
+        "A": "Selaras",
+        "B": "Tidak selaras",
+        "C": "Selaras",
+        "D": "Selaras"
+      },
+      "cognitive_level": "C5",
+      "catatan_individual": "Kategori 3:1; jejak aliran memicu pemeriksaan, bukan hukum semua tanggul.",
+      "kecukupan_konteks": "Rumah kering tidak menutup persoalan air di hilir. Peta dan jejak mendorong pemeriksaan bersama, bukan putusan universal atau pembongkaran seketika. Penutup menuntut perlindungan yang tidak memindahkan kerugian.",
+      "penilaian_hots": "Kategori 3:1 mengharuskan evaluasi dampak lintas pihak dan tingkat kepastian bukti sebelum keputusan, bukan sekadar menyimpulkan pentingnya kerja sama.",
+      "operasi_bukti": "Mengevaluasi keberhasilan, distribusi risiko, dan kehati-hatian keputusan di bawah bukti dampak yang masih diperiksa.",
+      "audit_opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Keberhasilan lokal perlu dinilai bersama kemungkinan pemindahan risiko kepada pihak lain.",
+          "putusan": "Selaras",
+          "alasan_bukti_spesifik": "Kontras rumah kering dan kebun tergenang memperluas ukuran keberhasilan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "B",
+          "opsi": "Jejak air dan peta saluran cukup untuk menetapkan tanpa pemeriksaan bahwa setiap tanggul selalu berbahaya.",
+          "putusan": "Tidak selaras",
+          "alasan_bukti_spesifik": "Bukti satu aliran tidak membuktikan bahaya semua tanggul; puisi masih meminta pemeriksaan.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "C",
+          "opsi": "Permintaan pemeriksaan menunjukkan kehati-hatian sebelum menentukan tindakan teknis terhadap tanggul.",
+          "putusan": "Selaras",
+          "alasan_bukti_spesifik": "Tidak langsung membongkar serta meminta pemeriksaan menunjukkan penundaan putusan teknis.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        },
+        {
+          "huruf": "D",
+          "opsi": "Puisi menginginkan perlindungan yang mempertimbangkan rumah warga dan kebun petani, bukan kemenangan satu pihak saja.",
+          "putusan": "Selaras",
+          "alasan_bukti_spesifik": "Larik selamat di sini tak dibayar tenggelam di sana menyatakan pertimbangan lintas pihak.",
+          "hasil": "Sesuai kunci dan konteks setelah telaah"
+        }
+      ],
+      "status": "Lulus telaah penulis"
+    }
+  ],
+  "batasan": [
+    "Orisinalitas diperiksa terhadap stimulus kelompok lokal, bukan seluruh internet.",
+    "Kelayakan tingkat kesulitan merupakan pertimbangan editorial, belum kalibrasi statistik."
+  ],
+  "validasi_akhir": {
+    "status": "LULUS",
+    "jumlah_soal": 40,
+    "stimulus_unik": 40,
+    "pertanyaan_unik": 40,
+    "opsi": 160,
+    "hots_C4_C5": 30,
+    "komposisi": {
+      "MUDAH/PG_TUNGGAL": 6,
+      "MUDAH/PGK_MA": 2,
+      "MUDAH/PGK_KATEGORI": 2,
+      "SEDANG/PG_TUNGGAL": 12,
+      "SEDANG/PGK_MA": 4,
+      "SEDANG/PGK_KATEGORI": 4,
+      "SULIT/PG_TUNGGAL": 6,
+      "SULIT/PGK_MA": 2,
+      "SULIT/PGK_KATEGORI": 2
+    },
+    "variasi_jumlah_benar_MA": [
+      2,
+      3
+    ],
+    "rasio_kategori": [
+      "1:3",
+      "3:1",
+      "2:2"
+    ],
+    "clue_semua_kurang_100_kata": true,
+    "kunci_dan_label_valid": true,
+    "audit_opsi_sinkron": true,
+    "stimulus_dan_pertanyaan_identik_group1_group2": 0
+  }
+}

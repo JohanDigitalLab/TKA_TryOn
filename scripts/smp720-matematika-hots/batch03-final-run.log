@@ -1,0 +1,59 @@
+{
+  "status": "LULUS",
+  "soal": 120,
+  "opsi": 480,
+  "hots": 90,
+  "distribusi": {
+    "Sistem persamaan linear dua variabel": {
+      "Mudah": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Relasi dan fungsi": {
+      "Mudah": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Barisan dan deret": {
+      "Mudah": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    }
+  }
+}

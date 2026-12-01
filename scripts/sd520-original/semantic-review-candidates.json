@@ -1,0 +1,95 @@
+{
+  "method": "NFKC lowercase whitespace, digit masking, token-set Jaccard semua 134940 pasangan; ambang >=0.65",
+  "warning": "Kandidat untuk review manusia; bukan keputusan kesamaan semantik otomatis. Tidak menjamin semua duplikat semantik terdeteksi.",
+  "patternGroups": [],
+  "candidates": [
+    {
+      "a": "AI-20261130-SD-1165",
+      "b": "AI-20261130-SD-1176",
+      "score": 1,
+      "same_topic": true,
+      "masked_equal": false,
+      "stimulus_a": "Tiga kartu adalah 1/8, 5/8, dan 3/8.",
+      "question_a": "Urutan dari terkecil ke terbesar adalah ....",
+      "stimulus_b": "Tiga kartu adalah 4/5, 7/10, dan 3/4.",
+      "question_b": "Urutan dari terbesar ke terkecil adalah ...."
+    },
+    {
+      "a": "AI-20261130-SD-1409",
+      "b": "AI-20261130-SD-1427",
+      "score": 0.8235,
+      "same_topic": true,
+      "masked_equal": false,
+      "stimulus_a": "Balok memiliki panjang 5 cm, lebar 4 cm, dan tinggi 3 cm.",
+      "question_a": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+      "stimulus_b": "Balok memiliki volume 480 cm³, panjang 12 cm, dan lebar 8 cm.",
+      "question_b": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    },
+    {
+      "a": "AI-20261130-SD-1108",
+      "b": "AI-20261130-SD-1190",
+      "score": 0.7333,
+      "same_topic": false,
+      "masked_equal": false,
+      "stimulus_a": "Dua ekspresi adalah P = (60 + 24) ÷ 6 dan Q = 60 + 24 ÷ 6.",
+      "question_a": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+      "stimulus_b": "Dua pecahan adalah 9/12 dan 15/20.",
+      "question_b": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    },
+    {
+      "a": "AI-20261130-SD-1187",
+      "b": "AI-20261130-SD-1190",
+      "score": 0.7333,
+      "same_topic": true,
+      "masked_equal": false,
+      "stimulus_a": "Empat pecahan di papan adalah 2/3, 4/6, 6/9, dan 8/10.",
+      "question_a": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+      "stimulus_b": "Dua pecahan adalah 9/12 dan 15/20.",
+      "question_b": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    },
+    {
+      "a": "AI-20261130-SD-1383",
+      "b": "AI-20261130-SD-1425",
+      "score": 0.7143,
+      "same_topic": false,
+      "masked_equal": false,
+      "stimulus_a": "Persegi panjang P berukuran 8 cm × 3 cm, sedangkan Q berukuran 6 cm × 4 cm.",
+      "question_a": "Pilih semua pernyataan yang benar.",
+      "stimulus_b": "Balok P berukuran 10 cm × 6 cm × 4 cm. Balok Q berukuran 8 cm × 5 cm × 6 cm.",
+      "question_b": "Pilih semua pernyataan yang benar."
+    },
+    {
+      "a": "AI-20261130-SD-1090",
+      "b": "AI-20261130-SD-1190",
+      "score": 0.6667,
+      "same_topic": false,
+      "masked_equal": false,
+      "stimulus_a": "Bilangan yang diamati adalah 48 dan 6.",
+      "question_a": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+      "stimulus_b": "Dua pecahan adalah 9/12 dan 15/20.",
+      "question_b": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    },
+    {
+      "a": "AI-20261130-SD-1229",
+      "b": "AI-20261130-SD-1409",
+      "score": 0.6667,
+      "same_topic": false,
+      "masked_equal": false,
+      "stimulus_a": "Sebuah persegi panjang memiliki panjang 3/4 meter dan lebar 2/3 meter.",
+      "question_a": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+      "stimulus_b": "Balok memiliki panjang 5 cm, lebar 4 cm, dan tinggi 3 cm.",
+      "question_b": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    },
+    {
+      "a": "AI-20261130-SD-1483",
+      "b": "AI-20261130-SD-1497",
+      "score": 0.6522,
+      "same_topic": true,
+      "masked_equal": false,
+      "stimulus_a": "Robot menghadap utara, lalu berputar seperempat putaran searah jarum jam. Urutan arah searah jarum jam adalah utara, timur, selatan, barat.",
+      "question_a": "Ke mana robot menghadap sekarang?",
+      "stimulus_b": "Robot menghadap timur. Ia berputar 90° berlawanan arah jarum jam, lalu 180° searah jarum jam. Urutan searah jarum jam: utara, timur, selatan, barat.",
+      "question_b": "Ke arah mana robot akhirnya menghadap?"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "subtask": "group2-tokoh",
+  "tanggal": "2026-12-01",
+  "sasaran": "SMP Kelas 9 / Menyimpulkan isi bacaan / Tokoh dan perasaan",
+  "sumber_lokal": [
+    {
+      "path": "TKA_TryOn/AGENTS.md",
+      "bagian": "Seluruh berkas",
+      "pemanfaatan": "Aturan dibaca. Tidak mengubah kode Next.js, aplikasi, DB, workbook, atau generator lama."
+    },
+    {
+      "path": "TKA_TryOn/docs/materi-topik.csv",
+      "baris": 51,
+      "pemanfaatan": "Memastikan jenjang SMP kelas 9 dan pasangan tema-topik."
+    },
+    {
+      "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+      "bagian": "Baris 1–230 dan 226–305",
+      "pemanfaatan": "Struktur array, 17 field, format kunci, kategori, dan option_review; isi tidak digunakan ulang."
+    },
+    {
+      "path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/references2-ide.json",
+      "bagian": "Baris 1–54",
+      "pemanfaatan": "Konteks pencatatan sumber lokal; bukan bukti pengambilan HTTP mandiri subtask ini."
+    }
+  ],
+  "internet": [
+    {
+      "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "status_akses_parent": "Menurut pesan tugas, parent telah mengambil HTTP 200 dan membaca artikel sebelum penulisan pada 2026-12-01T03:21:22.993Z.",
+      "artifact_parent": "cmd-1796095279714.txt",
+      "verifikasi_artifact_sesi_ini": {
+        "alat": "read_command_output",
+        "hasil": "Artifact not found: cmd-1796095279714.txt",
+        "batasan": "Artifact tidak dapat dibuka dalam sesi ini; tidak diklaim telah membaca artifact secara langsung. Prasyarat akses parent diterima sesuai instruksi tugas."
+      },
+      "akses_http_mandiri": {
+        "dilakukan": false,
+        "status_http": null,
+        "kegagalan_503": [],
+        "catatan": "Tidak ada permintaan HTTP mandiri dalam subtask ini; tidak mencatat 503 yang tidak dialami."
+      },
+      "cuplikan_dibaca_dari_pesan_parent": [
+        "Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu?",
+        "Pembahasan parent: gadis mengubah tanah liat tersimpan menjadi barang berguna sesuai harapannya.",
+        "Seorang pengamat nutrisi mengatakan bahwa slogan Sehat cerdas dan pintar karena makan ikan adalah berlebihan ... setujukah kamu ...?",
+        "Pembahasan parent: evaluasi diperlukan karena ikan bukan satu-satunya faktor."
+      ],
+      "pemanfaatan": "Prinsip mengaitkan tindakan tokoh dengan perubahan keadaan dan menguji kecukupan alasan. Semua stimulus, tokoh, pertanyaan, serta opsi baru ditulis orisinal; tidak mengadaptasi plot tanah liat atau konteks ikan. Contoh sumber tidak otomatis menjadikan soal baru HOTS."
+    }
+  ],
+  "batasan": "Seluruh stimulus merupakan teks sastra atau catatan rekaan untuk asesmen, bukan surat autentik, hasil riset, atau peristiwa faktual yang dikutip. Tidak memakai ulang isi group1. Audit semantik merupakan telaah penulis, bukan uji psikometrik atau penilaian pakar independen."
+}

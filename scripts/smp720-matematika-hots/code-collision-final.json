@@ -1,0 +1,78 @@
+{
+  "status": "TIDAK ADA BENTROK PADA METADATA YANG DIPERIKSA",
+  "metadata": [
+    {
+      "file": "docs/bank-soal-AI-20261130-validasi.json",
+      "sha256": "a32fb9ef469e0625603b24b96b0885b5b46f103bd9f271803fb15be811d0927f",
+      "codes": []
+    },
+    {
+      "file": "scripts/sd520-bahasa-indonesia/validation-final.json",
+      "sha256": "8b390fc22ec6e80ecf54b636fd5fee12e9659b5167e8697308910a9f58380544",
+      "codes": [
+        "AI-20261130-SD-1601",
+        "AI-20261130-SD-2120"
+      ]
+    },
+    {
+      "file": "scripts/sd520-bahasa-indonesia/baseline-workbooks.json",
+      "sha256": "228b5f0ef59e2055cb7c48352dcceefefda47cbfc1fc31c53ecb6cc4ab499ecd",
+      "codes": []
+    },
+    {
+      "file": "scripts/sd520-original/validation-workbook520-final.json",
+      "sha256": "818fa5ff15c32bd815e9b47cffe70fd36a49431b6724b6ef2e5fcbc78147f191",
+      "codes": [
+        "AI-20261130-SD-1081",
+        "AI-20261130-SD-1600",
+        "AI-20261130-SD-1274",
+        "AI-20261130-SD-1296",
+        "AI-20261130-SD-1311",
+        "AI-20261130-SD-1320",
+        "AI-20261130-SD-1337",
+        "AI-20261130-SD-1354",
+        "AI-20261130-SD-1356",
+        "AI-20261130-SD-1386",
+        "AI-20261130-SD-1413",
+        "AI-20261130-SD-1415",
+        "AI-20261130-SD-1418",
+        "AI-20261130-SD-1420",
+        "AI-20261130-SD-1424",
+        "AI-20261130-SD-1426",
+        "AI-20261130-SD-1429",
+        "AI-20261130-SD-1431",
+        "AI-20261130-SD-1432",
+        "AI-20261130-SD-1433",
+        "AI-20261130-SD-1437",
+        "AI-20261130-SD-1477",
+        "AI-20261130-SD-1478",
+        "AI-20261130-SD-1569",
+        "AI-20261130-SD-1585",
+        "AI-20261130-SD-1595",
+        "AI-20261130-SD-1228",
+        "AI-20261130-SD-1369",
+        "AI-20261130-SD-1583",
+        "AI-20261130-SD-1464",
+        "AI-20261130-SD-1597",
+        "AI-20261130-SD-1560",
+        "AI-20261130-SD-1353",
+        "AI-20261130-SD-1179",
+        "AI-20261130-SD-1428",
+        "AI-20261130-SD-1099"
+      ]
+    }
+  ],
+  "legacyRange": {
+    "source": "scripts/question-bank-20261130/build.mjs:104",
+    "namespace": "AI-20261130-SMP-",
+    "min": 1,
+    "max": 1240,
+    "method": "Pernyataan rentang generator dicocokkan jumlah SMP pada metadata validasi; tidak mengeksekusi generator atau mengimpor math.mjs."
+  },
+  "collisions": [],
+  "database": {
+    "checked": false,
+    "reason": "Tidak ada koneksi DB administratif yang digunakan; DB produksi, RLS, kode manual, dan sumber tak terdaftar tidak terverifikasi."
+  },
+  "oldWorkbookContentsRead": false
+}

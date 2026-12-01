@@ -1,0 +1,2092 @@
+{
+  "audit": "Audit semantik independen FINAL SMP520",
+  "finalized_at": "2026-12-01T11:17:37.271Z",
+  "scan_created_at": "2026-12-01T10:28:37.665Z",
+  "reviewer": "Audit AI independen; keputusan ditulis setelah membaca manual stimulus, pertanyaan, seluruh opsi, kunci dan pembahasan kedua soal; bukan pengesahan guru",
+  "status": "SELESAI_DENGAN_REKOMENDASI_REVISI_BUKAN_PENGESAHAN",
+  "scope": "SMP lintastopik dan SMP terhadap SD520 comparison-only; pasangan dalam topik sama bukan cakupan pemindaian ini",
+  "coverage": {
+    "agents_read": "AGENTS.md dibaca penuh",
+    "source_reading": "Keempat final-review dibaca sampai akhir melalui pembaca independen terdelegasi; 520 soal, 2080 opsi, 520 review dan 2080 bukti opsi. Pembacaan penuh mencakup metadata serta limitations.",
+    "delegated_reader_task": "01a23126-920b-7672-8aaa-fad087eb9532",
+    "sd_reading": "520 baris SOAL diekstrak read-only untuk pemindaian; pembacaan manual penuh difokuskan pada kedua soal setiap kandidat, bukan klaim membaca manual semua 520 soal SD.",
+    "manual_candidates": 19,
+    "manual_fields": [
+      "stimulus",
+      "pertanyaan",
+      "seluruh opsi",
+      "kunci",
+      "pembahasan"
+    ],
+    "decisions_authored": "Alasan dan tindakan ditulis manual berbasis isi kedua soal; skrip finalisasi hanya menggabungkan dan memvalidasi, bukan menghasilkan keputusan otomatis."
+  },
+  "method": {
+    "normalization": "NFKC, lowercase, angka dimask, token huruf >2, stopword dasar",
+    "metric": "Jaccard stimulus dan pertanyaan; tanpa pembahasan/boilerplate audit",
+    "threshold": "stimulus >=0.28 OR (stimulus >=0.20 AND pertanyaan >=0.55)",
+    "scope": "Seluruh pasangan SMP berbeda topik serta seluruh SMP–SD; SD hanya comparison; bukan bukti kelengkapan deteksi parafrasa",
+    "safeguard": "12 pasangan terdekat dari pasangan topik berbeda, ditelaah meskipun di bawah ambang"
+  },
+  "counts": {
+    "smp": 520,
+    "sd": 520,
+    "internal_pairs": 124800,
+    "comparison_pairs": 270400,
+    "candidates": 19,
+    "total_pairs": 395200,
+    "threshold_candidates": 7,
+    "safeguard_candidates": 12,
+    "decisions": 19,
+    "by_decision": {
+      "REKOMENDASI_REVISI": 5,
+      "PERTAHANKAN": 8,
+      "PERTAHANKAN_DENGAN_CATATAN": 6
+    }
+  },
+  "source_integrity": {
+    "verified_at": "2026-12-01T11:17:37.277Z",
+    "all_unchanged_since_scan": true,
+    "inputs": [
+      {
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+        "questions": 160,
+        "current_sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+        "unchanged": true
+      },
+      {
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review2.json",
+        "sha256": "02679710725b96d777dff306789c0eb07a1b684be286f88d5dbc9db74cdbe5a3",
+        "questions": 120,
+        "current_sha256": "02679710725b96d777dff306789c0eb07a1b684be286f88d5dbc9db74cdbe5a3",
+        "unchanged": true
+      },
+      {
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review3.json",
+        "sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839",
+        "questions": 120,
+        "current_sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839",
+        "unchanged": true
+      },
+      {
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5",
+        "questions": 120,
+        "current_sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5",
+        "unchanged": true
+      },
+      {
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+        "role": "comparison_only",
+        "current_sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+        "unchanged": true
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "SMP-11",
+      "file": "final-review1.json",
+      "item": 11,
+      "candidate": "C1",
+      "follow_up_history": [
+        {
+          "at": "2026-12-01T11:28:50.409Z",
+          "status": "REVISI_SUBSTANTIF_TERSEDIA_BELUM_DIINTEGRASIKAN",
+          "artifact": "scripts/smp520-bahasa-indonesia-hots/integration-overrides-final.json",
+          "override_id": "SMP-11",
+          "action_completed": "Mengganti ralat lokakarya dengan rekonsiliasi identitas dokumen dan kelengkapan pengiriman; konflik bukan lagi lokasi, jam atau perlengkapan.",
+          "changed_question_fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "kunci",
+            "clue",
+            "bukti_hots",
+            "pembahasan",
+            "option_review",
+            "telaah_hots"
+          ],
+          "source_unchanged": true
+        },
+        {
+          "at": "2026-12-01T11:35:10.120Z",
+          "status": "TERINTEGRASI_DAN_TERVERIFIKASI",
+          "workbook": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+          "workbook_sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+          "overrides": [
+            {
+              "id": "SMP-11",
+              "candidate": "C1",
+              "source_file": "final-review1.json",
+              "source_item": 11,
+              "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+              "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+              "question_code": "AI-20261130-SMP-1971"
+            },
+            {
+              "id": "SMP-127",
+              "candidate": "C5",
+              "source_file": "final-review1.json",
+              "source_item": 127,
+              "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+              "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+              "question_code": "AI-20261130-SMP-2087"
+            },
+            {
+              "id": "SMP-130",
+              "candidate": "C6",
+              "source_file": "final-review1.json",
+              "source_item": 130,
+              "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+              "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+              "question_code": "AI-20261130-SMP-2090"
+            },
+            {
+              "id": "SMP-324",
+              "candidate": "C7",
+              "source_file": "final-review3.json",
+              "source_item": 44,
+              "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+              "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+              "question_code": "AI-20261130-SMP-2284"
+            },
+            {
+              "id": "SMP-501",
+              "candidate": "C16",
+              "source_file": "final-review4.json",
+              "source_item": 101,
+              "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+              "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+              "question_code": "AI-20261130-SMP-2461"
+            }
+          ],
+          "source_files_unchanged": true,
+          "build_run": true,
+          "workbook_created": true,
+          "http_verified": true,
+          "global_semantic_rescan": false
+        }
+      ],
+      "status": "TERINTEGRASI_DAN_TERVERIFIKASI"
+    },
+    {
+      "id": "SMP-127",
+      "file": "final-review1.json",
+      "item": 127,
+      "candidate": "C5",
+      "follow_up_history": [
+        {
+          "at": "2026-12-01T11:28:50.409Z",
+          "status": "REVISI_SUBSTANTIF_TERSEDIA_BELUM_DIINTEGRASIKAN",
+          "artifact": "scripts/smp520-bahasa-indonesia-hots/integration-overrides-final.json",
+          "override_id": "SMP-127",
+          "action_completed": "Mengganti rantai potong-lipat-rekat dengan pengukuran berulang yang menunggu kondisi indikator; tetap C2 mudah.",
+          "changed_question_fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "kunci",
+            "clue",
+            "bukti_hots",
+            "pembahasan",
+            "option_review",
+            "telaah_hots"
+          ],
+          "source_unchanged": true
+        },
+        {
+          "at": "2026-12-01T11:35:10.120Z",
+          "status": "TERINTEGRASI_DAN_TERVERIFIKASI",
+          "workbook": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+          "workbook_sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+          "overrides": [
+            {
+              "id": "SMP-11",
+              "candidate": "C1",
+              "source_file": "final-review1.json",
+              "source_item": 11,
+              "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+              "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+              "question_code": "AI-20261130-SMP-1971"
+            },
+            {
+              "id": "SMP-127",
+              "candidate": "C5",
+              "source_file": "final-review1.json",
+              "source_item": 127,
+              "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+              "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+              "question_code": "AI-20261130-SMP-2087"
+            },
+            {
+              "id": "SMP-130",
+              "candidate": "C6",
+              "source_file": "final-review1.json",
+              "source_item": 130,
+              "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+              "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+              "question_code": "AI-20261130-SMP-2090"
+            },
+            {
+              "id": "SMP-324",
+              "candidate": "C7",
+              "source_file": "final-review3.json",
+              "source_item": 44,
+              "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+              "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+              "question_code": "AI-20261130-SMP-2284"
+            },
+            {
+              "id": "SMP-501",
+              "candidate": "C16",
+              "source_file": "final-review4.json",
+              "source_item": 101,
+              "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+              "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+              "question_code": "AI-20261130-SMP-2461"
+            }
+          ],
+          "source_files_unchanged": true,
+          "build_run": true,
+          "workbook_created": true,
+          "http_verified": true,
+          "global_semantic_rescan": false
+        }
+      ],
+      "status": "TERINTEGRASI_DAN_TERVERIFIKASI"
+    },
+    {
+      "id": "SMP-130",
+      "file": "final-review1.json",
+      "item": 130,
+      "candidate": "C6",
+      "follow_up_history": [
+        {
+          "at": "2026-12-01T11:28:50.409Z",
+          "status": "REVISI_SUBSTANTIF_TERSEDIA_BELUM_DIINTEGRASIKAN",
+          "artifact": "scripts/smp520-bahasa-indonesia-hots/integration-overrides-final.json",
+          "override_id": "SMP-130",
+          "action_completed": "Mengganti resep linear dengan prosedur pencarian bercabang: hasil tidak ditemukan memicu koreksi kata pencarian dan pengulangan, bukan lanjut ke tahap berikut.",
+          "changed_question_fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "kunci",
+            "clue",
+            "bukti_hots",
+            "pembahasan",
+            "option_review",
+            "telaah_hots"
+          ],
+          "source_unchanged": true
+        },
+        {
+          "at": "2026-12-01T11:35:10.120Z",
+          "status": "TERINTEGRASI_DAN_TERVERIFIKASI",
+          "workbook": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+          "workbook_sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+          "overrides": [
+            {
+              "id": "SMP-11",
+              "candidate": "C1",
+              "source_file": "final-review1.json",
+              "source_item": 11,
+              "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+              "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+              "question_code": "AI-20261130-SMP-1971"
+            },
+            {
+              "id": "SMP-127",
+              "candidate": "C5",
+              "source_file": "final-review1.json",
+              "source_item": 127,
+              "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+              "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+              "question_code": "AI-20261130-SMP-2087"
+            },
+            {
+              "id": "SMP-130",
+              "candidate": "C6",
+              "source_file": "final-review1.json",
+              "source_item": 130,
+              "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+              "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+              "question_code": "AI-20261130-SMP-2090"
+            },
+            {
+              "id": "SMP-324",
+              "candidate": "C7",
+              "source_file": "final-review3.json",
+              "source_item": 44,
+              "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+              "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+              "question_code": "AI-20261130-SMP-2284"
+            },
+            {
+              "id": "SMP-501",
+              "candidate": "C16",
+              "source_file": "final-review4.json",
+              "source_item": 101,
+              "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+              "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+              "question_code": "AI-20261130-SMP-2461"
+            }
+          ],
+          "source_files_unchanged": true,
+          "build_run": true,
+          "workbook_created": true,
+          "http_verified": true,
+          "global_semantic_rescan": false
+        }
+      ],
+      "status": "TERINTEGRASI_DAN_TERVERIFIKASI"
+    },
+    {
+      "id": "SMP-324",
+      "file": "final-review3.json",
+      "item": 44,
+      "candidate": "C7",
+      "follow_up_history": [
+        {
+          "at": "2026-12-01T11:28:50.409Z",
+          "status": "REVISI_SUBSTANTIF_TERSEDIA_BELUM_DIINTEGRASIKAN",
+          "artifact": "scripts/smp520-bahasa-indonesia-hots/integration-overrides-final.json",
+          "override_id": "SMP-324",
+          "action_completed": "Puisi ditulis ulang dengan citraan rumah dan penantian yang berubah menjadi lega; tidak memakai panggung, getaran lutut atau kertas, maupun suara menemukan jalan.",
+          "changed_question_fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "kunci",
+            "clue",
+            "bukti_hots",
+            "pembahasan",
+            "option_review",
+            "telaah_hots"
+          ],
+          "source_unchanged": true
+        },
+        {
+          "at": "2026-12-01T11:35:10.120Z",
+          "status": "TERINTEGRASI_DAN_TERVERIFIKASI",
+          "workbook": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+          "workbook_sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+          "overrides": [
+            {
+              "id": "SMP-11",
+              "candidate": "C1",
+              "source_file": "final-review1.json",
+              "source_item": 11,
+              "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+              "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+              "question_code": "AI-20261130-SMP-1971"
+            },
+            {
+              "id": "SMP-127",
+              "candidate": "C5",
+              "source_file": "final-review1.json",
+              "source_item": 127,
+              "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+              "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+              "question_code": "AI-20261130-SMP-2087"
+            },
+            {
+              "id": "SMP-130",
+              "candidate": "C6",
+              "source_file": "final-review1.json",
+              "source_item": 130,
+              "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+              "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+              "question_code": "AI-20261130-SMP-2090"
+            },
+            {
+              "id": "SMP-324",
+              "candidate": "C7",
+              "source_file": "final-review3.json",
+              "source_item": 44,
+              "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+              "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+              "question_code": "AI-20261130-SMP-2284"
+            },
+            {
+              "id": "SMP-501",
+              "candidate": "C16",
+              "source_file": "final-review4.json",
+              "source_item": 101,
+              "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+              "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+              "question_code": "AI-20261130-SMP-2461"
+            }
+          ],
+          "source_files_unchanged": true,
+          "build_run": true,
+          "workbook_created": true,
+          "http_verified": true,
+          "global_semantic_rescan": false
+        }
+      ],
+      "status": "TERINTEGRASI_DAN_TERVERIFIKASI"
+    },
+    {
+      "id": "SMP-501",
+      "file": "final-review4.json",
+      "item": 101,
+      "candidate": "C16",
+      "follow_up_history": [
+        {
+          "at": "2026-12-01T11:28:50.409Z",
+          "status": "REVISI_SUBSTANTIF_TERSEDIA_BELUM_DIINTEGRASIKAN",
+          "artifact": "scripts/smp520-bahasa-indonesia-hots/integration-overrides-final.json",
+          "override_id": "SMP-501",
+          "action_completed": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275.",
+          "changed_question_fields": [
+            "stimulus",
+            "pertanyaan",
+            "options",
+            "kunci",
+            "clue",
+            "bukti_hots",
+            "pembahasan",
+            "option_review",
+            "telaah_hots"
+          ],
+          "source_unchanged": true
+        },
+        {
+          "at": "2026-12-01T11:35:10.120Z",
+          "status": "TERINTEGRASI_DAN_TERVERIFIKASI",
+          "workbook": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+          "workbook_sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+          "overrides": [
+            {
+              "id": "SMP-11",
+              "candidate": "C1",
+              "source_file": "final-review1.json",
+              "source_item": 11,
+              "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+              "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+              "question_code": "AI-20261130-SMP-1971"
+            },
+            {
+              "id": "SMP-127",
+              "candidate": "C5",
+              "source_file": "final-review1.json",
+              "source_item": 127,
+              "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+              "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+              "question_code": "AI-20261130-SMP-2087"
+            },
+            {
+              "id": "SMP-130",
+              "candidate": "C6",
+              "source_file": "final-review1.json",
+              "source_item": 130,
+              "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+              "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+              "question_code": "AI-20261130-SMP-2090"
+            },
+            {
+              "id": "SMP-324",
+              "candidate": "C7",
+              "source_file": "final-review3.json",
+              "source_item": 44,
+              "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+              "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+              "question_code": "AI-20261130-SMP-2284"
+            },
+            {
+              "id": "SMP-501",
+              "candidate": "C16",
+              "source_file": "final-review4.json",
+              "source_item": 101,
+              "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+              "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+              "question_code": "AI-20261130-SMP-2461"
+            }
+          ],
+          "source_files_unchanged": true,
+          "build_run": true,
+          "workbook_created": true,
+          "http_verified": true,
+          "global_semantic_rescan": false
+        }
+      ],
+      "status": "TERINTEGRASI_DAN_TERVERIFIKASI"
+    }
+  ],
+  "limitations": [
+    "Penyaringan leksikal dan 12 pengaman bukan jaminan menemukan seluruh parafrasa semantik; keputusan hanya mencakup 19 pasangan tersimpan.",
+    "Pembacaan penuh menemukan keluarga penalaran berulang: unit kunjungan/orang, denominator, batas kausalitas, cakupan izin, akses parsial, ketidakpastian dan foto bukan bukti pelaku. Mempertahankan pasangan tidak berarti 520 mekanisme inferensi semuanya unik.",
+    "Penandaan editorial mencakup 390 HOTS dan 130 non-HOTS; audit ini tidak mengklaim 520 soal seluruhnya HOTS atau kalibrasi psikometrik.",
+    "SD hanya pembanding; rekomendasi revisi ditujukan pada SMP. Tidak ada soal direvisi dalam tugas audit ini.",
+    "Tidak ada pengesahan guru, jaminan orisinalitas terhadap seluruh internet/bank lain, ataupun sertifikasi kelayakan pedagogis.",
+    "Tidak menjalankan build, tidak mengubah sumber soal/workbook/aplikasi/DB, serta tidak memulai atau menghentikan server. Integrasi ditangani pihak lain."
+  ],
+  "decisions": [
+    {
+      "id": "C1",
+      "scope": "SMP_SD",
+      "stimulus_score": 0.3023255813953488,
+      "task_score": 0.10526315789473684,
+      "a": {
+        "id": "SMP-11",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 11,
+        "theme": "Menemukan informasi",
+        "topic": "Informasi tersurat",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Pesan awal panitia: Lokakarya poster dilaksanakan Jumat pukul 13.00 di aula. Peserta membawa pensil dan kertas A3.\nPembaruan Kamis: Aula dipakai rapat, sehingga lokakarya berpindah ke ruang seni. Waktu tetap. Kertas A3 disediakan panitia; peserta tetap membawa pensil.",
+        "pertanyaan": "Pengurus kelas harus menyatukan kedua pesan tanpa mempertahankan informasi yang sudah diganti. Pengumuman mana yang tepat?",
+        "options": [
+          "Jumat pukul 13.00 di aula; bawa pensil, kertas disediakan.",
+          "Jumat pukul 13.00 di ruang seni; bawa pensil, kertas disediakan.",
+          "Kamis pukul 13.00 di ruang seni; bawa pensil dan kertas A3.",
+          "Jumat pukul 13.00 di ruang seni; bawa kertas A3, pensil disediakan."
+        ],
+        "kunci": "B",
+        "categories": [],
+        "clue": "Pisahkan unsur yang diperbarui dari unsur yang tetap berlaku.",
+        "estimate_minutes": 2,
+        "cognitive_level": "C4",
+        "bukti_hots": "C4 ringan yang layak sedang: menyatukan waktu dari pesan awal dan perubahan lokasi serta penyedia kertas, sambil membedakan tanggal pembaruan.",
+        "pembahasan": "Pembaruan hanya mengganti aula menjadi ruang seni dan mengalihkan penyediaan kertas kepada panitia. Hari Jumat, pukul 13.00, dan kewajiban membawa pensil tetap berlaku.",
+        "option_review": [
+          "Aula telah diganti ruang seni meskipun jam dan perlengkapan lain benar.",
+          "Jumat 13.00 dipertahankan; revisi menetapkan ruang seni, pensil dibawa, kertas disediakan.",
+          "Kamis ialah tanggal pesan, bukan hari lokakarya; kertas juga tidak perlu dibawa.",
+          "Revisi tidak menyediakan pensil; yang disediakan adalah kertas A3."
+        ],
+        "telaah_hots": "C4 ringan yang layak sedang: menyatukan waktu dari pesan awal dan perubahan lokasi serta penyedia kertas, sambil membedakan tanggal pembaruan."
+      },
+      "b": {
+        "id": "AI-20261130-SD-1631",
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sheet": "SOAL",
+        "row": 32,
+        "question_code": "AI-20261130-SD-1631",
+        "theme": "Menemukan informasi",
+        "topic": "Informasi tersurat",
+        "difficulty": "SULIT",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Pengumuman awal: lokakarya komik Sabtu terdiri atas sesi tokoh pukul 08.00 di Studio A dan sesi latar pukul 10.00 di Studio B. Peserta membawa pensil dan kertas gambar.\nPembaruan panitia: karena perbaikan lampu, hanya sesi latar dipindah ke perpustakaan. Waktu kedua sesi tidak berubah. Kertas gambar untuk sesi latar disediakan panitia, tetapi peserta tetap membawa pensil. Ketentuan sesi tokoh tetap mengikuti pengumuman awal.",
+        "pilihan_jawaban": "A. Pukul 08.00 di perpustakaan; membawa pensil saja.\nB. Pukul 10.00 di Studio B; membawa pensil dan kertas.\nC. Pukul 10.00 di perpustakaan; membawa pensil, kertas disediakan.\nD. Pukul 10.00 di Studio A; membawa kertas, pensil disediakan.",
+        "pilihan_kategori": "",
+        "kunci_jawaban": "C",
+        "clue": "Terapkan pembaruan hanya pada sesi latar, lalu pertahankan waktunya.",
+        "estimate_minutes": 4,
+        "question_status": "PUBLISHED",
+        "source_type": "GENERATED",
+        "source_reference": "20261130",
+        "usage_right": "ORIGINAL",
+        "pertanyaan": "Manakah informasi lengkap yang tepat bagi peserta sesi latar setelah pembaruan?",
+        "pembahasan": "Sesi latar tetap pukul 10.00, tetapi tempatnya menjadi perpustakaan. Untuk sesi itu kertas disediakan panitia dan peserta tetap membawa pensil.",
+        "kelas": "Kelas 6",
+        "referensi_url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+        "media_url": "",
+        "options": "A. Pukul 08.00 di perpustakaan; membawa pensil saja.\nB. Pukul 10.00 di Studio B; membawa pensil dan kertas.\nC. Pukul 10.00 di perpustakaan; membawa pensil, kertas disediakan.\nD. Pukul 10.00 di Studio A; membawa kertas, pensil disediakan.",
+        "kunci": "C"
+      },
+      "candidate_id": "C1",
+      "decision": "REKOMENDASI_REVISI",
+      "reason": "SMP-11 dan SD-1631 sama-sama lokakarya seni dengan pesan awal lalu ralat: tempat pindah, jam tetap, kertas disediakan, pensil tetap dibawa. Jawaban SMP B dan SD C memuat kombinasi identik itu; pengecoh sama-sama mempertahankan tempat lama atau menukar penyedia pensil/kertas. SD memiliki dua sesi dan membatasi ralat pada sesi latar, SMP satu sesi serta tanggal pembaruan Kamis, tetapi perubahan ini belum memberi mekanisme inferensi baru yang cukup.",
+      "action": "Rekomendasikan penggantian substantif SMP-11, bukan SD; ubah konflik bukti dan operasi penyatuan informasi, bukan nama/jam/lokasi saja.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C2",
+      "scope": "SMP_SD",
+      "stimulus_score": 0.30434782608695654,
+      "task_score": 0.1111111111111111,
+      "a": {
+        "id": "SMP-82",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 82,
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "DIAGRAM PIKTOGRAM USULAN RUBRIK MAJALAH KELAS\nLegenda: setiap ● mewakili 2 usulan; satu siswa mengirim satu usulan.\nCerpen: ●●●\nWawancara: ●●●●●\nKomik: ●●●●\nPuisi: ●●",
+        "pertanyaan": "Rubrik manakah yang memperoleh usulan terbanyak?",
+        "options": [
+          "Cerpen.",
+          "Komik.",
+          "Puisi.",
+          "Wawancara."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Bandingkan jumlah lambang; semua lambang memiliki nilai yang sama.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C2",
+        "bukti_hots": "Non-HOTS: mengenali kategori dengan simbol terbanyak menggunakan satu legenda.",
+        "pembahasan": "Wawancara memiliki lima lambang, lebih banyak daripada rubrik lain. Lima lambang berarti sepuluh usulan.",
+        "option_review": [
+          "A: Cerpen hanya 3 simbol atau 6 usulan.",
+          "B: Komik 4 simbol atau 8 usulan, di bawah Wawancara.",
+          "C: Puisi 2 simbol atau 4 usulan, paling sedikit.",
+          "D: Wawancara 5 simbol atau 10 usulan, maksimum."
+        ],
+        "telaah_hots": "Lima simbol Wawancara mengungguli empat, tiga, dan dua simbol; memilih maksimum ini pemahaman literal, bukan HOTS."
+      },
+      "b": {
+        "id": "AI-20261130-SD-1682",
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sheet": "SOAL",
+        "row": 83,
+        "question_code": "AI-20261130-SD-1682",
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Diagram pilihan kegiatan Jumat siswa kelas VI\nMendongeng : ■■■■\nMembaca puisi : ■■\nMembuat poster : ■■■\nLegenda: setiap ■ mewakili 3 siswa. Semua siswa memilih satu kegiatan.",
+        "pilihan_jawaban": "A. Membaca puisi\nB. Membuat poster\nC. Mendongeng\nD. Ketiganya sama banyak",
+        "pilihan_kategori": "",
+        "kunci_jawaban": "C",
+        "clue": "Karena semua simbol bernilai sama, bandingkan panjang deretan simbolnya.",
+        "estimate_minutes": 2,
+        "question_status": "PUBLISHED",
+        "source_type": "GENERATED",
+        "source_reference": "20261130",
+        "usage_right": "ORIGINAL",
+        "pertanyaan": "Kegiatan manakah yang paling banyak dipilih?",
+        "pembahasan": "Deretan Mendongeng memiliki empat simbol, lebih banyak daripada Membuat poster yang memiliki tiga dan Membaca puisi yang memiliki dua. Pilihan terbanyak adalah Mendongeng.",
+        "kelas": "Kelas 6",
+        "referensi_url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+        "media_url": "",
+        "options": "A. Membaca puisi\nB. Membuat poster\nC. Mendongeng\nD. Ketiganya sama banyak",
+        "kunci": "C"
+      },
+      "candidate_id": "C2",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-82 meminta maksimum usulan rubrik dengan empat kategori (3,5,4,2 simbol bernilai 2), kunci Wawancara. SD-1682 meminta maksimum pilihan kegiatan dengan tiga kategori (4,2,3 simbol bernilai 3), kunci Mendongeng. Operasi maksimum sederhana memang sama, tetapi tidak ada narasi, konflik, ungkapan khas atau rangkaian bukti yang disalin; ini kesamaan format pikto dan kompetensi dasar, bukan alasan cukup menyatakan duplikasi substantif.",
+      "action": "Pertahankan sebagai non-HOTS; jangan mengklaim keragaman operasi hanya karena label rubrik berbeda.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C3",
+      "scope": "SMP_SD",
+      "stimulus_score": 0.35135135135135137,
+      "task_score": 0.13333333333333333,
+      "a": {
+        "id": "SMP-84",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 84,
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "PETA ALUR PENGIRIMAN TULISAN\nNaskah diterima → Pemeriksaan kelengkapan\nJika lengkap → Penyuntingan → Persetujuan penulis → Terbit\nJika belum lengkap → Dikembalikan kepada penulis → Naskah dilengkapi → Pemeriksaan kelengkapan\nLegenda: panah menunjukkan urutan proses, bukan lama pengerjaan.",
+        "pertanyaan": "Menurut alur, apa tahap tepat setelah penyuntingan?",
+        "options": [
+          "Naskah diterima.",
+          "Terbit.",
+          "Persetujuan penulis.",
+          "Pemeriksaan kelengkapan."
+        ],
+        "kunci": "C",
+        "categories": [],
+        "clue": "Ikuti satu panah yang keluar dari tahap penyuntingan.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C2",
+        "bukti_hots": "Non-HOTS: membaca urutan eksplisit pada diagram alir.",
+        "pembahasan": "Panah dari penyuntingan mengarah ke persetujuan penulis. Penerbitan berlangsung sesudah persetujuan itu.",
+        "option_review": [
+          "A: Penerimaan adalah awal, bukan sesudah penyuntingan.",
+          "B: Terbit masih didahului persetujuan.",
+          "C: Persetujuan penulis merupakan tujuan panah langsung.",
+          "D: Pemeriksaan mendahului penyuntingan."
+        ],
+        "telaah_hots": "Satu panah Penyuntingan ke Persetujuan penulis dapat dibaca tanpa rekonstruksi cabang; C2 sesuai."
+      },
+      "b": {
+        "id": "AI-20261130-SD-1700",
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sheet": "SOAL",
+        "row": 101,
+        "question_code": "AI-20261130-SD-1700",
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Alur pengajuan karya untuk buletin\nKarya masuk → Pemeriksaan kelengkapan → Penyuntingan → Penataan halaman → Terbit\nCabang dari Pemeriksaan kelengkapan: jika nama penulis belum ada → Kembali kepada pengirim → Pemeriksaan kelengkapan.\nPanah menunjukkan urutan proses. Karya hanya masuk Penyuntingan setelah dinyatakan lengkap.",
+        "pilihan_jawaban": "A. Langsung ditata agar tidak terlambat terbit.\nB. Dikembalikan kepada pengirim untuk dilengkapi.\nC. Diterbitkan tanpa melalui penyuntingan.\nD. Dipindahkan langsung ke tahap Penyuntingan.",
+        "pilihan_kategori": "",
+        "kunci_jawaban": "B",
+        "clue": "Ikuti cabang yang sesuai dengan kondisi naskah Sari, bukan hanya alur utama.",
+        "estimate_minutes": 3,
+        "question_status": "PUBLISHED",
+        "source_type": "GENERATED",
+        "source_reference": "20261130",
+        "usage_right": "ORIGINAL",
+        "pertanyaan": "Naskah Sari belum mencantumkan nama penulis saat diperiksa. Apa proses berikutnya menurut diagram?",
+        "pembahasan": "Nama penulis yang belum ada membuat naskah mengikuti cabang kembali kepada pengirim. Setelah dilengkapi, naskah diperiksa lagi sebelum dapat masuk penyuntingan. Naskah tidak langsung ditata atau diterbitkan.",
+        "kelas": "Kelas 6",
+        "referensi_url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+        "media_url": "",
+        "options": "A. Langsung ditata agar tidak terlambat terbit.\nB. Dikembalikan kepada pengirim untuk dilengkapi.\nC. Diterbitkan tanpa melalui penyuntingan.\nD. Dipindahkan langsung ke tahap Penyuntingan.",
+        "kunci": "B"
+      },
+      "candidate_id": "C3",
+      "decision": "PERTAHANKAN_DENGAN_CATATAN",
+      "reason": "SMP-84 dan SD-1700 sama-sama alur naskah buletin lengkap/tidak lengkap dan kembali ke pengirim. Namun SMP menanyakan panah setelah penyuntingan, jawabannya persetujuan penulis, tahap yang tidak ada dalam alur SD. SD menanyakan cabang nama penulis hilang, jawabannya dikembalikan, bukan tahap sesudah penyuntingan. Jalur bukti dan target jawaban berbeda meskipun latar proses dekat.",
+      "action": "Boleh dipertahankan; catat pemakaian ulang latar editorial, jangan hitung sebagai stimulus yang sepenuhnya berbeda konsep.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C4",
+      "scope": "SMP_SD",
+      "stimulus_score": 0.2926829268292683,
+      "task_score": 0.07142857142857142,
+      "a": {
+        "id": "SMP-85",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 85,
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "JADWAL MOBIL PERPUSTAKAAN KELILING\nHari | Lokasi | Jam layanan WIB\nSelasa | Balai Melati | 09.00–11.00\nRabu | Lapangan Kenari | 13.00–15.00\nJumat | Pos Anggrek | 09.00–11.00\nSabtu | Taman Jati | 15.00–17.00\nCatatan: Pengembalian buku dapat dilakukan di semua lokasi selama jam layanan.",
+        "pertanyaan": "Damar hanya dapat mengembalikan buku pada Rabu pukul 14.00. Lokasi mana yang sesuai?",
+        "options": [
+          "Balai Melati.",
+          "Lapangan Kenari.",
+          "Pos Anggrek.",
+          "Taman Jati."
+        ],
+        "kunci": "B",
+        "categories": [],
+        "clue": "Cari baris Rabu dan periksa apakah pukul 14.00 termasuk jam layanan.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C3",
+        "bukti_hots": "Non-HOTS: menerapkan jadwal eksplisit pada kebutuhan waktu tokoh.",
+        "pembahasan": "Pada Rabu mobil berada di Lapangan Kenari pukul 13.00–15.00. Pukul 14.00 termasuk rentang tersebut.",
+        "option_review": [
+          "A: Melati tercatat Selasa.",
+          "B: Kenari melayani Rabu 13.00–15.00, mencakup 14.00.",
+          "C: Anggrek tercatat Jumat.",
+          "D: Jati tercatat Sabtu."
+        ],
+        "telaah_hots": "Rabu pukul 14.00 dicocokkan dengan interval 13.00–15.00; C3 rutin diperbolehkan pada mudah."
+      },
+      "b": {
+        "id": "AI-20261130-SD-1703",
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sheet": "SOAL",
+        "row": 104,
+        "question_code": "AI-20261130-SD-1703",
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "SEDANG",
+        "question_type": "PGK_MA",
+        "stimulus": "Tabel layanan perpustakaan keliling\nLokasi | Hari | Jenis layanan\nBalai desa | Senin | Pinjam dan kembali\nTaman utara | Rabu | Baca di tempat\nLapangan selatan | Jumat | Pinjam dan kembali\nSemua layanan berlangsung pukul 15.00–17.00. Buku pada layanan Baca di tempat tidak dibawa pulang.",
+        "pilihan_jawaban": "A. Dina yang ingin membawa buku pinjaman pulang dapat datang ke balai desa pada Senin.\nB. Arga dapat mengembalikan buku melalui layanan taman utara pada Rabu.\nC. Keluarga yang ingin membaca bersama di tempat dapat memanfaatkan layanan taman utara pada Rabu.\nD. Siswa yang hendak meminjam buku dapat mendatangi lapangan selatan pada Jumat pukul 16.00.",
+        "pilihan_kategori": "",
+        "kunci_jawaban": "A;C;D",
+        "clue": "Periksa jenis layanan, tempat, hari, dan waktu; kehadiran mobil perpustakaan tidak berarti semua layanan tersedia.",
+        "estimate_minutes": 3,
+        "question_status": "PUBLISHED",
+        "source_type": "GENERATED",
+        "source_reference": "20261130",
+        "usage_right": "ORIGINAL",
+        "pertanyaan": "Pilih semua saran yang sesuai dengan kebutuhan dan aturan layanan.",
+        "pembahasan": "A dan D cocok dengan layanan Pinjam dan kembali, dan pukul 16.00 termasuk jam layanan. C cocok dengan Baca di tempat. B tidak tepat karena taman utara hanya mencantumkan layanan membaca di tempat, bukan pengembalian.",
+        "kelas": "Kelas 6",
+        "referensi_url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+        "media_url": "",
+        "options": "A. Dina yang ingin membawa buku pinjaman pulang dapat datang ke balai desa pada Senin.\nB. Arga dapat mengembalikan buku melalui layanan taman utara pada Rabu.\nC. Keluarga yang ingin membaca bersama di tempat dapat memanfaatkan layanan taman utara pada Rabu.\nD. Siswa yang hendak meminjam buku dapat mendatangi lapangan selatan pada Jumat pukul 16.00.",
+        "kunci": "A;C;D"
+      },
+      "candidate_id": "C4",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-85 mencocokkan Rabu 14.00 dengan Lapangan Kenari 13.00–15.00; pengembalian sah di semua lokasi. SD-1703 justru membedakan jenis layanan: Rabu di taman hanya baca di tempat sehingga pengembalian tidak sah; pilihan A,C,D diterima. Perbedaan aturan layanan mengubah kriteria penalaran, bukan sekadar nama lokasi.",
+      "action": "Pertahankan; kesamaan perpustakaan keliling dan tabel jadwal merupakan latar umum.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C5",
+      "scope": "SMP_SD",
+      "stimulus_score": 0.21875,
+      "task_score": 0.6,
+      "a": {
+        "id": "SMP-127",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 127,
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "MUDAH",
+        "question_type": "PGK_MA",
+        "stimulus": "PETUNJUK MENYAMPUL BUKU\nBuka buku di atas lembar sampul. Sisakan tepi sampul selebar dua jari, kemudian potong kelebihannya. Lipat tepi ke sisi dalam sampul buku dan rekatkan dengan selotip. Tulis nama setelah semua lipatan melekat.",
+        "pertanyaan": "Pilih semua pernyataan yang sesuai dengan urutan petunjuk.",
+        "options": [
+          "Buku dibuka di atas lembar sampul sebelum kelebihannya dipotong.",
+          "Nama ditulis sebelum tepi sampul dilipat.",
+          "Tepi dilipat sebelum direkatkan dengan selotip.",
+          "Seluruh tepi dipotong habis sebelum buku diletakkan."
+        ],
+        "kunci": "A,C",
+        "categories": [],
+        "clue": "Ikuti hubungan sebelum dan setelah dalam kegiatan menyampul.",
+        "estimate_minutes": 1.5,
+        "cognitive_level": "C2",
+        "bukti_hots": "Non-HOTS; mencocokkan dua hubungan urutan eksplisit.",
+        "pembahasan": "Peletakan buku mendahului pemotongan. Pelipatan mendahului perekatan, sedangkan penamaan menunggu lipatan melekat.",
+        "option_review": [
+          "Benar; buku lebih dahulu dibuka di atas sampul.",
+          "Salah; penamaan dilakukan setelah semua lipatan melekat.",
+          "Benar; tepi dilipat lalu direkatkan.",
+          "Salah; tepi dua jari harus disisakan dan buku diletakkan lebih dahulu."
+        ],
+        "telaah_hots": "Hubungan buka–potong serta lipat–rekat tertulis langsung. Memilih dua jawaban tidak menaikkan proses C2 menjadi analisis."
+      },
+      "b": {
+        "id": "AI-20261130-SD-1726",
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sheet": "SOAL",
+        "row": 127,
+        "question_code": "AI-20261130-SD-1726",
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Petunjuk memasang sampul buku: ukur buku, potong kertas sampul sesuai ukuran, lipat kertas pada tepi buku, lalu rekatkan lipatannya. Semua langkah dilakukan berurutan.",
+        "pilihan_jawaban": "A. ukur–potong–lipat–rekatkan\nB. potong–ukur–rekatkan–lipat\nC. lipat–potong–ukur–rekatkan\nD. ukur–rekatkan–potong–lipat",
+        "pilihan_kategori": "",
+        "kunci_jawaban": "A",
+        "clue": "Pertahankan urutan empat kata kerja dalam petunjuk.",
+        "estimate_minutes": 2,
+        "question_status": "PUBLISHED",
+        "source_type": "GENERATED",
+        "source_reference": "20261130",
+        "usage_right": "ORIGINAL",
+        "pertanyaan": "Urutan yang sesuai petunjuk adalah ....",
+        "pembahasan": "Ukuran diketahui sebelum kertas dipotong; setelah itu kertas dilipat dan lipatannya direkatkan.",
+        "kelas": "Kelas 6",
+        "referensi_url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+        "media_url": "",
+        "options": "A. ukur–potong–lipat–rekatkan\nB. potong–ukur–rekatkan–lipat\nC. lipat–potong–ukur–rekatkan\nD. ukur–rekatkan–potong–lipat",
+        "kunci": "A"
+      },
+      "candidate_id": "C5",
+      "decision": "REKOMENDASI_REVISI",
+      "reason": "SMP-127 dan SD-1726 menggunakan rantai sampul buku yang sama: ukur/letakkan buku, potong, lipat, rekat. SMP menambah tepi dua jari dan nama sesudah rekat serta menguji pasangan sebelum/sesudah (A,C), sedangkan SD memilih rantai lengkap (A). Perubahan bentuk jawaban dan penambahan penamaan belum mengubah inti prosedur potong–lipat–rekat yang menjadi bukti benar.",
+      "action": "Rekomendasikan konteks prosedur dan dependensi baru untuk SMP-127; SD tetap hanya pembanding.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C6",
+      "scope": "SMP_SD",
+      "stimulus_score": 0.3333333333333333,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-130",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 130,
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "MUDAH",
+        "question_type": "PGK_KATEGORI",
+        "stimulus": "Resep es jeruk sederhana: Cuci jeruk, belah, lalu peras ke gelas. Tambahkan air matang dan aduk. Masukkan es paling akhir agar pengadukan mudah. Sari sudah mencuci jeruk tetapi belum membelahnya.",
+        "pertanyaan": "Kelompokkan tindakan berdasarkan kesesuaiannya sebagai langkah berikutnya bagi Sari.",
+        "options": [
+          "Memeras jeruk yang belum dibelah.",
+          "Membelah jeruk yang sudah dicuci.",
+          "Memasukkan es sebelum jeruk dibelah.",
+          "Mengaduk air sebelum sari jeruk diperoleh."
+        ],
+        "kunci": {
+          "A": "Tidak sesuai",
+          "B": "Sesuai",
+          "C": "Tidak sesuai",
+          "D": "Tidak sesuai"
+        },
+        "categories": [
+          "Sesuai",
+          "Tidak sesuai"
+        ],
+        "clue": "Tentukan satu tahap tepat setelah mencuci.",
+        "estimate_minutes": 1.5,
+        "cognitive_level": "C3",
+        "bukti_hots": "Non-HOTS; menerapkan urutan resep pada satu posisi kegiatan.",
+        "pembahasan": "Langkah tepat sesudah mencuci ialah membelah. Pilihan lain melompati tahap yang dinyatakan dalam resep.",
+        "option_review": [
+          "Tidak sesuai; resep meminta membelah sebelum memeras.",
+          "Sesuai; ini tahap langsung setelah mencuci.",
+          "Tidak sesuai; es dimasukkan paling akhir.",
+          "Tidak sesuai; air baru ditambahkan setelah jeruk diperas."
+        ],
+        "telaah_hots": "Posisi Sari setelah mencuci langsung mengaktifkan membelah. C3 rutin; pengecoh melompati urutan yang tersedia."
+      },
+      "b": {
+        "id": "AI-20261130-SD-1727",
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sheet": "SOAL",
+        "row": 128,
+        "question_code": "AI-20261130-SD-1727",
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "MUDAH",
+        "question_type": "PGK_MA",
+        "stimulus": "Petunjuk membuat es jeruk: cuci jeruk, belah jeruk dengan bantuan orang dewasa, peras airnya ke gelas, tambahkan air minum, lalu masukkan es.",
+        "pilihan_jawaban": "A. Jeruk dicuci sebelum dibelah.\nB. Es dimasukkan sebelum jeruk diperas.\nC. Air minum ditambahkan setelah jeruk diperas.\nD. Jeruk dibelah setelah es dimasukkan.",
+        "pilihan_kategori": "",
+        "kunci_jawaban": "A;C",
+        "clue": "Uji setiap pernyataan dengan urutan dari mencuci sampai memasukkan es.",
+        "estimate_minutes": 2,
+        "question_status": "PUBLISHED",
+        "source_type": "GENERATED",
+        "source_reference": "20261130",
+        "usage_right": "ORIGINAL",
+        "pertanyaan": "Pilih semua pernyataan yang sesuai dengan urutan petunjuk.",
+        "pembahasan": "Mencuci mendahului membelah. Memeras mendahului penambahan air. Es dimasukkan terakhir, bukan sebelum memeras atau membelah.",
+        "kelas": "Kelas 6",
+        "referensi_url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+        "media_url": "",
+        "options": "A. Jeruk dicuci sebelum dibelah.\nB. Es dimasukkan sebelum jeruk diperas.\nC. Air minum ditambahkan setelah jeruk diperas.\nD. Jeruk dibelah setelah es dimasukkan.",
+        "kunci": "A;C"
+      },
+      "candidate_id": "C6",
+      "decision": "REKOMENDASI_REVISI",
+      "reason": "SMP-130 dan SD-1727 memuat resep es jeruk cuci–belah–peras–tambah air–es terakhir. SMP menambah aduk dan posisi Sari selesai mencuci sehingga hanya membelah dinilai sesuai; SD menguji hubungan mencuci sebelum membelah serta air sesudah peras. Target lokal SMP merupakan bagian langsung dari resep identik SD; perubahan format kategori tidak mengatasi penggunaan ulang stimulus/prosedur.",
+      "action": "Rekomendasikan penggantian substantif prosedur SMP-130, bukan sekadar mengganti buah atau tokoh.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C7",
+      "scope": "SMP_SD",
+      "stimulus_score": 0.3125,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-324",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review3.json",
+        "item": 44,
+        "theme": "Menyimpulkan isi bacaan",
+        "topic": "Bahasa kias dan puisi",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Puisi asli: Pita Suara\nNamaku dipanggil dari panggung,\nlututku dua daun diterpa angin.\nKertas di tangan ikut bergetar;\nkutarik napas, kubaca baris pertama,\nlalu suaraku menemukan jalan.",
+        "pertanyaan": "Perasaan aku sebelum mulai membaca ditunjukkan sebagai ...",
+        "options": [
+          "marah karena namanya salah disebut.",
+          "bosan karena sudah sering tampil.",
+          "iri kepada pembaca sebelumnya.",
+          "gugup ketika akan tampil di panggung."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Perhatikan lutut dan kertas yang bergetar.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C2",
+        "bukti_hots": "Bukan HOTS; memahami tanda kegugupan yang lazim dan langsung.",
+        "pembahasan": "Perbandingan lutut dengan daun tertiup angin, kertas bergetar, serta tarikan napas menunjukkan kegugupan menjelang membaca.",
+        "option_review": [
+          "Tidak disebut kesalahan penyebutan nama atau kemarahan.",
+          "Getaran menjelang tampil bukan petunjuk kebosanan.",
+          "Tidak ada pembaca lain yang menjadi sasaran iri.",
+          "Getaran dan usaha mengatur napas mendukung perasaan gugup."
+        ],
+        "telaah_hots": "Siswa menghubungkan tanda tubuh dengan perasaan yang jelas. Operasinya C2 tanpa penilaian terhadap klaim kompleks."
+      },
+      "b": {
+        "id": "AI-20261130-SD-1945",
+        "file": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "sheet": "SOAL",
+        "row": 346,
+        "question_code": "AI-20261130-SD-1945",
+        "theme": "Menyimpulkan isi bacaan",
+        "topic": "Bahasa kias dan puisi",
+        "difficulty": "SEDANG",
+        "question_type": "PGK_MA",
+        "stimulus": "Di Depan Mikrofon\nNamaku dipanggil, lututku bergetar,\nkertas puisi berdesir di tangan.\nKutatap teman yang mengangguk pelan,\nsuaraku menemukan jalan keluar.",
+        "pilihan_jawaban": "A. Aku semula gugup saat hendak tampil.\nB. Anggukan teman dapat dipahami sebagai dukungan.\nC. Pada akhir puisi aku mulai mampu bersuara.\nD. Aku meninggalkan tempat tanpa pernah mencoba membaca.",
+        "pilihan_kategori": "",
+        "kunci_jawaban": "A;B;C",
+        "clue": "Urutkan tanda tubuh, tindakan teman, lalu perubahan suara.",
+        "estimate_minutes": 3,
+        "question_status": "PUBLISHED",
+        "source_type": "GENERATED",
+        "source_reference": "20261130",
+        "usage_right": "ORIGINAL",
+        "pertanyaan": "Pilih semua simpulan yang didukung oleh puisi.",
+        "pembahasan": "Lutut bergetar dan kertas berdesir menandai kegugupan. Anggukan memberi dukungan, disusul suara yang menemukan jalan keluar, yaitu mulai terdengar.",
+        "kelas": "Kelas 6",
+        "referensi_url": "https://badanbahasa.kemendikdasmen.go.id/kegiatan-detail/2043/presiden:-guru-berperan-penting-dalam-pendidikan-karakter-bangsa",
+        "media_url": "",
+        "options": "A. Aku semula gugup saat hendak tampil.\nB. Anggukan teman dapat dipahami sebagai dukungan.\nC. Pada akhir puisi aku mulai mampu bersuara.\nD. Aku meninggalkan tempat tanpa pernah mencoba membaca.",
+        "kunci": "A;B;C"
+      },
+      "candidate_id": "C7",
+      "decision": "REKOMENDASI_REVISI",
+      "reason": "Puisi SMP-324 Pita Suara dan SD-1945 Di Depan Mikrofon sama-sama dibuka nama dipanggil, lutut bergetar, kertas di tangan, lalu suara menemukan jalan. SMP mengganti getaran lutut dengan dua daun diterpa angin dan dukungan teman menjadi tarikan napas, tetapi mempertahankan urutan citraan serta ungkapan akhir yang khas. Jawaban gugup SMP D juga sama dengan simpulan A SD; format tunggal versus majemuk tidak menghapus kedekatan puisi.",
+      "action": "Prioritaskan penulisan ulang puisi SMP-324 dengan citraan, perkembangan batin, dan bukti perasaan baru; jangan mengesahkan klaim orisinalitas hanya berdasarkan judul berbeda.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C8",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.2127659574468085,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-32",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 32,
+        "theme": "Menemukan informasi",
+        "topic": "Informasi tersurat",
+        "difficulty": "SULIT",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Laporan program baca membedakan kunjungan dan pengunjung unik. Setiap kedatangan dihitung satu kunjungan; orang yang datang berulang tetap dihitung satu pengunjung unik dalam sebulan. September mencatat 120 kunjungan dari 80 pengunjung unik. Oktober mencatat 150 kunjungan dari 75 pengunjung unik. Catatan petugas: Oktober menambah satu hari buka per pekan; laporan tidak mencatat alasan kedatangan setiap orang. Draf evaluasi: 'Jumlah orang yang terjangkau naik karena hari buka bertambah.'",
+        "pertanyaan": "Revisi evaluasi mana yang paling dapat dipertanggungjawabkan dari seluruh keterangan?",
+        "options": [
+          "Jumlah orang yang terjangkau naik dari 120 menjadi 150 dan penyebabnya sudah terbukti.",
+          "Jumlah pengunjung unik tetap karena orang yang berulang tidak dihitung lagi.",
+          "Kunjungan naik, pengunjung unik turun, dan catatan ini belum membuktikan bahwa tambahan hari buka menyebabkan kenaikan kunjungan.",
+          "Tambahan hari buka menyebabkan pengunjung unik turun sehingga program harus dihentikan."
+        ],
+        "kunci": "C",
+        "categories": [],
+        "clue": "Periksa definisi ukuran terlebih dahulu, lalu bedakan perubahan yang tercatat dari hubungan sebab.",
+        "estimate_minutes": 3.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "C5: definisi kunjungan versus unik membatasi indikator dan data observasi tidak mengesahkan sebab; dua cacat evaluasi harus dibedakan.",
+        "pembahasan": "Kunjungan bertambah 120 menjadi 150, tetapi orang unik turun 80 menjadi 75. Tambahan hari buka memang tercatat, namun catatan tidak menguji penyebab perubahan sehingga kata karena tidak terbukti.",
+        "option_review": [
+          "120 dan 150 mengukur kunjungan, bukan orang; perubahan hari buka tidak membuktikan sebab.",
+          "Pengunjung unik nyata 80 lalu 75; definisi menghapus pengulangan tidak membuat total tetap.",
+          "Kunjungan 120→150, unik 80→75; tidak ada pengujian sebab tambahan hari buka.",
+          "Sebab penurunan dan keputusan menghentikan program tidak disediakan laporan."
+        ],
+        "telaah_hots": "C5: definisi kunjungan versus unik membatasi indikator dan data observasi tidak mengesahkan sebab; dua cacat evaluasi harus dibedakan."
+      },
+      "b": {
+        "id": "SMP-108",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 108,
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "SEDANG",
+        "question_type": "PGK_KATEGORI",
+        "stimulus": "TABEL KUNJUNGAN GALERI\nPeriode | Kunjungan tercatat\nPekan pertama | 200\nPekan kedua | 260\nCatatan: Pekan pertama galeri buka 4 hari, pekan kedua 7 hari. Kunjungan dihitung setiap kali masuk; orang yang datang lagi dihitung lagi. Tidak ada data alasan kunjungan.\nPoster baru dipasang pada awal pekan kedua.",
+        "pertanyaan": "Tentukan apakah simpulan berikut layak atau tidak layak berdasarkan bukti yang tersedia.",
+        "options": [
+          "Kenaikan total membuktikan poster baru menjadi satu-satunya penyebab.",
+          "Jumlah pengunjung berbeda pada pekan kedua pasti 260 orang.",
+          "Perbandingan total perlu menyebut perbedaan hari buka agar tidak memberi kesan kesempatan kunjungan sama.",
+          "Setiap hari pada pekan kedua pasti lebih ramai daripada setiap hari pada pekan pertama."
+        ],
+        "kunci": {
+          "A": "Tidak layak",
+          "B": "Tidak layak",
+          "C": "Layak",
+          "D": "Tidak layak"
+        },
+        "categories": [
+          "Layak",
+          "Tidak layak"
+        ],
+        "clue": "Total pekanan tidak sama dengan jumlah orang unik atau pola setiap hari.",
+        "estimate_minutes": 3,
+        "cognitive_level": "C5",
+        "bukti_hots": "Mengevaluasi sebab-akibat, unit kunjungan, dan kesetaraan periode paparan pada klaim keramaian.",
+        "pembahasan": "Perbedaan hari buka harus diungkap. Tabel tidak mencatat pengunjung unik, rincian harian, atau sebab kenaikan sehingga tiga kepastian lainnya tidak sah.",
+        "option_review": [
+          "A: Perubahan hari buka merupakan penjelasan alternatif; poster bukan sebab tunggal terbukti.",
+          "B: Kunjungan berulang tidak sama dengan 260 orang berbeda.",
+          "C: 4 dan 7 hari memberi kesempatan pencatatan berbeda.",
+          "D: Total tidak menetapkan pola tiap hari; rata-rata justru 50 versus sekitar 37 kunjungan per hari."
+        ],
+        "telaah_hots": "200/4 dan 260/7 menunjukkan total naik tidak otomatis intensitas harian naik; klaim sebab poster serta individu unik juga harus diuji terhadap catatan. C5."
+      },
+      "candidate_id": "C8",
+      "decision": "PERTAHANKAN_DENGAN_CATATAN",
+      "reason": "SMP-32 menyajikan kunjungan 120→150 tetapi orang unik 80→75, sehingga koreksi C wajib menyatakan dua tren berlawanan dan menahan sebab hari buka. SMP-108 tidak memiliki angka orang unik: 200→260 kunjungan dengan 4→7 hari, sehingga hanya C kategori layak dan klaim setiap hari lebih ramai tidak sah. Keduanya memakai kunjungan versus orang dan sebab belum teruji, tetapi satu membuktikan orang unik turun, lainnya menilai ketidakcukupan data dan paparan harian.",
+      "action": "Pertahankan dengan penandaan keluarga indikator-kunjungan; hindari tambahan soal dengan arsitektur ini dalam paket sama.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C9",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.20454545454545456,
+      "task_score": 0.1,
+      "a": {
+        "id": "SMP-53",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 53,
+        "theme": "Menemukan informasi",
+        "topic": "Makna kata dan istilah",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Surat pembaca: Trotoar baru lebih lebar dan menghubungkan sekolah dengan halte. Pada kedua ujungnya masih ada tangga. Petugas dengan sopan menawarkan bantuan mengangkat kursi roda. Pengguna menyebut jalur itu belum ramah karena ia belum dapat melaluinya sendiri.",
+        "pertanyaan": "Editor menilai bantuan sopan membuktikan jalur sudah ramah bagi kursi roda. Tanggapan mana paling dapat dipertahankan?",
+        "options": [
+          "Terima; penilaian keramahan jalur cukup ditentukan tata krama petugas.",
+          "Terima; lebar trotoar membuktikan hambatan pada seluruh rute telah hilang.",
+          "Tolak; ramah berarti tidak boleh ada petugas di sepanjang jalur.",
+          "Tolak; bantuan sopan tidak menghapus hambatan akses pada ujung jalur, sehingga dua pemakaian ramah tidak boleh disamakan."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Bandingkan bukti yang mendukung istilah dengan batas penerapannya.",
+        "estimate_minutes": 2,
+        "cognitive_level": "C4",
+        "bukti_hots": "Menguji perpindahan makna ramah dari perilaku ke fasilitas dengan menimbang perbaikan parsial dan hambatan rute yang masih ada.",
+        "pembahasan": "A: Memindahkan sifat perilaku ke akses fisik tanpa menguji tangga. B: Lebar bagian tengah tidak menghapus tangga pada ujung. C: Keberadaan petugas tidak dilarang oleh makna ramah. D: Menghubungkan kebutuhan bantuan dengan hambatan tangga membatasi klaim akses mandiri.",
+        "option_review": [
+          "Memindahkan sifat perilaku ke akses fisik tanpa menguji tangga.",
+          "Lebar bagian tengah tidak menghapus tangga pada ujung.",
+          "Keberadaan petugas tidak dilarang oleh makna ramah.",
+          "Menghubungkan kebutuhan bantuan dengan hambatan tangga membatasi klaim akses mandiri."
+        ],
+        "telaah_hots": "C4: Menguji perpindahan makna ramah dari perilaku ke fasilitas dengan menimbang perbaikan parsial dan hambatan rute yang masih ada. Jawaban harus diuji terhadap hubungan bukti, bukan dicocokkan dengan definisi eksplisit."
+      },
+      "b": {
+        "id": "SMP-413",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 13,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Kesesuaian judul dan isi",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Surat pembaca: Saya pengguna kursi roda. Jalur landai di pintu selatan sudah membantu saya masuk gedung olahraga. Akan tetapi, kursi penonton hanya dapat dicapai melalui tangga dan toilet aksesibel masih terkunci. Penyunting mengusulkan judul 'Gedung Olahraga Sudah Ramah bagi Semua'.",
+        "pertanyaan": "Revisi judul mana yang paling adil terhadap keseluruhan surat?",
+        "options": [
+          "Gedung Olahraga Sama Sekali Tidak Bisa Dimasuki",
+          "Toilet Terkunci Menjadi Satu-satunya Masalah Gedung",
+          "Semua Pengunjung Menolak Gedung Olahraga",
+          "Akses Masuk Membaik, Akses Fasilitas Gedung Masih Terbatas"
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Pertahankan kemajuan tanpa menghilangkan hambatan yang tersisa.",
+        "estimate_minutes": 2.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "Menilai keseimbangan cakupan judul dengan mengintegrasikan keberhasilan sebagian dan dua hambatan.",
+        "pembahasan": "D mengakui manfaat jalur landai serta keterbatasan menuju kursi dan toilet. Judul awal memperluas satu kemajuan menjadi akses menyeluruh.",
+        "option_review": [
+          "Jalur landai sudah memungkinkan penulis masuk.",
+          "Tangga menuju kursi juga menjadi masalah.",
+          "Surat satu pengguna tidak memuat penolakan semua pengunjung.",
+          "Menjaga kedua sisi pengalaman penulis tanpa generalisasi."
+        ],
+        "telaah_hots": "Pemilihan didasarkan pada keseimbangan bukti berlawanan, bukan tema gedung semata.",
+        "source_index": 413
+      },
+      "candidate_id": "C9",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-53 menguji polisemi ramah: sopan petugas tidak menghapus tangga pada trotoar sehingga D menolak perpindahan makna perilaku ke akses. SMP-413 memilih judul seimbang atas jalur landai yang berhasil dan tangga kursi/toilet terkunci; D mengakui kemajuan serta hambatan. Kesamaan kursi roda dan akses parsial tidak menyamakan operasi: batas makna versus cakupan judul; bukti sopan yang menentukan SMP-53 tidak ada pada SMP-413.",
+      "action": "Pertahankan; catat latar aksesibilitas berulang, bukan duplikasi soal.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C10",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.20408163265306123,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-180",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review2.json",
+        "item": 20,
+        "theme": "Menyimpulkan isi bacaan",
+        "topic": "Ide pokok dan simpulan",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Berkas sejarah sebuah bangunan: Foto tahun 1960 memperlihatkan karung panen di dalam bangunan. Wawancara tahun 1980 menyebut aula bangunan dipakai pertunjukan sejak 1970. Buku persediaan bertanggal 1975 mencatat hasil panen masih disimpan di sayap timur bangunan. Draf artikel menyebut fungsi penyimpanan pasti berakhir seluruhnya sebelum pertunjukan dimulai karena satu bangunan hanya dapat memiliki satu fungsi.",
+        "pertanyaan": "Simpulan pengganti mana yang paling mampu mengakomodasi tanggal dan cakupan ruang dalam ketiga sumber?",
+        "options": [
+          "Foto 1960 membuktikan ingatan tentang pertunjukan sejak 1970 keliru karena bangunan sudah digunakan sebagai gudang.",
+          "Catatan persediaan 1975 membuktikan seluruh bangunan tetap menjadi gudang sehingga pertunjukan belum mungkin berlangsung.",
+          "Ketiga sumber memastikan penyimpanan dan pertunjukan selalu berlangsung bersamaan di ruang yang sama sejak 1960.",
+          "Sumber mendukung kemungkinan pertunjukan dan penyimpanan berlangsung pada bagian berbeda setelah 1970; pergantian fungsi total sebelum pertunjukan tidak terbukti."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Periksa tanggal tiap penggunaan dan bedakan aula dari sayap timur.",
+        "estimate_minutes": 2,
+        "cognitive_level": "C4",
+        "bukti_hots": "Mengintegrasikan tanggal dan batas ruang untuk menguji asumsi satu fungsi tunggal serta menolak pergantian total.",
+        "pembahasan": "D paling kuat: arsip 1975 menolak kepastian penyimpanan berakhir sebelum 1970, sedangkan perbedaan aula dan sayap timur memungkinkan dua penggunaan tanpa memaksa ruang sama. Foto 1960 tidak membatalkan wawancara masa kemudian.",
+        "option_review": [
+          "Foto awal membuktikan penyimpanan pada 1960, bukan meniadakan penggunaan aula sepuluh tahun kemudian.",
+          "Buku 1975 hanya mencakup sayap timur; fungsi bagian itu tidak menentukan seluruh bangunan atau aula.",
+          "Pertunjukan tidak tercatat pada 1960, dan aula berbeda dari sayap timur; kesamaan ruang maupun kata selalu melampaui bukti.",
+          "Pertunjukan sejak 1970 dan persediaan sayap timur 1975 dapat cocok sebagai fungsi berdampingan; draf pergantian total tidak mencakup arsip 1975."
+        ],
+        "telaah_hots": "C4: merekonsiliasi tiga arsip bertanggal dan cakupan ruang. Urutan pergantian total tampak masuk akal dari dua sumber awal tetapi gagal terhadap catatan 1975; dua fungsi pada bagian berbeda menjadi kemungkinan yang lebih mencakup bukti."
+      },
+      "b": {
+        "id": "SMP-426",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 26,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Kesesuaian judul dan isi",
+        "difficulty": "SEDANG",
+        "question_type": "PGK_MA",
+        "stimulus": "Catatan sejarah lokal: Arsip tahun 1932 mencatat bangunan sebagai gudang hasil bumi. Foto tahun 1955 memperlihatkan papan nama sekolah di depannya. Belum ditemukan dokumen yang menyebut tahun perubahan fungsi. Judul usulan: 'Gudang Resmi Menjadi Sekolah pada 1955'.",
+        "pertanyaan": "Pilih semua catatan penyunting yang dapat dipertahankan.",
+        "options": [
+          "Foto memberi bukti fungsi sekolah sudah tampak pada 1955, bukan kepastian tahun perubahan resmi.",
+          "Kata resmi memerlukan dokumen penetapan yang belum ditemukan.",
+          "Jarak dua sumber membuktikan perubahan berlangsung tepat pada pertengahan kedua tahun.",
+          "Judul dapat menonjolkan jejak perubahan fungsi tanpa menetapkan tanggal yang belum pasti."
+        ],
+        "kunci": "A,B,D",
+        "categories": [],
+        "clue": "Bedakan batas waktu keberadaan bukti dengan tanggal peristiwa.",
+        "estimate_minutes": 3,
+        "cognitive_level": "C5",
+        "bukti_hots": "Mengevaluasi inferensi waktu dan status resmi dari jenis bukti yang berbeda.",
+        "pembahasan": "Foto menunjukkan tanda sekolah pada 1955 tetapi tidak menyatakan kapan penetapan terjadi. Judul yang tidak memaksakan tahun dan status resmi lebih jujur.",
+        "option_review": [
+          "Membedakan waktu bukti foto dari waktu perubahan.",
+          "Status resmi belum ditopang dokumen penetapan.",
+          "Tidak ada dasar memilih titik tengah tahun sebagai tanggal peristiwa.",
+          "Menjaga temuan perubahan fungsi sambil mengakui ketidakpastian."
+        ],
+        "telaah_hots": "Siswa harus menilai daya bukti arsip dan foto, bukan mengambil angka terakhir sebagai jawaban.",
+        "source_index": 426
+      },
+      "candidate_id": "C10",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-180 merekonsiliasi foto gudang 1960, pertunjukan aula sejak 1970, dan persediaan sayap timur 1975 untuk membolehkan dua fungsi berdampingan (D). SMP-426 membatasi foto sekolah 1955 terhadap arsip gudang 1932: foto bukan tanggal perubahan resmi dan tidak ada dokumen penetapan (A,B,D). Soal pertama menolak asumsi fungsi tunggal lewat cakupan ruang, kedua menolak penanggalan/status resmi dari tanggal bukti. Latar sejarah bangunan sama tetapi kontradiksi yang dipecahkan berbeda.",
+      "action": "Pertahankan.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C11",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.19736842105263158,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-95",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 95,
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "ALUR PEMINJAMAN KAMERA KLUB\nPermohonan → Cek jadwal → Jika tersedia, cek surat izin → Jika sesuai, serahkan kamera.\nJika jadwal bentrok, pilih waktu lain lalu cek jadwal kembali. Surat izin harus mencantumkan tanggal dan jam pemakaian yang dipilih. Perubahan waktu tidak memerlukan surat baru apabila masih berada dalam rentang izin.\nKasus: Izin Raka berlaku Sabtu pukul 08.00–12.00. Permintaan awal pukul 09.00–10.00 bentrok. Pengurus menawarkan pukul 11.00–12.00 atau 13.00–14.00. Keduanya belum diperiksa terhadap pesanan baru. Pengurus ingin langsung menyerahkan kamera pukul 11.00 karena surat Raka sudah lengkap.",
+        "pertanyaan": "Tindakan mana paling sesuai dengan hubungan jadwal dan ruang lingkup izin pada alur?",
+        "options": [
+          "Pilih 11.00–12.00 dan langsung serahkan karena masih dalam rentang izin.",
+          "Pilih 13.00–14.00 dan cukup cek jadwal karena tanggalnya tidak berubah.",
+          "Pilih 11.00–12.00, cek jadwal kembali, lalu cocokkan izin sebelum menyerahkan.",
+          "Pilih 11.00–12.00 dan wajib meminta surat baru sebelum memeriksa jadwal."
+        ],
+        "kunci": "C",
+        "categories": [],
+        "clue": "Perubahan pilihan waktu memengaruhi pemeriksaan jadwal dan dapat memengaruhi cakupan izin dengan cara berbeda.",
+        "estimate_minutes": 2.5,
+        "cognitive_level": "C4",
+        "bukti_hots": "Merekonstruksi konsekuensi perubahan waktu pada cabang pemeriksaan serta membedakan validitas izin dari ketersediaan kamera.",
+        "pembahasan": "Waktu 11.00–12.00 masih tercakup izin 08.00–12.00 sehingga surat baru tidak diwajibkan. Namun tawaran bukan hasil pemeriksaan terhadap pesanan baru: cek jadwal harus diulang, kemudian izin dicocokkan. Waktu 13.00–14.00 berada di luar izin.",
+        "option_review": [
+          "A: 11.00 tercakup izin tetapi tawaran belum membuktikan jadwal tersedia.",
+          "B: 13.00–14.00 di luar izin walaupun hari sama.",
+          "C: 11.00–12.00 tercakup izin; cek jadwal ulang dan pencocokan izin memenuhi dua gerbang.",
+          "D: Aturan tidak mewajibkan surat baru bila waktu masih tercakup."
+        ],
+        "telaah_hots": "Versi semula terlalu dekat catatan dua pemeriksaan. Versi final menuntut pelacakan perubahan jadwal dan ruang lingkup izin untuk memilih tindakan; C4 substantif."
+      },
+      "b": {
+        "id": "SMP-147",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 147,
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "SEDANG",
+        "question_type": "PGK_KATEGORI",
+        "stimulus": "Ketentuan peminjaman ruang diskusi: Periksa ketersediaan jadwal. Jika kosong, ajukan pemesanan dan tunggu konfirmasi penjaga. Jika penuh, pilih jadwal lain dan periksa ulang. Konfirmasi berlaku untuk ruang dan jam yang tertulis; perubahan ruang atau jam harus diperiksa dan diajukan kembali. Kunci hanya boleh diambil sesuai konfirmasi yang masih berlaku. Mila mendapat konfirmasi ruang A pukul 10.00, tetapi kemudian memindahkan diskusi ke ruang B pukul 11.00 yang tampak kosong. Ia sudah mengirim pengajuan baru, tetapi balasannya belum diterima.",
+        "pertanyaan": "Nilai setiap usul tindak lanjut untuk Mila berdasarkan ketentuan.",
+        "options": [
+          "Mengambil kunci ruang B sekarang karena konfirmasi ruang A dan tampilan kosong ruang B bersama-sama cukup.",
+          "Menunggu konfirmasi ruang B pukul 11.00 sebelum mengambil kuncinya karena konfirmasi lama tidak mencakup perubahan tersebut.",
+          "Menganggap pengajuan baru memperluas cakupan konfirmasi lama ke semua ruang yang kosong.",
+          "Memakai ruang B dahulu karena konfirmasi lama masih membuktikan Mila pernah mendapat izin."
+        ],
+        "kunci": {
+          "A": "Tidak layak",
+          "B": "Layak",
+          "C": "Tidak layak",
+          "D": "Tidak layak"
+        },
+        "categories": [
+          "Layak",
+          "Tidak layak"
+        ],
+        "clue": "Periksa apakah objek dan waktu pada konfirmasi sama dengan rencana yang akan dijalankan.",
+        "estimate_minutes": 2,
+        "cognitive_level": "C4",
+        "bukti_hots": "Menganalisis cakupan izin lintas perubahan ruang dan jam serta ketidakcukupan gabungan bukti lama dan status kosong.",
+        "pembahasan": "Konfirmasi terikat ruang A pukul 10.00. Perubahan ke ruang B pukul 11.00 mengaktifkan pemeriksaan dan pengajuan kembali, tetapi tampilan kosong serta pengajuan belum membentuk konfirmasi baru. Riwayat izin tidak memberi hak akses pada ruang dan jam berbeda.",
+        "option_review": [
+          "Menggabungkan dua bukti yang masing-masing tidak mengesahkan ruang B pukul 11.00.",
+          "Menjaga kesesuaian cakupan konfirmasi dengan versi pemesanan yang akan dipakai.",
+          "Pengajuan adalah permintaan baru, bukan perluasan izin yang disetujui penjaga.",
+          "Izin pernah diberikan tidak sama dengan izin yang berlaku bagi ruang dan jam baru."
+        ],
+        "telaah_hots": "Versi awal hanya mengulang tunggu konfirmasi dan belum kuat sebagai C4. Versi final menguji apakah izin ruang A pukul 10.00 masih berlaku bagi B pukul 11.00; analisis cakupan izin dan status pengajuan baru memberi C4."
+      },
+      "candidate_id": "C11",
+      "decision": "PERTAHANKAN_DENGAN_CATATAN",
+      "reason": "SMP-95 memilih 11–12 yang masih tercakup izin kamera 8–12, sehingga surat baru tidak wajib tetapi jadwal dan izin harus diperiksa lagi (C). SMP-147 memindah ruang A10 ke B11; konfirmasi lama tidak berlaku dan pengajuan belum dibalas, sehingga wajib menunggu konfirmasi baru (hanya B layak). Keduanya memisahkan ketersediaan dan izin, namun konsekuensi perubahan berbeda: izin lama tetap mencakup pilihan pertama, tidak mencakup pilihan kedua.",
+      "action": "Pertahankan; jaga kontras masih-dalam-cakupan versus perlu-otorisasi-baru dalam perakitan paket.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C12",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.19444444444444445,
+      "task_score": 0.14285714285714285,
+      "a": {
+        "id": "SMP-396",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review3.json",
+        "item": 116,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Fakta dan opini",
+        "difficulty": "SULIT",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Laporan kota menyebut, ‘Program jalur aman berhasil; kecelakaan siswa turun dari 12 menjadi 6.’ Tahun pertama ada 1.200 perjalanan siswa per hari, tahun kedua 400 karena renovasi sekolah. Pencatatan kejadian memakai definisi sama dan berlangsung selama jumlah hari yang sama. Tidak ada informasi tingkat keparahan atau pembanding wilayah lain.",
+        "pertanyaan": "Penilaian mana yang paling kuat terhadap klaim keberhasilan berdasarkan data tersebut?",
+        "options": [
+          "Total kejadian turun, tetapi kejadian relatif terhadap banyaknya perjalanan justru naik; keberhasilan keamanan belum dapat disimpulkan dari total saja.",
+          "Program berhasil menurut risiko perjalanan karena kecelakaan turun 50%, meskipun jumlah perjalanan turun lebih besar.",
+          "Kenaikan rasio kejadian per perjalanan cukup membuktikan program menyebabkan kondisi lebih berbahaya daripada tanpa program.",
+          "Definisi dan jumlah hari yang sama sudah membuat perbandingan 12 dan 6 memadai untuk menyimpulkan penurunan risiko perjalanan."
+        ],
+        "kunci": "A",
+        "categories": [],
+        "clue": "Bandingkan paparan perjalanan, lalu bedakan perubahan tingkat risiko dari penetapan sebab.",
+        "estimate_minutes": 3.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "Mengevaluasi pembalikan interpretasi akibat perubahan paparan serta membatasi atribusi sebab tanpa pembanding.",
+        "pembahasan": "Dengan jumlah hari sama, indeks relatif sebanding dengan 12/1.200 dan 6/400: 0,01 versus 0,015; untuk menjadi tingkat kejadian per perjalanan, keduanya masih dibagi jumlah hari pengamatan yang sama. Jadi total turun tetapi kejadian per perjalanan naik 1,5 kali; penyebabnya belum ditetapkan.",
+        "option_review": [
+          "Menggunakan paparan yang relevan dan tidak mengubah kenaikan tingkat menjadi bukti sebab tunggal.",
+          "Perjalanan harian turun dari 1.200 ke 400, yakni menjadi sepertiga; kejadian menjadi setengah. Untuk hari sama, rasio kejadian per perjalanan justru 1,5 kali.",
+          "Rasio naik menggugat simpulan dari total saja, tetapi tanpa pembanding tidak mengisolasi program dari renovasi dan faktor lain atau menunjukkan keadaan tanpa program.",
+          "Definisi/hari setara belum menyamakan paparan: total perjalanan masing-masing 1.200×d dan 400×d; penyebut berbeda harus diperhitungkan."
+        ],
+        "telaah_hots": "C5 substantif: perbandingan rasio dipakai untuk menguji narasi keberhasilan dan batas sebab, bukan soal hitung rutin."
+      },
+      "b": {
+        "id": "SMP-475",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 75,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Membandingkan teks",
+        "difficulty": "SULIT",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "BACAAN A — Ringkasan penggunaan air\nPengelola asrama melaporkan pemakaian air turun dari 12.000 menjadi 9.000 liter per hari setelah poster hemat air dipasang. Ia menyebut poster berhasil mengubah perilaku seluruh penghuni. Laporan tidak memuat jumlah penghuni yang tinggal pada kedua masa pencatatan.\n\nBACAAN B — Catatan administrasi\nPada masa pertama ada 120 penghuni, sedangkan pada masa kedua 75 penghuni karena sebagian sedang praktik lapangan. Meter air yang dipakai sama dan tidak ada kebocoran tercatat. Petugas belum mengukur pemakaian untuk dapur secara terpisah dari kamar mandi.",
+        "pertanyaan": "Tanggapan paling tepat berdasarkan perbandingan kedua bacaan adalah ...",
+        "options": [
+          "Total yang turun otomatis berarti setiap penghuni menghemat jumlah air yang sama.",
+          "Pemakaian per penghuni pasti turun karena total turun tiga ribu liter.",
+          "Data membuktikan poster menyebabkan semua penghuni menjadi lebih boros.",
+          "Total turun, tetapi rasio kasar per penghuni justru naik; dampak perilaku poster belum dapat dipastikan."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Bandingkan penyebutnya, lalu perhatikan pemakaian bersama yang belum dipisahkan.",
+        "estimate_minutes": 3.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "Mengevaluasi klaim agregat melalui rasio 100 versus 120 liter dan keterbatasan atribusi penggunaan bersama.",
+        "pembahasan": "Rasio kasar awal 12.000/120 = 100 liter, kemudian 9.000/75 = 120 liter per penghuni. Ini menggugurkan pembacaan sederhana atas total, tetapi dapur dan faktor lain belum dipisahkan sehingga poster belum bisa dinilai kausal.",
+        "option_review": [
+          "Total 12000 ke 9000 liter terjadi saat penghuni turun 120 ke 75; tidak ada data penghematan setiap individu yang sama.",
+          "Rasio kasar awal 12000/120 = 100 liter, akhir 9000/75 = 120 liter; penurunan total bukan penurunan per penghuni.",
+          "Rasio gabungan naik tidak membuktikan poster menyebabkan boros, apalagi pada semua orang; dapur belum dipisahkan dari kamar mandi.",
+          "D tepat: total turun 3000 liter tetapi rasio kasar naik 100 ke 120; perubahan penghuni dan beban dapur menghalangi atribusi perilaku poster."
+        ],
+        "telaah_hots": "Perhitungan hanya langkah awal; HOTS terletak pada evaluasi indikator dan penahanan klaim sebab individual.",
+        "source_index": 475
+      },
+      "candidate_id": "C12",
+      "decision": "PERTAHANKAN_DENGAN_CATATAN",
+      "reason": "SMP-396 memakai kecelakaan 12→6 dan perjalanan 1200→400 pada hari setara: laju relatif naik 1,5 kali, tetapi sebab program belum terbukti (A). SMP-475 memakai air 12000→9000 liter dan penghuni 120→75: rasio kasar naik 100→120, namun dapur bersama belum dipisahkan (D). Ini pengulangan pola total turun/rasio naik/batasi kausalitas yang nyata, tetapi konstruk paparan risiko versus konsumsi bersama dan batas inferensi individunya berbeda; bukan parafrasa stimulus.",
+      "action": "Pertahankan bersyarat keragaman paket; jangan menempatkan keduanya sebagai dua operasi penalaran unik.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C13",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.19047619047619047,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-289",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review3.json",
+        "item": 9,
+        "theme": "Menyimpulkan isi bacaan",
+        "topic": "Sebab-akibat dan alur",
+        "difficulty": "MUDAH",
+        "question_type": "PGK_KATEGORI",
+        "stimulus": "Di kebun warga, seekor kambing masuk melalui pagar yang terlepas. Kambing memakan daun bibit cabai. Pemilik kebun mengikat kembali pagar itu, lalu memindahkan bibit yang tersisa ke tempat berpagar rapat.",
+        "pertanyaan": "Kategorikan setiap pernyataan tentang rangkaian kejadian sebagai Sesuai atau Tidak sesuai.",
+        "options": [
+          "Bibit dipindahkan sebelum kambing masuk.",
+          "Pagar terlepas memberi jalan bagi kambing.",
+          "Kambing memakan daun setelah pagar diikat kembali.",
+          "Pemindahan bibit menyebabkan pagar terlepas."
+        ],
+        "kunci": {
+          "A": "Tidak sesuai",
+          "B": "Sesuai",
+          "C": "Tidak sesuai",
+          "D": "Tidak sesuai"
+        },
+        "categories": [
+          "Sesuai",
+          "Tidak sesuai"
+        ],
+        "clue": "Tentukan kejadian pemicu sebelum tindakan pengamanan.",
+        "estimate_minutes": 1.5,
+        "cognitive_level": "C2",
+        "bukti_hots": "Bukan HOTS; mengelompokkan pernyataan berdasarkan urutan dan sebab langsung.",
+        "pembahasan": "Pagar yang terlepas memungkinkan kambing masuk dan merusak bibit. Pengikatan pagar serta pemindahan bibit terjadi sebagai tindakan sesudahnya.",
+        "option_review": [
+          "Pemindahan berada di akhir, bukan sebelum kedatangan kambing.",
+          "Celah pagar menjadi jalan masuk kambing menurut teks.",
+          "Daun dimakan sebelum pemilik mengikat pagar.",
+          "Pagar sudah terlepas sebelum bibit dipindahkan; arah sebabnya terbalik."
+        ],
+        "telaah_hots": "Klasifikasi hanya membutuhkan pemahaman alur maju yang singkat; rasio kategori 1:3 tidak menjadikan soal HOTS."
+      },
+      "b": {
+        "id": "SMP-332",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review3.json",
+        "item": 52,
+        "theme": "Menyimpulkan isi bacaan",
+        "topic": "Bahasa kias dan puisi",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Puisi asli: Pagar Kebun\nPagar baru berdiri setinggi dada.\nKemarin kambing memakan bibit cabai;\nhari ini pintu kecil tetap tak kukunci.\nDi sisinya kutulis: silakan masuk,\ntolong tutup kembali agar tunas sempat tumbuh.",
+        "pertanyaan": "Pembaca I menafsirkan pagar sebagai pemutusan hubungan dengan tetangga; pembaca II menafsirkannya sebagai batas yang menjaga sesuatu tanpa menutup hubungan. Penilaian mana paling kuat berdasarkan hubungan antarlarik?",
+        "options": [
+          "I lebih kuat: kerusakan bibit dan pagar baru menunjukkan kekecewaan kepada tetangga meskipun undangan masih terpasang.",
+          "I lebih kuat: pintu tidak terkunci hanya menjelaskan cara masuk, sedangkan syarat menutup pintu membatalkan undangan.",
+          "II lebih kuat: undangan dan pintu tak terkunci membuka hubungan, sedangkan syarat menutup pintu menjawab kerusakan bibit.",
+          "II lebih kuat: ukuran setinggi dada menunjukkan pagar dibangun untuk hiasan, sehingga peristiwa kambing bukan dasar penafsirannya."
+        ],
+        "kunci": "C",
+        "categories": [],
+        "clue": "Bandingkan dasar tiap tafsir dengan rangkaian bukti dalam puisi, bukan satu kata yang sama.",
+        "estimate_minutes": 2.5,
+        "cognitive_level": "C4",
+        "bukti_hots": "C4 substantif setelah menghapus penyangkalan langsung mengusir tetangga: siswa mengadili dua fungsi batas dengan mengaitkan kerusakan, akses, dan syarat penggunaan, bukan mengambil satu bukti literal.",
+        "pembahasan": "C: Pintu tidak terkunci dan silakan masuk mendukung keterbukaan; sebab kemarin kambing memakan bibit menjelaskan fungsi pagar dan permintaan menutup pintu. II mempertahankan kedua sisi bukti. Batas simpulan: Pagar tidak otomatis bermakna penolakan maupun dekorasi; fungsi simbol ditentukan hubungan kerusakan dan undangan.",
+        "option_review": [
+          "Bibit dimakan kambing, bukan dirusak tetangga menurut teks. Pintu tak terkunci dan silakan masuk menjadi bukti hubungan yang masih dibuka, bukan sekadar sisa kekecewaan.",
+          "Syaratnya menutup kembali agar tunas tumbuh; syarat ini mengatur perlindungan tanaman setelah orang masuk, sehingga tidak membatalkan undangan kepada orang.",
+          "Pintu tidak terkunci dan silakan masuk mendukung keterbukaan; sebab kemarin kambing memakan bibit menjelaskan fungsi pagar dan permintaan menutup pintu. II mempertahankan kedua sisi bukti.",
+          "Setinggi dada hanya ukuran fisik. Menganggapnya hiasan mengabaikan kambing, bibit, dan tujuan agar tunas tumbuh yang memberi fungsi perlindungan."
+        ],
+        "telaah_hots": "C4 substantif setelah menghapus penyangkalan langsung mengusir tetangga: siswa mengadili dua fungsi batas dengan mengaitkan kerusakan, akses, dan syarat penggunaan, bukan mengambil satu bukti literal."
+      },
+      "candidate_id": "C13",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-289 menguji alur literal pagar terlepas→kambing masuk→bibit dimakan→pengamanan, hanya B sesuai. SMP-332 memakai kambing dan bibit cabai tetapi pagar baru berpintu tak terkunci serta undangan masuk menjadi bukti simbol batas yang melindungi tanpa menolak hubungan (C). Undangan dan pintu terbuka adalah bukti penentu yang tidak ada dalam narasi literal; inferensi simbolis tidak dapat diperoleh dengan sekadar menyalin rantai sebab SMP-289.",
+      "action": "Pertahankan; akui motif kambing-bibit-pagar dipakai ulang.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C14",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.18840579710144928,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-437",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 37,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Kesesuaian judul dan isi",
+        "difficulty": "SULIT",
+        "question_type": "PGK_MA",
+        "stimulus": "Dossier redaksi: Pengelola taman menyebut jumlah kunjungan naik setelah lampu malam dipasang. Pedagang menyebut pada bulan yang sama ada festival gratis empat akhir pekan. Catatan loket hanya menghitung orang masuk, termasuk orang yang datang berulang, dan tidak mencatat rasa aman. Judul usulan: 'Lampu Baru Membuat Semua Warga Aman dan Rajin ke Taman'.",
+        "pertanyaan": "Pilih semua hasil telaah judul yang dapat dipertanggungjawabkan.",
+        "options": [
+          "Festival adalah penjelasan alternatif sehingga kenaikan kunjungan belum membuktikan pengaruh lampu saja.",
+          "Kenaikan hitungan masuk membuktikan jumlah warga unik bertambah dengan besaran sama.",
+          "Klaim semua warga aman melampaui data karena rasa aman tidak diukur.",
+          "Revisi dapat melaporkan kenaikan kunjungan tercatat pada bulan pemasangan lampu dan festival tanpa memastikan sebab."
+        ],
+        "kunci": "A,C,D",
+        "categories": [],
+        "clue": "Periksa penjelasan alternatif, satuan hitungan, dan variabel yang tidak diukur.",
+        "estimate_minutes": 4,
+        "cognitive_level": "C5",
+        "bukti_hots": "Menguji tiga lompatan inferensi: kausalitas, orang unik dari jumlah kunjungan, dan rasa aman dari aktivitas masuk.",
+        "pembahasan": "Data menunjukkan hitungan masuk, bukan warga unik atau rasa aman. Festival bersamaan membatasi atribusi kenaikan kepada lampu.",
+        "option_review": [
+          "Kegiatan gratis bersamaan dapat berhubungan dengan kenaikan kunjungan.",
+          "Satu orang dapat dihitung berkali-kali sehingga kunjungan tidak sama dengan warga unik.",
+          "Tidak ada pengukuran rasa aman, apalagi untuk semua warga.",
+          "Revisi menjaga hasil teramati dan konteks tanpa memperluas kepastian."
+        ],
+        "telaah_hots": "Tiga jawaban benar merepresentasikan pengujian dimensi bukti berbeda, bukan pengulangan alasan yang sama.",
+        "source_index": 437
+      },
+      "b": {
+        "id": "SMP-455",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 55,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Membandingkan teks",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "BACAAN A — Siaran pengelola taman\nSelama bulan lalu taman mencatat 900 kunjungan, naik dari 600 kunjungan pada bulan sebelumnya. Pengelola menilai jalur lari baru berhasil menarik lebih banyak warga untuk berolahraga. Angka kunjungan dihitung setiap kali seseorang melewati pintu masuk.\n\nBACAAN B — Laporan relawan\nPada bulan lalu aula taman dipakai untuk empat acara pembagian dokumen warga. Peserta acara juga masuk melalui pintu penghitung yang sama. Relawan tidak mencatat tujuan kedatangan atau jumlah orang yang kembali masuk lebih dari sekali.",
+        "pertanyaan": "Informasi tambahan mana yang paling diperlukan untuk menguji penilaian A?",
+        "options": [
+          "Jumlah seluruh lintasan masuk per bulan sebelum dan sesudah pembukaan, tanpa membedakan orang atau tujuan.",
+          "Jumlah peserta empat acara dokumen bulan lalu, lalu seluruh sisanya dianggap pengguna jalur lari.",
+          "Jumlah pengunjung unik yang datang untuk berolahraga pada periode pengamatan sebanding sebelum dan sesudah jalur dibuka.",
+          "Persentase tamu bulan lalu yang menyukai jalur lari, tanpa data penggunaan olahraga bulan sebelumnya."
+        ],
+        "kunci": "C",
+        "categories": [],
+        "clue": "Tentukan ukuran yang benar-benar mewakili klaim olahraga.",
+        "estimate_minutes": 2.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "Mengidentifikasi kebutuhan bukti yang memisahkan kunjungan administratif dan olahraga.",
+        "pembahasan": "C memperbaiki indikator A pada tiga sisi: orang unik alih-alih lintasan pintu, tujuan olahraga alih-alih semua keperluan, serta periode sebelum-sesudah yang sebanding. Data ini menguji kenaikan pengguna olahraga, tetapi belum dengan sendirinya membuktikan jalur sebagai satu-satunya sebab.",
+        "option_review": [
+          "Lintasan masuk tetap mencampur peserta pembagian dokumen dan orang yang masuk berulang seperti cacat indikator A.",
+          "Mengurangi peserta dokumen belum memastikan sisa kunjungan bertujuan olahraga atau bebas hitungan ulang; tujuan lain tidak dilarang teks.",
+          "Orang unik menghindari masuk berulang, tujuan olahraga memisahkan acara dokumen, dan periode sebanding memberi dasar perubahan sebelum-sesudah.",
+          "Kesukaan tamu sesudah pembukaan bukan jumlah orang yang benar-benar berolahraga dan tidak menyediakan titik awal pembanding."
+        ],
+        "telaah_hots": "Pengecoh diganti rancangan pengukuran yang relevan tetapi cacat berbeda. Siswa mengevaluasi kecocokan konstruk, penghitungan berulang, dan pembanding waktu, bukan memilih data olahraga di antara warna seragam dan pohon.",
+        "source_index": 455
+      },
+      "candidate_id": "C14",
+      "decision": "PERTAHANKAN_DENGAN_CATATAN",
+      "reason": "SMP-437 menilai judul lampu membuat semua warga aman/rajin; festival, hitungan masuk berulang, dan rasa aman tak diukur membatasi tiga klaim (A,C,D). SMP-455 menilai jalur lari dengan masuk 600→900 bercampur acara dokumen dan meminta rancangan data tambahan orang unik bertujuan olahraga sebelum/sesudah (C). Soal pertama koreksi klaim keamanan, kedua pemilihan pengukuran konstruk olahraga; keduanya tetap keluarga penghitungan masuk bukan pengguna sasaran.",
+      "action": "Pertahankan dengan catatan kejenuhan konteks taman dan indikator kunjungan.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C15",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.175,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-93",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 93,
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "LAPORAN KELAS MENULIS ULASAN\nKelas | Peserta dinilai | Ulasan memenuhi rubrik\nIX A | 32 | 24\nIX B | 16 | 14\nCatatan: Jumlah memenuhi rubrik adalah banyak siswa, bukan skor rata-rata. Rubrik kedua kelas sama.\nKomentar panitia: 'Mutu ulasan IX A pasti lebih baik sebab jumlah yang memenuhi rubrik lebih besar.'",
+        "pertanyaan": "Kritik mana yang paling relevan untuk komentar panitia?",
+        "options": [
+          "Komentar pasti benar sebab kelas yang lebih besar selalu menghasilkan tulisan lebih bermutu.",
+          "IX B pasti memiliki skor rata-rata lebih tinggi karena pesertanya lebih sedikit.",
+          "Rubrik kedua kelas harus berbeda karena jumlah kelulusannya berbeda.",
+          "Jumlah peserta berbeda; jumlah yang memenuhi rubrik saja belum membuktikan mutu keseluruhan IX A lebih baik."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Periksa apa yang diukur tabel dan apakah ukuran kelompok sebanding.",
+        "estimate_minutes": 2.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "Mengevaluasi kecukupan indikator mutu dengan membedakan jumlah berhasil, ukuran kelas, dan skor kualitas yang tidak disajikan.",
+        "pembahasan": "IX A memiliki lebih banyak siswa dinilai. Jumlah keberhasilan mentah tidak cukup untuk menetapkan mutu keseluruhan; tabel juga tidak memberikan skor rata-rata. D mengkritik inferensi tanpa membuat klaim baru yang berlebihan.",
+        "option_review": [
+          "A: Besar kelas tidak menentukan mutu tulisan.",
+          "B: Tidak ada skor rata-rata; lebih sedikit peserta tidak membuktikan skor tinggi.",
+          "C: Catatan justru menetapkan rubrik sama.",
+          "D: 24/32 = 75% dan 14/16 = 87,5%; jumlah mentah bukan bukti mutu keseluruhan A lebih baik."
+        ],
+        "telaah_hots": "Jumlah 24 melawan 14 perlu dikritik dengan penyebut 32/16 serta ketiadaan skor mutu; C5 kecukupan indikator."
+      },
+      "b": {
+        "id": "SMP-381",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review3.json",
+        "item": 101,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Fakta dan opini",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Laporan kelas A menyebut 70% siswa memilih belajar dengan musik; kelas B melaporkan 40%. Redaktur menyatakan salah satu laporan pasti keliru. Kedua kelas memakai pertanyaan yang sama, tetapi siswanya berbeda dan setiap siswa hanya mengisi satu kali.",
+        "pertanyaan": "Bagaimana seharusnya redaktur menanggapi perbedaan angka tersebut?",
+        "options": [
+          "Perbedaan dapat mencerminkan pilihan dua kelompok berbeda; belum ada kontradiksi untuk populasi yang sama.",
+          "Gunakan 70% sebagai hasil sekolah karena persentasenya lebih besar dan dapat menampung hasil 40% sebagai variasi.",
+          "Gabungkan menjadi 55% siswa sekolah menyukai musik karena rata-rata dua persentase mewakili kedua kelas.",
+          "Periksa kelas B saja karena pertanyaan yang sama semestinya menghasilkan angka yang mendekati kelas A."
+        ],
+        "kunci": "A",
+        "categories": [],
+        "clue": "Angka yang berbeda baru bertentangan jika mengacu pada hal yang sama dengan kondisi sebanding.",
+        "estimate_minutes": 2,
+        "cognitive_level": "C4",
+        "bukti_hots": "Menganalisis acuan populasi untuk membedakan variasi hasil survei dari kontradiksi faktual.",
+        "pembahasan": "Kelas A dan B memiliki responden berbeda. Preferensi kelompok dapat berbeda meskipun pertanyaannya sama; validitas pelaporan tetap dapat diperiksa terpisah.",
+        "option_review": [
+          "Menjelaskan perbedaan kelompok tanpa mengklaim kedua laporan pasti akurat.",
+          "Kelas A dan B adalah kelompok berbeda; 70% bukan cakupan yang memuat 40%, dan ukuran masing-masing kelas tidak diberikan untuk estimasi sekolah.",
+          "Rata-rata tak tertimbang 70% dan 40% hanya berlaku untuk gabungan jika jumlah responden sama; belum diketahui dan kedua kelas belum tentu seluruh sekolah.",
+          "Pertanyaan sama tidak membuat preferensi dua kelompok harus dekat; tidak ada alasan khusus menuduh B lebih salah."
+        ],
+        "telaah_hots": "C4: membandingkan rujukan dua klaim dan menolak kontradiksi semu, bukan mengambil satu angka."
+      },
+      "candidate_id": "C15",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-93 mengkritik 24/32 versus 14/16 ulasan lolos: jumlah mentah tidak menetapkan mutu keseluruhan dan skor rata-rata tidak ada (D). SMP-381 menjelaskan preferensi musik 70% versus 40% pada kelas berbeda tidak otomatis kontradiksi (A); ukuran kelompok juga menghalangi rata-rata tak tertimbang. Yang satu menguji indikator mutu dari hitungan, lainnya acuan populasi dari dua persentase; kesamaan kata kelas bukan kesamaan tugas.",
+      "action": "Pertahankan.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C16",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.17142857142857143,
+      "task_score": 0.047619047619047616,
+      "a": {
+        "id": "SMP-275",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review2.json",
+        "item": 115,
+        "theme": "Menyimpulkan isi bacaan",
+        "topic": "Amanat dan nilai",
+        "difficulty": "SULIT",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Di ruang redaksi, laporan tentang air sungai menghitam hampir terbit dengan judul ‘Bengkel Baru Meracuni Kampung’. Foto memperlihatkan aliran hitam di dekat bengkel, tetapi catatan hujan menunjukkan aliran itu berasal dari saluran yang juga menerima buangan tiga usaha lain. Pemilik bengkel menawarkan dana kegiatan jika berita dibatalkan. Redaksi menolak tawaran itu, menunda tuduhan penyebab, dan menerbitkan temuan warna air beserta permintaan pengujian sumber pencemar.",
+        "pertanyaan": "Wartawan lain menyarankan tetap memakai judul awal untuk membuktikan redaksi tidak dibeli. Mengapa saran itu kalah kuat daripada keputusan akhir?",
+        "options": [
+          "Foto dekat bengkel sudah cukup membuktikan penyebab, tetapi judul awal ditunda agar pemilik tidak merasa ditolak.",
+          "Menolak dana menjawab konflik kepentingan, bukan ketidakpastian sumber aliran; menerbitkan gejala tanpa tuduhan tunggal menjaga keberanian sekaligus ketelitian.",
+          "Menerbitkan warna air telah memastikan bengkel tidak bersalah, sehingga judul awal akan bertentangan dengan pembebasan itu.",
+          "Penundaan tuduhan berarti menunda kepentingan warga juga, sehingga redaksi seharusnya membatalkan seluruh berita."
+        ],
+        "kunci": "B",
+        "categories": [],
+        "clue": "Uji penafsiran atau usul terhadap seluruh bukti penting, bukan hanya satu nilai atau kejadian.",
+        "estimate_minutes": 3.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "C5: menolak dana membuktikan independensi, bukan sebab pencemaran; keberanian tidak mengganti ketelitian atribusi.",
+        "pembahasan": "A: Saluran menerima buangan tiga usaha lain; kedekatan foto tidak mengisolasi sumber dan tidak ada bukti motif menjaga perasaan pemilik. B: Dana bersyarat ditolak, bukti sumber masih bercabang, warna tetap terbit dengan permintaan uji: tiga keputusan memenuhi tuntutan berbeda. C: Penyebab belum teruji, bukan bengkel telah dibuktikan bebas; publikasi gejala tidak menyelesaikan atribusi sebab. D: Warna air tetap diberitakan: kepentingan informasi warga dipenuhi tanpa menunggu kepastian pelaku.",
+        "option_review": [
+          "Saluran menerima buangan tiga usaha lain; kedekatan foto tidak mengisolasi sumber dan tidak ada bukti motif menjaga perasaan pemilik.",
+          "Dana bersyarat ditolak, bukti sumber masih bercabang, warna tetap terbit dengan permintaan uji: tiga keputusan memenuhi tuntutan berbeda.",
+          "Penyebab belum teruji, bukan bengkel telah dibuktikan bebas; publikasi gejala tidak menyelesaikan atribusi sebab.",
+          "Warna air tetap diberitakan: kepentingan informasi warga dipenuhi tanpa menunggu kepastian pelaku."
+        ],
+        "telaah_hots": "C5: menolak dana membuktikan independensi, bukan sebab pencemaran; keberanian tidak mengganti ketelitian atribusi."
+      },
+      "b": {
+        "id": "SMP-501",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 101,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Menerapkan isi bacaan",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Panduan pameran foto: Foto dapat memperlihatkan masalah lingkungan, tetapi keterangan harus memisahkan yang terlihat dari dugaan penyebab. Tuduhan kepada pihak tertentu memerlukan bukti tambahan.\nKasus: Foto memperlihatkan busa di sungai dekat bengkel. Tidak ada uji air atau catatan aliran limbah. Editor mengusulkan judul 'Bengkel X Meracuni Sungai'.\n",
+        "pertanyaan": "Keputusan keterangan foto yang paling layak adalah ...",
+        "options": [
+          "Memakai judul editor karena lokasi dekat selalu membuktikan penyebab.",
+          "Menulis bahwa busa terlihat di sungai dekat bengkel dan penyebabnya belum dipastikan.",
+          "Menyatakan sungai pasti aman karena belum ada uji air.",
+          "Menghapus fakta adanya busa agar tidak perlu penyelidikan."
+        ],
+        "kunci": "B",
+        "categories": [],
+        "clue": "Kedekatan tempat tidak otomatis membuktikan sumber pencemaran.",
+        "estimate_minutes": 2.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "Menguji kekuatan bukti visual dan menolak baik tuduhan maupun kepastian aman yang melampaui data.",
+        "pembahasan": "B menyampaikan pengamatan nyata dan membatasi klaim sebab. Tidak ada dasar untuk menuduh bengkel maupun menyatakan air aman.",
+        "option_review": [
+          "Kedekatan busa dengan bengkel tidak membuktikan aliran limbah bengkel sebagai sumbernya.",
+          "Foto membuktikan busa terlihat di sungai dekat bengkel, tetapi tanpa uji air atau catatan limbah penyebab belum pasti.",
+          "Tidak adanya uji air berarti belum ada kepastian keamanan, bukan sungai pasti aman.",
+          "Keberadaan busa merupakan pengamatan yang sah; dapat ditulis tanpa tuduhan sehingga tidak perlu dihapus."
+        ],
+        "telaah_hots": "Evaluasi mencakup dua arah klaim berlebihan dan pilihan publikasi bertanggung jawab; C5.",
+        "source_index": 501
+      },
+      "candidate_id": "C16",
+      "decision": "REKOMENDASI_REVISI",
+      "reason": "SMP-275 dan SMP-501 sama-sama foto gejala sungai dekat bengkel, judul menuduh bengkel meracuni, bukti sumber belum cukup, dan jawaban menerbitkan gejala tanpa memastikan pelaku. SMP-275 menambah tiga sumber limbah serta penawaran dana yang ditolak untuk memisahkan independensi dari ketelitian (B); SMP-501 hanya menerapkan panduan keterangan foto (B). Lapisan konflik kepentingan membuat SMP-275 lebih kaya, tetapi inti konteks, tuduhan, bukti visual, dan tindakan publikasi SMP-501 sudah terwakili hampir penuh.",
+      "action": "Rekomendasikan penggantian konteks dan mekanisme bukti SMP-501; jangan sekadar mengganti bengkel dengan pabrik atau busa dengan warna.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C17",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.1702127659574468,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-126",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 126,
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Lembar kerja pengamatan awan: Catat waktu dan lokasi. Amati langit selama lima menit tanpa menatap matahari. Gambar bentuk awan yang terlihat, kemudian cocokkan gambar dengan kartu jenis awan. Tuliskan nama jenisnya paling akhir.",
+        "pertanyaan": "Dina telah selesai menggambar bentuk awan. Apa yang dikerjakannya selanjutnya?",
+        "options": [
+          "Mencatat lokasi untuk pertama kali.",
+          "Langsung menutup lembar kerja tanpa nama jenis.",
+          "Mengulang pengamatan dengan menatap matahari.",
+          "Mencocokkan gambar dengan kartu jenis awan."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Temukan tindakan penghubung antara menggambar dan menulis nama jenis.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C3",
+        "bukti_hots": "Non-HOTS; menerapkan instruksi berurutan pada tahap yang diketahui.",
+        "pembahasan": "Sesudah menggambar, siswa mencocokkan gambar dengan kartu, baru menuliskan nama jenis awan.",
+        "option_review": [
+          "Waktu dan lokasi dicatat pada awal.",
+          "Nama jenis tetap wajib ditulis pada akhir.",
+          "Menatap matahari justru dilarang.",
+          "Pencocokan adalah langkah berikutnya menurut lembar kerja."
+        ],
+        "telaah_hots": "Dina selesai menggambar sehingga tinggal mengikuti perintah mencocokkan kartu. C3 penerapan langsung; larangan menatap matahari bukan alasan menyebutnya HOTS."
+      },
+      "b": {
+        "id": "SMP-484",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 84,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Menerapkan isi bacaan",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Petunjuk jurnal pengamatan awan: Catat waktu, gambarkan bentuk yang terlihat, dan gunakan kata perkiraan jika belum yakin jenis awannya. Jangan mengubah pengamatan menjadi ramalan cuaca.\nNuri melihat awan berlapis pukul 09.00, tetapi belum mengenali jenisnya.",
+        "pertanyaan": "Catatan yang paling sesuai ialah ...",
+        "options": [
+          "Besok pasti hujan deras.",
+          "Awan ini tentu jenis yang paling berbahaya.",
+          "Pukul 09.00 tampak awan berlapis; jenisnya belum dapat dipastikan.",
+          "Langit indah sehingga waktu tidak perlu dicatat."
+        ],
+        "kunci": "C",
+        "categories": [],
+        "clue": "Pertahankan waktu, bentuk, dan penanda ketidakpastian.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C3",
+        "bukti_hots": "Bukan HOTS; menggunakan format pencatatan yang sudah tersedia.",
+        "pembahasan": "C mempertahankan waktu dan bentuk hasil pengamatan serta jujur bahwa jenis awan belum dikenali.",
+        "option_review": [
+          "Besok pasti hujan merupakan ramalan, bukan pengamatan awan pukul 09.00.",
+          "Pengamatan bentuk berlapis tidak membuktikan jenis maupun tingkat bahaya awan.",
+          "Waktu 09.00 dan bentuk berlapis berasal dari pengamatan Nuri; ketidakpastian jenis dipertahankan.",
+          "Penilaian langit indah tidak menggantikan kewajiban mencatat waktu."
+        ],
+        "telaah_hots": "Penerapan format tunggal berada pada C3.",
+        "source_index": 484
+      },
+      "candidate_id": "C17",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-126 meminta langkah setelah menggambar awan, yakni cocokkan kartu jenis (D), mengikuti prosedur. SMP-484 memilih catatan pukul 09.00 awan berlapis dengan jenis belum pasti (C) dan menolak ramalan/label bahaya. Pencocokan tahap versus pelestarian ketidakpastian catatan adalah target berbeda meskipun jurnal awan sama.",
+      "action": "Pertahankan.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C18",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.16981132075471697,
+      "task_score": 0,
+      "a": {
+        "id": "SMP-108",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 108,
+        "theme": "Menemukan informasi",
+        "topic": "Membaca tabel dan diagram",
+        "difficulty": "SEDANG",
+        "question_type": "PGK_KATEGORI",
+        "stimulus": "TABEL KUNJUNGAN GALERI\nPeriode | Kunjungan tercatat\nPekan pertama | 200\nPekan kedua | 260\nCatatan: Pekan pertama galeri buka 4 hari, pekan kedua 7 hari. Kunjungan dihitung setiap kali masuk; orang yang datang lagi dihitung lagi. Tidak ada data alasan kunjungan.\nPoster baru dipasang pada awal pekan kedua.",
+        "pertanyaan": "Tentukan apakah simpulan berikut layak atau tidak layak berdasarkan bukti yang tersedia.",
+        "options": [
+          "Kenaikan total membuktikan poster baru menjadi satu-satunya penyebab.",
+          "Jumlah pengunjung berbeda pada pekan kedua pasti 260 orang.",
+          "Perbandingan total perlu menyebut perbedaan hari buka agar tidak memberi kesan kesempatan kunjungan sama.",
+          "Setiap hari pada pekan kedua pasti lebih ramai daripada setiap hari pada pekan pertama."
+        ],
+        "kunci": {
+          "A": "Tidak layak",
+          "B": "Tidak layak",
+          "C": "Layak",
+          "D": "Tidak layak"
+        },
+        "categories": [
+          "Layak",
+          "Tidak layak"
+        ],
+        "clue": "Total pekanan tidak sama dengan jumlah orang unik atau pola setiap hari.",
+        "estimate_minutes": 3,
+        "cognitive_level": "C5",
+        "bukti_hots": "Mengevaluasi sebab-akibat, unit kunjungan, dan kesetaraan periode paparan pada klaim keramaian.",
+        "pembahasan": "Perbedaan hari buka harus diungkap. Tabel tidak mencatat pengunjung unik, rincian harian, atau sebab kenaikan sehingga tiga kepastian lainnya tidak sah.",
+        "option_review": [
+          "A: Perubahan hari buka merupakan penjelasan alternatif; poster bukan sebab tunggal terbukti.",
+          "B: Kunjungan berulang tidak sama dengan 260 orang berbeda.",
+          "C: 4 dan 7 hari memberi kesempatan pencatatan berbeda.",
+          "D: Total tidak menetapkan pola tiap hari; rata-rata justru 50 versus sekitar 37 kunjungan per hari."
+        ],
+        "telaah_hots": "200/4 dan 260/7 menunjukkan total naik tidak otomatis intensitas harian naik; klaim sebab poster serta individu unik juga harus diuji terhadap catatan. C5."
+      },
+      "b": {
+        "id": "SMP-437",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 37,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Kesesuaian judul dan isi",
+        "difficulty": "SULIT",
+        "question_type": "PGK_MA",
+        "stimulus": "Dossier redaksi: Pengelola taman menyebut jumlah kunjungan naik setelah lampu malam dipasang. Pedagang menyebut pada bulan yang sama ada festival gratis empat akhir pekan. Catatan loket hanya menghitung orang masuk, termasuk orang yang datang berulang, dan tidak mencatat rasa aman. Judul usulan: 'Lampu Baru Membuat Semua Warga Aman dan Rajin ke Taman'.",
+        "pertanyaan": "Pilih semua hasil telaah judul yang dapat dipertanggungjawabkan.",
+        "options": [
+          "Festival adalah penjelasan alternatif sehingga kenaikan kunjungan belum membuktikan pengaruh lampu saja.",
+          "Kenaikan hitungan masuk membuktikan jumlah warga unik bertambah dengan besaran sama.",
+          "Klaim semua warga aman melampaui data karena rasa aman tidak diukur.",
+          "Revisi dapat melaporkan kenaikan kunjungan tercatat pada bulan pemasangan lampu dan festival tanpa memastikan sebab."
+        ],
+        "kunci": "A,C,D",
+        "categories": [],
+        "clue": "Periksa penjelasan alternatif, satuan hitungan, dan variabel yang tidak diukur.",
+        "estimate_minutes": 4,
+        "cognitive_level": "C5",
+        "bukti_hots": "Menguji tiga lompatan inferensi: kausalitas, orang unik dari jumlah kunjungan, dan rasa aman dari aktivitas masuk.",
+        "pembahasan": "Data menunjukkan hitungan masuk, bukan warga unik atau rasa aman. Festival bersamaan membatasi atribusi kenaikan kepada lampu.",
+        "option_review": [
+          "Kegiatan gratis bersamaan dapat berhubungan dengan kenaikan kunjungan.",
+          "Satu orang dapat dihitung berkali-kali sehingga kunjungan tidak sama dengan warga unik.",
+          "Tidak ada pengukuran rasa aman, apalagi untuk semua warga.",
+          "Revisi menjaga hasil teramati dan konteks tanpa memperluas kepastian."
+        ],
+        "telaah_hots": "Tiga jawaban benar merepresentasikan pengujian dimensi bukti berbeda, bukan pengulangan alasan yang sama.",
+        "source_index": 437
+      },
+      "candidate_id": "C18",
+      "decision": "PERTAHANKAN_DENGAN_CATATAN",
+      "reason": "SMP-108 menilai tabel galeri 200→260 dengan 4→7 hari: unit kunjungan, paparan buka, dan klaim setiap hari menjadi fokus, hanya C layak. SMP-437 menilai judul lampu taman dengan festival bersamaan dan rasa aman tak dicatat (A,C,D). Keduanya menguji sebab tunggal dan orang unik dari hitungan masuk; pembeda substantifnya normalisasi periode versus konstruk rasa aman. Ini pengulangan keluarga inferensi yang perlu diakui, bukan pernyataan bebas kemiripan.",
+      "action": "Pertahankan dengan catatan klaster C8/C14/C18; batasi konsentrasi pola pada satu paket.",
+      "manual_review_completed": true
+    },
+    {
+      "id": "C19",
+      "selection": "12 pasangan topik terdekat sebagai pengaman",
+      "scope": "SMP_LINTASTOPIK",
+      "stimulus_score": 0.1568627450980392,
+      "task_score": 0.09090909090909091,
+      "a": {
+        "id": "SMP-48",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review1.json",
+        "item": 48,
+        "theme": "Menemukan informasi",
+        "topic": "Makna kata dan istilah",
+        "difficulty": "MUDAH",
+        "question_type": "PGK_MA",
+        "stimulus": "Pengumuman lomba: Karya harus orisinal, yakni hasil gagasan peserta sendiri, bukan salinan karya orang lain. Peserta boleh memakai pengalaman pribadinya sebagai bahan cerita.",
+        "pertanyaan": "Pilih tiga pernyataan yang cocok dengan makna orisinal dalam pengumuman.",
+        "options": [
+          "Karya dibuat dari gagasan peserta sendiri.",
+          "Karya bukan salinan tulisan orang lain.",
+          "Karya wajib bercerita tentang kerajaan.",
+          "Pengalaman pribadi boleh diolah menjadi karya sendiri."
+        ],
+        "kunci": "A,B,D",
+        "categories": [],
+        "clue": "Bedakan keaslian gagasan dan kewajiban tema.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C2",
+        "bukti_hots": "Bukan HOTS; mengenali pengertian keaslian yang dijelaskan eksplisit.",
+        "pembahasan": "Orisinal terkait gagasan sendiri dan bukan salinan; pengalaman pribadi diperbolehkan, tanpa kewajiban tema kerajaan.",
+        "option_review": [
+          "Sesuai definisi hasil gagasan sendiri.",
+          "Sesuai larangan menyalin karya orang.",
+          "Tema kerajaan tidak dipersyaratkan.",
+          "Sesuai contoh bahan karya yang diperbolehkan."
+        ],
+        "telaah_hots": "Tiga jawaban benar tetap diperoleh melalui pemahaman langsung, bukan analisis tingkat tinggi."
+      },
+      "b": {
+        "id": "SMP-504",
+        "file": "scripts/smp520-bahasa-indonesia-hots/final-review4.json",
+        "item": 104,
+        "theme": "Menilai dan menanggapi",
+        "topic": "Menerapkan isi bacaan",
+        "difficulty": "SEDANG",
+        "question_type": "PGK_MA",
+        "stimulus": "Petunjuk lomba cerita: Karya harus asli. Pengalaman orang lain boleh menjadi inspirasi setelah izin diperoleh, tetapi rincian pribadi yang tidak relevan harus disamarkan. Mengganti nama saja belum cukup jika tokoh mudah dikenali.\nKasus: Lela mendapat izin memakai pengalaman tetangganya kehilangan pekerjaan. Ceritanya masih menyebut alamat tepat dan satu-satunya pekerjaan khusus di gang itu.",
+        "pertanyaan": "Pilih semua langkah yang tepat sebelum cerita dikirim.",
+        "options": [
+          "Menganggap izin inspirasi sebagai izin memuat seluruh rincian pribadi.",
+          "Mengubah alamat dan ciri pekerjaan unik yang tidak diperlukan alur.",
+          "Menyusun ungkapan serta alur sendiri, bukan menyalin cerita tertulis milik tetangga.",
+          "Mengganti nama saja sambil mempertahankan alamat tepat."
+        ],
+        "kunci": "B,C",
+        "categories": [],
+        "clue": "Pisahkan izin inspirasi, orisinalitas, dan penyamaran identitas.",
+        "estimate_minutes": 3,
+        "cognitive_level": "C5",
+        "bukti_hots": "Menguji batas izin dan identitas tidak langsung sambil menjaga keaslian karya.",
+        "pembahasan": "Izin inspirasi tidak menghapus kewajiban penyamaran. B mengurangi identifikasi dan C menjaga karya asli.",
+        "option_review": [
+          "Izin memakai pengalaman kehilangan pekerjaan bukan izin memuat alamat tepat dan ciri pengenal yang tidak relevan.",
+          "Alamat tepat dan satu-satunya pekerjaan di gang dapat mengenalkan tetangga; menyamarkannya menjaga privasi.",
+          "Ungkapan dan alur sendiri memenuhi syarat karya asli walaupun inspirasi pengalaman telah diizinkan.",
+          "Nama samaran tidak menutup alamat tepat yang tetap dapat menunjuk tetangga Lela."
+        ],
+        "telaah_hots": "Kasus meminta evaluasi tiga kewajiban yang tidak saling menggantikan; C5.",
+        "source_index": 504
+      },
+      "candidate_id": "C19",
+      "decision": "PERTAHANKAN",
+      "reason": "SMP-48 mengenali definisi orisinal melalui gagasan sendiri, bukan salinan, dan pengalaman pribadi (A,B,D); pengecoh tema kerajaan tidak relevan. SMP-504 menilai izin inspirasi tetangga yang masih dapat dikenali dari alamat dan pekerjaan unik, sehingga wajib menyamarkan dan menyusun alur sendiri (B,C). Persyaratan asli sama, tetapi bukti privasi tidak langsung dan cakupan izin yang menentukan keputusan SMP-504 tidak ada dalam soal definisi.",
+      "action": "Pertahankan.",
+      "manual_review_completed": true
+    }
+  ],
+  "follow_up_history": [
+    {
+      "at": "2026-12-01T11:28:50.409Z",
+      "status": "REVISI_SUBSTANTIF_TERSEDIA_BELUM_DIINTEGRASIKAN",
+      "artifact": "scripts/smp520-bahasa-indonesia-hots/integration-overrides-final.json",
+      "audit_before_sha256": "4e6df184f74339763b049a175f13dc561614b6086a8b97be893080878d6858d0",
+      "ids": [
+        "SMP-11",
+        "SMP-127",
+        "SMP-130",
+        "SMP-324",
+        "SMP-501"
+      ],
+      "source_files_unchanged": true,
+      "validation": "LULUS: 5 pengganti lengkap, 20 opsi dan bukti review, struktur lokal sumber, format kunci, metadata kuota tetap, hash keempat sumber cocok audit.",
+      "build_run": false,
+      "workbook_created": false,
+      "global_semantic_rescan": false
+    },
+    {
+      "at": "2026-12-01T11:35:10.120Z",
+      "status": "TERINTEGRASI_DAN_TERVERIFIKASI",
+      "workbook": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+      "workbook_sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+      "overrides": [
+        {
+          "id": "SMP-11",
+          "candidate": "C1",
+          "source_file": "final-review1.json",
+          "source_item": 11,
+          "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+          "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+          "question_code": "AI-20261130-SMP-1971"
+        },
+        {
+          "id": "SMP-127",
+          "candidate": "C5",
+          "source_file": "final-review1.json",
+          "source_item": 127,
+          "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+          "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+          "question_code": "AI-20261130-SMP-2087"
+        },
+        {
+          "id": "SMP-130",
+          "candidate": "C6",
+          "source_file": "final-review1.json",
+          "source_item": 130,
+          "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+          "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+          "question_code": "AI-20261130-SMP-2090"
+        },
+        {
+          "id": "SMP-324",
+          "candidate": "C7",
+          "source_file": "final-review3.json",
+          "source_item": 44,
+          "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+          "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+          "question_code": "AI-20261130-SMP-2284"
+        },
+        {
+          "id": "SMP-501",
+          "candidate": "C16",
+          "source_file": "final-review4.json",
+          "source_item": 101,
+          "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+          "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+          "question_code": "AI-20261130-SMP-2461"
+        }
+      ],
+      "source_files_unchanged": true,
+      "build_run": true,
+      "workbook_created": true,
+      "http_verified": true,
+      "global_semantic_rescan": false
+    }
+  ],
+  "integration_final": {
+    "at": "2026-12-01T11:35:10.120Z",
+    "status": "TERINTEGRASI_DAN_TERVERIFIKASI",
+    "workbook": "public/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+    "workbook_sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+    "overrides": [
+      {
+        "id": "SMP-11",
+        "candidate": "C1",
+        "source_file": "final-review1.json",
+        "source_item": 11,
+        "before_sha256": "4b567c109490f951f8009efd216aef33009befe798b850d7f2b7a83f14934aa6",
+        "after_sha256": "377cc7a89249f7d9e7815b4d03341f328a182b90bb009094ce69f1314dac66db",
+        "question_code": "AI-20261130-SMP-1971"
+      },
+      {
+        "id": "SMP-127",
+        "candidate": "C5",
+        "source_file": "final-review1.json",
+        "source_item": 127,
+        "before_sha256": "99ef40ae64f45dd584500fa1e3e4180f295200f467e082612a00c41963a41fb4",
+        "after_sha256": "110d45fc537db95ceec2aaf7cc563477ea6d3094eb3a205f1467bdecb26b8e70",
+        "question_code": "AI-20261130-SMP-2087"
+      },
+      {
+        "id": "SMP-130",
+        "candidate": "C6",
+        "source_file": "final-review1.json",
+        "source_item": 130,
+        "before_sha256": "377a051ef87b46b498a329db45ed9dbf846915970b55e339acb9a879895fd4a1",
+        "after_sha256": "f35f2fef697661a7e625294a58451af223e30ade675b47c8cb2a8e38b847d607",
+        "question_code": "AI-20261130-SMP-2090"
+      },
+      {
+        "id": "SMP-324",
+        "candidate": "C7",
+        "source_file": "final-review3.json",
+        "source_item": 44,
+        "before_sha256": "25a4018cb71315e183d6383da1ffd5188f74d594df199715129d6bc3bbf8bb3d",
+        "after_sha256": "37dc0bac4fe432d43592ca67c4ac03640e5cbf3b873c1b44ce98b31e394a2f9a",
+        "question_code": "AI-20261130-SMP-2284"
+      },
+      {
+        "id": "SMP-501",
+        "candidate": "C16",
+        "source_file": "final-review4.json",
+        "source_item": 101,
+        "before_sha256": "35342647da3e38e0b530c6842ebf6b83ae4db7695359541c2bfb1fc782bff66a",
+        "after_sha256": "05202cec15c46176e4c3e204612e5d6bebe8a398c45b3f00125057af0f4e4348",
+        "question_code": "AI-20261130-SMP-2461"
+      }
+    ],
+    "source_files_unchanged": true,
+    "build_run": true,
+    "workbook_created": true,
+    "http_verified": true,
+    "global_semantic_rescan": false
+  }
+}

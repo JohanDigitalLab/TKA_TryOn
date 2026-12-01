@@ -1,0 +1,50 @@
+{
+  "tanggal_akses": "2026-12-01",
+  "tujuan": "Membaca contoh format asesmen sebelum penulisan 40 soal orisinal Bahasa kias dan puisi kelas 9.",
+  "sumber_internet": [
+    {
+      "url_diminta": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "metode": "GET dengan curl.exe -L --max-time 60; status diambil dari http_code",
+      "http_status_parent": 200,
+      "hasil": "Berhasil; badan respons JSON pos induk diterima, bukan sekadar header atau cuplikan mesin pencari.",
+      "id_pos": 2842,
+      "judul_respons": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+      "tautan_artikel_dari_respons": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+      "tanggal_publikasi_dari_respons": "2024-08-05T12:00:00",
+      "tanggal_modifikasi_dari_respons": "2025-04-03T08:33:03",
+      "bukti_eksekusi": "Keluaran perintah mencatat HTTP_STATUS:200; exit code 0; badan respons 48820 byte menurut laporan curl. Artefak sesi cmd-1796104108897.txt.",
+      "cuplikan_nyata_dibaca": [
+        "Artikel ini memberikan contoh soal AKM Numerasi dan Literasi, serta pembahasannya untuk Asesmen Nasional 2024.",
+        "Pilihan ganda: memilih satu jawaban benar dari tiap soal.",
+        "Pilihan ganda kompleks: memilih lebih dari satu jawaban benar dalam satu soal.",
+        "Waktu dekomposisi popok sekali pakai lebih lama dari plastik, namun kurang dari kulit sintetis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai?"
+      ],
+      "catatan_cuplikan": "Teks ditranskripsikan dari content.rendered yang tampak pada keluaran fetch; tag HTML dihilangkan. Tidak mengklaim telah membaca seluruh badan respons yang pratinjaunya terpotong.",
+      "pemanfaatan": [
+        "Membedakan satu jawaban benar pada PG_TUNGGAL dari lebih dari satu jawaban benar pada PGK_MA.",
+        "Mengamati pola stimulus, pertanyaan, pilihan, serta pembahasan berbasis informasi yang tersedia.",
+        "Menggunakan prinsip pembatasan simpulan oleh bukti, bukan mengambil tema sampah, angka dekomposisi, atau isi soal sumber."
+      ],
+      "tidak_dimanfaatkan": [
+        "Tidak menyalin atau memparafrasakan stimulus dan opsi internet menjadi soal puisi.",
+        "Tidak menjadikan contoh numerasi sebagai bukti bahwa soal puisi otomatis HOTS.",
+        "Format kategori dua label mengikuti kebutuhan pengguna dan struktur data lokal, bukan diklaim berasal dari cuplikan internet ini."
+      ],
+      "kegagalan_dan_batas_akses": [
+        "Fetch induk tidak gagal: HTTP 200.",
+        "Pratinjau keluaran fetch terpotong; hanya bagian yang benar-benar terlihat dipakai sebagai bukti baca.",
+        "Pencarian lanjutan pada artefak memakai pola Literasi|puisi|HTTP_STATUS mengembalikan No matches found. Hasil ini tidak dipakai untuk mengklaim pembacaan bagian literasi tambahan.",
+        "Tautan artikel HTML, gambar, dan sumber turunan tidak diambil terpisah; tidak ada klaim status HTTP untuk tautan tersebut."
+      ]
+    }
+  ],
+  "rujukan_lokal_dibaca": [
+    {"path": "TKA_TryOn/AGENTS.md", "cakupan": "Seluruh panduan 10 baris; tugas ini hanya data soal, tidak mengubah kode Next.js."},
+    {"path": "TKA_TryOn/docs/materi-topik.csv", "cakupan": "Seluruh daftar; baris 54 menetapkan SMP, Kelas 9, Bahasa Indonesia, Menyimpulkan isi bacaan, Bahasa kias dan puisi."},
+    {"path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json", "cakupan": "160 baris awal dibaca untuk struktur; seluruh data diparsing untuk pembandingan stimulus, bukan dipakai ulang isinya."},
+    {"path": "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json", "cakupan": "150 baris awal dibaca untuk struktur; seluruh data diparsing untuk pembandingan stimulus, bukan dipakai ulang isinya."}
+  ],
+  "pernyataan_orisinalitas": "Empat puluh puisi dan pertanyaan ditulis baru untuk paket ini. Tidak ada stimulus identik dengan group1/group2 pada pemeriksaan lokal. Ini bukan bukti keunikan terhadap seluruh karya di internet.",
+  "ruang_lingkup_perubahan": ["part3-puisi.json", "audit3-puisi.json", "references3-puisi.json"],
+  "larangan_perubahan_dipatuhi": "Tidak mengubah aplikasi, basis data, workbook, generator lama, atau berkas topik lain."
+}

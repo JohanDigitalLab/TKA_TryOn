@@ -1,0 +1,543 @@
+{
+  "overall": "PASS",
+  "created_at": "2026-11-30T23:56:17.814Z",
+  "output": "public/downloads/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+  "questions": 520,
+  "options": 2080,
+  "codes": [
+    "AI-20261130-SD-1601",
+    "AI-20261130-SD-2120"
+  ],
+  "sources": [
+    {
+      "file": "group1.json",
+      "count": 160,
+      "sha256": "2b24e0e6cb2277d39033b32125c76a3524fe6cf2dc958be627e476adb42154e6",
+      "audit_sha256": "46566927d4ea1639eea27d0535bb9a350ed44cb61f5386698d06dc8575b0e8a4"
+    },
+    {
+      "file": "group2.json",
+      "count": 120,
+      "sha256": "58d7c9373635fa296dc2381131bc20d041aa45e7abf6326a5a431d125a94accf",
+      "audit_sha256": "678561f4df614bdf471688bc22462a47abe6541b51406cc91281530bae38cc2a"
+    },
+    {
+      "file": "group3.json",
+      "count": 120,
+      "sha256": "ce17ea834aa7f7f56cb65f9be2851a6947f648bc4bb60af04bb2d5128c4a975b",
+      "audit_sha256": "d7c28d4a1499ee047a5bfea05afaa3e96d7e0a5257749401dac0ef225a0bbbc2"
+    },
+    {
+      "file": "group4.json",
+      "count": 120,
+      "sha256": "1870548529e0b790a2bda31f260a84932487217867e4c34d474ad5c01110b9bc",
+      "audit_sha256": "76bf073685f3e4ab35af24586a02087c4038f8dfa2606ffca9f7e15eefa867f3"
+    }
+  ],
+  "csv_rows": "15–27",
+  "totals": {
+    "PG_TUNGGAL": 312,
+    "PGK_MA": 104,
+    "PGK_KATEGORI": 104
+  },
+  "distribution": [
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Informasi tersurat",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Makna kata dan istilah",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Makna kata dan istilah",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Makna kata dan istilah",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Ide pokok dan simpulan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Tokoh dan perasaan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Tokoh dan perasaan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Tokoh dan perasaan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Amanat dan nilai",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Amanat dan nilai",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Amanat dan nilai",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menyimpulkan isi bacaan",
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Fakta dan opini",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Fakta dan opini",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Fakta dan opini",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Kesesuaian judul dan isi",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Kesesuaian judul dan isi",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Kesesuaian judul dan isi",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Membandingkan teks",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Membandingkan teks",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Membandingkan teks",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Menerapkan isi bacaan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Menerapkan isi bacaan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Menilai dan menanggapi",
+      "topic": "Menerapkan isi bacaan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    }
+  ],
+  "categoryPatterns": {
+    "1": 35,
+    "2": 28,
+    "3": 41
+  },
+  "unique_stimuli": 520,
+  "unique_combined_texts": 520,
+  "audit": {
+    "items": 520,
+    "options": 2080,
+    "verdict_matches": 2080,
+    "snapshot_sha256": "3efd78c72dd8d5b54f0107b0f7fd6984943c41e903d9bb083c9042200993ca3a"
+  },
+  "semantic": {
+    "all_pairs_scanned": 134940,
+    "initial_threshold_candidates": 1,
+    "cross_nearest_reviewed": 12,
+    "substantive_revisions": [
+      2001,
+      2007,
+      2013,
+      2017
+    ],
+    "final_candidates": [
+      {
+        "a": 1685,
+        "b": 1692,
+        "score": 0.3
+      }
+    ],
+    "masked_duplicates": 0
+  },
+  "old_workbooks": {
+    "count": 6,
+    "codes_only_inspected": [
+      {
+        "file": "bank-soal-tka-20261130.xlsx",
+        "sha256": "5ff52bf16512894a749a7148d87a1f771f67666a187687b08c4a24048ef1a7d0",
+        "codes_read": 2280
+      },
+      {
+        "file": "public/downloads/bank-soal-AI-20261130-2280-soal.xlsx",
+        "sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+        "codes_read": 13680
+      },
+      {
+        "file": "public/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+        "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+        "codes_read": 1129
+      },
+      {
+        "file": "public/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+        "sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+        "codes_read": 520
+      },
+      {
+        "file": "public/downloads/soal-sd6-bilangan-operasi-40-20261130.xlsx",
+        "sha256": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989",
+        "codes_read": 80
+      },
+      {
+        "file": "scripts/sd520-original/history-before-semantic-revision/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+        "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+        "codes_read": 1067
+      }
+    ],
+    "collisions": [],
+    "unchanged": true
+  },
+  "roundtrip": {
+    "status": "PASS",
+    "sheets": [
+      "SOAL",
+      "PETUNJUK",
+      "REFERENSI",
+      "RINGKASAN",
+      "AUDIT",
+      "SEMANTIK",
+      "REVISI"
+    ],
+    "cells": 15028,
+    "comparison": "Semua nilai dan tipe sel, matriks baris/kolom dan nama sheet; bukan style."
+  },
+  "http": {
+    "status": 200,
+    "bytes": 1226709,
+    "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+    "byte_identical": true,
+    "server_restarted": false
+  },
+  "bytes": 1226709,
+  "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+  "limits": [
+    "Audit AI bukan guru",
+    "Kesulitan belum dikalibrasi",
+    "Tidak import DB",
+    "Referensi arsip fetch group1; bukan contoh resmi TKA",
+    "Tidak mengklaim seluruh pasangan ditelaah semantik"
+  ],
+  "lint": {
+    "status": "PASS",
+    "eslint": {
+      "exit_code": 0,
+      "files": [
+        "build-final.mjs",
+        "revise-cross.mjs"
+      ]
+    },
+    "node_check": {
+      "exit_code": 0,
+      "files": [
+        "build-final.mjs",
+        "revise-cross.mjs"
+      ]
+    }
+  },
+  "independent_verification": {
+    "status": "PASS",
+    "rows_compared": 520,
+    "columns": 20,
+    "option_reviews": 2080,
+    "audit_snapshots": 520,
+    "old_workbooks_unchanged": 6,
+    "http": {
+      "status": 200,
+      "byte_identical": true,
+      "bytes": 1226709,
+      "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724"
+    },
+    "lint": {
+      "status": "PASS",
+      "eslint": {
+        "exit_code": 0,
+        "files": [
+          "build-final.mjs",
+          "revise-cross.mjs"
+        ]
+      },
+      "node_check": {
+        "exit_code": 0,
+        "files": [
+          "build-final.mjs",
+          "revise-cross.mjs"
+        ]
+      }
+    }
+  }
+}

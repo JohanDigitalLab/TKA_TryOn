@@ -1,0 +1,1322 @@
+[
+  {
+    "kode_induk": 1761,
+    "index": 1,
+    "reasoning": "Semua kegiatan merupakan bentuk perawatan sudut baca. Jenis buku, rak, dan label merupakan rincian pendukung, bukan pembicaraan utama yang terpisah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Mencakup seluruh pekerjaan dan tujuan merawat sudut baca."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada pembahasan tentang kesukaan murid."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Pembuatan label tidak dijelaskan; teks menyebut memperbaikinya."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Teks tidak membahas jadwal peminjaman harian."
+      }
+    ],
+    "difficulty_review": "MUDAH: gagasan umum langsung tampak melalui tiga tindakan yang sejenis. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Perawatan mencakup seluruh rincian; pilihan lain tidak menjadi pokok teks.",
+    "similarity_review": "Konteks perawatan fasilitas baca, bukan soal jadwal layanan. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1762,
+    "index": 2,
+    "reasoning": "Air hujan menggantikan sebagian penggunaan air keran untuk menyiram dan mencuci alat. Teks tidak menyatakan air keran tidak dibutuhkan lagi.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kata hanya salah karena air juga digunakan untuk menyiram."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Merangkum tindakan dan manfaat yang disebut dalam teks."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Mengubah pengurangan sebagian menjadi penghentian seluruh kebutuhan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Aturan penempatan sepanjang tahun tidak disebutkan."
+      }
+    ],
+    "difficulty_review": "MUDAH: hubungan tindakan dan manfaat disampaikan secara jelas. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Penghematan tidak disamakan dengan penghapusan seluruh pemakaian air keran.",
+    "similarity_review": "Pemanfaatan air hujan memiliki rantai sebab-akibat tersendiri. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1763,
+    "index": 3,
+    "reasoning": "Urutan membuang sisa makanan, mencuci, membilas, dan mengeringkan menjelaskan cara membersihkan kotak bekal. Pembahasan bukan tentang menu atau membeli kotak.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Menu bekal tidak dijelaskan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada ajakan membeli kotak baru."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Mencakup seluruh urutan perawatan kebersihan kotak."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Penutup hanya disebut dalam langkah terakhir, bukan fokus paragraf."
+      }
+    ],
+    "difficulty_review": "MUDAH: isi berupa satu prosedur sederhana dengan tujuan yang jelas. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Pilihan C mencakup proses lengkap, sedangkan D hanya mengangkat rincian.",
+    "similarity_review": "Stimulus prosedural tentang kebersihan benda pribadi. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1764,
+    "index": 4,
+    "reasoning": "Doni mengubah persiapan dan waktu tidurnya, lalu dapat berangkat sebelum bel tanpa terburu-buru. Tidak ada keterangan perubahan jadwal sekolah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan kegiatan menyiapkan tas."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Perubahan waktu bel tidak disebutkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Tidur lebih awal justru menjadi bagian perbaikannya."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Menghubungkan kedua kebiasaan baru dengan hasil yang dialami Doni."
+      }
+    ],
+    "difficulty_review": "MUDAH: perubahan dan hasil disajikan dalam urutan waktu langsung. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Simpulan dibatasi pada pengalaman Doni, bukan jaminan bagi setiap orang.",
+    "similarity_review": "Narasi kebiasaan disiplin dengan perubahan keadaan yang eksplisit. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1765,
+    "index": 5,
+    "reasoning": "Paragraf menjelaskan pemanfaatan bahan organik menjadi pupuk. Lubang kompos adalah tempat proses itu, bukan lubang untuk pohon.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Mewakili bahan, proses, dan hasil utama paragraf."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Teks justru menyatakan daun tidak lagi dibakar."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Jenis sayuran tidak dirinci."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Lubang dipakai untuk kompos, bukan untuk menanam pohon."
+      }
+    ],
+    "difficulty_review": "MUDAH: satu proses pengolahan dengan hasil konkret. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Pengolahan menjadi pupuk merupakan cakupan utama, bukan sekadar pengumpulan daun.",
+    "similarity_review": "Tema pengolahan bahan organik, berbeda dari penampungan air. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1766,
+    "index": 6,
+    "reasoning": "Suara Lala semula kurang terdengar, tetapi setelah latihan puisinya terdengar hingga selesai. Latihan yang disebut berkaitan dengan kejelasan pengucapan dan pengaturan napas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada perubahan bentuk puisi yang dinyatakan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Sesuai dengan usaha dan peningkatan yang dialami Lala."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Teman justru dapat mendengar sampai akhir."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan perbaikan setelah latihan."
+      }
+    ],
+    "difficulty_review": "MUDAH: simpulan ditarik dari satu perubahan kemampuan yang mudah dikenali. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyimpulkan prestasi lomba atau bakat yang tidak disebutkan.",
+    "similarity_review": "Konteks latihan seni lisan dengan fokus hasil latihan. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1767,
+    "index": 7,
+    "reasoning": "Kotak pakai ulang memudahkan pemanfaatan sisi kosong untuk coretan atau rancangan. Pemanfaatan itu mengurangi kebutuhan kertas baru, bukan mewajibkan semua tugas memakai kertas bekas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Menangkap gagasan pemanfaatan sisi kertas yang masih kosong."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Keharusan untuk semua pekerjaan tidak disebutkan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Merangkum manfaat pemakaian ulang yang dinyatakan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kotak berisi kertas untuk dipakai, bukan khusus gambar jadi."
+      }
+    ],
+    "difficulty_review": "MUDAH: dua jawaban didukung informasi langsung tentang kegiatan dan manfaat. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Pilihan benar dibedakan dari aturan mutlak dan penyempitan fungsi kotak.",
+    "similarity_review": "Mengukur pemilahan dua gagasan tentang pemakaian ulang kertas. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1768,
+    "index": 8,
+    "reasoning": "Pengembalian dan pembersihan memungkinkan tas dipakai oleh pengunjung berikutnya. Teks tidak menetapkan pembelian tas baru atau kepemilikan permanen.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan kewajiban mengembalikan."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Didukung pemakaian oleh pengunjung berikutnya."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Pembersihan dilakukan agar tas siap dipakai lagi."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada syarat pembelian tas baru."
+      }
+    ],
+    "difficulty_review": "MUDAH: alur penggunaan bersama disebut secara berurutan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Simpulan hanya mengenai sistem tas, tidak mengklaim seluruh sampah pasar berkurang.",
+    "similarity_review": "Siklus barang pinjaman di pasar, bukan pemanfaatan kertas kelas. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1769,
+    "index": 9,
+    "reasoning": "Tiga kelompok mengerjakan bagian berbeda sehingga penanaman selesai sebelum pelajaran. Pembelian bibit, pembatalan pelajaran, dan pekerjaan seorang diri tidak didukung.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Sesuai dengan hubungan pembagian tugas dan waktu selesai."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reason": "Tidak ada kewajiban membeli bibit bagi kelompok penyiram."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Pelajaran belum dimulai; tidak dinyatakan dibatalkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Bertentangan dengan keterlibatan tiga kelompok."
+      }
+    ],
+    "difficulty_review": "MUDAH: satu simpulan langsung dan tiga penyimpangan yang jelas. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Label Sesuai berarti didukung bacaan, bukan sekadar mungkin terjadi.",
+    "similarity_review": "Kategori dengan komposisi satu sesuai dan tiga tidak sesuai pada kerja kelompok. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1770,
+    "index": 10,
+    "reasoning": "Tanda panah dan petugas sama-sama memudahkan pengunjung, termasuk orang tua yang baru datang. Kemudahan menemukan ruang tidak berarti semua pengunjung sudah hafal letaknya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Merangkum tujuan pengaturan arah di sekolah."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Kedua bantuan disebut dan hasilnya memudahkan pengunjung."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Orang tua yang pertama datang secara khusus disebut terbantu."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Hafalan semua pengunjung tidak dinyatakan."
+      }
+    ],
+    "difficulty_review": "MUDAH: tujuan bantuan dan hasilnya dinyatakan langsung. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tiga simpulan benar beririsan tetapi masing-masing didukung; D melampaui teks.",
+    "similarity_review": "Kategori tiga sesuai dan satu tidak sesuai tentang layanan arah. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1771,
+    "index": 11,
+    "reasoning": "Masalah keterlambatan diatasi melalui pencatatan dan pengingat. Hasil dua pekan mendukung gagasan bahwa pencatatan membantu ketertiban pengembalian, bukan menjamin tidak pernah terlambat.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Kesukaan kelas tidak dibahas."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tidak ada pembelian alat oleh petugas."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Mencakup langkah pencatatan, pengingat, dan ketepatan pengembalian."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Mengubah fungsi papan dalam satu kegiatan menjadi klaim umum yang tidak didukung."
+      }
+    ],
+    "difficulty_review": "SEDANG: ide pokok merangkum hubungan masalah, tindakan, dan perubahan hasil. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kata membantu sejalan dengan lebih sering, tanpa jaminan mutlak.",
+    "similarity_review": "Administrasi peminjaman alat dan disiplin pengembalian. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1772,
+    "index": 12,
+    "reasoning": "Larangan bukan berarti ikan tidak diberi makan. Petugas tetap menyediakan pakan sesuai dengan takaran tertentu; pengaturan ini menjaga pemberian makanan sekaligus mencegah sisa yang mengotori air.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan pemberian pakan setiap pagi."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Mengintegrasikan alasan larangan dan cara pemberian pakan yang teratur."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Berlawanan dengan larangan makanan sembarangan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Penutupan taman tidak menjadi alasan pada teks."
+      }
+    ],
+    "difficulty_review": "SEDANG: perlu mengaitkan larangan dan tindakan pengganti, bukan menyalin satu rincian. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kebutuhan ikan ditopang pakan sesuai; tidak mengklaim semua penyakit dapat dicegah.",
+    "similarity_review": "Pengaturan tindakan pengunjung demi kebersihan kolam. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1773,
+    "index": 13,
+    "reasoning": "Kedua tindakan ditujukan untuk mengurangi kelicinan jalan agar lebih aman dilalui. Kalimat terakhir tetap mengingatkan kehati-hatian, sehingga perbaikan tidak menjamin keselamatan mutlak.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada pernyataan semua kegiatan berkebun berhenti."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Teks justru memilih batu dengan sifat tertentu."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Lumut dibersihkan, bukan dipakai sebagai hiasan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Mencakup masalah kelicinan, dua tindakan, dan manfaatnya."
+      }
+    ],
+    "difficulty_review": "SEDANG: tujuan bersama harus dirumuskan dari dua tindakan serta catatan kehati-hatian. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Lebih aman berbeda dari bebas risiko; pilihan D menggunakan bentuk upaya.",
+    "similarity_review": "Perbaikan akses lingkungan dengan batas keberhasilan. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1774,
+    "index": 14,
+    "reasoning": "Murid menunda tulisan yang sumbernya belum jelas walaupun jumlah artikel berkurang. Keputusan itu menunjukkan prioritas pada sumber yang dapat ditelusuri, bukan aturan bahwa majalah harus selalu sedikit isinya.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Didukung penundaan tulisan dan hasil akhir yang bersumber jelas."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Menggeneralisasi jumlah artikel sebagai syarat semua majalah."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Buku justru dipakai untuk memeriksa informasi."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Berlawanan dengan penundaan tulisan tanpa sumber jelas."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyimpulkan prioritas dari tindakan dan konsekuensinya. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kejelasan sumber tidak dinyatakan sebagai bukti bahwa setiap informasi pasti benar.",
+    "similarity_review": "Literasi informasi dan pilihan kualitas sumber dibanding jumlah tulisan. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1775,
+    "index": 15,
+    "reasoning": "Gambar membantu memperjelas urutan gerak dan mengurangi pertanyaan. Petunjuk tertulis tetap ada, sehingga gagasan utamanya ialah pelengkapan informasi, bukan penghapusan tulisan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tulisan tetap dipasang, sehingga aturan tertulis masih digunakan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Menggambar ketika bermain tidak menjadi tugas murid."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Mewakili tambahan gambar, fungsi pelengkap, dan hasil pemahaman."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada perbandingan kepandaian antarkelompok."
+      }
+    ],
+    "difficulty_review": "SEDANG: perlu membedakan melengkapi dari mengganti berdasarkan dua bagian teks. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Lebih sedikit pertanyaan tidak berarti semua murid memahami tanpa bantuan sama sekali.",
+    "similarity_review": "Perbaikan penyajian petunjuk melalui gabungan teks dan gambar. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1776,
+    "index": 16,
+    "reasoning": "Sebagian koleksi disesuaikan dengan perbedaan minat, tetapi jenis bacaan lain tetap dibawa. Jadi, penyesuaian tidak sama dengan membatasi dusun pada satu jenis bacaan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada larangan memilih jenis buku lain."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Merangkum penyesuaian sebagian koleksi dan ketersediaan bacaan lain."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Banyak peminat cerita rakyat tidak berarti semua menolak percobaan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan penyesuaian isi rak."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyatukan perbedaan dua lokasi dengan kebijakan yang tidak mutlak. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kata minat setempat merujuk pola peminjaman, bukan semua individu.",
+    "similarity_review": "Penyesuaian layanan literasi menurut kebutuhan dua dusun. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1777,
+    "index": 17,
+    "reasoning": "Nama membuat pengembalian botol lebih cepat. Namun, permintaan memeriksa nama tetap berlaku, sehingga penandaan membantu tanpa menggantikan kehati-hatian pemain.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada instruksi menyeragamkan warna."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan kalimat terakhir."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Membawa minuman tidak dilarang."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Mencakup manfaat penandaan dan batasnya secara tepat."
+      }
+    ],
+    "difficulty_review": "SEDANG: menggabungkan keberhasilan tindakan dengan kewaspadaan lanjutan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Lebih cepat bukan berarti pertukaran pasti tidak akan terjadi lagi.",
+    "similarity_review": "Identifikasi barang pribadi setelah kegiatan olahraga. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1778,
+    "index": 18,
+    "reasoning": "Contoh sederhana membekali murid dengan teknik dasar, lalu pilihan warna memungkinkan hasil yang beragam. Fokus bacaan ialah belajar teknik sambil mengembangkan kreativitas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Mencakup bimbingan awal serta kebebasan merancang warna."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan hasil yang berbeda-beda."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Batas penggunaan kertas bekas tidak disebutkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Murid sendiri diminta merancang dan menghasilkan anyaman."
+      }
+    ],
+    "difficulty_review": "SEDANG: ide utama disarikan dari hubungan bimbingan dan kreativitas. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kreativitas ditopang pilihan warna, tidak disamakan dengan kemampuan semua jenis kerajinan.",
+    "similarity_review": "Konteks guru memberi contoh dan ruang kreasi, tanpa menyalin artikel referensi. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1779,
+    "index": 19,
+    "reasoning": "Selingan pertanyaan diikuti meningkatnya tanggapan dan perhatian terhadap kelanjutan cerita. Ini mendukung manfaat interaksi pada kegiatan itu, bukan larangan bercerita atau kewajiban ujian.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Ujian tertulis tidak menjadi tindakan dalam teks."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Anak justru menunggu kelanjutan cerita setelah perubahan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Didukung peningkatan tanggapan dan perhatian anak."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada larangan menyelesaikan kisah."
+      }
+    ],
+    "difficulty_review": "SEDANG: menyimpulkan fungsi interaksi dari perubahan respons peserta. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kata dapat menjaga simpulan agar tidak menjadi jaminan bagi setiap anak.",
+    "similarity_review": "Interaksi dalam kegiatan menyimak cerita, bukan latihan pembacaan puisi. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1780,
+    "index": 20,
+    "reasoning": "Jalur dan bangku ditata agar murid tetap mendapat tempat teduh tanpa menekan akar secara langsung. Penataan ini menggabungkan pemanfaatan tempat dengan perlindungan pohon.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Teks memilih melindungi akar, bukan menebang pohon."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Mencakup penataan fasilitas dan tujuan perlindungannya."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Istirahat di tempat teduh tetap dimungkinkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Bangku tidak menggantikan fungsi akar bagi pohon."
+      }
+    ],
+    "difficulty_review": "SEDANG: tujuan penataan harus disimpulkan dari masalah dan hasilnya. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Terlindungi merupakan tujuan penataan, bukan klaim seluruh kerusakan sudah pulih.",
+    "similarity_review": "Pengelolaan ruang bersama yang mempertahankan manfaat dan mengurangi gangguan. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1781,
+    "index": 21,
+    "reasoning": "Catatan menunjukkan penyiraman yang tidak teratur. Perbaikan jadwal kemudian diikuti daun baru yang lebih segar. Jadi, memeriksa perawatan membantu memilih tindakan; teks tidak membuktikan semua penyebab layu.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Dugaan pupuk tidak didukung hasil pemeriksaan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Catatan justru mengarahkan perbaikan penyiraman."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Dampak pupuk tidak diuji atau dilaporkan."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Mewakili penggunaan informasi perawatan untuk memilih tindakan."
+      }
+    ],
+    "difficulty_review": "SEDANG: perlu membedakan dugaan awal, bukti catatan, dan hasil perbaikan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan penyiraman sebagai satu-satunya penyebab semua daun layu.",
+    "similarity_review": "Penalaran berbasis catatan dalam kegiatan sains sederhana. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1782,
+    "index": 22,
+    "reasoning": "Pemeriksaan dan pembersihan memperhatikan kelayakan, sedangkan pengelompokan serta percobaan ukuran memperhatikan kecocokan bagi penerima. Keduanya menjadi dasar simpulan utama.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Merangkum dua pertimbangan yang dijelaskan melalui langkah panitia."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Pengelompokan menurut ukuran justru menunjukkan perlunya membedakan ukuran."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Berlawanan dengan pemeriksaan sebelum pembagian."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Kesempatan mencoba bertujuan memperoleh sepatu yang sesuai, bukan menerima sembarang."
+      }
+    ],
+    "difficulty_review": "SEDANG: merangkum beberapa langkah menjadi dua prinsip pengelolaan bantuan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kebutuhan penerima dalam soal dibatasi pada kecocokan sepatu, bukan semua kebutuhan hidup.",
+    "similarity_review": "Distribusi bantuan dengan pemeriksaan kelayakan dan kecocokan. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1783,
+    "index": 23,
+    "reasoning": "Tempat sampah tambahan tidak mencegah banyaknya gelas pada acara pertama. Perubahan penyediaan minum disertai penurunan gelas pada acara berikutnya. Hasil ini tidak mencakup seluruh jenis sampah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Isi ulang dan botol pribadi berkaitan dengan penurunan gelas sekali pakai."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Gelas masih banyak pada acara pertama meskipun tempat sampah ditambah."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Teks hanya melaporkan jumlah gelas lebih sedikit."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Klaim pasti dan setiap acara melampaui pengamatan."
+      }
+    ],
+    "difficulty_review": "SEDANG: membedakan penanganan sisa dengan pengurangan pemakaian dari perbandingan dua acara. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "B dibatasi pada acara pertama, bukan klaim bahwa tempat sampah tidak berguna.",
+    "similarity_review": "Evaluasi dua tindakan terhadap jenis sampah tertentu. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1784,
+    "index": 24,
+    "reasoning": "Ketua menambahkan waktu untuk perpindahan yang masih bermasalah dan hasilnya lebih teratur. Karena beberapa gerak belum halus, keberhasilan itu tidak sama dengan penampilan sempurna.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan gerak yang masih perlu diperhalus."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Latihan perpindahan diikuti pergantian barisan yang lebih teratur."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Kekurangan gerak masih ada meskipun perpindahan membaik."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Waktu dibagi setelah diketahui perpindahan masih keliru."
+      }
+    ],
+    "difficulty_review": "SEDANG: tiga simpulan menggabungkan penyesuaian strategi dan kemajuan yang belum menyeluruh. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan pembagian waktu sama panjang karena teks hanya menyebut sebagian.",
+    "similarity_review": "Evaluasi latihan kelompok tari dengan hasil yang belum sempurna. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1785,
+    "index": 25,
+    "reasoning": "Ketiga tindakan mendukung keawetan dan keterbacaan pengumuman. Pemeriksaan masih dilakukan setelah bahan diganti; teks tidak memberikan keadaan semua daerah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan pemeriksaan setiap pekan yang tetap dilakukan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Tujuannya menjaga tulisan mudah dibaca, bukan menyembunyikan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Merangkum penguatan bahan, pemeriksaan, dan pelindung lembar."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Pengamatan terbatas pada kampung pesisir tersebut."
+      }
+    ],
+    "difficulty_review": "SEDANG: satu jawaban benar pada format MA menuntut evaluasi seluruh pilihan, bukan dugaan jumlah kunci. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Instruksi pilih semua tidak mengharuskan lebih dari satu jawaban; hanya C didukung.",
+    "similarity_review": "Ketahanan sarana informasi di lingkungan pesisir; MA dengan satu kunci. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1786,
+    "index": 26,
+    "reasoning": "Rendi tidak menyamakan seluruh hasil wawancara. Lokasi yang sejalan ditulis, sementara tahun yang berbeda ditandai perlu pemeriksaan. Sikap ini menghindari kepastian yang belum didukung.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Didukung keputusan menandai tahun sebagai belum seragam."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Lokasi yang sama tetap dimanfaatkan Rendi."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kedua narasumber justru menyebut lokasi yang sama."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Tepat merangkum pembedaan lokasi dan tahun dalam tulisannya."
+      }
+    ],
+    "difficulty_review": "SEDANG: mengintegrasikan dua unsur wawancara dengan status kepastian berbeda. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Kesamaan ingatan lokasi tidak diklaim sebagai pembuktian sejarah yang final.",
+    "similarity_review": "Kejujuran penulisan informasi lisan dengan perbedaan ingatan narasumber. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1787,
+    "index": 27,
+    "reasoning": "Lemari melindungi roti, sedangkan pembersihan dan pemeriksaan tanggal tetap dilakukan. Roti melewati batas penjualan tidak ditawarkan, sehingga alat baru tidak menggantikan tanggung jawab petugas.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Tugas membersihkan dan memeriksa tetap disebutkan."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Merangkum perlindungan fisik dan perawatan yang berlanjut."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Bertentangan dengan larangan menawarkan roti melewati batas."
+      },
+      {
+        "option": "D",
+        "verdict": "Sesuai",
+        "reason": "Sesuai dengan kalimat penegas di akhir bacaan."
+      }
+    ],
+    "difficulty_review": "SEDANG: dua simpulan perlu menggabungkan fungsi lemari dan pemeriksaan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Batas tanggal menggunakan istilah teks; tidak menambah penilaian medis tentang keamanan pangan.",
+    "similarity_review": "Kategori dua sesuai dan dua tidak sesuai tentang penyimpanan dan kontrol rutin. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1788,
+    "index": 28,
+    "reasoning": "Guru mengarahkan bantuan pada penjelasan langkah dan murid kemudian mampu menjelaskan cara dengan kata sendiri. Hasil itu mendukung pemahaman pada soal serupa, bukan penguasaan seluruh materi oleh semua murid.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Didukung arahan untuk menjelaskan langkah."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Didukung kemampuan menjelaskan dengan kata sendiri setelah beberapa pertemuan."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Guru secara jelas tidak menganjurkan pemberian jawaban akhir saja."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Memperluas hasil ke semua murid dan seluruh materi tanpa dasar."
+      }
+    ],
+    "difficulty_review": "SEDANG: menilai tiga simpulan tentang tujuan, proses, dan hasil dengan satu generalisasi berlebihan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Soal tetap menguji simpulan bacaan; pengetahuan menghitung pecahan tidak dibutuhkan.",
+    "similarity_review": "Kategori tiga sesuai dan satu tidak sesuai tentang pendampingan belajar, bukan soal matematika. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1789,
+    "index": 29,
+    "reasoning": "Nama dipisahkan dari karya selama penilaian dan juri memakai kriteria yang telah diumumkan. Kedua pengaturan mendukung fokus pada karya, bukan pada identitas peserta. Daftar nama disimpan, tidak dimusnahkan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Usia peserta tidak dihubungkan dengan nomor karya."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reason": "Nama belum dibuka saat penilaian berlangsung."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Mengintegrasikan dua pengaturan yang mengarahkan perhatian pada karya."
+      },
+      {
+        "option": "D",
+        "verdict": "Tidak sesuai",
+        "reason": "Daftar nama disimpan petugas lain dan dibuka kemudian."
+      }
+    ],
+    "difficulty_review": "SEDANG: tujuan pengaturan perlu diinferensikan dari dua langkah panitia. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Mendukung fokus tidak berarti membuktikan penilaian pasti bebas semua bias.",
+    "similarity_review": "Kategori satu sesuai dan tiga tidak sesuai tentang prosedur penilaian karya. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1790,
+    "index": 30,
+    "reasoning": "Salinan menambah akses jadwal tanpa menghapus tempelan. Giliran terlewat berkurang, bukan dinyatakan hilang; pengecekan mingguan tetap dilaksanakan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Pemberian salinan diikuti berkurangnya giliran terlewat."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reason": "Pengecekan tetap ada dan hasil hanya disebut berkurang."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Teks menyatakan jadwal tetap ditempel."
+      },
+      {
+        "option": "D",
+        "verdict": "Sesuai",
+        "reason": "Menggabungkan tempelan, salinan, dan pengecekan mingguan."
+      }
+    ],
+    "difficulty_review": "SEDANG: perlu mempertahankan tiga rincian pembatas dalam menyimpulkan perbaikan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Manfaat salinan dibatasi pada membantu, bukan membuktikan seluruh penjaga selalu membaca.",
+    "similarity_review": "Kategori dua sesuai dan dua tidak sesuai tentang komunikasi jadwal kerja warga. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1791,
+    "index": 31,
+    "reasoning": "Jumlah pengunjung tetap, tetapi keluhan suara menurun dan kedua bagian masih digunakan. Hal itu mendukung manfaat pembagian ruang dalam menampung kebutuhan berbeda, walaupun tidak meningkatkan jumlah pengunjung.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Mengintegrasikan jumlah tetap, keluhan turun, dan keberlanjutan penggunaan ruang."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Mengabaikan berkurangnya keluhan yang relevan dengan tujuan ruang tenang."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan penyediaan bagian berbincang yang masih digunakan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Keluhan menurun tidak berarti semua suara lenyap."
+      }
+    ],
+    "difficulty_review": "SULIT: menimbang beberapa indikator yang tidak bergerak searah untuk mengevaluasi manfaat kebijakan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak mengklaim kepuasan semua murid; manfaat dibatasi pada bukti yang dilaporkan.",
+    "similarity_review": "Inferensi evaluatif atas tujuan dan ukuran keberhasilan yang berbeda. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1792,
+    "index": 32,
+    "reasoning": "Penutup dan letak pot sama-sama berbeda, sehingga hasil awal belum memisahkan pengaruh keduanya. Mengulang di tempat yang sama membantu memeriksa dugaan tentang penutup dengan lebih terarah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Mengabaikan perbedaan letak yang juga dapat berkaitan dengan hasil."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Teks justru menjadikan perbedaan letak alasan mengulang pengamatan."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Mempertahankan hasil pengamatan sambil membatasi kepastian penyebab."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Mereka sepakat mengulang, bukan menghentikan."
+      }
+    ],
+    "difficulty_review": "SULIT: mengevaluasi inferensi sebab-akibat dengan dua kondisi yang berubah bersamaan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menuntut istilah ilmiah; seluruh alasan pembatas tersedia dalam narasi.",
+    "similarity_review": "Penalaran tentang batas simpulan pengamatan, berbeda dari perawatan tanaman pada nomor 21. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1793,
+    "index": 33,
+    "reasoning": "Antrean yang berkurang hanya menunjukkan perubahan permintaan bertanya di tempat itu, bukan pemahaman setiap orang. Catatan istilah sulit memberi alasan untuk memperjelas rekaman sambil mempertahankan bantuan pemandu.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Mengulangi dugaan awal yang dibatasi oleh buku tanggapan."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Pemandu tetap disediakan setelah layanan diperbaiki."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kesulitan beberapa orang tidak membuktikan rekaman tidak bermanfaat bagi semua."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Menggabungkan batas indikator antrean dan fungsi umpan balik dalam perbaikan."
+      }
+    ],
+    "difficulty_review": "SULIT: menilai indikator tidak langsung dan mengintegrasikan bukti yang mengoreksi dugaan awal. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyimpulkan seluruh antrean berkurang karena istilah sulit; alasan individu tidak diketahui.",
+    "similarity_review": "Evaluasi layanan museum dengan ketidaksamaan antara antrean dan pemahaman. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1794,
+    "index": 34,
+    "reasoning": "Foto memperlihatkan gotong royong, tetapi tidak memberi informasi asal bahan. Karena itu, klaim kerja bersama dapat didukung tanpa sekaligus memastikan ketiadaan bantuan luar.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Sumber pembelian bahan tidak terlihat pada foto."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Membedakan bukti kegiatan dari klaim ketiadaan bantuan luar."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Catatan masih dapat ditelusuri; kekurangan bukti bukan alasan otomatis membuangnya."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Informasi kerja bersama justru didukung foto."
+      }
+    ],
+    "difficulty_review": "SULIT: memisahkan dua klaim yang tampak sejalan tetapi memerlukan bukti berbeda. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan ada bantuan luar; simpulan hanya bahwa ketiadaannya belum terbukti.",
+    "similarity_review": "Audit kecukupan bukti sejarah lokal berdasarkan catatan dan foto. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1795,
+    "index": 35,
+    "reasoning": "Panggung kedua memudahkan pemain, sedangkan penataan kursi menjaga pandangan penonton. Tambahan persiapan merupakan konsekuensi yang diterima untuk memenuhi kedua kebutuhan, bukan bukti keputusan salah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Mengintegrasikan akses pemain, pandangan penonton, dan penataan ulang."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Panggung tertinggi ditinggalkan karena kendala tangganya."
+      },
+      {
+        "option": "C",
+        "verdict": "Salah",
+        "reason": "Kebutuhan melihat tetap dijaga dengan susunan kursi baru."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Banyaknya kerja tidak sendirian menentukan tepat atau salahnya keputusan."
+      }
+    ],
+    "difficulty_review": "SULIT: menyimpulkan pertimbangan bersama dari pilihan dengan manfaat dan biaya persiapan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan panggung kedua sempurna untuk semua kondisi; simpulan terbatas pada kasus.",
+    "similarity_review": "Keputusan inklusif dengan penyesuaian dua kebutuhan yang berbeda. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1796,
+    "index": 36,
+    "reasoning": "Turunnya pertukaran memiliki penjelasan lain: beberapa murid masih menyelesaikan bacaan. Karena jumlah pertukaran tidak langsung menggambarkan seluruh kegiatan membaca, panitia memerlukan informasi tambahan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Mengubah keterangan beberapa pembaca menjadi kepastian bagi semua murid."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Bertentangan dengan keterangan bahwa beberapa murid masih membaca."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Sesuai dengan penjelasan alternatif dan keputusan menambah catatan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Penutupan tidak diputuskan dan tidak didukung data yang tersedia."
+      }
+    ],
+    "difficulty_review": "SULIT: mempertanyakan ukuran tidak langsung melalui penjelasan alternatif yang relevan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak menyatakan minat pasti tetap atau meningkat; statusnya belum cukup dinilai.",
+    "similarity_review": "Inferensi tentang keterbatasan data pertukaran sebagai ukuran minat baca. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1797,
+    "index": 37,
+    "reasoning": "Pesan suara dan poster memiliki jalur akses berbeda. Keluhan ukuran tulisan mendukung perbaikan poster. Karena sumber informasi peserta belum dicatat, peningkatan kehadiran belum dapat diatribusikan kepada satu cara saja.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Salah",
+        "reason": "Tidak ada pencatatan yang memisahkan pengaruh masing-masing media."
+      },
+      {
+        "option": "B",
+        "verdict": "Benar",
+        "reason": "Didukung perbedaan akses melalui telepon dan lintasan balai."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Langsung menjawab keluhan tulisan terlalu kecil."
+      },
+      {
+        "option": "D",
+        "verdict": "Benar",
+        "reason": "Sesuai dengan tidak dicatatnya sumber informasi tiap peserta."
+      }
+    ],
+    "difficulty_review": "SULIT: tiga simpulan menuntut pemisahan jangkauan media, umpan balik, dan batas inferensi sebab. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "D tidak menyatakan kedua cara sama efektif; besarnya pengaruh belum diketahui.",
+    "similarity_review": "Evaluasi komunikasi publik multijalur dengan bukti dampak yang belum terpisah. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1798,
+    "index": 38,
+    "reasoning": "Penurunan tercatat, tetapi dua perubahan berlangsung bersamaan: pengingat dan lebih sering belajar di luar. Laporan yang menyebut keduanya lebih jujur daripada memastikan seluruh hasil disebabkan satu tindakan.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Benar",
+        "reason": "Mengakui perubahan penggunaan ruang sebagai alasan membatasi atribusi pada pengingat."
+      },
+      {
+        "option": "B",
+        "verdict": "Salah",
+        "reason": "Ketiadaan kepastian pengaruh bukan bukti tidak bermanfaat."
+      },
+      {
+        "option": "C",
+        "verdict": "Benar",
+        "reason": "Sesuai dengan usulan sekretaris untuk menyebut kedua perubahan."
+      },
+      {
+        "option": "D",
+        "verdict": "Salah",
+        "reason": "Tidak ada data yang memastikan pola pada semua bulan mendatang."
+      }
+    ],
+    "difficulty_review": "SULIT: mengintegrasikan hasil nyata dengan perubahan lain dan menilai kejujuran pelaporan. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak perlu menghitung listrik; yang dinilai ialah kecukupan alasan simpulan.",
+    "similarity_review": "Penalaran sebab-akibat dan pelaporan, bukan soal hitung penghematan. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1799,
+    "index": 39,
+    "reasoning": "Hitungan yang lebih sedikit merupakan hasil pengamatan, tetapi suara mesin dan waktu sama-sama berbeda. Rencana menyamakan waktu sambil membandingkan keadaan mesin membantu memeriksa dugaan tanpa menjadikannya kepastian sekarang.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Sesuai",
+        "reason": "Kelompok tetap menuliskan hitungan sambil menunda kepastian sebab."
+      },
+      {
+        "option": "B",
+        "verdict": "Tidak sesuai",
+        "reason": "Mengabaikan perbedaan waktu dan keputusan menunda kepastian."
+      },
+      {
+        "option": "C",
+        "verdict": "Sesuai",
+        "reason": "Perbedaan waktu secara khusus menjadi peringatan pembina."
+      },
+      {
+        "option": "D",
+        "verdict": "Sesuai",
+        "reason": "Rencana mengurangi perbedaan waktu relevan untuk memeriksa dugaan mesin."
+      }
+    ],
+    "difficulty_review": "SULIT: menilai empat simpulan dari hubungan observasi, penjelasan alternatif, dan rancangan tindak lanjut. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Rencana disebut membantu memeriksa, bukan pasti membuktikan mesin sebagai penyebab.",
+    "similarity_review": "Kategori tiga sesuai dan satu tidak sesuai pada observasi satwa dan batas inferensi. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  },
+  {
+    "kode_induk": 1800,
+    "index": 40,
+    "reasoning": "Sampah kantong menurun, tetapi sebagian murid terkendala uang jaminan. Dua fakta ini menunjukkan manfaat tidak otomatis berarti akses merata. Pencarian cara peminjaman menanggapi hambatan tanpa menghapus tujuan pengurangan sampah.",
+    "option_reviews": [
+      {
+        "option": "A",
+        "verdict": "Tidak sesuai",
+        "reason": "Mengabaikan murid yang tidak membawa uang jaminan."
+      },
+      {
+        "option": "B",
+        "verdict": "Sesuai",
+        "reason": "Menggabungkan manfaat teramati dan hambatan yang dinyatakan."
+      },
+      {
+        "option": "C",
+        "verdict": "Tidak sesuai",
+        "reason": "Tidak ada bukti seluruh sampah berasal dari kantong kertas atau usulan larangan segera."
+      },
+      {
+        "option": "D",
+        "verdict": "Sesuai",
+        "reason": "Sesuai dengan dua tujuan dalam rencana pengurus."
+      }
+    ],
+    "difficulty_review": "SULIT: menilai kebijakan dengan dua dimensi, manfaat lingkungan dan akses, yang hasilnya belum sama. Penilaian editorial berdasarkan tuntutan baca, bukan hasil uji empiris.",
+    "ambiguity_review": "Tidak memastikan jenis kantong tertentu sebagai penyebab tunggal penurunan sampah.",
+    "similarity_review": "Kategori dua sesuai dan dua tidak sesuai dengan integrasi manfaat serta pemerataan akses. Pemeriksaan editorial internal kelompok ini; tidak mengklaim pemeriksaan kemiripan terhadap seluruh bank soal.",
+    "corrections": [],
+    "reference_note": "Membaca reference-group1.json dan reference-group1-article-body.txt. Artikel lokal terpotong pada bagian akhir; hanya konteks karakter (jujur, disiplin, kerja sama, kreativitas), bukan standar asesmen. Entri Pusmendik gagal fetch; tidak dianggap rujukan standar yang terbaca. Stimulus ditulis orisinal, tidak disalin dari artikel.",
+    "audit_scope": "Telaah editorial kunci dan empat opsi terhadap stimulus; tidak ada uji empiris. corrections kosong berarti tidak ada revisi pascapenulisan yang dicatat, bukan klaim tanpa kekurangan."
+  }
+]

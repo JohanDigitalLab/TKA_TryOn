@@ -1,0 +1,40 @@
+{
+  "tanggal_akses": "2026-12-01",
+  "zona_waktu": "Asia/Jakarta",
+  "sasaran": {"jenjang":"SMP","kelas":9,"theme":"Menilai dan menanggapi","topic":"Membandingkan teks"},
+  "pedoman_lokal_dibaca": [
+    {"path":"TKA_TryOn/AGENTS.md","hasil":"Pedoman Next.js dibaca; pekerjaan ini hanya data JSON dan tidak mengubah aplikasi."},
+    {"path":"TKA_TryOn/docs/materi-topik.csv","hasil":"Baris SMP,Kelas 9,Bahasa Indonesia,Menilai dan menanggapi,Membandingkan teks,Kurikulum Merdeka 2026 ditemukan."},
+    {"path":"TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json","hasil":"Skema 17 properti; opsi dan option_review berupa empat string; PG tunggal huruf, MA string huruf dipisah koma, kategori objek A–D dengan nilai label categories."},
+    {"path":"TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json","hasil":"Contoh MA dan kategori dibaca untuk konsistensi tipe nilai serta penjelasan C2 yang tidak diklaim HOTS."},
+    {"path":"TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group3.json","hasil":"Contoh MA serta kategori dibaca; komposisi kategori tidak harus 2:2."}
+  ],
+  "akses_internet": [
+    {
+      "url_diminta":"https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "url_artikel":"https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+      "judul_diterima":"Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+      "tanggal":"2026-12-01",
+      "metode":"Node fetch langsung melalui terminal; membaca title, link, dan content.rendered; permintaan kedua membersihkan tag HTML untuk membaca contoh dan pembahasan.",
+      "http_status":200,
+      "bukti_terminal":["cmd-1796109566171.txt","cmd-1796109576788.txt"],
+      "cuplikan_nyata":[
+        "Apakah manfaat makan ikan menurut infografis di atas?",
+        "Pilihan B tidak tepat karena kandungan ikan yang lebih banyak dari udang adalah Omega 3, bukan vitamin B.",
+        "Kata ‘terutama’ menunjukkan bahwa kandungan ikan akan lebih berperan dalam peningkatan gizi pada anak usia 1000 hari pertama (3 tahun), tetapi bukan berarti tidak berperan setelah anak berusia lebih dari 3 tahun.",
+        "Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia."
+      ],
+      "pemanfaatan":"Mempelajari ketelitian membedakan cakupan istilah, larangan memperluas klaim, dan alasan spesifik untuk setiap pengecoh. Prinsip dipakai antara lain pada evaluasi kata semua, pasti, dan satu-satunya. Konten ikan, pertanyaan, opsi, serta data sumber tidak dipakai ulang dalam 40 soal.",
+      "kegagalan_akses":[],
+      "batas_jujur":[
+        "Konten artikel berhasil diterima dan contoh soal beserta pembahasan teks dibaca sebelum penulisan. Gambar infografis yang ditautkan dalam HTML tidak diunduh atau diverifikasi visual.",
+        "Sumber adalah contoh asesmen umum, bukan bukti bahwa 40 butir ini telah diuji empiris pada siswa kelas IX.",
+        "Judul diterima menyebut 2024; tanggal akses 2026-12-01 tidak dianggap tanggal publikasi.",
+        "Cuplikan dicatat untuk bukti akses saja, tidak dimasukkan sebagai stimulus soal.",
+        "Tidak dilakukan pencarian kesamaan seluruh internet. Keorisinalan dijaga melalui penulisan individual baru, bukan klaim pemeriksaan plagiarisme global."
+      ]
+    }
+  ],
+  "asal_stimulus":"Seluruh 80 bacaan disusun baru secara individual untuk paket ini; nama, peristiwa, data ilustratif, serta kutipan tokoh merupakan rekaan pendidikan, bukan laporan faktual dari sumber internet atau konten lokal.",
+  "larangan_perubahan":"Tidak menyentuh aplikasi, basis data, workbook, generator lama, atau berkas lama; hanya tiga berkas baru yang diminta."
+}

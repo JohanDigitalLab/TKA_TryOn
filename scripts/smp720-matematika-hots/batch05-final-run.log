@@ -1,0 +1,75 @@
+{
+  "status": "LULUS",
+  "jumlah": 40,
+  "rentang": [
+    1721,
+    1760
+  ],
+  "hots": 30,
+  "buktiIndependen": 40,
+  "distribusi": {
+    "Mudah/PG": 6,
+    "Mudah/PGK": 2,
+    "Mudah/Kategori": 2,
+    "Sedang/PG": 12,
+    "Sedang/PGK": 4,
+    "Sedang/Kategori": 4,
+    "Sulit/PG": 6,
+    "Sulit/PGK": 2,
+    "Sulit/Kategori": 2
+  }
+}
+{
+  "status": "LULUS",
+  "soal": 40,
+  "bukti": 40,
+  "hots": 30,
+  "counts": {
+    "Mudah/PG": 6,
+    "Mudah/PGK": 2,
+    "Mudah/Kategori": 2,
+    "Sedang/PG": 12,
+    "Sedang/PGK": 4,
+    "Sedang/Kategori": 4,
+    "Sulit/PG": 6,
+    "Sulit/PGK": 2,
+    "Sulit/Kategori": 2
+  }
+}
+{
+  "status": "PASS",
+  "total": 40,
+  "evidence": 40,
+  "hots": 30,
+  "counts": {
+    "Mudah/PG": 6,
+    "Mudah/PGK": 2,
+    "Mudah/Kategori": 2,
+    "Sedang/PG": 12,
+    "Sedang/PGK": 4,
+    "Sedang/Kategori": 4,
+    "Sulit/PG": 6,
+    "Sulit/PGK": 2,
+    "Sulit/Kategori": 2
+  }
+}
+{
+  "status": "LULUS",
+  "jumlah": 120,
+  "jumlahOpsi": 480,
+  "evidence": 120,
+  "hots": 90,
+  "totalTipe": {
+    "PG": 72,
+    "PGK": 24,
+    "Kategori": 24
+  },
+  "totalLevel": {
+    "C3": 23,
+    "C2": 7,
+    "C4": 55,
+    "C5": 35
+  },
+  "sha256": "60addea51699163b6aa1520518c651770a1bc11359d68f0c08b302749cd7fda5",
+  "kesalahan": []
+}

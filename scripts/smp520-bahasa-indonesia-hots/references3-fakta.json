@@ -1,0 +1,40 @@
+{
+  "tanggal": "2026-12-01",
+  "jenjang": "SMP",
+  "kelas": 9,
+  "theme": "Menilai dan menanggapi",
+  "topic": "Fakta dan opini",
+  "panduan_dibaca": ["TKA_TryOn/AGENTS.md", "TKA_TryOn/docs/materi-topik.csv: baris SMP,Kelas 9,Bahasa Indonesia,Menilai dan menanggapi,Fakta dan opini", "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json: struktur objek awal", "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json: struktur awal serta contoh struktur PGK_MA dan PGK_KATEGORI"],
+  "batas_perubahan": "Hanya part3-fakta.json, audit3-fakta.json, dan references3-fakta.json. Tidak mengubah aplikasi, basis data, workbook, generator lama, atau berkas topik lain.",
+  "references": [
+    {
+      "url_diambil": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "url_artikel_dari_respons": "https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi",
+      "judul_dari_respons": "Contoh Soal AKM Numerasi &#038; Literasi di Asesmen Nasional 2024",
+      "tanggal_akses": "2026-12-01",
+      "http_status": 200,
+      "parent_http_status": 200,
+      "arti_parent_http_status": "Status permintaan endpoint induk yang diwajibkan, bukan klaim bahwa halaman HTML artikel dibuka secara terpisah.",
+      "status_bukti_akses": "BERHASIL_DIAMBIL_DAN_DIBACA_SEBELUM_AUTHORING",
+      "metode": "Node.js fetch langsung; respons JSON dibaca, title dan link ditampilkan, content.rendered dibersihkan dari tag HTML lalu ditampilkan di terminal. Bagian literasi ditinjau lagi melalui pembacaan artefak keluaran.",
+      "bukti_terminal": {"artifact_id": "cmd-1796107393113.txt", "hasil": "HTTP 200", "akses_selesai_sebelum": "2026-12-01T06:43:20.202Z", "pembacaan_lanjutan": "Bagian literasi fakta-opini dan evaluasi slogan dibaca dari offset 7000 sepanjang 6500 byte sebelum penulisan soal."},
+      "cuplikan_nyata": [
+        "Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia.",
+        "Pernyataan 1 dan 4 merupakan fakta karena disertai data-data berupa tingkat konsumsi ikan selama dua tahun dan potensi sumber daya ikan.",
+        "Pada teks, tidak terdapat data yang mendukung kedua pernyataan tersebut.",
+        "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar."
+      ],
+      "bagian_dibaca": "Definisi bentuk soal AKM; contoh pengelompokan fakta-opini; pembahasan pernyataan distribusi dan pengawetan ikan; evaluasi keterbatasan slogan tentang manfaat ikan. Contoh cerita tanah liat juga tampil, tetapi tidak dipakai sebagai stimulus atau isi soal.",
+      "pemanfaatan": [
+        {"prinsip": "Memeriksa apakah bukti cukup mendukung cakupan klaim, khususnya kata universal, eksklusif, dan superlatif.", "nomor_soal": [11, 12, 14, 19, 20, 26, 28, 31, 39], "penerapan": "Mengembangkan skenario baru tentang sampel kantin, eksklusivitas botol, keterlambatan, manfaat kegiatan, testimoni kursus, disiplin historis, pemeriksaan gigi, larangan ponsel, dan akses museum."},
+        {"prinsip": "Mengevaluasi inferensi dan simpulan, bukan sekadar mengidentifikasi angka atau kata penanda pendapat.", "nomor_soal": [13, 15, 16, 18, 21, 22, 23, 24, 25, 27, 29, 30, 32, 33, 34, 35, 36, 37, 38, 40], "penerapan": "Menilai indikator, pembanding, alternatif penjelasan, kontradiksi semu, perubahan metode ukur, validitas transfer, dan alasan normatif dalam stimulus individual yang seluruhnya ditulis baru."},
+        {"prinsip": "Membaca sumber secara kritis: tidak menyamakan klaim yang belum didukung dengan opini selera.", "nomor_soal": [2, 6, 9, 10, 14, 22], "penerapan": "Membedakan isi yang dapat diuji dari status verifikasinya. Jumlah kebocoran atau perbaikan meja tetap klaim faktual meskipun bukti belum lengkap; perubahan keamanan dapat diuji meskipun indikator langsungnya belum tersedia."}
+      ],
+      "catatan_kritis_sumber": "Pembahasan sumber menggolongkan pernyataan distribusi/pengawetan sebagai opini dengan menekankan ketiadaan data. Alasan itu tidak diadopsi sebagai aturan umum: ketiadaan data saja tidak mengubah klaim faktual menjadi opini. Penilaian tidak berjalan baik atau tertinggal perlu kriteria operasional dan bukti; jenis klaim serta kecukupan dukungannya harus dibedakan.",
+      "batas_akses": "Tidak membuka halaman HTML artikel secara terpisah, tidak mengikuti sumber Kemendikbud atau tautan lain, dan tidak mengunduh atau membaca gambar stimulus. Cuplikan diambil dari teks respons yang benar-benar terlihat. Angka empiris sumber tidak digunakan untuk membuktikan skenario rekaan paket ini.",
+      "kegagalan_akses": [],
+      "kejujuran_kegagalan": "Tidak ada kegagalan fetch pada permintaan sumber wajib dalam pengerjaan ini. Ada kegagalan operasional berbeda: perintah multiline awal untuk menyimpan audit mengembalikan exit code 0 tetapi tidak membuat berkas; keadaan itu diperiksa langsung dan perintah satu baris dijalankan ulang dengan keluaran TERSIMPAN. Ini tidak dilaporkan sebagai kegagalan akses internet.",
+      "orisinalitas": "Tidak menyalin stimulus, pertanyaan, pilihan, atau pembahasan sumber internet maupun isi group1/group2. Struktur berkas lama hanya dijadikan rujukan schema. Semua 40 stimulus merupakan skenario rekaan untuk latihan kelas 9."
+    }
+  ]
+}

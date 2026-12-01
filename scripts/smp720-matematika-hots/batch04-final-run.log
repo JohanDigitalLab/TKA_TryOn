@@ -1,0 +1,93 @@
+{
+  "status": "LULUS pemeriksaan struktur, konsistensi opsi, dan rekalkulasi terlampir",
+  "jumlah": 120,
+  "jumlahOpsi": 480,
+  "totalTipe": {
+    "PG": 72,
+    "PGK": 24,
+    "Kategori": 24
+  },
+  "totalLevel": {
+    "C2": 13,
+    "C3": 17,
+    "C4": 43,
+    "C5": 47
+  },
+  "hots": 90,
+  "rekalkulasi": 93,
+  "kesalahan": [],
+  "distribusi": [
+    {
+      "topik": "Sudut dan garis",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Sudut dan garis",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Sudut dan garis",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Teorema Pythagoras",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Kesebangunan dan kekongruenan",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    }
+  ]
+}

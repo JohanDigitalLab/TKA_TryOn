@@ -1,0 +1,898 @@
+[
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di meja layanan taman baca, Lala mengisi formulir anggota. Ia menuliskan nama, alamat, dan kelas pada kolom yang tersedia.",
+    "pertanyaan": "Makna kata formulir dalam bacaan tersebut adalah ....",
+    "options": [
+      "lembar isian untuk mencatat data tertentu",
+      "buku cerita tentang kegiatan anggota",
+      "kartu penunjuk letak rak bacaan",
+      "daftar harga buku yang dijual"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan kegiatan Lala setelah menerima lembar tersebut.",
+    "pembahasan": "Formulir merupakan lembar isian. Kegiatan menuliskan nama, alamat, dan kelas menunjukkan bahwa lembar itu digunakan untuk mencatat data anggota.",
+    "strategy": "Hubungkan kata yang ditanyakan dengan tindakan tokoh sesudahnya.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pameran hasil karya kelas VI terbuka untuk umum. Orang tua, warga sekitar, dan siswa sekolah lain boleh datang melihatnya.",
+    "pertanyaan": "Kata umum pada pengumuman itu bermakna ....",
+    "options": [
+      "khusus untuk keluarga pembuat karya",
+      "dapat diikuti berbagai anggota masyarakat",
+      "wajib dihadiri seluruh penduduk",
+      "hanya ditujukan kepada siswa kelas VI"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Daftar pengunjung tidak terbatas pada warga sekolah.",
+    "pembahasan": "Terbuka untuk umum berarti berbagai anggota masyarakat boleh berkunjung. Kata boleh tidak berarti semua orang wajib hadir.",
+    "strategy": "Cocokkan batas peserta dalam kalimat pertama dengan contoh pengunjung pada kalimat kedua.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebelum pulang, petugas mencatat jumlah pengunjung perpustakaan hari itu. Catatan harian tersebut disimpan sebagai arsip agar dapat diperiksa kembali.",
+    "pertanyaan": "Makna arsip dalam bacaan adalah ....",
+    "options": [
+      "perlengkapan untuk membersihkan ruangan",
+      "undangan untuk menghadiri pertemuan",
+      "dokumen yang disimpan sebagai bahan catatan",
+      "bacaan yang harus dihafalkan pengunjung"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Untuk apa catatan itu disimpan?",
+    "pembahasan": "Arsip ialah dokumen yang disimpan agar informasinya dapat digunakan atau diperiksa kembali. Dalam bacaan, dokumen itu berupa catatan jumlah pengunjung.",
+    "strategy": "Gunakan keterangan tujuan penyimpanan untuk menentukan makna istilah.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rafi selalu membantu teman yang kesulitan membawa buku. Teman-temannya mengenal Rafi sebagai anak yang ringan tangan.",
+    "pertanyaan": "Ungkapan ringan tangan pada bacaan berarti ....",
+    "options": [
+      "tangannya tidak kuat mengangkat barang",
+      "mudah menjatuhkan barang bawaan",
+      "sering menggerakkan tangan ketika bicara",
+      "suka memberikan bantuan kepada orang lain"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Gunakan tindakan Rafi sebagai petunjuk, bukan berat tangannya.",
+    "pembahasan": "Dalam konteks membantu membawa buku, ringan tangan berarti suka menolong. Ungkapan itu tidak menjelaskan ukuran atau kekuatan tangan Rafi.",
+    "strategy": "Tentukan makna ungkapan berdasarkan perilaku yang diceritakan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di taman sekolah terdapat banyak jenis tanaman. Guru meminta siswa mengamati bunga, batang, dan daunnya tanpa memetik bagian tanaman.",
+    "pertanyaan": "Kata mengamati paling tepat berarti ....",
+    "options": [
+      "memperhatikan dengan saksama",
+      "memindahkan ke tempat lain",
+      "mengumpulkan sebanyak mungkin",
+      "menggambar berdasarkan ingatan"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Siswa perlu memperhatikan bagian tanaman yang ada di hadapannya.",
+    "pembahasan": "Mengamati berarti memperhatikan dengan saksama. Siswa dapat mengamati tanpa memetik, memindahkan, atau menggambar tanaman.",
+    "strategy": "Bedakan kegiatan memperhatikan objek dari kegiatan mengubah atau memindahkannya.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dina menemukan kata yang belum dipahaminya dalam cerita. Ia membuka kamus untuk mencari arti kata tersebut.",
+    "pertanyaan": "Kamus yang digunakan Dina merupakan ....",
+    "options": [
+      "kumpulan jadwal kegiatan sekolah",
+      "buku yang memuat kata beserta penjelasan maknanya",
+      "buku untuk mencatat uang belanja",
+      "kumpulan gambar tanpa penjelasan"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan informasi yang ingin ditemukan Dina.",
+    "pembahasan": "Kamus memuat kata beserta keterangan, termasuk maknanya. Karena Dina ingin mengetahui arti kata, kamus menjadi rujukan yang sesuai.",
+    "strategy": "Hubungkan nama sumber informasi dengan kegunaannya.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sekolah mengadakan kerja bakti membersihkan halaman. Semua peserta diminta bergotong royong agar pekerjaan cepat selesai dan beban tidak ditanggung satu orang.",
+    "pertanyaan": "Pilih semua penjelasan yang sesuai dengan makna bergotong royong dalam bacaan.",
+    "options": [
+      "Mengerjakan kegiatan bersama-sama.",
+      "Membiarkan seorang teman menyelesaikan seluruh pekerjaan.",
+      "Saling membantu menyelesaikan pekerjaan.",
+      "Berlomba agar pekerjaan teman menjadi lebih berat."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Perhatikan hubungan antara bekerja bersama dan pembagian beban.",
+    "pembahasan": "Bergotong royong berarti bekerja bersama dan saling membantu. Membebankan semuanya kepada satu orang atau memberatkan teman bertentangan dengan makna tersebut.",
+    "strategy": "Uji setiap pilihan terhadap dua petunjuk: kebersamaan dan saling membantu.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Pada kemasan keripik tertulis, 'Simpan dalam wadah kedap udara setelah kemasan dibuka.' Tutup wadah harus rapat agar udara dari luar tidak mudah masuk dan keripik tetap renyah.",
+    "pertanyaan": "Pilih semua pernyataan yang menjelaskan makna kedap udara sesuai petunjuk itu.",
+    "options": [
+      "Wadah harus dibiarkan terbuka lebar.",
+      "Wadah menghalangi udara luar masuk.",
+      "Wadah selalu terbuat dari bahan kaca.",
+      "Wadah tertutup rapat sehingga udara tidak mudah masuk."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Istilah tersebut menjelaskan keadaan penutup, bukan bahan wadah.",
+    "pembahasan": "Kedap udara berarti tidak mudah dimasuki udara. Kerapatan tutup mendukung makna ini, tetapi bacaan tidak mensyaratkan wadah berbahan kaca.",
+    "strategy": "Pisahkan sifat yang dijelaskan istilah dari bahan benda yang tidak disebutkan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Guru menjelaskan bahwa kata panas dapat menunjuk suhu yang tinggi atau menggambarkan keadaan lain secara kiasan. Bacalah pemakaian kata panas pada empat kalimat berikut.",
+    "pertanyaan": "Kelompokkan makna kata panas pada setiap kalimat ke dalam kategori Harfiah atau Kiasan.",
+    "options": [
+      "Sup itu masih panas setelah diangkat dari kompor.",
+      "Suasana rapat menjadi panas setelah kedua kelompok saling menyalahkan.",
+      "Hatinya panas mendengar ejekan terhadap sahabatnya.",
+      "Persaingan merebut juara kelas makin panas menjelang ujian akhir."
+    ],
+    "categories": [
+      "Harfiah",
+      "Kiasan"
+    ],
+    "answers": [
+      "Harfiah",
+      "Kiasan",
+      "Kiasan",
+      "Kiasan"
+    ],
+    "clue": "Makna harfiah berkaitan dengan suhu nyata suatu benda.",
+    "pembahasan": "Panas pada sup menunjukkan suhu tinggi. Panas pada rapat, hati, dan persaingan menggambarkan ketegangan, kemarahan, atau persaingan yang makin sengit, bukan suhu nyata.",
+    "strategy": "Tanyakan apakah panas dapat diukur sebagai suhu pada objek yang disebutkan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Ketika menyusun laporan kegiatan, Nisa memeriksa arti istilah yang sering digunakan di sekolah. Ia ingin memastikan penjelasan setiap istilah tepat.",
+    "pertanyaan": "Tentukan apakah penjelasan istilah pada setiap pilihan Tepat atau Tidak Tepat.",
+    "options": [
+      "Jadwal adalah daftar waktu pelaksanaan kegiatan.",
+      "Peserta adalah orang yang mengikuti suatu kegiatan.",
+      "Pengumuman adalah pemberitahuan kepada orang banyak.",
+      "Pendaftaran adalah kegiatan menilai hasil akhir perlombaan."
+    ],
+    "categories": [
+      "Tepat",
+      "Tidak Tepat"
+    ],
+    "answers": [
+      "Tepat",
+      "Tepat",
+      "Tepat",
+      "Tidak Tepat"
+    ],
+    "clue": "Bedakan proses mencatat keikutsertaan dengan proses menilai hasil.",
+    "pembahasan": "Jadwal memuat waktu kegiatan, peserta mengikuti kegiatan, dan pengumuman menyampaikan pemberitahuan. Pendaftaran berkaitan dengan pencatatan untuk ikut, bukan penilaian hasil lomba.",
+    "strategy": "Cocokkan setiap istilah dengan fungsi dasarnya dalam kegiatan sekolah.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tim majalah sekolah mewawancarai pembuat gerabah. Percakapan direkam, kemudian seluruh ucapan narasumber dituliskan sebelum bagian penting dipilih untuk artikel. Hasil tulisan lengkap itu disebut transkrip wawancara.",
+    "pertanyaan": "Makna transkrip pada proses tersebut adalah ....",
+    "options": [
+      "daftar pertanyaan yang belum diajukan",
+      "ringkasan pendapat penulis tentang gerabah",
+      "salinan tertulis dari tuturan yang direkam",
+      "izin untuk menerbitkan foto narasumber"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Perhatikan perubahan bentuk dari rekaman menjadi tulisan lengkap.",
+    "pembahasan": "Transkrip ialah salinan tertulis dari tuturan. Teks menyebut seluruh ucapan dituliskan sebelum dilakukan pemilihan bagian penting, sehingga transkrip bukan ringkasan.",
+    "strategy": "Urutkan tahapan pekerjaan dan tentukan hasil tahap yang diberi nama.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Saat menyusun kamus kecil bahasa daerah, kelompok Seno mendapati satu sebutan tumbuhan memiliki dua arti. Mereka tidak langsung memasukkannya. Kelompok itu melakukan verifikasi dengan bertanya kepada dua penutur setempat dan mencocokkannya dengan buku rujukan.",
+    "pertanyaan": "Istilah verifikasi dalam kegiatan itu berarti ....",
+    "options": [
+      "mengganti semua kata daerah dengan kata asing",
+      "menambah jumlah halaman tanpa memeriksa isinya",
+      "menghapus informasi yang belum disukai kelompok",
+      "memeriksa kebenaran informasi melalui sumber pendukung"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Mengapa mereka bertanya lagi dan membuka buku rujukan?",
+    "pembahasan": "Verifikasi adalah pemeriksaan kebenaran informasi. Kelompok Seno memakai penutur dan buku rujukan untuk memastikan arti, bukan sekadar memperbanyak isi kamus.",
+    "strategy": "Cari tujuan bersama dari beberapa tindakan pemeriksaan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di pojok kelas, setiap kelompok dapat menyumbangkan bacaan. Buku dari Raka menjadi jembatan bagi teman-temannya untuk mengenal kehidupan nelayan yang belum pernah mereka saksikan sendiri.",
+    "pertanyaan": "Kata jembatan pada bacaan tersebut bermakna ....",
+    "options": [
+      "sarana penghubung untuk memperoleh pemahaman baru",
+      "bangunan yang melintasi sungai di kampung nelayan",
+      "tempat menyimpan buku agar tidak terkena air",
+      "batas yang menghalangi pembaca mengenal kehidupan lain"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Buku menghubungkan pengalaman pembaca dengan kehidupan yang belum dikenalnya.",
+    "pembahasan": "Jembatan digunakan secara kiasan untuk menyebut sarana penghubung. Buku mengantarkan pembaca memahami kehidupan nelayan, bukan menjadi bangunan penyeberangan.",
+    "strategy": "Tentukan dua hal yang dihubungkan oleh benda yang disebut sebagai jembatan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Poster pameran mencantumkan tulisan 'Karya autentik siswa kelas VI'. Panitia memastikan setiap karya dibuat sendiri oleh siswa, bukan hasil menyalin karya orang lain lalu mengganti nama pembuatnya.",
+    "pertanyaan": "Makna autentik yang paling sesuai dengan poster adalah ....",
+    "options": [
+      "mahal karena memakai bahan langka",
+      "asli dan benar-benar berasal dari pembuatnya",
+      "sama bentuknya dengan karya yang sudah terkenal",
+      "berusia lama dan disimpan di museum"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Fokuskan pada asal karya, bukan harga atau usianya.",
+    "pembahasan": "Autentik berarti asli atau dapat dipercaya keasliannya. Penjelasan panitia menekankan bahwa siswa benar-benar membuat karyanya sendiri.",
+    "strategy": "Gunakan kalimat penjelas untuk membatasi makna kata sifat.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam pengumuman kunjungan museum, tercantum bahwa pendamping wajib hadir pada pengarahan. Bagi siswa, mengikuti lomba menggambar setelah kunjungan bersifat opsional; siswa yang tidak ikut boleh langsung pulang bersama pendamping.",
+    "pertanyaan": "Makna opsional pada pengumuman tersebut adalah ....",
+    "options": [
+      "harus dikerjakan sebelum kunjungan",
+      "hanya dapat dilakukan oleh pendamping",
+      "dapat dipilih untuk diikuti atau tidak",
+      "dibatalkan bagi semua peserta kunjungan"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Bandingkan kewajiban hadir dengan kebebasan mengikuti lomba.",
+    "pembahasan": "Opsional berarti bersifat pilihan, tidak wajib. Adanya izin pulang bagi siswa yang tidak ikut menunjukkan bahwa lomba boleh diikuti atau ditinggalkan.",
+    "strategy": "Manfaatkan pertentangan makna antara wajib dan istilah yang ditanyakan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Warung Bu Rini pernah sepi karena jalan di depannya diperbaiki. Setelah jalan dibuka kembali, pembeli berdatangan dan usahanya mulai berbuah. Ia kini dapat menyisihkan uang untuk membeli rak baru.",
+    "pertanyaan": "Kata berbuah pada cerita tersebut mengandung makna ....",
+    "options": [
+      "beralih menjadi toko yang menjual buah",
+      "menghasilkan tanaman di sekitar warung",
+      "mendapat hadiah rak tanpa melakukan usaha",
+      "mulai memberikan hasil yang menguntungkan"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Perhatikan perubahan jumlah pembeli dan kemampuan menyisihkan uang.",
+    "pembahasan": "Berbuah bermakna kiasan menghasilkan sesuatu. Dalam cerita, hasil itu berupa keuntungan usaha yang memungkinkan Bu Rini menabung untuk membeli rak.",
+    "strategy": "Cari hasil nyata yang muncul setelah ungkapan kiasan digunakan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petugas bank sampah menimbang botol plastik sebelum mencatatnya. Sementara itu, ketua kelas menimbang usul teman-temannya sebelum memilih tempat kegiatan. Kedua kegiatan itu tidak menggunakan makna kata yang sama.",
+    "pertanyaan": "Makna menimbang dalam kalimat tentang ketua kelas adalah ....",
+    "options": [
+      "mempertimbangkan dengan cermat sebelum memutuskan",
+      "mengukur berat usul memakai alat ukur",
+      "menghitung banyaknya huruf dalam usul",
+      "menolak seluruh usul tanpa mendengarkannya"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Usul merupakan gagasan, bukan benda yang dapat diletakkan di timbangan.",
+    "pembahasan": "Menimbang usul berarti mempertimbangkan gagasan sebelum mengambil keputusan. Berbeda dari menimbang botol, kegiatan ini tidak mengukur berat secara fisik.",
+    "strategy": "Bandingkan jenis objek yang mengikuti kata berpolisemi.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panitia menerbitkan panduan lomba dalam bentuk digital. Peserta mengunduh berkasnya dari laman sekolah, lalu membacanya melalui telepon genggam atau komputer tanpa menerima buku cetak.",
+    "pertanyaan": "Istilah digital pada bacaan merujuk pada panduan yang ....",
+    "options": [
+      "selalu dibacakan langsung oleh panitia",
+      "disajikan sebagai berkas elektronik untuk diakses dengan perangkat",
+      "ditulis tangan lalu ditempel di pintu kelas",
+      "hanya boleh dibaca ketika perangkat tidak menyala"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan bentuk panduan dan alat untuk membacanya.",
+    "pembahasan": "Dalam konteks ini, digital berarti panduan disajikan sebagai berkas elektronik. Pengunduhan dan penggunaan perangkat membedakannya dari panduan cetak atau tulisan tangan.",
+    "strategy": "Satukan petunjuk bentuk berkas, cara memperoleh, dan alat pembaca.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebelum pentas, pelatih berkata, 'Kekompakan adalah kunci keberhasilan kalian.' Para pemain kemudian berlatih saling mendengarkan agar suara dan gerak mereka selaras.",
+    "pertanyaan": "Makna kunci pada perkataan pelatih adalah ....",
+    "options": [
+      "alat untuk membuka ruang latihan",
+      "rahasia yang tidak boleh diketahui pemain",
+      "faktor penting yang menentukan tercapainya tujuan",
+      "tanda bahwa semua latihan telah berakhir"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Pelatih menjelaskan hal yang sangat menentukan keberhasilan pentas.",
+    "pembahasan": "Kunci digunakan secara kiasan sebagai faktor penentu. Kekompakan dianggap penting agar pentas berhasil, sehingga pemain melatih keselarasan suara dan gerak.",
+    "strategy": "Ganti kata kiasan dengan penjelasan fungsi yang masuk akal dalam kalimat.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk mengetahui jenis bacaan yang disukai, pengurus perpustakaan membagikan pertanyaan kepada 120 siswa. Jawaban dikumpulkan dan dihitung sebagai bahan memilih buku baru. Kegiatan itu disebut survei minat baca.",
+    "pertanyaan": "Makna survei dalam bacaan adalah ....",
+    "options": [
+      "perlombaan membaca dengan batas waktu tertentu",
+      "penjualan buku berdasarkan harga termurah",
+      "pemeriksaan kesehatan mata semua pengunjung",
+      "pengumpulan informasi dari sejumlah orang tentang suatu hal"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Apa tujuan membagikan pertanyaan dan mengolah jawabannya?",
+    "pembahasan": "Survei merupakan kegiatan mengumpulkan informasi dari sejumlah orang. Dalam teks, informasi berupa kesukaan bacaan digunakan sebagai bahan memilih buku baru.",
+    "strategy": "Identifikasi sumber informasi, cara pengumpulan, dan tujuan kegiatan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Mira ingin segera mencetak poster, tetapi judul acara belum disepakati. Kakaknya mengingatkan, 'Jangan mendahului keputusan bersama. Kita perlu menahan diri sampai rapat selesai.' Mira pun menyimpan rancangan posternya dahulu.",
+    "pertanyaan": "Ungkapan menahan diri dalam bacaan berarti ....",
+    "options": [
+      "mengendalikan keinginan untuk segera bertindak",
+      "mengikat tubuh agar tidak dapat bergerak",
+      "menyembunyikan rancangan supaya tidak dilihat siapa pun",
+      "membatalkan semua rencana kegiatan secara tetap"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Mira tidak membuang rancangannya; ia menunggu keputusan.",
+    "pembahasan": "Menahan diri berarti mengendalikan dorongan untuk bertindak. Mira menunda pencetakan sampai judul disepakati, bukan membatalkan kegiatan atau menahan tubuhnya.",
+    "strategy": "Tentukan dorongan tokoh dan tindakan yang ditundanya.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pemandu menjelaskan bahwa hutan di bukit menjadi habitat burung rangkong. Di sana burung tersebut menemukan makanan, tempat bersarang, serta ruang untuk berkembang biak.",
+    "pertanyaan": "Istilah habitat dalam penjelasan itu bermakna ....",
+    "options": [
+      "tempat memajang hewan yang sudah diawetkan",
+      "lingkungan tempat makhluk hidup tinggal secara alami",
+      "jalur khusus untuk mengangkut hasil hutan",
+      "alat untuk menghitung jumlah burung"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Makanan dan tempat bersarang merupakan bagian dari lingkungan hidup burung.",
+    "pembahasan": "Habitat adalah lingkungan tempat makhluk hidup tinggal secara alami. Hutan mendukung kebutuhan rangkong untuk makan, bersarang, dan berkembang biak.",
+    "strategy": "Hubungkan istilah dengan kebutuhan hidup yang dijelaskan sesudahnya.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Warga menghidupkan kembali permainan tradisional yang jarang dimainkan. Anak-anak belajar aturannya dari orang tua, lalu memainkannya rutin setiap akhir pekan. Upaya pelestarian itu membuat permainan tidak berhenti sebagai pajangan di sudut balai warga.",
+    "pertanyaan": "Pilih semua penjelasan makna pelestarian yang didukung bacaan.",
+    "options": [
+      "Usaha menjaga permainan agar tetap dikenal dan dilakukan.",
+      "Tindakan melarang orang muda mempelajari permainan lama.",
+      "Kegiatan mengganti seluruh aturan permainan dengan permainan lain.",
+      "Upaya meneruskan pengetahuan permainan kepada generasi berikutnya."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "clue": "Perhatikan pewarisan pengetahuan dan penggunaan permainan secara nyata.",
+    "pembahasan": "Pelestarian tampak pada usaha mengenalkan, mewariskan, dan terus memainkan permainan. Pelarangan belajar atau penggantian seluruh aturan tidak menjaga keberlanjutan permainan tersebut.",
+    "strategy": "Cari pilihan yang mempertahankan keberadaan dan keberlanjutan objek yang dilestarikan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Farel menjadi buah bibir setelah menolong anak yang terpisah dari keluarganya di pasar. Di sekolah, banyak orang membicarakan ketenangannya ketika meminta bantuan petugas. Farel tetap rendah hati dan tidak merasa lebih hebat daripada teman-temannya.",
+    "pertanyaan": "Pilih semua penjelasan ungkapan yang tepat berdasarkan cerita.",
+    "options": [
+      "Buah bibir berarti makanan yang dibawa Farel dari pasar.",
+      "Buah bibir berarti bahan pembicaraan banyak orang.",
+      "Rendah hati berarti tidak menyombongkan kelebihan diri.",
+      "Rendah hati berarti tidak sanggup melakukan pertolongan."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Satu ungkapan berkaitan dengan pembicaraan orang, satu lagi dengan sikap Farel.",
+    "pembahasan": "Buah bibir berarti menjadi bahan pembicaraan, sedangkan rendah hati berarti tidak sombong. Keberhasilan menolong tidak membuat Farel merasa lebih unggul.",
+    "strategy": "Pasangkan masing-masing ungkapan dengan bukti yang berbeda di dalam cerita.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pusat kegiatan belajar menyediakan layanan inklusif. Anak yang menggunakan kursi roda dapat masuk melalui jalur landai. Petunjuk kegiatan juga tersedia dalam tulisan besar, dan pendamping membantu peserta yang membutuhkan penjelasan tambahan.",
+    "pertanyaan": "Pilih semua penjelasan yang sesuai dengan makna inklusif dalam bacaan.",
+    "options": [
+      "Layanan mengupayakan agar peserta dengan kebutuhan berbeda dapat ikut.",
+      "Layanan hanya menerima anak yang dapat melakukan semua kegiatan tanpa bantuan.",
+      "Layanan mengharuskan setiap peserta menggunakan kursi roda.",
+      "Layanan membuka kesempatan berpartisipasi dengan dukungan yang diperlukan."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "clue": "Dukungan berbeda diberikan agar kesempatan mengikuti kegiatan tetap terbuka.",
+    "pembahasan": "Inklusif berarti mengikutsertakan berbagai peserta tanpa mengabaikan perbedaan kebutuhan. Jalur landai, tulisan besar, dan pendamping merupakan dukungan agar mereka dapat berpartisipasi.",
+    "strategy": "Simpulkan tujuan bersama dari beberapa bentuk fasilitas yang berbeda.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Dalam laporan kebun sekolah tertulis, 'Program ini berkelanjutan.' Seusai panen pertama, siswa menyiapkan bibit baru. Setiap angkatan juga menyerahkan catatan perawatan kepada adik kelas agar kebun terus dikelola.",
+    "pertanyaan": "Pilih semua pernyataan yang menjelaskan istilah berkelanjutan sesuai laporan.",
+    "options": [
+      "Program selesai untuk selamanya setelah panen pertama.",
+      "Kegiatan diteruskan dari satu masa ke masa berikutnya.",
+      "Pelaksanaan program memiliki upaya menjaga keberlangsungannya.",
+      "Seluruh pekerjaan harus dilakukan pada satu hari tanpa istirahat."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "clue": "Bibit baru dan catatan perawatan menghubungkan kegiatan sekarang dengan kegiatan berikutnya.",
+    "pembahasan": "Berkelanjutan berarti terus berlanjut dan dijaga kelangsungannya. Penyiapan bibit serta penyerahan catatan memungkinkan pengelolaan diteruskan, bukan bekerja tanpa jeda dalam sehari.",
+    "strategy": "Bedakan kesinambungan antarmasa dari pekerjaan terus-menerus tanpa istirahat.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Di kebun percobaan, siswa menemukan akar pohon merusak pot. Saat berdiskusi, guru mengatakan bahwa akar masalahnya ialah ukuran pot yang terlalu kecil. Kata akar dapat dipakai secara harfiah maupun kiasan.",
+    "pertanyaan": "Kelompokkan pemakaian kata akar pada setiap pilihan sebagai Harfiah atau Kiasan.",
+    "options": [
+      "Akar tanaman menyerap air dari tanah.",
+      "Petugas memotong akar yang menembus saluran air.",
+      "Akar perselisihan itu adalah pembagian tugas yang tidak jelas.",
+      "Bibit tersebut memiliki akar yang bercabang banyak."
+    ],
+    "categories": [
+      "Harfiah",
+      "Kiasan"
+    ],
+    "answers": [
+      "Harfiah",
+      "Harfiah",
+      "Kiasan",
+      "Harfiah"
+    ],
+    "clue": "Akar sebagai bagian tumbuhan berbeda dari akar sebagai penyebab dasar.",
+    "pembahasan": "A, B, dan D menyebut bagian tumbuhan yang nyata. Pada C, akar berarti penyebab dasar munculnya perselisihan, bukan bagian tanaman.",
+    "strategy": "Periksa apakah kata akar menunjuk organ tumbuhan atau penyebab suatu keadaan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Papan layanan perpustakaan mencatat 80 kunjungan minggu lalu dan 105 kunjungan minggu ini. Petugas menyebutnya peningkatan kunjungan. Perpustakaan juga memperluas akses bacaan dengan membuka layanan peminjaman ke dusun yang jauh.",
+    "pertanyaan": "Nilailah penjelasan istilah berikut sebagai Sesuai atau Tidak Sesuai dengan bacaan.",
+    "options": [
+      "Peningkatan berarti jumlah kunjungan bertambah dibandingkan sebelumnya.",
+      "Akses bacaan berarti kesempatan untuk memperoleh atau menggunakan bacaan.",
+      "Peningkatan berarti jumlah kunjungan selalu sama setiap minggu.",
+      "Memperluas akses berarti membatasi peminjaman hanya untuk warga dekat perpustakaan."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak Sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Sesuai",
+      "Tidak Sesuai",
+      "Tidak Sesuai"
+    ],
+    "clue": "Bandingkan dua jumlah kunjungan dan perhatikan warga yang dijangkau layanan baru.",
+    "pembahasan": "Kunjungan bertambah dari 80 menjadi 105, sehingga peningkatan berarti pertambahan. Akses berkaitan dengan kesempatan mendapat bacaan; layanan ke dusun jauh memperluas, bukan membatasi, kesempatan itu.",
+    "strategy": "Uji istilah pertama dengan perubahan data dan istilah kedua dengan jangkauan layanan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Ketua kelompok mengatakan bahwa pendapat teman-temannya akan ditampung sebelum rapat. Pada saat yang sama, petugas menampung air hujan dalam drum. Makna ditampung atau menampung bergantung pada hal yang diterima.",
+    "pertanyaan": "Tentukan apakah pemakaian kata tampung dalam setiap kalimat bermakna Harfiah atau Kiasan.",
+    "options": [
+      "Wadah di bawah talang menampung air yang menetes.",
+      "Redaksi majalah menampung gagasan siswa untuk edisi berikutnya.",
+      "Kotak saran daring menampung keluhan pembaca tentang layanan.",
+      "Sekretaris menampung aspirasi anggota sebagai bahan pembahasan."
+    ],
+    "categories": [
+      "Harfiah",
+      "Kiasan"
+    ],
+    "answers": [
+      "Harfiah",
+      "Kiasan",
+      "Kiasan",
+      "Kiasan"
+    ],
+    "clue": "Bedakan menerima benda cair dalam wadah dari menerima pikiran atau tanggapan.",
+    "pembahasan": "A menyatakan air benar-benar masuk ke wadah. B, C, dan D menyatakan penerimaan gagasan, keluhan, atau aspirasi untuk dipertimbangkan, bukan pengisian benda fisik ke wadah.",
+    "strategy": "Perhatikan objek kata tampung dan tentukan apakah objek tersebut bersifat fisik atau abstrak.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sinta menyunting laporan kelompok. Ia menemukan kalimat 'Alur cerita pertunjukan itu runtut' dan 'Usulan panggung baru masih mentah karena belum dilengkapi ukuran serta biaya.' Ia memeriksa penjelasan kedua kata tersebut.",
+    "pertanyaan": "Kategorikan penjelasan berikut sebagai Tepat atau Tidak Tepat menurut konteks laporan.",
+    "options": [
+      "Runtut berarti peristiwa diceritakan dengan urutan yang teratur.",
+      "Mentah berarti usulan belum cukup dipersiapkan untuk dilaksanakan.",
+      "Runtut berarti seluruh peristiwa terjadi pada waktu yang sama.",
+      "Mentah berarti bahan makanan dalam usulan belum dimasak."
+    ],
+    "categories": [
+      "Tepat",
+      "Tidak Tepat"
+    ],
+    "answers": [
+      "Tepat",
+      "Tepat",
+      "Tidak Tepat",
+      "Tidak Tepat"
+    ],
+    "clue": "Objek yang dibahas adalah alur cerita dan usulan, bukan bahan pangan.",
+    "pembahasan": "Runtut menunjukkan urutan yang teratur. Mentah pada usulan bermakna belum matang persiapannya, terlihat dari belum adanya ukuran dan biaya. Peristiwa serentak dan bahan belum dimasak tidak sesuai konteks.",
+    "strategy": "Batasi arti kata berdasarkan benda atau gagasan yang diterangkannya.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sanggar desa dahulu hanya memajang alat musik lama dalam lemari. Tahun ini, warga mengundang pemain senior mengajar anak-anak, memperbaiki alat yang rusak, dan mengadakan latihan rutin. Dalam laporannya, pengurus menyebut kegiatan ini sebagai revitalisasi, bukan sekadar penyimpanan benda lama.",
+    "pertanyaan": "Makna revitalisasi yang paling tepat berdasarkan keseluruhan kegiatan sanggar adalah ....",
+    "options": [
+      "menghidupkan kembali kegiatan budaya agar berfungsi dan digunakan oleh masyarakat",
+      "mengunci seluruh alat lama agar tidak pernah tersentuh pengunjung",
+      "mengganti semua musik setempat dengan pertunjukan dari luar desa",
+      "menambah usia benda dengan mencatat tahun pembuatannya"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Padukan perbaikan benda, pewarisan keterampilan, dan latihan rutin.",
+    "pembahasan": "Revitalisasi berarti menghidupkan atau menggiatkan kembali. Perbaikan alat saja belum mewakili seluruh teks; pengajaran dan latihan membuat kegiatan bermusik kembali berfungsi dalam kehidupan warga.",
+    "strategy": "Cari makna yang menaungi semua tindakan dan membedakannya dari sekadar penyimpanan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bu Ratna menyebut perpustakaan sebagai ruang yang menjembatani generasi. Bukan hanya karena anak dan orang tua datang ke gedung yang sama. Dalam kegiatan bulanannya, warga lanjut usia menceritakan sejarah kampung, sedangkan siswa membantu mereka mencari foto lama melalui perangkat digital. Keduanya bergantian menjadi pihak yang belajar.",
+    "pertanyaan": "Makna menjembatani generasi yang paling utuh dalam bacaan ialah ....",
+    "options": [
+      "menempatkan semua kelompok usia di sebuah ruangan tanpa kegiatan bersama",
+      "menghubungkan kelompok usia berbeda melalui pertukaran pengalaman dan pengetahuan",
+      "mengalihkan seluruh pengetahuan warga lanjut usia kepada siswa tanpa timbal balik",
+      "menggantikan cerita warga lanjut usia dengan informasi digital sepenuhnya"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Perhatikan penolakan terhadap sekadar hadir bersama dan keterangan bergantian belajar.",
+    "pembahasan": "Menjembatani generasi berarti membangun hubungan antarkelompok usia. Teks menekankan pertukaran dua arah: warga berbagi sejarah, siswa berbagi keterampilan digital. Kehadiran bersama atau pengajaran searah belum menangkap keseluruhan makna.",
+    "strategy": "Gabungkan penjelasan pembatas dengan contoh hubungan timbal balik.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Laporan panitia menyatakan bahwa pengelolaan dana pentas dilakukan secara transparan. Uang tidak dipajang di meja kaca. Sebaliknya, rincian pemasukan, bukti belanja, dan sisa dana dapat diperiksa semua anggota. Ketika ada angka yang belum jelas, bendahara menjelaskannya dalam rapat.",
+    "pertanyaan": "Makna transparan dalam laporan tersebut adalah ....",
+    "options": [
+      "seluruh uang disimpan dalam wadah yang tembus pandang",
+      "semua anggota bebas mengambil dana tanpa pencatatan",
+      "pengelolaan terbuka untuk diketahui dan diperiksa dengan informasi yang jelas",
+      "laporan cukup disampaikan secara lisan tanpa bukti belanja"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Yang dapat dilihat bersama adalah informasi pengelolaan, bukan uang melalui kaca.",
+    "pembahasan": "Transparan bermakna terbuka dalam pengelolaan. Akses pada rincian, bukti, dan penjelasan memungkinkan anggota memeriksa penggunaan dana. Keterbukaan itu tidak menghapus pencatatan ataupun aturan penggunaan uang.",
+    "strategy": "Bedakan makna fisik dari makna pengelolaan, lalu padukan bukti akses dan pertanggungjawaban.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Peta jalur aman sudah ditempel di tiap kelas, tetapi latihan evakuasi tetap diadakan. Siswa berlatih menuju titik kumpul, petugas memeriksa jalur yang terhalang, dan guru mendata kebutuhan bantuan. Kepala sekolah menyebut semuanya sebagai mitigasi, meskipun bencana belum terjadi.",
+    "pertanyaan": "Penjelasan istilah mitigasi yang sesuai dengan gabungan informasi itu adalah ....",
+    "options": [
+      "pemberian ganti rugi setelah semua kerusakan dihitung",
+      "perkiraan waktu terjadinya bencana secara pasti",
+      "jaminan bahwa sekolah tidak mungkin terkena bencana",
+      "upaya mengurangi risiko dan dampak bencana melalui persiapan"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Kegiatan dilakukan sebelum bencana untuk memperkecil bahaya, bukan meramalkan kepastian.",
+    "pembahasan": "Mitigasi merupakan upaya mengurangi risiko atau dampak bencana. Peta, latihan, pemeriksaan jalur, dan pendataan bantuan membangun kesiapan; kegiatan itu tidak menjamin bencana mustahil terjadi.",
+    "strategy": "Gabungkan waktu pelaksanaan dan fungsi berbagai tindakan pencegahan dampak.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua kelompok berbeda pendapat tentang penggunaan halaman sekolah. Guru meminta mereka mencari titik temu. Mereka tidak harus memiliki usul yang sama sejak awal: kelompok pertama tetap dapat berkebun, sementara kelompok kedua memperoleh tempat membaca dengan membagi halaman menjadi dua bagian.",
+    "pertanyaan": "Makna titik temu berdasarkan proses penyelesaian tersebut adalah ....",
+    "options": [
+      "kesepakatan yang dapat diterima kedua pihak dengan menyesuaikan kebutuhan",
+      "tempat kedua kelompok pertama kali berjumpa di halaman",
+      "keputusan untuk menjalankan seluruh keinginan kelompok pertama saja",
+      "kewajiban menghapus semua perbedaan pendapat sebelum berbicara"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Kedua kebutuhan tetap memperoleh ruang meskipun usul awal berbeda.",
+    "pembahasan": "Titik temu bermakna bagian kesepakatan yang mempertemukan kepentingan berbeda. Pembagian halaman mengakomodasi kedua kebutuhan tanpa mensyaratkan usul awal identik atau kemenangan satu pihak.",
+    "strategy": "Bandingkan kepentingan awal dengan hasil akhir untuk menemukan hubungan yang dibangun ungkapan.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Seusai mendapat banyak pujian, tim majalah ingin mencetak edisi baru dua kali lebih tebal. Namun, biaya kertas naik dan tulisan yang telah diperiksa baru cukup untuk ukuran biasa. Pembina berpesan, 'Tetaplah berpijak pada kenyataan. Pujian adalah penyemangat, bukan tambahan anggaran atau naskah siap terbit.'",
+    "pertanyaan": "Makna berpijak pada kenyataan yang paling sesuai dengan pesan pembina adalah ....",
+    "options": [
+      "menolak semua pujian agar tim tidak mengingat keberhasilannya",
+      "menyusun keputusan berdasarkan kemampuan dan keadaan yang benar-benar tersedia",
+      "mempertahankan ukuran majalah yang sama untuk selamanya",
+      "menentukan ketebalan majalah hanya dari banyaknya pujian pembaca"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Padukan kendala biaya dan kesiapan tulisan dengan fungsi pujian.",
+    "pembahasan": "Berpijak pada kenyataan berarti menjadikan keadaan nyata sebagai dasar keputusan. Tim perlu memperhitungkan anggaran dan naskah yang siap, bukan menganggap pujian sebagai pengganti keduanya. Pesan itu tidak melarang pengembangan selamanya.",
+    "strategy": "Tentukan sumber pertimbangan yang disarankan dan yang ditolak oleh pembicara.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya?"
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Program kebun tidak hanya menyediakan bibit. Penjaga sekolah berbagi cara merawat tanah, kantin menyediakan sisa sayur untuk kompos, siswa mencatat pertumbuhan, dan orang tua membantu saat libur. Kepala sekolah menyebut hubungan saling mendukung itu sebagai ekosistem belajar. Ia tidak sedang mengelompokkan makhluk hidup di kebun.",
+    "pertanyaan": "Pilih semua penjelasan makna ekosistem belajar yang didukung oleh keseluruhan bacaan.",
+    "options": [
+      "Jaringan pihak dan sumber daya yang saling mendukung berlangsungnya pembelajaran.",
+      "Daftar seluruh jenis tanaman dan hewan yang ditemukan di tanah kebun.",
+      "Hubungan kerja sama yang membuat berbagai lingkungan ikut mendukung proses belajar siswa.",
+      "Sistem yang mengharuskan semua kegiatan belajar dilakukan oleh penjaga sekolah saja."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Istilah dipakai meluas untuk hubungan pendukung pembelajaran, bukan klasifikasi kehidupan di kebun.",
+    "pembahasan": "Ekosistem belajar menunjuk keterkaitan berbagai pihak dan sumber daya yang menopang pembelajaran. Peran penjaga, kantin, siswa, dan orang tua saling melengkapi. Maknanya tidak terbatas pada makhluk hidup atau satu pelaksana.",
+    "strategy": "Kenali perluasan makna istilah dengan memadukan semua peran dan kalimat pembatasnya.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua kelas bekerja sama membuat buku audio. Kelas VI-A memiliki penulis cerita, tetapi kekurangan pembaca yang lancar. Kelas VI-B memiliki pembaca yang baik, tetapi belum memiliki naskah. Setelah tugas dipadukan, keduanya menyelesaikan buku audio yang tidak berhasil mereka buat sendiri. Guru menyebut kerja sama itu sebagai sinergi.",
+    "pertanyaan": "Pilih semua pernyataan yang tepat menjelaskan makna sinergi dalam peristiwa tersebut.",
+    "options": [
+      "Kedua kelas cukup bekerja terpisah tanpa saling menggunakan hasil pekerjaan.",
+      "Kemampuan berbeda dipadukan sehingga saling melengkapi untuk mencapai hasil bersama.",
+      "Setiap kelas wajib memiliki keterampilan yang sama sebelum boleh bekerja sama.",
+      "Kerja sama memberi hasil yang sebelumnya tidak tercapai oleh masing-masing kelas sendiri."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Perhatikan kekurangan masing-masing kelas dan perubahan hasil setelah mereka bekerja bersama.",
+    "pembahasan": "Sinergi tampak ketika kemampuan menulis dan membaca dipadukan sehingga menghasilkan buku audio. Unsur saling melengkapi dan hasil bersama membedakannya dari sekadar bekerja terpisah atau memiliki kemampuan identik.",
+    "strategy": "Bandingkan kemampuan dan hasil sebelum serta sesudah penggabungan kerja.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dalam rapat, pembina meminta tim menajamkan laporan. Ia tidak meminta mereka memakai alat pemotong, melainkan memperjelas temuan tentang penyebab berkurangnya pengunjung. Kata tajam dan bentuk turunannya dapat menyatakan sifat fisik atau ketelitian pikiran dan pembahasan.",
+    "pertanyaan": "Kategorikan makna kata tajam atau turunannya pada setiap kalimat sebagai Harfiah atau Kiasan.",
+    "options": [
+      "Pertanyaan Naya menajamkan pembahasan karena menyoroti data yang sebelumnya terlewat.",
+      "Ujung alat ukir dibuat tajam agar mudah membentuk kayu.",
+      "Pengamatan tajam petugas menemukan perbedaan kecil pada kedua catatan.",
+      "Perbandingan beberapa sumber mempertajam analisis penyebab turunnya kunjungan."
+    ],
+    "categories": [
+      "Harfiah",
+      "Kiasan"
+    ],
+    "answers": [
+      "Kiasan",
+      "Harfiah",
+      "Kiasan",
+      "Kiasan"
+    ],
+    "clue": "Tentukan apakah ketajaman terkait sisi benda atau kemampuan membedakan dan memperjelas informasi.",
+    "pembahasan": "B menyebut ujung benda yang dapat mengukir kayu. A dan D menyatakan pembahasan atau analisis makin terarah, sedangkan C menunjukkan kecermatan pengamatan. Ketiganya bukan sifat sisi benda.",
+    "strategy": "Telusuri akibat yang ditimbulkan: memotong bahan atau meningkatkan kejelasan pemikiran.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Makna kata dan istilah",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bu Lestari mengatakan bahwa rencana perpustakaan bergerak harus adaptif. Saat hujan, layanan dipindah ke balai warga tanpa mengurangi kesempatan meminjam. Jadwal juga disesuaikan dengan waktu pulang anak-anak. Tujuan memperluas akses bacaan tetap dipertahankan meskipun cara pelaksanaannya berubah.",
+    "pertanyaan": "Nilailah penafsiran istilah adaptif berikut sebagai Didukung atau Tidak Didukung oleh bacaan.",
+    "options": [
+      "Mampu menyesuaikan cara pelaksanaan dengan perubahan keadaan.",
+      "Harus mengganti tujuan program setiap kali cuaca berubah.",
+      "Dapat mengubah jadwal atau tempat agar tujuan layanan tetap tercapai.",
+      "Berarti menolak seluruh perubahan karena rencana awal sudah dibuat."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak Didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Tidak Didukung",
+      "Didukung",
+      "Tidak Didukung"
+    ],
+    "clue": "Pisahkan bagian yang berubah, yaitu cara, dari bagian yang dipertahankan, yaitu tujuan.",
+    "pembahasan": "Adaptif berarti mampu menyesuaikan diri dengan keadaan. Tempat dan jadwal berubah agar akses bacaan tetap terjaga. Teks tidak mendukung perubahan tujuan setiap kali ada kendala ataupun penolakan semua perubahan.",
+    "strategy": "Padukan dua contoh penyesuaian dengan pernyataan tentang tujuan yang tetap.",
+    "check": "Apakah arti pilihanmu cocok ketika dimasukkan kembali ke kalimat dan sesuai konteks, bukan hanya mirip bunyinya? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "id": "03",
+  "url": "https://www.ruangguru.com/blog/contoh-soal-akm-literasi-smp",
+  "provenance": [
+    {
+      "file": "references1.json",
+      "pointer": "/1/url"
+    }
+  ],
+  "requested_at": "2026-12-01T11:19:34.692Z",
+  "method": "Node fetch GET, redirect follow, timeout 45 detik; tanpa bypass TLS",
+  "http_status": 404,
+  "success": false,
+  "examples_read": false,
+  "status_text": "",
+  "final_url": "https://www.ruangguru.com/blog/contoh-soal-akm-literasi-smp",
+  "redirected": false,
+  "headers": {
+    "cache-control": "max-age=0",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Tue, 01 Dec 2026 11:19:35 GMT",
+    "eo-cache-status": "MISS",
+    "eo-log-uuid": "10224187078014458247",
+    "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+    "link": "<https://www.ruangguru.com/blog/wp-json/>; rel=\"https://api.w.org/\"",
+    "server": "envoy",
+    "x-envoy-upstream-service-time": "48",
+    "x-powered-by": "PHP/8.2.35"
+  },
+  "body": {
+    "artifact": "reference-evidence-final/03-body.html",
+    "bytes": 74426,
+    "sha256": "f7607a57ad6428d9e48a9448254cfde2746cbce7e8560cf4d51afc468e7639ac"
+  },
+  "extracted_text": {
+    "artifact": "reference-evidence-final/03-text.txt",
+    "sha256": "d9a681d0754d96d18c7acafc21633010016d0c1a44a533c3ff11b938cb3d2743",
+    "characters": 2134
+  },
+  "candidate_passages": [],
+  "completed_at": "2026-12-01T11:19:35.288Z"
+}

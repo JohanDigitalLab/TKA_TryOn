@@ -1,0 +1,1186 @@
+[
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Label paket benih: Simpan amplop yang belum dibuka di tempat kering. Setelah dibuka, lipat bagian atas amplop dan tuliskan tanggal pembukaan. Jangan mencampur benih dari amplop berbeda.\nSari baru membuka satu amplop untuk kegiatan kelas.",
+    "pertanyaan": "Apa tindakan Sari setelah mengambil sebagian benih?",
+    "options": [
+      "Mencampur sisanya dengan benih lain.",
+      "Melipat amplop dan menulis tanggal pembukaan.",
+      "Merendam amplop dalam air.",
+      "Membuang amplop beserta sisa benih."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Terapkan petunjuk sesudah amplop dibuka.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; prosedur langsung diterapkan pada satu keadaan.",
+    "pembahasan": "Amplop sudah dibuka sehingga bagian atas perlu dilipat dan tanggal pembukaan dicatat.",
+    "option_review": [
+      "Pencampuran justru dilarang.",
+      "Kedua tindakan sesuai petunjuk setelah pembukaan.",
+      "Perendaman tidak diminta dan bertentangan dengan penyimpanan kering.",
+      "Benih sisa tidak diperintahkan dibuang."
+    ],
+    "telaah_hots": "Tidak ada konflik syarat atau penilaian alternatif kompleks; C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kartu layanan ruang dengar: Pengguna mengambil nomor, memilih rekaman pada katalog, lalu menyerahkan nomor dan kode rekaman kepada petugas. Headset dipasang setelah petugas menyalakan perangkat.\nRaka sudah mengambil nomor dan memilih rekaman sejarah kota.",
+    "pertanyaan": "Langkah berikutnya yang sesuai ialah ...",
+    "options": [
+      "Langsung memasang headset.",
+      "Menyalakan perangkat tanpa petugas.",
+      "Mengambil nomor kedua.",
+      "Menyerahkan nomor dan kode rekaman kepada petugas."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Lanjutkan urutan setelah pemilihan rekaman.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; melanjutkan urutan prosedural eksplisit.",
+    "pembahasan": "Setelah memilih rekaman, pengguna menyerahkan nomor dan kode kepada petugas.",
+    "option_review": [
+      "Pemasangan headset dilakukan setelah perangkat dinyalakan petugas.",
+      "Petugas yang menyalakan perangkat.",
+      "Nomor kedua tidak diperlukan.",
+      "Ini tahap yang tepat sesudah pemilihan rekaman."
+    ],
+    "telaah_hots": "Satu urutan langsung cukup untuk menyelesaikan soal; C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pesan pelatih drama: Saat menanggapi latihan teman, sebutkan bagian yang sudah jelas, lalu berikan satu saran dengan bahasa sopan. Hindari menilai sifat pribadi pemain.\nDina mendengar suara Bimo jelas, tetapi akhir kalimatnya terlalu cepat.",
+    "pertanyaan": "Tanggapan yang mengikuti pesan pelatih adalah ...",
+    "options": [
+      "Suaramu sudah jelas; coba perlambat akhir kalimat agar lebih mudah diikuti.",
+      "Kamu memang selalu ceroboh.",
+      "Jelek sekali, ulangi semuanya!",
+      "Aku tidak mau memberi saran apa pun."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Cari apresiasi diikuti saran tentang penampilan, bukan sifat.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; pola tanggapan eksplisit diterapkan langsung.",
+    "pembahasan": "A menyebut kekuatan suara dan memberi saran konkret secara sopan.",
+    "option_review": [
+      "Apresiasi dan saran sama-sama hadir.",
+      "Menyerang sifat pribadi, bukan latihan.",
+      "Tidak menyebut bagian yang jelas dan bahasanya kasar.",
+      "Tidak memenuhi permintaan pemberian saran."
+    ],
+    "telaah_hots": "Tidak diperlukan penimbangan batas yang saling bertentangan; C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petunjuk jurnal pengamatan awan: Catat waktu, gambarkan bentuk yang terlihat, dan gunakan kata perkiraan jika belum yakin jenis awannya. Jangan mengubah pengamatan menjadi ramalan cuaca.\nNuri melihat awan berlapis pukul 09.00, tetapi belum mengenali jenisnya.",
+    "pertanyaan": "Catatan yang paling sesuai ialah ...",
+    "options": [
+      "Besok pasti hujan deras.",
+      "Awan ini tentu jenis yang paling berbahaya.",
+      "Pukul 09.00 tampak awan berlapis; jenisnya diperkirakan stratus.",
+      "Langit indah sehingga waktu tidak perlu dicatat."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Pertahankan waktu, bentuk, dan penanda ketidakpastian.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; menggunakan format pencatatan yang sudah tersedia.",
+    "pembahasan": "C mencatat waktu dan bentuk serta menandai jenis awan sebagai perkiraan.",
+    "option_review": [
+      "Ramalan cuaca dilarang oleh petunjuk.",
+      "Kepastian dan bahaya tidak didukung pengamatan.",
+      "Semua unsur pencatatan yang diminta tersedia.",
+      "Waktu tetap wajib dicatat."
+    ],
+    "telaah_hots": "Penerapan format tunggal berada pada C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pengumuman pertukaran kartu pos: Tulis nama panggilan di bagian depan. Alamat lengkap hanya ditulis pada amplop yang diserahkan kepada koordinator, bukan pada papan pamer.\nLani ingin memajang kartu pos buatannya.",
+    "pertanyaan": "Apa yang sebaiknya ia tulis pada kartu yang dipajang?",
+    "options": [
+      "Alamat lengkap keluarganya.",
+      "Nama panggilannya.",
+      "Nomor rumah seluruh peserta.",
+      "Salinan alamat pada amplop."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bedakan informasi kartu pamer dan amplop.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; memindahkan ketentuan identitas ke satu contoh.",
+    "pembahasan": "Nama panggilan ditempatkan di bagian depan, sedangkan alamat lengkap dibatasi pada amplop.",
+    "option_review": [
+      "Alamat lengkap tidak untuk papan pamer.",
+      "Nama panggilan memang diizinkan pada bagian depan.",
+      "Alamat peserta lain tidak diminta dan bukan untuk dipamerkan.",
+      "Menyalin alamat ke kartu melanggar pemisahan informasi."
+    ],
+    "telaah_hots": "Kasus tidak mempunyai konflik tujuan yang perlu dianalisis; C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan perawatan papan lukis: Bersihkan debu memakai kain kering yang lembut. Jika ada noda yang tidak terangkat, laporkan kepada pengelola; jangan menggosok dengan benda tajam.\nDebu menutupi papan milik kelompok Arga.",
+    "pertanyaan": "Tindakan awal Arga yang sesuai ialah ...",
+    "options": [
+      "Mengikis papan dengan penggaris logam.",
+      "Menuangkan cat di atas debu.",
+      "Mencuci seluruh papan di selokan.",
+      "Menyeka debu dengan kain kering yang lembut."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Gunakan prosedur khusus untuk debu.",
+    "estimate_minutes": 1,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; memilih tindakan langsung dari petunjuk.",
+    "pembahasan": "Masalahnya debu, sehingga kain kering lembut merupakan alat yang ditetapkan.",
+    "option_review": [
+      "Benda tajam dilarang.",
+      "Menutup debu dengan cat bukan langkah pembersihan.",
+      "Pencucian di selokan tidak dianjurkan.",
+      "Sesuai bahan dan cara yang diminta."
+    ],
+    "telaah_hots": "Penerapan prosedur sederhana, bukan analisis; C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Panduan wawancara perajin: Mintalah izin sebelum merekam. Ajukan pertanyaan satu per satu dan beri narasumber waktu menjawab. Setelah selesai, ucapkan terima kasih.\nKelompok Nesa akan mewawancarai pembuat anyaman.",
+    "pertanyaan": "Pilih semua tindakan yang sesuai dengan panduan.",
+    "options": [
+      "Meminta izin sebelum menekan tombol rekam.",
+      "Memotong jawaban agar semua pertanyaan cepat selesai.",
+      "Memberi kesempatan narasumber menyelesaikan jawaban.",
+      "Merekam diam-diam supaya jawaban alami."
+    ],
+    "kunci": "A,C",
+    "categories": [],
+    "clue": "Perhatikan izin dan kesempatan menjawab.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; dua tindakan merupakan penerapan langsung.",
+    "pembahasan": "Izin rekaman dan waktu menjawab diwajibkan; memotong atau merekam diam-diam bertentangan dengan panduan.",
+    "option_review": [
+      "Menjaga urutan izin sebelum rekaman.",
+      "Menghilangkan waktu menjawab yang harus diberikan.",
+      "Menerapkan penghormatan terhadap giliran narasumber.",
+      "Mengabaikan izin yang diwajibkan."
+    ],
+    "telaah_hots": "Jawaban majemuk tidak otomatis HOTS; tuntutan tetap C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Selebaran kelas kaligrafi: Bawa pensil, gunakan alas meja, dan tulis nama pada sudut belakang karya. Tinta hanya digunakan setelah rancangan pensil selesai.\nFadil baru akan membuat rancangan pertamanya.",
+    "pertanyaan": "Pilih semua tindakan yang mengikuti selebaran.",
+    "options": [
+      "Menyiapkan pensil.",
+      "Memasang alas meja.",
+      "Menuliskan nama di sudut belakang karya.",
+      "Memulai dengan tinta sebelum membuat rancangan."
+    ],
+    "kunci": "A,B,C",
+    "categories": [],
+    "clue": "Pisahkan perlengkapan awal dari tahap penggunaan tinta.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; menerapkan daftar kegiatan eksplisit.",
+    "pembahasan": "Pensil, alas, dan penamaan karya sesuai panduan. Tinta menunggu rancangan selesai.",
+    "option_review": [
+      "Pensil merupakan perlengkapan yang diminta.",
+      "Alas meja diwajibkan.",
+      "Lokasi penulisan nama sesuai petunjuk.",
+      "Urutan penggunaan tinta dibalik."
+    ],
+    "telaah_hots": "Tiga jawaban benar tidak menambah kedalaman kognitif; C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Kartu peminjaman kostum: Kostum dikembalikan dalam tas bernomor yang sama. Lepaskan aksesori buatan sendiri sebelum pengembalian. Laporkan kancing yang lepas kepada petugas.\nRini selesai memakai kostum nomor 17.",
+    "pertanyaan": "Kategorikan tindakan Rini sebagai Sesuai atau Tidak sesuai.",
+    "options": [
+      "Mengembalikan kostum dalam tas nomor 17.",
+      "Melepaskan pita tambahan buatannya sendiri.",
+      "Melaporkan kancing yang lepas.",
+      "Mengganti tasnya dengan tas nomor 8 tanpa izin."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Sesuai",
+      "C": "Sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Cocokkan nomor tas dan kewajiban sebelum pengembalian.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; klasifikasi penerapan aturan langsung.",
+    "pembahasan": "Nomor tas harus sama, tambahan pribadi dilepas, dan kerusakan dilaporkan.",
+    "option_review": [
+      "Nomornya sesuai kostum.",
+      "Pita pribadi termasuk aksesori buatan sendiri.",
+      "Kancing lepas memang perlu dilaporkan.",
+      "Tas berbeda nomor tidak memenuhi ketentuan."
+    ],
+    "telaah_hots": "Rasio 3:1 tidak mengubah penerapan sederhana menjadi HOTS."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pesan pemandu tur audio: Berjalanlah mengikuti tanda panah. Berhenti di titik bernomor untuk mendengar rekaman. Jika ingin bertanya, catat pertanyaan dan sampaikan pada akhir tur.\nEvan sedang mengikuti tur pertama.",
+    "pertanyaan": "Kategorikan tindakan berikut berdasarkan pesan pemandu.",
+    "options": [
+      "Berjalan melawan tanda panah agar cepat selesai.",
+      "Berhenti di titik bernomor untuk mendengar rekaman.",
+      "Menyela setiap rekaman untuk bertanya kepada pemandu.",
+      "Mengabaikan semua titik dengar dan keluar melalui pintu staf."
+    ],
+    "kunci": {
+      "A": "Tidak sesuai",
+      "B": "Sesuai",
+      "C": "Tidak sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Periksa arah, tempat berhenti, dan waktu bertanya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C3",
+    "bukti_hots": "Bukan HOTS; mencocokkan tindakan dengan tiga petunjuk langsung.",
+    "pembahasan": "Hanya berhenti di titik bernomor mengikuti pesan. Pertanyaan disimpan sampai akhir dan rute mengikuti panah.",
+    "option_review": [
+      "Arah berlawanan melanggar rute.",
+      "Titik bernomor memang tempat mendengar.",
+      "Waktu bertanya seharusnya pada akhir tur.",
+      "Mengabaikan titik dan memakai pintu staf bukan rute yang ditetapkan."
+    ],
+    "telaah_hots": "Kategori 1:3 tetap mengukur C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pedoman buletin: Nama pelapor dirahasiakan kecuali ia memberi izin tertulis. Keluhan boleh diterbitkan setelah fakta diperiksa, tetapi informasi yang dapat menunjuk pelapor tetap dihapus.\nKasus baru: Pemeriksaan membuktikan keran lantai dua rusak. Pelapor menolak namanya dimuat. Draf menyebut 'satu-satunya penjaga laboratorium malam' sebagai sumber, tanpa menulis nama.",
+    "pertanyaan": "Revisi penerbitan yang paling dapat dipertanggungjawabkan ialah ...",
+    "options": [
+      "Menerbitkan draf karena tanpa nama pasti anonim.",
+      "Menghapus seluruh berita meskipun kerusakan telah terverifikasi.",
+      "Memuat fakta keran rusak sambil menghapus penanda jabatan unik pelapor.",
+      "Memuat nama pelapor karena fakta keluhannya benar."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Identitas dapat terbuka melalui ciri unik, bukan hanya nama.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi kompromi antara verifikasi kepentingan publik dan kerahasiaan, termasuk identitas tidak langsung.",
+    "pembahasan": "Verifikasi membolehkan publikasi fakta, tetapi jabatan tunggal tetap menunjuk orang tertentu. C mempertahankan berita tanpa melanggar batas identitas.",
+    "option_review": [
+      "Jabatan unik masih dapat mengidentifikasi pelapor.",
+      "Membuang fakta terverifikasi tidak diperlukan untuk melindungi identitas.",
+      "Menjaga dua syarat sekaligus: fakta diperiksa dan identitas tidak ditunjukkan.",
+      "Kebenaran keluhan tidak menggantikan izin tertulis."
+    ],
+    "telaah_hots": "Transfer ke identitas tidak langsung menuntut evaluasi batas perlindungan; bukan sekadar menghapus nama secara C3."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panduan pemilihan ruang: Jalur keluar harus bebas. Ruang alternatif boleh dipakai jika kapasitasnya cukup dan semua peserta dapat mengaksesnya. Kegiatan tidak harus menunggu aula utama tersedia.\nKasus: Aula utama terhalang material renovasi. Ruang atas cukup luas tetapi hanya bertangga, sementara seorang peserta memakai kursi roda. Ruang bawah muat 18 orang; peserta berjumlah 24. Dua sesi di ruang bawah dapat diadakan, masing-masing 12 orang, dengan materi yang sama.",
+    "pertanyaan": "Usulan terbaik berdasarkan batas dalam panduan adalah ...",
+    "options": [
+      "Mengadakan dua sesi setara di ruang bawah.",
+      "Memakai aula dan meminta peserta melewati material.",
+      "Memakai ruang atas karena kapasitas satu-satunya ukuran.",
+      "Memaksakan 24 orang di ruang bawah agar cukup satu sesi."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Uji akses, kapasitas, dan kemungkinan mengubah pembagian peserta.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi alternatif ruang yang masing-masing memiliki hambatan dan mengenali pembagian sesi sebagai pemenuhan gabungan syarat.",
+    "pembahasan": "Dua sesi memenuhi kapasitas dan akses tanpa mengandalkan aula berbahaya. Materi yang sama menjaga kesetaraan kegiatan.",
+    "option_review": [
+      "Setiap sesi berisi 12, di bawah kapasitas 18, dan dapat diakses seluruh peserta.",
+      "Jalur keluar terhalang melanggar syarat keselamatan.",
+      "Tangga mengabaikan akses peserta berkursi roda.",
+      "Jumlah 24 melampaui kapasitas 18."
+    ],
+    "telaah_hots": "Siswa menimbang tiga kendala dan perubahan format, bukan hanya memilih ruang yang disebut tersedia."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Esai singkat pengelola kebun: Penghematan air bukan berarti membiarkan tanaman layu. Siram berdasarkan kelembapan tanah, bukan kalender semata. Penampung hujan harus tertutup agar tidak menjadi tempat berkembang biak nyamuk.\nKasus: Klub ingin menghentikan penyiraman setiap Jumat. Pada Jumat ini tanah kering dan tanaman mulai layu, sedangkan tong hujan terbuka berisi air.",
+    "pertanyaan": "Penyesuaian program yang paling sesuai dengan gagasan esai adalah ...",
+    "options": [
+      "Tetap tidak menyiram karena Jumat harus bebas air.",
+      "Menggunakan air tampungan secukupnya sesuai kebutuhan tanah dan menutup tong setelahnya.",
+      "Membuang semua air hujan lalu menyiram tanpa batas.",
+      "Menutup tong dan membiarkan tanaman layu untuk membuktikan penghematan."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bedakan tujuan hemat air dari larangan menyiram secara mutlak.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menilai benturan jadwal kampanye dengan kebutuhan nyata dan risiko penampungan terbuka.",
+    "pembahasan": "B menghemat berdasarkan kebutuhan, tidak membiarkan layu, serta mengatasi penampung terbuka. Kalender bukan alasan mengabaikan kondisi tanah.",
+    "option_review": [
+      "Mengutamakan kalender yang justru dibatasi oleh esai.",
+      "Menggabungkan penyiraman berbasis kondisi dan pengamanan tong.",
+      "Pemborosan air tidak mendukung penghematan.",
+      "Menangani tong saja mengabaikan kebutuhan tanaman."
+    ],
+    "telaah_hots": "Dua tujuan lingkungan harus dipertahankan ketika slogan jadwal gagal pada kasus baru; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Surat pembaca: Kritik menu kantin hendaknya menyebut pengalaman yang bisa diperiksa. Satu pengalaman tidak mewakili semua pembeli. Sebelum meminta menu dihapus, kumpulkan tanggapan dari pembeli pada waktu yang berbeda.\nKasus: Damar menerima sup dingin sekali pada jam hampir tutup. Ia hendak menulis 'Semua sup selalu dingin; hapus menu itu.'\n",
+    "pertanyaan": "Perbaikan langkah Damar yang paling kuat adalah ...",
+    "options": [
+      "Mengganti kata semua dengan pasti agar lebih tegas.",
+      "Menanyakan hanya kepada teman yang juga tidak suka sup.",
+      "Langsung meminta penghapusan menu karena satu kejadian cukup.",
+      "Melaporkan waktu kejadian dan meminta pengumpulan tanggapan lintas waktu sebelum menilai penghapusan."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Batasi klaim pada pengalaman dan perbaiki cakupan bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi generalisasi serta memilih prosedur bukti yang mengatasi bias waktu dan selera.",
+    "pembahasan": "D menjaga keluhan yang sah tanpa menjadikannya klaim universal. Penghapusan memerlukan tanggapan pada berbagai waktu.",
+    "option_review": [
+      "Kata pasti tetap membuat klaim tanpa bukti cukup.",
+      "Pemilihan teman yang tidak suka sup menghasilkan bukti bias.",
+      "Mengabaikan batas satu pengalaman.",
+      "Membatasi laporan dan memperluas bukti sesuai tujuan surat."
+    ],
+    "telaah_hots": "Siswa menilai mutu pengumpulan bukti untuk keputusan baru, bukan mengulang larangan generalisasi saja."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dialog latihan teater:\nMira: 'Perubahan naskah boleh untuk kebutuhan pemain, asalkan konflik utama tidak hilang.'\nSutradara: 'Benar. Tokoh boleh berganti latar pekerjaan, tetapi keputusan sulit dan akibatnya harus tetap terbaca.'\nKasus: Naskah awal berkisah tentang penjaga mercusuar yang harus memilih menyelamatkan kapal atau melindungi rahasia keluarganya. Pentas sekolah tidak memiliki properti laut.",
+    "pertanyaan": "Adaptasi paling sejalan dengan dialog ialah ...",
+    "options": [
+      "Mengganti tokoh menjadi penjaga stasiun yang harus memberi peringatan kecelakaan meskipun rahasia keluarganya terbuka.",
+      "Mengganti seluruh konflik dengan tokoh membeli tiket tanpa hambatan.",
+      "Menghapus akibat keputusan agar cerita selalu menyenangkan.",
+      "Mempertahankan laut tetapi menghilangkan pilihan sulit tokoh."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Pertahankan struktur dilema, bukan benda panggungnya.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis unsur esensial konflik dan memindahkannya ke latar baru tanpa mempertahankan unsur permukaan.",
+    "pembahasan": "A mengubah latar tetapi menjaga pertentangan antara keselamatan orang lain dan rahasia keluarga beserta konsekuensinya.",
+    "option_review": [
+      "Dilema moral dan akibat tetap ada meskipun pekerjaan berganti.",
+      "Tidak ada lagi dua kepentingan yang bertentangan.",
+      "Hilangnya akibat melanggar unsur yang harus dipertahankan.",
+      "Kesamaan latar tidak menebus hilangnya konflik utama."
+    ],
+    "telaah_hots": "Transfer struktur naratif memerlukan analisis esensi versus atribut; bukan substitusi nama sederhana."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ringkasan panduan peta warga: Rute terpendek belum tentu paling aman. Untuk kegiatan anak, hindari penyeberangan tanpa pendamping dan pilih jalan yang dapat dilalui seluruh anggota.\nKasus: Rute P sepanjang 400 meter melewati jalan besar tanpa pendamping. Rute Q sepanjang 600 meter memiliki pendamping di penyeberangan, tetapi trotoarnya sedang ditutup sehingga seorang anggota dengan kruk tidak dapat lewat. Rute R sepanjang 800 meter tidak perlu menyeberang dan jalurnya rata serta terbuka.",
+    "pertanyaan": "Pilihan rute yang dapat dipertanggungjawabkan adalah ...",
+    "options": [
+      "P, sebab jarak paling pendek menghapus semua risiko.",
+      "Q, sebab adanya pendamping sudah memenuhi seluruh syarat.",
+      "R, sebab keselamatan penyeberangan dan akses semua anggota sama-sama terpenuhi.",
+      "P, asalkan anggota berkruk berjalan paling belakang."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Satu kelebihan tidak membatalkan kendala lainnya.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menguji tiga alternatif pada dua batas wajib ketika tujuan jarak pendek bertentangan dengan keamanan dan akses.",
+    "pembahasan": "R lebih jauh tetapi tidak memiliki risiko penyeberangan dan dapat dilalui seluruh kelompok. P dan Q masing-masing gagal pada syarat wajib.",
+    "option_review": [
+      "Jarak pendek tidak mengatasi penyeberangan tanpa pendamping.",
+      "Pendamping tidak membuka trotoar yang tertutup.",
+      "Memenuhi kedua batas meskipun bukan yang terpendek.",
+      "Posisi berjalan tidak menyediakan pendamping penyeberangan."
+    ],
+    "telaah_hots": "Evaluasi memakai batas bersamaan dan menolak kompensasi yang tidak relevan; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pedoman koleksi sejarah lisan: Rekaman asli disimpan tanpa perubahan. Versi pamer boleh dipersingkat jika penghilangan bagian tidak membalik maksud narasumber. Bagian yang tidak terdengar ditandai, bukan ditebak.\nKasus: Narasumber berkata, 'Saya tidak menolak pasar baru, tetapi jalur pejalan kaki harus tetap ada.' Draf pamer hanya memuat 'Saya ... menolak pasar baru'.\n",
+    "pertanyaan": "Keputusan penyuntingan yang paling tepat adalah ...",
+    "options": [
+      "Menerima draf karena tanda titik-titik membolehkan semua pemotongan.",
+      "Mengembalikan penyangkalan dan syarat jalur pejalan kaki pada versi pamer serta menyimpan rekaman asli utuh.",
+      "Menghapus rekaman asli setelah draf selesai.",
+      "Menebak kata tambahan agar narasumber terdengar lebih marah."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Periksa apakah pemotongan membalik posisi pembicara.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi dampak penghilangan negasi dan syarat pada makna, lalu membedakan arsip asli dari versi pamer.",
+    "pembahasan": "Draf membalik sikap bersyarat menjadi penolakan. B memulihkan maksud sambil menaati kewajiban arsip asli.",
+    "option_review": [
+      "Tanda penghilangan tidak membenarkan pembalikan makna.",
+      "Memulihkan sikap dan syarat serta menjaga arsip.",
+      "Bertentangan dengan kewajiban penyimpanan rekaman asli.",
+      "Penebakan dan pengubahan emosi bukan penyuntingan yang sah."
+    ],
+    "telaah_hots": "Siswa menilai konsekuensi semantik penyuntingan dalam dua fungsi dokumen; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Resensi buku anak: Karya yang baik untuk pembaca pemula tidak harus bebas kata baru. Kata baru dapat dipertahankan bila konteks membantu makna; istilah yang menentukan alur tetapi tidak terbantu konteks perlu dijelaskan.\nKasus: Buku yang akan dipakai adik kelas memuat kata 'berkilau' dalam kalimat 'permukaan sendok memantulkan cahaya, berkilau di bawah lampu'. Kata 'karantina' menjadi alasan tokoh tidak boleh keluar, tetapi tidak dijelaskan di bagian mana pun.",
+    "pertanyaan": "Saran penyuntingan yang paling sesuai adalah ...",
+    "options": [
+      "Menghapus semua kata baru tanpa melihat fungsinya.",
+      "Membiarkan semua istilah karena kamus selalu tersedia.",
+      "Menjelaskan berkilau saja dan menghapus alasan tokoh tidak boleh keluar.",
+      "Mempertahankan berkilau dan memberi penjelasan kontekstual untuk karantina."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Bedakan kata yang terbantu konteks dari istilah penentu alur.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis fungsi dua kosakata berdasarkan dukungan konteks dan kepentingannya bagi pemahaman alur.",
+    "pembahasan": "Berkilau terbantu gambaran pantulan cahaya. Karantina menentukan tindakan tokoh tanpa dukungan makna sehingga perlu penjelasan.",
+    "option_review": [
+      "Mengabaikan manfaat konteks dan kesempatan belajar kata baru.",
+      "Tidak mengatasi hambatan istilah penting yang tak dijelaskan.",
+      "Menangani kata yang sudah terbantu sambil merusak sebab dalam alur.",
+      "Memberi perlakuan berbeda berdasarkan dua kriteria yang relevan."
+    ],
+    "telaah_hots": "Pengambilan keputusan bergantung pada hubungan konteks dan fungsi kata, bukan daftar kata sulit saja."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Memo pengelolaan donasi: Bantuan mengikuti kebutuhan penerima, bukan sekadar barang yang tersedia. Barang layak tetapi tidak dibutuhkan dapat dialihkan setelah penerima memberi persetujuan. Barang rusak tidak dihitung sebagai bantuan.\nKasus: Pos belajar membutuhkan lampu. Donatur mengirim novel layak baca dan dua lampu rusak. Perpustakaan tetangga memerlukan novel, tetapi pos belajar belum dimintai persetujuan pengalihan.",
+    "pertanyaan": "Langkah pengurus yang paling sesuai adalah ...",
+    "options": [
+      "Mencatat lampu rusak sebagai pemenuhan kebutuhan.",
+      "Langsung mengalihkan novel karena perpustakaan pasti lebih berhak.",
+      "Memisahkan lampu rusak, meminta persetujuan pengalihan novel, dan tetap mencari lampu layak.",
+      "Memaksa pos belajar menerima novel sebagai pengganti lampu."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Uji kelayakan, kebutuhan, dan kewenangan pengalihan secara terpisah.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi tiga batas distribusi ketika barang tersedia tidak cocok dengan kebutuhan.",
+    "pembahasan": "Lampu rusak tidak memenuhi kebutuhan. Novel dapat dialihkan hanya setelah persetujuan, sementara kebutuhan lampu tetap belum selesai.",
+    "option_review": [
+      "Barang rusak tidak boleh dihitung sebagai bantuan.",
+      "Kebutuhan perpustakaan tidak menghapus syarat persetujuan.",
+      "Menangani kelayakan, izin, dan kebutuhan yang belum terpenuhi.",
+      "Memaksakan barang mengabaikan prinsip kebutuhan penerima."
+    ],
+    "telaah_hots": "Siswa tidak cukup memilih barang layak; ia harus menilai status kebutuhan dan hak pengalihan sekaligus."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Petikan fabel: Burung pipit mengajak kura-kura menyeberangi rawa dengan terbang. Kura-kura menolak, lalu mengusulkan jembatan ranting yang dapat dipakai keduanya. Mereka sepakat bahwa bantuan harus cocok dengan kemampuan penerima, bukan hanya mudah bagi pemberi.\nKasus: Kelompok belajar membagikan penjelasan hanya lewat rekaman suara. Satu anggota sulit mendengar tetapi dapat membaca, sedangkan anggota lain terbantu oleh audio.",
+    "pertanyaan": "Penerapan nilai fabel yang paling tepat adalah ...",
+    "options": [
+      "Menyediakan transkrip bersama rekaman agar kedua kebutuhan terlayani.",
+      "Meminta anggota yang sulit mendengar berusaha lebih keras tanpa dukungan.",
+      "Menghapus semua rekaman meskipun sebagian anggota membutuhkannya.",
+      "Memilih bentuk yang paling cepat dibuat ketua saja."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Cari dukungan yang tidak mengorbankan kebutuhan salah satu pihak.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mentransfer relasi kemampuan berbeda dalam fabel ke akses informasi dengan dua kelompok kebutuhan.",
+    "pembahasan": "Transkrip memberi akses baca tanpa menghapus audio yang bermanfaat bagi anggota lain, sejalan dengan jembatan yang dapat dipakai bersama.",
+    "option_review": [
+      "Dua moda menjaga akses kedua kelompok.",
+      "Menyerahkan hambatan kepada penerima bertentangan dengan nilai bantuan yang cocok.",
+      "Menghilangkan dukungan anggota lain bukan pemenuhan kebutuhan bersama.",
+      "Kemudahan pemberi bukan ukuran utama dalam fabel."
+    ],
+    "telaah_hots": "Analogi lintas konteks menuntut pengenalan prinsip inklusif dan dampak alternatif; C4."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panduan pameran foto: Foto dapat memperlihatkan masalah lingkungan, tetapi keterangan harus memisahkan yang terlihat dari dugaan penyebab. Tuduhan kepada pihak tertentu memerlukan bukti tambahan.\nKasus: Foto memperlihatkan busa di sungai dekat bengkel. Tidak ada uji air atau catatan aliran limbah. Editor mengusulkan judul 'Bengkel X Meracuni Sungai'.\n",
+    "pertanyaan": "Keputusan keterangan foto yang paling layak adalah ...",
+    "options": [
+      "Memakai judul editor karena lokasi dekat selalu membuktikan penyebab.",
+      "Menulis bahwa busa terlihat di sungai dekat bengkel dan penyebabnya belum dipastikan.",
+      "Menyatakan sungai pasti aman karena belum ada uji air.",
+      "Menghapus fakta adanya busa agar tidak perlu penyelidikan."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Kedekatan tempat tidak otomatis membuktikan sumber pencemaran.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menguji kekuatan bukti visual dan menolak baik tuduhan maupun kepastian aman yang melampaui data.",
+    "pembahasan": "B menyampaikan pengamatan nyata dan membatasi klaim sebab. Tidak ada dasar untuk menuduh bengkel maupun menyatakan air aman.",
+    "option_review": [
+      "Korelasi lokasi tidak cukup membuktikan penyebab.",
+      "Membedakan fakta terlihat dari penyebab yang belum diketahui.",
+      "Ketiadaan uji bukan bukti keamanan.",
+      "Fakta visual dapat diterbitkan dengan batas klaim yang jelas."
+    ],
+    "telaah_hots": "Evaluasi mencakup dua arah klaim berlebihan dan pilihan publikasi bertanggung jawab; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Notula rapat bank waktu: Setiap satu jam bantuan dicatat satu kredit. Bantuan harus disepakati sebelum dilakukan. Kegiatan sukarela tanpa permintaan tetap boleh, tetapi tidak otomatis mendapat kredit.\nKasus: Jo membersihkan halaman tetangga selama dua jam tanpa kesepakatan, lalu membantu mengajar satu jam sesuai kesepakatan. Ia meminta tiga kredit.",
+    "pertanyaan": "Tanggapan pengurus yang paling tepat ialah ...",
+    "options": [
+      "Memberi tiga kredit karena semua pekerjaan bermanfaat.",
+      "Menolak semua kredit karena Jo pernah bekerja tanpa kesepakatan.",
+      "Memberi dua kredit untuk halaman dan menolak kegiatan mengajar.",
+      "Mencatat satu kredit mengajar dan menjelaskan bahwa kerja halaman tidak otomatis memenuhi syarat kredit."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Nilai sosial kegiatan berbeda dari kelayakan kreditnya.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Memisahkan dua jenis kegiatan dan menganalisis syarat pengakuan, tanpa menyamakan penolakan kredit dengan larangan sukarela.",
+    "pembahasan": "Mengajar memenuhi kesepakatan dan durasi satu jam. Kerja halaman tetap boleh sebagai sukarela, tetapi belum memenuhi syarat kredit otomatis.",
+    "option_review": [
+      "Manfaat tidak menggantikan kesepakatan sebelumnya.",
+      "Satu kegiatan tak memenuhi syarat tidak membatalkan kegiatan lain yang sah.",
+      "Membalik status dua kegiatan.",
+      "Membedakan kegiatan sah berkredit dari sukarela tanpa hak otomatis."
+    ],
+    "telaah_hots": "Analisis memerlukan pemisahan kebolehan tindakan dan hak imbalan pada kasus campuran; bukan hitungan jam semata."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Pedoman poster kesehatan sekolah: Gunakan anjuran yang dapat dilakukan pembaca. Hindari janji hasil mutlak. Jika kegiatan memerlukan alat tertentu, sediakan alternatif setara bagi yang tidak memilikinya.\nKasus: Poster draf berbunyi 'Aplikasi penghitung langkah ini pasti membuat semua orang bugar'. Sebagian siswa tidak memiliki telepon pintar. Tim ingin mempertahankan ajakan bergerak.",
+    "pertanyaan": "Pilih semua revisi yang memenuhi pedoman sekaligus menjaga tujuan ajakan.",
+    "options": [
+      "Mengajak berjalan sesuai kemampuan tanpa menjanjikan hasil pasti.",
+      "Menambah kata dijamin agar ajakan lebih meyakinkan.",
+      "Menawarkan pencatatan jalan di kertas sebagai alternatif aplikasi.",
+      "Membolehkan penggunaan aplikasi secara opsional sambil menyediakan pilihan tanpa telepon."
+    ],
+    "kunci": "A,C,D",
+    "categories": [],
+    "clue": "Periksa kepastian hasil dan akses tanpa alat.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menilai beberapa revisi berdasarkan kelayakan tindakan, batas klaim hasil, serta akses alat.",
+    "pembahasan": "A menghilangkan kepastian berlebihan; C dan D menjaga akses tanpa menolak teknologi yang bersifat pilihan. B memperkuat klaim yang dilarang.",
+    "option_review": [
+      "Ajakan terukur dan tidak menjamin hasil mutlak.",
+      "Dijamin tetap merupakan janji mutlak.",
+      "Kertas memberi alternatif bagi siswa tanpa telepon.",
+      "Pilihan teknologi tidak menghalangi akses peserta lain."
+    ],
+    "telaah_hots": "Tiga jawaban ditentukan melalui evaluasi dua kendala yang berinteraksi, bukan identifikasi kata anjuran saja."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Petunjuk lomba cerita: Karya harus asli. Pengalaman orang lain boleh menjadi inspirasi setelah izin diperoleh, tetapi rincian pribadi yang tidak relevan harus disamarkan. Mengganti nama saja belum cukup jika tokoh mudah dikenali.\nKasus: Lela mendapat izin memakai pengalaman tetangganya kehilangan pekerjaan. Ceritanya masih menyebut alamat tepat dan satu-satunya pekerjaan khusus di gang itu.",
+    "pertanyaan": "Pilih semua langkah yang tepat sebelum cerita dikirim.",
+    "options": [
+      "Menganggap izin inspirasi sebagai izin memuat seluruh rincian pribadi.",
+      "Mengubah alamat dan ciri pekerjaan unik yang tidak diperlukan alur.",
+      "Menyusun ungkapan serta alur sendiri, bukan menyalin cerita tertulis milik tetangga.",
+      "Mengganti nama saja sambil mempertahankan alamat tepat."
+    ],
+    "kunci": "B,C",
+    "categories": [],
+    "clue": "Pisahkan izin inspirasi, orisinalitas, dan penyamaran identitas.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menguji batas izin dan identitas tidak langsung sambil menjaga keaslian karya.",
+    "pembahasan": "Izin inspirasi tidak menghapus kewajiban penyamaran. B mengurangi identifikasi dan C menjaga karya asli.",
+    "option_review": [
+      "Memperluas izin melebihi cakupannya.",
+      "Menghapus ciri pengenal yang tidak esensial.",
+      "Memenuhi syarat keaslian, bukan sekadar izin penggunaan pengalaman.",
+      "Alamat dan ciri unik tetap mengungkap tokoh."
+    ],
+    "telaah_hots": "Kasus meminta evaluasi tiga kewajiban yang tidak saling menggantikan; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Artikel pengelolaan suara: Ruang tenang bukan berarti semua kegiatan harus berhenti. Kegiatan bersuara dapat dipindah atau dijadwalkan, tetapi perubahan harus diumumkan agar pengguna layanan tidak kehilangan akses.\nKasus: Latihan perkusi bertepatan dengan layanan konsultasi di ruang sebelah. Aula kosong dapat dipakai latihan, sedangkan konsultasi harus tetap berjalan sesuai janji.",
+    "pertanyaan": "Pilih semua keputusan yang sejalan dengan artikel dan kondisi kasus.",
+    "options": [
+      "Memindahkan perkusi ke aula dan mengumumkan lokasi baru kepada peserta.",
+      "Membatalkan konsultasi sepihak agar latihan tidak perlu pindah.",
+      "Mempertahankan konsultasi pada waktu yang telah dijanjikan.",
+      "Menawarkan jadwal latihan lain dengan pemberitahuan jika peserta menyepakatinya."
+    ],
+    "kunci": "A,C,D",
+    "categories": [],
+    "clue": "Pemisahan kegiatan harus menjaga akses kedua layanan.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menilai pemindahan dan penjadwalan terhadap konflik kebisingan, kepastian janji, serta informasi akses.",
+    "pembahasan": "A menyelesaikan gangguan dengan pemberitahuan, C menjaga janji, dan D merupakan alternatif terkoordinasi. B mengorbankan layanan secara sepihak.",
+    "option_review": [
+      "Lokasi alternatif dan pemberitahuan menjaga latihan tetap dapat diikuti.",
+      "Melanggar kepastian konsultasi yang harus berjalan.",
+      "Sesuai batas janji konsultasi dalam kasus.",
+      "Perubahan disepakati dan diberitahukan sehingga akses terjaga."
+    ],
+    "telaah_hots": "Siswa menilai dampak pada dua kelompok pengguna, bukan sekadar memilih kegiatan paling senyap."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Panduan membuat ringkasan laporan: Temuan sementara harus tetap diberi penanda sementara. Ketidaklengkapan data penting disebutkan. Rekomendasi boleh disusun, tetapi tidak boleh dinyatakan sebagai hasil yang sudah terbukti.\nKasus: Uji dua hari menunjukkan antrean loket lebih pendek saat dibuka lebih awal. Hari hujan dan hari pembagian rapor belum diamati. Pengurus ingin menetapkan kebijakan setahun penuh.",
+    "pertanyaan": "Pilih semua tanggapan yang tepat berdasarkan panduan.",
+    "options": [
+      "Menyatakan pembukaan awal pasti berhasil pada semua hari.",
+      "Menyebut hasil dua hari sebagai temuan sementara beserta hari yang belum diamati.",
+      "Mengusulkan uji lanjutan pada kondisi berbeda sebelum keputusan setahun penuh.",
+      "Menghapus keterbatasan agar rekomendasi tampak kuat."
+    ],
+    "kunci": "B,C",
+    "categories": [],
+    "clue": "Pisahkan temuan terbatas dan dasar keputusan jangka panjang.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi kecukupan bukti lintas kondisi dan membatasi kekuatan rekomendasi.",
+    "pembahasan": "B mempertahankan status data; C menanggapi celah kondisi sebelum komitmen panjang. A dan D menutupi keterbatasan.",
+    "option_review": [
+      "Dua hari tidak membuktikan keberhasilan semua kondisi.",
+      "Menyajikan status dan cakupan bukti secara jujur.",
+      "Uji kondisi berbeda relevan dengan keputusan satu tahun.",
+      "Menyembunyikan kekurangan data melanggar panduan."
+    ],
+    "telaah_hots": "Penilaian berfokus pada transfer bukti ke kebijakan luas, bukan sekadar menemukan kata sementara."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Piagam forum kelas: Kritik diarahkan pada usul, bukan pribadi. Keputusan dapat diambil setelah semua kelompok mendapat kesempatan bicara; kesempatan tidak berarti setiap usul harus disetujui.\nKasus: Tiga kelompok sudah berbicara. Kelompok keempat meminta dua menit untuk menjelaskan dampak jadwal baru pada anggotanya. Ketua ingin segera melakukan pemungutan suara.",
+    "pertanyaan": "Kategorikan tanggapan berikut sebagai Tepat atau Tidak tepat berdasarkan piagam dan kasus.",
+    "options": [
+      "Memberi kelompok keempat kesempatan sebelum pemungutan suara.",
+      "Mengizinkan kritik terhadap dampak jadwal tanpa menghina pengusul.",
+      "Menyetujui semua usul sebagai syarat kesempatan bicara.",
+      "Menolak usul setelah semua didengar jika alasan penolakannya relevan."
+    ],
+    "kunci": {
+      "A": "Tepat",
+      "B": "Tepat",
+      "C": "Tidak tepat",
+      "D": "Tepat"
+    },
+    "categories": [
+      "Tepat",
+      "Tidak tepat"
+    ],
+    "clue": "Hak didengar berbeda dari hak agar usul diterima.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Menganalisis perbedaan kesempatan prosedural, persetujuan substantif, dan sasaran kritik pada konflik batas waktu.",
+    "pembahasan": "Kelompok keempat harus didengar, tetapi hasil forum tidak harus menerima semua usul. Kritik tetap harus mengenai isi.",
+    "option_review": [
+      "Menutup kesenjangan kesempatan sebelum keputusan.",
+      "Membedakan penilaian usul dari serangan pribadi.",
+      "Menyamakan kesempatan dengan persetujuan yang justru dibedakan piagam.",
+      "Penolakan beralasan tetap sah setelah proses setara."
+    ],
+    "telaah_hots": "Klasifikasi memerlukan hubungan hak proses dan hasil keputusan pada situasi baru; C4."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Panduan arsip foto keluarga: Tanggal pasti hanya ditulis jika ada catatan pendukung. Ingatan dapat dipakai dengan penanda perkiraan. Jika dua ingatan bertentangan, simpan keduanya sebagai keterangan yang belum dipastikan.\nKasus: Tidak ada catatan tanggal. Paman mengingat foto diambil tahun 1998, sedangkan bibi mengingat tahun 2000.",
+    "pertanyaan": "Kategorikan cara memberi keterangan sebagai Layak atau Tidak layak.",
+    "options": [
+      "Menetapkan 1998 sebagai tanggal pasti karena paman lebih tua.",
+      "Menuliskan kedua ingatan sebagai perkiraan yang belum dipastikan.",
+      "Mengambil rata-rata 1999 lalu menyebutnya tanggal pasti.",
+      "Menghapus ingatan bibi agar keterangan tidak tampak bertentangan."
+    ],
+    "kunci": {
+      "A": "Tidak layak",
+      "B": "Layak",
+      "C": "Tidak layak",
+      "D": "Tidak layak"
+    },
+    "categories": [
+      "Layak",
+      "Tidak layak"
+    ],
+    "clue": "Usia dan rata-rata tidak menggantikan bukti tanggal.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi cara menyelesaikan konflik sumber tanpa menciptakan kepastian palsu.",
+    "pembahasan": "B mempertahankan kedua sumber beserta ketidakpastiannya. Usia, perataan angka, dan penghapusan sumber tidak memberi bukti baru.",
+    "option_review": [
+      "Usia narasumber bukan catatan pendukung tanggal pasti.",
+      "Memenuhi kewajiban menyimpan dua ingatan yang bertentangan.",
+      "Rata-rata bukan bukti suatu peristiwa terjadi pada tahun itu.",
+      "Menghilangkan konflik bukan memverifikasi tanggal."
+    ],
+    "telaah_hots": "Siswa menguji otoritas sumber dan kepastian hasil sintesis; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Ulasan layanan digital: Cepat belum tentu mudah diakses. Layanan dinilai dari keberhasilan pengguna menyelesaikan urusan, termasuk pengguna dengan koneksi lemah. Jalur bantuan diperlukan jika langkah daring gagal.\nKasus: Formulir pendaftaran baru selesai dalam dua menit pada jaringan sekolah, tetapi sering putus di desa. Panitia masih memiliki meja bantuan yang bisa menerima data dan memberikan bukti pendaftaran.",
+    "pertanyaan": "Kategorikan keputusan berikut sebagai Mendukung atau Tidak mendukung prinsip ulasan.",
+    "options": [
+      "Mempertahankan meja bantuan untuk pengguna yang gagal mengirim daring.",
+      "Menilai layanan sempurna hanya dari kecepatan jaringan sekolah.",
+      "Menguji penyelesaian formulir pada koneksi lemah.",
+      "Menutup bantuan karena rata-rata pengguna perkotaan berhasil."
+    ],
+    "kunci": {
+      "A": "Mendukung",
+      "B": "Tidak mendukung",
+      "C": "Mendukung",
+      "D": "Tidak mendukung"
+    },
+    "categories": [
+      "Mendukung",
+      "Tidak mendukung"
+    ],
+    "clue": "Keberhasilan kelompok dominan belum mewakili akses semua pengguna.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menilai indikator keberhasilan dan alternatif bantuan ketika kecepatan bertentangan dengan pemerataan akses.",
+    "pembahasan": "A dan C mempertimbangkan pengguna berkoneksi lemah. B dan D menggeneralisasi dari kondisi yang lebih mudah.",
+    "option_review": [
+      "Menjadi jalur penyelesaian ketika formulir gagal.",
+      "Uji satu jaringan mengabaikan hambatan desa.",
+      "Mengukur kendala nyata yang belum tertangani.",
+      "Rata-rata kota tidak membenarkan pencabutan akses kelompok lain."
+    ],
+    "telaah_hots": "Penilaian menguji kecocokan indikator dan dampak kebijakan, bukan hanya makna kata akses."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Puisi dinding:\nJangan cabut akar demi memetik bunga,\nrawat tanah agar esok tetap berwarna.\nPetik secukupnya untuk meja hari ini,\nsisakan tunas bagi tangan sesudah kita.\n\nKasus: Klub kerajinan mengambil daun hias dari kebun bersama. Tanaman muda hanya memiliki sedikit daun, sedangkan tanaman dewasa berdaun lebat. Klub lain juga akan menggunakan kebun minggu depan.",
+    "pertanyaan": "Kategorikan usul sebagai Selaras atau Tidak selaras dengan prinsip yang dapat ditransfer dari puisi.",
+    "options": [
+      "Mengambil seluruh daun tanaman muda karena paling lembut.",
+      "Mencabut tanaman agar pemetikan lebih cepat.",
+      "Mengambil terbatas dari tanaman dewasa sambil menyisakan pertumbuhan dan kebutuhan pengguna berikutnya.",
+      "Menghabiskan daun dewasa karena kelompok lain belum datang."
+    ],
+    "kunci": {
+      "A": "Tidak selaras",
+      "B": "Tidak selaras",
+      "C": "Selaras",
+      "D": "Tidak selaras"
+    },
+    "categories": [
+      "Selaras",
+      "Tidak selaras"
+    ],
+    "clue": "Hubungkan kebutuhan hari ini dengan kelangsungan tanaman dan pengguna selanjutnya.",
+    "estimate_minutes": 3,
+    "cognitive_level": "C4",
+    "bukti_hots": "Mentransfer metafora akar dan tunas menjadi prinsip pengambilan sumber daya dengan konflik waktu serta kebutuhan bersama.",
+    "pembahasan": "C memenuhi kebutuhan sekarang secara terbatas tanpa merusak pertumbuhan atau menghabiskan hak pengguna berikutnya.",
+    "option_review": [
+      "Menghabiskan daun tanaman muda mengancam kelangsungan pertumbuhan.",
+      "Pencabutan menghancurkan sumber yang harus dirawat.",
+      "Menjaga keseimbangan kebutuhan kini, regenerasi, dan pengguna berikutnya.",
+      "Datang lebih awal bukan alasan menghabiskan sumber bersama."
+    ],
+    "telaah_hots": "Analogi puisi ke kebijakan pemanfaatan kebun menuntut penarikan dan pengujian prinsip, bukan penyalinan larik."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ketentuan dana proyek siswa: Dana utama hanya membiayai bahan yang dipakai bersama. Alat pribadi tidak dibiayai. Dana cadangan boleh dipakai untuk penyesuaian akses jika tanpa penyesuaian seorang peserta tidak dapat berkegiatan; penggunaannya harus dicatat dan tidak boleh mengurangi bahan pokok.\nKasus: Tim memerlukan bahan bersama seharga Rp300.000 dan tersedia dana utama Rp300.000. Dana cadangan Rp80.000. Seorang peserta membutuhkan pegangan alat khusus Rp60.000 untuk dapat bekerja. Ketua mengusulkan membeli pegangan sebagai alat pribadi dari dana utama lalu mengurangi bahan bersama.",
+    "pertanyaan": "Keputusan paling kuat berdasarkan hubungan aturan umum dan pengecualian ialah ...",
+    "options": [
+      "Menolak semua pembelian pegangan karena setiap alat pribadi selalu dilarang dari sumber dana apa pun.",
+      "Menggunakan cadangan Rp60.000 sebagai penyesuaian akses yang dicatat, sementara dana utama tetap untuk bahan bersama.",
+      "Membayar pegangan dari dana utama dan mengurangi bahan karena akses selalu menghapus batas lain.",
+      "Menghabiskan seluruh cadangan untuk alat favorit ketua agar pembagian terasa adil."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Pengecualian memiliki tujuan, sumber dana, dan batas sendiri.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi cakupan pengecualian akses terhadap larangan umum dengan batas sumber dana dan perlindungan bahan pokok.",
+    "pembahasan": "Pegangan merupakan kebutuhan akses, bukan sekadar alat favorit. Cadangan cukup dan dapat digunakan dengan pencatatan tanpa mengurangi bahan pokok. Larangan dana utama tetap berlaku.",
+    "option_review": [
+      "Mengabaikan pengecualian yang secara khusus tersedia untuk akses.",
+      "Memenuhi tujuan pengecualian, kecukupan cadangan, pencatatan, dan perlindungan bahan.",
+      "Akses tidak mengizinkan pengurangan bahan atau perubahan sumber dana semaunya.",
+      "Kesukaan ketua bukan kebutuhan akses dan tidak memenuhi tujuan cadangan."
+    ],
+    "telaah_hots": "Tiga batas wajib serta pengecualian terbatas harus diuji bersama; menghitung selisih uang saja tidak cukup."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pedoman pelaporan survei: Perbandingan antarkelompok hanya dilakukan jika cara pengumpulan setara. Jika tidak setara, hasil boleh dilaporkan terpisah dengan keterbatasannya. Keputusan yang berdampak pada semua pengguna memerlukan kesempatan tanggapan bagi kelompok yang belum terjangkau.\nKasus: Survei aplikasi kepada 80 pengguna aktif menunjukkan 70 mendukung penutupan loket manual. Wawancara tatap muka terhadap 12 warga tanpa telepon menunjukkan 10 menolak. Daftar warga yang tidak memakai kedua layanan belum tersedia. Rapat harus menentukan langkah bulan depan.",
+    "pertanyaan": "Rekomendasi yang paling dapat dipertanggungjawabkan adalah ...",
+    "options": [
+      "Menggabungkan semua angka dan menutup loket karena dukungan lebih banyak.",
+      "Membandingkan persentase sebagai bukti pasti semua warga terwakili.",
+      "Membuang wawancara karena jumlahnya lebih kecil.",
+      "Melaporkan dua hasil terpisah, mempertahankan akses loket sementara, dan membuka tanggapan bagi kelompok yang belum terjangkau sebelum keputusan penutupan."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Banyaknya responden tidak memperbaiki ketidaksetaraan cara dan cakupan.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi agregasi data tidak sebanding, kelompok yang hilang, serta keputusan layanan yang sulit dibalik.",
+    "pembahasan": "Metode dan populasi berbeda sehingga angka tidak layak digabung untuk mewakili seluruh warga. D mempertahankan akses sambil memenuhi kebutuhan bukti dan kesempatan tanggapan.",
+    "option_review": [
+      "Penggabungan menutupi ketidaksetaraan dan kelompok tak terjangkau.",
+      "Persentase tidak menyelesaikan perbedaan metode atau cakupan.",
+      "Ukuran lebih kecil tidak membuat kebutuhan kelompok tanpa telepon tidak relevan.",
+      "Membatasi pelaporan dan menunda penutupan sambil memperbaiki proses pengambilan keputusan."
+    ],
+    "telaah_hots": "Siswa harus menilai validitas bukti sekaligus konsekuensi keputusan, bukan memilih persentase terbesar."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Prinsip restorasi naskah: Perbaikan fisik harus seminimal mungkin dan dapat dibedakan dari bagian asli. Bagian teks yang hilang tidak diisi berdasarkan dugaan. Salinan untuk pembaca boleh memuat rekonstruksi, tetapi harus diberi label dan dasar dugaan dijelaskan.\nKasus: Halaman terakhir buku harian rusak. Kalimat tersisa berbunyi 'Aku akhirnya memilih ...'. Surat lain menyebut penulis pernah mempertimbangkan pindah kota, tetapi tidak menyatakan keputusan akhirnya. Sponsor meminta akhir yang utuh untuk pameran.",
+    "pertanyaan": "Penyelesaian yang paling sesuai adalah ...",
+    "options": [
+      "Menstabilkan naskah tanpa mengisi bagian hilang; jika salinan menampilkan kemungkinan pindah kota, menandainya sebagai rekonstruksi tidak pasti dengan dasar surat tersebut.",
+      "Menulis pindah kota pada naskah asli karena surat membuktikan keputusan akhir.",
+      "Mencetak akhir dugaan tanpa label agar sponsor puas.",
+      "Menghapus kalimat tersisa supaya perbedaan asli dan tambahan tidak terlihat."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bedakan bukti pertimbangan, bukti keputusan, naskah asli, dan salinan.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menilai kekuatan bukti tidak langsung dan izin rekonstruksi yang hanya berlaku pada salinan berlabel.",
+    "pembahasan": "Surat hanya membuktikan adanya pertimbangan, bukan keputusan. A menjaga naskah asli dan membatasi rekonstruksi sebagai kemungkinan dalam salinan.",
+    "option_review": [
+      "Membedakan konservasi asli dari interpretasi salinan serta jujur pada keterbatasan bukti.",
+      "Mengubah kemungkinan menjadi kepastian dan merusak naskah asli.",
+      "Menghilangkan label wajib demi tujuan pameran.",
+      "Menghapus bukti asli justru melanggar prinsip perbaikan minimal."
+    ],
+    "telaah_hots": "Evaluasi melibatkan hierarki bukti, batas media, dan tekanan sponsor; tidak dapat dijawab hanya dengan aturan jangan menebak."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kesepakatan perpustakaan alat: Peminjam pertama mendapat prioritas selama alat dipakai sesuai jadwal. Jika alat tidak dipakai selama dua hari berturut-turut, pengelola boleh menawarkan alih jadwal setelah menghubungi peminjam. Kebutuhan mendesak tidak membolehkan pengambilan sepihak.\nKasus: Tim P memesan kamera Senin–Jumat, tetapi catatan menunjukkan kamera tidak dipakai Senin dan Selasa. Tim Q memerlukan kamera Rabu untuk dokumentasi acara yang tidak dapat diulang. Tim P belum dihubungi. Pengelola dapat menghubungi P sekarang.",
+    "pertanyaan": "Tindakan pengelola yang paling tepat adalah ...",
+    "options": [
+      "Langsung menyerahkan kamera kepada Q karena acaranya mendesak.",
+      "Menolak membahas perubahan karena pemesanan pertama selalu mutlak.",
+      "Menghubungi P untuk menawarkan alih jadwal Rabu, lalu menetapkan perubahan secara terkoordinasi, bukan pengambilan sepihak.",
+      "Membiarkan Q mengambil diam-diam agar tidak terjadi perdebatan."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Dua hari tidak terpakai membuka proses perubahan, bukan izin menyita.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi prioritas bersyarat, pemicu pengecualian, dan prosedur komunikasi di bawah tekanan kebutuhan mendesak.",
+    "pembahasan": "Dua hari tidak dipakai memenuhi pemicu penawaran alih jadwal, tetapi P tetap harus dihubungi. Urgensi Q tidak menghapus prosedur.",
+    "option_review": [
+      "Mengabaikan kontak yang menjadi syarat perubahan.",
+      "Mengubah prioritas bersyarat menjadi hak mutlak.",
+      "Memakai pengecualian melalui prosedur yang dibolehkan.",
+      "Pengambilan diam-diam merupakan tindakan sepihak yang dilarang."
+    ],
+    "telaah_hots": "Siswa membedakan hak awal, kondisi pembukaan perubahan, dan tindakan yang belum sah; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pedoman penerjemahan cerita: Ungkapan budaya boleh diganti dengan padanan yang menimbulkan fungsi serupa bagi pembaca baru. Penggantian tidak boleh menghapus hubungan sebab-akibat atau mengubah sikap tokoh. Catatan singkat digunakan jika tidak ada padanan yang menjaga keduanya.\nKasus: Dalam cerita, tokoh menolak menerima 'tanda ikatan' karena penerimaannya berarti berjanji menjaga rahasia. Terjemahan harfiah membuat pembaca mengira benda itu sekadar hiasan. Padanan 'hadiah persahabatan' mudah dimengerti, tetapi tidak memuat kewajiban menjaga rahasia.",
+    "pertanyaan": "Pilihan penerjemahan paling dapat dipertanggungjawabkan adalah ...",
+    "options": [
+      "Menggunakan hadiah persahabatan tanpa penjelasan karena paling mudah dibaca.",
+      "Mempertahankan istilah dengan catatan singkat tentang janji kerahasiaan sehingga penolakan tokoh tetap beralasan.",
+      "Mengubah tokoh menjadi menerima benda agar alur lebih sederhana.",
+      "Menghapus penolakan dan akibatnya karena unsur budaya sulit diterjemahkan."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Kemudahan baca tidak boleh memutus alasan tindakan tokoh.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Menguji kesetaraan fungsi budaya, sebab tindakan, dan sikap tokoh ketika padanan yang mudah justru tidak setara.",
+    "pembahasan": "B memakai jalan catatan karena padanan sederhana menghilangkan kewajiban yang menjelaskan penolakan. Sikap dan sebab-akibat terjaga.",
+    "option_review": [
+      "Menghilangkan kewajiban sehingga alasan penolakan tidak terbaca.",
+      "Menjaga fungsi budaya serta logika dan sikap tokoh.",
+      "Mengubah sikap tokoh yang harus dipertahankan.",
+      "Menghilangkan unsur kausal penting, bukan menyelesaikan kesulitan terjemahan."
+    ],
+    "telaah_hots": "Penilaian menuntut kesetaraan fungsi, bukan persamaan kata atau keterbacaan saja; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Protokol peringatan cuaca kegiatan sekolah: Kegiatan luar ruang dihentikan jika ada peringatan petir resmi untuk wilayah lokasi. Kegiatan boleh dialihkan ke ruang dalam hanya jika bangunannya telah dinyatakan layak dan kapasitasnya cukup. Pembatalan lebih baik daripada pemindahan yang tidak memenuhi syarat.\nKasus: Ada peringatan petir untuk lokasi kemah. Gedung A layak tetapi hanya muat 30 dari 50 peserta. Gedung B muat 60 tetapi belum diperiksa setelah kerusakan atap. Membagi dua sesi di A tidak mungkin karena seluruh peserta harus berlindung bersamaan. Transportasi pulang terkoordinasi tersedia.",
+    "pertanyaan": "Keputusan yang paling dapat dipertanggungjawabkan ialah ...",
+    "options": [
+      "Tetap berkemah karena petir belum terlihat.",
+      "Memindahkan semua peserta ke A dengan berdiri rapat.",
+      "Memakai B karena kapasitas cukup membuktikan kelayakan bangunan.",
+      "Menghentikan kegiatan luar, membatalkan agenda, dan menjalankan kepulangan terkoordinasi tanpa memakai gedung yang gagal syarat."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Kapasitas dan kelayakan wajib terpenuhi bersamaan; periksa pula kemungkinan pembagian sesi.",
+    "estimate_minutes": 4,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi alternatif dengan batas keselamatan nonkompensatoris dan menolak solusi pembagian sesi yang tidak sesuai kebutuhan serentak.",
+    "pembahasan": "A gagal kapasitas, B gagal bukti kelayakan, dan pembagian sesi tidak mungkin. Peringatan resmi mewajibkan penghentian sehingga pembatalan dan kepulangan terkoordinasi merupakan pilihan sah.",
+    "option_review": [
+      "Pemicu protokol adalah peringatan resmi, bukan petir yang terlihat.",
+      "Berdiri rapat tidak menaikkan kapasitas resmi.",
+      "Kapasitas tidak membuktikan kondisi atap aman.",
+      "Tidak memaksakan alternatif yang gagal syarat dan menggunakan jalur pembatalan yang tersedia."
+    ],
+    "telaah_hots": "Beberapa opsi tampak menyelamatkan kegiatan tetapi gagal pada batas berbeda; evaluasi gabungan diperlukan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Aturan publikasi data kebun warga: Data per petak boleh dibuka untuk evaluasi bersama, tetapi identitas pemilik harus dilindungi. Penggabungan minimal lima petak diperlukan jika ciri satu petak mudah menunjuk pemilik. Perbandingan hasil hanya layak jika lama pengamatan sama; bila berbeda, beri laporan terpisah tanpa peringkat.\nKasus: Empat petak diamati empat minggu, satu petak unik diamati dua minggu, dan petak unik dikenal milik satu warga tertentu. Tim hendak membuat peringkat terbuka lima petak dengan nama disamarkan.",
+    "pertanyaan": "Pilih semua penilaian yang tepat terhadap rencana dan kemungkinan perbaikannya.",
+    "options": [
+      "Penyamaran nama saja belum melindungi pemilik petak unik.",
+      "Peringkat tetap sah karena semua hasil ditimbang dengan satuan kilogram.",
+      "Penggabungan lima petak dapat menangani risiko identitas, tetapi tidak otomatis membenarkan peringkat dari masa pengamatan berbeda.",
+      "Laporan tanpa peringkat harus tetap menjelaskan perbedaan lama pengamatan dan menjaga agar petak unik tidak teridentifikasi."
+    ],
+    "kunci": "A,C,D",
+    "categories": [],
+    "clue": "Solusi privasi tidak otomatis menyelesaikan kesetaraan perbandingan.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi dua masalah independen—identifikasi ulang dan ketidaksetaraan pengamatan—serta batas solusi penggabungan.",
+    "pembahasan": "A mengenali identitas tidak langsung. C membatasi fungsi agregasi. D mempertahankan keterbukaan keterbatasan tanpa membocorkan pemilik. Satuan sama pada B tidak menyamakan durasi.",
+    "option_review": [
+      "Ciri unik masih menunjuk pemilik meskipun namanya dihapus.",
+      "Kesamaan satuan tidak mengatasi lama pengamatan yang berbeda.",
+      "Agregasi privasi tidak mengubah kelayakan perbandingan durasi.",
+      "Tanpa peringkat pun pelaporan harus jujur tentang durasi dan aman secara identitas."
+    ],
+    "telaah_hots": "Tidak ada satu perbaikan yang menyelesaikan semua masalah; siswa harus menguji lingkup efektivitas tiap tindakan."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Pedoman mediasi redaksi: Hak jawab diberikan kepada pihak yang dituduh sebelum kesimpulan kesalahan diterbitkan. Jika ada bahaya langsung, peringatan faktual dapat diterbitkan segera tanpa menyimpulkan siapa bersalah. Koreksi harus tampak jelas jika informasi awal terbukti keliru.\nKasus: Foto menunjukkan kabel terkelupas di gerbang sekolah. Belum diketahui siapa yang merusaknya. Seorang siswa menuduh petugas tertentu tanpa bukti dan petugas belum dihubungi. Redaksi dapat segera memperingatkan warga agar tidak mendekati gerbang dan meminta pengelola mengamankan lokasi.",
+    "pertanyaan": "Pilih semua langkah yang sesuai dengan batas pengecualian dalam pedoman.",
+    "options": [
+      "Menerbitkan nama petugas sebagai pelaku karena bahaya membuat hak jawab tidak berlaku selamanya.",
+      "Menerbitkan peringatan tentang kabel dan pembatasan akses tanpa menetapkan pelaku.",
+      "Meminta tanggapan petugas serta memeriksa bukti sebelum menyimpulkan kesalahannya.",
+      "Jika tuduhan keliru, mengubah arsip diam-diam tanpa koreksi yang terlihat."
+    ],
+    "kunci": "B,C",
+    "categories": [],
+    "clue": "Pengecualian berlaku pada peringatan bahaya, bukan pada penetapan kesalahan.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi perbedaan urgensi perlindungan, hak jawab, atribusi kesalahan, dan kewajiban koreksi.",
+    "pembahasan": "B memenuhi pengecualian peringatan faktual. C menjaga proses penetapan kesalahan. Bahaya tidak membenarkan tuduhan tanpa bukti atau koreksi tersembunyi.",
+    "option_review": [
+      "Memperluas pengecualian bahaya menjadi izin menuduh tanpa proses.",
+      "Memperingatkan fakta bahaya tanpa atribusi pelaku yang belum terbukti.",
+      "Hak jawab dan pemeriksaan relevan sebelum kesimpulan kesalahan.",
+      "Koreksi harus jelas, bukan perubahan arsip diam-diam."
+    ],
+    "telaah_hots": "Tuntutan utamanya membatasi pengecualian agar urgensi tidak menghapus perlindungan pihak tertuduh; C5."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Panduan pemilihan buku klub: Buku dipilih jika sesuai usia dan tersedia dalam bentuk yang dapat diakses semua anggota. Usul mayoritas dipertimbangkan setelah dua syarat itu terpenuhi. Buku yang belum memiliki versi aksesibel boleh dijadwalkan kemudian jika versi tersebut sudah tersedia; janji penerbit bukan ketersediaan.\nKasus: Buku P sesuai usia dan didukung 18 dari 25 anggota, tetapi belum ada versi yang dapat dibaca seorang anggota dengan hambatan penglihatan. Penerbit baru berjanji menyediakan versi aksesibel bulan depan. Buku Q sesuai usia, tersedia dalam bentuk aksesibel untuk seluruh anggota, dan didukung tujuh anggota.",
+    "pertanyaan": "Kategorikan penilaian berikut sebagai Sah atau Tidak sah menurut urutan pertimbangan panduan.",
+    "options": [
+      "Menetapkan P sekarang karena dukungan mayoritas menghapus syarat akses.",
+      "Menetapkan Q sekarang karena memenuhi syarat awal, meskipun dukungannya lebih sedikit.",
+      "Mempertimbangkan P untuk jadwal berikutnya setelah versi aksesibel benar-benar tersedia.",
+      "Menyamakan janji penerbit dengan ketersediaan versi aksesibel."
+    ],
+    "kunci": {
+      "A": "Tidak sah",
+      "B": "Sah",
+      "C": "Sah",
+      "D": "Tidak sah"
+    },
+    "categories": [
+      "Sah",
+      "Tidak sah"
+    ],
+    "clue": "Syarat kelayakan mendahului preferensi mayoritas; bedakan janji dan kondisi terpenuhi.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi urutan prioritas kriteria, kekuatan mayoritas, dan bukti pemenuhan syarat yang berubah menurut waktu.",
+    "pembahasan": "P belum lolos akses sehingga suara mayoritas tidak dapat dipakai untuk mengesahkannya sekarang. Q lolos syarat. P dapat ditinjau kembali setelah versi nyata tersedia.",
+    "option_review": [
+      "Mayoritas hanya dipertimbangkan setelah syarat wajib terpenuhi.",
+      "Q memenuhi usia dan akses sehingga layak dipilih sekarang.",
+      "Ketersediaan nyata di masa depan membuka kelayakan baru.",
+      "Janji belum merupakan kondisi akses yang terpenuhi."
+    ],
+    "telaah_hots": "Siswa harus menerapkan hierarki keputusan, bukan menjumlahkan keunggulan atau mengutamakan suara terbanyak."
+  },
+  {
+    "theme": "Menilai dan menanggapi",
+    "topic": "Menerapkan isi bacaan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pedoman menguji program makan bersama: Program disebut mengurangi sisa jika pengukuran sebelum dan sesudah memakai jenis kegiatan serta jumlah peserta sebanding. Jika ada perubahan lain, pengaruhnya perlu diperiksa sebelum menyatakan sebab. Program tidak boleh mengurangi porsi peserta yang membutuhkan hanya demi angka sisa rendah.\nKasus: Sisa makanan turun dari 12 kg menjadi 4 kg setelah program baru. Pengukuran awal melibatkan 120 peserta, sedangkan pengukuran akhir hanya 50 peserta karena kegiatan luar sekolah. Pada pengukuran akhir, porsi juga diperkecil bagi semua orang tanpa memeriksa kebutuhan. Tim mengusulkan slogan 'Program terbukti berhasil untuk semua siswa'.\n",
+    "pertanyaan": "Kategorikan simpulan atau tindakan berikut sebagai Dapat dipertanggungjawabkan atau Tidak dapat dipertanggungjawabkan.",
+    "options": [
+      "Menganggap penurunan kilogram cukup membuktikan pengaruh program pada semua siswa.",
+      "Mengulangi pengukuran pada kegiatan dan jumlah peserta sebanding, memeriksa perubahan porsi, serta menjaga kecukupan kebutuhan peserta.",
+      "Mempertahankan porsi kecil bagi siapa pun agar angka sisa tidak naik.",
+      "Mengabaikan jumlah peserta karena kedua pengukuran menggunakan kilogram."
+    ],
+    "kunci": {
+      "A": "Tidak dapat dipertanggungjawabkan",
+      "B": "Dapat dipertanggungjawabkan",
+      "C": "Tidak dapat dipertanggungjawabkan",
+      "D": "Tidak dapat dipertanggungjawabkan"
+    },
+    "categories": [
+      "Dapat dipertanggungjawabkan",
+      "Tidak dapat dipertanggungjawabkan"
+    ],
+    "clue": "Pisahkan penurunan angka mentah, bukti sebab, dan keberterimaan cara mencapai hasil.",
+    "estimate_minutes": 4.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Mengevaluasi klaim sebab dengan dua perancu sekaligus serta batas etis yang tidak boleh dikorbankan demi indikator.",
+    "pembahasan": "Jumlah peserta dan porsi berubah sehingga penurunan sisa tidak dapat langsung dikaitkan dengan program. B memperbaiki rancangan evaluasi sekaligus menjaga kecukupan makan.",
+    "option_review": [
+      "Angka mentah tidak mengendalikan perbedaan peserta dan porsi.",
+      "Mengatasi kesetaraan kondisi, perancu porsi, dan perlindungan kebutuhan.",
+      "Mengejar indikator dengan mengabaikan kebutuhan melanggar batas program.",
+      "Satuan sama tidak menjadikan ukuran kelompok sebanding."
+    ],
+    "telaah_hots": "Siswa harus membedakan validitas klaim hasil dan kelayakan sarana; dua-duanya wajib terpenuhi untuk evaluasi program yang sah."
+  }
+]

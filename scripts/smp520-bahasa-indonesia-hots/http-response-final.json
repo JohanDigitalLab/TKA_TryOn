@@ -1,0 +1,20 @@
+{
+  "url": "http://localhost:3000/downloads/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+  "status": 200,
+  "headers": {
+    "accept-ranges": "bytes",
+    "cache-control": "public, max-age=0",
+    "connection": "keep-alive",
+    "content-length": "1824732",
+    "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "date": "Tue, 01 Dec 2026 11:35:09 GMT",
+    "etag": "W/\"1bd7dc-1a23162ef5a\"",
+    "keep-alive": "timeout=5",
+    "last-modified": "Tue, 01 Dec 2026 11:34:57 GMT"
+  },
+  "bytes": 1824732,
+  "sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+  "byteIdentical": true,
+  "evidence": "http-download-final.xlsx",
+  "serverRestarted": false
+}

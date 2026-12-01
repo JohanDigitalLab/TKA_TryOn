@@ -1,0 +1,3357 @@
+[
+  {
+    "kode": 1721,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Titik P(−2,5) ditranslasi oleh vektor (4,−3). Koordinat bayangannya adalah ...",
+    "opsi": [
+      "(2,2)",
+      "(−6,8)",
+      "(2,8)",
+      "(−2,2)"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tambahkan komponen vektor: (−2+4,5−3)=(2,2).",
+    "auditOpsi": [
+      "Benar: kedua komponen ditambahkan dengan tepat.",
+      "Salah: ini memakai vektor invers.",
+      "Salah: komponen vertikal seharusnya berkurang 3.",
+      "Salah: komponen horizontal juga berubah."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penerapan langsung translasi.",
+    "signature": "tg-translasi-titik-dasar"
+  },
+  {
+    "kode": 1722,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Bayangan Q(3,−4) oleh pencerminan terhadap sumbu y adalah ...",
+    "opsi": [
+      "(3,4)",
+      "(−3,−4)",
+      "(−3,4)",
+      "(−4,3)"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Refleksi sumbu y mengubah tanda absis saja.",
+    "auditOpsi": [
+      "Salah: ini refleksi sumbu x.",
+      "Benar: absis menjadi −3 dan ordinat tetap −4.",
+      "Salah: kedua tanda berubah seperti rotasi 180°.",
+      "Salah: koordinat tidak ditukar."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali aturan refleksi.",
+    "signature": "tg-refleksi-y-dasar"
+  },
+  {
+    "kode": 1723,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Titik (2,5) diputar 90° berlawanan arah jarum jam berpusat O(0,0). Hasilnya ...",
+    "opsi": [
+      "(5,−2)",
+      "(−2,−5)",
+      "(−5,2)",
+      "(5,2)"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Aturan rotasi adalah (x,y) menjadi (−y,x).",
+    "auditOpsi": [
+      "Salah: ini putaran searah jarum jam.",
+      "Salah: ini putaran 180°.",
+      "Benar: (−5,2) mengikuti aturan.",
+      "Salah: menukar koordinat saja merupakan refleksi y=x."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rotasi langsung.",
+    "signature": "tg-rotasi-seperempat-dasar"
+  },
+  {
+    "kode": 1724,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dilatasi berpusat O(0,0) dengan faktor 3 memetakan (−1,2) ke ...",
+    "opsi": [
+      "(2,5)",
+      "(−1,6)",
+      "(−3,2)",
+      "(−3,6)"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Kedua koordinat dikalikan 3.",
+    "auditOpsi": [
+      "Salah: ini penambahan 3, bukan perkalian.",
+      "Salah: absis juga harus dikalikan.",
+      "Salah: ordinat juga harus dikalikan.",
+      "Benar: 3(−1,2)=(−3,6)."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; dilatasi langsung.",
+    "signature": "tg-dilatasi-positif-dasar"
+  },
+  {
+    "kode": 1725,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Pencerminan terhadap garis y=x memetakan titik (−6,1) ke ...",
+    "opsi": [
+      "(1,−6)",
+      "(6,−1)",
+      "(−1,6)",
+      "(−6,−1)"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Refleksi y=x menukar absis dan ordinat.",
+    "auditOpsi": [
+      "Benar: kedua koordinat bertukar tempat.",
+      "Salah: ini perubahan tanda keduanya.",
+      "Salah: ini refleksi terhadap y=−x.",
+      "Salah: ini refleksi sumbu x."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; aturan pencerminan langsung.",
+    "signature": "tg-refleksi-diagonal-dasar"
+  },
+  {
+    "kode": 1726,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Segmen sepanjang 7 cm didilatasi dengan faktor −2. Panjang bayangannya adalah ...",
+    "opsi": [
+      "−14 cm",
+      "14 cm",
+      "5 cm",
+      "9 cm"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Panjang dikalikan nilai mutlak faktor: 7×2=14 cm.",
+    "auditOpsi": [
+      "Salah: panjang tidak negatif.",
+      "Benar: faktor panjang adalah |−2|=2.",
+      "Salah: faktor dilatasi bukan pengurangan panjang.",
+      "Salah: panjang bukan ditambah 2."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; skala panjang langsung.",
+    "signature": "tg-panjang-faktor-negatif"
+  },
+  {
+    "kode": 1727,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua transformasi yang memetakan titik (2,−3) menjadi (−2,3).",
+    "opsi": [
+      "Rotasi 180° berpusat O(0,0).",
+      "Refleksi terhadap sumbu x.",
+      "Dilatasi faktor −1 berpusat O(0,0).",
+      "Refleksi terhadap y=x."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Rotasi 180° dan dilatasi −1 sama-sama menegasikan kedua koordinat.",
+    "auditOpsi": [
+      "Benar: hasil (−2,3).",
+      "Salah: hasil (2,3).",
+      "Benar: hasil (−2,3).",
+      "Salah: hasil (−3,2)."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali dua aturan setara.",
+    "signature": "tg-setara-setengah-putaran"
+  },
+  {
+    "kode": 1728,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua titik yang tetap di tempat saat dicerminkan terhadap garis x=2.",
+    "opsi": [
+      "(2,5)",
+      "(0,2)",
+      "(2,−1)",
+      "(2,0)"
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Setiap titik pada garis cermin x=2 tetap.",
+    "auditOpsi": [
+      "Benar: absis 2.",
+      "Salah: bayangannya (4,2).",
+      "Benar: terletak pada garis cermin.",
+      "Benar: absisnya tepat 2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali titik tetap refleksi.",
+    "signature": "tg-titik-tetap-garis-vertikal"
+  },
+  {
+    "kode": 1729,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Translasi T memakai vektor (−3,4). Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "opsi": [
+      "T(3,0)=(0,4).",
+      "T(0,0)=(3,−4).",
+      "T mempertahankan panjang segmen.",
+      "Invers T memakai vektor (3,−4)."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "T(x,y)=(x−3,y+4); invers menambahkan vektor lawan dan panjang tetap.",
+    "auditOpsi": [
+      "Benar: (3−3,0+4)=(0,4).",
+      "Salah: bayangan asal adalah (−3,4).",
+      "Benar: translasi merupakan isometri.",
+      "Benar: jumlah vektor keduanya nol."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; sifat dasar translasi.",
+    "signature": "tg-sifat-translasi-dasar"
+  },
+  {
+    "kode": 1730,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Persegi bersisi 4 cm didilatasi berpusat salah satu titik sudutnya dengan faktor 1/2. Nilailah pernyataan berikut.",
+    "opsi": [
+      "Sisi bayangan 2 cm.",
+      "Luas bayangan 8 cm².",
+      "Keliling bayangan 8 cm.",
+      "Pusat dilatasi berpindah 2 cm."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Sisi menjadi 2, luas 4, keliling 8, dan pusat tetap.",
+    "auditOpsi": [
+      "Benar: 4×1/2=2.",
+      "Salah: luasnya 16×1/4=4.",
+      "Benar: 4×2=8.",
+      "Salah: pusat selalu tetap pada dilatasi."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; skala langsung.",
+    "signature": "tg-skala-persegi-dasar"
+  },
+  {
+    "kode": 1731,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Operator harus memetakan A(1,2) ke A′(4,1) dan B(3,2) ke B′(6,1) dengan satu translasi. C(2,5) dilaporkan menjadi C′(5,5). Keputusan audit paling tepat adalah ...",
+    "opsi": [
+      "Terima semua karena absis bertambah 3.",
+      "Tolak C′; seharusnya (5,4).",
+      "Tolak B′; seharusnya (6,3).",
+      "Tidak ada translasi yang memenuhi A dan B."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "A dan B memberi vektor sama (3,−1), sehingga C harus menjadi (5,4).",
+    "auditOpsi": [
+      "Salah: ordinat juga wajib berkurang 1.",
+      "Benar: memakai vektor yang konsisten dari dua pasangan.",
+      "Salah: B′(6,1) sudah benar.",
+      "Salah: kedua selisih sama (3,−1)."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis konsistensi beberapa pasangan dan melokalisasi data salah.",
+    "signature": "tg-audit-translasi-tiga-label"
+  },
+  {
+    "kode": 1732,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah refleksi garis tunggal mengirim A(0,1) ke (4,1) dan B(1,3) ke (3,3). Siswa mengusulkan sumbu y karena ordinat tetap. Evaluasi yang benar adalah ...",
+    "opsi": [
+      "Benar, ordinat tetap cukup membuktikan sumbu y.",
+      "Salah, garis cermin harus y=2.",
+      "Salah, garis cermin x=2, yaitu pembagi tegak lurus kedua pasangan.",
+      "Benar, setiap garis vertikal memberi pasangan itu."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Titik tengah kedua pasangan memiliki absis 2 dan segmen penghubung horizontal; sumbu cerminnya x=2.",
+    "auditOpsi": [
+      "Salah: sumbu y akan memetakan (0,1) ke dirinya.",
+      "Salah: y=2 mengubah ordinat, bukan absis.",
+      "Benar: kedua pembagi tegak lurus berimpit di x=2.",
+      "Salah: posisi garis menentukan jarak pasangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai alasan yang tidak cukup dan mengonstruksi garis dari syarat refleksi.",
+    "signature": "tg-inferensi-cermin-pembagi"
+  },
+  {
+    "kode": 1733,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua program bekerja pada seluruh bidang. Program I mencerminkan pada sumbu x lalu mentranslasi (0,4). Program II mentranslasi (0,4) lalu mencerminkan pada sumbu x. Klaim bahwa keduanya sama dapat dibantah dengan ...",
+    "opsi": [
+      "O(0,0), karena hasil I (0,4) dan II (0,−4).",
+      "O(0,0), karena kedua hasil (0,4).",
+      "Titik pada sumbu x tidak bisa menjadi saksi.",
+      "Keduanya sama karena sama-sama memakai dua operasi."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Komposisi I adalah (x,4−y), sedangkan II (x,−y−4). Titik asal sudah membedakannya.",
+    "auditOpsi": [
+      "Benar: satu contoh berbeda cukup membantah kesamaan fungsi.",
+      "Salah: translasi lebih dahulu lalu refleksi menghasilkan ordinat −4.",
+      "Salah: asal justru saksi yang sah.",
+      "Salah: urutan operasi memengaruhi hasil."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih kontra-contoh untuk mengevaluasi klaim komutativitas.",
+    "signature": "tg-kontracontoh-urutan-refleksi-translasi"
+  },
+  {
+    "kode": 1734,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Bangun berlabel dipetakan oleh satu dari empat operasi berikut. Diketahui A(1,0) menjadi (0,1) dan B(0,2) menjadi (−2,0). Operasi yang konsisten dengan kedua data adalah ...",
+    "opsi": [
+      "Refleksi y=x.",
+      "Rotasi 90° searah jarum jam di O.",
+      "Translasi (−1,1).",
+      "Rotasi 90° berlawanan arah jarum jam di O."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Data A saja cocok dengan refleksi y=x dan rotasi positif 90°. Data B membedakannya: rotasi memberi (−2,0).",
+    "auditOpsi": [
+      "Salah: B menjadi (2,0).",
+      "Salah: A menjadi (0,−1).",
+      "Salah: B menjadi (−1,3).",
+      "Benar: aturan (−y,x) memenuhi kedua pasangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan dua kendala untuk menyingkirkan identifikasi ambigu.",
+    "signature": "tg-identifikasi-dua-saksi-rotasi"
+  },
+  {
+    "kode": 1735,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dilatasi berfaktor 2 mengirim A(2,1) ke A′(5,1). Seorang siswa memilih pusat O karena faktor diketahui. Pusat yang memenuhi data dan alasan penolakannya adalah ...",
+    "opsi": [
+      "(1,1), karena pusat adalah titik tengah AA′.",
+      "(−1,1), karena A′=2A−C sehingga C=2A−A′.",
+      "(0,0), karena semua dilatasi berpusat di asal.",
+      "(3,0), karena C=A′−A."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "A′=C+2(A−C)=2A−C; pusat (4,2)−(5,1)=(−1,1).",
+    "auditOpsi": [
+      "Salah: titik tengah sebenarnya (3,5;1), dan pusat bukan titik tengah untuk faktor 2.",
+      "Benar: substitusi menghasilkan (5,1).",
+      "Salah: pusat asal menghasilkan (4,2).",
+      "Salah: selisih pasangan bukan pusat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pusat tak diketahui dan menolak asumsi pusat asal.",
+    "signature": "tg-inferensi-pusat-dilatasi"
+  },
+  {
+    "kode": 1736,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Satu dilatasi berpusat C(1,1) harus memetakan P(3,1) ke (7,1) dan Q(1,2) ke (1,4). Operator menolak karena pertambahan koordinat berbeda. Evaluasi yang benar ...",
+    "opsi": [
+      "Penolakan benar: semua titik wajib berpindah dengan vektor sama.",
+      "Penolakan benar: faktor P adalah 2 dan Q adalah 3.",
+      "Penolakan salah: kedua vektor dari C dikalikan 3.",
+      "Penolakan salah: kedua vektor perpindahannya sama."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "CP=(2,0) menjadi (6,0), CQ=(0,1) menjadi (0,3). Keduanya faktor 3; vektor perpindahan tidak harus sama.",
+    "auditOpsi": [
+      "Salah: syarat vektor sama berlaku pada translasi.",
+      "Salah: rasio dari pusat untuk P adalah 6/2=3.",
+      "Benar: kedua data memenuhi pusat dan faktor yang sama.",
+      "Salah: perpindahan (4,0) dan (0,2) berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kriteria keliru dengan membedakan translasi dan dilatasi.",
+    "signature": "tg-audit-kriteria-faktor-dari-pusat"
+  },
+  {
+    "kode": 1737,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Segitiga berlabel memiliki A(0,0), B(4,0), C(0,3). Bayangan yang dilaporkan A′(2,1), B′(6,1), C′(2,−2). Apakah satu translasi mungkin menjelaskan ketiganya?",
+    "opsi": [
+      "Tidak; vektor untuk C berbeda meskipun panjang sisi terjaga.",
+      "Ya; semua panjang sisi terjaga sehingga pasti translasi.",
+      "Ya; A dan B cukup, C boleh berbeda aturan.",
+      "Tidak; translasi selalu mengubah panjang sisi."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Vektor A dan B (2,1), tetapi C (2,−5). Pemetaan ini refleksi sumbu x diikuti translasi; kekongruenan tidak membuktikan translasi.",
+    "auditOpsi": [
+      "Benar: kesamaan panjang tidak menjamin kesamaan vektor perpindahan.",
+      "Salah: refleksi juga menjaga panjang.",
+      "Salah: satu translasi harus berlaku untuk semua label.",
+      "Salah: translasi mempertahankan panjang."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan syarat perlu kekongruenan dari syarat cukup translasi.",
+    "signature": "tg-kongruen-bukan-translasi"
+  },
+  {
+    "kode": 1738,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Peta persegi panjang berukuran 6×4 hendak diperbesar secara sebangun agar muat dalam bingkai 15×9, dengan sisi sejajar bingkai dan tanpa pemotongan. Faktor positif maksimum dan kendala aktifnya adalah ...",
+    "opsi": [
+      "2,5; lebar 15 menjadi kendala.",
+      "3; luas bingkai saja menentukan faktor.",
+      "2; faktor harus bilangan bulat.",
+      "2,25; tinggi 9 menjadi kendala."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Harus 6k≤15 dan 4k≤9, maka k≤min(2,5;2,25)=2,25. Lebar hasil 13,5 masih muat.",
+    "auditOpsi": [
+      "Salah: tinggi menjadi 10, melebihi 9.",
+      "Salah: kedua dimensi wajib dipenuhi, bukan sekadar luas.",
+      "Salah: tidak ada syarat faktor bulat.",
+      "Benar: tinggi tepat 9 dan lebar 13,5."
+    ],
+    "level": "C4",
+    "alasanHots": "Memodelkan dua kendala skala dan menentukan pembatas optimum.",
+    "signature": "tg-optimasi-skala-bingkai"
+  },
+  {
+    "kode": 1739,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Robot memakai rotasi 180° di pusat C yang belum diketahui. P(1,2) menjadi (5,4). Laporan kedua menyebut Q(0,0) menjadi (6,5). Perbaikan yang tepat tanpa mengubah pasangan P adalah ...",
+    "opsi": [
+      "Ubah bayangan Q menjadi (4,2).",
+      "Ubah bayangan Q menjadi (6,6).",
+      "Terima (6,5) karena jaraknya hampir sama.",
+      "Ubah pusat menjadi (3;2,5) dan pertahankan semua laporan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "C adalah titik tengah PP′=(3,3), sehingga Q′=2C−Q=(6,6).",
+    "auditOpsi": [
+      "Salah: memakai selisih P′−P, bukan dua kali pusat.",
+      "Benar: kedua pasangan lalu memiliki titik tengah (3,3).",
+      "Salah: rotasi menuntut koordinat eksak.",
+      "Salah: pusat (3;2,5) tidak lagi memenuhi P."
+    ],
+    "level": "C4",
+    "alasanHots": "Menemukan pusat bersama dan memperbaiki laporan yang tidak konsisten.",
+    "signature": "tg-audit-pusat-setengah-putaran"
+  },
+  {
+    "kode": 1740,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua refleksi berturut-turut terhadap x=1 lalu x=4 dipakai untuk memindahkan seluruh logo. Desainer ingin menggantinya dengan satu perintah yang setara pada setiap titik. Pilihan tepat ...",
+    "opsi": [
+      "Translasi (3,0).",
+      "Refleksi x=2,5.",
+      "Translasi (6,0).",
+      "Rotasi 180° di (2,5;0)."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Absis berubah x→2−x→8−(2−x)=x+6 dan ordinat tetap.",
+    "auditOpsi": [
+      "Salah: perpindahan dua kali jarak antar garis, bukan satu kali.",
+      "Salah: dua refleksi sejajar tidak setara satu refleksi.",
+      "Benar: rumus umum menghasilkan (x+6,y).",
+      "Salah: rotasi 180° juga menegasikan ordinat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyederhanakan komposisi secara umum, bukan pada satu titik saja.",
+    "signature": "tg-komposisi-cermin-sejajar"
+  },
+  {
+    "kode": 1741,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Segitiga berlabel A(0,0), B(2,0), C(0,1) dipetakan ke A′(0,0), B′(4,0), C′(0,3). Penjual menyebutnya pembesaran sebangun. Argumen penolakan paling kuat adalah ...",
+    "opsi": [
+      "Rasio AB′ terhadap AB adalah 2, tetapi rasio AC′ terhadap AC adalah 3.",
+      "Luas kedua segitiga berbeda, jadi tidak mungkin sebangun.",
+      "Titik A tetap, sehingga pembesaran mustahil.",
+      "Sudut A sama, sehingga klaim pasti benar."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kesebangunan berlabel memerlukan satu rasio panjang yang sama. Rasio 2 dan 3 bertentangan.",
+    "auditOpsi": [
+      "Benar: dua sisi bersesuaian sudah memberi kontradiksi faktor tunggal.",
+      "Salah: bangun sebangun boleh berbeda luas.",
+      "Salah: pusat dilatasi justru tetap.",
+      "Salah: satu sudut sama belum cukup."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih bukti penolakan yang sah terhadap klaim kesebangunan.",
+    "signature": "tg-bantahan-skala-anisotropik"
+  },
+  {
+    "kode": 1742,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah mesin hanya dapat melakukan translasi. Teknisi diminta memetakan seluruh lingkaran berpusat (1,2) berjari-jari 3 menjadi lingkaran berpusat (5,−1) berjari-jari 4. Keputusan tepat adalah ...",
+    "opsi": [
+      "Gunakan vektor (4,−3); semua syarat terpenuhi.",
+      "Gunakan vektor (5,−1); pusat lama diabaikan.",
+      "Cukup menguji satu titik lingkaran.",
+      "Mustahil; perpindahan pusat bisa dipenuhi tetapi jari-jari tidak."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Translasi (4,−3) memindah pusat sesuai target tetapi tetap berjari-jari 3. Tidak ada translasi yang mengubah radius.",
+    "auditOpsi": [
+      "Salah: hanya kendala pusat terpenuhi.",
+      "Salah: pusat hasil (6,1), dan radius tetap 3.",
+      "Salah: kecocokan satu titik tidak membuktikan seluruh lingkaran.",
+      "Benar: invariansi jarak dari pusat menghalangi radius 4."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kelayakan berdasarkan kendala posisi dan invarian ukuran.",
+    "signature": "tg-kelayakan-lingkaran-translasi"
+  },
+  {
+    "kode": 1743,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Untuk semua titik bidang, R adalah refleksi sumbu x dan T translasi vektor (a,b). Pilih semua pernyataan benar tentang syarat R setelah T sama dengan T setelah R.",
+    "opsi": [
+      "Kesamaan berlaku jika b=0.",
+      "Kesamaan selalu berlaku jika a=0.",
+      "Membandingkan ordinat y+b dan y−b sesudah penegasian menunjukkan b harus 0.",
+      "Vektor (3,0) merupakan contoh translasi yang memenuhi kesamaan."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "R(T(x,y))=(x+a,−y−b), T(R(x,y))=(x+a,−y+b), sama tepat ketika b=0.",
+    "auditOpsi": [
+      "Benar: komponen sejajar garis cermin tidak berubah.",
+      "Salah: a=0,b=1 adalah kontra-contoh.",
+      "Benar: −y−b=−y+b memberi 2b=0.",
+      "Benar: b=0 memenuhi syarat."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan syarat perlu dan cukup komutativitas dari bentuk umum.",
+    "signature": "tg-syarat-komutasi-refleksi"
+  },
+  {
+    "kode": 1744,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Suatu dilatasi berpusat O memetakan P(2,−1) ke P′(−6,3). Teknisi mengklaim bahwa tanda negatif membuat luas berarah negatif dan dua penerapan selalu saling membatalkan. Pilih semua evaluasi yang benar; luas berarti luas geometris tak bertanda.",
+    "opsi": [
+      "Faktornya −3.",
+      "Setiap titik dan bayangannya berada pada sinar yang sama dari O.",
+      "Luas segitiga tak degenerat dikalikan 9.",
+      "Komposisi dilatasi ini dengan dirinya memetakan (1,2) ke (9,18)."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Faktor −3 teridentifikasi dari kedua komponen. Faktor luas 9; komposisi faktor (−3)²=9.",
+    "auditOpsi": [
+      "Benar: (−6)/2=3/(−1)=−3.",
+      "Salah: titik nonpusat berada pada sinar berlawanan.",
+      "Benar: luas dikalikan kuadrat faktor.",
+      "Benar: dua dilatasi sepusat menghasilkan faktor 9."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi dua generalisasi keliru tentang tanda faktor dan invers melalui inferensi faktor, invarian luas tak bertanda, serta komposisi.",
+    "signature": "tg-inferensi-faktor-negatif-konsekuensi"
+  },
+  {
+    "kode": 1745,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "A(0,0), B(2,0), C(0,2) harus dipetakan berurutan ke A′(1,1), B′(1,3), C′(−1,1). Pilih semua strategi yang benar untuk seluruh tiga titik. O adalah (0,0).",
+    "opsi": [
+      "Rotasi 90° berlawanan arah jarum jam di O, lalu translasi (1,1).",
+      "Translasi (1,1), lalu rotasi 90° berlawanan arah jarum jam di O.",
+      "Translasi (1,−1), lalu rotasi 90° berlawanan arah jarum jam di O.",
+      "Refleksi y=x, lalu translasi (1,1)."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Target memakai F(x,y)=(1−y,1+x). Pada strategi C, rotasi vektor (1,−1) menjadi (1,1), sehingga setara A.",
+    "auditOpsi": [
+      "Benar: rumusnya (1−y,1+x).",
+      "Salah: A menjadi (−1,1), bukan (1,1).",
+      "Benar: (x+1,y−1) diputar menjadi (1−y,x+1).",
+      "Salah: C menjadi (3,1), bukan (−1,1)."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan strategi komposisi dengan koreksi vektor saat urutan ditukar.",
+    "signature": "tg-strategi-setara-rotasi-translasi"
+  },
+  {
+    "kode": 1746,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua titik berbeda P(1,0), Q(3,0) masing-masing tetap oleh transformasi. Pilih semua jenis transformasi berikut yang masih mungkin, tanpa menuntut titik lain tetap.",
+    "opsi": [
+      "Refleksi terhadap garis y=0.",
+      "Rotasi 90° dengan pusat sembarang.",
+      "Translasi vektor nol.",
+      "Dilatasi faktor 2 dengan pusat sembarang."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Refleksi dapat menetapkan seluruh garis PQ dan translasi nol menetapkan bidang. Rotasi 90° serta dilatasi 2 masing-masing hanya memiliki satu titik tetap.",
+    "auditOpsi": [
+      "Benar: P dan Q terletak pada garis cermin.",
+      "Salah: titik tetap rotasi 90° hanya pusatnya.",
+      "Benar: identitas menetapkan keduanya.",
+      "Salah: persamaan X=C+2(X−C) memaksa X=C."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyeleksi jenis transformasi yang mungkin dengan membandingkan struktur himpunan titik tetap: garis, seluruh bidang, atau satu pusat saja; bukan sekadar menghitung bayangan titik.",
+    "signature": "tg-kendala-dua-titik-tetap"
+  },
+  {
+    "kode": 1747,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "F adalah refleksi terhadap y=x, kemudian refleksi terhadap sumbu y. Seorang siswa menduga F adalah refleksi tunggal. Nilailah empat pernyataan berikut.",
+    "opsi": [
+      "F(x,y)=(−y,x).",
+      "F adalah rotasi 90° berlawanan arah jarum jam di O.",
+      "F menetapkan semua titik garis y=x.",
+      "Dugaan refleksi tunggal terbantahkan karena F hanya mempunyai satu titik tetap."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Komposisi (x,y)→(y,x)→(−y,x). Persamaan (−y,x)=(x,y) hanya memberi (0,0), berbeda dari refleksi garis yang menetapkan satu garis.",
+    "auditOpsi": [
+      "Benar: absis hasil pertukaran kemudian dinegasikan.",
+      "Benar: aturan persis rotasi positif 90°.",
+      "Salah: (1,1) menjadi (−1,1).",
+      "Benar: refleksi garis memiliki tak hingga titik tetap segaris."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi klasifikasi transformasi menggunakan bukti titik tetap.",
+    "signature": "tg-bukti-dua-cermin-berpotongan"
+  },
+  {
+    "kode": 1748,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Sebuah logo luasnya 12 cm² didilatasi dengan faktor k>0. Hasil harus memiliki luas 108 cm² dan panjang segmen acuan yang semula 5 cm tidak melebihi 14 cm. Nilailah kesimpulan berikut.",
+    "opsi": [
+      "Syarat luas memaksa k=3.",
+      "Syarat segmen memberi k≤2,8.",
+      "Kedua syarat dapat dipenuhi sekaligus oleh k=3.",
+      "Memilih k=2,8 memenuhi batas segmen tetapi gagal memenuhi luas target."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "12k²=108 memberi k=3, tetapi 5k≤14 memberi k≤2,8. Pada k=2,8 luasnya 94,08 cm².",
+    "auditOpsi": [
+      "Benar: akar positif 108/12 adalah 3.",
+      "Benar: bagi pertidaksamaan dengan 5.",
+      "Salah: panjang hasil 15 melebihi 14.",
+      "Benar: luas 12×7,84=94,08, bukan 108."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji kelayakan dua kendala skala yang saling bertentangan.",
+    "signature": "tg-konflik-luas-batas-panjang"
+  },
+  {
+    "kode": 1749,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Data menunjukkan A(1,1)→(3,3) dan B(2,2)→(6,6). Teknisi menyatakan transformasinya pasti dilatasi faktor 3 di O, tanpa pembatasan jenis transformasi lain. Nilailah pernyataan berikut.",
+    "opsi": [
+      "Dilatasi faktor 3 di O cocok dengan data.",
+      "Dua pasangan pada garis yang sama sudah memaksa aturan pada seluruh bidang.",
+      "Aturan F(x,y)=(3x,2y+x) juga cocok dengan kedua data.",
+      "Menguji (0,1) membedakan F dari dilatasi tersebut."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Pada y=x, F(x,x)=(3x,3x), sehingga dua data tidak membedakan. Pada (0,1), F memberi (0,2), dilatasi memberi (0,3).",
+    "auditOpsi": [
+      "Benar: kedua koordinat data dikalikan 3.",
+      "Salah: aturan F yang berbeda menjadi kontra-contoh.",
+      "Benar: F(1,1)=(3,3), F(2,2)=(6,6).",
+      "Benar: hasil (0,2) dan (0,3) berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kecukupan bukti dan memilih data uji pembeda terhadap aturan alternatif.",
+    "signature": "tg-kecukupan-data-segaris"
+  },
+  {
+    "kode": 1750,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Papan berbentuk persegi panjang adalah himpunan titik 0≤x≤8 dan 0≤y≤6. Paket berbentuk segitiga memiliki titik sudut (1,1),(4,1),(1,3). Paket ditranslasi (a,b) tanpa rotasi dan seluruhnya harus berada di papan, batas boleh disentuh. Nilailah pernyataan berikut.",
+    "opsi": [
+      "Syarat horizontal tepat −1≤a≤4.",
+      "Syarat vertikal tepat −1≤b≤3.",
+      "Vektor (4,3) masih diperbolehkan.",
+      "Memeriksa satu titik sudut saja selalu cukup untuk menjamin seluruh paket muat."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Rentang absis hasil [1+a,4+a] dan ordinat [1+b,3+b]. Batas ekstrem memberi syarat; papan konveks sehingga semua sudut di dalam menjamin segitiga di dalam.",
+    "auditOpsi": [
+      "Benar: 1+a≥0 dan 4+a≤8.",
+      "Benar: 1+b≥0 dan 3+b≤6.",
+      "Benar: titik sudut menjadi (5,4),(8,4),(5,6).",
+      "Salah: (a,b)=(6,0) menjaga titik pertama di papan tetapi titik kedua keluar."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan daerah vektor layak dan menilai kecukupan prosedur pemeriksaan.",
+    "signature": "tg-daerah-layak-translasi-paket"
+  },
+  {
+    "kode": 1751,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Mesin melakukan dilatasi faktor 2 di O lalu translasi vektor v. Urutan hendak ditukar menjadi translasi v dahulu lalu dilatasi faktor 2 dengan pusat C(3,−1), tanpa mengubah hasil pada satu pun titik. Nilai v yang memenuhi adalah ...",
+    "opsi": [
+      "(3,−1)",
+      "(−3,1)",
+      "(6,−2)",
+      "(0,0)"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Urutan awal 2X+v. Urutan baru C+2(X+v−C)=2X+2v−C. Sama pada seluruh bidang jika v=C.",
+    "auditOpsi": [
+      "Benar: 2v−C=v ketika v=C.",
+      "Salah: urutan baru memiliki konstanta −3C, bukan −C.",
+      "Salah: urutan baru memiliki konstanta 3C, bukan 2C.",
+      "Salah: konstanta baru −C tidak nol."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan identitas komposisi dengan pusat berubah dan vektor tak diketahui.",
+    "signature": "tg-rekayasa-urutan-pusat-berubah"
+  },
+  {
+    "kode": 1752,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua refleksi dilakukan pada garis x=p lalu x=q. Hasilnya harus sama dengan translasi (10,0). Selain itu titik tengah antara kedua garis wajib berada pada x=1. Pasangan (p,q) yang mungkin adalah ...",
+    "opsi": [
+      "(−4,6)",
+      "(−1,5;3,5)",
+      "(3,5;−1,5)",
+      "(−2,3)"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Komposisi memberi 2(q−p)=10, jadi q−p=5. Titik tengah memberi p+q=2. Maka p=−1,5 dan q=3,5.",
+    "auditOpsi": [
+      "Salah: selisih 10 menghasilkan translasi 20.",
+      "Benar: selisih 5 dan jumlah 2 memenuhi dua syarat.",
+      "Salah: urutan terbalik menghasilkan translasi −10.",
+      "Salah: titik tengahnya x=0,5, bukan 1."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyintesiskan kendala komposisi dan lokasi garis melalui sistem dua persamaan.",
+    "signature": "tg-desain-cermin-dua-kendala"
+  },
+  {
+    "kode": 1753,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah isometri bidang memetakan tiga titik berlabel A(0,0), B(2,0), C(0,1) ke A′(1,2), B′(1,4), C′(2,2). Teknisi mengklaim cukup rotasi dan translasi, tanpa refleksi. Evaluasi paling kuat ...",
+    "opsi": [
+      "Benar karena semua panjang sisi tetap.",
+      "Salah karena A tidak tetap.",
+      "Salah karena urutan orientasi ABC berbalik, sedangkan rotasi dan translasi mempertahankannya.",
+      "Benar karena luas tidak berubah."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Determinan (B−A,C−A)=2, sedangkan (B′−A′,C′−A′)=−2. Tanda berbalik; rotasi dan translasi saja tidak dapat menghasilkan itu.",
+    "auditOpsi": [
+      "Salah: panjang tetap juga berlaku pada refleksi.",
+      "Salah: translasi boleh memindahkan A.",
+      "Benar: tanda orientasi adalah penghalang yang sah.",
+      "Salah: luas tak bertanda tidak mendeteksi pembalikan."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih invarian orientasi untuk membuktikan ketidakmungkinan strategi.",
+    "signature": "tg-bukti-orientasi-isometri"
+  },
+  {
+    "kode": 1754,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Satu refleksi garis hendak mengirim P(0,0) ke P′(4,0) dan Q(1,1) ke Q′(3,2). Tim hanya memeriksa titik tengah kedua pasangan. Keputusan yang benar ...",
+    "opsi": [
+      "Mungkin; kedua titik tengah memiliki absis 2.",
+      "Mungkin; cukup mencerminkan terhadap x=2.",
+      "Mustahil karena refleksi tidak boleh memindahkan dua titik.",
+      "Mustahil; pasangan P memaksa garis x=2, yang mengirim Q ke (3,1), bukan Q′."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Pembagi tegak lurus PP′ adalah x=2 dan unik. Q′ yang diinginkan tidak simetris terhadap garis tersebut. Segmen QQ′ bahkan tidak horizontal.",
+    "auditOpsi": [
+      "Salah: titik tengah pada garis hanya syarat perlu; tegak lurus juga wajib.",
+      "Salah: ordinat Q tidak berubah di x=2.",
+      "Salah: refleksi dapat memindahkan banyak titik.",
+      "Benar: kendala unik dari P bertentangan dengan Q."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengaudit syarat perlu yang disalahartikan sebagai cukup dan membuktikan ketidaklayakan.",
+    "signature": "tg-refleksi-titik-tengah-tidak-cukup"
+  },
+  {
+    "kode": 1755,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Transformasi F adalah dilatasi faktor 2 berpusat A(1,0), dilanjutkan dilatasi faktor 1/2 berpusat B(5,0). Siswa mengklaim F identitas karena hasil kali faktor 1. Bantahan dan pengganti yang tepat adalah ...",
+    "opsi": [
+      "F translasi (2,0); pusat yang berbeda menyisakan perpindahan tetap.",
+      "F identitas; hasil kali faktor selalu cukup.",
+      "F dilatasi faktor 1 berpusat (3,0) yang memindahkan titik.",
+      "F translasi (−2,0); pusat pertama selalu menarik hasil ke kiri."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tahap pertama 2X−A. Tahap kedua (1/2)(2X−A)+(1/2)B=X+(B−A)/2=X+(2,0).",
+    "auditOpsi": [
+      "Benar: pusat berbeda menimbulkan konstanta (2,0).",
+      "Salah: hasil kali faktor 1 tidak menghapus perbedaan pusat.",
+      "Salah: dilatasi faktor 1 selalu identitas.",
+      "Salah: tanda perpindahan positif, dari A menuju B."
+    ],
+    "level": "C5",
+    "alasanHots": "Membantah generalisasi komposisi sepusat ketika syarat pusat sama tidak terpenuhi.",
+    "signature": "tg-komposisi-resiprokal-beda-pusat"
+  },
+  {
+    "kode": 1756,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Mesin F memutar 90° berlawanan arah jarum jam di O lalu mentranslasi (4,2). Teknisi ingin menggantinya dengan satu rotasi 90° berlawanan arah jarum jam. Pusat pengganti dan alasan validitasnya adalah ...",
+    "opsi": [
+      "(4,2), karena vektor translasi selalu menjadi pusat.",
+      "(1,3), karena C−R(C)=(4,2) sehingga rumus berlaku untuk semua titik.",
+      "(2,1), karena pusat selalu setengah vektor.",
+      "Tidak mungkin karena gabungan rotasi dan translasi tidak pernah rotasi."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Rotasi di C memiliki rumus R(X)+C−R(C). Jika C=(h,k), C−R(C)=(h+k,k−h). Sistem h+k=4 dan k−h=2 memberi (1,3).",
+    "auditOpsi": [
+      "Salah: C−R(C) untuk (4,2) adalah (6,−2).",
+      "Benar: (1,3)−(−3,1)=(4,2).",
+      "Salah: (2,1) memberi konstanta (3,−1).",
+      "Salah: solusi pusat eksplisit membuktikan mungkin."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi pusat rotasi ekuivalen melalui identitas transformasi seluruh bidang.",
+    "signature": "tg-pusat-rotasi-ekuivalen"
+  },
+  {
+    "kode": 1757,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Untuk parameter nyata a, transformasi F_a(x,y)=(x+a,−y+6). Pilih semua pernyataan benar tentang klasifikasinya.",
+    "opsi": [
+      "Jika a=0, F_a adalah refleksi pada y=3.",
+      "Jika a≠0, F_a tidak memiliki titik tetap dan bukan refleksi garis tunggal.",
+      "Untuk semua a, komposisi F_a dengan dirinya adalah identitas.",
+      "Jika a≠0, kuadrat F_a adalah translasi (2a,0)."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Titik tetap memerlukan a=0 dan y=3. Komposisi dua kali memberi (x+2a,y), jadi bukan identitas saat a≠0.",
+    "auditOpsi": [
+      "Benar: y menjadi 2×3−y.",
+      "Benar: x+a=x mustahil jika a≠0; refleksi garis selalu punya titik tetap.",
+      "Salah: a=1 memberi translasi (2,0).",
+      "Benar: komponen vertikal saling meniadakan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis perubahan klasifikasi berdasarkan parameter, titik tetap, dan kuadrat transformasi.",
+    "signature": "tg-klasifikasi-refleksi-geser-parameter"
+  },
+  {
+    "kode": 1758,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Tim menyatakan semua urutan dari operasi berikut memberi hasil sama pada seluruh bidang: D dilatasi faktor 2 di O, R rotasi 90° berlawanan arah jarum jam di O, T translasi (1,0). Pilih semua evaluasi benar.",
+    "opsi": [
+      "D dan R boleh ditukar karena keduanya sepusat dan perkalian skalar komutatif dengan rotasi.",
+      "D dan T boleh ditukar tanpa perubahan vektor.",
+      "R setelah T menghasilkan bayangan O=(0,1), tetapi T setelah R menghasilkan (1,0).",
+      "D setelah T setara T dengan vektor (2,0) setelah D, bukan T semula."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "D(RX)=R(DX). Namun D(X+e)=2X+2e, sedangkan T(DX)=2X+e. Rotasi juga mengubah e=(1,0) menjadi (0,1).",
+    "auditOpsi": [
+      "Benar: kedua rumus sama-sama 2R(X).",
+      "Salah: pada asal hasilnya (2,0) versus (1,0).",
+      "Benar: asal menjadi saksi ketidakkomutatifan.",
+      "Benar: vektor harus ikut dikalikan 2."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi klaim universal urutan melalui identitas dan kontra-contoh serta memberi koreksi strategi.",
+    "signature": "tg-audit-tiga-operasi-komutatif"
+  },
+  {
+    "kode": 1759,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Diketahui tiga titik A(0,0), B(1,0), C(0,1). Dua transformasi F dan G masing-masing merupakan komposisi berhingga translasi, rotasi, refleksi, dan dilatasi dengan faktor tak nol. Diketahui F dan G memberi bayangan sama pada A,B,C. Nilailah argumen berikut.",
+    "opsi": [
+      "Karena komposisi tersebut berbentuk affine, kesamaan pada tiga titik tidak segaris memaksa F=G di seluruh bidang.",
+      "Kesamaan pada A dan B saja selalu cukup.",
+      "Setiap titik (x,y) dapat ditulis A+x(B−A)+y(C−A), sehingga bayangannya ditentukan oleh bayangan A,B,C.",
+      "Mengganti C dengan (2,0) tetap menjamin keunikan transformasi."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Transformasi affine memiliki bentuk MX+t. Bayangan A menentukan t; selisih bayangan B dan C terhadap A menentukan dua kolom M. Dua titik segaris saja tidak membedakan identitas dari refleksi sumbu x.",
+    "auditOpsi": [
+      "Benar: selisih dua aturan affine nol pada basis dan asal.",
+      "Salah: identitas dan refleksi sumbu x sama pada A,B tetapi beda pada C.",
+      "Benar: affine mempertahankan kombinasi affine dengan koefisien berjumlah 1.",
+      "Salah: tiga titik di sumbu x masih tidak membedakan identitas dari refleksi sumbu x."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai bukti kecukupan data berdasarkan basis affine dan kontra-contoh degenerasi.",
+    "signature": "tg-bukti-keunikan-tiga-titik-affine"
+  },
+  {
+    "kode": 1760,
+    "topik": "Transformasi geometri",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Sebuah transformasi S diperoleh dari komposisi translasi, rotasi, refleksi, dan dilatasi faktor tak nol. S memetakan A(0,0) ke A′(1,1), B(2,0) ke B′(1,5), C(0,1) ke C′(−1,1). Nilailah klaim berikut tentang S.",
+    "opsi": [
+      "Faktor skala panjang S adalah 2.",
+      "S dapat ditulis rotasi 90° berlawanan arah jarum jam di O, lalu dilatasi faktor 2 di O, lalu translasi (1,1).",
+      "S pasti mengandung refleksi dalam setiap representasinya karena absis C′ negatif.",
+      "Untuk setiap titik (x,y), S(x,y)=(1−2y,1+2x)."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Vektor AB=(2,0) menjadi (0,4) dan AC=(0,1) menjadi (−2,0): skala 2 serta rotasi positif 90°. Rumus affine ditentukan oleh tiga titik tidak segaris dan sama dengan (1−2y,1+2x).",
+    "auditOpsi": [
+      "Benar: panjang A′B′/AB=4/2=2, juga A′C′/AC=2.",
+      "Benar: komposisi menghasilkan (−2y,2x)+(1,1).",
+      "Salah: tanda absis bukan orientasi; representasi tanpa refleksi telah diberikan.",
+      "Benar: cocok dengan basis A,B,C dan keunikan affine menjamin seluruh bidang."
+    ],
+    "level": "C5",
+    "alasanHots": "Menyintesis skala, orientasi, dan keunikan affine untuk menilai representasi global.",
+    "signature": "tg-sintesis-kesebangunan-tiga-basis"
+  },
+  {
+    "kode": 1761,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Kubus memiliki rusuk 5 cm. Volumenya adalah ...",
+    "opsi": [
+      "25 cm³",
+      "75 cm³",
+      "125 cm³",
+      "150 cm³"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Volume kubus = 5³ = 125 cm³.",
+    "auditOpsi": [
+      "Salah: 25 adalah luas satu sisi.",
+      "Salah: 75 bukan 5³.",
+      "Benar: 5 × 5 × 5 = 125.",
+      "Salah: 150 adalah luas permukaan dalam cm²."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan rumus volume kubus.",
+    "signature": "ruang-kubus-rusuk-lima"
+  },
+  {
+    "kode": 1762,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Balok berukuran 8 cm × 3 cm × 4 cm mempunyai volume ...",
+    "opsi": [
+      "96 cm³",
+      "48 cm³",
+      "32 cm³",
+      "15 cm³"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "8 × 3 × 4 = 96 cm³.",
+    "auditOpsi": [
+      "Benar: ketiga dimensi dikalikan.",
+      "Salah: 48 hanya setengah volume.",
+      "Salah: 32 mengabaikan lebar 3.",
+      "Salah: 15 merupakan jumlah dimensi."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi ukuran balok.",
+    "signature": "ruang-balok-delapan-tiga-empat"
+  },
+  {
+    "kode": 1763,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Prisma tegak mempunyai alas segitiga siku-siku dengan kaki 6 cm dan 8 cm serta tinggi prisma 10 cm. Volumenya ...",
+    "opsi": [
+      "480 cm³",
+      "240 cm³",
+      "140 cm³",
+      "80 cm³"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Luas alas = 6 × 8 / 2 = 24; volume = 24 × 10 = 240 cm³.",
+    "auditOpsi": [
+      "Salah: tidak membagi luas segitiga dengan dua.",
+      "Benar: 24 × 10 = 240.",
+      "Salah: menjumlahkan kaki bukan menghitung luas alas.",
+      "Salah: 8 × 10 mengabaikan luas segitiga."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menggunakan luas alas dan tinggi.",
+    "signature": "ruang-prisma-segitiga-dasar"
+  },
+  {
+    "kode": 1764,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Limas beralas persegi sisi 6 cm memiliki tinggi tegak lurus alas 9 cm. Volumenya ...",
+    "opsi": [
+      "324 cm³",
+      "162 cm³",
+      "54 cm³",
+      "108 cm³"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Volume = (1/3) × 36 × 9 = 108 cm³.",
+    "auditOpsi": [
+      "Salah: 324 adalah volume prisma pembanding.",
+      "Salah: memakai faktor 1/2.",
+      "Salah: 6 × 9 belum menggunakan luas alas.",
+      "Benar: sepertiga 324 adalah 108."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rumus limas langsung.",
+    "signature": "ruang-limas-persegi-dasar"
+  },
+  {
+    "kode": 1765,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Tabung berjari-jari 7 cm dan tinggi 5 cm. Gunakan π = 22/7. Volumenya ...",
+    "opsi": [
+      "770 cm³",
+      "220 cm³",
+      "154 cm³",
+      "385 cm³"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "(22/7) × 49 × 5 = 770 cm³.",
+    "auditOpsi": [
+      "Benar: luas alas 154 dikali 5.",
+      "Salah: 220 memakai keliling alas kali tinggi.",
+      "Salah: 154 baru luas alas.",
+      "Salah: 385 adalah setengah volume."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi rumus tabung.",
+    "signature": "ruang-tabung-tujuh-lima"
+  },
+  {
+    "kode": 1766,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Jaring-jaring tertutup sebuah prisma segilima tegak terdiri atas ...",
+    "opsi": [
+      "1 segilima dan 5 persegi panjang",
+      "2 segilima dan 5 persegi panjang",
+      "2 segilima dan 6 persegi panjang",
+      "5 segitiga dan 1 segilima"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Dua alas kongruen dan lima sisi tegak membentuk prisma segilima.",
+    "auditOpsi": [
+      "Salah: satu alas penutup kurang.",
+      "Benar: dua alas dan lima sisi tegak.",
+      "Salah: jumlah sisi tegak seharusnya lima.",
+      "Salah: ini susunan sisi limas segilima."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali sisi prisma.",
+    "signature": "ruang-prisma-segilima-jumlah-sisi"
+  },
+  {
+    "kode": 1767,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua bangun yang volumenya 64 cm³ berdasarkan ukuran yang diberikan.",
+    "opsi": [
+      "Kubus rusuk 4 cm.",
+      "Balok 8 cm × 4 cm × 2 cm.",
+      "Limas dengan luas alas 16 cm² dan tinggi 4 cm.",
+      "Prisma dengan luas alas 8 cm² dan tinggi 8 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Volume berturut-turut 64, 64, 64/3, dan 64 cm³.",
+    "auditOpsi": [
+      "Benar: 4³ = 64.",
+      "Benar: 8 × 4 × 2 = 64.",
+      "Salah: limas memerlukan faktor 1/3.",
+      "Benar: 8 × 8 = 64."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; membandingkan hasil rumus langsung.",
+    "signature": "ruang-empat-volume-enamempat"
+  },
+  {
+    "kode": 1768,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua pernyataan benar tentang jaring-jaring bangun tertutup.",
+    "opsi": [
+      "Kubus tersusun dari enam persegi kongruen.",
+      "Tabung tersusun dari dua lingkaran kongruen dan satu persegi panjang.",
+      "Kerucut tersusun dari dua lingkaran dan satu segitiga.",
+      "Limas segiempat mempunyai empat sisi tegak segitiga."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Selimut kerucut berupa juring lingkaran, bukan segitiga, dan alasnya satu lingkaran.",
+    "auditOpsi": [
+      "Benar: kubus memiliki enam sisi persegi sama ukuran.",
+      "Benar: persegi panjang membentuk selimut tabung.",
+      "Salah: kerucut memerlukan satu lingkaran dan satu juring.",
+      "Benar: setiap rusuk alas segiempat menjadi alas satu segitiga."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; identifikasi komponen jaring-jaring.",
+    "signature": "ruang-komponen-jaring-beragam"
+  },
+  {
+    "kode": 1769,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Balok berukuran 10 cm × 5 cm × 4 cm. Tentukan Benar atau Salah setiap pernyataan.",
+    "opsi": [
+      "Volumenya 200 cm³.",
+      "Luas alas 10 cm × 5 cm adalah 50 cm².",
+      "Volumenya 0,2 liter.",
+      "Volumenya 200 liter."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Volume 200 cm³; 1 liter = 1000 cm³ sehingga 200 cm³ = 0,2 liter.",
+    "auditOpsi": [
+      "Benar: 10 × 5 × 4 = 200.",
+      "Benar: 10 × 5 = 50.",
+      "Benar: 200/1000 = 0,2.",
+      "Salah: faktor konversi 1000 diabaikan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; perhitungan dasar dan konversi.",
+    "signature": "ruang-balok-konversi-liter"
+  },
+  {
+    "kode": 1770,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Kerucut mempunyai jari-jari 3 cm dan tinggi tegak 4 cm. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Luas alasnya 9π cm².",
+      "Volumenya 36π cm³.",
+      "Volumenya 12π cm³.",
+      "Garis pelukisnya 5 cm."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Volume = 9π × 4/3 = 12π dan garis pelukis = √(9+16) = 5.",
+    "auditOpsi": [
+      "Benar: π × 3² = 9π.",
+      "Salah: 36π adalah volume tabung pembanding.",
+      "Benar: sepertiga 36π = 12π.",
+      "Benar: segitiga radius-tinggi-pelukis siku-siku."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan rumus dasar kerucut.",
+    "signature": "ruang-kerucut-tiga-empat-lima"
+  },
+  {
+    "kode": 1771,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah jaring kubus terdiri atas persegi satuan berpusat A(0,0), B(1,0), C(2,0), D(3,0), E(1,1), F(1,−1). Dua persegi berbagi engsel hanya jika pusatnya berjarak 1 horizontal atau vertikal. Setelah dilipat, sisi yang berhadapan dengan E adalah ...",
+    "opsi": [
+      "A",
+      "C",
+      "D",
+      "F"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "A-B-C-D menjadi sabuk empat sisi; E dan F menutup dua ujung berlawanan pada B.",
+    "auditOpsi": [
+      "Salah: A bertetangga dengan E setelah dilipat.",
+      "Salah: C juga bertetangga dengan E.",
+      "Salah: D adalah sisi sabuk yang tetap bertetangga dengan E.",
+      "Benar: E dan F menutup arah normal berlawanan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menelusuri perubahan ketetanggaan bidang menjadi pasangan normal berlawanan, bukan mengandalkan jarak pada kertas.",
+    "signature": "ruang-net-sabuk-lawan-penutup"
+  },
+  {
+    "kode": 1772,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Enam persegi satuan berpusat (0,0),(1,0),(2,0),(0,1),(1,1),(2,1) membentuk persegi panjang 3 × 2. Engsel adalah semua sisi bersama. Siswa menyebutnya jaring kubus karena ada enam persegi. Evaluasi yang tepat ...",
+    "opsi": [
+      "Benar; jumlah enam selalu cukup.",
+      "Salah; blok 2 × 2 memaksa empat sudut sisi bertemu, tidak sesuai sudut kubus.",
+      "Salah; kubus harus memiliki delapan sisi.",
+      "Benar; luas enam satuan membuktikan dapat dilipat."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Di simpul tengah blok 2 × 2 terdapat empat sudut siku-siku berjumlah 360°, sedangkan simpul kubus hanya tiga sudut sisi. Tanpa memotong engsel, susunan ini tidak menutup menjadi kubus.",
+    "auditOpsi": [
+      "Salah: jumlah sisi perlu tetapi tidak cukup.",
+      "Benar: hambatan lokal empat sudut menjelaskan kegagalan lipatan.",
+      "Salah: delapan adalah jumlah titik sudut, bukan sisi.",
+      "Salah: kesamaan luas tidak menjamin keterlipatan."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji kecukupan syarat jumlah sisi dengan bukti geometris lokal yang membantah klaim.",
+    "signature": "ruang-net-dua-kali-tiga-kontra"
+  },
+  {
+    "kode": 1773,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Jaring prisma segitiga tegak dibuat dari tiga persegi panjang 5 × 12, 12 × 12, dan 13 × 12 cm, yang dirangkai pada sisi panjang 12 cm menjadi sabuk. Dua tutup segitiga harus dipilih. Pilihan yang menjamin tepat adalah ...",
+    "opsi": [
+      "Dua segitiga bersisi 5, 12, 13 cm.",
+      "Dua segitiga berluas 30 cm², berapa pun panjang sisinya.",
+      "Dua segitiga bersisi 5, 5, 12 cm.",
+      "Satu segitiga bersisi 5, 12, 13 cm saja."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tepi sabuk pada tiap ujung berturut-turut 5,12,13; tutup harus kongruen dengan segitiga bersisi tersebut.",
+    "auditOpsi": [
+      "Benar: ketiga tepi tutup cocok dengan tepi sabuk.",
+      "Salah: luas sama tidak menjamin panjang tepi cocok.",
+      "Salah: 5+5 < 12 sehingga segitiga itu tidak ada.",
+      "Salah: ujung kedua akan terbuka."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kecocokan panjang tepi, keberadaan segitiga, dan kecukupan dua penutup.",
+    "signature": "ruang-prisma-kecocokan-sabuk"
+  },
+  {
+    "kode": 1774,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Lembar persegi panjang 12 cm × 18 cm digulung menjadi selimut tabung tanpa tumpang tindih. Pilihan I menjadikan 12 cm sebagai keliling alas; pilihan II menjadikan 18 cm sebagai keliling. Kedua tabung diberi alas. Mana berkapasitas lebih besar?",
+    "opsi": [
+      "I, karena lebih tinggi.",
+      "Keduanya sama karena luas selimut sama.",
+      "II, dengan volume 3/2 kali I.",
+      "II, dengan volume 9/4 kali I."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "V = K²h/(4π). Rasio II/I = (18² × 12)/(12² × 18) = 3/2.",
+    "auditOpsi": [
+      "Salah: pengaruh radius kuadrat mengalahkan penurunan tinggi.",
+      "Salah: luas selimut tetap tidak berarti volume tetap.",
+      "Benar: rasio kapasitas 1,5.",
+      "Salah: 9/4 mengabaikan rasio tinggi 2/3."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan dua strategi penggulungan dengan kendala luas bahan sama dan dua dimensi berubah bersamaan.",
+    "signature": "ruang-tabung-gulung-dua-orientasi"
+  },
+  {
+    "kode": 1775,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua limas memiliki luas alas sama. Limas P memiliki tinggi tegak 12 cm. Pada limas Q, seorang siswa hanya mengukur satu rusuk sepanjang 12 cm yang tidak tegak lurus bidang alas lalu menyimpulkan volume Q sama dengan P. Penilaian tepat ...",
+    "opsi": [
+      "Pasti benar karena semua panjang 12 dapat menjadi tinggi.",
+      "Pasti salah: tinggi tegak Q kurang dari 12 cm untuk limas tak degenerat.",
+      "Pasti benar jika jumlah sisi kedua alas sama.",
+      "Tidak dapat dibandingkan karena rumus volume limas tidak memakai tinggi."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Rusuk yang diukur tidak tegak lurus bidang alas, sehingga komponen horizontalnya positif. Jika panjang komponen itu d>0, tinggi Q=√(144−d²)<12. Dengan luas alas sama, volume Q lebih kecil daripada P.",
+    "auditOpsi": [
+      "Salah: tinggi wajib tegak lurus bidang alas.",
+      "Benar: komponen tegak lebih pendek daripada rusuk miring.",
+      "Salah: jumlah sisi alas tidak menghilangkan komponen horizontal rusuk miring.",
+      "Salah: V = luas alas × tinggi tegak / 3."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi salah identifikasi tinggi dan membuktikan arah ketaksamaan volume tanpa mengetahui tinggi Q secara tepat.",
+    "signature": "ruang-limas-rusuk-miring-bukan-tinggi"
+  },
+  {
+    "kode": 1776,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Akuarium beralas 30 cm × 20 cm berisi air setinggi 10 cm. Sebuah balok padat 10 cm × 10 cm × 6 cm diletakkan di dasar, seluruhnya terendam. Tidak ada air tumpah. Siswa mengaku air naik 6 cm karena tinggi balok 6 cm. Koreksi tepat ...",
+    "opsi": [
+      "Air naik 1 cm karena volume terdesak dibagi luas alas akuarium.",
+      "Air naik 6 cm karena balok ada di dasar.",
+      "Air turun 1 cm karena ruang untuk air berkurang.",
+      "Air tetap karena balok seluruhnya terendam."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Balok mendesak 600 cm³. Kenaikan permukaan = 600/(30 × 20) = 1 cm; tinggi akhir 11 cm.",
+    "auditOpsi": [
+      "Benar: kenaikan ditentukan volume, bukan tinggi benda saja.",
+      "Salah: tinggi benda tidak sama dengan kenaikan seluruh permukaan.",
+      "Salah: volume air tetap sehingga permukaannya justru naik.",
+      "Salah: benda terendam tetap mengambil ruang 600 cm³."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoreksi model kenaikan air dengan konservasi volume dan memeriksa syarat keterendaman.",
+    "signature": "ruang-perpindahan-air-balok"
+  },
+  {
+    "kode": 1777,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah kemasan balok bervolume 120 cm³ memiliki panjang, lebar, tinggi berupa bilangan bulat positif. Alasnya persegi dan tinggi minimal 4 cm. Pilihan dimensi yang memakai luas permukaan tertutup paling kecil adalah ...",
+    "opsi": [
+      "1 × 1 × 120 cm",
+      "2 × 2 × 30 cm",
+      "5 × 5 × 4,8 cm",
+      "Tidak ada; alas persegi mustahil untuk volume 120."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jika sisi alas a bulat, a² membagi 120. Hanya a = 1 atau 2; tinggi 120 atau 30. Luasnya 482 dan 248 cm². Pilihan sisi 5 memberi tinggi bukan bulat.",
+    "auditOpsi": [
+      "Salah: memenuhi syarat tetapi luas 482 lebih besar.",
+      "Benar: luas 2 × 4 + 4 × 2 × 30 = 248 cm² minimum di himpunan layak.",
+      "Salah: 4,8 tidak bulat.",
+      "Salah: pilihan 1 dan 2 merupakan contoh layak."
+    ],
+    "level": "C5",
+    "alasanHots": "Menyaring kandidat melalui keterbagian kuadrat sebelum mengoptimalkan luas permukaan.",
+    "signature": "ruang-optimasi-alas-persegi-bulat"
+  },
+  {
+    "kode": 1778,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah benda gabungan terdiri atas tabung radius 3 cm tinggi 8 cm dan kerucut radius 3 cm tinggi 4 cm yang menempel tepat pada salah satu alas tabung, tanpa tumpang tindih interior. Siswa menghitung V = π × 3² × (8+4). Kesalahan utamanya ...",
+    "opsi": [
+      "Seharusnya kedua volume dikurangkan.",
+      "Radius kerucut harus menjadi diameter tabung.",
+      "Tinggi kerucut perlu diberi faktor 1/3 dalam penjumlahan volume.",
+      "Volume tabung juga harus dibagi tiga."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "V = 72π + 12π = 84π cm³. Menyatukan tinggi tanpa faktor 1/3 memperlakukan kerucut sebagai tabung.",
+    "auditOpsi": [
+      "Salah: interior tidak bertumpuk, sehingga volume dijumlahkan.",
+      "Salah: radius kedua bangun sudah sama.",
+      "Benar: kontribusi kerucut 9π × 4/3.",
+      "Salah: tabung tetap memakai luas alas kali tinggi."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi model komposisi dua bangun yang berbagi alas tetapi memiliki faktor volume berbeda.",
+    "signature": "ruang-gabungan-tabung-kerucut-koreksi"
+  },
+  {
+    "kode": 1779,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah prisma tegak mempunyai alas trapesium. Diketahui panjang sisi sejajar 6 cm dan 10 cm serta tinggi prisma 15 cm. Data tambahan mana yang cukup untuk menentukan volumenya secara tunggal?",
+    "opsi": [
+      "Satu sisi miring trapesium panjangnya 5 cm, tanpa keterangan lain.",
+      "Keliling trapesium 26 cm, tanpa keterangan lain.",
+      "Jarak tegak lurus antara kedua sisi sejajar 4 cm.",
+      "Jumlah titik sudut prisma delapan."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Luas trapesium = 8d, sehingga perlu jarak d. Satu kaki atau jumlah dua kaki tidak secara umum menentukan d tanpa informasi bentuk tambahan.",
+    "auditOpsi": [
+      "Salah: kemiringan kaki 5 cm dapat berubah dan menghasilkan jarak berbeda.",
+      "Salah: jumlah kaki 10 cm masih memungkinkan berbagai pergeseran dan tinggi.",
+      "Benar: luas alas 32 cm² dan volume 480 cm³.",
+      "Salah: jumlah titik sudut hanya mengidentifikasi struktur prisma."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kecukupan data geometris dan membedakan panjang sisi dari jarak tegak lurus yang diperlukan.",
+    "signature": "ruang-prisma-trapesium-kecukupan"
+  },
+  {
+    "kode": 1780,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Bola logam radius 3 cm dilebur tanpa kehilangan bahan menjadi kerucut-kerucut radius 1 cm tinggi 3 cm. Siswa menyatakan diperoleh 12 kerucut karena rasio radius 3 dan faktor 4 dari rumus bola. Evaluasi yang tepat ...",
+    "opsi": [
+      "Benar; faktor radius selalu linear.",
+      "Salah; hanya 9 kerucut karena membandingkan luas lingkaran.",
+      "Salah; diperoleh 36 kerucut karena volume bola 36π dan tiap kerucut π.",
+      "Salah; diperoleh 108 kerucut karena volume bola 108π."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Volume bola = 4π × 27/3 = 36π; volume satu kerucut = π × 1² × 3/3 = π. Jumlah = 36.",
+    "auditOpsi": [
+      "Salah: radius bola muncul berpangkat tiga.",
+      "Salah: luas bukan besaran yang kekal saat peleburan.",
+      "Benar: rasio volume memberikan 36 benda utuh.",
+      "Salah: 108π mengabaikan pembagi tiga pada bola."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi strategi perbandingan lintas bangun dengan memilih volume sebagai besaran kekal.",
+    "signature": "ruang-lebur-bola-ke-kerucut"
+  },
+  {
+    "kode": 1781,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tabung P berjari-jari r dan tinggi h. Tabung Q berjari-jari 2r. Agar Q berkapasitas sama dengan P, perubahan tinggi yang tepat dan alasannya adalah ...",
+    "opsi": [
+      "h/2, karena radius dua kali.",
+      "h/4, karena luas alas menjadi empat kali.",
+      "2h, karena tinggi mengikuti radius.",
+      "h, karena bentuk keduanya tabung."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kapasitas tetap mensyaratkan 4πr² × tinggi Q = πr²h; tinggi Q = h/4.",
+    "auditOpsi": [
+      "Salah: h/2 masih menghasilkan volume dua kali.",
+      "Benar: kenaikan luas alas dikompensasi tinggi seperempat.",
+      "Salah: 2h menghasilkan volume delapan kali.",
+      "Salah: tinggi tetap menghasilkan volume empat kali."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kompensasi perubahan dua dimensi di bawah kendala volume tetap, bukan penskalaan sebangun.",
+    "signature": "ruang-tabung-kompensasi-radius-tinggi"
+  },
+  {
+    "kode": 1782,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Jaring selimut kerucut berupa juring berjari-jari 10 cm dengan sudut pusat 216°. Siswa memilih lingkaran penutup berjari-jari 10 cm karena sama dengan radius juring. Penutup yang benar dan alasannya ...",
+    "opsi": [
+      "Radius 10 cm; semua radius harus sama.",
+      "Radius 6 cm; keliling alas harus sama dengan panjang busur juring.",
+      "Radius 4 cm; gunakan bagian sudut yang hilang.",
+      "Radius 8 cm; tinggi kerucut selalu menjadi radius alas."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Busur = (216/360) × 20π = 12π. Maka 2πr = 12π dan r = 6 cm; 10 cm adalah garis pelukis.",
+    "auditOpsi": [
+      "Salah: menyamakan garis pelukis dengan radius alas.",
+      "Benar: panjang tepi yang disambung harus sama.",
+      "Salah: busur yang digunakan bukan komplemennya.",
+      "Salah: 8 adalah tinggi √(100−36), bukan radius alas."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis kesalahan identifikasi ukuran pada jaring kerucut melalui kendala kecocokan tepi lengkung.",
+    "signature": "ruang-juring-kerucut-penutup"
+  },
+  {
+    "kode": 1783,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Wadah balok berukuran dalam 20 cm × 15 cm × 10 cm mula-mula kosong. Air diisikan menggunakan gelas berisi tepat 250 mL setiap tuang. Abaikan ketebalan wadah dan tumpahan sebelum penuh. Pilih semua analisis yang benar.",
+    "opsi": [
+      "Dua belas gelas mengisi wadah tepat penuh.",
+      "Setelah delapan gelas, kedalaman air adalah 20/3 cm.",
+      "Tuangan ketiga belas akan meluapkan 250 mL air.",
+      "Sepuluh gelas menghasilkan kedalaman air 10 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Kapasitas 20×15×10=3000 cm³=3000 mL. Dua belas gelas tepat penuh. Delapan gelas berisi 2000 cm³ dengan tinggi 2000/300=20/3 cm. Setelah penuh, satu gelas tambahan meluap seluruhnya. Sepuluh gelas hanya setinggi 2500/300=25/3 cm.",
+    "auditOpsi": [
+      "Benar: 12×250=3000 mL sama dengan kapasitas.",
+      "Benar: 8×250/(20×15)=20/3 cm.",
+      "Benar: wadah telah penuh pada gelas ke-12, sehingga tambahan 250 mL meluap.",
+      "Salah: 2500/300=25/3 cm, belum mencapai 10 cm."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan volume, konversi mL ke cm³, kedalaman, dan kondisi batas kapasitas untuk mengevaluasi empat klaim.",
+    "signature": "ruang-kapasitas-gelas-kedalaman-luapan"
+  },
+  {
+    "kode": 1784,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah kubus besar rusuk 12 cm akan dipotong menjadi kubus kecil kongruen tanpa sisa bahan dan tanpa celah, rusuk kecil sejajar rusuk besar. Perencana menganggap kesamaan total volume saja cukup, walaupun rusuk kecil tidak membagi 12. Pilih semua evaluasi rencana yang benar.",
+    "opsi": [
+      "27 kubus kecil rusuk 4 cm memenuhi jumlah posisi pada ketiga arah.",
+      "64 kubus kecil rusuk 3 cm memenuhi jumlah posisi pada ketiga arah.",
+      "216 kubus kecil rusuk 2 cm mustahil karena jumlahnya melebihi 12².",
+      "Rencana 8 kubus kecil rusuk 6 cm layak, tetapi rusuk 5 cm tidak dapat menutup setiap arah sepanjang 12 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Rusuk sejajar memerlukan 12/s bulat dan jumlah (12/s)³. Rusuk 4,3,2,6 memberi jumlah 27,64,216,8. Batas 12² tidak relevan untuk susunan tiga dimensi; rusuk 5 gagal syarat pembagian panjang.",
+    "auditOpsi": [
+      "Benar: tiga posisi pada tiap arah memberi 27.",
+      "Benar: empat posisi pada tiap arah memberi 64.",
+      "Salah: enam posisi pada tiap arah justru menghasilkan 216 kubus yang layak.",
+      "Benar: 12/6=2 bulat, sedangkan 12/5 tidak bulat."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi klaim kecukupan volume dan batas jumlah dua dimensi dengan syarat keterbagian panjang pada susunan tiga dimensi.",
+    "signature": "ruang-potong-kubus-kelayakan"
+  },
+  {
+    "kode": 1785,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Prisma P dan limas L memiliki alas sama luas 24 cm². Tinggi P adalah 6 cm. Siswa mengklaim bahwa menyamakan tinggi adalah syarat perlu dan cukup untuk menyamakan volume kedua bangun. Pilih semua evaluasi bersyarat yang benar.",
+    "opsi": [
+      "Jika tinggi L = 18 cm, volume keduanya sama.",
+      "Jika tinggi L = 6 cm, volume L sepertiga P.",
+      "Jika volume L sama dengan P, tinggi L harus 2 cm.",
+      "Jika tinggi L = 12 cm, volume L kurang dari P."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Volume P = 144; volume L = 8t. Kesamaan memerlukan t = 18, sedangkan t = 12 memberi 96.",
+    "auditOpsi": [
+      "Benar: 8 × 18 = 144.",
+      "Benar: 48 = 144/3.",
+      "Salah: t = 2 memberi 16, bukan 144.",
+      "Benar: 96 < 144."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji klaim syarat perlu dan cukup kesamaan tinggi menggunakan implikasi dan contoh penyangkal, lalu menentukan kompensasi tinggi lintas keluarga bangun.",
+    "signature": "ruang-prisma-limas-implikasi"
+  },
+  {
+    "kode": 1786,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Bak balok berukuran dalam 40 cm × 30 cm × 25 cm berisi 24 liter air. Batu padat bervolume 7 liter akan dimasukkan dan seluruhnya terendam. Pilih semua analisis benar, dengan 1 liter = 1000 cm³.",
+    "opsi": [
+      "Sisa ruang sebelum batu masuk adalah 6 liter.",
+      "Jika batu terendam seluruhnya, tepat 1 liter air tumpah.",
+      "Tidak ada air tumpah karena volume batu kurang dari volume air.",
+      "Setelah batu terendam dan luapan berhenti, air yang tersisa 23 liter."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Kapasitas 30 liter; air+batu 31 liter. Satu liter meluap dan tersisa 23 liter air bersama batu 7 liter.",
+    "auditOpsi": [
+      "Benar: 30−24 = 6 liter.",
+      "Benar: kelebihan isi 31−30 = 1 liter.",
+      "Salah: pembanding yang relevan adalah ruang kosong, bukan volume air.",
+      "Benar: 24−1 = 23 liter."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis batas kapasitas dan memisahkan volume air, benda, serta luapan dalam konservasi ruang.",
+    "signature": "ruang-bak-batu-luapan"
+  },
+  {
+    "kode": 1787,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dua balok P berukuran 2 × 3 × 12 cm dan Q berukuran 3 × 4 × 6 cm dibandingkan untuk kemasan tertutup. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Keduanya mempunyai volume sama.",
+      "Karena volume sama, luas jaring-jaring keduanya pasti sama.",
+      "Q memerlukan bahan lebih sedikit daripada P jika tanpa lidah perekat.",
+      "P memiliki luas permukaan 132 cm²."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Kedua volume 72. Luas P = 2(6+24+36)=132; Q = 2(12+18+24)=108 cm².",
+    "auditOpsi": [
+      "Benar: 2 × 3 × 12 = 3 × 4 × 6 = 72.",
+      "Salah: 132 berbeda dari 108.",
+      "Benar: Q menghemat 24 cm² bahan.",
+      "Benar: jumlah tiga pasangan sisi adalah 132."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji klaim volume sama mengimplikasikan kebutuhan bahan sama dengan membandingkan dua desain kemasan.",
+    "signature": "ruang-kemasan-volume-sama-luas-beda"
+  },
+  {
+    "kode": 1788,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Selimut tabung dibuat dari persegi panjang 20π cm × 7 cm. Sisi 20π cm harus menjadi keliling alas, tanpa celah dan tumpang tindih. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Dua lingkaran radius 10 cm cocok menjadi penutup.",
+      "Dua lingkaran diameter 10 cm juga cocok karena bentuknya sama.",
+      "Kapasitas tabung yang terbentuk 700π cm³.",
+      "Mengubah sisi keliling menjadi 7 cm tetap menghasilkan volume sama."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Keliling 20π memberi radius 10 dan tinggi 7, volume 700π. Orientasi terbalik memberi radius 7/(2π), tinggi 20π, volume 245 cm³.",
+    "auditOpsi": [
+      "Benar: 2π × 10 = 20π.",
+      "Salah: diameter 10 menghasilkan keliling 10π, terlalu pendek.",
+      "Benar: π × 100 × 7 = 700π.",
+      "Salah: orientasi terbalik menghasilkan 245, bukan 700π."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis batas kecocokan penutup dan efek orientasi jaring pada kapasitas, bukan sekadar kesamaan bentuk.",
+    "signature": "ruang-tabung-net-kecocokan-orientasi"
+  },
+  {
+    "kode": 1789,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Kerucut dan tabung mempunyai radius alas sama dan tinggi sama. Keduanya digunakan sebagai takaran penuh tanpa kehilangan cairan. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Tiga takaran kerucut tepat mengisi satu tabung.",
+      "Dua takaran kerucut mengisi 2/3 kapasitas tabung.",
+      "Jika radius keduanya digandakan tanpa mengubah tinggi, rasio volume kerucut terhadap tabung menjadi 2/3.",
+      "Kesamaan luas alas saja, tanpa kesamaan tinggi, belum menjamin rasio volume 1 : 3."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Rasio umum Vkerucut/Vtabung = hkerucut/(3htabung) ketika radius sama. Jika tinggi sama rasio 1/3, juga setelah radius bersama digandakan.",
+    "auditOpsi": [
+      "Benar: 3 × (Ah/3) = Ah.",
+      "Benar: dua kerucut = 2Ah/3.",
+      "Salah: kedua volume sama-sama dikali empat sehingga rasio tetap 1/3.",
+      "Benar: tinggi kerucut tiga kali tabung justru memberi volume sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai ketahanan rasio volume terhadap perubahan serentak serta kecukupan syarat kesamaan alas dan tinggi.",
+    "signature": "ruang-takaran-kerucut-tabung-syarat"
+  },
+  {
+    "kode": 1790,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Limas persegi beraturan mempunyai alas sisi 10 cm dan tinggi segitiga sisi tegak (apotema) 13 cm. Siswa memakai 13 sebagai tinggi volume. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Tinggi tegak limas adalah 12 cm.",
+      "Volume limas adalah 1300/3 cm³.",
+      "Volume limas adalah 400 cm³.",
+      "Rumus siswa melebihkan volume sebesar 100/3 cm³."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Kaki tinggi di pusat persegi; jarak ke titik tengah sisi 5. Tinggi = √(13²−5²)=12; volume 100 × 12/3 = 400, bukan 1300/3.",
+    "auditOpsi": [
+      "Benar: 169−25 = 144.",
+      "Salah: 13 adalah apotema, bukan tinggi tegak.",
+      "Benar: luas alas 100 dikali tinggi 12 dibagi tiga.",
+      "Benar: 1300/3−400 = 100/3."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kesalahan pemilihan tinggi dari jaring limas dan mengukur bias volume melalui segitiga ruang yang tepat.",
+    "signature": "ruang-limas-apotema-koreksi"
+  },
+  {
+    "kode": 1791,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Kotak tanpa tutup dibuat dari karton 20 cm × 16 cm dengan memotong persegi sisi x pada keempat sudut lalu melipat sisi. Tersedia pilihan x = 1, 2, 3, atau 4 cm. Untuk memaksimalkan volume di antara pilihan itu, pilih ...",
+    "opsi": [
+      "x = 1 karena alas paling besar.",
+      "x = 2 karena luas alas dan tinggi seimbang secara visual.",
+      "x = 3 karena volumenya 420 cm³, lebih besar daripada ketiga kandidat lain.",
+      "x = 4 karena tinggi paling besar."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "V = x(20−2x)(16−2x). Volume kandidat berturut-turut 252,384,420,384 cm³; maksimum pada x=3.",
+    "auditOpsi": [
+      "Salah: alas terbesar tidak mengompensasi tinggi 1, volume 252.",
+      "Salah: volume 384 masih kurang dari 420.",
+      "Benar: pemeriksaan semua kandidat layak membuktikan maksimum diskret.",
+      "Salah: penyusutan alas membuat volume hanya 384."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoptimalkan desain jaring di bawah pilihan diskret dengan tiga dimensi yang saling bergantung dan menolak heuristik satu dimensi.",
+    "signature": "ruang-kotak-potong-optimasi-diskret"
+  },
+  {
+    "kode": 1792,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Empat persegi satuan berpusat A(0,0), B(1,0), C(2,0), D(3,0) disambung menjadi sabuk calon kubus. Ditambahkan E(1,1). Engsel hanya pada sisi bersama. Posisi pusat F manakah yang menghasilkan jaring kubus tanpa sisi bertumpuk setelah dilipat?",
+    "opsi": [
+      "(0,1)",
+      "(2,1)",
+      "(1,−1)",
+      "(4,0)"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "E menjadi penutup atas. Posisi (1,−1) menutup bawah. (0,1) atau (2,1) bersama E membentuk blok 2 × 2 dan konflik lipatan; (4,0) mengulang sisi sabuk pertama.",
+    "auditOpsi": [
+      "Salah: blok A,B,E,F berukuran 2 × 2 tidak dapat menutup kubus.",
+      "Salah: blok B,C,E,F menimbulkan konflik engsel.",
+      "Benar: dua penutup berada pada sisi berlawanan sabuk.",
+      "Salah: strip lima persegi mengulang satu normal sisi dan menyisakan satu penutup."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih perbaikan konstruksi jaring dengan menguji konflik engsel dan tumpang tindih normal untuk empat kandidat.",
+    "signature": "ruang-net-perbaikan-posisi-f"
+  },
+  {
+    "kode": 1793,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah kerucut berjari-jari 6 cm dan tinggi 8 cm akan dibuat dari juring sebagai selimut. Desain P memakai juring radius 10 cm sudut 216°, Q radius 8 cm sudut 270°, R radius 10 cm sudut 180°. Desain mana tepat, tanpa celah atau tumpang tindih?",
+    "opsi": [
+      "P saja.",
+      "Q saja karena busurnya 12π cm.",
+      "P dan Q karena panjang busurnya sama.",
+      "R saja karena setengah lingkaran selalu menjadi kerucut."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Garis pelukis wajib √(36+64)=10 dan busur wajib 12π. P memenuhi keduanya. Q memiliki busur benar tetapi garis pelukis 8; R berbusur 10π.",
+    "auditOpsi": [
+      "Benar: P memenuhi dua kendala independen.",
+      "Salah: kecocokan busur saja tidak menjamin tinggi 8.",
+      "Salah: Q menghasilkan tinggi √(64−36)=√28, bukan 8.",
+      "Salah: R memberi radius alas 5, bukan 6."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kecukupan dua kendala geometri jaring kerucut dan membantah kandidat yang hanya memenuhi satu kendala.",
+    "signature": "ruang-kerucut-dua-kendala-desain"
+  },
+  {
+    "kode": 1794,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tangki memiliki bagian bawah berupa kerucut terbalik tinggi 6 cm dan radius atas 3 cm, disambung tabung radius 3 cm tinggi 10 cm. Mula-mula kosong. Air dituangkan sebanyak 36π cm³. Tinggi air diukur dari ujung kerucut adalah ...",
+    "opsi": [
+      "4 cm, dengan membagi semua volume oleh 9π.",
+      "8 cm, karena kerucut penuh memuat 18π lalu sisa mengisi 2 cm tabung.",
+      "10 cm, karena menjumlahkan 6 dan 36/9.",
+      "12 cm, karena volume kerucut 54π."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kerucut penuh = 9π × 6/3 = 18π. Sisa 18π di tabung menaikkan air 2 cm; tinggi total 8 cm.",
+    "auditOpsi": [
+      "Salah: luas penampang bawah tidak tetap 9π.",
+      "Benar: pemisahan tahap pengisian menghormati perubahan bentuk penampang.",
+      "Salah: 36π tidak seluruhnya masuk ke bagian tabung.",
+      "Salah: 54π mengabaikan faktor 1/3 dan melebihi air yang dituang."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pengisian bertahap pada tangki gabungan, menentukan ambang pergantian model sebelum menghitung tinggi.",
+    "signature": "ruang-tangki-kerucut-tabung-tahap"
+  },
+  {
+    "kode": 1795,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Prisma tegak beralas segitiga siku-siku mempunyai luas alas 30 cm² dan tinggi prisma 10 cm. Untuk menentukan secara tunggal luas seluruh jaring-jaringnya, data tambahan mana cukup?",
+    "opsi": [
+      "Volume prisma 300 cm³.",
+      "Jumlah dua kaki siku-siku 17 cm.",
+      "Salah satu sudut alas 90°.",
+      "Jumlah sisi prisma lima."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jika kaki a,b maka ab=60. Dengan a+b=17, hipotenusa √(17²−120)=13, keliling 30. Luas jaring = 60+30 × 10=360 cm². Data lain sudah tersirat dan tidak menentukan keliling.",
+    "auditOpsi": [
+      "Salah: volume sudah ditentukan luas alas dan tinggi, tidak memberi keliling.",
+      "Benar: jumlah dan hasil kali kaki menentukan hipotenusa serta keliling.",
+      "Salah: sifat siku-siku sudah diketahui.",
+      "Salah: jumlah sisi sama untuk semua prisma segitiga, tidak menentukan ukuran."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kecukupan data untuk luas jaring dari volume, memulihkan keliling melalui hubungan jumlah dan hasil kali kaki.",
+    "signature": "ruang-prisma-kecukupan-keliling"
+  },
+  {
+    "kode": 1796,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua bola padat kongruen radius 3 cm dimasukkan ke tabung terbuka radius dalam 3 cm dan tinggi 12 cm, tersusun vertikal serta tepat menyinggung alas, satu sama lain, dan bidang bibir tabung. Tabung kemudian diisi air sampai bibir. Abaikan ketebalan dinding. Volume air yang diperlukan ...",
+    "opsi": [
+      "108π cm³ karena volume tabung tidak berubah.",
+      "72π cm³ karena dua bola memuat sebanyak itu.",
+      "36π cm³ karena ruang air adalah volume tabung dikurangi volume kedua bola.",
+      "0 cm³ karena bola tepat menyentuh semua pembatas."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Tabung = π × 9 × 12=108π. Dua bola = 2 × (4π × 27/3)=72π. Sisa 36π. Singgungan tidak berarti mengisi semua ruang.",
+    "auditOpsi": [
+      "Salah: mengabaikan ruang yang ditempati bola.",
+      "Salah: ini volume padatan, bukan ruang air.",
+      "Benar: selisih volume memberikan ruang kosong terhubung yang dapat diisi air.",
+      "Salah: masih ada ruang di sekitar bola walaupun diameter cocok."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis konfigurasi singgungan untuk memastikan keterwadahan, lalu membedakan volume pembungkus dari volume isi dan rongga.",
+    "signature": "ruang-dua-bola-tabung-rongga"
+  },
+  {
+    "kode": 1797,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Sebuah kubus rusuk 6 cm dilubangi tembus oleh saluran berbentuk prisma persegi 2 cm × 2 cm. Sumbu saluran melewati pusat dua sisi berhadapan dan tegak lurus keduanya. Pilih semua analisis benar.",
+    "opsi": [
+      "Volume bahan tersisa 192 cm³.",
+      "Luas permukaan bahan tersisa, termasuk dinding saluran, 256 cm².",
+      "Luas permukaan berkurang 8 cm² saja karena ada dua bukaan.",
+      "Volume yang dibuang 24 cm³, bukan 8 cm³."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Volume lubang = 2 × 2 × 6=24; sisa 216−24=192. Luas = 216−2 × 4+4 × 2 × 6=256 cm².",
+    "auditOpsi": [
+      "Benar: 216−24 = 192.",
+      "Benar: bukaan mengurangi 8, dinding baru menambah 48.",
+      "Salah: mengabaikan empat dinding saluran seluas 48.",
+      "Benar: lubang memanjang 6 cm, bukan kubus rusuk 2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis pengurangan volume sekaligus perubahan topologi permukaan; membedakan bukaan yang hilang dari dinding baru.",
+    "signature": "ruang-kubus-lubang-tembus"
+  },
+  {
+    "kode": 1798,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Prisma tegak memiliki alas persegi panjang 3 × 4 cm dan tinggi 12 cm. Limas beralas sama juga tersedia. Pilih semua klaim yang benar disertai syaratnya.",
+    "opsi": [
+      "Limas tinggi 36 cm memiliki volume sama dengan prisma.",
+      "Limas tinggi 12 cm memiliki volume sepertiga prisma, di mana pun proyeksi puncaknya pada bidang alas.",
+      "Jika volume limas 144 cm³, garis pelukis salah satu sisi tegak pasti 36 cm.",
+      "Memindahkan puncak limas sejajar bidang alas tanpa mengubah tingginya mempertahankan volume."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Prisma 144 cm³; limas V=4h. Volume hanya bergantung pada luas alas dan jarak tegak puncak ke bidang alas, bukan lokasi proyeksi atau garis pelukis.",
+    "auditOpsi": [
+      "Benar: 4 × 36 = 144.",
+      "Benar: tinggi 12 memberi 48 untuk semua letak proyeksi puncak.",
+      "Salah: 36 adalah tinggi tegak; garis pelukis bergantung pada letak puncak dan sisi yang dipilih.",
+      "Benar: luas alas dan tinggi tegak tetap."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi invariansi volume limas terhadap pergeseran puncak dan membedakan data tinggi yang teridentifikasi dari garis pelukis yang tidak.",
+    "signature": "ruang-limas-geser-puncak-invarian"
+  },
+  {
+    "kode": 1799,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Kemasan balok tertutup harus bervolume 64 cm³ dengan ukuran rusuk bilangan bulat positif. Urutan ukuran tidak membedakan kemasan. Tentukan Benar atau Salah untuk evaluasi desain berikut.",
+    "opsi": [
+      "Kemasan 4 × 4 × 4 cm memakai luas bahan 96 cm².",
+      "Kemasan 2 × 4 × 8 cm memakai luas bahan sama karena volumenya juga 64 cm³.",
+      "Di antara semua balok yang memenuhi syarat, kubus 4 × 4 × 4 meminimalkan luas bahan.",
+      "Balok 1 × 8 × 8 memakai luas bahan 160 cm²."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Luas tiga kandidat 96,112,160. Untuk semua a,b,c positif dengan abc=64, ab+bc+ca ≥ 3∛((abc)²)=48, sehingga luas ≥96; kesamaan hanya a=b=c=4.",
+    "auditOpsi": [
+      "Benar: enam sisi seluas 16 memberi 96.",
+      "Salah: 2(8+16+32)=112, bukan 96.",
+      "Benar: batas bawah 96 dicapai kubus yang memenuhi syarat bilangan bulat.",
+      "Benar: 2(8+8+64)=160."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi optimalitas global kemasan, bukan hanya membandingkan dua contoh; pembuktian batas bawah menutup kemungkinan kandidat lain lebih baik.",
+    "signature": "ruang-balok-optimasi-global-enamempat"
+  },
+  {
+    "kode": 1800,
+    "topik": "Bangun ruang: jaring-jaring dan volume",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Jaring limas persegi beraturan terdiri atas persegi sisi 6 cm dan empat segitiga sama kaki kongruen dengan alas 6 cm serta tinggi segitiga 5 cm. Segitiga dilekatkan pada masing-masing sisi persegi dan dilipat tanpa tumpang tindih. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Tinggi tegak limas 4 cm, bukan 5 cm.",
+      "Volume limas 60 cm³ karena tinggi pada jaring 5 cm.",
+      "Luas seluruh jaring 96 cm².",
+      "Menggandakan semua ukuran jaring menghasilkan volume delapan kali semula."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Apotema 5, setengah sisi alas 3, sehingga tinggi tegak 4. Volume 36 × 4/3=48. Luas jaring 36+4 × (6 × 5/2)=96. Skala dua mengalikan volume dengan 2³.",
+    "auditOpsi": [
+      "Benar: √(25−9)=4.",
+      "Salah: 60 memakai apotema sebagai tinggi; volume benar 48.",
+      "Benar: alas 36 ditambah empat segitiga total 60.",
+      "Benar: luas alas dikali empat dan tinggi dikali dua."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi konsistensi informasi jaring dengan tinggi ruang dan efek penskalaan tiga dimensi, serta membantah penggunaan tinggi segitiga sebagai tinggi limas.",
+    "signature": "ruang-limas-net-tinggi-skala"
+  },
+  {
+    "kode": 1801,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Bingkai persegi memiliki sisi 13 cm. Berapa kelilingnya?",
+    "opsi": [
+      "26 cm",
+      "39 cm",
+      "52 cm",
+      "169 cm"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Keliling adalah jumlah empat sisi, yaitu 4 × 13 = 52 cm.",
+    "auditOpsi": [
+      "Salah: 26 hanya dua sisi.",
+      "Salah: 39 hanya tiga sisi.",
+      "Benar: empat sisi berjumlah 52 cm.",
+      "Salah: 169 adalah nilai luas dalam cm², bukan keliling."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penerapan langsung keliling persegi.",
+    "signature": "luas-bingkai-empat-sisi"
+  },
+  {
+    "kode": 1802,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Lantai persegi panjang berukuran 8 m × 5 m. Luas lantai adalah ...",
+    "opsi": [
+      "13 m²",
+      "26 m²",
+      "40 m²",
+      "64 m²"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Luas = 8 × 5 = 40 m².",
+    "auditOpsi": [
+      "Salah: 13 menjumlahkan panjang dan lebar.",
+      "Salah: 26 merupakan nilai keliling dalam meter.",
+      "Benar: hasil kali kedua ukuran adalah 40.",
+      "Salah: 64 memakai panjang sebagai kedua dimensi."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rumus luas langsung.",
+    "signature": "luas-lantai-persegi-panjang"
+  },
+  {
+    "kode": 1803,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Segitiga mempunyai alas 14 cm dan tinggi tegak lurus terhadap alas itu 9 cm. Luasnya adalah ...",
+    "opsi": [
+      "23 cm²",
+      "46 cm²",
+      "63 cm²",
+      "126 cm²"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Luas = 14 × 9 / 2 = 63 cm².",
+    "auditOpsi": [
+      "Salah: 23 adalah jumlah alas dan tinggi.",
+      "Salah: 46 menggandakan jumlah ukuran.",
+      "Benar: setengah hasil kali alas dan tinggi adalah 63.",
+      "Salah: 126 belum dibagi dua."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penggunaan rumus segitiga.",
+    "signature": "luas-segitiga-tinggi-tegak"
+  },
+  {
+    "kode": 1804,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Jajargenjang memiliki alas 12 cm, tinggi terhadap alas itu 7 cm, dan sisi miring 8 cm. Luasnya adalah ...",
+    "opsi": [
+      "84 cm²",
+      "96 cm²",
+      "42 cm²",
+      "40 cm²"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Luas memakai tinggi tegak lurus: 12 × 7 = 84 cm².",
+    "auditOpsi": [
+      "Benar: alas dikalikan tinggi.",
+      "Salah: 96 memakai sisi miring sebagai tinggi.",
+      "Salah: 42 membagi luas jajargenjang dengan dua.",
+      "Salah: 40 adalah nilai keliling dalam cm."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mengenali tinggi untuk rumus luas.",
+    "signature": "luas-jajargenjang-tinggi"
+  },
+  {
+    "kode": 1805,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Trapesium mempunyai dua sisi sejajar 10 cm dan 16 cm dengan jarak tegak lurus 5 cm. Luasnya adalah ...",
+    "opsi": [
+      "30 cm²",
+      "65 cm²",
+      "80 cm²",
+      "130 cm²"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Luas = (10 + 16) × 5 / 2 = 65 cm².",
+    "auditOpsi": [
+      "Salah: 30 menggunakan selisih sisi sejajar.",
+      "Benar: rata-rata sisi sejajar 13 dikalikan tinggi 5.",
+      "Salah: 80 hanya memakai sisi sejajar terpanjang.",
+      "Salah: 130 lupa faktor setengah."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; substitusi rumus trapesium.",
+    "signature": "luas-trapesium-rata-rata"
+  },
+  {
+    "kode": 1806,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Lingkaran berjari-jari 7 cm. Gunakan π = 22/7. Kelilingnya adalah ...",
+    "opsi": [
+      "22 cm",
+      "44 cm",
+      "49 cm",
+      "154 cm"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Keliling = 2 × (22/7) × 7 = 44 cm.",
+    "auditOpsi": [
+      "Salah: 22 adalah setengah keliling.",
+      "Benar: 2πr = 44 cm.",
+      "Salah: 49 adalah kuadrat jari-jari.",
+      "Salah: 154 merupakan nilai luas dalam cm²."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rumus keliling lingkaran langsung.",
+    "signature": "luas-lingkaran-keliling-dasar"
+  },
+  {
+    "kode": 1807,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Belah ketupat mempunyai diagonal 12 cm dan 16 cm serta sisi 10 cm. Pilih semua pernyataan yang benar.",
+    "opsi": [
+      "Luasnya 96 cm².",
+      "Kelilingnya 40 cm.",
+      "Luasnya 192 cm².",
+      "Setengah panjang diagonalnya 6 cm dan 8 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Luas setengah hasil kali diagonal = 96; keliling = 4 × 10 = 40.",
+    "auditOpsi": [
+      "Benar: 12 × 16 / 2 = 96.",
+      "Benar: empat sisi sama panjang berjumlah 40.",
+      "Salah: 192 belum dibagi dua.",
+      "Benar: 12/2 = 6 dan 16/2 = 8."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penggunaan sifat dan rumus dasar.",
+    "signature": "luas-belah-ketupat-diagonal"
+  },
+  {
+    "kode": 1808,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Layang-layang memiliki diagonal saling tegak lurus sepanjang 16 cm dan 21 cm. Dua pasang sisi berdekatannya masing-masing 10 cm dan 17 cm. Pilih semua pernyataan yang benar.",
+    "opsi": [
+      "Luasnya 168 cm².",
+      "Kelilingnya 54 cm.",
+      "Luasnya 336 cm².",
+      "Kelilingnya 27 cm."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Luas = 16 × 21 / 2 = 168; keliling = 2(10 + 17) = 54.",
+    "auditOpsi": [
+      "Benar: setengah hasil kali diagonal adalah 168.",
+      "Benar: terdapat dua sisi 10 cm dan dua sisi 17 cm.",
+      "Salah: faktor setengah diabaikan.",
+      "Salah: 27 baru jumlah satu sisi dari setiap pasangan."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penerapan dua rumus dasar.",
+    "signature": "luas-layang-diagonal-keliling"
+  },
+  {
+    "kode": 1809,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Persegi panjang berukuran 150 cm × 80 cm. Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "opsi": [
+      "Luasnya 12.000 cm².",
+      "Luasnya 1,2 m².",
+      "Kelilingnya 4,6 m.",
+      "Luasnya 120 m²."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas 12.000 cm² = 1,2 m²; keliling 460 cm = 4,6 m.",
+    "auditOpsi": [
+      "Benar: 150 × 80 = 12.000.",
+      "Benar: satu m² sama dengan 10.000 cm².",
+      "Benar: 2(150 + 80)/100 = 4,6.",
+      "Salah: konversi luas bukan dibagi 100."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; perhitungan dan konversi satuan.",
+    "signature": "luas-konversi-satuan-lantai"
+  },
+  {
+    "kode": 1810,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Setengah lingkaran berjari-jari 14 cm mencakup sisi diameter sebagai batasnya. Gunakan π = 22/7. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Panjang busurnya 44 cm.",
+      "Keliling bangunnya 44 cm.",
+      "Luasnya 308 cm².",
+      "Panjang diameternya 28 cm."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Busur = πr = 44; keliling = 44 + 28 = 72; luas = πr²/2 = 308.",
+    "auditOpsi": [
+      "Benar: setengah keliling lingkaran adalah 44.",
+      "Salah: diameter 28 juga bagian batas, sehingga keliling 72.",
+      "Benar: 22 × 14 / 2 × 14/7 = 308.",
+      "Benar: diameter dua kali jari-jari."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rumus bangun setengah lingkaran.",
+    "signature": "luas-setengah-lingkaran-batas"
+  },
+  {
+    "kode": 1811,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dari pojok kanan atas karton persegi panjang 12 cm × 8 cm dipotong persegi panjang 4 cm mendatar × 3 cm tegak. Raka mengurangi keliling semula dengan 2(4 + 3). Evaluasi yang tepat adalah ...",
+    "opsi": [
+      "Benar; keliling sisa 26 cm.",
+      "Salah; keliling sisa tetap 40 cm karena batas yang hilang diganti batas sama panjang.",
+      "Salah; keliling sisa 54 cm karena semua sisi potongan ditambahkan.",
+      "Benar; luas dan keliling selalu berkurang bersama."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Batas atas 4 dan kanan 3 hilang, tetapi sisi lekukan 4 dan 3 muncul. Keliling tetap 40 cm, sedangkan luas turun dari 96 menjadi 84 cm².",
+    "auditOpsi": [
+      "Salah: 26 menghapus batas tanpa menghitung sisi lekukan.",
+      "Benar: perubahan keliling −4−3+4+3 = 0.",
+      "Salah: 54 menambah batas baru tanpa menghapus batas lama.",
+      "Salah: pengurangan luas tidak menjamin pengurangan keliling."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesalahan penghitungan batas akibat potongan pojok dan membedakan perubahan luas dari keliling.",
+    "signature": "luas-potongan-pojok-invariansi"
+  },
+  {
+    "kode": 1812,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Taman persegi panjang menempel sepanjang satu sisinya pada tembok lurus. Pagar 24 m hanya untuk tiga sisi lain. Lebar tegak lurus tembok harus bilangan bulat meter dari 1 sampai 11. Desain dengan luas terbesar adalah ...",
+    "opsi": [
+      "Lebar 4 m, sisi sejajar tembok 16 m.",
+      "Lebar 6 m, sisi sejajar tembok 12 m.",
+      "Lebar 8 m, sisi sejajar tembok 8 m.",
+      "Lebar 5 m, sisi sejajar tembok 14 m."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jika lebar x, luas x(24−2x) = 72−2(x−6)². Maksimum 72 m² dicapai x = 6.",
+    "auditOpsi": [
+      "Salah: luasnya 64 m².",
+      "Benar: luas 72 m² merupakan batas atas bentuk kuadrat.",
+      "Salah: luas 64 m², walau tampak persegi.",
+      "Salah: luas 70 m² masih di bawah maksimum."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoptimalkan luas dengan kendala tiga sisi pagar, bukan menerapkan aturan persegi untuk empat sisi.",
+    "signature": "luas-pagar-tiga-sisi-optimum"
+  },
+  {
+    "kode": 1813,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Diketahui sebuah segitiga mempunyai alas 10 cm dan salah satu sisi lain 13 cm. Data tambahan manakah yang sendiri cukup untuk menentukan luas secara unik?",
+    "opsi": [
+      "Kelilingnya lebih dari 30 cm.",
+      "Tinggi tegak lurus terhadap alas 10 cm adalah 8 cm.",
+      "Segitiga itu bukan sama sisi.",
+      "Salah satu sudutnya lancip."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Tinggi 8 cm menghasilkan luas tunggal 40 cm². Ketiga informasi lain masih mengizinkan banyak bentuk dan tinggi.",
+    "auditOpsi": [
+      "Salah: batas bawah keliling tidak menetapkan sisi ketiga atau tinggi.",
+      "Benar: alas dan tinggi yang bersesuaian menetapkan luas.",
+      "Salah: dua sisi yang diketahui sudah berbeda; informasi ini tidak menambah tinggi.",
+      "Salah: adanya sudut lancip tidak menetapkan besar sudut atau tinggi."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji kecukupan informasi dan membedakan kendala kualitatif dari ukuran yang menentukan luas.",
+    "signature": "luas-segitiga-kecukupan-tinggi"
+  },
+  {
+    "kode": 1814,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Jajargenjang memiliki dua sisi berdekatan 10 cm dan 6 cm. Sinta mengklaim luasnya pasti 60 cm². Penilaian terbaik adalah ...",
+    "opsi": [
+      "Pasti benar karena semua sisi diketahui.",
+      "Salah; luas pasti 30 cm².",
+      "Belum tentu; tinggi terhadap sisi 10 cm dapat berbeda, dan 60 cm² hanya tercapai jika kedua sisi tegak lurus.",
+      "Belum tentu karena keliling juga belum diketahui."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Luas = 10h dengan 0 < h ≤ 6. Sisi 6 cm tidak selalu menjadi tinggi. Keliling justru sudah pasti 32 cm.",
+    "auditOpsi": [
+      "Salah: sisi berdekatan tidak menetapkan sudut.",
+      "Salah: faktor setengah bukan rumus jajargenjang.",
+      "Benar: tinggi maksimum 6 terjadi pada sudut siku-siku.",
+      "Salah: keliling dapat ditentukan, yaitu 2(10+6) = 32."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis klaim luas tetap dengan mengidentifikasi tinggi dan sudut yang belum ditentukan.",
+    "signature": "luas-jajargenjang-sisi-bukan-tinggi"
+  },
+  {
+    "kode": 1815,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua ubin persegi panjang 8 cm × 5 cm ditempel tanpa tumpang tindih sepanjang satu sisi penuh yang sama panjang. Agar keliling gabungan terkecil, bagaimana penempelannya?",
+    "opsi": [
+      "Sepanjang sisi 5 cm; keliling 42 cm.",
+      "Sepanjang sisi 8 cm; keliling 36 cm.",
+      "Kedua cara memberi keliling 52 cm.",
+      "Sepanjang sisi 8 cm; keliling 44 cm."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jumlah keliling awal 52 cm. Sambungan sepanjang s menghilangkan 2s dari batas luar. Memilih s = 8 menghasilkan 36 cm; s = 5 menghasilkan 42 cm.",
+    "auditOpsi": [
+      "Salah: 42 benar untuk sambungan pendek, tetapi bukan minimum.",
+      "Benar: sambungan terpanjang paling banyak menghapus batas luar.",
+      "Salah: 52 menghitung sambungan internal dua kali.",
+      "Salah: 44 tidak sama dengan 52−16."
+    ],
+    "level": "C5",
+    "alasanHots": "Membandingkan strategi sambungan melalui batas internal yang harus dikeluarkan dari keliling.",
+    "signature": "luas-ubin-sambungan-minimum"
+  },
+  {
+    "kode": 1816,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah halaman 10 m × 6 m diberi jalur selebar 1 m di luar keempat sisinya, dengan batas luar tetap persegi panjang. Deni menghitung luas jalur 2(10+6) × 1 = 32 m². Koreksi yang tepat adalah ...",
+    "opsi": [
+      "Benar, jalur selalu sama dengan keliling kali lebar.",
+      "Seharusnya 36 m² karena empat pojok 1 m² belum dihitung.",
+      "Seharusnya 28 m² karena empat pojok harus dikurangi.",
+      "Seharusnya 60 m² karena sama dengan luas halaman."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Persegi panjang luar 12 × 8, sehingga luas jalur 96−60 = 36. Empat sudut luar menambah 4 m² terhadap empat strip.",
+    "auditOpsi": [
+      "Salah: rumus itu mengabaikan pojok luar.",
+      "Benar: 32+4 = 36 m².",
+      "Salah: pojok luar perlu ditambah, bukan dikurangi.",
+      "Salah: 60 adalah halaman dalam, bukan jalur."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengurai jalur menjadi strip dan pojok untuk menjelaskan kesalahan model keliling kali lebar.",
+    "signature": "luas-jalur-luar-empat-pojok"
+  },
+  {
+    "kode": 1817,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga mempunyai alas sama, AB sepanjang 12 cm. Puncak keduanya berada pada satu garis yang sejajar AB dan berjarak tegak lurus 5 cm dari AB. Salah satu puncak terletak di luar proyeksi ruas AB. Kesimpulan yang terjamin adalah ...",
+    "opsi": [
+      "Luas keduanya sama, tetapi kelilingnya belum tentu sama.",
+      "Keliling keduanya sama karena tingginya sama.",
+      "Segitiga dengan puncak di luar proyeksi selalu lebih kecil luasnya.",
+      "Luas belum dapat ditentukan tanpa panjang sisi miring."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Setiap segitiga berluas 12 × 5 / 2 = 30 cm². Posisi puncak sepanjang garis sejajar dapat mengubah dua sisi lain dan keliling.",
+    "auditOpsi": [
+      "Benar: alas dan jarak tegak lurus tetap menjamin luas yang sama.",
+      "Salah: tinggi sama tidak menetapkan sisi miring.",
+      "Salah: kaki tinggi di perpanjangan alas tetap menghasilkan tinggi 5.",
+      "Salah: alas dan tinggi sudah cukup untuk luas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis invariansi luas saat puncak bergeser dan memisahkannya dari keliling.",
+    "signature": "luas-segitiga-puncak-bergeser"
+  },
+  {
+    "kode": 1818,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pita membentuk batas satu lingkaran berjari-jari 14 cm. Pita dipotong menjadi dua bagian sama panjang, lalu masing-masing membentuk satu lingkaran kecil. Tanpa sisa dan gunakan π = 22/7. Perbandingan jumlah luas dua lingkaran kecil terhadap luas lingkaran semula adalah ...",
+    "opsi": [
+      "1 : 1",
+      "1 : 2",
+      "1 : 4",
+      "2 : 1"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Masing-masing keliling menjadi setengah, sehingga jari-jari 7 cm dan luas masing-masing seperempat semula. Dua luas berjumlah setengah luas awal.",
+    "auditOpsi": [
+      "Salah: kekekalan panjang pita tidak berarti kekekalan luas.",
+      "Benar: 2 × (1/2)² = 1/2.",
+      "Salah: 1/4 hanya untuk satu lingkaran kecil.",
+      "Salah: pemisahan ini menurunkan, bukan menggandakan luas total."
+    ],
+    "level": "C4",
+    "alasanHots": "Menalar hubungan skala keliling dan luas pada pembagian sumber panjang tetap.",
+    "signature": "luas-pita-dua-lingkaran"
+  },
+  {
+    "kode": 1819,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Trapesium sama kaki mempunyai sisi sejajar 10 cm dan 18 cm serta kedua kaki 5 cm. Nia memakai 5 cm sebagai tinggi dan memperoleh 70 cm². Evaluasi yang benar adalah ...",
+    "opsi": [
+      "Benar karena kaki selalu menjadi tinggi.",
+      "Salah; tinggi 3 cm sehingga luas 42 cm².",
+      "Salah; tinggi 4 cm sehingga luas 56 cm².",
+      "Salah; luas 28 cm² karena selisih alas 8 cm."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Proyeksi tiap kaki pada alas panjang adalah (18−10)/2 = 4 cm. Tinggi √(5²−4²) = 3 cm; luas 14 × 3 = 42.",
+    "auditOpsi": [
+      "Salah: kaki miring bukan jarak tegak lurus sisi sejajar.",
+      "Benar: segitiga siku-siku pada tepi bersisi 3, 4, 5.",
+      "Salah: 4 adalah proyeksi mendatar, bukan tinggi.",
+      "Salah: selisih alas tidak menggantikan jumlah alas pada rumus luas."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendeteksi tinggi semu dan merekonstruksi tinggi melalui struktur trapesium sama kaki.",
+    "signature": "luas-trapesium-kaki-tinggi-semu"
+  },
+  {
+    "kode": 1820,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua taman masing-masing harus berluas 48 m², berbentuk persegi panjang dengan panjang dan lebar bilangan bulat positif meter. Pemilik ingin pagar empat sisi sesingkat mungkin. Pasangan ukuran terbaik adalah ...",
+    "opsi": [
+      "1 m × 48 m",
+      "2 m × 24 m",
+      "4 m × 12 m",
+      "6 m × 8 m"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Pasangan faktor 48 adalah (1,48), (2,24), (3,16), (4,12), (6,8); kelilingnya 98, 52, 38, 32, 28. Minimum pada 6 × 8.",
+    "auditOpsi": [
+      "Salah: keliling per taman 98 m paling panjang.",
+      "Salah: keliling 52 m masih besar.",
+      "Salah: keliling 32 m melebihi 28 m.",
+      "Benar: pasangan faktor paling dekat memberi keliling minimum 28 m."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi semua pasangan faktor untuk optimasi keliling dengan luas dan dimensi bulat tetap.",
+    "signature": "luas-faktor-bulat-pagar-minimum"
+  },
+  {
+    "kode": 1821,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Persegi sisi 10 cm dilubangi dengan persegi sisi 4 cm yang seluruhnya di bagian dalam dan tidak menyentuh tepi luar. Pengrajin perlu pita untuk seluruh batas karton sisa, termasuk tepi lubang. Pernyataan yang tepat adalah ...",
+    "opsi": [
+      "Luas sisa 84 cm² dan panjang pita 56 cm.",
+      "Luas sisa 84 cm² dan panjang pita 24 cm.",
+      "Luas sisa 96 cm² dan panjang pita 40 cm.",
+      "Luas sisa 116 cm² dan panjang pita 56 cm."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Lubang mengurangi luas sebanyak 16 tetapi menambah batas 16. Luas sisa 100−16 = 84 dan batas total 40+16 = 56.",
+    "auditOpsi": [
+      "Benar: luas dikurangi, kedua komponen batas dijumlahkan.",
+      "Salah: batas lubang tidak dikurangkan dari batas luar.",
+      "Salah: pengurangan luas memakai 4², dan tepi lubang juga dipita.",
+      "Salah: luas lubang harus dikurangi, bukan ditambah."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis perbedaan operasi pada luas dan total batas ketika timbul lubang internal.",
+    "signature": "luas-lubang-batas-internal"
+  },
+  {
+    "kode": 1822,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua desain papan berbentuk persegi sisi 14 cm dan lingkaran berdiameter 14 cm. Keduanya dipasang pada bidang datar. Gunakan π = 22/7. Alasan yang benar untuk memilih persegi jika prioritasnya luas terbesar adalah ...",
+    "opsi": [
+      "Persegi luasnya 196 cm², lebih besar 42 cm² daripada lingkaran.",
+      "Persegi luasnya 196 cm², sama dengan lingkaran karena lebarnya sama.",
+      "Lingkaran luasnya 616 cm² sehingga persegi lebih kecil.",
+      "Keliling persegi lebih besar, dan itu selalu membuktikan luas lebih besar untuk sembarang bangun."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Luas persegi 196, lingkaran 22/7 × 7² = 154, selisih 42. Kesamaan lebar tidak menjamin luas sama dan keliling tidak menjadi bukti umum.",
+    "auditOpsi": [
+      "Benar: perbandingan memakai luas kedua desain yang tepat.",
+      "Salah: lebar sama bukan luas sama.",
+      "Salah: 616 memakai diameter sebagai jari-jari.",
+      "Salah: implikasi keliling lebih besar ke luas lebih besar tidak berlaku umum."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih bukti perbandingan luas yang sah sambil menolak generalisasi berdasarkan lebar atau keliling.",
+    "signature": "luas-papan-bukti-perbandingan"
+  },
+  {
+    "kode": 1823,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Persegi panjang 12 cm × 8 cm diubah dengan menambah panjang 3 cm dan mengurangi lebar 3 cm. Pilih semua evaluasi yang benar.",
+    "opsi": [
+      "Keliling tetap karena jumlah panjang dan lebar tetap 20 cm.",
+      "Luas tetap karena perubahan kedua ukuran saling meniadakan.",
+      "Luas turun 21 cm².",
+      "Ini merupakan contoh dua bangun berkeliling sama tetapi luas berbeda."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Ukuran baru 15 × 5, luas 75 dibanding semula 96. Kedua keliling 40, tetapi luas berbeda 21.",
+    "auditOpsi": [
+      "Benar: 15+5 = 12+8 = 20.",
+      "Salah: hasil kali tidak dipertahankan oleh penambahan dan pengurangan sama.",
+      "Benar: 96−75 = 21.",
+      "Benar: keliling 40 bersama dua luas 96 dan 75 menyangkal klaim luas tunggal."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan invarian jumlah dimensi dengan perubahan hasil kali dan membangun contoh penyangkal.",
+    "signature": "luas-dimensi-tambah-kurang"
+  },
+  {
+    "kode": 1824,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah belah ketupat memiliki sisi 10 cm. Dua rancangan diagonalnya adalah P: 12 cm dan 16 cm; Q: 10 cm dan 10√3 cm. Pilih semua kesimpulan yang benar.",
+    "opsi": [
+      "Kedua rancangan memenuhi sisi 10 cm.",
+      "Keliling P dan Q sama.",
+      "Luas P lebih besar daripada Q.",
+      "Luas keduanya pasti sama karena sisinya sama."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Separuh diagonal P memberi 6²+8² = 100, Q memberi 5²+(5√3)² = 100. Luasnya 96 dan 50√3 ≈ 86,60, sedangkan kedua keliling 40.",
+    "auditOpsi": [
+      "Benar: jumlah kuadrat setengah diagonal keduanya 100.",
+      "Benar: empat sisi 10 menghasilkan 40.",
+      "Benar: 96² = 9216 > (50√3)² = 7500.",
+      "Salah: sudut dan diagonal dapat berubah meskipun sisi tetap."
+    ],
+    "level": "C4",
+    "alasanHots": "Memeriksa kelayakan diagonal dan membandingkan luas pada keliling tetap sebagai penyangkal.",
+    "signature": "luas-belah-ketupat-dua-rancangan"
+  },
+  {
+    "kode": 1825,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Empat persegi satuan bersisi 1 cm disusun tanpa tumpang tindih dan saling terhubung melalui sisi penuh. Rancangan P berupa persegi 2 × 2 satuan; Q berupa satu baris 1 × 4 satuan. Pilih semua pernyataan yang benar.",
+    "opsi": [
+      "Luas P dan Q sama, yaitu 4 cm².",
+      "Keliling P adalah 8 cm dan Q adalah 10 cm.",
+      "P mempunyai empat pasangan sisi satuan yang berimpit, sedangkan Q tiga pasangan.",
+      "Menjumlahkan empat keliling ubin langsung memberikan keliling luar yang benar."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Luas tetap empat ubin. Dari total 16 sisi satuan, setiap sambungan menghapus dua sisi: P = 16−8, Q = 16−6.",
+    "auditOpsi": [
+      "Benar: empat luas satuan tidak tumpang tindih.",
+      "Benar: batas persegi 2×2 adalah 8 dan persegi panjang 1×4 adalah 10.",
+      "Benar: P dua sambungan horizontal dan dua vertikal, Q tiga berurutan.",
+      "Salah: jumlah 16 masih memuat sisi internal dua kali."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis hubungan graf sambungan ubin dengan batas luar untuk menjelaskan keliling berbeda pada luas sama.",
+    "signature": "luas-tetromino-sambungan"
+  },
+  {
+    "kode": 1826,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Lingkaran P berjari-jari 6 cm dan Q berjari-jari 9 cm. Rudi mengatakan kenaikan jari-jari 50% menyebabkan kenaikan luas dan keliling masing-masing 50%. Pilih semua evaluasi yang benar.",
+    "opsi": [
+      "Klaim tentang keliling benar.",
+      "Klaim tentang luas benar.",
+      "Luas Q adalah 2,25 kali luas P.",
+      "Kenaikan luas sebenarnya 125%."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Faktor panjang 9/6 = 1,5. Keliling berskala 1,5 sedangkan luas berskala 1,5² = 2,25; kenaikan luas 1,25 kali luas awal.",
+    "auditOpsi": [
+      "Benar: keliling berbanding lurus jari-jari.",
+      "Salah: luas berbanding kuadrat jari-jari.",
+      "Benar: 81/36 = 2,25.",
+      "Benar: (2,25−1) × 100% = 125%."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi generalisasi persentase dengan membedakan hubungan linear dan kuadrat.",
+    "signature": "luas-skala-persentase-lingkaran"
+  },
+  {
+    "kode": 1827,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Persegi panjang mempunyai keliling 40 cm, tetapi ukurannya belum diketahui. Tentukan Benar atau Salah untuk setiap klaim.",
+    "opsi": [
+      "Luasnya pasti 100 cm².",
+      "Luasnya tidak mungkin melebihi 100 cm².",
+      "Ukuran 2 cm × 18 cm memenuhi informasi tersebut.",
+      "Informasi keliling saja cukup menentukan luas secara unik."
+    ],
+    "kunci": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jika lebar x, panjang 20−x dan luas 100−(x−10)² ≤ 100. Ukuran 2×18 memberi luas 36, sedangkan 10×10 memberi 100.",
+    "auditOpsi": [
+      "Salah: contoh 2×18 luasnya 36.",
+      "Benar: kuadrat (x−10)² tidak negatif.",
+      "Benar: 2(2+18) = 40.",
+      "Salah: dua contoh sah mempunyai luas berbeda."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis batas maksimum serta ketidakunikan luas dari satu kendala keliling.",
+    "signature": "luas-keliling-tetap-kecukupan"
+  },
+  {
+    "kode": 1828,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Segitiga siku-siku berkaki 6 cm dan 8 cm dipotong sepanjang garis dari titik tengah sisi 6 cm ke titik tengah sisi 8 cm. Segitiga kecil di sudut siku-siku dipisahkan. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Luas segitiga kecil seperempat luas semula.",
+      "Luas segitiga kecil setengah luas semula.",
+      "Keliling segitiga kecil setengah keliling semula.",
+      "Jumlah keliling kedua potongan sama dengan keliling semula."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Segitiga awal bersisi 6,8,10; kecil 3,4,5. Luasnya 24 dan 6, kelilingnya 24 dan 12. Garis potong 5 cm muncul pada dua batas sehingga jumlah keliling potongan 34 cm.",
+    "auditOpsi": [
+      "Benar: 6/24 = 1/4.",
+      "Salah: faktor setengah berlaku pada panjang, bukan luas.",
+      "Benar: 12/24 = 1/2.",
+      "Salah: jumlahnya bertambah 2×5 = 10."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis skala luas dan penambahan batas akibat pemisahan dua potongan.",
+    "signature": "luas-potong-titik-tengah"
+  },
+  {
+    "kode": 1829,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Taman berbentuk lingkaran berjari-jari 7 m dikelilingi jalur konsentris sampai jari-jari luar 14 m. Gunakan π = 22/7. Nilai Benar atau Salah setiap klaim.",
+    "opsi": [
+      "Luas jalur tiga kali luas taman.",
+      "Luas jalur sama dengan luas lingkaran berjari-jari 7 m karena lebar jalur 7 m.",
+      "Untuk memagari kedua tepi jalur diperlukan 132 m pagar.",
+      "Luas jalur dapat dihitung dari π(14−7)²."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas jalur = π(196−49) = 462; taman 154. Batas jalur mencakup keliling luar 88 dan dalam 44. Selisih kuadrat tidak sama dengan kuadrat selisih.",
+    "auditOpsi": [
+      "Benar: 462/154 = 3.",
+      "Salah: lebar radial saja tidak menentukan luas sebagai lingkaran kecil.",
+      "Benar: kedua komponen batas berjumlah 88+44 = 132.",
+      "Salah: rumus tersebut memberi 154, bukan 462."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai model luas cincin dan mengidentifikasi dua komponen batas, bukan menganggap cincin sebagai lingkaran selebar jalur.",
+    "signature": "luas-cincin-selisih-kuadrat"
+  },
+  {
+    "kode": 1830,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Sebuah persegi panjang memiliki luas 72 cm². Diketahui hanya bahwa satu sisinya lebih panjang daripada sisi lainnya. Nilai Benar atau Salah klaim kecukupan berikut.",
+    "opsi": [
+      "Keliling dapat ditentukan secara unik.",
+      "Ukuran 8 cm × 9 cm dan 6 cm × 12 cm sama-sama mungkin.",
+      "Jika ditambahkan informasi sisi pendek 6 cm, keliling menjadi pasti 36 cm.",
+      "Mengetahui luas saja selalu cukup untuk menentukan panjang kedua sisi."
+    ],
+    "kunci": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Dua contoh luas 72 memberi keliling 34 dan 36. Data sisi pendek 6 menetapkan sisi lain 12 dan keliling 36.",
+    "auditOpsi": [
+      "Salah: keliling contoh 8×9 dan 6×12 berbeda.",
+      "Benar: kedua hasil kali 72 dan kedua pasangan tidak sama panjang.",
+      "Benar: 72/6 = 12, lalu 2(6+12) = 36.",
+      "Salah: satu hasil kali memungkinkan banyak pasangan dimensi."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji kecukupan data melalui pasangan contoh penyangkal dan informasi tambahan yang menghilangkan ketidakunikan.",
+    "signature": "luas-diketahui-keliling-belum"
+  },
+  {
+    "kode": 1831,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Kandang persegi panjang menempel sepanjang satu sisi pada tembok. Pagar untuk tiga sisi luar serta satu sekat di dalam yang tegak lurus tembok tersedia 36 m; sekat membagi kandang menjadi dua petak. Lebar tegak lurus tembok dan panjang sejajar tembok harus bilangan bulat positif meter. Luas total maksimum adalah ...",
+    "opsi": [
+      "108 m², pada lebar 6 m dan panjang 18 m.",
+      "162 m², pada lebar 9 m dan panjang 18 m.",
+      "144 m², pada lebar 12 m dan panjang 12 m.",
+      "96 m², pada lebar 4 m dan panjang 24 m."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Ada tiga ruas pagar sepanjang lebar x: dua sisi dan satu sekat. Panjang y = 36−3x. Luas x(36−3x) = 108−3(x−6)², maksimum 108 pada x = 6, y = 18.",
+    "auditOpsi": [
+      "Benar: memakai tepat 3×6+18 = 36 m dan mencapai batas kuadrat.",
+      "Salah: 3×9+18 = 45 m, melanggar persediaan.",
+      "Salah: 3×12+12 = 48 m, melanggar persediaan.",
+      "Salah: layak, tetapi 96 lebih kecil daripada 108."
+    ],
+    "level": "C5",
+    "alasanHots": "Memodelkan pengaruh sekat pada kendala pagar dan membuktikan optimum global, bukan mengoptimalkan tiga sisi tanpa sekat.",
+    "signature": "luas-kandang-sekat-optimum"
+  },
+  {
+    "kode": 1832,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Persegi panjang 20 cm × 12 cm dipotong dari salah satu sisinya dengan lekukan persegi panjang selebar 4 cm sepanjang sisi itu dan sedalam d cm tegak lurus ke dalam. Lekukan tidak mencapai sisi berlawanan dan tidak menyentuh kedua pojok sisi tempat masuk. Luas sisa harus minimal 220 cm² dan keliling sisa maksimal 72 cm. Jika d bilangan bulat positif cm, kedalaman terbesar yang diizinkan adalah ...",
+    "opsi": [
+      "3 cm",
+      "4 cm",
+      "5 cm",
+      "6 cm"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Luas sisa 240−4d ≥ 220 memberi d ≤ 5. Keliling 64+2d ≤ 72 memberi d ≤ 4. Gabungan kendala membatasi d pada 4.",
+    "auditOpsi": [
+      "Salah: 3 layak tetapi belum maksimum.",
+      "Benar: d=4 memberi luas 224 dan keliling 72.",
+      "Salah: d=5 memenuhi luas tetapi keliling 74 melampaui batas.",
+      "Salah: d=6 memberi luas 216 dan keliling 76, melanggar keduanya."
+    ],
+    "level": "C5",
+    "alasanHots": "Menggabungkan dua kendala yang berbeda dan menganalisis perubahan batas lekukan untuk memilih maksimum yang layak.",
+    "signature": "luas-lekukan-dua-kendala"
+  },
+  {
+    "kode": 1833,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah persegi panjang berukuran 14 cm × 7 cm disambung dengan setengah lingkaran di luar salah satu sisi 14 cm; diameter setengah lingkaran tepat berimpit dengan seluruh sisi itu. Gunakan π = 22/7. Rani menjumlahkan keliling kedua bangun dan memperoleh 78 cm. Evaluasi paling tepat adalah ...",
+    "opsi": [
+      "Benar karena kedua bangun tidak tumpang tindih luas.",
+      "Salah; batas gabungan 50 cm karena sambungan 14 cm terhitung dua kali dan harus dibuang keduanya.",
+      "Salah; batas gabungan 64 cm karena cukup mengurangi satu diameter.",
+      "Salah; batas gabungan 42 cm karena semua busur berada di dalam."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Keliling persegi panjang 42, setengah lingkaran 22+14 = 36. Gabungan 42+36−2×14 = 50. Batas luar terdiri dari tiga sisi lurus 28 dan busur 22.",
+    "auditOpsi": [
+      "Salah: tidak ada tumpang tindih luas bukan berarti semua batas menjadi batas luar.",
+      "Benar: kedua salinan diameter merupakan batas internal.",
+      "Salah: masih menyisakan satu salinan sambungan internal.",
+      "Salah: busur justru batas luar yang wajib dihitung."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengaudit dekomposisi batas pada bangun campuran lengkung dan menjelaskan mengapa sambungan dihapus dua kali.",
+    "signature": "luas-stadion-separuh-sambungan"
+  },
+  {
+    "kode": 1834,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Rombongan memilih taman berbentuk persegi panjang dengan keliling 48 m. Panjang dan lebar harus bilangan bulat meter, dan panjang minimal dua kali lebar. Luas terbesar yang mungkin adalah ...",
+    "opsi": [
+      "144 m²",
+      "140 m²",
+      "128 m²",
+      "108 m²"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Jika lebar x dan panjang 24−x, syarat 24−x ≥ 2x memberi x ≤ 8. Luas x(24−x) meningkat untuk 0 < x ≤ 8, sehingga maksimum pada 8 × 16 = 128.",
+    "auditOpsi": [
+      "Salah: 12×12 melanggar panjang minimal dua kali lebar.",
+      "Salah: 10×14 melanggar rasio minimal.",
+      "Benar: 8×16 layak dan terbesar di daerah x≤8.",
+      "Salah: 6×18 layak tetapi belum maksimum."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoptimalkan luas pada keliling tetap dengan kendala rasio yang menyingkirkan solusi persegi.",
+    "signature": "luas-optimum-kendala-rasio"
+  },
+  {
+    "kode": 1835,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua karton persegi sisi 10 cm ditumpangkan dengan sisi-sisi tetap sejajar. Daerah irisan diketahui persegi panjang yang tingginya tepat 10 cm dan luasnya 30 cm²; jadi kedua karton tidak bergeser secara vertikal. Berapa keliling daerah gabungan, dan bukti yang benar?",
+    "opsi": [
+      "68 cm; irisan lebarnya 3 cm sehingga gabungan persegi panjang 17 cm × 10 cm.",
+      "54 cm; irisan lebarnya 3 cm sehingga gabungan persegi panjang 17 cm × 10 cm.",
+      "74 cm; dari jumlah keliling dikurangi dua kali lebar irisan saja.",
+      "80 cm; luas irisan tidak memengaruhi batas."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Lebar irisan 30/10 = 3. Lebar gabungan 10+10−3 = 17; tinggi 10; keliling 2(17+10) = 54.",
+    "auditOpsi": [
+      "Salah: ukuran gabungan benar, tetapi keliling 54, bukan 68.",
+      "Benar: rekonstruksi gabungan memberi keliling 54.",
+      "Salah: mengurangi 6 saja dari 80 tidak menghapus seluruh batas internal tertutup.",
+      "Salah: batas yang tertutup irisan tidak termasuk batas gabungan."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi geometri irisan dari luas dan posisi, lalu mengaudit model keliling yang tidak cukup mengurangi dua kali lebar irisan.",
+    "signature": "luas-irisan-dua-karton"
+  },
+  {
+    "kode": 1836,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sebuah persegi sisi 14 cm dipotong oleh dua setengah lingkaran yang diameternya tepat sisi kiri dan sisi kanan persegi, masing-masing melengkung ke dalam. Kedua daerah potongan hanya bersinggungan di pusat persegi. Gunakan π = 22/7. Luas sisa dan total panjang seluruh batas sisa adalah ...",
+    "opsi": [
+      "42 cm² dan 72 cm.",
+      "42 cm² dan 100 cm.",
+      "119 cm² dan 72 cm.",
+      "42 cm² dan 56 cm."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Dua setengah lingkaran setara satu lingkaran r=7, luas 154; sisa 196−154 = 42. Batas sisa mencakup sisi atas dan bawah total 28 dan dua busur total 44, jadi 72. Titik singgung tidak menambah panjang.",
+    "auditOpsi": [
+      "Benar: dua diameter bukan batas sisa, sedangkan kedua busur menjadi batas.",
+      "Salah: 100 masih menyertakan kedua sisi diameter total 28.",
+      "Salah: 119 hanya mengurangi satu setengah lingkaran seluas 77.",
+      "Salah: 56 mempertahankan keliling persegi dan mengabaikan perubahan batas."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengurai potongan lengkung yang bersinggungan dan mengidentifikasi seluruh komponen batas sisa tanpa gambar.",
+    "signature": "luas-dua-setengah-lingkaran-dalam"
+  },
+  {
+    "kode": 1837,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Sebuah taman 18 m × 10 m diberi jalur di bagian dalam selebar x m yang sama sepanjang empat sisi; daerah tengah tetap persegi panjang. Syaratnya luas jalur paling banyak 96 m² dan x bilangan bulat positif dengan x < 5. Pilih semua kesimpulan yang benar.",
+    "opsi": [
+      "Lebar x = 2 m memenuhi syarat.",
+      "Lebar x = 3 m memenuhi syarat.",
+      "Lebar maksimum yang diizinkan adalah 2 m.",
+      "Model luas jalur 56x sudah tepat tanpa koreksi pojok."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Luas jalur = 180−(18−2x)(10−2x) = 56x−4x². Untuk x=1,2,3,4 nilainya 52,96,132,160. Maksimum lebar yang layak adalah 2.",
+    "auditOpsi": [
+      "Benar: 56×2−4×4 = 96.",
+      "Salah: x=3 memberi 132 > 96.",
+      "Benar: hanya x=1 dan x=2 yang layak dari domain.",
+      "Salah: empat pojok terhitung dua kali dalam empat strip, sehingga perlu pengurangan 4x²."
+    ],
+    "level": "C5",
+    "alasanHots": "Menyusun model jalur dalam dengan koreksi tumpang tindih pojok dan memeriksa seluruh domain diskret untuk optimasi.",
+    "signature": "luas-jalur-dalam-domain-bulat"
+  },
+  {
+    "kode": 1838,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Segitiga ABC memiliki AB = 12 cm. Titik D terletak pada AB dengan AD = 4 cm. Luas segitiga ACD = 18 cm². Tidak ada informasi sudut lainnya. Pilih semua kesimpulan yang pasti benar.",
+    "opsi": [
+      "Luas ABC adalah 54 cm².",
+      "Luas BCD adalah 36 cm².",
+      "Keliling ABC dapat ditentukan secara unik.",
+      "Jarak tegak lurus C ke garis AB adalah 9 cm."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Tinggi bersama h ditentukan oleh 4h/2 = 18 sehingga h=9. Alas DB=8, maka luas BCD=36 dan ABC=54. C masih dapat bergeser pada garis sejajar AB setinggi 9, sehingga keliling tidak unik.",
+    "auditOpsi": [
+      "Benar: perbandingan alas AB:AD = 3:1 memberi luas 54.",
+      "Benar: perbandingan DB:AD = 2:1 memberi luas 36.",
+      "Salah: posisi mendatar C belum diketahui dan memengaruhi dua sisi miring.",
+      "Benar: 2×18/4 = 9."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan rasio luas bertinggi sama dengan analisis derajat kebebasan posisi puncak untuk menguji kecukupan keliling.",
+    "signature": "luas-subsegitiga-data-parsial"
+  },
+  {
+    "kode": 1839,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Pagar 40 m digunakan untuk membentuk satu persegi panjang atau dibagi menjadi dua bagian sama panjang untuk membentuk dua persegi panjang terpisah. Semua dimensi boleh bilangan real positif. Nilai Benar atau Salah setiap klaim.",
+    "opsi": [
+      "Satu kandang dapat memiliki luas maksimum 100 m².",
+      "Dua kandang hasil pembagian sama panjang dapat memiliki luas total maksimum 50 m².",
+      "Memilih dua kandang selalu mempertahankan luas maksimum 100 m² karena total pagar sama.",
+      "Pada kondisi luas total maksimum dua kandang, masing-masing berbentuk persegi sisi 5 m."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Untuk keliling P, luas persegi panjang maksimal P²/16. Satu pagar 40 memberi 100. Tiap pagar 20 memberi 25, total 50; kesamaan tercapai pada persegi sisi 5.",
+    "auditOpsi": [
+      "Benar: sisi 10 memberi luas 100 dan batas kuadrat membuktikan maksimum.",
+      "Benar: dua kali 20²/16 = 50.",
+      "Salah: pemecahan keliling menurunkan maksimum menjadi setengah.",
+      "Benar: tiap maksimum menuntut kedua dimensinya sama, yaitu 5."
+    ],
+    "level": "C5",
+    "alasanHots": "Membandingkan optimum dua strategi alokasi pagar dengan bukti batas luas, bukan menyamakan luas berdasarkan total panjang.",
+    "signature": "luas-alokasi-pagar-dua-optimum"
+  },
+  {
+    "kode": 1840,
+    "topik": "Keliling dan luas",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Belah ketupat mempunyai luas 96 cm². Calon data tambahan I adalah satu diagonal 12 cm; calon data tambahan II adalah keliling 40 cm. Nilailah klaim berikut tentang kecukupan data. Semua belah ketupat yang dibahas tidak degenerat.",
+    "opsi": [
+      "Data I bersama luas cukup menentukan keliling secara unik.",
+      "Data II bersama luas cukup menentukan pasangan panjang diagonal, tanpa membedakan urutannya.",
+      "Luas 96 cm² saja cukup menentukan keliling.",
+      "Dengan data I, kelilingnya 40 cm."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Dengan I, diagonal kedua 16, sisi √(6²+8²)=10 dan keliling 40. Dengan II, sisi 10, sehingga d1²+d2²=400 serta d1d2=192. Maka (d1+d2)²=784 dan d1+d2=28; akar t²−28t+192 adalah 12 dan 16. Luas saja juga memungkinkan persegi berluas 96 dengan keliling 16√6, bukan 40.",
+    "auditOpsi": [
+      "Benar: luas dan satu diagonal menetapkan diagonal lain lalu sisi.",
+      "Benar: jumlah diagonal 28 dan hasil kali 192 menetapkan pasangan 12 dan 16.",
+      "Salah: persegi sisi 4√6 dan belah ketupat diagonal 12,16 mempunyai luas sama tetapi keliling berbeda.",
+      "Benar: setengah diagonal 6 dan 8 menghasilkan sisi 10."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi dua paket kecukupan data melalui sistem hubungan diagonal serta menyediakan contoh penyangkal bagi luas saja.",
+    "signature": "luas-belah-ketupat-kecukupan-ganda"
+  }
+]

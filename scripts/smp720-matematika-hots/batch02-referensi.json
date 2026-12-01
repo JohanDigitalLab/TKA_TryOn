@@ -1,0 +1,30 @@
+{
+  "tanggalBukti": "2026-12-01",
+  "metode": "Node.js fetch; referensi konsep, soal ditulis original",
+  "hasil": [
+    {
+      "url": "https://www.mathsisfun.com/numbers/estimation.html",
+      "status": 200,
+      "diaksesPada": "2026-12-01T00:20:25.539Z",
+      "judul": "Estimation (Introduction)",
+      "cuplikan": " Estimation (Introduction) Estimation (Introduction) Estimation is a Skill for Life. As you walk around and live your life, imagine if you could easily estimate: how much a bill will be, which item is the best value for money the size, areas and angles of things Also, it would be great if you could quickly guess how many people are in a room, how many cars in the street, how many boxes on the shelf, or even how many seagulls on the beach. We aren't talking exact answers here, but answers that are good enough for your life. Exact vs Estimate = Equals Symbol &nbsp; In mathematics we often stress getting an exact answer. But in everyday life a few cents won't make much difference ... you should focus on the dollars! &nbsp; ≈ Approximately Equals Symbol Estimation is ... ... finding a number that's close enough right answer. You are not trying to get the exact right answer You just need a value that's good enough (usually in a hurry!) Tip: How close is \"close enough\" depends on the situation. Shopping: being within a few dollars can be enough Measuring: for clothes a centimeter or two is ok, but when driving kilometers are fine Science: you may need a closer estimate, so use more careful rounding Why? Estimation can save you money . Always do a quick estimation of how much you should pay: Example: you want to buy five magazines that cost $1.95 each. When you go to buy them the cost is $12.25. Is that right? \"five at $1.95 each is about 5 times 2, or about $10\" so $12.25 seems too much! Ask to have the total checked. Estimation can save you time (when the calculation doesn't hav",
+      "sha256": "aee34682016d42c103ec614bf37fe26a67b58fc205c994418772c223068c1f42"
+    },
+    {
+      "url": "https://www.mathsisfun.com/algebra/like-terms.html",
+      "status": 200,
+      "diaksesPada": "2026-12-01T00:20:25.947Z",
+      "judul": "Like Terms",
+      "cuplikan": " Like Terms BXHum43XtfE Like Terms \"Like terms\" are terms whose variables (and their exponents such as the 2 in x 2 ) are the same. In other words, terms that are \"like\" each other. Note: the coefficients (the numbers you multiply by, such as \"5\" in 5x) can be different. Example: 7 x x −2 x Are all like terms because the variables are all x Example: (1/3) xy 2 −2 xy 2 6 xy 2 xy 2 /2 Are all like terms because the variables are all xy 2 Unlike Terms If they are not like terms, they are called \" Unlike Terms \": Example: These are all Unlike Terms because the variables and/or their exponents are different: 2 x 2 x 2 2 y 2 xy because x , x 2 , y and xy are all different Example: these are also unlike terms −3xy −3y 12y 2 because xy , y and y 2 are all different Combining Like Terms You can add like terms together to make one term: Example: 7 x + x They are both like terms , so you can just add them: 7 x + x = 8 x By the way ... why don't we write \"1x\" ? It is simpler to write x , and is so common that \"1x\" looks strange. Example: 4 x 3 + 3 x 2 − 7 − x 2 + 2 Some of the terms are like terms . Combine like terms : (4 x 3 ) + (3 x 2 − x 2 ) + (2 − 7) Then add like terms : 4 x 3 + 2 x 2 − 5 Done! Sage with a collection of like items 2051,2052,5498,5499,5500,2053,2054,5520,5521,5522 Introduction to Algebra Algebra Index Copyright &copy; 2025 Rod Pierce ",
+      "sha256": "fb3d002b2fdd8352462640f57b8b51525f20d66154ebb6b19c7d053590063fb3"
+    },
+    {
+      "url": "https://www.mathsisfun.com/algebra/inequality-solving.html",
+      "status": 200,
+      "diaksesPada": "2026-12-01T00:20:26.274Z",
+      "judul": "Solving Inequalities",
+      "cuplikan": " Solving Inequalities Solving Inequalities Sometimes we need to solve Inequalities like these: Symbol Words Example &gt; greater than x + 3 &gt; 2 &lt; less than 7x &lt; 28 ≥ greater than or equal to 5 ≥ x − 1 ≤ less than or equal to 2y + 1 ≤ 7 Solving Our aim is to have x (or whatever the variable is) on its own on the left of the inequality sign: Something like: &nbsp; x &lt; 5 or: &nbsp; y ≥ 11 We call that \"solved\". Example: x + 2 &gt; 12 Subtract 2 from both sides: x + 2 − 2 &gt; 12 − 2 Simplify: x &gt; 10 Solved! How to Solve Solving inequalities is very like solving equations , we do most of the same things ... ... but we must also pay attention to the direction of the inequality . Direction: Which way the arrow \"points\" Some things can change the direction ! &lt; becomes &gt; &gt; becomes &lt; ≤ becomes ≥ ≥ becomes ≤ Safe Things To Do These things don't affect the direction of the inequality: Add (or subtract) a number from both sides Multiply (or divide) both sides by a positive number Simplify a side Example: 3x &lt; 7+3 We can simplify 7+3 without affecting the inequality: 3x &lt; 10 But these things do change the direction of the inequality (\"&lt;\" becomes \"&gt;\" for example): Multiplying (or dividing) both sides by a negative number Swapping left and right hand sides Example: 2y+7 &lt; 12 When we swap the left and right hand sides, we must also change the direction of the inequality : 12 &gt; 2y+7 Here are the details: Adding or Subtracting a Value We can often solve inequalities by adding (or subtracting) a number from both sides (just as in Introduction to Al",
+      "sha256": "f4a48378fa02de6bbf4c67be0a2266801e7416b078c7e004da9bbda72a3f80c0"
+    }
+  ]
+}

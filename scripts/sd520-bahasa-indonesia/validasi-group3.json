@@ -1,0 +1,420 @@
+{
+  "status": "PASS",
+  "scope": "120 butir kelompok 3, kode 1881–2000; tidak dibandingkan dengan bank eksternal.",
+  "checks": {
+    "count": 120,
+    "exact_fields": [
+      "topic",
+      "difficulty",
+      "question_type",
+      "stimulus",
+      "pertanyaan",
+      "options",
+      "categories",
+      "answers",
+      "clue",
+      "pembahasan",
+      "strategy",
+      "check"
+    ],
+    "option_reviews": 480,
+    "contiguous_codes": true,
+    "local_indexes_preserved": true,
+    "global_indexes": "1–120 pada audit saja",
+    "unique_normalized_stimuli": 120,
+    "options_per_item": 4,
+    "option_newlines": 0,
+    "category_labels": 2,
+    "category_answers": 4,
+    "minimum_MA_answers": 1,
+    "max_clue_words": 15,
+    "answer_review_consistency": true,
+    "difficulty_order": "10 MUDAH, 20 SEDANG, 10 SULIT per topik",
+    "ratio": "60/20/20 per tingkat per topik"
+  },
+  "composition": [
+    {
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "counts": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    },
+    {
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "counts": {
+        "PG_TUNGGAL": 12,
+        "PGK_MA": 4,
+        "PGK_KATEGORI": 4
+      }
+    },
+    {
+      "topic": "Sebab-akibat dan alur",
+      "difficulty": "SULIT",
+      "total": 10,
+      "counts": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    },
+    {
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "counts": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    },
+    {
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "counts": {
+        "PG_TUNGGAL": 12,
+        "PGK_MA": 4,
+        "PGK_KATEGORI": 4
+      }
+    },
+    {
+      "topic": "Bahasa kias dan puisi",
+      "difficulty": "SULIT",
+      "total": 10,
+      "counts": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    },
+    {
+      "topic": "Fakta dan opini",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "counts": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    },
+    {
+      "topic": "Fakta dan opini",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "counts": {
+        "PG_TUNGGAL": 12,
+        "PGK_MA": 4,
+        "PGK_KATEGORI": 4
+      }
+    },
+    {
+      "topic": "Fakta dan opini",
+      "difficulty": "SULIT",
+      "total": 10,
+      "counts": {
+        "PG_TUNGGAL": 6,
+        "PGK_MA": 2,
+        "PGK_KATEGORI": 2
+      }
+    }
+  ],
+  "substantive_review": {
+    "items_read": 120,
+    "option_reviews_read": 480,
+    "changed_question_codes": [
+      1956,
+      1983,
+      1948
+    ],
+    "changes": [
+      {
+        "code": 1956,
+        "fields": [
+          "stimulus"
+        ],
+        "note": "Memperjelas perpindahan waktu dari menunggu aba-aba ke lomba yang telah dimulai; draf berpotensi terbaca seolah Nisa sudah jatuh sebelum aba-aba. Kunci B tetap."
+      },
+      {
+        "code": 1983,
+        "fields": [
+          "stimulus",
+          "options",
+          "clue",
+          "pembahasan",
+          "strategy",
+          "check"
+        ],
+        "note": "Meningkatkan tuntutan butir SEDANG dari penyalinan dua rincian eksplisit menjadi integrasi jumlah dan harga tanpa mengubah rasio atau kunci A,C."
+      },
+      {
+        "code": 1948,
+        "fields": [
+          "stimulus",
+          "options",
+          "pembahasan",
+          "check"
+        ],
+        "note": "Memperjelas alasan membersihkan lantai dan membatasi tugas anak pada air tumpah; retakan saja pada draf belum menjelaskan apa yang dibersihkan."
+      }
+    ],
+    "keys_changed": 0,
+    "findings": "Kunci dipertahankan setelah peninjauan. Tiga butir direvisi pada kronologi, rujukan tindakan pemulihan, dan integrasi fakta turunan. Tinjauan kemiripan audit diperbaiki pada semua butir; koreksi sumber tetap tersimpan dan dibedakan dari koreksi finalisasi.",
+    "difficulty_caveat": "Sebagian soal SEDANG berada dekat batas MUDAH; label tetap editorial, tidak empiris. Rasio administratif tidak membuktikan tingkat kesulitan nyata."
+  },
+  "similarity": {
+    "method": "Seluruh 7140 pasangan stimulus dibandingkan menggunakan Jaccard himpunan token huruf/angka Unicode yang diubah huruf kecil dan NFKC, tanpa stopword removal. Nilai adalah irisan/union. Urutan dan frekuensi kata tidak dihitung; tidak mendeteksi parafrasa atau membuktikan plagiarisme. Pembacaan semantik dilakukan terpisah pada seluruh isi; pasangan tema/pola dicatat di bawah.",
+    "pairs_compared": 7140,
+    "exact_normalized_duplicates": 0,
+    "top_lexical_pairs": [
+      {
+        "codes": [
+          1963,
+          1981
+        ],
+        "cross_topic": false,
+        "jaccard": 0.18181818181818182
+      },
+      {
+        "codes": [
+          1976,
+          1986
+        ],
+        "cross_topic": false,
+        "jaccard": 0.18181818181818182
+      },
+      {
+        "codes": [
+          1994,
+          2000
+        ],
+        "cross_topic": false,
+        "jaccard": 0.1794871794871795
+      },
+      {
+        "codes": [
+          1955,
+          1958
+        ],
+        "cross_topic": false,
+        "jaccard": 0.1791044776119403
+      },
+      {
+        "codes": [
+          1962,
+          1968
+        ],
+        "cross_topic": false,
+        "jaccard": 0.17777777777777778
+      },
+      {
+        "codes": [
+          1951,
+          1955
+        ],
+        "cross_topic": false,
+        "jaccard": 0.1746031746031746
+      },
+      {
+        "codes": [
+          1951,
+          1958
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16901408450704225
+      },
+      {
+        "codes": [
+          1952,
+          1960
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "codes": [
+          1961,
+          1968
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "codes": [
+          1959,
+          1960
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16417910447761194
+      },
+      {
+        "codes": [
+          1971,
+          1994
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16363636363636364
+      },
+      {
+        "codes": [
+          1961,
+          1974
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16216216216216217
+      },
+      {
+        "codes": [
+          1952,
+          1959
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16176470588235295
+      },
+      {
+        "codes": [
+          1971,
+          1982
+        ],
+        "cross_topic": false,
+        "jaccard": 0.16
+      },
+      {
+        "codes": [
+          1970,
+          1978
+        ],
+        "cross_topic": false,
+        "jaccard": 0.1590909090909091
+      },
+      {
+        "codes": [
+          1982,
+          1994
+        ],
+        "cross_topic": false,
+        "jaccard": 0.15789473684210525
+      },
+      {
+        "codes": [
+          1984,
+          1989
+        ],
+        "cross_topic": false,
+        "jaccard": 0.1568627450980392
+      },
+      {
+        "codes": [
+          1971,
+          1976
+        ],
+        "cross_topic": false,
+        "jaccard": 0.15555555555555556
+      },
+      {
+        "codes": [
+          1982,
+          1998
+        ],
+        "cross_topic": false,
+        "jaccard": 0.15517241379310345
+      },
+      {
+        "codes": [
+          1908,
+          1912
+        ],
+        "cross_topic": false,
+        "jaccard": 0.15384615384615385
+      }
+    ],
+    "conceptual_overlap": [
+      {
+        "codes": [
+          1891,
+          1911
+        ],
+        "review": "Antrean sama-sama menjadi konteks; hambatan gerak mengambil kantong berbeda dari akses satu daftar dan perbandingan intervensi."
+      },
+      {
+        "codes": [
+          1883,
+          1906
+        ],
+        "review": "Gangguan aba-aba berulang; pindah tempat berbeda dari tanda visual dengan fungsi musik dipertahankan."
+      },
+      {
+        "codes": [
+          1917,
+          1997
+        ],
+        "review": "Keduanya membatasi atribusi sebab dari perubahan serentak. Radio membandingkan volume gagal dengan perlambatan/pengulangan; sampah menambah batas pagi/siang dan evaluasi paling hebat. Kemiripan kompetensi dicatat, bukan dinyatakan unik mutlak."
+      },
+      {
+        "codes": [
+          1919,
+          1998
+        ],
+        "review": "Lokakarya anyaman berulang lintas topik; diagnosis gambar peralihan berbeda dari rekonsiliasi daftar hadir dan batas wawancara."
+      },
+      {
+        "codes": [
+          1913,
+          1959
+        ],
+        "review": "Pemadaman saat kegiatan panggung berulang; informasi surat sebagai penghubung alur berbeda dari fungsi literal/simbolis lampu dan kerja bergiliran."
+      },
+      {
+        "codes": [
+          1938,
+          1946
+        ],
+        "review": "Tanaman dalam wadah bekas beririsan; judul ruang hijau perkotaan berbeda dari pesan perubahan fungsi kaleng. Kemiripan konteks tidak dihapus atau disangkal."
+      },
+      {
+        "codes": [
+          1973,
+          1978,
+          1985
+        ],
+        "review": "Pola klaim angka belum diverifikasi versus opini diulang. Sepeda mengklasifikasi dua ucapan; kolam memilih tanggapan teliti; bus mengevaluasi sekaligus memilih bukti. Variasi terbatas pada satu kompetensi dan diakui sebagai repetisi pola, bukan jaminan bebas templat."
+      },
+      {
+        "codes": [
+          1971,
+          1979,
+          1981
+        ],
+        "review": "Pemilihan laporan faktual pengganti pujian berulang. Objek serta fungsi teks berbeda, tetapi tuntutan kognitif berdekatan; SEDANG adalah perkiraan editorial pada batas bawah, bukan tingkat terkalibrasi."
+      },
+      {
+        "codes": [
+          1991,
+          1992,
+          1997
+        ],
+        "review": "Sebab alternatif/generalisasi berulang sebagai kompetensi evaluasi bukti; situasi dan bukti berbeda, dengan risiko repetisi pola yang tetap diungkapkan."
+      },
+      {
+        "codes": [
+          1993,
+          1996,
+          1998
+        ],
+        "review": "Keterbatasan responden berulang; kriteria keterbacaan, komentar sukarela, serta dua dokumen kehadiran mempunyai bukti berbeda. Tidak menyatakan semua pola penalaran unik."
+      }
+    ],
+    "conclusion": "Tidak ditemukan stimulus identik internal. Ada kemiripan tema, kompetensi dan pola evaluasi bukti; tidak mengklaim semua pola unik, bebas parafrasa, atau berbeda dari bank lama."
+  },
+  "limitations": [
+    "Tidak ada uji siswa atau validasi standar resmi.",
+    "Referensi digunakan jujur sesuai provenance, bukan klaim fetch berhasil atau artikel asli lengkap.",
+    "Berkas sumber per topik tidak ditimpa; perubahan final berada pada group3 dan audit-group3.",
+    "Hanya artefak kelompok 3 dan skrip finalisasi baru yang ditulis."
+  ]
+}

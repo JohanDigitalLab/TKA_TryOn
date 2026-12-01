@@ -1,0 +1,3350 @@
+[
+  {
+    "kode": 1841,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "CSV peminjaman buku berisi hari,jumlah: Senin,12; Selasa,18; Rabu,15. Pada hari apa batang diagram paling tinggi?",
+    "opsi": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Ketiganya sama"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Frekuensi terbesar adalah 18 pada Selasa.",
+    "auditOpsi": [
+      "Salah: Senin hanya 12.",
+      "Benar: Selasa 18, terbesar.",
+      "Salah: Rabu 15, di bawah 18.",
+      "Salah: 12, 18, dan 15 berbeda."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca frekuensi terbesar.",
+    "signature": "csv-buku-batang-tertinggi"
+  },
+  {
+    "kode": 1842,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "CSV moda perjalanan berisi jalan kaki,8; sepeda,12; bus,20. Jika disajikan sebagai diagram lingkaran, sudut sektor sepeda adalah ...",
+    "opsi": [
+      "72°",
+      "90°",
+      "108°",
+      "120°"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Total 40; sudut sepeda 12/40 × 360° = 108°.",
+    "auditOpsi": [
+      "Salah: 72° adalah sektor jalan kaki.",
+      "Salah: 90° berarti 10 siswa.",
+      "Benar: 12 dari 40 memberi 108°.",
+      "Salah: 120° berarti sepertiga total."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; konversi frekuensi ke sudut.",
+    "signature": "csv-sepeda-sudut"
+  },
+  {
+    "kode": 1843,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Piktogram hasil panen menampilkan 7 gambar karung. Legenda menyatakan satu gambar mewakili 4 kg. Berapa hasil panen?",
+    "opsi": [
+      "11 kg",
+      "21 kg",
+      "24 kg",
+      "28 kg"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Tujuh gambar masing-masing 4 kg menghasilkan 28 kg.",
+    "auditOpsi": [
+      "Salah: 7+4 bukan konversi legenda.",
+      "Salah: 21 memakai skala 3.",
+      "Salah: 24 hanya enam gambar.",
+      "Benar: 7 × 4 = 28."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menggunakan legenda piktogram.",
+    "signature": "piktogram-karung-legenda"
+  },
+  {
+    "kode": 1844,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "CSV nilai,frekuensi berisi 60,3; 70,5; 80,2. Banyak siswa seluruhnya adalah ...",
+    "opsi": [
+      "10",
+      "15",
+      "70",
+      "210"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jumlah frekuensi 3+5+2 = 10.",
+    "auditOpsi": [
+      "Benar: total frekuensi 10.",
+      "Salah: tidak ada total frekuensi 15.",
+      "Salah: 70 adalah salah satu nilai.",
+      "Salah: 210 menjumlahkan label nilai."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; menjumlahkan frekuensi.",
+    "signature": "csv-nilai-total-frekuensi"
+  },
+  {
+    "kode": 1845,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Data tinggi tanaman diukur setiap minggu selama enam minggu. Penyajian paling sesuai untuk melihat perubahan dari minggu ke minggu adalah ...",
+    "opsi": [
+      "Diagram lingkaran bagian keseluruhan",
+      "Diagram garis dengan minggu berurutan",
+      "Piktogram tanpa legenda",
+      "Tabel yang menghapus urutan minggu"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Diagram garis mempertahankan urutan waktu dan memperlihatkan perubahan tinggi.",
+    "auditOpsi": [
+      "Salah: tinggi mingguan bukan bagian satu keseluruhan.",
+      "Benar: garis dengan waktu berurutan menunjukkan perubahan.",
+      "Salah: tanpa legenda besaran gambar tidak jelas.",
+      "Salah: menghapus urutan menghilangkan informasi waktu."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali kegunaan diagram.",
+    "signature": "tanaman-urutan-waktu"
+  },
+  {
+    "kode": 1846,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "CSV warna favorit berisi merah,9; biru,15; hijau,6. Persentase pemilih biru adalah ...",
+    "opsi": [
+      "15%",
+      "30%",
+      "50%",
+      "60%"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Total 30 orang; 15/30 × 100% = 50%.",
+    "auditOpsi": [
+      "Salah: 15 adalah frekuensi, bukan persentase.",
+      "Salah: 30 adalah total responden.",
+      "Benar: separuh responden memilih biru.",
+      "Salah: 60% berarti 18 responden."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung persentase langsung.",
+    "signature": "warna-biru-persen"
+  },
+  {
+    "kode": 1847,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "CSV buah terjual berisi apel,14; jeruk,10; mangga,6. Pilih semua pernyataan yang benar.",
+    "opsi": [
+      "Total terjual 30 buah.",
+      "Apel lebih banyak 4 buah daripada jeruk.",
+      "Mangga merupakan separuh total.",
+      "Jeruk terjual paling banyak."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Total 30 dan selisih apel-jeruk 4; mangga hanya 6 dan apel paling banyak.",
+    "auditOpsi": [
+      "Benar: 14+10+6 = 30.",
+      "Benar: 14−10 = 4.",
+      "Salah: separuh total 15, bukan 6.",
+      "Salah: apel 14 melebihi jeruk 10."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; membaca dan membandingkan frekuensi.",
+    "signature": "buah-total-selisih"
+  },
+  {
+    "kode": 1848,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Diagram lingkaran kegiatan 40 siswa memiliki sektor olahraga 180°, seni 90°, dan sains 90°. Pilih semua pernyataan benar.",
+    "opsi": [
+      "Olahraga dipilih 20 siswa.",
+      "Seni dipilih 20 siswa.",
+      "Sains dipilih 10 siswa.",
+      "Seni dan sains memiliki frekuensi sama."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "180° adalah setengah lingkaran dan 90° seperempat lingkaran.",
+    "auditOpsi": [
+      "Benar: 180/360 × 40 = 20.",
+      "Salah: seni hanya 10 siswa.",
+      "Benar: 90/360 × 40 = 10.",
+      "Benar: kedua sektor sama-sama 90°."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; membaca sektor dan frekuensi.",
+    "signature": "kegiatan-sektor-setara"
+  },
+  {
+    "kode": 1849,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "CSV pengunjung harian: Senin,20; Selasa,25; Rabu,15. Tentukan Benar/Salah setiap pernyataan.",
+    "opsi": [
+      "Total tiga hari 60 pengunjung.",
+      "Rabu paling ramai.",
+      "Selasa lebih banyak 5 daripada Senin.",
+      "Senin menyumbang separuh total."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Total 60, maksimum 25 pada Selasa, dan Senin hanya sepertiga total.",
+    "auditOpsi": [
+      "Benar: 20+25+15 = 60.",
+      "Salah: Rabu 15 justru minimum.",
+      "Benar: 25−20 = 5.",
+      "Salah: 20/60 = 1/3."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; operasi langsung pada tabel.",
+    "signature": "pengunjung-tiga-hari"
+  },
+  {
+    "kode": 1850,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Tabel banyak saudara memiliki baris 0 saudara:4 siswa, 1 saudara:8 siswa, 2 saudara:6 siswa, 3 saudara:2 siswa. Nilailah pernyataan berikut.",
+    "opsi": [
+      "Tabel mencatat 20 siswa.",
+      "Frekuensi terbesar adalah 8.",
+      "Sebanyak 6 siswa memiliki 3 saudara.",
+      "Siswa tanpa saudara ada 20%."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Total 20, frekuensi maksimum 8, tiga saudara hanya 2 siswa, dan 4/20 = 20%.",
+    "auditOpsi": [
+      "Benar: 4+8+6+2 = 20.",
+      "Benar: maksimum dari 4,8,6,2 adalah 8.",
+      "Salah: enam siswa berada pada dua saudara.",
+      "Benar: 4 dari 20 sama dengan 20%."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; membaca tabel frekuensi.",
+    "signature": "saudara-label-frekuensi"
+  },
+  {
+    "kode": 1851,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "CSV peserta lokakarya: tahun lalu,80; tahun ini,100. Poster memakai sumbu vertikal mulai 70 sehingga batang terlihat setinggi 10 dan 30 satuan. Ketua menyebut peserta menjadi tiga kali lipat. Evaluasi paling tepat adalah ...",
+    "opsi": [
+      "Benar karena 30/10 = 3.",
+      "Salah; jumlah hanya naik 25%, rasio batang terpotong bukan rasio peserta.",
+      "Salah; jumlah turun 20%.",
+      "Benar karena selisih peserta 70."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kenaikan 20 dari dasar 80 adalah 25%; pemotongan sumbu memperbesar kesan visual.",
+    "auditOpsi": [
+      "Salah: 30 dan 10 adalah tinggi setelah dikurangi 70.",
+      "Benar: 20/80 = 25%, bukan kenaikan 200%.",
+      "Salah: 100 lebih besar daripada 80.",
+      "Salah: selisih sebenarnya 20."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi klaim melalui pemisahan skala visual dan rasio data asli.",
+    "signature": "poster-sumbu-terpotong"
+  },
+  {
+    "kode": 1852,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua kelas masing-masing berisi 30 dan 40 siswa. CSV siswa hadir mencatat A,27 dan B,32. Panitia ingin membandingkan tingkat kehadiran, bukan jumlah orang. Penyajian yang paling mendukung tujuan itu adalah ...",
+    "opsi": [
+      "Batang jumlah hadir 27 dan 32 saja.",
+      "Lingkaran gabungan 59 siswa tanpa asal kelas.",
+      "Batang persentase A 90% dan B 80% dengan ukuran kelas ditulis.",
+      "Batang 27 dan 32 dengan label keduanya 100%."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Penyebut berbeda memerlukan proporsi: A 27/30 = 90%, B 32/40 = 80%.",
+    "auditOpsi": [
+      "Salah: jumlah mentah membuat B tampak lebih baik padahal proporsinya lebih rendah.",
+      "Salah: asal kelas hilang sehingga perbandingan tidak mungkin.",
+      "Benar: persentase dan penyebut memberi perbandingan adil.",
+      "Salah: kedua kelas memiliki siswa tidak hadir."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih representasi dengan mengendalikan perbedaan ukuran kelompok.",
+    "signature": "hadir-penyebut-kelas"
+  },
+  {
+    "kode": 1853,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Survei 50 siswa mengizinkan memilih lebih dari satu klub. CSV peminat: musik,30; basket,25; robotik,15. Editor ingin diagram lingkaran berlabel persentase dari 50 siswa. Tindakan paling tepat adalah ...",
+    "opsi": [
+      "Gunakan diagram batang dan jelaskan pilihan ganda karena persentase berjumlah 140%.",
+      "Gunakan lingkaran dengan sektor 60%,50%,30% dari lingkaran yang sama.",
+      "Hapus 20 pilihan agar total menjadi 50.",
+      "Nyatakan 70 siswa mengikuti survei."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Total pilihan 70 tidak sama dengan jumlah siswa; kategori bertumpang tindih sehingga bukan partisi 50 siswa.",
+    "auditOpsi": [
+      "Benar: 70/50 = 140% dan batang tidak menuntut partisi.",
+      "Salah: satu lingkaran hanya 100%.",
+      "Salah: menghapus pilihan merusak data.",
+      "Salah: 70 adalah jumlah pilihan, responden tetap 50."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kecocokan diagram berdasarkan struktur kategori yang bertumpang tindih.",
+    "signature": "klub-pilihan-bertumpang-tindih"
+  },
+  {
+    "kode": 1854,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "CSV penjualan minuman: Senin,20; Selasa,kosong; Rabu,24. Petugas mengganti sel kosong dengan 0 lalu menyimpulkan penjualan Selasa pasti berhenti. Perbaikan laporan paling dapat dipertanggungjawabkan adalah ...",
+    "opsi": [
+      "Tetap 0 karena semua sel kosong berarti nol.",
+      "Ganti 22 dan sebut hasil pengukuran.",
+      "Hapus Senin agar garis tampak naik.",
+      "Tandai Selasa sebagai data belum tersedia dan jangan pastikan penjualannya nol."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Tidak tercatat berbeda dari nol teramati; interpolasi pun bukan pengukuran.",
+    "auditOpsi": [
+      "Salah: kekosongan tidak membuktikan tidak ada penjualan.",
+      "Salah: 22 hanya perkiraan dari tetangga, bukan observasi.",
+      "Salah: membuang data valid tidak memperbaiki sel kosong.",
+      "Benar: status kehilangan data dipertahankan secara jujur."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kekuatan bukti dan perlakuan data hilang.",
+    "signature": "minuman-data-hilang-bukan-nol"
+  },
+  {
+    "kode": 1855,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Durasi antre dikelompokkan menjadi 0≤t<5 menit:12 orang dan 5≤t<15 menit:18 orang. Histogram akan memakai lebar sesuai interval. Tinggi batang harus dipilih agar luas mewakili frekuensi. Pilihan benar adalah ...",
+    "opsi": [
+      "Tinggi 12 dan 18, sebab lebar tidak berpengaruh.",
+      "Tinggi 2,4 dan 1,8 orang per menit; kelompok pertama lebih padat.",
+      "Tinggi 5 dan 10 karena itulah lebar interval.",
+      "Tinggi sama karena hanya ada dua kelompok."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kerapatan frekuensi adalah 12/5 dan 18/10. Luas 5×2,4 = 12 serta 10×1,8 = 18.",
+    "auditOpsi": [
+      "Salah: luas menjadi 60 dan 180 sehingga rasionya keliru.",
+      "Benar: pembagian oleh lebar mempertahankan frekuensi sebagai luas.",
+      "Salah: luas 25 dan 100 tidak sesuai frekuensi.",
+      "Salah: frekuensi per menit berbeda."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kendala luas histogram saat lebar kelas tidak sama.",
+    "signature": "antre-histogram-kerapatan"
+  },
+  {
+    "kode": 1856,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sekolah memiliki 600 siswa. Jajak pendapat daring tentang kantin diisi 90 anggota grup pecinta makanan pedas; 72 memilih menu pedas. Pengurus menulis '80% seluruh siswa menginginkan pedas'. Evaluasi terbaik adalah ...",
+    "opsi": [
+      "Pasti benar karena 72/90 = 80%.",
+      "Pasti salah karena 72/600 bukan 80%, sehingga tidak seorang pun di luar grup memilih pedas.",
+      "Angka 80% berlaku pada responden, tetapi generalisasi sekolah rentan bias pemilihan grup.",
+      "Jumlah responden harus diubah menjadi 600 agar klaim sah."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Perhitungan responden benar, tetapi sampel berasal dari grup yang terkait langsung dengan preferensi yang ditanyakan.",
+    "auditOpsi": [
+      "Salah: proporsi sampel tidak otomatis mewakili populasi.",
+      "Salah: pilihan 510 siswa lain belum diketahui.",
+      "Benar: 72/90 benar namun pemilihan responden bias.",
+      "Salah: mengganti penyebut tidak menambah observasi."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan validitas aritmetika dari validitas generalisasi sampel.",
+    "signature": "kantin-bias-grup-pedas"
+  },
+  {
+    "kode": 1857,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "CSV suara sah ketua kelas: L,18; M,12; N,10. Dari daftar 44 pemilih diketahui 4 tidak memilih. Diagram lingkaran akan berjudul 'Pembagian seluruh pemilih terdaftar'. Rancangan paling tepat adalah ...",
+    "opsi": [
+      "Tambahkan kategori tidak memilih sebanyak 4 dan gunakan penyebut 44.",
+      "Gunakan hanya 40 suara dan tetap pertahankan judul seluruh pemilih.",
+      "Tambahkan 4 suara kepada L agar total 44.",
+      "Buat sektor N sebesar 10% karena ada 10 suara."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Judul mencakup 44 orang; kategori tidak memilih harus disertakan agar partisi lengkap.",
+    "auditOpsi": [
+      "Benar: 18+12+10+4 = 44 sesuai cakupan judul.",
+      "Salah: empat pemilih hilang dari keseluruhan yang diklaim.",
+      "Salah: ketidakhadiran bukan suara L.",
+      "Salah: N adalah 10/44, bukan 10%."
+    ],
+    "level": "C4",
+    "alasanHots": "Menyelaraskan cakupan populasi, judul, dan partisi diagram.",
+    "signature": "pemilu-cakupan-penyebut"
+  },
+  {
+    "kode": 1858,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "CSV biaya fotokopi memiliki dua baris: Januari,200 ribu rupiah; Februari,0,25 juta rupiah. Desainer langsung menggambar batang setinggi 200 dan 0,25 lalu menyatakan biaya runtuh. Koreksi paling tepat adalah ...",
+    "opsi": [
+      "Biaya memang turun karena 0,25<200.",
+      "Kedua angka harus dijumlahkan tanpa unit.",
+      "Januari perlu diubah menjadi 200 juta rupiah.",
+      "Samakan unit menjadi ribu rupiah: 200 dan 250, sehingga naik 25%."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "0,25 juta = 250 ribu. Kenaikan 50/200 = 25%.",
+    "auditOpsi": [
+      "Salah: membandingkan angka berlainan unit menyesatkan.",
+      "Salah: penjumlahan tanpa konversi tidak sah.",
+      "Salah: 200 ribu bukan 200 juta.",
+      "Benar: konversi unit membalik kesimpulan visual semula."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis kesalahan representasi akibat unit yang tidak seragam.",
+    "signature": "fotokopi-unit-campuran"
+  },
+  {
+    "kode": 1859,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tabel skor lomba memakai interval 40–50, 50–60, dan 60–70; skor adalah bilangan bulat dan kedua ujung dinyatakan masuk. Seorang peserta mendapat 50. Strategi perbaikan tabel yang mencegah pencatatan ganda tanpa kehilangan skor 40 sampai 70 adalah ...",
+    "opsi": [
+      "Masukkan skor 50 ke dua kelompok.",
+      "Gunakan 40–49, 50–59, dan 60–70, masing-masing inklusif.",
+      "Hapus semua peserta berskor 50 dan 60.",
+      "Pertahankan interval karena frekuensi ganda tidak mengubah total."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kelompok semula bertumpang tindih pada 50 dan 60. Interval baru saling lepas dan menutup seluruh bilangan bulat 40–70.",
+    "auditOpsi": [
+      "Salah: satu peserta akan dihitung dua kali.",
+      "Benar: setiap skor 40–70 memiliki tepat satu kelompok.",
+      "Salah: menghapus skor valid mengubah data.",
+      "Salah: pencatatan ganda menaikkan total frekuensi."
+    ],
+    "level": "C4",
+    "alasanHots": "Memperbaiki aturan pengelompokan dengan syarat saling lepas dan lengkap.",
+    "signature": "skor-batas-interval"
+  },
+  {
+    "kode": 1860,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "CSV pengunjung bazar empat hari: 40,80,40,80. Sponsor hanya menampilkan hari pertama dan terakhir lalu menulis 'pengunjung selalu naik setiap hari'. Bukti bantahan paling kuat adalah ...",
+    "opsi": [
+      "Hari terakhir lebih ramai daripada pertama.",
+      "Total pengunjung adalah 240.",
+      "Dari hari kedua ke ketiga terjadi penurunan 80 menjadi 40.",
+      "Rata-rata harian adalah 60."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Klaim selalu naik gugur oleh satu transisi menurun; total dan rata-rata tidak menguji urutan.",
+    "auditOpsi": [
+      "Salah: perbandingan ujung tidak menguji semua transisi.",
+      "Salah: total tidak membantah kenaikan setiap hari secara langsung.",
+      "Benar: satu penurunan cukup menggugurkan klaim universal.",
+      "Salah: rata-rata tidak menyimpan urutan waktu."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih kontra-bukti yang tepat terhadap klaim tren hasil pemilihan titik ujung.",
+    "signature": "bazar-cherry-picking-tren"
+  },
+  {
+    "kode": 1861,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua mesin diperiksa: P menghasilkan 6 cacat dari 300 barang; Q menghasilkan 4 cacat dari 100 barang. Manajer memilih Q karena batang jumlah cacat lebih rendah. Untuk menilai mutu per barang, keputusan yang didukung data adalah ...",
+    "opsi": [
+      "P lebih baik pada sampel ini karena cacat 2%, sedangkan Q 4%.",
+      "Q lebih baik karena 4<6 tanpa mempertimbangkan produksi.",
+      "Mutu pasti sama karena selisih cacat hanya 2.",
+      "P pasti tidak pernah menghasilkan cacat pada masa depan."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Penyebut produksi berbeda; tingkat cacat P 6/300 = 2%, Q 4/100 = 4%.",
+    "auditOpsi": [
+      "Benar: tingkat cacat P setengah Q pada data yang diperiksa.",
+      "Salah: jumlah cacat mentah mengabaikan volume produksi.",
+      "Salah: tingkat 2% dan 4% berbeda.",
+      "Salah: sampel tidak menjamin hasil masa depan tanpa cacat."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi keputusan mutu dengan menormalisasi paparan dan membatasi kesimpulan.",
+    "signature": "mesin-cacat-normalisasi"
+  },
+  {
+    "kode": 1862,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "CSV anggaran memuat perpustakaan 39,6%, laboratorium 35,6%, olahraga 24,8%. Label diagram dibulatkan ke persen terdekat menjadi 40%,36%,25%. Seseorang menuduh ada anggaran fiktif karena total label 101%. Respons paling tepat adalah ...",
+    "opsi": [
+      "Anggaran pasti bertambah 1%.",
+      "Hapus kategori olahraga.",
+      "Ganti total uang dengan 101% dari anggaran semula.",
+      "Jelaskan pembulatan; persentase asli berjumlah 100%, dan tampilkan satu desimal bila perlu."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "39,6+35,6+24,8 = 100; pembulatan tiap label secara terpisah memberi 101 tanpa menambah dana.",
+    "auditOpsi": [
+      "Salah: jumlah label bulat bukan bukti dana tambahan.",
+      "Salah: kategori valid tidak boleh dihapus.",
+      "Salah: pembulatan tidak mengubah anggaran dasar.",
+      "Benar: rincian asli menjelaskan selisih pembulatan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi tuduhan berdasarkan ketelitian label dibandingkan data asli.",
+    "signature": "anggaran-pembulatan-label"
+  },
+  {
+    "kode": 1863,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "CSV kunjungan perpustakaan per bulan: Juli,60; Agustus,90. Untuk Agustus ikon buku dibuat 1,5 kali lebar DAN 1,5 kali tinggi ikon Juli. Pilih semua evaluasi benar.",
+    "opsi": [
+      "Jumlah kunjungan naik 50%.",
+      "Luas ikon naik 50% sehingga tepat sebanding data.",
+      "Luas ikon menjadi 2,25 kali sehingga melebihkan rasio data 1,5.",
+      "Batang berlebar sama dengan tinggi 60 dan 90 dari nol lebih sesuai membandingkan jumlah."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Skala dua dimensi menguadratkan faktor 1,5; batang memakai satu dimensi untuk jumlah.",
+    "auditOpsi": [
+      "Benar: 30/60 = 50%.",
+      "Salah: luas naik 125%, bukan 50%.",
+      "Benar: 1,5² = 2,25 sedangkan rasio data 90/60 = 1,5.",
+      "Benar: lebar tetap dan dasar nol mempertahankan rasio tinggi."
+    ],
+    "level": "C5",
+    "alasanHots": "Menganalisis distorsi luas dan memilih representasi yang menjaga rasio.",
+    "signature": "ikon-buku-distorsi-luas"
+  },
+  {
+    "kode": 1864,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dari 200 siswa kelas VII dan 100 siswa kelas VIII akan dipilih sampel 30 orang untuk grafik kebutuhan loker seluruh siswa. Pilih strategi atau evaluasi yang benar.",
+    "opsi": [
+      "Ambil acak 20 siswa VII dan 10 siswa VIII agar alokasi sebanding ukuran kelas.",
+      "Ambil 30 pengurus OSIS karena pasti mewakili semua kebutuhan.",
+      "Sampel 15 dari tiap tingkat memiliki komposisi tingkat berbeda dari populasi.",
+      "Survei 30 pemilik loker pasti mewakili siswa yang belum punya loker."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Populasi berkomposisi 2:1, sehingga alokasi proporsional 20:10. OSIS dan pemilik loker bukan jaminan wakil semua siswa.",
+    "auditOpsi": [
+      "Benar: 30×200/300 = 20 dan sisanya 10.",
+      "Salah: jabatan OSIS dapat terkait kebutuhan dan bukan pengambilan acak populasi.",
+      "Benar: 15:15 adalah 1:1, bukan 2:1.",
+      "Salah: siswa tanpa loker dikeluarkan dari cakupan."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai strategi pengumpulan data berdasarkan representativitas dan cakupan.",
+    "signature": "loker-sampel-proporsional"
+  },
+  {
+    "kode": 1865,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Tabel kehadiran dua klub menunjukkan sains 18 dari 20 anggota dan teater 24 dari 30 anggota. Grafik poster memakai jumlah hadir. Pilih semua simpulan yang didukung.",
+    "opsi": [
+      "Teater memiliki lebih banyak anggota hadir.",
+      "Tingkat kehadiran teater lebih tinggi.",
+      "Sains memiliki tingkat hadir 90%, lebih tinggi daripada teater 80%.",
+      "Grafik persentase perlu menyebut penyebut 20 dan 30 agar konteks ukuran klub tetap ada."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Jumlah dan proporsi memberikan peringkat berbeda; keduanya tidak boleh dipertukarkan.",
+    "auditOpsi": [
+      "Benar: 24>18 untuk jumlah orang.",
+      "Salah: 24/30 = 80% di bawah 18/20 = 90%.",
+      "Benar: normalisasi memberi 90% lawan 80%.",
+      "Benar: penyebut menjelaskan ukuran kelompok di balik persentase."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan dua ukuran kinerja dan menilai informasi yang harus menyertai grafik.",
+    "signature": "klub-jumlah-versus-proporsi"
+  },
+  {
+    "kode": 1866,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "CSV akses laboratorium berisi id siswa: A01,A02,A01,A03,A02. Setiap baris adalah satu kunjungan. Laporan akan menyajikan jumlah kunjungan serta jumlah pengunjung unik. Pilih semua langkah benar.",
+    "opsi": [
+      "Hitung lima baris untuk lima kunjungan.",
+      "Hitung tiga id berbeda untuk tiga pengunjung unik.",
+      "Hapus pengulangan lalu nyatakan hanya ada tiga kunjungan.",
+      "Nyatakan lima siswa berbeda karena ada lima baris."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Unit kunjungan dan orang berbeda: lima peristiwa berasal dari tiga id.",
+    "auditOpsi": [
+      "Benar: setiap baris memang satu peristiwa kunjungan.",
+      "Benar: himpunan id adalah A01,A02,A03.",
+      "Salah: kunjungan berulang tetap peristiwa sah.",
+      "Salah: A01 dan A02 masing-masing muncul dua kali."
+    ],
+    "level": "C4",
+    "alasanHots": "Menetapkan unit analisis agar deduplikasi tidak mengubah makna data.",
+    "signature": "laboratorium-unit-analisis"
+  },
+  {
+    "kode": 1867,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dalam survei 40 siswa, 24 menyukai futsal, 20 menyukai voli, dan 10 menyukai keduanya. Nilai Benar/Salah usulan penyajian berikut.",
+    "opsi": [
+      "Menjadikan 24 dan 20 sebagai dua sektor dari lingkaran 40 siswa tidak tepat karena bertumpang tindih.",
+      "Ada 34 siswa yang menyukai sedikitnya satu dari kedua olahraga.",
+      "Enam siswa tidak menyukai keduanya.",
+      "Kategori hanya futsal, hanya voli, keduanya berjumlah 40 tanpa kategori lain."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Gabungan 24+20−10 = 34; hanya futsal 14, hanya voli 10, keduanya 10, dan tidak keduanya 6.",
+    "auditOpsi": [
+      "Benar: sepuluh orang dihitung dalam kedua kelompok.",
+      "Benar: prinsip inklusi-eksklusi memberi 34.",
+      "Benar: 40−34 = 6.",
+      "Salah: 14+10+10 = 34 sehingga perlu kategori enam lainnya."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis irisan untuk membangun partisi diagram yang sah.",
+    "signature": "olahraga-irisan-partisi"
+  },
+  {
+    "kode": 1868,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Tabel kepuasan memiliki 100 undangan: 54 puas, 6 tidak puas, 40 tidak merespons. Poster menulis '90% responden puas'. Nilailah bukti berikut.",
+    "opsi": [
+      "Angka 90% benar jika responden berarti 60 orang yang menjawab.",
+      "Data membuktikan tepat 90% dari semua undangan puas.",
+      "Jika semua yang tidak merespons ternyata tidak puas, proporsi puas seluruh undangan 54%.",
+      "Jika semua yang tidak merespons puas, proporsi puas seluruh undangan 100%."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Di antara penjawab 54/60 = 90%. Seluruh undangan memiliki batas 54% sampai 94%, karena enam sudah menyatakan tidak puas.",
+    "auditOpsi": [
+      "Benar: 54/(54+6) = 90%.",
+      "Salah: pilihan 40 orang belum diketahui.",
+      "Benar: hanya 54 dari 100 yang puas pada skenario itu.",
+      "Salah: maksimum (54+40)/100 = 94%."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi generalisasi dengan batas ekstrem nonrespons.",
+    "signature": "kepuasan-batas-nonrespons"
+  },
+  {
+    "kode": 1869,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "CSV jumlah pohon sekolah: 2022,100; 2023,120; 2024,144. Grafik garis memakai interval tahun sama. Nilailah klaim berikut.",
+    "opsi": [
+      "Kenaikan absolut setiap tahun sama.",
+      "Kenaikan persentase kedua periode sama-sama 20%.",
+      "Garis lurus tunggal dari 2022 ke 2024 pasti melalui titik 2023 pada 120.",
+      "Menampilkan ketiga titik mempertahankan bukti bahwa kenaikan absolut membesar."
+    ],
+    "kunci": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Selisih 20 lalu 24, tetapi rasio keduanya 1,2. Titik tengah garis ujung adalah 122, bukan 120.",
+    "auditOpsi": [
+      "Salah: 20 berbeda dari 24.",
+      "Benar: 20/100 = 24/120 = 20%.",
+      "Salah: interpolasi linear ujung memberi (100+144)/2 = 122.",
+      "Benar: data lengkap menunjukkan selisih yang meningkat."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan pertumbuhan absolut dan relatif serta menguji informasi yang hilang pada penyederhanaan grafik.",
+    "signature": "pohon-relatif-absolut"
+  },
+  {
+    "kode": 1870,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "CSV paket bantuan per RT: R1,49; R2,51; R3,50. Piktogram memakai satu ikon untuk 10 paket dan membulatkan banyak ikon ke bilangan bulat terdekat. Nilailah evaluasi berikut.",
+    "opsi": [
+      "Ketiga RT akan ditampilkan dengan lima ikon.",
+      "Piktogram bulat itu cukup untuk menentukan RT yang menerima paling banyak.",
+      "Tabel angka asli tetap diperlukan jika selisih satu paket penting.",
+      "R2 menerima 2 paket lebih banyak daripada R1 meskipun piktogram tampak sama."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "4,9;5,1;5,0 dibulatkan menjadi 5. Pembulatan menyembunyikan urutan asli 51>50>49.",
+    "auditOpsi": [
+      "Benar: ketiga hasil pembulatan sama dengan 5.",
+      "Salah: ikon yang sama menghilangkan perbedaan maksimum.",
+      "Benar: data 49,51,50 mempertahankan ketelitian satu paket.",
+      "Benar: 51−49 = 2."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kehilangan informasi karena resolusi piktogram terhadap tujuan keputusan.",
+    "signature": "bantuan-resolusi-piktogram"
+  },
+  {
+    "kode": 1871,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "CSV kelulusan pelatihan mencatat program A: pemula 18/30, mahir 63/70; program B: pemula 49/70, mahir 28/30. Pecahan berarti lulus/peserta. Direktur menyatakan A lebih efektif pada kedua tingkat karena totalnya 81%, melebihi B 77%. Evaluasi terbaik adalah ...",
+    "opsi": [
+      "Benar; total selalu menentukan peringkat setiap tingkat.",
+      "Salah; B lebih tinggi pada pemula dan mahir, sedangkan A lebih banyak menerima peserta mahir sehingga agregat terpengaruh komposisi.",
+      "Salah; A sebenarnya memiliki total kelulusan 60%.",
+      "Benar; jumlah peserta mahir kedua program sama."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Pemula: A60%, B70%; mahir: A90%, B93⅓%. A memiliki 70% peserta mahir, B30%, sehingga peringkat gabungan berbalik.",
+    "auditOpsi": [
+      "Salah: agregat tidak menentukan peringkat dalam setiap strata.",
+      "Benar: B unggul di kedua strata dan komposisi berbeda menjelaskan pembalikan.",
+      "Salah: A total (18+63)/100 = 81%.",
+      "Salah: peserta mahir A70, B30."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi pembalikan agregat dengan memisahkan efek komposisi dan perbandingan dalam strata.",
+    "signature": "pelatihan-pembalikan-agregat"
+  },
+  {
+    "kode": 1872,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "CSV kelas tinggi tanaman: 10≤h<20 cm sebanyak 8; 20≤h<30 sebanyak 12; 30≤h<40 sebanyak 10. Panitia ingin menyimpulkan banyak tanaman dengan h≥25 cm. Tanpa data mentah, pernyataan paling kuat adalah ...",
+    "opsi": [
+      "Pasti 16 karena separuh kelas tengah harus di atas 25.",
+      "Pasti 22 karena seluruh kelas tengah dihitung.",
+      "Jumlahnya antara 10 dan 22 inklusif; pembagian dalam kelas tengah belum diketahui.",
+      "Tidak mungkin lebih dari 10 karena batas 25 tidak ada pada tabel."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Sepuluh tanaman kelas terakhir pasti memenuhi, delapan kelas pertama tidak, dan 0 sampai 12 tanaman kelas tengah dapat memenuhi.",
+    "auditOpsi": [
+      "Salah: distribusi merata dalam kelas tidak diberikan.",
+      "Salah: semua dua belas dapat saja berada di bawah 25.",
+      "Benar: batas bawah 10 dan atas 10+12 = 22 dapat dicapai.",
+      "Salah: kelas tengah dapat seluruhnya memiliki tinggi 25 sampai kurang dari 30."
+    ],
+    "level": "C4",
+    "alasanHots": "Menentukan batas tajam dari informasi berkelompok tanpa mengarang distribusi internal.",
+    "signature": "tanaman-batas-tajam-kelas"
+  },
+  {
+    "kode": 1873,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Grafik lingkaran 80 siswa memakai kategori eksklusif bus,sepeda,jalan. Label bus 35%, sepeda 40%, jalan 30%; diketahui jumlah bus 28 dan jalan 20 sudah terverifikasi, serta semua siswa masuk tepat satu kategori. Perbaikan minimal dengan mempertahankan dua jumlah terverifikasi adalah ...",
+    "opsi": [
+      "Sepeda 32 siswa dan jalan tetap 30%.",
+      "Bus diubah menjadi 24 siswa agar label lain tetap.",
+      "Total siswa diubah menjadi 84 tanpa memeriksa data.",
+      "Sepeda 32 siswa (40%) dan jalan dikoreksi menjadi 25%."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Sisa sepeda 80−28−20 = 32. Persentase jalan 20/80 = 25%, sehingga hanya label jalan salah.",
+    "auditOpsi": [
+      "Salah: jalan 30% berarti 24 siswa, bertentangan dengan 20.",
+      "Salah: mengubah bus melanggar data terverifikasi.",
+      "Salah: total 80 diketahui dan jumlah terverifikasi tidak membenarkan 84.",
+      "Benar: 35%+40%+25% = 100% dan semua jumlah cocok."
+    ],
+    "level": "C5",
+    "alasanHots": "Merekonsiliasi representasi dengan beberapa kendala tetap dan memilih koreksi minimum.",
+    "signature": "transport-rekonsiliasi-label"
+  },
+  {
+    "kode": 1874,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sekolah ingin grafik kecukupan air seluruh 400 siswa: 100 tinggal di asrama, 300 tidak. Survei acak terpisah memperoleh 32 dari 40 penghuni asrama cukup air dan 12 dari 40 nonasrama cukup air. Untuk estimasi proporsi sekolah yang mempertahankan komposisi populasi, laporan yang tepat adalah ...",
+    "opsi": [
+      "42,5%, dari bobot 1/4 untuk 80% dan 3/4 untuk 30%.",
+      "55%, sebab kedua sampel harus berbobot sama walau populasi berbeda.",
+      "80%, karena proporsi terbesar yang paling mewakili.",
+      "30%, karena semua penghuni asrama harus diabaikan."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Estimasi cukup air 100×0,8+300×0,3 = 170 dari 400, yaitu 42,5%. Rata-rata sampel tanpa bobot 55% melebihkan peran asrama.",
+    "auditOpsi": [
+      "Benar: bobot ukuran strata menghasilkan 170/400.",
+      "Salah: sampel beralokasi sama tidak mencerminkan komposisi populasi 1:3.",
+      "Salah: satu strata tidak mewakili seluruh sekolah.",
+      "Salah: asrama tetap seperempat populasi."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih pembobotan untuk memperbaiki ketidaksesuaian alokasi sampel dengan komposisi populasi.",
+    "signature": "air-bobot-strata"
+  },
+  {
+    "kode": 1875,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "CSV waktu layanan berkelompok: 0≤t<4 menit,8 pelanggan; 4≤t<10,18 pelanggan; 10≤t<12,10 pelanggan. Tiga histogram memakai lebar interval asli. Rancangan mana yang mempertahankan frekuensi sebagai luas sekaligus menunjukkan kepadatan terbesar?",
+    "opsi": [
+      "Tinggi 8,18,10; interval tengah paling padat.",
+      "Tinggi 2,3,5; interval terakhir paling padat walau frekuensinya bukan terbesar.",
+      "Tinggi 4,6,2; interval tengah paling padat.",
+      "Tinggi 2,3,5; interval pertama paling padat karena paling awal."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Lebar 4,6,2 memberi kerapatan 8/4=2,18/6=3,10/2=5. Luas tetap 8,18,10; maksimum kepadatan pada interval terakhir.",
+    "auditOpsi": [
+      "Salah: memakai frekuensi sebagai tinggi membuat luas 32,108,20.",
+      "Benar: tinggi kerapatan menjaga luas dan menunjukkan maksimum 5.",
+      "Salah: lebar bukan kerapatan; luas menjadi 16,36,4.",
+      "Salah: kepadatan maksimum 5 bukan 2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji dua syarat representasi sekaligus dan membedakan jumlah dari kepadatan pada kelas tak seragam.",
+    "signature": "layanan-histogram-dua-kendala"
+  },
+  {
+    "kode": 1876,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua rancangan grafik penghematan listrik membandingkan sebelum 100 kWh dan sesudah 80 kWh pada kelas yang sama. Rancangan X batang dari nol; rancangan Y batang mulai 75 sehingga tinggi tampak 25 dan 5. Sekolah juga memasang lampu hemat, tetapi lama pemakaian turun dari 10 menjadi 8 jam. Pernyataan paling kuat adalah ...",
+    "opsi": [
+      "Y membuktikan energi turun 80% dan seluruhnya akibat lampu.",
+      "X membuktikan lampu menurunkan daya per jam 20%.",
+      "X menjaga rasio energi; energi turun 20%, tetapi data per jam sama-sama 10 kWh/jam sehingga efek lampu saja belum terbukti.",
+      "Karena jam berubah, penurunan energi 20 kWh tidak boleh dilaporkan."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Energi turun 20/100 = 20%; tinggi terpotong turun 80% bukan rasio energi. Energi/jam 100/10 = 80/8 = 10, sehingga perubahan jam menjadi penjelasan alternatif.",
+    "auditOpsi": [
+      "Salah: 5/25 memakai dasar terpotong dan sebab tunggal belum terisolasi.",
+      "Salah: energi per jam tidak turun pada data ini.",
+      "Benar: memisahkan fakta deskriptif dari klaim kausal yang belum didukung.",
+      "Salah: penurunan terukur tetap dapat dilaporkan dengan konteks."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi distorsi grafik dan faktor perancu secara bersamaan sebelum menerima klaim sebab-akibat.",
+    "signature": "listrik-skala-dan-perancu"
+  },
+  {
+    "kode": 1877,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Tabel 60 peserta mencatat ikut seni 35, olahraga 30, keduanya 12. Seorang editor mengusulkan lingkaran dengan tiga sektor 'seni 35, olahraga 30, keduanya 12'. Pilih semua evaluasi benar.",
+    "opsi": [
+      "Usulan menghitung peserta irisan berulang sehingga bukan partisi.",
+      "Partisi yang sah adalah hanya seni 23, hanya olahraga 18, keduanya 12, tidak keduanya 7.",
+      "Sebanyak 53 peserta mengikuti sedikitnya satu kegiatan.",
+      "Kategori tidak keduanya harus 0 karena 35+30>60."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Gabungan 35+30−12 = 53; eksklusif 23,18,12,7 berjumlah 60.",
+    "auditOpsi": [
+      "Benar: irisan sudah termasuk seni dan olahraga, lalu dihitung lagi sebagai sektor.",
+      "Benar: 35−12=23;30−12=18;60−53=7.",
+      "Benar: inklusi-eksklusi menghasilkan 53.",
+      "Salah: jumlah mentah lebih dari 60 justru akibat irisan, bukan bukti cakupan penuh."
+    ],
+    "level": "C5",
+    "alasanHots": "Membongkar penghitungan berulang dan merancang partisi lengkap sesuai kendala himpunan.",
+    "signature": "peserta-partisi-empat-sektor"
+  },
+  {
+    "kode": 1878,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Survei seluruh 120 keluarga memiliki 70 jawaban: 49 mendukung taman, 21 menolak; 50 belum menjawab. Rapat ingin menampilkan dukungan sebagai persentase seluruh keluarga. Pilih semua pernyataan yang pasti benar tanpa menebak jawaban hilang.",
+    "opsi": [
+      "Dukungan seluruh keluarga minimal 49/120 atau sekitar 40,83%.",
+      "Mayoritas seluruh keluarga sudah terbukti mendukung karena 49/70 = 70%.",
+      "Dukungan seluruh keluarga maksimal 99/120 atau 82,5%.",
+      "Semua kemungkinan jawaban hilang menghasilkan dukungan tepat 70%."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Batas dukungan 49 hingga 99 keluarga. Mayoritas perlu sedikitnya 61 dukungan, sedangkan 49 yang diketahui belum cukup.",
+    "auditOpsi": [
+      "Benar: skenario semua nonresponden menolak memberi batas bawah.",
+      "Salah: 70% hanya di antara penjawab dan batas bawah di bawah 50%.",
+      "Benar: semua 50 nonresponden mendukung memberi maksimum 99.",
+      "Salah: dua skenario ekstrem memberi persentase berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Menentukan rentang identifikasi dan menguji klaim mayoritas di bawah ketidakpastian nonrespons.",
+    "signature": "taman-batas-mayoritas"
+  },
+  {
+    "kode": 1879,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Dua sekolah melaporkan siswa mencapai target: K tingkat awal 8/10 dan lanjut 18/30; L tingkat awal 21/30 dan lanjut 5/10. Nilai klaim perbandingan berikut; pecahan berarti mencapai/total.",
+    "opsi": [
+      "K unggul pada tingkat awal dan lanjut secara terpisah.",
+      "Persentase gabungan kedua sekolah sama-sama 65%.",
+      "Kesamaan persentase gabungan membuktikan tidak ada perbedaan pada tiap tingkat.",
+      "Grafik batang per tingkat beserta penyebut lebih informatif untuk membandingkan capaian dalam tingkat daripada hanya dua batang total."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "K80%>L70% pada awal dan K60%>L50% pada lanjut, tetapi total keduanya 26/40 = 65%. Komposisi tingkat berbeda.",
+    "auditOpsi": [
+      "Benar: selisih tiap tingkat 10 poin persentase untuk K.",
+      "Benar: 8+18 = 21+5 = 26 dari 40.",
+      "Salah: kesamaan total menutupi dua perbedaan 10 poin.",
+      "Benar: stratifikasi mempertahankan bukti yang hilang pada agregasi."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji kekeliruan inferensi agregat dan menilai rancangan grafik yang mengendalikan komposisi.",
+    "signature": "sekolah-agregat-sama-strata-beda"
+  },
+  {
+    "kode": 1880,
+    "topik": "Penyajian data",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "CSV penjualan satu hari memuat transaksi 1: roti 2, susu 1; transaksi 2: roti 1, susu 3; transaksi 3: roti 0, susu 2. Setiap transaksi berasal dari pelanggan berbeda. Toko ingin menampilkan komposisi unit terjual dan jangkauan pelanggan. Nilailah usulan berikut.",
+    "opsi": [
+      "Lingkaran komposisi unit boleh memakai roti 3 dan susu 6 karena unit yang dihitung saling terpisah.",
+      "Jangkauan roti adalah 2 dari 3 pelanggan, sedangkan susu 3 dari 3 pelanggan.",
+      "Lingkaran jangkauan dengan sektor roti 2/3 dan susu 3/3 dari pelanggan merupakan partisi yang sah.",
+      "Batang jangkauan pelanggan perlu dibedakan dari batang unit karena peringkat rasio susu terhadap roti berbeda: 3/2 dibanding 6/3."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Total unit roti 3, susu 6; pembeli roti 2, susu 3. Pelanggan dapat membeli dua produk, sehingga jangkauan bukan partisi pelanggan dan rasio jangkauan 1,5 berbeda dari rasio unit 2.",
+    "auditOpsi": [
+      "Benar: sembilan unit terdiri atas tiga roti dan enam susu.",
+      "Benar: roti muncul pada transaksi 1 dan 2; susu pada semua transaksi.",
+      "Salah: persentase jangkauan berjumlah 166⅔% karena pelanggan bertumpang tindih.",
+      "Benar: unit analisis mengubah rasio dari 2 menjadi 1,5."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi dua unit analisis sekaligus dan memilih representasi yang konsisten dengan eksklusivitas kategori.",
+    "signature": "toko-unit-versus-jangkauan"
+  },
+  {
+    "kode": 1881,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Banyak buku yang dibaca lima siswa adalah 2, 4, 4, 5, 10. Berapa rata-ratanya?",
+    "opsi": [
+      "4 buku",
+      "5 buku",
+      "6 buku",
+      "10 buku"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jumlah 25 dibagi 5 menghasilkan 5 buku.",
+    "auditOpsi": [
+      "Salah: 4 adalah median.",
+      "Benar: 25/5 = 5.",
+      "Salah: 6 memerlukan jumlah 30.",
+      "Salah: 10 adalah maksimum."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penerapan langsung rata-rata.",
+    "signature": "pusat-buku-jumlah25"
+  },
+  {
+    "kode": 1882,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Waktu tempuh dalam menit tercatat 12, 8, 15, 9, 11. Median data itu adalah ...",
+    "opsi": [
+      "8 menit",
+      "9 menit",
+      "11 menit",
+      "12 menit"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Urutan 8, 9, 11, 12, 15 memiliki nilai tengah 11.",
+    "auditOpsi": [
+      "Salah: 8 minimum.",
+      "Salah: 9 urutan kedua.",
+      "Benar: 11 urutan ketiga.",
+      "Salah: 12 urutan keempat."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; menentukan nilai tengah.",
+    "signature": "pusat-waktu-urutganjil"
+  },
+  {
+    "kode": 1883,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Ukuran sepatu adalah 36, 37, 38, 37, 39, 37, 38. Modusnya adalah ...",
+    "opsi": [
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "37 muncul tiga kali, paling sering.",
+    "auditOpsi": [
+      "Salah: 36 sekali.",
+      "Benar: 37 tiga kali.",
+      "Salah: 38 dua kali.",
+      "Salah: 39 sekali."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca frekuensi.",
+    "signature": "pusat-sepatu-frekuensi"
+  },
+  {
+    "kode": 1884,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Suhu harian tercatat 24, 29, 26, 31, 25 derajat Celsius. Jangkauannya adalah ...",
+    "opsi": [
+      "5 derajat Celsius",
+      "6 derajat Celsius",
+      "7 derajat Celsius",
+      "31 derajat Celsius"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Jangkauan = 31 − 24 = 7.",
+    "auditOpsi": [
+      "Salah: 29 − 24 mengabaikan maksimum.",
+      "Salah: 31 − 25 mengabaikan minimum.",
+      "Benar: 31 − 24 = 7.",
+      "Salah: 31 maksimum, bukan selisih."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; selisih ekstrem langsung.",
+    "signature": "sebar-suhu-ekstrem"
+  },
+  {
+    "kode": 1885,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Enam panjang daun dalam cm adalah 7, 3, 8, 4, 6, 10. Mediannya adalah ...",
+    "opsi": [
+      "5 cm",
+      "6 cm",
+      "6,5 cm",
+      "7 cm"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Urutan 3, 4, 6, 7, 8, 10; median (6+7)/2 = 6,5.",
+    "auditOpsi": [
+      "Salah: bukan rata-rata dua nilai tengah.",
+      "Salah: hanya nilai tengah bawah.",
+      "Benar: (6+7)/2 = 6,5.",
+      "Salah: hanya nilai tengah atas."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; median data genap.",
+    "signature": "pusat-daun-mediangenap"
+  },
+  {
+    "kode": 1886,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Rata-rata empat nilai adalah 75. Tiga nilainya 70, 80, 76. Nilai keempat adalah ...",
+    "opsi": [
+      "64",
+      "74",
+      "75",
+      "84"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jumlah wajib 300, sedangkan tiga nilai berjumlah 226; sisanya 74.",
+    "auditOpsi": [
+      "Salah: jumlah menjadi 290.",
+      "Benar: 300 − 226 = 74.",
+      "Salah: jumlah menjadi 301.",
+      "Salah: jumlah menjadi 310."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; melengkapi jumlah dari mean.",
+    "signature": "pusat-nilai-sisa300"
+  },
+  {
+    "kode": 1887,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Data banyak bibit: 3, 5, 5, 7. Pilih semua pernyataan benar.",
+    "opsi": [
+      "Rata-rata 5.",
+      "Median 5.",
+      "Modus 7.",
+      "Jangkauan 4."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Jumlah 20; mean dan median 5, modus 5, jangkauan 4.",
+    "auditOpsi": [
+      "Benar: 20/4 = 5.",
+      "Benar: (5+5)/2 = 5.",
+      "Salah: 5 muncul dua kali.",
+      "Benar: 7 − 3 = 4."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung ukuran dasar.",
+    "signature": "pusat-bibit-empatukuran"
+  },
+  {
+    "kode": 1888,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Data terurut 2, 4, 6, 8, 10, 12, 14, 16. Kuartil adalah median separuh bawah/atas. Pilih semua yang benar.",
+    "opsi": [
+      "Q1 = 5.",
+      "Q3 = 13.",
+      "Jangkauan antarkuartil = 10.",
+      "Median = 8."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Q1 = (4+6)/2 = 5; Q3 = (12+14)/2 = 13; IQR 8; median 9.",
+    "auditOpsi": [
+      "Benar: median empat data bawah 5.",
+      "Benar: median empat data atas 13.",
+      "Salah: 13 − 5 = 8.",
+      "Salah: (8+10)/2 = 9."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan definisi kuartil yang diberikan.",
+    "signature": "sebar-kuartil-delapangenap"
+  },
+  {
+    "kode": 1889,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Data penjualan adalah 1, 2, 2, 3, 7. Tentukan Benar atau Salah tiap pernyataan.",
+    "opsi": [
+      "Rata-rata 3.",
+      "Median 2.",
+      "Modus 3.",
+      "Jangkauan 6."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Jumlah 15, median dan modus 2, selisih ekstrem 6.",
+    "auditOpsi": [
+      "Benar: 15/5 = 3.",
+      "Benar: nilai ketiga 2.",
+      "Salah: yang berulang adalah 2.",
+      "Benar: 7 − 1 = 6."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; ukuran dasar data kecil.",
+    "signature": "pusat-jual-kategori"
+  },
+  {
+    "kode": 1890,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Setiap data 4, 6, 8 ditambah 2 menjadi 6, 8, 10. Tentukan Benar atau Salah.",
+    "opsi": [
+      "Rata-rata baru 8.",
+      "Median bertambah 2.",
+      "Jangkauan bertambah 2.",
+      "Jangkauan baru 4."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Pergeseran sama menaikkan pusat 2 tetapi mempertahankan selisih ekstrem.",
+    "auditOpsi": [
+      "Benar: 24/3 = 8.",
+      "Benar: 8 − 6 = 2.",
+      "Salah: kedua jangkauan 4.",
+      "Benar: 10 − 6 = 4."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; transformasi penambahan sederhana.",
+    "signature": "sebar-translasi-dua"
+  },
+  {
+    "kode": 1891,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Uang saku lima siswa (ribu rupiah): 10, 10, 12, 13, 80. OSIS hendak menyebut uang saku siswa tengah tanpa terpengaruh satu nilai sangat besar. Rekomendasi paling tepat?",
+    "opsi": [
+      "Mean 25, sebab semua siswa menerimanya.",
+      "Median 12, sebab berada di tengah setelah diurutkan.",
+      "Maksimum 80, sebab paling mewakili mayoritas.",
+      "Jangkauan 70, sebab merupakan uang saku tengah."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Mean 25 bukan uang saku semua siswa; tujuan siswa tengah dipenuhi median 12. Ekstrem dan jangkauan tidak mengukur posisi tengah.",
+    "auditOpsi": [
+      "Salah: mean 25 tidak berarti masing-masing menerima 25.",
+      "Benar: urutan ketiga 12 dan tidak ditarik nilai 80.",
+      "Salah: hanya satu siswa bernilai 80.",
+      "Salah: 70 mengukur penyebaran."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kecocokan ukuran pusat terhadap tujuan dan pencilan, bukan hanya menghitung mean.",
+    "signature": "evaluasi-uangsaku-pencilan"
+  },
+  {
+    "kode": 1892,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Kelompok A berisi 10 siswa dengan mean 80; B berisi 30 siswa dengan mean 60. Laporan menyebut mean gabungan 70 karena (80+60)/2. Penilaian tepat adalah ...",
+    "opsi": [
+      "Benar, ukuran kelompok tidak relevan.",
+      "Salah, mean gabungan 65 karena jumlah nilai dibobot banyak siswa.",
+      "Salah, mean gabungan 60 karena B lebih besar.",
+      "Benar, median kedua mean selalu mean gabungan."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Total nilai 800+1800 = 2600 untuk 40 siswa; mean 65. Merata-ratakan mean tanpa bobot hanya sah pada ukuran sama.",
+    "auditOpsi": [
+      "Salah: ukuran 10 dan 30 berbeda.",
+      "Benar: 2600/40 = 65.",
+      "Salah: A tetap menyumbang 800.",
+      "Salah: median dua mean 70 bukan mean berbobot."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendeteksi kesalahan pembobotan pada bukti agregat.",
+    "signature": "evaluasi-gabungan-bobotkelas"
+  },
+  {
+    "kode": 1893,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Waktu layanan A: 4, 5, 5, 6; B: 2, 5, 5, 8 menit. Target mean paling tinggi 5 menit; jika sama pilih jangkauan lebih kecil. Keputusan yang sesuai?",
+    "opsi": [
+      "Pilih B karena minimum 2.",
+      "Pilih A karena keduanya mean 5, tetapi jangkauan A 2 dan B 6.",
+      "Tolak A karena mean 6.",
+      "Keduanya sama stabil karena mediannya sama."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kedua jumlah 20. A memenuhi target dan memiliki selisih ekstrem lebih kecil, sesuai aturan pemilihan.",
+    "auditOpsi": [
+      "Salah: minimum bukan kriteria pemutus.",
+      "Benar: mean sama, rentang A lebih kecil.",
+      "Salah: mean A 20/4 = 5.",
+      "Salah: kesamaan median tidak menyamakan jangkauan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi alternatif dengan kendala pusat dan kriteria kestabilan eksplisit.",
+    "signature": "strategi-layanan-duakriteria"
+  },
+  {
+    "kode": 1894,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Catatan 6, 7, 7, 8, 42 ternyata salah ketik: 42 seharusnya 9. Petugas berkata koreksi membuat median turun sebesar penurunan mean. Tanggapan tepat?",
+    "opsi": [
+      "Benar, semua ukuran turun 6,6.",
+      "Salah, mean turun 6,6 tetapi median tetap 7.",
+      "Salah, mean tetap dan median turun 33.",
+      "Benar, karena jumlah data tetap."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Jumlah turun 33 sehingga mean turun 33/5; urutan tengah tetap 7.",
+    "auditOpsi": [
+      "Salah: median tidak berubah.",
+      "Benar: perubahan mean 6,6 dan median 0.",
+      "Salah: jumlah berubah, posisi tengah tidak.",
+      "Salah: banyak data tetap tidak menyamakan perubahan ukuran."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji klaim dampak koreksi pencilan pada dua ukuran berbeda.",
+    "signature": "bukti-koreksi-salahketik"
+  },
+  {
+    "kode": 1895,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Toko ingin stok ukuran sepatu yang paling banyak diminta. Pesanan: 36 sebanyak 2, 37 sebanyak 9, 38 sebanyak 5, 39 sebanyak 4. Staf mengusulkan ukuran mean 37,55 sebagai stok utama. Evaluasi terbaik?",
+    "opsi": [
+      "Pakai 37,55 karena pasti ukuran terlaris.",
+      "Pakai 39 karena ukuran terbesar.",
+      "Pakai 37 karena frekuensinya terbesar, bukan mean ukuran.",
+      "Pakai semua ukuran dengan stok sama karena mean di tengah."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Tujuan adalah permintaan paling sering. Modus 37 memiliki 9 pesanan; mean tidak mengidentifikasi kategori terlaris.",
+    "auditOpsi": [
+      "Salah: mean 751/20 = 37,55 bukan modus.",
+      "Salah: ukuran 39 hanya 4 pesanan.",
+      "Benar: 9 adalah frekuensi maksimum.",
+      "Salah: frekuensi 2,9,5,4 tidak sama."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih ukuran pusat sesuai keputusan inventaris dan menolak ukuran yang tidak operasional.",
+    "signature": "strategi-stok-modussepatu"
+  },
+  {
+    "kode": 1896,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "A = 0, 5, 5, 5, 10 dan B = 0, 0, 5, 10, 10. Seseorang menyatakan sebaran keduanya pasti sama karena mean dan jangkauan sama. Bukti penyangkal paling kuat?",
+    "opsi": [
+      "Mean A lebih besar dari B.",
+      "Jangkauan B lebih besar dari A.",
+      "Pada A ada 3 data berjarak nol dari mean, pada B hanya 1; kesamaan dua ringkasan tidak menentukan sebaran.",
+      "Median A tidak sama dengan B."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Keduanya mean 5, median 5, rentang 10, tetapi konsentrasi di mean berbeda.",
+    "auditOpsi": [
+      "Salah: kedua mean 5.",
+      "Salah: kedua rentang 10.",
+      "Benar: frekuensi tepat di 5 adalah 3 versus 1.",
+      "Salah: kedua median 5."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggunakan struktur data sebagai contoh tandingan atas klaim kesetaraan sebaran.",
+    "signature": "bukti-ringkasan-tidakcukup"
+  },
+  {
+    "kode": 1897,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Empat paket berbobot 8, 9, 11, 12 kg. Satu paket baru harus ditambah agar mean lima paket tepat 10 kg dan jangkauan tidak lebih dari 4 kg. Usulan yang sah?",
+    "opsi": [
+      "Tambah 10 kg; total 50 dan ekstrem tetap 8 serta 12.",
+      "Tambah 14 kg agar total lebih besar.",
+      "Tambah 6 kg agar mean turun ke 10.",
+      "Tidak ada bobot yang memenuhi kedua syarat."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Total awal 40; target 50 memaksa bobot 10, yang masih di antara ekstrem lama.",
+    "auditOpsi": [
+      "Benar: 50/5 = 10 dan rentang 4.",
+      "Salah: mean 10,8 dan rentang 6.",
+      "Salah: mean 9,2 dan rentang 6.",
+      "Salah: 10 adalah solusi."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji kelayakan strategi penambahan di bawah kendala mean dan rentang sekaligus.",
+    "signature": "kendala-paket-meanrentang"
+  },
+  {
+    "kode": 1898,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Survei durasi belajar hanya kepada 8 anggota klub olimpiade memberi median 90 menit. Kepala kelas menyimpulkan median seluruh 32 siswa pasti 90 menit. Penilaian paling tepat?",
+    "opsi": [
+      "Pasti benar karena median kebal pencilan.",
+      "Belum didukung; pemilihan kelompok khusus dapat bias dan 24 siswa belum terukur.",
+      "Pasti salah karena median seluruh kelas harus 45 menit.",
+      "Pasti benar karena 8 adalah seperempat kelas."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Ketahanan median terhadap pencilan tidak memperbaiki bias pemilihan responden. Nilai siswa lain dapat mengubah posisi tengah.",
+    "auditOpsi": [
+      "Salah: ketahanan pencilan bukan keterwakilan sampel.",
+      "Benar: 24 durasi tidak diketahui dan sampel khusus.",
+      "Salah: tidak ada bukti angka 45.",
+      "Salah: proporsi sampel tidak menjamin representasi."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi validitas generalisasi median dengan menelaah bias seleksi.",
+    "signature": "bias-klub-medianpopulasi"
+  },
+  {
+    "kode": 1899,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Nilai 40, 60, 60, 80 memiliki mean 60. Guru menaikkan setiap nilai 10, tanpa batas maksimum. Murid menyatakan hasil lebih merata karena mean naik. Evaluasi tepat?",
+    "opsi": [
+      "Benar, rentang turun menjadi 30.",
+      "Salah, mean menjadi 70 tetapi rentang tetap 40.",
+      "Benar, median tetap 60.",
+      "Salah, mean tetap 60."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Penambahan konstan menggeser data tanpa mengubah selisih antarnilai. Kenaikan pusat bukan bukti mengecilnya sebaran.",
+    "auditOpsi": [
+      "Salah: 90 − 50 = 40.",
+      "Benar: mean 70, rentang 40.",
+      "Salah: median baru 70.",
+      "Salah: jumlah naik 40 untuk empat siswa."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan perubahan tingkat nilai dari perubahan pemerataan dalam klaim kebijakan.",
+    "signature": "evaluasi-bonus-pemerataan"
+  },
+  {
+    "kode": 1900,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebelum latihan, lompatan empat siswa 2, 4, 6, 8 dm; sesudahnya 4, 4, 6, 6 dm. Pelatih menargetkan mean tidak turun dan jangkauan mengecil. Kesimpulan berdasarkan kedua syarat?",
+    "opsi": [
+      "Gagal karena maksimum turun.",
+      "Berhasil karena mean tetap 5 dan jangkauan turun dari 6 ke 2.",
+      "Berhasil karena mean naik ke 6.",
+      "Gagal karena median berubah dari 5 ke 4."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kedua total 20; mean dan median tetap 5, tetapi rentang mengecil. Turunnya maksimum sendiri bukan kegagalan menurut target.",
+    "auditOpsi": [
+      "Salah: maksimum bukan syarat tersendiri.",
+      "Benar: kedua syarat terpenuhi.",
+      "Salah: mean sesudah 20/4 = 5.",
+      "Salah: median sesudah (4+6)/2 = 5."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai keberhasilan intervensi menurut indikator yang ditetapkan, bukan satu ekstrem.",
+    "signature": "evaluasi-lompatan-target"
+  },
+  {
+    "kode": 1901,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Delapan data terurut: 1, 2, 3, 4, 6, 7, 8, 49. Gunakan median separuh data untuk kuartil. Editor ingin melaporkan sebaran 50% tengah tanpa didominasi 49. Pilihan terbaik?",
+    "opsi": [
+      "Jangkauan 48 sebagai lebar 50% tengah.",
+      "IQR 5, dari Q1 = 2,5 dan Q3 = 7,5.",
+      "Mean 10 sebagai lebar 50% tengah.",
+      "Median 5 sebagai ukuran selisih ekstrem."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "IQR membatasi separuh tengah dengan kuartil. Rentang memakai ekstrem, sementara mean dan median adalah pusat.",
+    "auditOpsi": [
+      "Salah: rentang 48 meliputi ekstrem.",
+      "Benar: 7,5 − 2,5 = 5.",
+      "Salah: mean 10 merupakan pusat, bukan lebar.",
+      "Salah: median 5 bukan selisih ekstrem."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih indikator penyebaran sesuai cakupan data dan sensitivitas ekstrem.",
+    "signature": "strategi-iqr-ekstrem49"
+  },
+  {
+    "kode": 1902,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tiga waktu kirim 3, 4, 5 hari. Iklan menghapus catatan 5 hari lalu menyebut mean baru 3,5 sebagai bukti layanan membaik, padahal tidak ada pengiriman baru. Kritik paling tepat?",
+    "opsi": [
+      "Mean baru salah; harus 4.",
+      "Mean turun secara aritmetis, tetapi penghapusan data lambat bukan bukti perubahan layanan.",
+      "Layanan pasti membaik karena median turun.",
+      "Menghapus maksimum selalu mempertahankan mean."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Mean dua catatan 3,5 memang benar, tetapi perbandingan memakai cakupan data berbeda dan selektif.",
+    "auditOpsi": [
+      "Salah: (3+4)/2 = 3,5.",
+      "Benar: tidak ada hasil baru, hanya seleksi catatan.",
+      "Salah: median turun tidak membuktikan perbaikan proses.",
+      "Salah: mean awal 4, baru 3,5."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan kebenaran hitungan dengan validitas bukti akibat penghapusan selektif.",
+    "signature": "bias-hapus-pengirimanlambat"
+  },
+  {
+    "kode": 1903,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Gaji lima pekerja (juta): 3, 3, 4, 5, 35. Manajer menyebut mean sebagai gaji yang diterima mayoritas. Pilih semua evaluasi benar.",
+    "opsi": [
+      "Mean 10 benar secara hitungan, tetapi tidak diterima seorang pun.",
+      "Median 4 menunjukkan posisi tengah, bukan membuktikan semua bergaji 4.",
+      "Mayoritas pekerja bergaji minimal 10.",
+      "Modus 3 lebih tepat untuk menyebut gaji yang paling sering muncul."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Total 50 memberi mean 10; hanya satu pekerja mencapai 10 atau lebih. Modus 3 dan median 4 menjawab tujuan berbeda.",
+    "auditOpsi": [
+      "Benar: 50/5 = 10 dan tidak ada nilai 10.",
+      "Benar: nilai ketiga 4 tidak berarti seragam.",
+      "Salah: hanya 35 yang minimal 10.",
+      "Benar: 3 muncul dua kali, lainnya sekali."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengaudit interpretasi ukuran pusat pada komunikasi gaji yang berpotensi menyesatkan.",
+    "signature": "evaluasi-gaji-mayoritas"
+  },
+  {
+    "kode": 1904,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sensor P: 9, 10, 10, 11; Q: 8, 10, 10, 12. Aturan memilih sensor: mean tepat 10 dan jangkauan maksimal 3. Pilih semua simpulan sah.",
+    "opsi": [
+      "P layak karena mean 10 dan jangkauan 2.",
+      "Q layak hanya karena mediannya 10.",
+      "Q gagal syarat jangkauan meskipun meannya tepat.",
+      "P dan Q pasti sama stabil sebab mean sama."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "P rentang 2 memenuhi batas; Q rentang 4 melampauinya. Kesamaan pusat tidak cukup untuk kelayakan.",
+    "auditOpsi": [
+      "Benar: 40/4 = 10 dan 11 − 9 = 2.",
+      "Salah: median bukan pengganti syarat rentang.",
+      "Benar: 12 − 8 = 4 > 3.",
+      "Salah: rentang berbeda."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji kelayakan instrumen di bawah dua syarat dan membedakan pusat dari stabilitas.",
+    "signature": "kendala-sensor-batastiga"
+  },
+  {
+    "kode": 1905,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Nilai awal 2, 4, 6, 8 dikalikan dua menjadi 4, 8, 12, 16. Analis berkata semua ukuran termasuk jangkauan tetap karena urutan tidak berubah. Pilih semua bantahan benar.",
+    "opsi": [
+      "Mean berubah dari 5 menjadi 10.",
+      "Median tetap 5 karena urutan tetap.",
+      "Jangkauan berubah dari 6 menjadi 12.",
+      "Jangkauan baru 6 karena banyak data tetap."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Urutan yang tetap mempertahankan peringkat, bukan besar nilai atau jarak. Pusat dan rentang dikali dua.",
+    "auditOpsi": [
+      "Benar: jumlah 20 menjadi 40.",
+      "Salah: median baru (8+12)/2 = 10.",
+      "Benar: 16 − 4 = 12.",
+      "Salah: jumlah data tidak menentukan rentang."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesalahan penalaran yang menyamakan invariansi peringkat dan invariansi ukuran.",
+    "signature": "bukti-skala-peringkat"
+  },
+  {
+    "kode": 1906,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua kelompok masing-masing 5 siswa memiliki median 70. Ketua mengklaim mean gabungan pasti 70. Pilih semua penilaian benar.",
+    "opsi": [
+      "Median tidak menentukan total nilai sehingga klaim belum cukup bukti.",
+      "Contoh tiap kelompok 0, 0, 70, 70, 70 membantah klaim: mean gabungan 42.",
+      "Ukuran kelompok sama membuat median otomatis menjadi mean.",
+      "Mean gabungan pasti lebih dari 70."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Contoh dengan median 70 tetapi mean 210/5 = 42 membuktikan klaim tidak wajib benar. Ukuran sama hanya membantu pembobotan mean, bukan median.",
+    "auditOpsi": [
+      "Benar: posisi tengah tidak menentukan jumlah.",
+      "Benar: total dua kelompok 420 dibagi 10 = 42.",
+      "Salah: contoh menunjukkan median 70 dan mean 42.",
+      "Salah: contoh mean 42 di bawah 70."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi kecukupan informasi melalui contoh tandingan yang memenuhi premis.",
+    "signature": "bukti-mediankelompok-total"
+  },
+  {
+    "kode": 1907,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Kelas X berisi 20 siswa mean 75; Y berisi 10 siswa mean 90. Laporan menggunakan 82,5 sebagai mean seluruh siswa. Nilai tiap pernyataan Benar/Salah.",
+    "opsi": [
+      "Laporan memberi bobot sama pada kelompok yang ukurannya berbeda.",
+      "Mean seluruh siswa seharusnya 80.",
+      "Karena 82,5 berada di antara 75 dan 90, laporan pasti benar.",
+      "Total nilai seluruh siswa 2400 mendukung mean berbobot."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Total 1500+900 = 2400, n = 30; mean 80. Berada di antara mean kelompok adalah syarat perlu, bukan pembenaran hitungan.",
+    "auditOpsi": [
+      "Benar: (75+90)/2 mengabaikan ukuran.",
+      "Benar: 2400/30 = 80.",
+      "Salah: 82,5 tidak sama dengan 80.",
+      "Benar: jumlah berbobot 2400."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengaudit kesalahan pembobotan dan membedakan syarat perlu dari bukti cukup.",
+    "signature": "evaluasi-laporan-kelasxy"
+  },
+  {
+    "kode": 1908,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Waktu antre: 2, 3, 3, 4, 18 menit. Pengelola hendak melaporkan pusat dan keterlambatan terburuk secara jujur. Tentukan Benar/Salah.",
+    "opsi": [
+      "Median 3 menggambarkan posisi tengah tetapi tidak meniadakan antrean 18 menit.",
+      "Melaporkan median saja membuktikan semua antrean paling lama 3 menit.",
+      "Jangkauan 16 dapat melengkapi informasi median tentang ekstrem.",
+      "Menghapus 18 tanpa alasan pengukuran dapat membuat laporan terlalu optimistis."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Median 3 dan rentang 16 menjawab aspek berbeda. Nilai valid yang lambat tidak boleh dihapus hanya untuk mempercantik laporan.",
+    "auditOpsi": [
+      "Benar: nilai tengah 3, maksimum tetap 18.",
+      "Salah: 4 dan 18 melebihi 3.",
+      "Benar: 18 − 2 = 16.",
+      "Benar: mean turun dari 6 ke 3 jika 18 dihapus."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kejujuran pelaporan gabungan pusat dan ekstrem serta risiko penghapusan selektif.",
+    "signature": "etika-antrean-pusat-ekstrem"
+  },
+  {
+    "kode": 1909,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "A: 4, 4, 6, 6; B: 1, 5, 5, 9. Seleksi mensyaratkan mean 5 dan rentang paling tinggi 4. Tentukan Benar/Salah.",
+    "opsi": [
+      "A memenuhi kedua syarat.",
+      "B memenuhi kedua syarat karena mean 5.",
+      "Median yang sama tidak cukup untuk menyimpulkan kelayakan sama.",
+      "Menggunakan minimum terbesar sebagai satu-satunya aturan menggantikan dua syarat tertulis."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Mean dan median keduanya 5; A rentang 2, B rentang 8. Memilih hanya berdasarkan minimum mengubah aturan, walau pada kasus ini pemenangnya bisa sama.",
+    "auditOpsi": [
+      "Benar: mean 5 dan 2 ≤ 4.",
+      "Salah: B rentang 8.",
+      "Benar: kelayakan rentang berbeda.",
+      "Benar: aturan minimum tidak identik dengan dua syarat."
+    ],
+    "level": "C4",
+    "alasanHots": "Memisahkan hasil keputusan dari kesahihan aturan dan menilai kendala penyebaran.",
+    "signature": "kendala-seleksi-aturanminimum"
+  },
+  {
+    "kode": 1910,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Lima rumah mencatat pemakaian 4, 5, 5, 6, 30 liter. Setelah meter terakhir diperbaiki, nilai 30 dikoreksi menjadi 5. Tentukan Benar/Salah terhadap klaim dampak koreksi.",
+    "opsi": [
+      "Mean turun dari 10 ke 5.",
+      "Median turun 5 liter seperti mean.",
+      "Jangkauan turun dari 26 ke 2.",
+      "Perubahan mean saja tidak membuktikan keempat rumah lain menghemat air."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Total awal 50, baru 25. Median tetap 5; rentang menjadi 6−4. Empat catatan lain tidak berubah.",
+    "auditOpsi": [
+      "Benar: 50/5 = 10 dan 25/5 = 5.",
+      "Salah: median tetap 5.",
+      "Benar: 30−4 = 26; 6−4 = 2.",
+      "Benar: koreksi alat hanya mengubah satu catatan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis perubahan ringkasan akibat koreksi data dan menolak atribusi perilaku yang tidak didukung.",
+    "signature": "bukti-meter-koreksibukanhemat"
+  },
+  {
+    "kode": 1911,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Empat nilai awal 2, 4, 8, 10. Tepat satu nilai boleh diganti bilangan bulat 0–10. Target mean tepat 6 dan jangkauan paling tinggi 6. Strategi yang sah?",
+    "opsi": [
+      "Ganti 2 menjadi 4.",
+      "Ganti 10 menjadi 8.",
+      "Ganti 2 menjadi 6.",
+      "Mustahil: mempertahankan mean memaksa nilai pengganti sama dengan nilai semula, sehingga rentang tetap 8."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Jumlah awal 24 sudah tepat. Mengganti satu nilai sambil mempertahankan jumlah berarti perubahan nol, sehingga rentang 10−2 tidak dapat turun.",
+    "auditOpsi": [
+      "Salah: mean menjadi 26/4 = 6,5.",
+      "Salah: mean menjadi 22/4 = 5,5.",
+      "Salah: mean menjadi 28/4 = 7.",
+      "Benar: penggantian tunggal dengan total tetap tidak mengubah data."
+    ],
+    "level": "C5",
+    "alasanHots": "Membuktikan ketidaklayakan strategi melalui invariant jumlah, bukan mencoba hitungan berurutan saja.",
+    "signature": "kendala-pengganti-tunggal-invariant"
+  },
+  {
+    "kode": 1912,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Lima nilai bulat 0–10 mempunyai mean 6 dan median 8. Penguji mengklaim minimal tiga nilai mencapai 8, sehingga jumlah minimal 24 dan dua nilai sisanya harus berjumlah paling tinggi 6. Evaluasi paling tepat?",
+    "opsi": [
+      "Klaim benar dan mungkin, misalnya 0, 6, 8, 8, 8.",
+      "Klaim mustahil sebab median harus sama dengan mean.",
+      "Klaim salah karena hanya dua nilai wajib mencapai 8.",
+      "Klaim benar tetapi memaksa dua nilai terendah sama-sama 3."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Median posisi ketiga 8 memaksa tiga nilai atas minimal 8. Total 30 menyisakan paling tinggi 6 untuk dua terbawah. Contoh 0,6,8,8,8 memenuhi tanpa harus 3,3.",
+    "auditOpsi": [
+      "Benar: jumlah 30 dan posisi ketiga 8.",
+      "Salah: mean dan median boleh berbeda.",
+      "Salah: posisi 3,4,5 semuanya minimal 8.",
+      "Salah: pasangan 0 dan 6 juga sah."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji implikasi posisi median, batas total, dan membedakan kendala jumlah dari keunikan nilai.",
+    "signature": "bukti-median8-batasjumlah"
+  },
+  {
+    "kode": 1913,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Sekolah A: kelompok dasar 90 siswa mean 60, lanjut 10 siswa mean 90. Sekolah B: dasar 10 siswa mean 55, lanjut 90 siswa mean 85. A unggul dalam tiap kelompok. Klaim 'maka mean seluruh A pasti lebih tinggi' dinilai ...",
+    "opsi": [
+      "Benar, kemenangan tiap kelompok menjamin kemenangan gabungan.",
+      "Salah: mean A 63 dan B 82 karena komposisi kelompok berbeda.",
+      "Salah: mean A 75 dan B 70.",
+      "Benar, kedua sekolah berisi 100 siswa sehingga bobot kelompok sama."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Total A 6300, B 8200. Ukuran total sama tidak menyamakan proporsi dasar dan lanjut; perbandingan agregat dipengaruhi komposisi.",
+    "auditOpsi": [
+      "Salah: bobot kelompok berbeda membantah implikasi.",
+      "Benar: 6300/100 = 63; 8200/100 = 82.",
+      "Salah: 75 dan 70 adalah mean tanpa bobot.",
+      "Salah: proporsi 90:10 dan 10:90 berlawanan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi pembalikan perbandingan agregat akibat komposisi meskipun unggul pada setiap subkelompok.",
+    "signature": "bias-komposisi-duasekolah"
+  },
+  {
+    "kode": 1914,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Data terurut 1, 2, 3, 4, 6, 7, 8, 9. Kuartil = median separuh bawah/atas. Satu nilai 9 diganti 99. Auditor ingin ukuran lebar 50% tengah yang tetap, sambil tetap mengakui ekstrem memburuk. Rekomendasi tepat?",
+    "opsi": [
+      "Laporkan IQR tetap 5 serta rentang naik dari 8 ke 98.",
+      "Laporkan rentang tetap 8 sebab hanya satu data berubah.",
+      "Laporkan IQR naik 90 karena maksimum naik 90.",
+      "Hapus 99 tanpa pemeriksaan agar semua ringkasan tetap."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Q1 2,5 dan Q3 7,5 pada kedua data; perubahan maksimum tidak menyentuh pasangan tengah separuh atas. Rentang tetap sensitif pada maksimum.",
+    "auditOpsi": [
+      "Benar: IQR 7,5−2,5 = 5; rentang 99−1 = 98.",
+      "Salah: rentang berubah 90.",
+      "Salah: Q3 tidak menggunakan nilai terbesar untuk n = 8 ini.",
+      "Salah: tidak ada bukti 99 keliru."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih laporan dua indikator yang menjaga cakupan tengah sekaligus tidak menyembunyikan risiko ekstrem.",
+    "signature": "strategi-laporan-iqr-risikoujung"
+  },
+  {
+    "kode": 1915,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tim harus memilih empat bilangan bulat 0–10, mean 5, median 5, dan meminimalkan jangkauan. Usulan: P=(0,5,5,10), Q=(4,4,6,6), R=(5,5,5,5). Penilaian optimal yang disertai bukti?",
+    "opsi": [
+      "P optimal karena mencakup seluruh skala.",
+      "Q optimal karena tidak semua nilai sama.",
+      "R optimal karena memenuhi dua pusat dan rentang 0 adalah batas bawah semua rentang.",
+      "Ketiganya sama optimal karena mean dan median sama."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Ketiganya memenuhi pusat, tetapi rentang 10,2,0. Rentang tidak bisa negatif, sehingga R mencapai minimum global.",
+    "auditOpsi": [
+      "Salah: rentang 10 bukan minimum.",
+      "Salah: rentang 2 masih lebih besar dari 0.",
+      "Benar: total 20, median 5 dan batas bawah 0 tercapai.",
+      "Salah: fungsi tujuan rentang membedakan ketiganya."
+    ],
+    "level": "C5",
+    "alasanHots": "Membuktikan optimalitas global dengan batas bawah, bukan sekadar membandingkan mean kandidat.",
+    "signature": "optimasi-rentang-batasnol"
+  },
+  {
+    "kode": 1916,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Lima data terurut 2, 4, 6, 8, 10. Demi mean tetap 6 dan rentang turun tepat 4, dua nilai ekstrem saja boleh diganti, urutan tetap tidak menurun. Strategi mana memenuhi semua kendala?",
+    "opsi": [
+      "Ganti ekstrem menjadi 4 dan 8.",
+      "Ganti ekstrem menjadi 3 dan 7.",
+      "Ganti ekstrem menjadi 5 dan 9.",
+      "Ganti ekstrem menjadi 2 dan 6."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tiga nilai tetap berjumlah 18; ekstrem baru harus berjumlah 12. Rentang target 4 menuntut ekstrem 4 dan 8 yang juga menjaga urutan. Kandidat lain melanggar jumlah atau urutan.",
+    "auditOpsi": [
+      "Benar: 4,4,6,8,8 berjumlah 30 dan rentang 4.",
+      "Salah: jumlah menjadi 28 dan 7 kurang dari nilai tetap 8.",
+      "Salah: jumlah menjadi 32 dan 5 melebihi nilai tetap 4.",
+      "Salah: jumlah menjadi 26 dan 6 kurang dari nilai tetap 8."
+    ],
+    "level": "C5",
+    "alasanHots": "Menggabungkan invariant total, target sebaran, dan kelayakan urutan dalam strategi perbaikan.",
+    "signature": "strategi-duaekstrem-kendalaurut"
+  },
+  {
+    "kode": 1917,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Lima nilai bulat 0–10 memiliki mean 6 dan median 6. Seorang analis menyatakan semuanya pasti 6 dan jangkauan pasti 0. Pilih semua bukti atau kesimpulan yang sah.",
+    "opsi": [
+      "Data 0, 4, 6, 10, 10 membantah kedua kepastian itu.",
+      "Data 6, 6, 6, 6, 6 menunjukkan jangkauan 0 mungkin, bukan wajib.",
+      "Mean dan median yang sama menentukan seluruh frekuensi.",
+      "Jangkauan maksimum 10 dapat tercapai dengan kendala itu."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Contoh pertama total 30, median 6, rentang 10; contoh kedua rentang 0. Batas skala memastikan rentang tak melebihi 10 dan contoh pertama mencapainya.",
+    "auditOpsi": [
+      "Benar: jumlah 30, nilai ketiga 6, ekstrem berbeda.",
+      "Benar: contoh sah tetapi tidak unik.",
+      "Salah: dua contoh memiliki frekuensi berbeda.",
+      "Benar: batas 10−0 = 10 tercapai."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan kemungkinan dan keharusan serta membuktikan batas maksimum dengan contoh sah.",
+    "signature": "bukti-meanmedian-tidakunik"
+  },
+  {
+    "kode": 1918,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Empat pengukuran 1, 3, 7, 9. Tepat dua catatan boleh diubah menjadi bilangan bulat 0–10, mean harus tetap 5 dan rentang paling tinggi 4. Pilih semua strategi sah.",
+    "opsi": [
+      "Ubah 1 menjadi 4 dan 9 menjadi 6.",
+      "Ubah 1 menjadi 5 dan 9 menjadi 5.",
+      "Ubah 3 menjadi 5 dan 7 menjadi 5.",
+      "Ubah 1 menjadi 3 dan 9 menjadi 7."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Perubahan pasangan ekstrem dengan jumlah tetap 10 mempertahankan total 20. A dan B menyisakan ekstrem 3,7; D juga demikian. C menyisakan ekstrem 1,9.",
+    "auditOpsi": [
+      "Benar: 4,3,7,6 total 20, rentang 4.",
+      "Benar: 5,3,7,5 total 20, rentang 4.",
+      "Salah: 1,5,5,9 rentang 8.",
+      "Benar: 3,3,7,7 total 20, rentang 4."
+    ],
+    "level": "C5",
+    "alasanHots": "Menyeleksi strategi yang melestarikan jumlah sekaligus mengendalikan ekstrem, bukan pusat saja.",
+    "signature": "strategi-ubahduacatatan-batasempat"
+  },
+  {
+    "kode": 1919,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Dua regu masing-masing 4 anggota memiliki mean 5. Ketua menyimpulkan rentang gabungan pasti sama dengan rentang masing-masing regu. Nilai Benar/Salah untuk evaluasi berikut.",
+    "opsi": [
+      "Regu 5,5,5,5 dan 0,0,10,10 membantah klaim itu.",
+      "Mean gabungan pasti 5 karena kedua total regu 20.",
+      "Kesamaan mean menjamin kedua regu memiliki minimum sama.",
+      "Tanpa ekstrem tiap regu, rentang gabungan tidak dapat ditentukan hanya dari mean."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Pada contoh, rentang regu pertama 0, kedua 10, gabungan 10. Mean gabungan terjamin 40/8, tetapi ekstrem tidak ditentukan oleh total.",
+    "auditOpsi": [
+      "Benar: rentang gabungan 10 tidak sama dengan rentang regu pertama 0.",
+      "Benar: 40/8 = 5.",
+      "Salah: contoh minimum 5 versus 0.",
+      "Benar: dua regu seragam menghasilkan rentang 0, contoh tadi 10."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilah inferensi agregasi yang sah untuk mean dari inferensi tak sah untuk rentang melalui contoh tandingan.",
+    "signature": "bukti-agregasi-meanversusrentang"
+  },
+  {
+    "kode": 1920,
+    "topik": "Ukuran pemusatan dan penyebaran",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Nilai asli 40, 60, 80, 90, 100 diberi bonus 20, tetapi nilai akhir dibatasi maksimal 100, menjadi 60, 80, 100, 100, 100. Pengelola mengklaim mean pasti naik 20 dan penyempitan rentang membuktikan kemampuan siswa makin sama. Tentukan Benar/Salah.",
+    "opsi": [
+      "Batas maksimum membuat mean hanya naik 14, bukan 20.",
+      "Median naik 20 walaupun kenaikan mean berbeda.",
+      "Rentang turun dari 60 ke 40, tetapi aturan pembatasan sendiri sudah dapat menjelaskan penyempitan itu tanpa bukti perubahan kemampuan.",
+      "Karena bonus nominal sama, setiap selisih antarsiswa pasti tetap."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Total asli 370 dan akhir 440, sehingga mean naik 70/5 = 14. Median 80 menjadi 100. Pembatasan menggabungkan nilai atas di 100, jadi rentang lebih kecil dapat murni akibat aturan skor.",
+    "auditOpsi": [
+      "Benar: mean 74 menjadi 88.",
+      "Benar: nilai tengah 80 menjadi 100.",
+      "Benar: 100−40 = 60, 100−60 = 40; tidak ada pengukuran kemampuan baru.",
+      "Salah: selisih 100 dan 90 semula 10 menjadi 0."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji asumsi transformasi konstan saat ada batas skor dan menolak atribusi pemerataan kemampuan dari artefak penilaian.",
+    "signature": "bias-batasskor-artefakpemerataan"
+  },
+  {
+    "kode": 1921,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dadu adil bersisi 1–6 dilempar sekali. Peluang muncul bilangan prima adalah ...",
+    "opsi": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Prima pada dadu adalah 2,3,5; tiga dari enam hasil setara.",
+    "auditOpsi": [
+      "Salah: bukan hanya satu prima.",
+      "Salah: ada tiga, bukan dua hasil prima.",
+      "Benar: 3/6 = 1/2.",
+      "Salah: 1 bukan prima sehingga bukan empat hasil."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali kejadian sederhana.",
+    "signature": "peluang-prima-dadu"
+  },
+  {
+    "kode": 1922,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Kantong berisi 3 kancing merah dan 5 putih yang sama bentuknya. Satu diambil acak. Peluang putih adalah ...",
+    "opsi": [
+      "3/8",
+      "5/8",
+      "3/5",
+      "1/5"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Ada delapan kancing; lima putih.",
+    "auditOpsi": [
+      "Salah: 3/8 untuk merah.",
+      "Benar: 5 dari 8 kancing putih.",
+      "Salah: penyebut harus semua kancing.",
+      "Salah: bukan satu dari lima hasil."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; rasio kejadian langsung.",
+    "signature": "peluang-kancing-putih"
+  },
+  {
+    "kode": 1923,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua koin adil independen dilempar. A berarti angka dan G gambar. Peluang tepat satu A adalah ...",
+    "opsi": [
+      "1/4",
+      "3/4",
+      "1",
+      "1/2"
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "AA,AG,GA,GG setara; AG dan GA memenuhi.",
+    "auditOpsi": [
+      "Salah: ada dua hasil sesuai.",
+      "Salah: AA tidak memenuhi tepat satu.",
+      "Salah: GG tidak memenuhi.",
+      "Benar: dua dari empat hasil."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mencacah ruang sampel kecil.",
+    "signature": "peluang-duakoin-tepatsatu"
+  },
+  {
+    "kode": 1924,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Pada 50 putaran roda, warna hijau muncul 18 kali. Frekuensi relatif hijau ialah ...",
+    "opsi": [
+      "9/25",
+      "16/25",
+      "9/16",
+      "1/18"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Frekuensi relatif 18/50 = 9/25.",
+    "auditOpsi": [
+      "Benar: 18 dibagi 50.",
+      "Salah: 32/50 untuk bukan hijau.",
+      "Salah: pembagi bukan 32.",
+      "Salah: frekuensi bukan kebalikannya."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung frekuensi relatif.",
+    "signature": "peluang-frekuensi-hijau"
+  },
+  {
+    "kode": 1925,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Satu kartu dipilih acak dari kartu bernomor 1 sampai 10. Peluang nomor lebih dari 7 adalah ...",
+    "opsi": [
+      "7/10",
+      "1/5",
+      "3/10",
+      "2/5"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Nomor 8,9,10 memenuhi: tiga kartu.",
+    "auditOpsi": [
+      "Salah: tujuh nomor justru tidak memenuhi.",
+      "Salah: 10 juga dihitung.",
+      "Benar: tiga dari sepuluh kartu.",
+      "Salah: 7 tidak lebih dari 7."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca batas kejadian.",
+    "signature": "peluang-kartu-lebih7"
+  },
+  {
+    "kode": 1926,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Roda adil memiliki delapan sektor sama luas; dua bertanda hadiah. Peluang tidak mendapat hadiah ialah ...",
+    "opsi": [
+      "1/4",
+      "3/4",
+      "1/2",
+      "1/8"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Enam dari delapan sektor bukan hadiah.",
+    "auditOpsi": [
+      "Salah: ini peluang mendapat hadiah.",
+      "Benar: 6/8 = 3/4.",
+      "Salah: bukan empat sektor.",
+      "Salah: bukan satu sektor."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; komplemen sederhana.",
+    "signature": "peluang-roda-komplemen"
+  },
+  {
+    "kode": 1927,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Dadu adil dilempar sekali. Pilih semua pernyataan benar.",
+    "opsi": [
+      "Peluang genap 1/2.",
+      "Peluang lebih dari 4 adalah 1/3.",
+      "Peluang muncul 7 adalah 1/6.",
+      "Peluang paling besar 6 adalah 1."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Genap 2,4,6; lebih dari 4 ialah 5,6; 7 mustahil dan semua hasil ≤6.",
+    "auditOpsi": [
+      "Benar: tiga hasil dari enam.",
+      "Benar: dua hasil dari enam.",
+      "Salah: tidak ada sisi 7.",
+      "Benar: semua enam sisi memenuhi."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; klasifikasi kejadian dadu.",
+    "signature": "peluang-dadu-empatkejadian"
+  },
+  {
+    "kode": 1928,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Kantong berisi 2 bola biru dan 3 kuning serupa. Satu diambil acak. Pilih semua pernyataan benar.",
+    "opsi": [
+      "Peluang biru 2/5.",
+      "Peluang kuning 2/3.",
+      "Peluang merah 0.",
+      "Peluang bukan biru 1/5."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Total lima; biru dua, kuning tiga, merah tidak ada.",
+    "auditOpsi": [
+      "Benar: dua dari lima.",
+      "Salah: peluang kuning 3/5.",
+      "Benar: merah tidak tersedia.",
+      "Salah: bukan biru ialah kuning, 3/5."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; peluang dasar satu pengambilan.",
+    "signature": "peluang-biru-kuning"
+  },
+  {
+    "kode": 1929,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Koin adil dilempar sekali. Nilai Benar/Salah setiap pernyataan.",
+    "opsi": [
+      "Peluang angka 1/2.",
+      "Peluang gambar 1/2.",
+      "Angka dan gambar dapat muncul bersamaan pada satu hasil.",
+      "Peluang bukan angka 0."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "pembahasan": "Hanya dua hasil yang saling lepas dan setara.",
+    "auditOpsi": [
+      "Benar: satu dari dua sisi.",
+      "Benar: satu dari dua sisi.",
+      "Salah: satu lemparan hanya satu sisi atas.",
+      "Salah: bukan angka adalah gambar, peluang 1/2."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; pengertian koin adil.",
+    "signature": "peluang-koin-kategori"
+  },
+  {
+    "kode": 1930,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Kartu 1,2,3,4 dipilih satu secara acak. Tentukan Benar/Salah.",
+    "opsi": [
+      "Peluang ganjil 1/2.",
+      "Peluang kelipatan 3 adalah 1/2.",
+      "Peluang kurang dari 5 adalah 1.",
+      "Peluang negatif 0."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Ganjil 1,3; kelipatan 3 hanya 3; semua positif dan kurang dari 5.",
+    "auditOpsi": [
+      "Benar: dua dari empat.",
+      "Salah: hanya satu dari empat.",
+      "Benar: keempat kartu memenuhi.",
+      "Benar: tidak ada nomor negatif."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mencocokkan anggota kejadian.",
+    "signature": "peluang-kartu-empat"
+  },
+  {
+    "kode": 1931,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Raka mengelompokkan jumlah dua dadu adil independen menjadi 2 sampai 12 lalu menganggap sebelas jumlah itu setara. Evaluasi terbaik ialah ...",
+    "opsi": [
+      "Sah karena sebelas jumlah semuanya mungkin.",
+      "Tidak sah: jumlah 7 memiliki enam pasangan, sedangkan 2 hanya satu.",
+      "Tidak sah karena jumlah 12 mustahil.",
+      "Sah karena kedua dadu adil."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kesetaraan berlaku pada 36 pasangan terurut, bukan jumlahnya. Banyak prapeta jumlah berbeda.",
+    "auditOpsi": [
+      "Salah: mungkin tidak berarti sama peluang.",
+      "Benar: 7 mempunyai 6/36 dan 2 hanya 1/36.",
+      "Salah: (6,6) menghasilkan 12.",
+      "Salah: dadu adil tidak membuat semua jumlah setara."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesalahan pemilihan unit ruang sampel melalui multiplicitas hasil.",
+    "signature": "peluang-jumlah-tidaksetara"
+  },
+  {
+    "kode": 1932,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Koin adil independen menghasilkan G lima kali berturut-turut. Sinta memilih A berikutnya karena merasa A harus mengejar ketertinggalan. Penilaian tepat ialah ...",
+    "opsi": [
+      "A pasti karena belum muncul.",
+      "Peluang A lebih dari 1/2 agar seimbang.",
+      "Strategi tidak memberi keunggulan; peluang A berikutnya tetap 1/2.",
+      "Peluang A nol karena pola G berlanjut."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Setiap riwayat lima lemparan mempunyai dua kelanjutan setara. Keseimbangan jangka panjang bukan kewajiban koreksi segera.",
+    "auditOpsi": [
+      "Salah: riwayat tidak memaksa hasil baru.",
+      "Salah: independensi menjaga peluang 1/2.",
+      "Benar: GGGGGA dan GGGGGG sama mungkin.",
+      "Salah: A tetap mungkin."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi strategi berdasarkan kekeliruan penjudi dan asumsi independensi.",
+    "signature": "peluang-keliru-penjudi"
+  },
+  {
+    "kode": 1933,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Undian memakai tiga tiket bernama Ani dan satu bernama Bima; setiap tiket setara. Panitia menyebut undian adil bagi kedua orang. Tanggapan terbaik ialah ...",
+    "opsi": [
+      "Benar karena ada dua nama.",
+      "Benar karena tiket sama bentuk.",
+      "Salah karena Bima tidak mungkin menang.",
+      "Salah: keadilan tiket tidak menyamakan peluang orang, yaitu 3/4 dan 1/4."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Unit acak adalah tiket. Agregasi menurut nama memberikan peluang berbeda.",
+    "auditOpsi": [
+      "Salah: jumlah nama bukan jumlah tiket.",
+      "Salah: kesetaraan tiket tidak cukup bagi kesetaraan orang.",
+      "Salah: tiket Bima masih bisa terpilih.",
+      "Benar: tiga tiket berbanding satu."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan keadilan mekanisme dasar dan keadilan terhadap peserta.",
+    "signature": "peluang-undian-nama-ganda"
+  },
+  {
+    "kode": 1934,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dari 2 bola merah dan 1 putih diambil dua tanpa pengembalian. Nia menganggap MM,MP,PP setara. Kritik paling kuat ialah ...",
+    "opsi": [
+      "PP mustahil; pasangan fisik yang setara memberi MM 1/3 dan campuran 2/3.",
+      "Ketiga pola memang sama mungkin.",
+      "MM mustahil karena bola tidak dikembalikan.",
+      "Campuran berpeluang 1/2 karena ada dua warna."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Label M1,M2,P menghasilkan pasangan M1M2,M1P,M2P. Dua pasangan campuran.",
+    "auditOpsi": [
+      "Benar: enumerasi tiga pasangan fisik mendukung kritik.",
+      "Salah: PP tidak tersedia.",
+      "Salah: tersedia dua merah.",
+      "Salah: dua pola mungkin tidak otomatis setara."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji model ruang sampel dengan kendala persediaan dan identitas benda.",
+    "signature": "peluang-tanpakembali-pola"
+  },
+  {
+    "kode": 1935,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Roda mempunyai sektor merah 180°, biru 90°, kuning 90° dan arah berhenti seragam. Desainer berkata peluang setiap warna 1/3 karena ada tiga warna. Evaluasi terbaik ialah ...",
+    "opsi": [
+      "Sah karena tiga warna berbeda.",
+      "Salah: peluang merah 1/2, dua warna lainnya masing-masing 1/4.",
+      "Salah: merah pasti muncul.",
+      "Sah jika nama warna diganti."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Ukuran sudut, bukan banyak label, menentukan peluang pada putaran seragam.",
+    "auditOpsi": [
+      "Salah: sektor tidak sama luas.",
+      "Benar: rasio sudut terhadap 360° adalah 1/2,1/4,1/4.",
+      "Salah: setengah lingkaran bukan kepastian.",
+      "Salah: mengganti label tidak mengubah luas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis bias pembagian ruang hasil kontinu berdasarkan luas sektor.",
+    "signature": "peluang-roda-sudut-bias"
+  },
+  {
+    "kode": 1936,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dalam 20 lemparan, koin menghasilkan A 14 kali. Dodi menyimpulkan peluang teoritis A pasti 0,7. Penilaian paling tepat ialah ...",
+    "opsi": [
+      "Benar karena frekuensi relatif selalu sama dengan peluang teoritis.",
+      "Koin pasti tidak adil.",
+      "0,7 adalah frekuensi relatif; hasil itu masih mungkin dari koin adil sehingga kepastian tidak sah.",
+      "Jika adil, tepat 10 A wajib terjadi."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Ada urutan 20 hasil dengan 14 A yang tetap berpeluang positif di bawah model adil. Sampel tidak membuktikan parameter secara pasti.",
+    "auditOpsi": [
+      "Salah: statistik sampel dapat menyimpang.",
+      "Salah: satu hasil yang mungkin tidak membuktikan ketidakadilan.",
+      "Benar: contoh urutan 14 A lalu 6 G memiliki peluang 2^-20.",
+      "Salah: keadilan tidak memaksa frekuensi tepat setengah."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kekuatan bukti empiris dan membedakan estimasi dari kepastian.",
+    "signature": "peluang-empiris-bukanpasti"
+  },
+  {
+    "kode": 1937,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Untuk memilih ketua dari 6 siswa, strategi P memilih satu siswa langsung secara seragam. Strategi Q memilih satu dari dua kelompok secara seragam, lalu satu anggota seragam; kelompok berukuran 2 dan 4. Jika syaratnya semua siswa setara, keputusan tepat ialah ...",
+    "opsi": [
+      "Keduanya layak karena tiap tahap acak.",
+      "Hanya Q layak karena ada dua tahap.",
+      "Tidak ada yang layak.",
+      "Hanya P layak; Q memberi peluang 1/4 bagi anggota kelompok kecil dan 1/8 bagi kelompok besar."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Acak bertingkat harus memperhitungkan ukuran kelompok. P memberi masing-masing 1/6.",
+    "auditOpsi": [
+      "Salah: acak pada tiap tahap tidak menjamin peluang individu sama.",
+      "Salah: dua tahap Q justru berbobot tidak seimbang.",
+      "Salah: P seragam bagi enam siswa.",
+      "Benar: (1/2)(1/2) berbeda dari (1/2)(1/4)."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kelayakan dua mekanisme dengan kendala keadilan individu.",
+    "signature": "peluang-kelompok-ukuran"
+  },
+  {
+    "kode": 1938,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua koin adil independen dilempar; pemain menang jika ada minimal satu A. Tono memakai peluang 1/2+1/2=1. Koreksi terbaik ialah ...",
+    "opsi": [
+      "AA dihitung ganda; peluang menang 3/4.",
+      "Tidak perlu koreksi: dua peluang dapat selalu dijumlah.",
+      "Peluang menang 1/4 karena hanya AA menang.",
+      "Peluang menang 1/2 karena hanya AG menang."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kejadian A pada koin pertama dan kedua beririsan pada AA. Hasil menang AA,AG,GA.",
+    "auditOpsi": [
+      "Benar: tiga dari empat hasil, bukan empat.",
+      "Salah: penjumlahan langsung butuh kejadian saling lepas.",
+      "Salah: AG dan GA juga menang.",
+      "Salah: mengabaikan dua hasil menang lain."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis penghitungan ganda dalam argumen peluang gabungan.",
+    "signature": "peluang-gabungan-irisan"
+  },
+  {
+    "kode": 1939,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua kantong: P berisi 1 emas dan 1 abu-abu; Q berisi 2 emas dan 8 abu-abu. Satu bola diambil acak dari kantong pilihan. Mira memilih Q karena emasnya lebih banyak. Evaluasi terbaik ialah ...",
+    "opsi": [
+      "Q unggul karena 2 lebih besar dari 1.",
+      "P lebih baik: peluang emas 1/2 melampaui 1/5; banyak emas saja bukan dasar cukup.",
+      "Kedua kantong sama karena sama-sama memiliki emas.",
+      "Q menjamin emas."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Strategi harus membandingkan proporsi, bukan jumlah keberhasilan tanpa penyebut.",
+    "auditOpsi": [
+      "Salah: mengabaikan delapan bola gagal.",
+      "Benar: 1/2 > 2/10.",
+      "Salah: proporsi tidak sama.",
+      "Salah: delapan hasil abu-abu masih mungkin."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi strategi pilihan dengan mengendalikan ukuran ruang sampel.",
+    "signature": "peluang-emas-penyebut"
+  },
+  {
+    "kode": 1940,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Kode hadiah dipilih seragam dari 00 sampai 99. Toko mengumumkan 'dua digit sama' dan 'digit pertama 0' sebagai dua cara menang. Pegawai menjumlahkan 10+10 menjadi 20 kode menang. Evaluasi tepat ialah ...",
+    "opsi": [
+      "Benar karena setiap kelompok sepuluh.",
+      "Salah karena tidak ada kode 00.",
+      "Salah: 00 termasuk kedua kelompok sehingga hanya 19 kode menang.",
+      "Salah: semua 100 kode menang."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Gabungan dua himpunan berukuran 10 memiliki satu irisan, 00.",
+    "auditOpsi": [
+      "Salah: 00 dihitung dua kali.",
+      "Salah: 00 dinyatakan termasuk ruang kode.",
+      "Benar: 10+10−1=19.",
+      "Salah: misalnya 12 tidak memenuhi kedua aturan."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis tumpang tindih dua syarat pada mekanisme undian.",
+    "signature": "peluang-kode-irisan00"
+  },
+  {
+    "kode": 1941,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada undian dengan pengembalian, ada 1 tiket menang dari 4 dan setiap pengambilan independen. Lia berkata empat kali mencoba menjamin minimal satu kemenangan. Bantahan terbaik ialah ...",
+    "opsi": [
+      "Benar karena 4 × 1/4 = 1.",
+      "Salah karena peluang menang setiap kali menjadi nol setelah kalah.",
+      "Salah karena maksimal satu kemenangan mungkin.",
+      "Salah: empat kekalahan masih mungkin dengan peluang (3/4)^4."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Nilai harapan jumlah menang satu tidak sama dengan kepastian menang. Ruang hasil memuat urutan semua kalah.",
+    "auditOpsi": [
+      "Salah: penjumlahan bukan peluang minimal satu pada kejadian beririsan.",
+      "Salah: independensi menjaga peluang 1/4.",
+      "Salah: tiket dikembalikan sehingga menang berulang mungkin.",
+      "Benar: peluang gagal seluruhnya 81/256 positif."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai klaim jaminan dengan membangun kejadian tandingan yang mungkin.",
+    "signature": "peluang-empatcoba-jaminan"
+  },
+  {
+    "kode": 1942,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Survei peluang siswa suka catur hanya menanyai pengunjung klub catur saat istirahat. Semua 15 menjawab suka. Kesimpulan paling dapat dipertanggungjawabkan ialah ...",
+    "opsi": [
+      "Hasil tidak membuktikan semua siswa suka; pemilihan responden terkait langsung dengan kesukaan.",
+      "Semua siswa pasti suka karena 15 dari 15 setuju.",
+      "Peluang seluruh siswa suka pasti 1/2.",
+      "Menanyai 100 pengunjung klub yang sama pasti menghilangkan bias cakupan."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Siswa di luar klub tidak terwakili. Populasi dengan 15 penyuka di klub dan banyak bukan penyuka di luar memberi hasil sampel sama.",
+    "auditOpsi": [
+      "Benar: cakupan terkait variabel yang diukur.",
+      "Salah: sampel tidak mencakup luar klub.",
+      "Salah: tidak tersedia proporsi populasi.",
+      "Salah: memperbesar sampel dalam cakupan bias tidak menjangkau yang dikecualikan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi bias seleksi dan batas generalisasi menggunakan populasi tandingan.",
+    "signature": "peluang-survei-klub-bias"
+  },
+  {
+    "kode": 1943,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Pemain menang bila dua dadu adil independen berjumlah 7. Temannya mengusulkan menukar target ke 6 agar lebih mudah. Pilih evaluasi benar.",
+    "opsi": [
+      "Menolak usul masuk akal karena 7 memiliki enam pasangan dan 6 hanya lima.",
+      "Target 6 lebih unggul karena angkanya lebih kecil.",
+      "Peluang menang target 7 adalah 1/6.",
+      "Kedua target setara karena masing-masing satu jumlah."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Pasangan jumlah 7: (1,6) sampai (6,1); jumlah 6 hanya (1,5) sampai (5,1).",
+    "auditOpsi": [
+      "Benar: 6/36 > 5/36.",
+      "Salah: urutan besar angka tidak menentukan banyak pasangan.",
+      "Benar: 6/36 = 1/6.",
+      "Salah: jumlah bukan hasil elementer setara."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih strategi dengan mengkritik alasan numerik yang tidak relevan terhadap multiplicitas.",
+    "signature": "peluang-target-enam-tujuh"
+  },
+  {
+    "kode": 1944,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua bola diambil tanpa pengembalian dari M1,M2,P1,P2, semuanya setara. Seorang siswa menghitung peluang warna sama sebagai 1/2 karena ada dua jenis: sama atau beda. Pilih tanggapan benar.",
+    "opsi": [
+      "Dua kategori tidak otomatis berpeluang sama.",
+      "Ada enam pasangan fisik tak berurutan yang setara.",
+      "Empat dari enam pasangan memiliki warna sama.",
+      "Peluang warna sama adalah 1/3."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Pasangan sama M1M2 dan P1P2; empat pasangan silang berbeda. Jadi dua dari enam.",
+    "auditOpsi": [
+      "Benar: ukuran prapeta kategori harus diperiksa.",
+      "Benar: pasangan 12,13,14,23,24,34.",
+      "Salah: empat pasangan justru berbeda warna.",
+      "Benar: 2/6 = 1/3."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis kesalahan penyetaraan kategori dengan enumerasi benda berlabel.",
+    "signature": "peluang-samabeda-kategori"
+  },
+  {
+    "kode": 1945,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Panitia memilih satu dari dua kelas dengan peluang sama, lalu satu siswa seragam. Kelas X berisi 10 siswa dan Y 30. Tujuan semua siswa setara. Pilih perbaikan atau penilaian benar.",
+    "opsi": [
+      "Cara awal memberi setiap siswa X peluang 1/20.",
+      "Memilih kelas X dengan peluang 1/4 dan Y dengan 3/4 memperbaiki keadilan.",
+      "Cara awal sudah memberi setiap siswa peluang 1/40.",
+      "Menambah tahap pengundian kelas yang tetap setara pasti menyamakan peluang individu."
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Awalnya X 1/20, Y 1/60. Bobot kelas proporsional ukuran menghasilkan 1/40 untuk semua.",
+    "auditOpsi": [
+      "Benar: (1/2)/10 = 1/20.",
+      "Benar: (1/4)/10 = (3/4)/30 = 1/40.",
+      "Salah: siswa Y hanya 1/60.",
+      "Salah: bobot setara tetap tidak mengimbangi ukuran kelas."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi dan memperbaiki mekanisme sampling agar memenuhi kendala kesetaraan individu.",
+    "signature": "peluang-perbaikan-bobotkelas"
+  },
+  {
+    "kode": 1946,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Pada koin adil independen, A muncul pada 8 dari 10 lemparan. Pilih penilaian benar atas klaim 'dua lemparan berikutnya pasti G agar seimbang'.",
+    "opsi": [
+      "Dua G berikutnya masih hanya berpeluang 1/4.",
+      "Klaim kepastian tidak sah karena AA berikutnya juga mungkin.",
+      "Setelah dua G, proporsi A tepat 1/2.",
+      "Frekuensi A pada sepuluh lemparan awal adalah 4/5."
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Kelanjutan AA,AG,GA,GG setara. Bahkan GG memberi 8 A dari 12, bukan setengah.",
+    "auditOpsi": [
+      "Benar: satu dari empat kelanjutan.",
+      "Benar: AA berpeluang 1/4 membantah jaminan.",
+      "Salah: 8/12 = 2/3.",
+      "Benar: 8/10 = 4/5."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji klaim pemulihan keseimbangan melalui kelanjutan tandingan dan konsistensi proporsi.",
+    "signature": "peluang-delapanangka-koreksi"
+  },
+  {
+    "kode": 1947,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Kotak berisi 3 merah dan 2 biru. Dua bola diambil tanpa pengembalian. Nilai argumen berikut Benar/Salah.",
+    "opsi": [
+      "Jika pertama merah, peluang merah kedua turun dari 3/5 menjadi 1/2.",
+      "Hasil kedua independen dari warna pertama.",
+      "Jika pertama biru, peluang merah kedua menjadi 3/4.",
+      "Mengalikan 3/5 dengan 3/5 sah untuk peluang dua merah pada prosedur ini."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Komposisi sisa berubah: sesudah merah 2M2B, sesudah biru 3M1B. Peluang MM ialah (3/5)(2/4).",
+    "auditOpsi": [
+      "Benar: dua merah dari empat sisa.",
+      "Salah: 1/2 berbeda dari 3/4.",
+      "Benar: tiga merah dari empat sisa.",
+      "Salah: faktor kedua harus 2/4."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis ketergantungan kejadian akibat perubahan persediaan.",
+    "signature": "peluang-kondisional-sisabola"
+  },
+  {
+    "kode": 1948,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dadu adil: E = hasil genap, L = hasil lebih dari 3. Siswa menjumlahkan peluang E dan L untuk memperoleh peluang E atau L. Nilai evaluasi Benar/Salah.",
+    "opsi": [
+      "Hasil 4 dan 6 terhitung dua kali.",
+      "Peluang gabungan sebenarnya 2/3.",
+      "E dan L saling lepas karena nama kejadian berbeda.",
+      "Peluang E atau L adalah 1."
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "pembahasan": "E={2,4,6}, L={4,5,6}; gabungan {2,4,5,6}, irisan {4,6}.",
+    "auditOpsi": [
+      "Benar: 4 dan 6 ada pada kedua himpunan.",
+      "Benar: empat dari enam hasil.",
+      "Salah: nama berbeda tidak menghapus irisan.",
+      "Salah: 1 dan 3 tidak memenuhi."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi penjumlahan peluang dengan mengidentifikasi irisan eksplisit.",
+    "signature": "peluang-genap-lebih3"
+  },
+  {
+    "kode": 1949,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Mesin P sukses 9 dari 10 uji, Q sukses 80 dari 100 uji. Uji bukan jaminan hasil masa depan. Nilai kesimpulan Benar/Salah.",
+    "opsi": [
+      "Frekuensi relatif P lebih tinggi daripada Q.",
+      "Q pasti lebih andal karena suksesnya lebih banyak.",
+      "Data itu menjamin P sukses pada uji berikutnya.",
+      "Sepuluh hasil P belum meniadakan kemungkinan gagal berikutnya."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Proporsi P 0,9 dan Q 0,8, tetapi hitungan empiris tidak memberikan kepastian uji baru.",
+    "auditOpsi": [
+      "Benar: 9/10 > 80/100.",
+      "Salah: jumlah tanpa penyebut tidak mengukur tingkat sukses.",
+      "Salah: model peluang 0,9 tetap memungkinkan gagal.",
+      "Benar: model 0,9 memberi peluang gagal 0,1 dan cocok dengan data yang mungkin."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai bukti keandalan dengan membedakan hitungan, proporsi, dan kepastian prediksi.",
+    "signature": "peluang-mesin-buktiempiris"
+  },
+  {
+    "kode": 1950,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Undian awal memiliki 2 tiket menang dan 3 kalah. Toko boleh menambah tepat satu tiket. Nilai strategi Benar/Salah.",
+    "opsi": [
+      "Menambah tiket menang meningkatkan peluang menang menjadi 1/2.",
+      "Menambah tiket kalah mempertahankan peluang karena jumlah tiket menang tetap.",
+      "Menambah tiket kalah menurunkan peluang menjadi 1/3.",
+      "Kedua penambahan setara karena total akhir sama-sama enam."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Komposisi baru 3/6 atau 2/6. Penyebut sama tidak cukup jika pembilang berbeda.",
+    "auditOpsi": [
+      "Benar: 3/6 > 2/5.",
+      "Salah: penyebut naik sehingga peluang turun.",
+      "Benar: 2/6 = 1/3.",
+      "Salah: pembilang 3 dan 2 berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi intervensi dengan kendala tepat satu tambahan dan perubahan proporsi.",
+    "signature": "peluang-tambah-tiket"
+  },
+  {
+    "kode": 1951,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tiga koin adil independen dilempar. Informasi yang diberikan hanya 'minimal satu A'. Beni menganggap banyak A yang mungkin, yaitu 1,2,3, setara sehingga peluang tepat dua A ialah 1/3. Evaluasi tepat ialah ...",
+    "opsi": [
+      "Benar karena tiga banyak A mungkin.",
+      "Salah: tujuh urutan memenuhi informasi dan tiga memiliki tepat dua A, jadi 3/7.",
+      "Salah: peluangnya 3/8 karena informasi tidak mengubah ruang sampel.",
+      "Salah: peluang tepat dua A adalah 1/2 karena hanya dua jenis sisi."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Hapus GGG dari delapan urutan. AAG,AGA,GAA adalah tiga dari tujuh urutan tersisa yang setara. Banyak A bukan kategori setara.",
+    "auditOpsi": [
+      "Salah: kategori 1,2,3 A memiliki ukuran 3,3,1.",
+      "Benar: informasi menyaring ruang sampel menjadi tujuh.",
+      "Salah: penyebut harus tujuh setelah informasi.",
+      "Salah: jumlah jenis sisi tidak menentukan peluang kejadian ini."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis penyaringan ruang sampel sekaligus bias penyetaraan kategori agregat.",
+    "signature": "peluang-tigakoin-informasi"
+  },
+  {
+    "kode": 1952,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tersedia 2 bola emas dan 2 abu-abu. Semuanya harus dibagi ke dua kotak tak kosong. Mesin memilih kotak dengan peluang 1/2 lalu satu bola seragam dari kotak itu. Untuk memaksimalkan peluang emas, pembagian terbaik ialah ...",
+    "opsi": [
+      "Satu emas dan satu abu-abu pada tiap kotak, peluang 1/2.",
+      "Semua emas pada satu kotak dan semua abu-abu pada lainnya, peluang 1/2.",
+      "Satu emas sendirian; tiga bola lain di kotak kedua, peluang 2/3.",
+      "Satu abu-abu sendirian; tiga bola lain di kotak kedua, peluang 1/3."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Ukuran kotak hanya 1–3 atau 2–2. Pada 2–2 peluang selalu 1/2; pada 1–3, bola tunggal emas memberi (1+1/3)/2=2/3, tunggal abu-abu memberi 1/3. Enumerasi menutup semua pembagian.",
+    "auditOpsi": [
+      "Salah: sah tetapi bukan maksimum.",
+      "Salah: sah tetapi hanya 1/2.",
+      "Benar: maksimum 2/3 pada seluruh pembagian yang mungkin.",
+      "Salah: peluang terendah, bukan maksimum."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoptimalkan strategi melalui pembagian kasus lengkap dengan kendala kotak tidak kosong.",
+    "signature": "peluang-optimasi-duakotak"
+  },
+  {
+    "kode": 1953,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Untuk memilih satu dari tiga finalis dengan koin adil independen, panitia memetakan AA ke Ana, AG ke Budi, GA ke Cici, dan GG mengulang dua lemparan dari awal sampai terpilih. Evaluasi tepat ialah ...",
+    "opsi": [
+      "Adil: pada setiap putaran ketiganya punya peluang sama dan pengulangan tidak mengunggulkan siapa pun.",
+      "Tidak adil: Ana mendapat peluang akhir 1/4, yang lain 1/3.",
+      "Tidak adil karena GG membuat Cici selalu menang.",
+      "Adil hanya jika GG langsung diberikan kepada Ana."
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Setiap putaran memberikan 1/4 kepada setiap finalis dan 1/4 mengulang. Simetri bertahan di semua putaran; peluang tak pernah selesai adalah limit (1/4)^n=0 sehingga masing-masing berpeluang akhir 1/3.",
+    "auditOpsi": [
+      "Benar: ketiga jalur memiliki peluang sama pada setiap banyak pengulangan.",
+      "Salah: semua finalis mendapat tambahan peluang dari pengulangan, bukan hanya dua.",
+      "Salah: GG tidak menetapkan pemenang.",
+      "Salah: memberikan GG kepada Ana membuat peluang 1/2,1/4,1/4."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi algoritme undian berulang melalui simetri, penghentian, dan pembanding yang bias.",
+    "signature": "peluang-rejection-finalis"
+  },
+  {
+    "kode": 1954,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Di antara 100 kartu ada 10 bertanda H. Alat menandai positif pada 8 dari 10 kartu H dan pada 18 dari 90 kartu bukan H. Satu kartu dipilih seragam dan hasil alatnya positif. Reno berkata peluang H adalah 80% karena alat menangkap 8 dari 10 H. Kritik tepat ialah ...",
+    "opsi": [
+      "Benar karena 8/10 adalah satu-satunya rasio relevan.",
+      "Salah: semua positif pasti bukan H.",
+      "Salah: peluang H tetap 10/100 karena hasil alat tidak relevan.",
+      "Salah: di antara 26 positif hanya 8 H, sehingga peluang H adalah 4/13."
+    ],
+    "kunci": [
+      "D"
+    ],
+    "pembahasan": "Informasi positif membatasi kandidat ke 8 H dan 18 bukan H. Reno menukar penyebut kondisi H dengan kondisi positif.",
+    "auditOpsi": [
+      "Salah: 8/10 mengondisikan pada H, bukan positif.",
+      "Salah: delapan kartu H bertanda positif.",
+      "Salah: proporsi di kelompok positif berbeda dari populasi.",
+      "Benar: 8/(8+18)=4/13."
+    ],
+    "level": "C4",
+    "alasanHots": "Mendiagnosis pembalikan kondisi dengan membangun ulang kelompok kandidat dari tabel frekuensi.",
+    "signature": "peluang-positif-baserate"
+  },
+  {
+    "kode": 1955,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Satu kotak dipilih seragam dari tiga kotak berisi pasangan bola EE, EA, AA (E emas, A abu-abu). Lalu satu bola dipilih seragam dari kotak itu dan terlihat emas. Danu berkata peluang bola tersisa emas 1/2 karena tinggal dua kotak mungkin. Evaluasi tepat ialah ...",
+    "opsi": [
+      "Sah: dua kotak mungkin selalu setara.",
+      "Tidak sah: ada tiga hasil pengamatan emas yang setara; dua berasal dari EE sehingga peluang sisa emas 2/3.",
+      "Tidak sah: sisa pasti emas.",
+      "Tidak sah: sisa emas berpeluang 1/3 karena ada tiga kotak."
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Enam pasangan kotak-posisi semula setara. Pengamatan emas menyisakan dua posisi dari EE dan satu dari EA; AA gugur.",
+    "auditOpsi": [
+      "Salah: EE dua kali lebih mungkin menghasilkan pengamatan emas.",
+      "Benar: dua dari tiga kandidat tersaring meninggalkan emas.",
+      "Salah: EA masih mungkin dan meninggalkan abu-abu.",
+      "Salah: tidak boleh memakai tiga kotak semula tanpa pembobotan informasi."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis bias pengamatan dan bobot kandidat setelah penyaringan informasi.",
+    "signature": "peluang-kotak-pengamatan"
+  },
+  {
+    "kode": 1956,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dari empat siswa A,B,C,D dipilih dua. Metode P mengundi pasangan AB,AC,AD,BC,BD,CD secara seragam. Metode Q memilih A dengan satu siswa lain seragam jika koin angka, atau memilih dua dari B,C,D seragam jika gambar; koin adil. Penilaian paling kuat ialah ...",
+    "opsi": [
+      "Hanya P adil karena Q memakai dua tahap.",
+      "Q mengunggulkan A karena A disebut khusus.",
+      "Keduanya memberi tiap pasangan peluang 1/6; penyebutan A tidak cukup membuktikan bias.",
+      "Q memberi AB peluang 1/3 dan BC peluang 1/6."
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Tiap cabang Q berpeluang 1/2 dan berisi tiga pasangan setara, jadi semuanya 1/6. A termasuk separuh pasangan, sama seperti tiap siswa.",
+    "auditOpsi": [
+      "Salah: jumlah tahap tidak menentukan ketidakadilan.",
+      "Salah: A berpeluang terpilih 1/2, sama dengan lainnya.",
+      "Benar: enam pasangan Q memiliki bobot (1/2)(1/3).",
+      "Salah: AB juga mendapat faktor peluang cabang 1/2."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji dugaan bias melalui distribusi lengkap pasangan, bukan kesan struktur algoritme.",
+    "signature": "peluang-pasangan-duametode"
+  },
+  {
+    "kode": 1957,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Kotak awal berisi 2 merah dan 3 biru. Boleh menambah tepat dua bola, masing-masing merah atau biru. Target peluang dua merah tanpa pengembalian minimal 1/4. Pilih evaluasi benar.",
+    "opsi": [
+      "Menambah dua merah memenuhi target karena peluangnya 2/7.",
+      "Menambah satu merah dan satu biru memenuhi target karena peluangnya 3/7.",
+      "Dari semua komposisi tambahan, hanya dua merah memenuhi target.",
+      "Menambah dua biru memberi peluang dua merah 1/21."
+    ],
+    "kunci": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "Jumlah merah akhir 2,3,4 dari tujuh. Peluang MM masing-masing 2/42=1/21,6/42=1/7,12/42=2/7; hanya terakhir ≥1/4.",
+    "auditOpsi": [
+      "Benar: (4/7)(3/6)=2/7 ≥1/4.",
+      "Salah: 3/7 adalah peluang merah pertama, bukan dua merah; dua merah 1/7.",
+      "Benar: tiga komposisi diperiksa dan hanya 4 merah lolos.",
+      "Benar: (2/7)(1/6)=1/21."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi seluruh strategi tambahan diskret terhadap ambang peluang dan ketergantungan pengambilan.",
+    "signature": "peluang-kendala-tambahdua"
+  },
+  {
+    "kode": 1958,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Roda menghasilkan merah dengan peluang 3/4 dan biru 1/4 secara independen antarputaran. Untuk undian dua peserta, panitia membaca dua putaran: MB memilih Mira, BM memilih Bayu, MM atau BB mengulang dari awal. Pilih evaluasi benar.",
+    "opsi": [
+      "Peluang MB dan BM dalam satu putaran prosedur sama-sama 3/16.",
+      "Mira pasti unggul karena merah lebih sering.",
+      "Jika pengulangan diteruskan sampai terpilih, kedua peserta memiliki peluang akhir sama.",
+      "Mengganti aturan agar MM juga memilih Mira tetap adil."
+    ],
+    "kunci": [
+      "A",
+      "C"
+    ],
+    "pembahasan": "Urutan silang memiliki produk yang sama 3/16. Setiap putaran diterima dengan peluang 6/16; bersyarat diterima kedua nama setara. Penambahan MM hanya untuk Mira merusak simetri.",
+    "auditOpsi": [
+      "Benar: (3/4)(1/4)=(1/4)(3/4).",
+      "Salah: tiap peserta memerlukan satu merah dan satu biru.",
+      "Benar: pengulangan simetris dan peluang terus mengulang mendekati nol.",
+      "Salah: Mira mendapat 12/16 per putaran sedangkan Bayu 3/16."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai ekstraksi keputusan adil dari sumber bias melalui simetri urutan dan aturan pengulangan.",
+    "signature": "peluang-roda-bias-ekstraksi"
+  },
+  {
+    "kode": 1959,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Dadu adil dilempar dua kali independen. Diketahui minimal satu hasil 6, tanpa informasi posisi. Nilai klaim Benar/Salah.",
+    "opsi": [
+      "Ruang sampel tersaring memuat 11 pasangan terurut setara.",
+      "Peluang kedua hasil 6 setelah informasi itu adalah 1/6.",
+      "Menghitung enam pasangan berawal 6 dan enam berakhir 6 tanpa koreksi menghitung (6,6) dua kali.",
+      "Peluang jumlah 7 setelah informasi itu adalah 2/11."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Gabungan baris 6 dan kolom 6 memiliki 6+6−1=11 hasil. Hanya (6,6) ganda; jumlah 7 dicapai (1,6),(6,1).",
+    "auditOpsi": [
+      "Benar: 11 dari 36 pasangan lolos informasi.",
+      "Salah: hanya satu dari 11, bukan satu dari enam.",
+      "Benar: (6,6) ada pada kedua daftar.",
+      "Benar: dua pasangan dari sebelas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis penyaringan informasi tak berposisi serta penghitungan ganda pada ruang pasangan.",
+    "signature": "peluang-minimalsatu-enam"
+  },
+  {
+    "kode": 1960,
+    "topik": "Peluang",
+    "tema": "Data dan Peluang",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Permainan berhenti setelah maksimal dua lemparan koin adil independen. Pemain menang segera jika lemparan pertama A; bila pertama G, ia menang hanya jika lemparan kedua A. Rudi menganggap daun A,GA,GG setara. Nilai evaluasi Benar/Salah.",
+    "opsi": [
+      "Daun A memiliki peluang 1/2, sedangkan GA dan GG masing-masing 1/4.",
+      "Karena dua dari tiga daun menang, peluang menang 2/3.",
+      "Memperpanjang cabang A secara hipotetis menjadi AA dan AG memberi empat hasil setara tanpa mengubah pemenang.",
+      "Peluang menang 3/4 sehingga aturan dapat dinilai tanpa menganggap daun setara."
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Panjang lintasan berbeda menyebabkan peluang daun berbeda. Pemecahan cabang A menjadi AA dan AG menormalkan ruang sampel: AA,AG,GA menang, GG kalah.",
+    "auditOpsi": [
+      "Benar: peluang lintasan adalah produk faktor 1/2 sesuai panjangnya.",
+      "Salah: daun tidak setara sehingga rasio banyak daun menyesatkan.",
+      "Benar: hasil kedua hipotetis tidak mengubah kemenangan pertama A.",
+      "Benar: 1/2+1/4=3/4."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi bias pencacahan daun pada proses berhenti dengan konstruksi ruang sampel setara.",
+    "signature": "peluang-pohon-berhenti"
+  }
+]

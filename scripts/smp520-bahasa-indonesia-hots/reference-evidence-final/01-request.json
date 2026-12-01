@@ -1,0 +1,187 @@
+{
+  "id": "01",
+  "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+  "provenance": [
+    {
+      "file": "audit2.json",
+      "pointer": "/embedded_sources/ide/references2/internet/0/url_akses"
+    },
+    {
+      "file": "audit2.json",
+      "pointer": "/embedded_sources/tokoh/references2/internet/0/url"
+    },
+    {
+      "file": "audit2.json",
+      "pointer": "/embedded_sources/amanat/references2/sources/0/url"
+    },
+    {
+      "file": "part1-audit.json",
+      "pointer": "/referensi/sumber_digunakan"
+    },
+    {
+      "file": "references1.json",
+      "pointer": "/0/access_url"
+    },
+    {
+      "file": "references2-amanat.json",
+      "pointer": "/sources/0/url"
+    },
+    {
+      "file": "references2-ide.json",
+      "pointer": "/internet/0/url_akses"
+    },
+    {
+      "file": "references2-tokoh.json",
+      "pointer": "/internet/0/url"
+    },
+    {
+      "file": "references2.json",
+      "pointer": "/provenance/0/url"
+    },
+    {
+      "file": "references2.json",
+      "pointer": "/embedded_sources/ide/references2/internet/0/url_akses"
+    },
+    {
+      "file": "references2.json",
+      "pointer": "/embedded_sources/tokoh/references2/internet/0/url"
+    },
+    {
+      "file": "references2.json",
+      "pointer": "/embedded_sources/amanat/references2/sources/0/url"
+    },
+    {
+      "file": "references3-fakta.json",
+      "pointer": "/references/0/url_diambil"
+    },
+    {
+      "file": "references3-puisi.json",
+      "pointer": "/sumber_internet/0/url_diminta"
+    },
+    {
+      "file": "references3-sebab.json",
+      "pointer": "/references/0/url_diambil"
+    },
+    {
+      "file": "references3.json",
+      "pointer": "/parent/url"
+    },
+    {
+      "file": "references3.json",
+      "pointer": "/catatan_penyusun/sebab/rekaman_asli/references/0/url_diambil"
+    },
+    {
+      "file": "references3.json",
+      "pointer": "/catatan_penyusun/puisi/rekaman_asli/sumber_internet/0/url_diminta"
+    },
+    {
+      "file": "references3.json",
+      "pointer": "/catatan_penyusun/fakta/rekaman_asli/references/0/url_diambil"
+    },
+    {
+      "file": "references4-banding.json",
+      "pointer": "/akses_internet/0/url_diminta"
+    },
+    {
+      "file": "references4-judul.json",
+      "pointer": "/sources/0/url"
+    },
+    {
+      "file": "references4-terap.json",
+      "pointer": "/internet/0/url"
+    },
+    {
+      "file": "references4.json",
+      "pointer": "/sumber_unik/0"
+    },
+    {
+      "file": "references4.json",
+      "pointer": "/rekaman_penyusun/0/rekaman_asli/sources/0/url"
+    },
+    {
+      "file": "references4.json",
+      "pointer": "/rekaman_penyusun/1/rekaman_asli/akses_internet/0/url_diminta"
+    },
+    {
+      "file": "references4.json",
+      "pointer": "/rekaman_penyusun/2/rekaman_asli/internet/0/url"
+    },
+    {
+      "file": "web3-access.json",
+      "pointer": "/url"
+    }
+  ],
+  "requested_at": "2026-12-01T11:19:34.613Z",
+  "method": "Node fetch GET, redirect follow, timeout 45 detik; tanpa bypass TLS",
+  "http_status": 200,
+  "success": true,
+  "examples_read": false,
+  "status_text": "",
+  "final_url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+  "redirected": false,
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-headers": "Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type",
+    "access-control-expose-headers": "X-WP-Total, X-WP-TotalPages, Link",
+    "allow": "GET",
+    "cache-control": "max-age=0",
+    "content-encoding": "br",
+    "content-length": "9002",
+    "content-type": "application/json; charset=UTF-8",
+    "date": "Tue, 01 Dec 2026 11:19:35 GMT",
+    "eo-cache-status": "HIT",
+    "eo-log-uuid": "65510143466658433",
+    "link": "<https://www.ruangguru.com/blog/contoh-soal-akm-numerasi-dan-literasi>; rel=\"alternate\"; type=text/html",
+    "server": "envoy",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-envoy-upstream-service-time": "70",
+    "x-powered-by": "PHP/8.2.35",
+    "x-robots-tag": "noindex"
+  },
+  "body": {
+    "artifact": "reference-evidence-final/01-body.json",
+    "bytes": 48820,
+    "sha256": "36755b9b9105330c079c360849bb56c6cf6fda40fb505f359760f86860849693"
+  },
+  "post_id": 2842,
+  "title": "Contoh Soal AKM Numerasi & Literasi di Asesmen Nasional 2024",
+  "extracted_text": {
+    "artifact": "reference-evidence-final/01-text.txt",
+    "sha256": "c3aa34069c3142f3177b3afd70a1738c7c4c8e9390ff20df36b567d0393368f7",
+    "characters": 12541
+  },
+  "candidate_passages": [
+    {
+      "needle": "Manakah pernyataan yang merupakan fakta",
+      "offset": 8255,
+      "text": "a Jawabannya 2. Teks Informasi (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia. Pernyataan Jawaban Tingkat konsumsi ikan di Indonesia jauh lebih rendah dari negara tetangga. Fakta Opini Pendistribusian ikan tidak berjalan baik. Fakta Opini Pengolahan maupun pengawetan ikan masih tertinggal. Fakta Opini Potensi ikan di Indonesia hampir mencapai 10 juta ton. Fakta Opini Jawaban: Fakta adalah hal yang merupakan kenyataan atau sesuatu yang benar-benar terjadi, sedangkan opini adalah pendapat, pikiran, atau pendirian. Pernyataan Jawaban Tingkat konsumsi ikan di Indonesia jauh lebih rendah dari negara tetangga. Fakta Opini Pendistribusian ikan tidak berjalan baik. Fakta Opini Pengolahan maupun pengawetan ikan masih tertinggal. Fakta Opini Potensi ikan di Indonesia hampir mencapai 10 juta ton. Fakta Opini Pernyataan 1 dan 4 merupakan fakta karena disertai data-data berupa tingkat konsumsi ikan selama dua tahun dan potensi sumber daya ikan. Pernyataan 2 dan 3 merupakan opini karena keduanya adalah pendapat pribadi penulis tentang penyebab rendahnya konsumsi ikan di Indonesia. Pada teks, tidak terdapat data yang mendukung kedua pernyataan tersebut. 3. Teks Informasi (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Pilih pada satu pilihan jawaban kemudian tuliskan alasanmu di dalam kotak jawaban! Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat d"
+    },
+    {
+      "needle": "Si gadis kecil adalah",
+      "offset": 11089,
+      "text": "n tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum 2021’, 13 Oktober 2020 [daring]. Tautan: https://www.kompas.com/edu/read/2020/10/13/092828771/kemendikbud-ini-ragam-jenis-soal-asesmen-kompetensi-minimum-2021?page=all (Diakses: 22 Oktober 2020)"
+    },
+    {
+      "needle": "Seorang pengamat nutrisi",
+      "offset": 9589,
+      "text": "ok. Kemendikbud) Pilih pada satu pilihan jawaban kemudian tuliskan alasanmu di dalam kotak jawaban! Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan. Setelah membaca ketiga teks, setujukah kamu dengan pernyataan pengamat nutrisi tersebut? Setuju Tidak Setuju Jelaskan alasanmu! Jawaban: SETUJU Ketiga teks di atas memang memberikan informasi bahwa ikan sangat bermanfaat bagi tubuh, terutama dalam peningkatan gizi dan kecerdasan. Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar. Faktanya, manusia juga membutuhkan faktor-faktor lain, seperti konsumsi sayuran dan buah-buahan yang disertai olahraga untuk menjadi sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca "
+    },
+    {
+      "needle": "Mengapa segumpal tanah liat",
+      "offset": 10346,
+      "text": "i sehat dan belajar untuk menjadi cerdas. 4. Teks Sastra (Memahami Teks) (Sumber: dok. Kemendikbud) Mengapa segumpal tanah liat itu demikian lama berada di tempat penyimpanan? Jawaban: Tanah liat berada di bagian paling bawah dan hampir di pojok dari tempat penyimpanan yang terbuat dari kayu. Karena keberadaannya itu, tanah liat menjadi sulit ditemukan sehingga ia berada di tempat penyimpanan dalam waktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum"
+    },
+    {
+      "needle": "Si anak laki-laki telah",
+      "offset": 10749,
+      "text": "aktu yang lama. 5. Teks Sastra (Menginterpretasi dan Mengintegrasi Teks) (Sumber: dok. Kemendikbud) Si anak laki-laki telah meninggalkan segumpal tanah liat itu dalam bahaya. Bahaya apakah itu? Jawaban: Bahaya yang dimaksud dalam cerita tersebut adalah tanah liat akan mengering dan mengeras sehingga harapannya untuk menjadi sesuatu mungkin tidak akan terwujud. 6. Teks Sastra (Mengevaluasi dan Merefleksi Teks) (Sumber: dok. Kemendikbud) Si gadis kecil adalah orang yang sangat penting dalam cerita ini. Jelaskan mengapa dia penting di dalam semua kejadian cerita itu? Jawaban: Cerita di atas mengisahkan tanah liat yang sudah lama tidak tersentuh oleh siapa pun. Tanah liat tersebut ingin agar dirinya menjadi sesuatu yang berguna. Gadis kecil dalam cerita di atas merupakan orang yang sangat penting dalam cerita tersebut karena ia berhasil membuat tanah liat menjadi sebuah barang yang berguna sesuai harapan si tanah liat itu. — Baca Juga: Contoh Soal AKM SMA Kelas 11 Numerasi dan Literasi beserta Jawabannya So , itulah beberapa contoh soal AKM Numerasi dan Literasi yang bisa kamu jadikan bahan latihan untuk Asesmen Nasional 2024 nanti. Untuk menguasai Asesmen Nasional, kamu harus mempelajari konsep setiap materi pelajaran dengan baik, bukan hanya menghafal materi. Nah, mulailah dari sekarang memahami konsep dasar dengan bantuan video beranimasi dan ribuan latihan soal di ruangbelajar . Referensi: Abduh, Moch. ‘Pendidikan Kompetensi Peserta Didik Melalui AKM (Asesmen Kompetensi Minimum)’, Kemendikbud, Jakarta, 18 Agustus 2020, disampaikan pada Webinar Lembaga Komite Sekolah Nasional (LKSN). Sandi, Elisabeth Diandra. ‘Kemendikbud: Ini Ragam Jenis Soal Asesmen Kompetensi Minimum 2021’, 13 Oktober 2020 [daring]. Tautan: https://www.kompas.com/edu/read/2020/10/13/092828771/kemendikbud-ini-ragam-jenis-soal-asesmen-kompetensi-minimum-2021?page=all (Diakses: 22 Oktober 2020)"
+    },
+    {
+      "needle": "Waktu dekomposisi popok",
+      "offset": 1431,
+      "text": " (Sumber: dok. Kemendikbud) Sampah anorganik lebih lama terurai dibandingkan dengan sampah organik. Waktu dekomposisi popok sekali pakai lebih lama dari plastik, namun kurang dari kulit sintetis. Berapa waktu dekomposisi yang mungkin dari popok sekali pakai? 100 tahun 250 tahun 375 tahun 475 tahun 575 tahun Jawaban: Perhatikan data pada diagram batang di atas! Waktu dekomposisi sampah plastik adalah 400 tahun. Jika diketahui waktu dekomposisi popok sekali pakai lebih lama dari plastik, maka waktu dekomposisi popok akan lebih dari 400 tahun. Waktu dekomposisi sampah kulit sintetis adalah 500 tahun. Jika diketahui waktu dekomposisi popok sekali pakai kurang dari kulit sintetis, maka waktu dekomposisi popok akan kurang dari 500 tahun. Jadi, waktu dekomposisi popok berkisar antara 400 tahun sampai 500 tahun. Perhatikan pilihan jawaban di atas. Nilai yang berkisar di interval 400 dan 500 adalah pilihan D, yaitu 475 tahun. Jadi, jawaban yang tepat adalah D. 2. Aplikasi Konsep (Sumber: dok. Kemendikbud) Seorang siswa membaca tabel dan diagram di atas. Ia menyatakan selisih waktu dekomposisi pada diagram A sama dengan diagram B. Pernyataan tersebut dikoreksi oleh gurunya. Manakah koreksi yang benar dari guru tersebut? Perhatikan jenis material sampah di kedua diagram! Perhatikan satuan unit waktu dekomposisi! Perhatikan tinggi diagram batang setiap jenis material sampah! Perhatikan titik nol dari sumbu diagram! Jawaban: Berdasarkan tabel di atas, diketahui bahwa waktu dekomposisi kertas tisu adalah 5 minggu dan waktu dekomposisi kantong kertas adalah 8 minggu. Jadi, selisih waktu dekomposisi pada diagram A adalah 3 minggu. Kemudian diketahui bahwa waktu dekomposisi kulit jeruk adalah 5 bulan dan waktu dekomposisi sisa apel adalah 2 bulan. Jadi, selisih waktu dekomposisi pada diagram B adalah 3 bulan. Jika diperhatikan, satuan unit waktu dekomposisi pada diagram A tidak sama dengan diagram B. Dengan demikian, koreksi yang benar dari guru tersebut adalah: Perhatikan satuan unit waktu dekomposisi! Jadi, jawaban yang tepat adalah B. 3. Penalaran Konsep (Sumber: dok. Kemendikb"
+    }
+  ],
+  "completed_at": "2026-12-01T11:19:35.037Z"
+}

@@ -1,0 +1,2570 @@
+{
+  "questions": [
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "KARTU PEMBUATAN PEMBATAS BUKU\nGambar pola pada karton. Gunting mengikuti garis pola, lalu lubangi bagian atasnya. Terakhir, masukkan pita ke lubang dan ikat ujungnya.",
+      "pertanyaan": "Apa yang dilakukan tepat setelah karton digunting?",
+      "options": [
+        "Mengikat ujung pita.",
+        "Melubangi bagian atas karton.",
+        "Menggambar pola baru.",
+        "Memasukkan pita ke lubang."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Perhatikan tindakan di antara menggunting dan memasukkan pita.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS; mengenali hubungan urutan langsung pada petunjuk singkat.",
+      "pembahasan": "Sesudah digunting, karton dilubangi. Pita baru dimasukkan setelah lubang tersedia.",
+      "option_review": [
+        "Mengikat adalah tindakan terakhir.",
+        "Melubangi langsung mengikuti kegiatan menggunting.",
+        "Menggambar pola dilakukan sebelum menggunting.",
+        "Memasukkan pita dilakukan sesudah melubangi."
+      ],
+      "telaah_hots": "Kata lalu menempatkan pelubangan tepat sesudah pengguntingan; ikatan pita berada paling akhir. C2 literal, layak untuk mudah dan tidak diklaim HOTS."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Percakapan di loket sepeda sewa:\nPetugas: Pilih sepeda sesuai ukuranmu, kemudian tunjukkan kartu anggota. Setelah nomor sepeda dicatat, ambillah helm. Sepeda boleh dibawa setelah tali helm terpasang.\nRaka: Nomor sepeda saya sudah dicatat.",
+      "pertanyaan": "Langkah berikutnya yang harus dilakukan Raka adalah ....",
+      "options": [
+        "Membawa sepeda keluar.",
+        "Memilih ukuran sepeda lagi.",
+        "Menyerahkan kartu untuk kedua kalinya.",
+        "Mengambil helm."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Cari tindakan sesudah pencatatan nomor.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C3",
+      "bukti_hots": "Non-HOTS; menerapkan petunjuk eksplisit pada posisi Raka dalam alur.",
+      "pembahasan": "Pencatatan nomor diikuti pengambilan helm; izin membawa sepeda menunggu tali helm terpasang.",
+      "option_review": [
+        "Tali helm belum terpasang sehingga belum boleh keluar.",
+        "Pemilihan ukuran mendahului pencatatan.",
+        "Tidak ada kewajiban menyerahkan kartu dua kali.",
+        "Mengambil helm merupakan tahap sesudah nomor dicatat."
+      ],
+      "telaah_hots": "Pernyataan Raka sudah dicatat hanya memerlukan penerapan transisi pencatatan ke pengambilan helm. C3 rutin; mengambil helm belum berarti boleh membawa sepeda."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "CATATAN PRAKTIK MENCETAK DAUN\nLetakkan daun di bawah kertas. Gosok permukaan kertas dengan sisi krayon sampai tulang daun tampak. Angkat kertas, lalu tulis nama daun di bagian bawah hasil cetakan.",
+      "pertanyaan": "Kapan nama daun ditulis?",
+      "options": [
+        "Setelah kertas diangkat dari daun.",
+        "Sebelum daun diletakkan.",
+        "Saat krayon mulai digosokkan.",
+        "Sebelum tulang daun tampak."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Hubungkan perintah menulis dengan tindakan yang mendahuluinya.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS; menemukan waktu tindakan yang disebutkan secara eksplisit.",
+      "pembahasan": "Perintah menulis nama daun mengikuti perintah mengangkat kertas.",
+      "option_review": [
+        "Sesuai urutan angkat kertas, lalu tulis nama.",
+        "Peletakan daun adalah tahap awal, bukan waktu penamaan.",
+        "Penggosokan harus menghasilkan cetakan terlebih dahulu.",
+        "Sebelum tulang daun tampak, pencetakan belum selesai."
+      ],
+      "telaah_hots": "Angkat kertas, lalu tulis nama merupakan hubungan waktu langsung. C2; tidak ada diagnosis proses atau penilaian alternatif."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "PANDUAN MEMINJAM KOSTUM\nIsi formulir ukuran, serahkan kepada penjaga, lalu coba kostum yang diberikan. Jika ukurannya tidak pas, kembalikan kepada penjaga untuk ditukar. Jika sudah pas, tanda tangani bukti peminjaman. Nisa baru mencoba kostum dan lengan bajunya terlalu pendek.",
+      "pertanyaan": "Tindakan Nisa yang sesuai petunjuk adalah ....",
+      "options": [
+        "Langsung menandatangani bukti peminjaman.",
+        "Mengubah ukuran kostum sendiri.",
+        "Mengembalikan kostum kepada penjaga untuk ditukar.",
+        "Membawa pulang kostum sebelum melapor."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Gunakan cabang petunjuk untuk ukuran yang tidak pas.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C3",
+      "bukti_hots": "Non-HOTS; menerapkan satu syarat eksplisit tanpa menguji alur alternatif.",
+      "pembahasan": "Lengan terlalu pendek menandakan ukuran tidak pas sehingga kostum dikembalikan untuk ditukar.",
+      "option_review": [
+        "Tanda tangan dilakukan jika ukuran sudah pas.",
+        "Panduan tidak mengizinkan perubahan sendiri.",
+        "Tindakan ini mengikuti cabang ukuran tidak pas.",
+        "Membawa pulang belum menjadi hak Nisa sebelum prosedur selesai."
+      ],
+      "telaah_hots": "Lengan terlalu pendek dipadankan langsung dengan syarat ukuran tidak pas. C3 satu cabang eksplisit; non-HOTS tetap dapat dipertahankan pada mudah."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Siaran radio sekolah: Untuk menitipkan salam, rekam pesan paling lama dua puluh detik. Dengarkan ulang rekamanmu, kemudian kirim kepada penyiar. Penyiar akan mengirim balasan setelah pesan masuk daftar putar.",
+      "pertanyaan": "Sebelum mengirim rekaman kepada penyiar, pengirim diminta ....",
+      "options": [
+        "Menunggu pesan masuk daftar putar.",
+        "Mendengarkan ulang rekamannya.",
+        "Meminta balasan penyiar terlebih dahulu.",
+        "Menambah durasi hingga satu menit."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Cari perintah yang berada sebelum kata kemudian.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS; memahami urutan pengiriman yang tertulis langsung.",
+      "pembahasan": "Rekaman didengarkan ulang sebelum dikirim. Balasan baru diberikan setelah penyiar memasukkannya ke daftar putar.",
+      "option_review": [
+        "Daftar putar ditetapkan setelah pengiriman.",
+        "Mendengarkan ulang memang mendahului pengiriman.",
+        "Balasan bukan syarat sebelum mengirim.",
+        "Satu menit melampaui batas dua puluh detik."
+      ],
+      "telaah_hots": "Dengarkan ulang mendahului kirim secara eksplisit, sedangkan balasan menunggu daftar putar. C2 pemahaman urutan, bukan evaluasi mutu rekaman."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Lembar kerja pengamatan awan: Catat waktu dan lokasi. Amati langit selama lima menit tanpa menatap matahari. Gambar bentuk awan yang terlihat, kemudian cocokkan gambar dengan kartu jenis awan. Tuliskan nama jenisnya paling akhir.",
+      "pertanyaan": "Dina telah selesai menggambar bentuk awan. Apa yang dikerjakannya selanjutnya?",
+      "options": [
+        "Mencatat lokasi untuk pertama kali.",
+        "Langsung menutup lembar kerja tanpa nama jenis.",
+        "Mengulang pengamatan dengan menatap matahari.",
+        "Mencocokkan gambar dengan kartu jenis awan."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Temukan tindakan penghubung antara menggambar dan menulis nama jenis.",
+      "estimate_minutes": 1,
+      "cognitive_level": "C3",
+      "bukti_hots": "Non-HOTS; menerapkan instruksi berurutan pada tahap yang diketahui.",
+      "pembahasan": "Sesudah menggambar, siswa mencocokkan gambar dengan kartu, baru menuliskan nama jenis awan.",
+      "option_review": [
+        "Waktu dan lokasi dicatat pada awal.",
+        "Nama jenis tetap wajib ditulis pada akhir.",
+        "Menatap matahari justru dilarang.",
+        "Pencocokan adalah langkah berikutnya menurut lembar kerja."
+      ],
+      "telaah_hots": "Dina selesai menggambar sehingga tinggal mengikuti perintah mencocokkan kartu. C3 penerapan langsung; larangan menatap matahari bukan alasan menyebutnya HOTS."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "PETUNJUK MENYAMPUL BUKU\nBuka buku di atas lembar sampul. Sisakan tepi sampul selebar dua jari, kemudian potong kelebihannya. Lipat tepi ke sisi dalam sampul buku dan rekatkan dengan selotip. Tulis nama setelah semua lipatan melekat.",
+      "pertanyaan": "Pilih semua pernyataan yang sesuai dengan urutan petunjuk.",
+      "options": [
+        "Buku dibuka di atas lembar sampul sebelum kelebihannya dipotong.",
+        "Nama ditulis sebelum tepi sampul dilipat.",
+        "Tepi dilipat sebelum direkatkan dengan selotip.",
+        "Seluruh tepi dipotong habis sebelum buku diletakkan."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Ikuti hubungan sebelum dan setelah dalam kegiatan menyampul.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS; mencocokkan dua hubungan urutan eksplisit.",
+      "pembahasan": "Peletakan buku mendahului pemotongan. Pelipatan mendahului perekatan, sedangkan penamaan menunggu lipatan melekat.",
+      "option_review": [
+        "Benar; buku lebih dahulu dibuka di atas sampul.",
+        "Salah; penamaan dilakukan setelah semua lipatan melekat.",
+        "Benar; tepi dilipat lalu direkatkan.",
+        "Salah; tepi dua jari harus disisakan dan buku diletakkan lebih dahulu."
+      ],
+      "telaah_hots": "Hubungan buka–potong serta lipat–rekat tertulis langsung. Memilih dua jawaban tidak menaikkan proses C2 menjadi analisis."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_MA",
+      "stimulus": "Panduan membuat penunjuk arah pameran: Tulis tujuan pada kertas. Buat panah di bawah tulisan. Masukkan kertas ke kantong bening, kemudian tempelkan pada papan yang sudah disediakan. Periksa dari kejauhan apakah tulisannya terbaca.",
+      "pertanyaan": "Pilih semua langkah yang dilakukan setelah tulisan tujuan selesai dibuat.",
+      "options": [
+        "Menulis tujuan untuk pertama kali.",
+        "Membuat panah di bawah tulisan.",
+        "Memasukkan kertas ke kantong bening.",
+        "Memeriksa keterbacaan dari kejauhan."
+      ],
+      "kunci": "B,C,D",
+      "categories": [],
+      "clue": "Bedakan langkah awal dengan langkah-langkah sesudahnya.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS; menemukan beberapa kegiatan setelah satu penanda waktu.",
+      "pembahasan": "Tulisan tujuan adalah langkah pertama; pembuatan panah, pemasukan ke kantong, dan pemeriksaan keterbacaan berlangsung sesudahnya.",
+      "option_review": [
+        "Bukan kegiatan setelah selesai menulis; ini kegiatan awal itu sendiri.",
+        "Benar; panah dibuat sesudah tujuan ditulis.",
+        "Benar; kertas dimasukkan setelah tulisan dan panah dibuat.",
+        "Benar; pemeriksaan dilakukan paling akhir."
+      ],
+      "telaah_hots": "Tiga kegiatan B/C/D semuanya muncul setelah penulisan tujuan. C2 mengidentifikasi rentang urutan; banyaknya jawaban bukan bukti HOTS."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Instruksi tur rumah sejarah: Titipkan tas di loker. Setelah itu, ambil lembar pengamatan di meja pemandu dan ikuti pengarahan. Masuk ke ruang koleksi setelah pemandu selesai memberi pengarahan.",
+      "pertanyaan": "Tentukan apakah setiap pernyataan sesuai dengan urutan instruksi.",
+      "options": [
+        "Tas dititipkan sebelum lembar pengamatan diambil.",
+        "Pengarahan diikuti setelah lembar pengamatan diambil.",
+        "Ruang koleksi dimasuki setelah pengarahan selesai.",
+        "Lembar pengamatan diambil sebelum tas dititipkan."
+      ],
+      "kunci": {
+        "A": "Sesuai",
+        "B": "Sesuai",
+        "C": "Sesuai",
+        "D": "Tidak sesuai"
+      },
+      "categories": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "clue": "Baca urutan sejak tiba sampai masuk ruang koleksi.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C2",
+      "bukti_hots": "Non-HOTS; mengategorikan parafrasa urutan yang tersurat.",
+      "pembahasan": "Alurnya penitipan tas, pengambilan lembar, pengarahan, lalu masuk koleksi. Hanya pernyataan D membalik tahap awal.",
+      "option_review": [
+        "Sesuai; penitipan tas merupakan tahap pertama.",
+        "Sesuai; lembar diambil sebelum pengarahan.",
+        "Sesuai; selesai pengarahan menjadi penanda masuk.",
+        "Tidak sesuai; tas justru dititipkan lebih dahulu."
+      ],
+      "telaah_hots": "Urutan loker–lembar–pengarahan–koleksi cukup dibandingkan secara literal. C2 meski formatnya kategori."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "MUDAH",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Resep es jeruk sederhana: Cuci jeruk, belah, lalu peras ke gelas. Tambahkan air matang dan aduk. Masukkan es paling akhir agar pengadukan mudah. Sari sudah mencuci jeruk tetapi belum membelahnya.",
+      "pertanyaan": "Kelompokkan tindakan berdasarkan kesesuaiannya sebagai langkah berikutnya bagi Sari.",
+      "options": [
+        "Memeras jeruk yang belum dibelah.",
+        "Membelah jeruk yang sudah dicuci.",
+        "Memasukkan es sebelum jeruk dibelah.",
+        "Mengaduk air sebelum sari jeruk diperoleh."
+      ],
+      "kunci": {
+        "A": "Tidak sesuai",
+        "B": "Sesuai",
+        "C": "Tidak sesuai",
+        "D": "Tidak sesuai"
+      },
+      "categories": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "clue": "Tentukan satu tahap tepat setelah mencuci.",
+      "estimate_minutes": 1.5,
+      "cognitive_level": "C3",
+      "bukti_hots": "Non-HOTS; menerapkan urutan resep pada satu posisi kegiatan.",
+      "pembahasan": "Langkah tepat sesudah mencuci ialah membelah. Pilihan lain melompati tahap yang dinyatakan dalam resep.",
+      "option_review": [
+        "Tidak sesuai; resep meminta membelah sebelum memeras.",
+        "Sesuai; ini tahap langsung setelah mencuci.",
+        "Tidak sesuai; es dimasukkan paling akhir.",
+        "Tidak sesuai; air baru ditambahkan setelah jeruk diperas."
+      ],
+      "telaah_hots": "Posisi Sari setelah mencuci langsung mengaktifkan membelah. C3 rutin; pengecoh melompati urutan yang tersedia."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Memo redaksi majalah dinding: Teks diperiksa penyunting sebelum ditata. Foto boleh dipilih sambil teks diperiksa, tetapi keterangan foto baru ditulis setelah pilihan foto disetujui. Cetak pratinjau hanya setelah tata letak dan keterangan foto selesai. Kelompok telah menata teks yang sudah disunting, tetapi persetujuan foto belum turun. Ketua mengusulkan mencetak pratinjau sekarang dan menambahkan keterangan nanti.",
+      "pertanyaan": "Penilaian yang paling tepat terhadap usul ketua adalah ....",
+      "options": [
+        "Tepat, karena teks selesai berarti seluruh syarat cetak telah terpenuhi.",
+        "Tidak tepat, karena memilih foto wajib menunggu tata letak selesai.",
+        "Tidak tepat, karena keterangan foto masih terhambat persetujuan sehingga syarat cetak belum lengkap.",
+        "Tepat, karena persetujuan foto hanya dibutuhkan setelah pratinjau dicetak."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Pisahkan kegiatan yang boleh bersamaan dari syarat untuk mencetak.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis rantai persetujuan foto–keterangan–cetak serta membedakannya dari cabang penyuntingan teks.",
+      "pembahasan": "Tata letak selesai baru memenuhi satu syarat. Keterangan menunggu persetujuan foto dan wajib selesai sebelum cetak, sehingga usul ketua melanggar dependensi.",
+      "option_review": [
+        "Mengabaikan syarat keterangan foto.",
+        "Menciptakan ketergantungan yang tidak ada; foto boleh dipilih saat penyuntingan.",
+        "Menautkan hambatan persetujuan dengan syarat cetak secara benar.",
+        "Membalik posisi persetujuan yang harus mendahului keterangan dan cetak."
+      ],
+      "telaah_hots": "Teks sudah ditata, tetapi persetujuan foto yang tertahan memblokir keterangan dan selanjutnya cetak. C4 karena perlu menelusuri dampak lintas dua cabang, bukan menganggap selesainya teks cukup."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Panduan antrean klinik sekolah: Siswa dengan surat rujukan langsung ke meja verifikasi. Siswa tanpa surat mendaftar dahulu untuk memperoleh nomor berkas, lalu ke meja verifikasi. Setelah verifikasi, semua siswa menunggu panggilan perawat. Nomor berkas tetap berlaku selama kunjungan yang sama. Catatan dua siswa: Lala tanpa surat sudah memperoleh nomor berkas, tetapi langsung menunggu perawat; Riko membawa surat dan sudah lolos verifikasi, tetapi diarahkan kembali ke pendaftaran karena tidak memiliki nomor berkas.",
+      "pertanyaan": "Perbaikan yang memulihkan kedua alur tanpa mengulang tahap yang sah adalah ....",
+      "options": [
+        "Lala ke verifikasi memakai nomor yang ada; Riko kembali menunggu perawat tanpa diwajibkan mendaftar.",
+        "Keduanya mendaftar ulang agar mempunyai nomor berkas yang baru.",
+        "Lala mencari surat rujukan; Riko mengulang verifikasi setelah mendaftar.",
+        "Keduanya langsung menunggu karena nomor berkas dan surat selalu menggantikan verifikasi."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Bandingkan tahap yang sudah sah pada masing-masing jalur, lalu cari simpul wajib bersama.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Mendiagnosis dua penyimpangan yang berlawanan: tahap wajib terlewat dan tahap cabang lain dipaksakan.",
+      "pembahasan": "Lala melewati simpul wajib verifikasi, tetapi nomor kunjungannya tetap sah. Riko sudah melalui simpul wajib melalui jalur rujukan; pendaftaran hanya diperlukan pada jalur tanpa surat. Jadi pemulihan keduanya berbeda, bukan pengulangan seragam.",
+      "option_review": [
+        "Memulihkan verifikasi Lala dan mempertahankan verifikasi sah Riko pada jalur rujukan.",
+        "Nomor baru tidak diperlukan untuk Lala; pendaftaran tidak diwajibkan untuk Riko.",
+        "Surat tidak wajib bagi Lala dan Riko tidak perlu mengulang verifikasi yang sudah lolos.",
+        "Nomor Lala bukan pengganti verifikasi; alasan yang menyamaratakan kedua siswa salah."
+      ],
+      "telaah_hots": "Versi awal cukup memulihkan satu tahap eksplisit Lala sehingga klaim C4 lemah. Versi final membandingkan verifikasi yang hilang pada Lala dengan pendaftaran yang salah dipaksakan pada Riko; diagnosis tahap wajib versus tahap cabang memberi tuntutan C4."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Surat pengelola panggung: Uji mikrofon dilakukan setelah kabel tersambung dan penonton belum masuk. Kursi boleh ditata sebelum atau sesudah uji mikrofon. Pintu penonton dibuka setelah kursi selesai ditata dan uji mikrofon dinyatakan berhasil. Jadwal usulan: sambung kabel → tata kursi → buka pintu → uji mikrofon.",
+      "pertanyaan": "Revisi terkecil yang membuat jadwal memenuhi seluruh syarat adalah ....",
+      "options": [
+        "Menukar sambung kabel dengan tata kursi saja.",
+        "Menghapus uji mikrofon karena kabel sudah tersambung.",
+        "Memindahkan tata kursi ke sesudah pintu dibuka.",
+        "Menukar posisi buka pintu dengan uji mikrofon dan membuka pintu hanya jika uji berhasil."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Periksa dua syarat pembukaan pintu sekaligus.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi revisi minimal terhadap jadwal berdasarkan syarat teknis dan akses penonton.",
+      "pembahasan": "Kursi sudah selesai sebelum pembukaan. Kesalahan berada pada uji yang diletakkan setelah pembukaan. Menukarnya dan menunggu hasil berhasil memenuhi kedua syarat tanpa mengubah tahap lain.",
+      "option_review": [
+        "Pertukaran itu tidak memperbaiki uji yang terlambat.",
+        "Kabel tersambung belum membuktikan uji berhasil.",
+        "Pintu justru akan dibuka sebelum kursi selesai.",
+        "Memperbaiki satu inversi serta mempertahankan syarat keberhasilan uji."
+      ],
+      "telaah_hots": "Dalam jadwal usulan, kursi sudah mendahului pintu tetapi uji belum. Menilai pertukaran minimal sekaligus keberhasilan uji mempertahankan dua kendala; C5 terbatas pada evaluasi revisi, bukan kesulitan empiris."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Panduan arsip surat: Catat pengirim dan tanggal terima, kemudian periksa kelengkapan lampiran. Jika lampiran kurang, simpan di baki tunda dan minta pelengkap. Nomor arsip hanya diberikan setelah lampiran lengkap. Surat di baki tunda dipindahkan ke arsip aktif sesudah kelengkapannya diperiksa dan nomor diberikan. Catatan Beni: surat P sudah dicatat, satu lampiran belum ada, tetapi sudah diberi nomor; surat Q sudah dicatat dan pelengkapnya baru diterima, tetapi belum diperiksa dan masih di baki tunda. Beni mengusulkan memindahkan keduanya ke arsip aktif karena P sudah bernomor dan Q sudah menerima pelengkap.",
+      "pertanyaan": "Penilaian paling tepat terhadap alasan Beni adalah ....",
+      "options": [
+        "P boleh dipindahkan karena nomor arsip membuktikan lampiran lengkap; Q harus dicatat dari awal.",
+        "P mendapat nomor sebelum syarat terpenuhi, sedangkan Q belum memiliki hasil pemeriksaan kelengkapan; keduanya belum layak dipindahkan.",
+        "Q boleh langsung dipindahkan karena penerimaan pelengkap selalu berarti seluruh lampiran lengkap; P cukup meminta pelengkap.",
+        "Keduanya harus diberi nomor baru tanpa pemeriksaan karena pengirim dan tanggal sudah dicatat."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bedakan nomor yang terlanjur diberikan, pelengkap yang diterima, dan kelengkapan yang sudah diperiksa.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Membandingkan dua status surat dan menguji inferensi terbalik dari nomor arsip serta penyamaan penerimaan dengan kelulusan pemeriksaan.",
+      "pembahasan": "Nomor P terbit saat satu lampiran belum ada sehingga tidak dapat menjadi bukti kelengkapan yang sah. Pada Q, penerimaan pelengkap belum sama dengan hasil pemeriksaan lengkap. Keduanya memerlukan pemenuhan dan pemeriksaan syarat sebelum penomoran yang sah serta pemindahan.",
+      "option_review": [
+        "Menjadikan keluaran prosedur yang prematur sebagai bukti syaratnya; pencatatan Q tidak perlu diulang.",
+        "Membedakan pelanggaran yang sudah terbukti pada P dari status kelengkapan Q yang belum diperiksa.",
+        "Penerimaan berkas tambahan tidak menjamin pemeriksaan seluruh lampiran akan lolos.",
+        "Penomoran baru tetap tidak boleh mendahului pemeriksaan kelengkapan."
+      ],
+      "telaah_hots": "Pada versi awal nomor terlalu dini dapat ditemukan dari satu larangan. Versi final menguji inferensi terbalik nomor→lengkap pada P dan penerimaan→lolos pada Q. Memisahkan dua status bukti menghasilkan analisis C4."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Catatan uji permainan papan: Baca aturan kepada empat pemain, lakukan satu putaran latihan, lalu minta tiap pemain menjelaskan cara memperoleh poin. Jika ada penjelasan keliru, perbaiki redaksi aturan dan ulangi latihan. Penilaian kesenangan baru dilakukan jika semua penjelasan benar. Saat uji, satu pemain masih salah menjelaskan poin. Tim ingin langsung membagikan angket kesenangan agar cepat selesai.",
+      "pertanyaan": "Tanggapan yang paling kuat berdasarkan alur uji adalah ....",
+      "options": [
+        "Angket boleh dibagikan karena tiga pemain sudah menjelaskan dengan benar.",
+        "Pemain yang salah harus dikeluarkan agar semua jawaban tersisa benar.",
+        "Angket ditunda; aturan diperbaiki dan latihan diulang untuk memastikan kesenangan dinilai setelah aturan dipahami semua pemain.",
+        "Latihan cukup diulang tanpa memperbaiki redaksi karena angket tidak berkaitan dengan pemahaman."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Perhatikan syarat semua dan fungsi pengulangan latihan.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi usul percepatan yang mencampurkan hasil kesenangan dengan kegagalan pemahaman aturan.",
+      "pembahasan": "Satu penjelasan salah mengaktifkan cabang revisi dan latihan ulang. Angket sebelum seluruh penjelasan benar tidak memenuhi syarat dan dapat merekam kebingungan alih-alih pengalaman bermain sesuai aturan.",
+      "option_review": [
+        "Tiga dari empat belum memenuhi syarat semua.",
+        "Mengeluarkan pemain menghindari, bukan menjalankan, perbaikan yang diwajibkan.",
+        "Menjaga urutan revisi, latihan, pemeriksaan pemahaman, dan penilaian.",
+        "Menghilangkan perbaikan redaksi yang secara eksplisit diwajibkan."
+      ],
+      "telaah_hots": "Satu dari empat penjelasan keliru menggagalkan syarat semua. Evaluasi C5 terletak pada alasan mengapa revisi dan pemeriksaan pemahaman mendahului angket, bukan sekadar pengenalan kata semua; pengecoh mengeluarkan pemain masih relatif lemah."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Notula tim wawancara: Izin narasumber harus diperoleh sebelum perekaman. Daftar pertanyaan dapat disusun sambil menunggu izin. Sesudah wawancara, buat transkrip, kirim kutipan yang akan dipakai kepada narasumber, lalu terbitkan hanya kutipan yang disetujui. Tim telah memperoleh izin rekam dan selesai mentranskrip. Mereka menganggap izin rekam sekaligus cukup untuk menerbitkan semua kutipan.",
+      "pertanyaan": "Mengapa kesimpulan tim tidak sesuai dengan alur?",
+      "options": [
+        "Izin merekam dan persetujuan kutipan merupakan dua gerbang berbeda; kutipan masih harus dikirim untuk disetujui sebelum terbit.",
+        "Daftar pertanyaan harus dibuat setelah transkrip selesai.",
+        "Transkrip seharusnya diterbitkan sebelum kutipan dikirim.",
+        "Izin rekam baru boleh diminta setelah wawancara selesai."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Tentukan objek yang disetujui pada setiap gerbang izin.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Membedakan cakupan dua persetujuan dan menelusuri tahap yang tidak dapat digantikan oleh izin sebelumnya.",
+      "pembahasan": "Izin rekam mengizinkan perekaman, sedangkan persetujuan kutipan menentukan materi yang boleh terbit. Selesainya transkrip tidak meniadakan pengiriman kutipan.",
+      "option_review": [
+        "Tepat membedakan objek dan posisi kedua izin.",
+        "Penyusunan pertanyaan justru dapat dilakukan saat menunggu izin awal.",
+        "Penerbitan mendahului persetujuan melanggar gerbang kedua.",
+        "Izin harus mendahului perekaman, bukan menyusulnya."
+      ],
+      "telaah_hots": "Izin rekam berlaku untuk tindakan merekam, bukan materi kutipan yang diterbitkan. C4 minimum berupa pembandingan objek dan cakupan dua persetujuan; beberapa pengecoh membalik urutan terlalu terang sehingga berpotensi memudahkan."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Panduan pengiriman benih: Periksa kekeringan benih. Benih lembap dijemur ulang, lalu diperiksa lagi; benih kering langsung ditimbang. Sesudah ditimbang, benih dimasukkan ke amplop dan amplop diberi berat bersih. Catatan kelompok: paket P dinyatakan lembap, dijemur, lalu ditimbang tanpa pemeriksaan ulang; paket Q dinyatakan kering pada pemeriksaan pertama lalu ditimbang tanpa dijemur. Ketua menilai kedua paket salah karena masing-masing melewati satu kegiatan.",
+      "pertanyaan": "Audit yang tepat terhadap penilaian ketua adalah ....",
+      "options": [
+        "Kedua paket salah karena setiap benih wajib dijemur sebelum ditimbang.",
+        "P benar karena sudah dijemur; Q salah karena belum melalui penjemuran.",
+        "Kedua paket benar karena penimbangan menghapus kebutuhan mengetahui kekeringan.",
+        "P melewati pemeriksaan hasil penjemuran yang wajib, sedangkan Q sah langsung ditimbang karena sudah dinyatakan kering."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Tidak semua kegiatan berlaku bagi semua paket; tentukan kondisi yang mengaktifkan penjemuran.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Membandingkan dua jejak proses untuk membedakan pelompatan pemeriksaan wajib dari cabang perbaikan yang memang tidak diperlukan.",
+      "pembahasan": "Penjemuran adalah cabang pemulihan untuk benih lembap, bukan tahap universal. P harus kembali ke pemeriksaan dan hanya boleh ditimbang jika kering. Q telah memenuhi kondisi keluar pada pemeriksaan pertama, sehingga tidak memerlukan penjemuran.",
+      "option_review": [
+        "Menjadikan tahap bersyarat sebagai kewajiban semua paket.",
+        "Menyamakan selesai dijemur dengan terbukti kering dan menghukum Q atas tahap yang tidak wajib.",
+        "Penimbangan tidak menggantikan verifikasi kondisi kering.",
+        "Membedakan penghilangan simpul wajib pada P dari pelewatan cabang yang tidak berlaku pada Q."
+      ],
+      "telaah_hots": "Versi awal menyebut pemeriksaan ulang secara langsung sehingga jawaban dapat diambil tanpa analisis. Versi final membandingkan P dan Q untuk menolak penyamaan semua langkah sebagai wajib; C4 membedakan penghilangan tahap sah dan pelanggaran."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Pesan koordinator pameran karya: Karya rapuh ditempatkan dalam kotak pelindung sebelum dibawa ke aula. Karya lain boleh dibawa tanpa kotak. Semua karya harus dicatat di meja penerimaan sebelum dipasang. Yuda membawa model kertas berlabel rapuh di dalam kotak dan langsung memasangnya. Ia beralasan perlindungan sudah menjamin karya siap dipajang.",
+      "pertanyaan": "Analisis yang tepat terhadap tindakan Yuda adalah ....",
+      "options": [
+        "Seluruh prosedur benar karena kotak menggantikan pencatatan.",
+        "Perlindungan memenuhi syarat karya rapuh, tetapi pencatatan bersama tetap terlewat sebelum pemasangan.",
+        "Kesalahannya hanya memakai kotak, sebab semua karya wajib tanpa kotak.",
+        "Pencatatan hanya wajib bagi karya yang tidak rapuh."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Jangan samakan syarat khusus pengangkutan dengan syarat umum pemasangan.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Memisahkan kondisi khusus karya rapuh dan tahap universal, lalu mengaudit klaim substitusi tahap.",
+      "pembahasan": "Kotak menyelesaikan kewajiban perlindungan selama pengangkutan. Namun kata semua mewajibkan pencatatan setiap karya sebelum pemasangan, termasuk milik Yuda.",
+      "option_review": [
+        "Tidak ada aturan bahwa kotak menggantikan pencatatan.",
+        "Benar; tahap khusus sudah dipenuhi, tahap umum belum.",
+        "Karya rapuh justru diwajibkan memakai kotak.",
+        "Membatasi kata semua tanpa dukungan teks."
+      ],
+      "telaah_hots": "Kotak memenuhi syarat khusus karya rapuh, sedangkan pencatatan berlaku pada semua karya. C4 sederhana melalui pembedaan dua lingkup kewajiban; bukan C5 hanya karena pertanyaan memakai kata analisis."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Draf petunjuk registrasi lomba: Lengkapi data peserta. Unggah surat sekolah. Tekan Kirim. Cetak bukti jika layar menampilkan Berhasil; jika layar menampilkan Gagal, perbaiki data yang ditandai dan kirim ulang. Rani mengusulkan mengganti dua kalimat terakhir dengan 'Sesudah menekan Kirim, langsung cetak bukti' agar petunjuk lebih pendek.",
+      "pertanyaan": "Penilaian terbaik atas revisi Rani adalah ....",
+      "options": [
+        "Layak karena menekan Kirim selalu berarti pendaftaran berhasil.",
+        "Layak karena perbaikan data dapat dilakukan setelah mencetak bukti gagal.",
+        "Tidak layak karena menghapus pemeriksaan hasil dan jalur perbaikan sehingga kiriman gagal bisa diperlakukan sebagai selesai.",
+        "Tidak layak karena data peserta seharusnya diisi setelah surat diunggah."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Uji apakah pemendekan mempertahankan kedua kemungkinan hasil kiriman.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi penyuntingan prosedur berdasarkan pelestarian gerbang hasil dan cabang pemulihan.",
+      "pembahasan": "Versi singkat menyamakan tindakan mengirim dengan keberhasilan. Padahal hasil gagal mengharuskan perbaikan dan kirim ulang, bukan pencetakan bukti.",
+      "option_review": [
+        "Menekan tombol tidak menjamin hasil berhasil.",
+        "Teks hanya memerintahkan cetak pada hasil berhasil.",
+        "Menjelaskan dua fungsi penting yang hilang akibat revisi.",
+        "Urutan pengisian dan unggahan bukan masalah revisi tersebut."
+      ],
+      "telaah_hots": "Revisi Rani menghapus baik pemeriksaan hasil maupun cabang gagal. C5 menilai dampak pemadatan redaksi terhadap kemungkinan hasil, bukan mengulang langkah cetak."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Panduan pembacaan puisi berpasangan: Kedua pembaca menandai jeda masing-masing, lalu menyepakati pergantian suara. Rekam latihan setelah pergantian disepakati. Jika ada suara bertumpuk pada rekaman, revisi tanda pergantian dan rekam ulang. Pasangan Dita–Seno menemukan suara bertumpuk, tetapi hanya mengecilkan volume rekaman lama sebelum mengirim hasil akhir.",
+      "pertanyaan": "Mengapa tindakan pasangan itu belum menyelesaikan masalah menurut panduan?",
+      "options": [
+        "Mengecilkan volume tidak memperbaiki tanda pergantian atau membuktikan latihan baru bebas tumpang tindih; keduanya perlu merevisi lalu merekam ulang.",
+        "Mereka harus menghapus semua jeda karena jeda menyebabkan pergantian suara.",
+        "Rekaman lama harus dikirim sebelum revisi agar menjadi hasil akhir.",
+        "Pergantian suara tidak perlu disepakati jika volume sudah kecil."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Bandingkan sumber kesalahan dengan tindakan perbaikan yang dipilih.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Mendiagnosis ketidakcocokan antara kesalahan koordinasi dan perbaikan volume serta menelusuri verifikasi ulang.",
+      "pembahasan": "Panduan menempatkan tumpang tindih sebagai pemicu revisi pergantian, disusul rekam ulang. Perubahan volume hanya mengubah keras suara rekaman, bukan memperbaiki koordinasi.",
+      "option_review": [
+        "Menghubungkan penyebab, revisi, dan bukti hasil baru dengan tepat.",
+        "Penghapusan semua jeda tidak diperintahkan dan tidak memastikan pergantian benar.",
+        "Hasil akhir seharusnya mengikuti perbaikan, bukan mendahuluinya.",
+        "Kesepakatan pergantian tetap menjadi prasyarat perekaman."
+      ],
+      "telaah_hots": "Volume memengaruhi keras rekaman, tetapi bukti suara bertumpuk menunjuk koordinasi pergantian. Menautkan sumber masalah, perbaikan tanda, dan bukti rekam baru mendukung C4; pengecoh masih mudah disingkirkan."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Protokol peminjaman alat ukur: Setelah alat dikembalikan, cocokkan nomor alat dan periksa kelengkapannya. Jika nomor cocok tetapi komponen kurang, catat kekurangan dan tahan penutupan sampai komponen diterima. Jika nomor tidak cocok, klarifikasi identitas alat dahulu; komponen lengkap tidak menggantikan klarifikasi. Penutupan hanya boleh dilakukan setelah identitas dan kelengkapan alat dipastikan. Arman mengembalikan alat bernomor cocok tanpa tutup pelindung; Bima mengembalikan alat dengan semua komponen tetapi nomornya berbeda. Petugas ingin menutup keduanya karena masing-masing sudah lolos satu pemeriksaan.",
+      "pertanyaan": "Tindak lanjut yang tepat berdasarkan perbedaan masalah kedua pengembalian adalah ....",
+      "options": [
+        "Klarifikasi identitas Arman saja dan tutup pengembalian Bima karena komponennya lengkap.",
+        "Tutup keduanya karena satu pemeriksaan yang lolos cukup menggantikan pemeriksaan lain.",
+        "Tukar nomor kedua alat agar catatan tampak cocok, lalu catat hanya kekurangan Arman.",
+        "Catat kekurangan Arman dan tunggu tutup diterima; klarifikasi identitas alat Bima; jangan tutup sebelum kedua syarat tiap alat dipastikan."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Petakan pemeriksaan yang lolos dan yang belum terpenuhi untuk setiap peminjam.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Mendiagnosis dua kombinasi kondisi berlawanan dan menolak substitusi hasil pemeriksaan lintas fungsi.",
+      "pembahasan": "Pada Arman, identitas sudah cocok tetapi kelengkapan belum terpenuhi. Pada Bima, kelengkapan fisik tidak membuktikan identitas alat yang dipinjam. Kedua kasus perlu pemulihan berbeda dan tidak dapat ditutup hanya karena satu pemeriksaan lolos.",
+      "option_review": [
+        "Salah sasaran: nomor Arman cocok, sedangkan nomor Bima justru memerlukan klarifikasi.",
+        "Dua pemeriksaan merupakan syarat bersama, bukan alternatif yang saling menggantikan.",
+        "Mengubah catatan nomor bukan klarifikasi identitas dan tidak menyelesaikan kekurangan.",
+        "Menangani kekurangan Arman dan ketidakcocokan identitas Bima secara terpisah sambil mempertahankan syarat bersama."
+      ],
+      "telaah_hots": "Versi awal hampir menyalin cabang nomor cocok–komponen kurang. Versi final menuntut pemetaan dua kombinasi berlawanan pada Arman dan Bima serta penolakan gagasan satu hasil lolos cukup; C4 substantif."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Rencana kerja poster layanan: Data hasil survei harus diverifikasi sebelum simpulan ditulis. Ilustrasi boleh disiapkan kapan saja, tetapi poster final baru dirakit setelah simpulan dan ilustrasi selesai. Kelompok telah menyelesaikan ilustrasi; data masih diverifikasi. Mereka memiliki waktu luang dan ingin membuat simpulan final dari data sementara, lalu merakit poster agar lebih cepat.",
+      "pertanyaan": "Rekomendasi terbaik untuk menjaga urutan kerja tanpa menganggap semua kegiatan harus berhenti adalah ....",
+      "options": [
+        "Hentikan seluruh kegiatan, termasuk pemeriksaan ilustrasi, sampai data selesai diverifikasi.",
+        "Periksa kesiapan ilustrasi sekarang; tulis simpulan final setelah verifikasi selesai, lalu rakit poster setelah simpulan dan ilustrasi siap.",
+        "Rakit poster final lebih dahulu lalu sesuaikan data agar cocok dengan simpulan.",
+        "Hapus tahap verifikasi karena ilustrasi sudah selesai."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Cari cabang yang tidak bergantung pada data serta gerbang yang tetap harus ditunggu.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi strategi pemanfaatan waktu sambil mempertahankan dependensi data–simpulan–produk final.",
+      "pembahasan": "Kesiapan ilustrasi dapat diperiksa tanpa mendahului verifikasi data. Simpulan final bergantung pada data terverifikasi dan perakitan menunggu dua komponen selesai.",
+      "option_review": [
+        "Terlalu membatasi; ilustrasi tidak bergantung pada verifikasi data.",
+        "Memanfaatkan cabang bebas sambil menjaga gerbang simpulan dan perakitan.",
+        "Membalik hubungan bukti dan simpulan serta mendahului syarat perakitan.",
+        "Selesainya ilustrasi tidak menggugurkan verifikasi."
+      ],
+      "telaah_hots": "Ilustrasi adalah cabang bebas; simpulan terikat verifikasi dan produk akhir menunggu keduanya. C5 mengevaluasi pilihan memanfaatkan waktu tanpa mengubah ketergantungan. Opsi B diperjelas agar tidak menyuruh menunda simpulan sampai dirinya selesai."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Aturan pengepakan paket donasi: Pakaian diperiksa kebersihan dan kondisinya. Pakaian bersih tetapi robek masuk meja jahit, lalu diperiksa kondisinya kembali. Pakaian utuh tetapi kotor dicuci dan dikeringkan, lalu diperiksa kebersihannya kembali. Hanya pakaian bersih dan utuh boleh dilipat dan dikemas. Sebuah jaket bersih baru selesai dijahit, sedangkan celana utuh baru selesai dicuci tetapi masih basah.",
+      "pertanyaan": "Pilih semua keputusan yang menjaga alur pemeriksaan dan pengepakan.",
+      "options": [
+        "Memeriksa kembali kondisi jaket sebelum memutuskan pelipatan.",
+        "Melipat jaket tanpa pemeriksaan karena penjahitan pasti berhasil.",
+        "Mengeringkan celana lalu memeriksa kebersihannya sebelum memutuskan pelipatan.",
+        "Mengemas celana sekarang karena kondisi utuh menggantikan syarat pengeringan."
+      ],
+      "kunci": "A,C",
+      "categories": [],
+      "clue": "Bedakan selesainya tindakan perbaikan dengan lolos pemeriksaan hasilnya.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis dua cabang perbaikan berbeda dan gerbang bersama bersih-utuh sebelum pengemasan.",
+      "pembahasan": "Jaket kembali ke pemeriksaan kondisi setelah dijahit. Celana harus selesai dikeringkan dan diperiksa kebersihannya; kondisi utuh tidak menghapus jalur pencucian.",
+      "option_review": [
+        "Benar; pemeriksaan kondisi menutup cabang penjahitan.",
+        "Salah; hasil jahitan wajib diperiksa, tidak diasumsikan.",
+        "Benar; pengeringan dan pemeriksaan kebersihan belum selesai.",
+        "Salah; keutuhan tidak menggantikan tahapan pemulihan kebersihan."
+      ],
+      "telaah_hots": "Jaket perlu pemeriksaan hasil jahit; celana masih harus dikeringkan dan diperiksa kebersihan. C4 menggabungkan dua status pemulihan pada gerbang bersama, walau tiap cabang sendiri eksplisit."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Panduan liputan kegiatan: Cek ejaan nama tokoh dari daftar resmi sebelum membuat judul. Foto boleh diseleksi selama pengecekan nama. Judul dan foto terpilih harus diperiksa pembina sebelum berita diunggah. Saat ini foto terpilih sudah disetujui pembina, tetapi pengecekan nama belum selesai dan judul belum dibuat.",
+      "pertanyaan": "Pilih semua penilaian yang tepat atas keadaan tim.",
+      "options": [
+        "Persetujuan foto tidak membolehkan berita diunggah sebelum judul disetujui.",
+        "Judul final perlu menunggu pengecekan ejaan nama selesai.",
+        "Pemilihan foto tidak melanggar urutan meskipun pengecekan nama masih berjalan.",
+        "Persetujuan foto sekaligus mengesahkan judul yang belum dibuat."
+      ],
+      "kunci": "A,B,C",
+      "categories": [],
+      "clue": "Pisahkan jalur foto dari jalur nama dan judul, lalu cari titik pertemuannya.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis dua jalur paralel dan batas cakupan persetujuan sebelum unggah.",
+      "pembahasan": "Jalur foto dapat berjalan paralel. Jalur judul menunggu ejaan nama terverifikasi. Unggah tetap menunggu persetujuan kedua komponen, bukan foto saja.",
+      "option_review": [
+        "Benar; judul adalah komponen persetujuan tersendiri.",
+        "Benar; ejaan nama menjadi prasyarat judul.",
+        "Benar; panduan mengizinkan seleksi foto selama pengecekan.",
+        "Salah; persetujuan foto tidak mengesahkan komponen yang belum ada."
+      ],
+      "telaah_hots": "Persetujuan foto tidak meliputi judul yang belum dibuat, dan judul terhambat pengecekan nama. C4 integrasi status cabang; opsi C sendiri literal sehingga tidak semua subkeputusan secara terpisah HOTS."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Draf prosedur latihan evakuasi: Guru memeriksa kehadiran di kelas, memandu siswa melalui rute latihan, lalu menghitung ulang di titik kumpul. Jika jumlah tidak cocok, laporkan kepada koordinator dan jangan bubarkan kelompok sampai koordinator mengizinkan. Usul revisi panitia: hapus pemeriksaan awal karena penghitungan akhir sudah cukup; izinkan siswa pulang segera setelah dihitung agar tidak berdesakan.",
+      "pertanyaan": "Pilih semua alasan yang menunjukkan kelemahan kedua usul revisi.",
+      "options": [
+        "Pemeriksaan awal tidak berfungsi karena jumlah siswa pasti selalu sama.",
+        "Tanpa pemeriksaan awal, penghitungan akhir kehilangan pembanding jumlah peserta yang berangkat.",
+        "Siswa boleh pulang walau jumlah tidak cocok karena telah sampai titik kumpul.",
+        "Pembubaran segera menghapus gerbang izin koordinator ketika jumlah tidak cocok."
+      ],
+      "kunci": "B,D",
+      "categories": [],
+      "clue": "Uji fungsi pembanding dan pengecualian saat hasil hitungan bermasalah.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi penghapusan tahap pembentuk data pembanding dan gerbang penanganan ketidakcocokan.",
+      "pembahasan": "Data awal dibutuhkan untuk menilai kecocokan hasil akhir. Pada ketidakcocokan, kelompok harus tetap berkumpul sampai mendapat izin, sehingga pulang segera menghilangkan pengendalian itu.",
+      "option_review": [
+        "Salah; justru kecocokan harus diuji, bukan diasumsikan.",
+        "Benar; data awal memberi dasar pembandingan.",
+        "Salah; tiba di titik kumpul tidak menghapus aturan saat jumlah tidak cocok.",
+        "Benar; revisi meniadakan penahanan kelompok dan izin koordinator."
+      ],
+      "telaah_hots": "Menghapus pemeriksaan awal menghilangkan data pembanding dan pulang segera menghilangkan kendali pada selisih jumlah. C5 menilai dua konsekuensi prosedural yang fungsinya tidak sekadar disebut nomor tahap."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_MA",
+      "stimulus": "Petunjuk lokakarya sulih suara: Terjemahan disetujui guru sebelum rekaman dialog. Musik latar dapat dipilih sambil menunggu terjemahan. Penyatuan suara dilakukan setelah dialog direkam dan musik dipilih. Setelah disatukan, cek apakah dialog jelas; bila tertutup musik, atur ulang tingkat musik dan cek lagi sebelum ekspor. Kelompok telah merekam dialog dengan terjemahan disetujui dan memilih musik, tetapi dialog pada rekaman sebelum penyatuan terdengar jelas, tetapi setelah disatukan tertutup musik yang terlalu keras.",
+      "pertanyaan": "Pilih semua simpulan yang sah tentang tindakan lanjutan kelompok.",
+      "options": [
+        "Terjemahan harus ditolak otomatis karena dialog tidak jelas pada hasil penyatuan.",
+        "Tingkat musik perlu diatur ulang sebagai perbaikan pada tahap penyatuan.",
+        "Setelah tingkat musik diubah, kejelasan dialog harus diperiksa lagi.",
+        "Hasil belum boleh diekspor hanya berdasarkan selesainya rekaman dan pemilihan musik."
+      ],
+      "kunci": "B,C,D",
+      "categories": [],
+      "clue": "Cari syarat keluar dari putaran perbaikan hasil penyatuan.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menelusuri kegagalan pada tahap hilir tanpa menyalahkan prasyarat yang sudah sah, serta memeriksa gerbang ekspor.",
+      "pembahasan": "Kegagalan yang dilaporkan berkaitan dengan musik menutupi dialog. Perbaikan ada pada tingkat musik, kemudian pemeriksaan ulang. Ekspor menunggu hasil dialog jelas.",
+      "option_review": [
+        "Salah; tidak ada bukti bahwa persetujuan terjemahan keliru.",
+        "Benar; ini perbaikan yang ditetapkan untuk dialog tertutup musik.",
+        "Benar; perubahan saja belum membuktikan hasilnya jelas.",
+        "Benar; syarat awal penyatuan bukan syarat cukup untuk ekspor."
+      ],
+      "telaah_hots": "Stimulus awal hanya menyebut dialog tidak jelas tanpa memastikan musik penyebabnya. Bukti final membandingkan rekaman jelas sebelum penyatuan dengan musik terlalu keras sesudahnya; C4 diagnosis lokasi masalah dan penjagaan uji ulang sebelum ekspor."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Ketentuan peminjaman ruang diskusi: Periksa ketersediaan jadwal. Jika kosong, ajukan pemesanan dan tunggu konfirmasi penjaga. Jika penuh, pilih jadwal lain dan periksa ulang. Konfirmasi berlaku untuk ruang dan jam yang tertulis; perubahan ruang atau jam harus diperiksa dan diajukan kembali. Kunci hanya boleh diambil sesuai konfirmasi yang masih berlaku. Mila mendapat konfirmasi ruang A pukul 10.00, tetapi kemudian memindahkan diskusi ke ruang B pukul 11.00 yang tampak kosong. Ia sudah mengirim pengajuan baru, tetapi balasannya belum diterima.",
+      "pertanyaan": "Nilai setiap usul tindak lanjut untuk Mila berdasarkan ketentuan.",
+      "options": [
+        "Mengambil kunci ruang B sekarang karena konfirmasi ruang A dan tampilan kosong ruang B bersama-sama cukup.",
+        "Menunggu konfirmasi ruang B pukul 11.00 sebelum mengambil kuncinya karena konfirmasi lama tidak mencakup perubahan tersebut.",
+        "Menganggap pengajuan baru memperluas cakupan konfirmasi lama ke semua ruang yang kosong.",
+        "Memakai ruang B dahulu karena konfirmasi lama masih membuktikan Mila pernah mendapat izin."
+      ],
+      "kunci": {
+        "A": "Tidak layak",
+        "B": "Layak",
+        "C": "Tidak layak",
+        "D": "Tidak layak"
+      },
+      "categories": [
+        "Layak",
+        "Tidak layak"
+      ],
+      "clue": "Periksa apakah objek dan waktu pada konfirmasi sama dengan rencana yang akan dijalankan.",
+      "estimate_minutes": 2,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis cakupan izin lintas perubahan ruang dan jam serta ketidakcukupan gabungan bukti lama dan status kosong.",
+      "pembahasan": "Konfirmasi terikat ruang A pukul 10.00. Perubahan ke ruang B pukul 11.00 mengaktifkan pemeriksaan dan pengajuan kembali, tetapi tampilan kosong serta pengajuan belum membentuk konfirmasi baru. Riwayat izin tidak memberi hak akses pada ruang dan jam berbeda.",
+      "option_review": [
+        "Menggabungkan dua bukti yang masing-masing tidak mengesahkan ruang B pukul 11.00.",
+        "Menjaga kesesuaian cakupan konfirmasi dengan versi pemesanan yang akan dipakai.",
+        "Pengajuan adalah permintaan baru, bukan perluasan izin yang disetujui penjaga.",
+        "Izin pernah diberikan tidak sama dengan izin yang berlaku bagi ruang dan jam baru."
+      ],
+      "telaah_hots": "Versi awal hanya mengulang tunggu konfirmasi dan belum kuat sebagai C4. Versi final menguji apakah izin ruang A pukul 10.00 masih berlaku bagi B pukul 11.00; analisis cakupan izin dan status pengajuan baru memberi C4."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Manual penyusunan katalog batuan: Beri nomor sementara pada sampel, foto nomor bersama sampel, kemudian minta identifikasi guru. Setelah identifikasi disetujui, tulis label permanen. Sampel yang belum dikenali dikembalikan untuk pengamatan tambahan, lalu diajukan lagi. Satu sampel sudah difoto, tetapi guru meminta pengamatan tambahan.",
+      "pertanyaan": "Kelompokkan usul berikut menurut kemampuannya menjaga keterlacakan dan syarat label permanen.",
+      "options": [
+        "Mempertahankan nomor sementara agar foto dan hasil pengamatan tambahan tetap dapat ditautkan.",
+        "Menunda label permanen karena permintaan pengamatan tambahan bukan persetujuan identifikasi.",
+        "Mengajukan lagi hasil pengamatan tambahan dan menunggu identifikasi disetujui sebelum menulis label permanen.",
+        "Mengganti nomor sementara tanpa mencatat hubungan dengan foto lama agar tampak sebagai sampel baru."
+      ],
+      "kunci": {
+        "A": "Layak",
+        "B": "Layak",
+        "C": "Layak",
+        "D": "Tidak layak"
+      },
+      "categories": [
+        "Layak",
+        "Tidak layak"
+      ],
+      "clue": "Ikuti hubungan nomor, bukti foto, dan status persetujuan identifikasi.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi pemulihan alur identifikasi sambil mempertahankan hubungan bukti dan identitas sampel.",
+      "pembahasan": "Nomor sementara mengikat sampel pada foto. Permintaan tambahan mengaktifkan putaran pengamatan dan pengajuan ulang, bukan label permanen. Penggantian nomor tanpa jejak memutus hubungan bukti.",
+      "option_review": [
+        "Layak; menjaga hubungan identitas dengan foto dan pengamatan baru.",
+        "Layak; status identifikasi belum disetujui.",
+        "Layak; pengajuan ulang harus diikuti persetujuan identifikasi, bukan langsung penulisan label.",
+        "Tidak layak; keterlacakan dengan foto lama hilang."
+      ],
+      "telaah_hots": "Nomor sementara menautkan foto lama ke pengamatan tambahan; menggantinya tanpa jejak merusak keterlacakan. C5 mengevaluasi fungsi identitas dan gerbang persetujuan; opsi C kini menyatakan menunggu persetujuan, bukan cukup mengajukan."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Panduan penukaran kupon bazar: Kupon bernoda tetapi nomor terbaca diperiksa di daftar penjualan. Jika nomor tercatat dan belum dipakai, kupon ditandai terpakai lalu barang diserahkan. Jika nomor sudah dipakai, tahan penyerahan dan minta klarifikasi panitia. Kupon bernomor tidak terbaca dibawa ke meja bantuan dahulu. Kupon Fajar bernoda, nomor terbaca, tercatat, dan belum dipakai.",
+      "pertanyaan": "Tentukan apakah setiap penalaran tentang kupon Fajar tepat.",
+      "options": [
+        "Kupon Fajar harus ke meja bantuan hanya karena bernoda, walaupun nomornya terbaca.",
+        "Kupon Fajar masuk jalur pemeriksaan daftar, bukan otomatis jalur nomor tidak terbaca.",
+        "Barang boleh diberikan lebih dahulu karena penandaan terpakai hanya diperlukan jika nomor tidak tercatat.",
+        "Setelah hasil tercatat dan belum dipakai diperoleh, penandaan terpakai mendahului penyerahan barang."
+      ],
+      "kunci": {
+        "A": "Tidak tepat",
+        "B": "Tepat",
+        "C": "Tidak tepat",
+        "D": "Tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Noda dan keterbacaan nomor bukan kondisi yang sama.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis kondisi berlapis keterbacaan, pencatatan, dan status pemakaian untuk memilih jalur serta urutan kontrol.",
+      "pembahasan": "Noda tidak otomatis mengarahkan ke bantuan; ketidakjelasan nomorlah pemicunya. Kupon Fajar lolos pemeriksaan daftar dan belum dipakai, sehingga ditandai sebelum barang diserahkan.",
+      "option_review": [
+        "Tidak tepat; kondisi meja bantuan ialah nomor tidak terbaca.",
+        "Tepat; nomor terbaca memungkinkan pemeriksaan daftar.",
+        "Tidak tepat; penandaan wajib pada kupon yang tercatat dan belum dipakai.",
+        "Tepat; penandaan merupakan tahap pengendali sebelum penyerahan."
+      ],
+      "telaah_hots": "Keterbacaan menentukan cabang, sedangkan tercatat dan belum dipakai menentukan kelanjutan. C4 sederhana dengan integrasi kondisi berlapis, tetapi opsi D literal dan dominasi opsi eksplisit membatasi kedalaman."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SEDANG",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Petunjuk penyuntingan cerita: Penulis menanggapi komentar isi dahulu. Penyunting memeriksa tanggapan itu; jika alur cerita masih tidak konsisten, naskah kembali ke penulis. Pemeriksaan ejaan dimulai hanya jika isi dinyatakan selesai. Naskah Tio sudah mendapat komentar isi dan ejaannya sudah rapi, tetapi tanggapan terhadap masalah alur belum diperiksa penyunting.",
+      "pertanyaan": "Nilai simpulan berikut tentang posisi naskah Tio dalam prosedur.",
+      "options": [
+        "Kerapian ejaan belum membuktikan gerbang isi telah dilalui.",
+        "Naskah dapat dianggap selesai karena pemeriksaan ejaan menggantikan pemeriksaan tanggapan isi.",
+        "Tanggapan isi perlu diperiksa sebelum naskah dinyatakan siap memasuki tahap ejaan sesuai prosedur.",
+        "Naskah harus langsung dikembalikan untuk revisi alur meskipun penyunting belum menilai tanggapan Tio."
+      ],
+      "kunci": {
+        "A": "Tepat",
+        "B": "Tidak tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Bedakan belum diperiksa dan sudah dinyatakan tidak konsisten.",
+      "estimate_minutes": 2.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis status yang belum dinilai, kegagalan yang sudah terbukti, dan prasyarat tahap ejaan.",
+      "pembahasan": "Kerapian ejaan tidak mengesahkan isi. Pemeriksaan tanggapan masih wajib; baru hasil tidak konsisten memicu pengembalian. Belum diperiksa tidak sama dengan pasti gagal.",
+      "option_review": [
+        "Tepat; mutu ejaan tidak menetapkan status isi.",
+        "Tidak tepat; kedua pemeriksaan berbeda fungsi.",
+        "Tepat; persetujuan isi mendahului tahap ejaan.",
+        "Tidak tepat; pengembalian memerlukan hasil pemeriksaan bahwa alur masih tidak konsisten."
+      ],
+      "telaah_hots": "Ejaan rapi tidak memastikan isi lolos; belum diperiksa juga tidak sama dengan terbukti gagal. C4 melalui pembedaan status belum diketahui dan hasil negatif serta penolakan substitusi pemeriksaan."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Ketentuan penerbitan buletin: Data angka diverifikasi sebelum grafik dibuat. Naskah narasi boleh disunting paralel dengan verifikasi data. Penata menggabungkan grafik dan narasi setelah keduanya disetujui pembina. Jika angka berubah sesudah penggabungan, grafik dibuat ulang dan disetujui kembali; narasi hanya perlu diperiksa ulang bila mengutip angka yang berubah. Versi gabungan harus diperiksa pembina sebelum terbit. Setelah penggabungan, jumlah peserta berubah dari 72 menjadi 78 dan angka baru sudah diverifikasi. Narasi hanya menceritakan suasana dan tidak memuat jumlah peserta. Tim masih menyimpan persetujuan narasi dan grafik lama.",
+      "pertanyaan": "Rencana pemulihan paling efisien yang tetap memenuhi semua ketentuan adalah ....",
+      "options": [
+        "Memakai grafik lama karena narasi tidak mengutip jumlah, lalu langsung menerbitkan versi gabungan lama.",
+        "Mengulang penyuntingan seluruh narasi dan mengabaikan persetujuan grafik baru karena angka sudah diketahui.",
+        "Memperbarui dan meminta persetujuan grafik, mempertahankan persetujuan narasi, menggabungkan ulang, lalu meminta pemeriksaan versi gabungan sebelum terbit.",
+        "Mengganti grafik pada versi gabungan dan langsung terbit karena persetujuan grafik lama berlaku untuk semua perubahan."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Telusuri bagian yang terdampak perubahan, cakupan persetujuannya, dan gerbang produk gabungan.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi pemulihan terarah melalui dependensi data, persetujuan komponen, pengecualian narasi, dan pemeriksaan versi gabungan.",
+      "pembahasan": "Perubahan angka membatalkan kecukupan grafik lama, tetapi tidak mewajibkan pemeriksaan ulang narasi tanpa kutipan angka. Grafik baru harus disetujui, digabungkan, lalu versi gabungan diperiksa sebelum terbit.",
+      "option_review": [
+        "Grafik tetap terdampak perubahan meskipun narasi tidak mengutip angka.",
+        "Mengulang bagian tidak terdampak sambil melewatkan persetujuan komponen yang berubah.",
+        "Memperbaiki tepat bagian terdampak dan mempertahankan seluruh gerbang wajib.",
+        "Persetujuan grafik lama tidak mencakup grafik baru dan pemeriksaan gabungan tetap wajib."
+      ],
+      "telaah_hots": "Perubahan 72 menjadi 78 merambat ke grafik tetapi tidak ke narasi suasana tanpa angka. C5 memilih pemulihan selektif dan membedakan persetujuan komponen dari pemeriksaan versi gabungan."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Prosedur lomba debat: Identitas tim diverifikasi sebelum pengundian lawan. Jika anggota berubah sebelum pengundian, verifikasi identitas diulang. Jika perubahan terjadi sesudah pengundian, verifikasi diulang dan panitia memutuskan apakah undian perlu diulang. Latihan teknis boleh berjalan selama menunggu putusan, tetapi pertandingan tidak boleh dimulai sebelum keputusan panitia dan verifikasi selesai. Tim A mengganti anggota setelah pengundian. Verifikasi ulang sudah selesai, panitia belum memberi putusan. Pelatih ingin mulai pertandingan karena lawan tidak keberatan.",
+      "pertanyaan": "Keputusan yang paling dapat dipertanggungjawabkan adalah ....",
+      "options": [
+        "Lanjutkan latihan teknis, tunda pertandingan sampai putusan panitia, lalu gunakan undian lama atau ulang sesuai putusan itu.",
+        "Mulai pertandingan karena persetujuan lawan menggantikan putusan panitia.",
+        "Ulang undian secara mandiri lalu bertanding karena verifikasi sudah selesai.",
+        "Hentikan latihan teknis dan ulang seluruh pendaftaran tanpa menunggu panitia."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Pisahkan izin latihan dari izin pertandingan dan tentukan siapa berwenang atas undian.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi keputusan pada cabang perubahan sesudah undian, dua gerbang pertandingan, dan batas kewenangan tim.",
+      "pembahasan": "Verifikasi selesai baru memenuhi satu gerbang. Putusan panitia masih wajib menentukan nasib undian. Latihan tetap diizinkan selama menunggu, sedangkan persetujuan lawan bukan substitusi kewenangan panitia.",
+      "option_review": [
+        "Menjaga kegiatan yang diizinkan dan menunggu keputusan pada gerbang pertandingan.",
+        "Lawan tidak diberi kewenangan menggantikan panitia.",
+        "Tim tidak berwenang memutuskan pengundian ulang sendiri.",
+        "Menghentikan latihan dan mengulang pendaftaran tidak diperintahkan dan tidak menggantikan putusan."
+      ],
+      "telaah_hots": "Pergantian anggota sesudah undian membuka kewenangan panitia; verifikasi selesai belum menutup gerbang putusan. C5 menilai kegiatan paralel yang boleh berlanjut dan tindakan pertandingan yang masih tertahan."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Catatan perakitan jembatan mini: Rangka direkatkan lalu didiamkan sampai perekat kering. Uji beban awal dilakukan setelah kering. Jika sambungan bergeser, perbaiki sambungan, tunggu kering lagi, dan ulang uji awal. Pelat jalan dipasang hanya setelah uji awal lulus. Uji akhir dilakukan setelah pelat terpasang; jika gagal, lepaskan pelat sebelum memperbaiki rangka dan kembali ke tahap menunggu kering. Catatan kelompok: uji awal lulus → pelat terpasang → uji akhir gagal → rangka diperbaiki tanpa melepas pelat → tunggu kering → langsung uji akhir.",
+      "pertanyaan": "Audit yang paling lengkap terhadap pemulihan kelompok adalah ....",
+      "options": [
+        "Satu-satunya kesalahan ialah menunggu kering karena uji awal pernah lulus.",
+        "Tidak ada kesalahan karena kelulusan uji awal berlaku tetap setelah rangka diperbaiki.",
+        "Pelat cukup dilepas setelah uji akhir kedua, sedangkan uji awal tidak perlu diulang.",
+        "Pelat seharusnya dilepas sebelum perbaikan; setelah rangka diperbaiki dan kering, uji awal perlu lulus lagi sebelum pelat dipasang dan uji akhir diulang."
+      ],
+      "kunci": "D",
+      "categories": [],
+      "clue": "Perhatikan titik kembali setelah kegagalan akhir dan validitas hasil uji rangka sebelum diperbaiki.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis dua putaran uji bertingkat, dua pelanggaran pemulihan, dan gugurnya kecukupan hasil uji sebelum modifikasi rangka.",
+      "pembahasan": "Kegagalan akhir memerintahkan pelepasan pelat sebelum perbaikan. Kembali ke menunggu kering berarti melewati uji awal lagi, bukan melompat ke uji akhir. Kelulusan sebelum perbaikan tidak membuktikan keadaan rangka sesudahnya.",
+      "option_review": [
+        "Menunggu kering justru wajib setelah perbaikan.",
+        "Hasil lama tidak mengesahkan rangka yang telah dimodifikasi.",
+        "Pelepasan pelat terlambat dan gerbang uji awal tetap hilang.",
+        "Mencakup pelepasan sebelum perbaikan dan pengulangan kedua gerbang uji."
+      ],
+      "telaah_hots": "Kegagalan uji akhir mengharuskan pelepasan pelat dan kembali ke menunggu kering, sehingga uji awal harus dilewati lagi. C4 melacak dua pelanggaran serta membatalkan kecukupan bukti sebelum rangka dimodifikasi."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Pedoman aduan layanan: Petugas memeriksa apakah bukti dapat dibaca. Bukti tidak terbaca diminta ulang sebelum pemeriksaan isi. Bukti terbaca diperiksa kesesuaiannya dengan waktu kejadian. Jika waktu tidak sesuai, pemohon diberi kesempatan menjelaskan; keputusan baru dibuat setelah penjelasan dinilai. Aduan dapat ditutup setelah keputusan dikirim dan pemohon diberi tiga hari untuk menanggapi. Bukti Sasa mula-mula buram, lalu diganti dengan bukti jelas. Waktunya berbeda dari laporan. Petugas langsung menolak dan menutup aduan karena menganggap dua kali masalah membuktikan aduan tidak sah.",
+      "pertanyaan": "Perbaikan yang tepat atas dua lompatan prosedur petugas adalah ....",
+      "options": [
+        "Meminta bukti buram lagi dan menolak tanpa penjelasan karena penggantian bukti tidak diperbolehkan.",
+        "Membuka kembali aduan untuk kesempatan penjelasan dan penilaiannya, lalu mengirim keputusan serta memberi masa tanggapan sebelum penutupan.",
+        "Mempertahankan penolakan tetapi menunda pengiriman keputusan sampai tiga hari setelah aduan ditutup.",
+        "Menutup aduan sekarang dan menilai penjelasan hanya jika Sasa mengirim aduan baru."
+      ],
+      "kunci": "B",
+      "categories": [],
+      "clue": "Bedakan masalah keterbacaan yang sudah selesai dari ketidaksesuaian waktu yang masih harus dinilai.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi pemulihan dua gerbang yang dilompati: penilaian penjelasan sebelum keputusan dan kesempatan tanggapan sebelum penutupan.",
+      "pembahasan": "Bukti pengganti menyelesaikan masalah keterbacaan. Perbedaan waktu membuka cabang penjelasan, bukan penolakan otomatis. Setelah penilaian dan keputusan dikirim, masa tanggapan tetap wajib sebelum penutupan.",
+      "option_review": [
+        "Menghidupkan kembali masalah yang sudah selesai dan menghapus hak penjelasan.",
+        "Memulihkan penilaian pra-keputusan serta tahap komunikasi dan tanggapan pra-penutupan.",
+        "Membalik urutan pengiriman keputusan dan penutupan; penilaian penjelasan juga hilang.",
+        "Mewajibkan aduan baru tidak ada dalam pedoman dan tidak memulihkan gerbang yang dilompati."
+      ],
+      "telaah_hots": "Bukti buram sudah diganti, tetapi perbedaan waktu belum dinilai melalui penjelasan. C5 memilih pemulihan dua lompatan: keputusan prematur serta penutupan tanpa kesempatan tanggapan tiga hari."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Rencana dokumenter kampung: Peta lokasi diverifikasi tetua sebelum tim mengambil gambar lokasi. Narasi sejarah diperiksa sejarawan sebelum pengisi suara merekamnya. Gambar dan rekaman narasi boleh dikerjakan paralel setelah prasyarat masing-masing terpenuhi. Penyunting menyatukan keduanya, lalu meminta peninjauan warga sebelum publikasi. Peta sudah disetujui; narasi belum. Hujan diperkirakan turun besok sehingga waktu pengambilan gambar hari ini sangat terbatas.",
+      "pertanyaan": "Strategi yang paling menjaga ketentuan sekaligus memanfaatkan kesempatan hari ini adalah ....",
+      "options": [
+        "Merekam narasi sementara dan memublikasikannya bersama gambar tanpa peninjauan warga.",
+        "Menunda pengambilan gambar sampai narasi disetujui karena semua tahap harus berjalan tunggal.",
+        "Mengambil gambar lokasi hari ini sambil menunggu pemeriksaan narasi; rekam suara setelah narasi disetujui, lalu satukan dan ajukan peninjauan warga.",
+        "Mengambil gambar hari ini dan menghapus pemeriksaan narasi agar dua cabang selesai bersamaan."
+      ],
+      "kunci": "C",
+      "categories": [],
+      "clue": "Tentukan prasyarat mana yang khusus untuk tiap cabang dan gerbang mana yang berlaku untuk hasil gabungan.",
+      "estimate_minutes": 3,
+      "cognitive_level": "C5",
+      "bukti_hots": "Mengevaluasi strategi jadwal pada kendala cuaca tanpa menambah ketergantungan palsu atau menghapus validasi komponen dan produk.",
+      "pembahasan": "Cabang gambar sudah boleh berjalan karena peta disetujui, sehingga kesempatan cuaca dapat digunakan. Narasi tetap menunggu pemeriksaan, dan hasil gabungan wajib ditinjau warga sebelum publikasi.",
+      "option_review": [
+        "Melanggar prasyarat rekaman narasi dan gerbang peninjauan warga.",
+        "Menambah ketergantungan gambar pada narasi yang tidak ditetapkan.",
+        "Mengoptimalkan cabang yang siap sambil menjaga seluruh gerbang berikutnya.",
+        "Tekanan waktu tidak menggugurkan pemeriksaan narasi."
+      ],
+      "telaah_hots": "Peta disetujui membuka cabang pengambilan gambar hari ini; narasi belum disetujui tetap menahan rekaman suara. C5 mengevaluasi penggunaan jendela cuaca tanpa menambahkan ketergantungan palsu atau menghapus peninjauan warga."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PG_TUNGGAL",
+      "stimulus": "Aturan revisi peta akses sekolah: Rute diukur sebelum garis peta digambar. Ikon fasilitas boleh dirancang paralel. Uji jalan memakai peta yang garis dan ikonnya sudah lengkap. Jika peserta salah arah karena garis, ukur ulang bagian terkait lalu gambar ulang garis dan ulangi uji jalan. Jika salah karena ikon, revisi ikon lalu ulangi uji tanpa pengukuran ulang. Peta dicetak massal setelah uji tanpa kesalahan. Pada uji pertama, peserta salah karena ikon tangga menyerupai toilet. Tim memperbaiki ikon. Sebelum uji kedua, akses halaman juga dipindahkan sehingga panjang satu ruas berubah.",
+      "pertanyaan": "Tindak lanjut yang tepat terhadap gabungan dua perubahan tersebut adalah ....",
+      "options": [
+        "Ukur ulang ruas akses yang berubah dan perbarui garisnya, pertahankan perbaikan ikon, lalu uji jalan versi lengkap sebelum cetak massal.",
+        "Langsung uji ikon saja karena penyebab kesalahan pertama bukan garis, tanpa memperbarui ruas baru.",
+        "Cetak massal karena revisi ikon menyelesaikan kesalahan uji pertama dan perubahan akses belum pernah diuji.",
+        "Ukur ulang seluruh fasilitas tetapi hapus ikon agar tak ada lagi kesalahan ikon."
+      ],
+      "kunci": "A",
+      "categories": [],
+      "clue": "Penyebab kesalahan pertama tidak membatasi dampak perubahan baru yang muncul sesudahnya.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis dua sumber perubahan pada komponen berbeda dan menggabungkan jalur pemulihannya sebelum validasi versi lengkap.",
+      "pembahasan": "Revisi ikon tepat untuk kesalahan awal. Namun perubahan panjang ruas membuat garis lama tidak lagi bersandar pada ukuran terbaru. Ruas terkait harus diukur dan digambar ulang, kemudian versi lengkap diuji sebelum cetak.",
+      "option_review": [
+        "Menangani kedua komponen terdampak dan mempertahankan gerbang uji final.",
+        "Mengabaikan perubahan akses yang terjadi setelah diagnosis pertama.",
+        "Ketiadaan uji perubahan baru bukan bukti kelulusan.",
+        "Pengukuran seluruh fasilitas berlebihan dan menghapus ikon melanggar syarat peta lengkap."
+      ],
+      "telaah_hots": "Revisi ikon menjawab kesalahan pertama, tetapi perubahan ruas baru berdampak terpisah pada garis. C4 mengintegrasikan dua perubahan lintas waktu dan mempertahankan uji versi lengkap tanpa mengukur semua fasilitas."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "Pedoman pengelolaan kesaksian sejarah: Identitas sumber dicatat sebelum wawancara. Sesudah transkrip selesai, sumber memeriksa ketepatan kutipan. Kutipan dikoreksi jika sumber menemukan salah dengar. Izin publikasi diminta atas kutipan akhir yang sudah tepat, bukan seluruh rekaman. Kutipan anonim juga membutuhkan izin; identitasnya disimpan terpisah dan tidak dicetak. Tim sudah menerima koreksi kutipan serta permintaan anonim, tetapi baru memiliki persetujuan pemeriksaan transkrip, belum izin publikasi.",
+      "pertanyaan": "Pilih semua tindakan yang diperlukan agar kutipan dapat diterbitkan sesuai pedoman.",
+      "options": [
+        "Memasukkan koreksi sumber agar kutipan akhir tidak mempertahankan salah dengar.",
+        "Meminta izin publikasi atas kutipan akhir meskipun sumber meminta anonim.",
+        "Menyimpan catatan identitas terpisah dan tidak mencetak identitas pada kutipan anonim.",
+        "Menganggap persetujuan pemeriksaan transkrip sebagai izin menerbitkan seluruh rekaman."
+      ],
+      "kunci": "A,B,C",
+      "categories": [],
+      "clue": "Pisahkan ketepatan isi, izin publikasi, dan perlindungan identitas.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis keterkaitan versi kutipan, cakupan izin publikasi dan perlindungan identitas; bukan evaluasi strategi yang bersaing.",
+      "pembahasan": "Koreksi membentuk kutipan akhir yang tepat. Izin publikasi masih harus diperoleh atas versi itu, termasuk jika anonim. Anonimitas mengubah penyajian dan penyimpanan identitas, bukan menghapus pencatatan atau izin.",
+      "option_review": [
+        "Benar; koreksi sumber harus tercermin pada kutipan akhir.",
+        "Benar; anonimitas tidak mengecualikan syarat izin publikasi.",
+        "Benar; identitas tetap dicatat tetapi dipisahkan dan tidak dicetak.",
+        "Salah; ketepatan transkrip berbeda dari izin publikasi, yang cakupannya kutipan akhir."
+      ],
+      "telaah_hots": "Koreksi menentukan versi kutipan, izin menentukan hak publikasi, anonimitas menentukan perlakuan identitas. C4 lebih tepat daripada C5 lama: opsi terutama menguji hubungan cakupan tiga ketentuan, belum membandingkan mutu strategi alternatif."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PGK_MA",
+      "stimulus": "SOP penerimaan karya digital: Pemeriksaan format dilakukan lebih dahulu. Berkas yang salah format dikembalikan sebelum dinilai isinya. Berkas berformat benar diperiksa atribusi sumbernya; atribusi kurang harus diperbaiki dan diperiksa ulang sebelum penilaian isi. Jika revisi atribusi mengubah berkas dari gambar menjadi video, pemeriksaan kembali dimulai dari format. Karya Danu awalnya lolos format gambar, tetapi atribusinya kurang. Danu menambahkan atribusi dan mengubah karya menjadi video. Petugas langsung memberi nilai isi karena format gambar sebelumnya sudah lolos.",
+      "pertanyaan": "Pilih semua simpulan audit yang benar.",
+      "options": [
+        "Penambahan atribusi menghapus kebutuhan pemeriksaan ulang karena tindakan memperbaiki sama dengan hasil dinyatakan lengkap.",
+        "Perubahan jenis berkas mengharuskan pemeriksaan format video sebelum alur diteruskan.",
+        "Kelulusan format gambar berlaku otomatis untuk video yang berasal dari karya sama.",
+        "Setelah format baru lolos, atribusi versi video tetap harus diperiksa sebelum isi dinilai."
+      ],
+      "kunci": "B,D",
+      "categories": [],
+      "clue": "Telusuri gerbang yang harus diulang ketika jenis produk berubah.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis perubahan jenis berkas yang mereset alur serta membedakan hasil lolos versi lama dari kelulusan versi baru.",
+      "pembahasan": "Perubahan gambar ke video mengaktifkan aturan mulai lagi dari format. Sesudah format video lolos, atribusi versi baru diperiksa; penilaian isi tidak dapat bertumpu pada kelulusan gambar atau klaim perbaikan saja.",
+      "option_review": [
+        "Salah; tindakan menambah belum membuktikan hasil atribusi lengkap dan benar.",
+        "Benar; perubahan jenis berkas memicu pemeriksaan format dari awal.",
+        "Salah; kelulusan terikat pada bentuk berkas yang diperiksa.",
+        "Benar; gerbang atribusi tetap berada di antara format dan isi."
+      ],
+      "telaah_hots": "Gambar berubah menjadi video sehingga kelulusan format lama tidak dapat diwariskan. C4 melacak reset ke format dan pengulangan atribusi sebelum isi; memperbaiki belum sama dengan lolos."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Prosedur pengesahan jadwal festival: Periksa benturan waktu antarpentas dan ketersediaan ruang secara terpisah. Rancangan boleh dikirim ke kepala sekolah setelah kedua pemeriksaan lolos. Jika kepala sekolah meminta perubahan jam, pemeriksaan benturan diulang; ketersediaan ruang juga diulang hanya bila jam baru berada di luar rentang pemesanan ruang. Jadwal dipublikasikan setelah versi perubahan disahkan kepala sekolah. Jadwal semula lolos kedua pemeriksaan. Kepala sekolah kemudian meminta pentas tari maju dari pukul 10.00 ke 09.00; durasi pentas tari tetap tiga puluh menit dan ruang sudah dipesan pukul 08.00–12.00. Versi perubahan belum diperiksa lagi.",
+      "pertanyaan": "Tentukan ketepatan simpulan tentang tindak lanjut jadwal tersebut.",
+      "options": [
+        "Pemeriksaan benturan perlu diulang walaupun ruang masih tersedia dalam rentang pemesanan.",
+        "Pemeriksaan ruang tidak wajib diulang pada perubahan ini karena jam baru masih di dalam rentang yang dipesan.",
+        "Sesudah pemeriksaan ulang yang diwajibkan lolos, versi perubahan tetap perlu disahkan sebelum dipublikasikan.",
+        "Permintaan perubahan jam oleh kepala sekolah otomatis merupakan pengesahan versi perubahan sehingga jadwal boleh langsung dipublikasikan."
+      ],
+      "kunci": {
+        "A": "Tepat",
+        "B": "Tepat",
+        "C": "Tepat",
+        "D": "Tidak tepat"
+      },
+      "categories": [
+        "Tepat",
+        "Tidak tepat"
+      ],
+      "clue": "Bedakan permintaan perubahan, pemeriksaan dampaknya, dan pengesahan versi hasil perubahan.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis pemicu pemeriksaan ulang yang berbeda bagi dua cabang dan menjaga pengesahan versi setelah perubahan.",
+      "pembahasan": "Perubahan jam memicu pemeriksaan benturan. Pentas baru berlangsung 09.00–09.30, seluruhnya dalam pemesanan 08.00–12.00, sehingga pemeriksaan ruang tidak wajib diulang. Permintaan perubahan tetap bukan pengesahan versi akhir.",
+      "option_review": [
+        "Tepat; benturan antarpentas dapat berubah walaupun ruang tersedia.",
+        "Tepat; syarat pemicu pemeriksaan ruang ulang tidak terjadi.",
+        "Tepat; hasil perubahan masih melewati gerbang pengesahan.",
+        "Tidak tepat; instruksi merevisi bukan pengesahan jadwal yang sudah direvisi dan diperiksa."
+      ],
+      "telaah_hots": "Pentas baru 09.00–09.30 berada dalam 08.00–12.00 sehingga pemeriksaan ruang tidak terpicu, tetapi benturan tetap harus diperiksa. C4 seleksi dampak perubahan dan pembedaan permintaan dengan pengesahan; penambahan durasi audit lama sudah memadai."
+    },
+    {
+      "theme": "Menemukan informasi",
+      "topic": "Urutan dan langkah",
+      "difficulty": "SULIT",
+      "question_type": "PGK_KATEGORI",
+      "stimulus": "Pedoman penerbitan antologi: Naskah dinilai tanpa nama penulis. Sekretaris menyimpan daftar penghubung nama dan nomor naskah. Setelah pilihan naskah disahkan juri, sekretaris menghubungi penulis untuk izin terbit. Jika penulis menolak, naskah cadangan berikutnya dinilai dan disahkan juri sebelum penulisnya dihubungi. Penyuntingan bahasa hanya dimulai pada naskah berizin. Cetak dimulai setelah semua naskah dalam susunan akhir selesai disunting. Seorang penulis terpilih menolak. Panitia ingin segera mengisi tempat kosong karena jadwal cetak dekat.",
+      "pertanyaan": "Nilai kelayakan setiap usul percepatan berdasarkan pedoman.",
+      "options": [
+        "Menghubungi penulis cadangan untuk izin sebelum naskahnya dinilai dan disahkan agar antrean lebih cepat.",
+        "Menyunting bahasa naskah cadangan sambil menunggu izin karena penyuntingan bukan pencetakan.",
+        "Meminta juri menilai dan mengesahkan naskah cadangan tanpa nama, kemudian meminta izin dan menyunting hanya jika izin diperoleh.",
+        "Mencetak susunan akhir ketika satu naskah pengganti masih disunting, asalkan naskah lain sudah selesai."
+      ],
+      "kunci": {
+        "A": "Tidak layak",
+        "B": "Tidak layak",
+        "C": "Layak",
+        "D": "Tidak layak"
+      },
+      "categories": [
+        "Layak",
+        "Tidak layak"
+      ],
+      "clue": "Tekanan waktu tidak otomatis mengubah gerbang penilaian, izin, dan kelengkapan susunan akhir.",
+      "estimate_minutes": 3.5,
+      "cognitive_level": "C4",
+      "bukti_hots": "Menganalisis prasyarat pada jalur penggantian naskah dan syarat semua naskah akhir selesai; tidak diklaim C5 hanya karena mengategorikan usul.",
+      "pembahasan": "Penolakan mengaktifkan pemilihan cadangan melalui juri lebih dahulu, lalu izin, lalu penyuntingan. Anonimitas tetap berlaku saat penilaian. Pencetakan menunggu seluruh susunan akhir selesai disunting, termasuk pengganti.",
+      "option_review": [
+        "Tidak layak; kontak izin mendahului penilaian dan pengesahan cadangan.",
+        "Tidak layak; izin adalah prasyarat penyuntingan, bukan hanya pencetakan.",
+        "Layak; memulihkan tempat kosong melalui seluruh gerbang dengan anonimitas penilaian.",
+        "Tidak layak; satu naskah belum selesai berarti syarat semua belum terpenuhi."
+      ],
+      "telaah_hots": "Penolakan penulis memicu alur cadangan yang tetap anonim, disahkan, diizinkan lalu disunting. C4 lebih proporsional daripada C5 lama: sebagian besar opsi menguji pelompatan prasyarat eksplisit; tidak ada optimasi alternatif yang sungguh dibandingkan."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 121,
+      "telaah_hots": "Kata lalu menempatkan pelubangan tepat sesudah pengguntingan; ikatan pita berada paling akhir. C2 literal, layak untuk mudah dan tidak diklaim HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mengikat ujung pita.",
+          "bukti": "Ikatan pita baru setelah pita dimasukkan, bukan langsung setelah gunting.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Melubangi bagian atas karton.",
+          "bukti": "Kata lalu menghubungkan gunting dengan melubangi.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Menggambar pola baru.",
+          "bukti": "Pola sudah dibuat sebelum pengguntingan; pola baru tidak diperintahkan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Memasukkan pita ke lubang.",
+          "bukti": "Memasukkan pita memerlukan lubang yang dibuat lebih dahulu.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 122,
+      "telaah_hots": "Pernyataan Raka sudah dicatat hanya memerlukan penerapan transisi pencatatan ke pengambilan helm. C3 rutin; mengambil helm belum berarti boleh membawa sepeda.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Membawa sepeda keluar.",
+          "bukti": "Hak membawa sepeda menunggu tali helm terpasang.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Memilih ukuran sepeda lagi.",
+          "bukti": "Pemilihan ukuran sudah berada di hulu pencatatan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Menyerahkan kartu untuk kedua kalinya.",
+          "bukti": "Petunjuk hanya menyebut satu kali menunjukkan kartu.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengambil helm.",
+          "bukti": "Sesudah nomor dicatat, petugas memerintahkan ambil helm.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 123,
+      "telaah_hots": "Angkat kertas, lalu tulis nama merupakan hubungan waktu langsung. C2; tidak ada diagnosis proses atau penilaian alternatif.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Setelah kertas diangkat dari daun.",
+          "bukti": "Kalimat akhir mengurutkan angkat kertas lalu tulis nama.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Sebelum daun diletakkan.",
+          "bukti": "Daun diletakkan sebelum penggosokan, jauh sebelum penamaan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Saat krayon mulai digosokkan.",
+          "bukti": "Saat mulai menggosok, cetakan belum selesai.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Sebelum tulang daun tampak.",
+          "bukti": "Tulang daun harus tampak sebelum kertas diangkat dan diberi nama.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 124,
+      "telaah_hots": "Lengan terlalu pendek dipadankan langsung dengan syarat ukuran tidak pas. C3 satu cabang eksplisit; non-HOTS tetap dapat dipertahankan pada mudah.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Langsung menandatangani bukti peminjaman.",
+          "bukti": "Bukti ditandatangani pada cabang ukuran pas, bukan lengan pendek.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Mengubah ukuran kostum sendiri.",
+          "bukti": "Teks memilih penukaran melalui penjaga, bukan modifikasi sendiri.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mengembalikan kostum kepada penjaga untuk ditukar.",
+          "bukti": "Lengan pendek memenuhi kondisi tidak pas yang memicu penukaran.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Membawa pulang kostum sebelum melapor.",
+          "bukti": "Petunjuk meminta pengembalian kepada penjaga, bukan dibawa pulang.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 125,
+      "telaah_hots": "Dengarkan ulang mendahului kirim secara eksplisit, sedangkan balasan menunggu daftar putar. C2 pemahaman urutan, bukan evaluasi mutu rekaman.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Menunggu pesan masuk daftar putar.",
+          "bukti": "Daftar putar adalah urusan sesudah pesan dikirim.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Mendengarkan ulang rekamannya.",
+          "bukti": "Perintah dengarkan ulang diikuti kemudian kirim.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Meminta balasan penyiar terlebih dahulu.",
+          "bukti": "Balasan penyiar berada sesudah pesan masuk daftar putar.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Menambah durasi hingga satu menit.",
+          "bukti": "Durasi satu menit melebihi maksimum dua puluh detik.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 126,
+      "telaah_hots": "Dina selesai menggambar sehingga tinggal mengikuti perintah mencocokkan kartu. C3 penerapan langsung; larangan menatap matahari bukan alasan menyebutnya HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mencatat lokasi untuk pertama kali.",
+          "bukti": "Lokasi dicatat sebelum pengamatan, bukan sesudah menggambar.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Langsung menutup lembar kerja tanpa nama jenis.",
+          "bukti": "Nama jenis masih merupakan kewajiban terakhir.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mengulang pengamatan dengan menatap matahari.",
+          "bukti": "Pengamatan secara eksplisit melarang menatap matahari.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mencocokkan gambar dengan kartu jenis awan.",
+          "bukti": "Di antara gambar dan nama jenis terdapat pencocokan kartu.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 127,
+      "telaah_hots": "Hubungan buka–potong serta lipat–rekat tertulis langsung. Memilih dua jawaban tidak menaikkan proses C2 menjadi analisis.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Buku dibuka di atas lembar sampul sebelum kelebihannya dipotong.",
+          "bukti": "Buku dibuka pada lembar sebelum kelebihan sampul dipotong.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Nama ditulis sebelum tepi sampul dilipat.",
+          "bukti": "Penamaan menunggu semua lipatan melekat, bukan sebelum dilipat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tepi dilipat sebelum direkatkan dengan selotip.",
+          "bukti": "Perintah lipat mendahului rekatkan dengan selotip.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Seluruh tepi dipotong habis sebelum buku diletakkan.",
+          "bukti": "Tepi dua jari harus tersisa; tidak dipotong seluruhnya.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 128,
+      "telaah_hots": "Tiga kegiatan B/C/D semuanya muncul setelah penulisan tujuan. C2 mengidentifikasi rentang urutan; banyaknya jawaban bukan bukti HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Menulis tujuan untuk pertama kali.",
+          "bukti": "Menulis tujuan adalah batas awal yang sudah selesai, bukan langkah sesudahnya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Membuat panah di bawah tulisan.",
+          "bukti": "Panah dibuat setelah tulisan tujuan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Memasukkan kertas ke kantong bening.",
+          "bukti": "Kantong dipakai setelah tulisan serta panah dibuat.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Memeriksa keterbacaan dari kejauhan.",
+          "bukti": "Pemeriksaan dari jauh berada setelah penempelan pada papan.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 129,
+      "telaah_hots": "Urutan loker–lembar–pengarahan–koleksi cukup dibandingkan secara literal. C2 meski formatnya kategori.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tas dititipkan sebelum lembar pengamatan diambil.",
+          "bukti": "Loker disebut sebelum meja pemandu.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pengarahan diikuti setelah lembar pengamatan diambil.",
+          "bukti": "Ambil lembar mendahului ikuti pengarahan.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "C",
+          "teks": "Ruang koleksi dimasuki setelah pengarahan selesai.",
+          "bukti": "Selesainya pengarahan menjadi prasyarat masuk koleksi.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "D",
+          "teks": "Lembar pengamatan diambil sebelum tas dititipkan.",
+          "bukti": "Opsi membalik hubungan loker dengan lembar.",
+          "putusan": "Tidak sesuai"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 130,
+      "telaah_hots": "Posisi Sari setelah mencuci langsung mengaktifkan membelah. C3 rutin; pengecoh melompati urutan yang tersedia.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Memeras jeruk yang belum dibelah.",
+          "bukti": "Peras harus didahului belah menurut resep.",
+          "putusan": "Tidak sesuai"
+        },
+        {
+          "opsi": "B",
+          "teks": "Membelah jeruk yang sudah dicuci.",
+          "bukti": "Sari selesai cuci dan belum belah; inilah transisi langsung.",
+          "putusan": "Sesuai"
+        },
+        {
+          "opsi": "C",
+          "teks": "Memasukkan es sebelum jeruk dibelah.",
+          "bukti": "Es dinyatakan tahap paling akhir, bukan setelah mencuci.",
+          "putusan": "Tidak sesuai"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengaduk air sebelum sari jeruk diperoleh.",
+          "bukti": "Air dan aduk baru setelah sari jeruk diperas.",
+          "putusan": "Tidak sesuai"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 131,
+      "telaah_hots": "Teks sudah ditata, tetapi persetujuan foto yang tertahan memblokir keterangan dan selanjutnya cetak. C4 karena perlu menelusuri dampak lintas dua cabang, bukan menganggap selesainya teks cukup.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Tepat, karena teks selesai berarti seluruh syarat cetak telah terpenuhi.",
+          "bukti": "Tata letak saja belum memenuhi syarat keterangan selesai.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tidak tepat, karena memilih foto wajib menunggu tata letak selesai.",
+          "bukti": "Pemilihan foto boleh paralel saat teks diperiksa.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak tepat, karena keterangan foto masih terhambat persetujuan sehingga syarat cetak belum lengkap.",
+          "bukti": "Persetujuan tertunda memblokir keterangan yang menjadi syarat cetak.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tepat, karena persetujuan foto hanya dibutuhkan setelah pratinjau dicetak.",
+          "bukti": "Persetujuan foto mendahului keterangan, bukan mengikuti cetak.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 132,
+      "telaah_hots": "Versi awal cukup memulihkan satu tahap eksplisit Lala sehingga klaim C4 lemah. Versi final membandingkan verifikasi yang hilang pada Lala dengan pendaftaran yang salah dipaksakan pada Riko; diagnosis tahap wajib versus tahap cabang memberi tuntutan C4.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Lala ke verifikasi memakai nomor yang ada; Riko kembali menunggu perawat tanpa diwajibkan mendaftar.",
+          "bukti": "Nomor Lala masih berlaku; Riko sudah verifikasi melalui jalur surat.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Keduanya mendaftar ulang agar mempunyai nomor berkas yang baru.",
+          "bukti": "Pengulangan pendaftaran tidak memulihkan verifikasi Lala dan tidak wajib bagi Riko.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Lala mencari surat rujukan; Riko mengulang verifikasi setelah mendaftar.",
+          "bukti": "Jalur tanpa surat sah dan verifikasi Riko sudah lolos.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Keduanya langsung menunggu karena nomor berkas dan surat selalu menggantikan verifikasi.",
+          "bukti": "Lala belum verifikasi; nomor tidak menggantikan simpul wajib itu.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: mengganti diagnosis satu langkah Lala dengan perbandingan dua jalur Lala–Riko; memperjelas masa berlaku nomor; menyelaraskan pertanyaan, empat opsi, pembahasan, ulasan opsi dan petunjuk. Kunci A tetap.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 133,
+      "telaah_hots": "Dalam jadwal usulan, kursi sudah mendahului pintu tetapi uji belum. Menilai pertukaran minimal sekaligus keberhasilan uji mempertahankan dua kendala; C5 terbatas pada evaluasi revisi, bukan kesulitan empiris.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Menukar sambung kabel dengan tata kursi saja.",
+          "bukti": "Tukar kabel dan kursi masih meninggalkan pintu sebelum uji.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Menghapus uji mikrofon karena kabel sudah tersambung.",
+          "bukti": "Sambungan kabel bukan bukti keberhasilan mikrofon.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Memindahkan tata kursi ke sesudah pintu dibuka.",
+          "bukti": "Memindahkan kursi setelah pintu menambah pelanggaran kesiapan kursi.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Menukar posisi buka pintu dengan uji mikrofon dan membuka pintu hanya jika uji berhasil.",
+          "bukti": "Pertukaran membuat kabel–kursi–uji berhasil–pintu, memenuhi dua syarat pintu.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 134,
+      "telaah_hots": "Pada versi awal nomor terlalu dini dapat ditemukan dari satu larangan. Versi final menguji inferensi terbalik nomor→lengkap pada P dan penerimaan→lolos pada Q. Memisahkan dua status bukti menghasilkan analisis C4.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "P boleh dipindahkan karena nomor arsip membuktikan lampiran lengkap; Q harus dicatat dari awal.",
+          "bukti": "Nomor P diberikan saat belum lengkap; pencatatan Q sudah sah.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "P mendapat nomor sebelum syarat terpenuhi, sedangkan Q belum memiliki hasil pemeriksaan kelengkapan; keduanya belum layak dipindahkan.",
+          "bukti": "P diketahui melanggar syarat; Q baru menerima berkas dan belum diperiksa.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Q boleh langsung dipindahkan karena penerimaan pelengkap selalu berarti seluruh lampiran lengkap; P cukup meminta pelengkap.",
+          "bukti": "Menerima pelengkap bukan hasil pemeriksaan semua lampiran lengkap.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Keduanya harus diberi nomor baru tanpa pemeriksaan karena pengirim dan tanggal sudah dicatat.",
+          "bukti": "Pengirim dan tanggal tidak menggantikan pemeriksaan lampiran.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: memperkuat penerapan aturan tunggal menjadi diagnosis dua surat dengan bukti status berbeda; memperbarui seluruh komponen penilaian. Kunci B tetap.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 135,
+      "telaah_hots": "Satu dari empat penjelasan keliru menggagalkan syarat semua. Evaluasi C5 terletak pada alasan mengapa revisi dan pemeriksaan pemahaman mendahului angket, bukan sekadar pengenalan kata semua; pengecoh mengeluarkan pemain masih relatif lemah.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Angket boleh dibagikan karena tiga pemain sudah menjelaskan dengan benar.",
+          "bukti": "Syarat semua tidak dipenuhi tiga pemain dari empat.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pemain yang salah harus dikeluarkan agar semua jawaban tersisa benar.",
+          "bukti": "Prosedur mewajibkan revisi dan latihan, bukan mengeluarkan peserta.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Angket ditunda; aturan diperbaiki dan latihan diulang untuk memastikan kesenangan dinilai setelah aturan dipahami semua pemain.",
+          "bukti": "Menunda angket menjaga agar penilaian dilakukan setelah pemahaman seluruh pemain benar.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Latihan cukup diulang tanpa memperbaiki redaksi karena angket tidak berkaitan dengan pemahaman.",
+          "bukti": "Teks secara eksplisit memerintahkan perbaikan redaksi saat ada penjelasan salah.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 136,
+      "telaah_hots": "Izin rekam berlaku untuk tindakan merekam, bukan materi kutipan yang diterbitkan. C4 minimum berupa pembandingan objek dan cakupan dua persetujuan; beberapa pengecoh membalik urutan terlalu terang sehingga berpotensi memudahkan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Izin merekam dan persetujuan kutipan merupakan dua gerbang berbeda; kutipan masih harus dikirim untuk disetujui sebelum terbit.",
+          "bukti": "Izin untuk merekam berbeda objek dengan persetujuan materi yang diterbitkan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Daftar pertanyaan harus dibuat setelah transkrip selesai.",
+          "bukti": "Pertanyaan boleh disusun sambil menunggu izin sebelum wawancara.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Transkrip seharusnya diterbitkan sebelum kutipan dikirim.",
+          "bukti": "Terbit harus mengikuti persetujuan kutipan, bukan mendahuluinya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Izin rekam baru boleh diminta setelah wawancara selesai.",
+          "bukti": "Izin harus diperoleh sebelum perekaman dimulai.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 137,
+      "telaah_hots": "Versi awal menyebut pemeriksaan ulang secara langsung sehingga jawaban dapat diambil tanpa analisis. Versi final membandingkan P dan Q untuk menolak penyamaan semua langkah sebagai wajib; C4 membedakan penghilangan tahap sah dan pelanggaran.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kedua paket salah karena setiap benih wajib dijemur sebelum ditimbang.",
+          "bukti": "Penjemuran hanya berlaku jika lembap, bukan untuk Q yang kering.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "P benar karena sudah dijemur; Q salah karena belum melalui penjemuran.",
+          "bukti": "P belum punya hasil pemeriksaan pascajemur; Q justru sudah dinyatakan kering.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kedua paket benar karena penimbangan menghapus kebutuhan mengetahui kekeringan.",
+          "bukti": "Timbang berada di hilir kondisi kering dan tidak membuktikan kondisi itu.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "P melewati pemeriksaan hasil penjemuran yang wajib, sedangkan Q sah langsung ditimbang karena sudah dinyatakan kering.",
+          "bukti": "P kehilangan gerbang verifikasi, sedangkan Q sah mengambil jalur langsung.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: mengganti pengambilan tahap ulang eksplisit dengan audit dua jejak P–Q dan kekeliruan penyamarataan prosedur. Seluruh opsi dan penjelasan disinkronkan; kunci D tetap.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 138,
+      "telaah_hots": "Kotak memenuhi syarat khusus karya rapuh, sedangkan pencatatan berlaku pada semua karya. C4 sederhana melalui pembedaan dua lingkup kewajiban; bukan C5 hanya karena pertanyaan memakai kata analisis.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Seluruh prosedur benar karena kotak menggantikan pencatatan.",
+          "bukti": "Tidak ada ketentuan yang menyatakan kotak menggantikan meja penerimaan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Perlindungan memenuhi syarat karya rapuh, tetapi pencatatan bersama tetap terlewat sebelum pemasangan.",
+          "bukti": "Model rapuh terlindung, tetapi kata semua tetap mewajibkan pencatatan sebelum pasang.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kesalahannya hanya memakai kotak, sebab semua karya wajib tanpa kotak.",
+          "bukti": "Karya rapuh justru wajib dilindungi dalam kotak.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pencatatan hanya wajib bagi karya yang tidak rapuh.",
+          "bukti": "Pencatatan berlaku semua karya, bukan hanya karya tidak rapuh.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 139,
+      "telaah_hots": "Revisi Rani menghapus baik pemeriksaan hasil maupun cabang gagal. C5 menilai dampak pemadatan redaksi terhadap kemungkinan hasil, bukan mengulang langkah cetak.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Layak karena menekan Kirim selalu berarti pendaftaran berhasil.",
+          "bukti": "Panduan mengakui kemungkinan layar Gagal setelah Kirim.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Layak karena perbaikan data dapat dilakukan setelah mencetak bukti gagal.",
+          "bukti": "Cetak hanya diperintahkan untuk Berhasil, bukan bukti gagal.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tidak layak karena menghapus pemeriksaan hasil dan jalur perbaikan sehingga kiriman gagal bisa diperlakukan sebagai selesai.",
+          "bukti": "Revisi menghilangkan pembeda hasil serta perbaikan dan kirim ulang.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Tidak layak karena data peserta seharusnya diisi setelah surat diunggah.",
+          "bukti": "Data sebelum unggah sesuai draf; ini tidak mengkritik perubahan Rani.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 140,
+      "telaah_hots": "Volume memengaruhi keras rekaman, tetapi bukti suara bertumpuk menunjuk koordinasi pergantian. Menautkan sumber masalah, perbaikan tanda, dan bukti rekam baru mendukung C4; pengecoh masih mudah disingkirkan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mengecilkan volume tidak memperbaiki tanda pergantian atau membuktikan latihan baru bebas tumpang tindih; keduanya perlu merevisi lalu merekam ulang.",
+          "bukti": "Mengurangi keras suara tidak mengubah waktu masuk dua pembaca yang bertumpuk.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Mereka harus menghapus semua jeda karena jeda menyebabkan pergantian suara.",
+          "bukti": "Panduan meminta revisi pergantian, bukan menghapus seluruh jeda.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Rekaman lama harus dikirim sebelum revisi agar menjadi hasil akhir.",
+          "bukti": "Rekaman lama yang masih bertumpuk bukan hasil pemulihan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pergantian suara tidak perlu disepakati jika volume sudah kecil.",
+          "bukti": "Kesepakatan pergantian tetap mendahului rekam, tidak bergantung volume.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 141,
+      "telaah_hots": "Versi awal hampir menyalin cabang nomor cocok–komponen kurang. Versi final menuntut pemetaan dua kombinasi berlawanan pada Arman dan Bima serta penolakan gagasan satu hasil lolos cukup; C4 substantif.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Klarifikasi identitas Arman saja dan tutup pengembalian Bima karena komponennya lengkap.",
+          "bukti": "Arman tidak bermasalah identitas; Bima justru belum lolos identitas.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tutup keduanya karena satu pemeriksaan yang lolos cukup menggantikan pemeriksaan lain.",
+          "bukti": "Penutupan membutuhkan kedua syarat, bukan salah satunya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tukar nomor kedua alat agar catatan tampak cocok, lalu catat hanya kekurangan Arman.",
+          "bukti": "Menukar nomor catatan tidak memastikan alat yang sebenarnya dikembalikan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Catat kekurangan Arman dan tunggu tutup diterima; klarifikasi identitas alat Bima; jangan tutup sebelum kedua syarat tiap alat dipastikan.",
+          "bukti": "Kekurangan Arman dan nomor Bima memerlukan dua tindak lanjut berbeda.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: memperluas pencocokan satu cabang menjadi diagnosis dua kombinasi identitas–kelengkapan; menyelaraskan seluruh opsi, pembahasan, dan petunjuk. Kunci D tetap.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 142,
+      "telaah_hots": "Ilustrasi adalah cabang bebas; simpulan terikat verifikasi dan produk akhir menunggu keduanya. C5 mengevaluasi pilihan memanfaatkan waktu tanpa mengubah ketergantungan. Opsi B diperjelas agar tidak menyuruh menunda simpulan sampai dirinya selesai.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Hentikan seluruh kegiatan, termasuk pemeriksaan ilustrasi, sampai data selesai diverifikasi.",
+          "bukti": "Cabang ilustrasi boleh dikerjakan kapan saja sehingga penghentian semua berlebihan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Periksa kesiapan ilustrasi sekarang; tulis simpulan final setelah verifikasi selesai, lalu rakit poster setelah simpulan dan ilustrasi siap.",
+          "bukti": "Pemeriksaan ilustrasi tetap berjalan, verifikasi mendahului simpulan, keduanya mendahului rakit.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Rakit poster final lebih dahulu lalu sesuaikan data agar cocok dengan simpulan.",
+          "bukti": "Menyesuaikan data ke simpulan membalik dasar pembuktian.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Hapus tahap verifikasi karena ilustrasi sudah selesai.",
+          "bukti": "Ilustrasi selesai tidak membatalkan kewajiban verifikasi data.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: memperbaiki opsi B yang berpotensi melingkar (menunda simpulan sampai simpulan selesai) menjadi urutan verifikasi → simpulan → perakitan yang eksplisit.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 143,
+      "telaah_hots": "Jaket perlu pemeriksaan hasil jahit; celana masih harus dikeringkan dan diperiksa kebersihan. C4 menggabungkan dua status pemulihan pada gerbang bersama, walau tiap cabang sendiri eksplisit.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Memeriksa kembali kondisi jaket sebelum memutuskan pelipatan.",
+          "bukti": "Jaket selesai dijahit masih harus diperiksa kondisinya.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Melipat jaket tanpa pemeriksaan karena penjahitan pasti berhasil.",
+          "bukti": "Penjahitan tidak otomatis dinyatakan berhasil oleh panduan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mengeringkan celana lalu memeriksa kebersihannya sebelum memutuskan pelipatan.",
+          "bukti": "Celana basah belum selesai pengeringan maupun pemeriksaan ulang kebersihan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengemas celana sekarang karena kondisi utuh menggantikan syarat pengeringan.",
+          "bukti": "Keutuhan celana tidak menggantikan jalur cuci–kering–periksa.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 144,
+      "telaah_hots": "Persetujuan foto tidak meliputi judul yang belum dibuat, dan judul terhambat pengecekan nama. C4 integrasi status cabang; opsi C sendiri literal sehingga tidak semua subkeputusan secara terpisah HOTS.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Persetujuan foto tidak membolehkan berita diunggah sebelum judul disetujui.",
+          "bukti": "Unggah menunggu pemeriksaan judul dan foto, bukan foto saja.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Judul final perlu menunggu pengecekan ejaan nama selesai.",
+          "bukti": "Cek ejaan nama harus mendahului pembuatan judul.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pemilihan foto tidak melanggar urutan meskipun pengecekan nama masih berjalan.",
+          "bukti": "Teks mengizinkan foto dipilih selama pemeriksaan nama.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Persetujuan foto sekaligus mengesahkan judul yang belum dibuat.",
+          "bukti": "Judul belum ada sehingga tidak termasuk objek persetujuan foto.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 145,
+      "telaah_hots": "Menghapus pemeriksaan awal menghilangkan data pembanding dan pulang segera menghilangkan kendali pada selisih jumlah. C5 menilai dua konsekuensi prosedural yang fungsinya tidak sekadar disebut nomor tahap.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pemeriksaan awal tidak berfungsi karena jumlah siswa pasti selalu sama.",
+          "bukti": "Jumlah tetap tidak boleh diasumsikan; itulah alasan ada penghitungan ulang.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tanpa pemeriksaan awal, penghitungan akhir kehilangan pembanding jumlah peserta yang berangkat.",
+          "bukti": "Tanpa jumlah berangkat, hasil akhir tidak memiliki pembanding dari kelas.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Siswa boleh pulang walau jumlah tidak cocok karena telah sampai titik kumpul.",
+          "bukti": "Pada jumlah tidak cocok, izin koordinator tetap wajib walau sudah di titik kumpul.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pembubaran segera menghapus gerbang izin koordinator ketika jumlah tidak cocok.",
+          "bukti": "Pulang langsung menghilangkan penahanan kelompok saat ada ketidakcocokan.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 146,
+      "telaah_hots": "Stimulus awal hanya menyebut dialog tidak jelas tanpa memastikan musik penyebabnya. Bukti final membandingkan rekaman jelas sebelum penyatuan dengan musik terlalu keras sesudahnya; C4 diagnosis lokasi masalah dan penjagaan uji ulang sebelum ekspor.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Terjemahan harus ditolak otomatis karena dialog tidak jelas pada hasil penyatuan.",
+          "bukti": "Dialog sebelum penyatuan jelas, sehingga tidak ada bukti kegagalan terjemahan.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tingkat musik perlu diatur ulang sebagai perbaikan pada tahap penyatuan.",
+          "bukti": "Musik terlalu keras merupakan penyebab yang kini dinyatakan dalam catatan final.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Setelah tingkat musik diubah, kejelasan dialog harus diperiksa lagi.",
+          "bukti": "Atur ulang musik diikuti cek lagi; tindakan revisi belum bukti berhasil.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Hasil belum boleh diekspor hanya berdasarkan selesainya rekaman dan pemilihan musik.",
+          "bukti": "Rekaman dan musik siap hanya membuka penyatuan, belum meluluskan pemeriksaan ekspor.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: menambahkan bukti pembanding rekaman sebelum dan sesudah penyatuan serta penyebab musik terlalu keras; perbaikan tingkat musik kini tidak bergantung asumsi penyebab ketidakjelasan.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 147,
+      "telaah_hots": "Versi awal hanya mengulang tunggu konfirmasi dan belum kuat sebagai C4. Versi final menguji apakah izin ruang A pukul 10.00 masih berlaku bagi B pukul 11.00; analisis cakupan izin dan status pengajuan baru memberi C4.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mengambil kunci ruang B sekarang karena konfirmasi ruang A dan tampilan kosong ruang B bersama-sama cukup.",
+          "bukti": "Izin A pukul 10.00 dan status B kosong tidak membentuk izin B pukul 11.00.",
+          "putusan": "Tidak layak"
+        },
+        {
+          "opsi": "B",
+          "teks": "Menunggu konfirmasi ruang B pukul 11.00 sebelum mengambil kuncinya karena konfirmasi lama tidak mencakup perubahan tersebut.",
+          "bukti": "Konfirmasi harus cocok ruang dan jam; pengajuan baru belum dijawab.",
+          "putusan": "Layak"
+        },
+        {
+          "opsi": "C",
+          "teks": "Menganggap pengajuan baru memperluas cakupan konfirmasi lama ke semua ruang yang kosong.",
+          "bukti": "Mengirim permintaan tidak memperluas cakupan konfirmasi sebelumnya.",
+          "putusan": "Tidak layak"
+        },
+        {
+          "opsi": "D",
+          "teks": "Memakai ruang B dahulu karena konfirmasi lama masih membuktikan Mila pernah mendapat izin.",
+          "bukti": "Riwayat izin untuk A bukan izin memakai B pada jam berbeda.",
+          "putusan": "Tidak layak"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: memperkuat pengategorian satu aturan konfirmasi menjadi analisis validitas izin lintas versi pemesanan; memperbarui stimulus, opsi, pembahasan dan petunjuk. Pola kategori tetap.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 148,
+      "telaah_hots": "Nomor sementara menautkan foto lama ke pengamatan tambahan; menggantinya tanpa jejak merusak keterlacakan. C5 mengevaluasi fungsi identitas dan gerbang persetujuan; opsi C kini menyatakan menunggu persetujuan, bukan cukup mengajukan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Mempertahankan nomor sementara agar foto dan hasil pengamatan tambahan tetap dapat ditautkan.",
+          "bukti": "Nomor bersama foto merupakan penghubung identitas sampel ke bukti baru.",
+          "putusan": "Layak"
+        },
+        {
+          "opsi": "B",
+          "teks": "Menunda label permanen karena permintaan pengamatan tambahan bukan persetujuan identifikasi.",
+          "bukti": "Guru meminta data tambahan, belum menyetujui identifikasi.",
+          "putusan": "Layak"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mengajukan lagi hasil pengamatan tambahan dan menunggu identifikasi disetujui sebelum menulis label permanen.",
+          "bukti": "Pengamatan diajukan ulang lalu harus disetujui sebelum label permanen.",
+          "putusan": "Layak"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengganti nomor sementara tanpa mencatat hubungan dengan foto lama agar tampak sebagai sampel baru.",
+          "bukti": "Tanpa catatan relasi nomor baru, foto lama kehilangan tautan ke sampel.",
+          "putusan": "Tidak layak"
+        }
+      ],
+      "decision": "REVISI_KONTEN",
+      "changes": [
+        "Konten: memperjelas opsi C bahwa pengajuan ulang belum cukup; label permanen tetap menunggu persetujuan hasil identifikasi.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 149,
+      "telaah_hots": "Keterbacaan menentukan cabang, sedangkan tercatat dan belum dipakai menentukan kelanjutan. C4 sederhana dengan integrasi kondisi berlapis, tetapi opsi D literal dan dominasi opsi eksplisit membatasi kedalaman.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kupon Fajar harus ke meja bantuan hanya karena bernoda, walaupun nomornya terbaca.",
+          "bukti": "Pemicu meja bantuan adalah nomor tak terbaca, bukan noda semata.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Kupon Fajar masuk jalur pemeriksaan daftar, bukan otomatis jalur nomor tidak terbaca.",
+          "bukti": "Nomor Fajar terbaca sehingga bisa dicek di daftar.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Barang boleh diberikan lebih dahulu karena penandaan terpakai hanya diperlukan jika nomor tidak tercatat.",
+          "bukti": "Nomor tercatat dan belum dipakai justru memicu penandaan sebelum serah.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Setelah hasil tercatat dan belum dipakai diperoleh, penandaan terpakai mendahului penyerahan barang.",
+          "bukti": "Penandaan terpakai mendahului penyerahan dalam cabang yang dipenuhi Fajar.",
+          "putusan": "Tepat"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 150,
+      "telaah_hots": "Ejaan rapi tidak memastikan isi lolos; belum diperiksa juga tidak sama dengan terbukti gagal. C4 melalui pembedaan status belum diketahui dan hasil negatif serta penolakan substitusi pemeriksaan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Kerapian ejaan belum membuktikan gerbang isi telah dilalui.",
+          "bukti": "Kerapian ejaan tidak memberi hasil penilaian isi.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Naskah dapat dianggap selesai karena pemeriksaan ejaan menggantikan pemeriksaan tanggapan isi.",
+          "bukti": "Pemeriksaan tanggapan isi tidak dapat digantikan mutu ejaan.",
+          "putusan": "Tidak tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Tanggapan isi perlu diperiksa sebelum naskah dinyatakan siap memasuki tahap ejaan sesuai prosedur.",
+          "bukti": "Isi harus dinyatakan selesai sebelum memasuki pemeriksaan ejaan.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Naskah harus langsung dikembalikan untuk revisi alur meskipun penyunting belum menilai tanggapan Tio.",
+          "bukti": "Kembali ke penulis baru dipicu hasil alur masih tidak konsisten, belum ada di kasus ini.",
+          "putusan": "Tidak tepat"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 151,
+      "telaah_hots": "Perubahan 72 menjadi 78 merambat ke grafik tetapi tidak ke narasi suasana tanpa angka. C5 memilih pemulihan selektif dan membedakan persetujuan komponen dari pemeriksaan versi gabungan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Memakai grafik lama karena narasi tidak mengutip jumlah, lalu langsung menerbitkan versi gabungan lama.",
+          "bukti": "Angka grafik tetap berubah meski narasi tidak menyebut peserta.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Mengulang penyuntingan seluruh narasi dan mengabaikan persetujuan grafik baru karena angka sudah diketahui.",
+          "bukti": "Narasi tanpa angka tidak wajib diulang, sementara persetujuan grafik baru justru wajib.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Memperbarui dan meminta persetujuan grafik, mempertahankan persetujuan narasi, menggabungkan ulang, lalu meminta pemeriksaan versi gabungan sebelum terbit.",
+          "bukti": "Memperbarui grafik sambil mempertahankan narasi tak terdampak memenuhi pemulihan selektif dan pemeriksaan gabungan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengganti grafik pada versi gabungan dan langsung terbit karena persetujuan grafik lama berlaku untuk semua perubahan.",
+          "bukti": "Grafik versi baru serta gabungan tetap membutuhkan pemeriksaan sesuai tingkatnya.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 152,
+      "telaah_hots": "Pergantian anggota sesudah undian membuka kewenangan panitia; verifikasi selesai belum menutup gerbang putusan. C5 menilai kegiatan paralel yang boleh berlanjut dan tindakan pertandingan yang masih tertahan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Lanjutkan latihan teknis, tunda pertandingan sampai putusan panitia, lalu gunakan undian lama atau ulang sesuai putusan itu.",
+          "bukti": "Latihan boleh berjalan; pertandingan menunggu panitia menentukan nasib undian.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Mulai pertandingan karena persetujuan lawan menggantikan putusan panitia.",
+          "bukti": "Lawan bukan pemegang kewenangan keputusan pengundian.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Ulang undian secara mandiri lalu bertanding karena verifikasi sudah selesai.",
+          "bukti": "Verifikasi ulang tidak memberi tim hak memutus undian sendiri.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Hentikan latihan teknis dan ulang seluruh pendaftaran tanpa menunggu panitia.",
+          "bukti": "Tidak ada kewajiban mengulang pendaftaran atau menghentikan latihan yang diizinkan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 153,
+      "telaah_hots": "Kegagalan uji akhir mengharuskan pelepasan pelat dan kembali ke menunggu kering, sehingga uji awal harus dilewati lagi. C4 melacak dua pelanggaran serta membatalkan kecukupan bukti sebelum rangka dimodifikasi.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Satu-satunya kesalahan ialah menunggu kering karena uji awal pernah lulus.",
+          "bukti": "Kering wajib setelah perbaikan, walau uji lama pernah lulus.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Tidak ada kesalahan karena kelulusan uji awal berlaku tetap setelah rangka diperbaiki.",
+          "bukti": "Perubahan rangka membuat bukti uji lama tidak cukup.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Pelat cukup dilepas setelah uji akhir kedua, sedangkan uji awal tidak perlu diulang.",
+          "bukti": "Pelat harus dilepas sebelum perbaikan dan uji awal harus kembali lulus.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Pelat seharusnya dilepas sebelum perbaikan; setelah rangka diperbaiki dan kering, uji awal perlu lulus lagi sebelum pelat dipasang dan uji akhir diulang.",
+          "bukti": "Kembali ke menunggu kering menuntut uji awal, pasang pelat, lalu uji akhir.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 154,
+      "telaah_hots": "Bukti buram sudah diganti, tetapi perbedaan waktu belum dinilai melalui penjelasan. C5 memilih pemulihan dua lompatan: keputusan prematur serta penutupan tanpa kesempatan tanggapan tiga hari.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Meminta bukti buram lagi dan menolak tanpa penjelasan karena penggantian bukti tidak diperbolehkan.",
+          "bukti": "Penggantian bukti buram justru diperintahkan sebelum pemeriksaan isi.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Membuka kembali aduan untuk kesempatan penjelasan dan penilaiannya, lalu mengirim keputusan serta memberi masa tanggapan sebelum penutupan.",
+          "bukti": "Kesempatan penjelasan memulihkan pra-keputusan, masa tanggapan memulihkan pra-penutupan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mempertahankan penolakan tetapi menunda pengiriman keputusan sampai tiga hari setelah aduan ditutup.",
+          "bukti": "Keputusan harus dikirim sebelum masa tanggapan dan penutupan, bukan sesudahnya.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Menutup aduan sekarang dan menilai penjelasan hanya jika Sasa mengirim aduan baru.",
+          "bukti": "Aduan baru bukan syarat pemulihan hak penjelasan Sasa pada kasus ini.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 155,
+      "telaah_hots": "Peta disetujui membuka cabang pengambilan gambar hari ini; narasi belum disetujui tetap menahan rekaman suara. C5 mengevaluasi penggunaan jendela cuaca tanpa menambahkan ketergantungan palsu atau menghapus peninjauan warga.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Merekam narasi sementara dan memublikasikannya bersama gambar tanpa peninjauan warga.",
+          "bukti": "Narasi belum disetujui dan peninjauan warga tetap wajib.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Menunda pengambilan gambar sampai narasi disetujui karena semua tahap harus berjalan tunggal.",
+          "bukti": "Peta sudah disetujui sehingga gambar tidak perlu menunggu narasi.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Mengambil gambar lokasi hari ini sambil menunggu pemeriksaan narasi; rekam suara setelah narasi disetujui, lalu satukan dan ajukan peninjauan warga.",
+          "bukti": "Menggunakan waktu hari ini pada cabang siap tetap menjaga prasyarat narasi dan tinjauan gabungan.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mengambil gambar hari ini dan menghapus pemeriksaan narasi agar dua cabang selesai bersamaan.",
+          "bukti": "Kesamaan waktu selesai bukan alasan menghapus pemeriksaan sejarawan.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 156,
+      "telaah_hots": "Revisi ikon menjawab kesalahan pertama, tetapi perubahan ruas baru berdampak terpisah pada garis. C4 mengintegrasikan dua perubahan lintas waktu dan mempertahankan uji versi lengkap tanpa mengukur semua fasilitas.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Ukur ulang ruas akses yang berubah dan perbarui garisnya, pertahankan perbaikan ikon, lalu uji jalan versi lengkap sebelum cetak massal.",
+          "bukti": "Perubahan panjang ruas menuntut ukuran dan garis baru sambil mempertahankan ikon yang diperbaiki.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Langsung uji ikon saja karena penyebab kesalahan pertama bukan garis, tanpa memperbarui ruas baru.",
+          "bukti": "Diagnosis ikon pada uji pertama tidak mencakup perubahan fisik baru.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "C",
+          "teks": "Cetak massal karena revisi ikon menyelesaikan kesalahan uji pertama dan perubahan akses belum pernah diuji.",
+          "bukti": "Belum diuji bukan berarti bebas kesalahan; cetak menunggu uji lulus.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Ukur ulang seluruh fasilitas tetapi hapus ikon agar tak ada lagi kesalahan ikon.",
+          "bukti": "Hapus ikon menghilangkan komponen wajib peta lengkap; ukur semua juga tidak terarah.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 157,
+      "telaah_hots": "Koreksi menentukan versi kutipan, izin menentukan hak publikasi, anonimitas menentukan perlakuan identitas. C4 lebih tepat daripada C5 lama: opsi terutama menguji hubungan cakupan tiga ketentuan, belum membandingkan mutu strategi alternatif.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Memasukkan koreksi sumber agar kutipan akhir tidak mempertahankan salah dengar.",
+          "bukti": "Koreksi salah dengar harus masuk ke versi kutipan akhir.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "B",
+          "teks": "Meminta izin publikasi atas kutipan akhir meskipun sumber meminta anonim.",
+          "bukti": "Aturan menyatakan anonim tetap memerlukan izin publikasi.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Menyimpan catatan identitas terpisah dan tidak mencetak identitas pada kutipan anonim.",
+          "bukti": "Identitas tetap disimpan terpisah dan tidak dicetak pada kutipan anonim.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "D",
+          "teks": "Menganggap persetujuan pemeriksaan transkrip sebagai izin menerbitkan seluruh rekaman.",
+          "bukti": "Pemeriksaan transkrip bukan izin publikasi seluruh rekaman.",
+          "putusan": "Salah"
+        }
+      ],
+      "decision": "KOREKSI_METADATA_KOGNITIF",
+      "changes": [
+        "Metadata kognitif: C5 → C4; bukti_hots dikoreksi karena tugas dominan analisis hubungan prasyarat, bukan evaluasi strategi. Kesulitan SULIT dipertahankan sebagai perkiraan editorial.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 158,
+      "telaah_hots": "Gambar berubah menjadi video sehingga kelulusan format lama tidak dapat diwariskan. C4 melacak reset ke format dan pengulangan atribusi sebelum isi; memperbaiki belum sama dengan lolos.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Penambahan atribusi menghapus kebutuhan pemeriksaan ulang karena tindakan memperbaiki sama dengan hasil dinyatakan lengkap.",
+          "bukti": "Penambahan atribusi tetap harus diperiksa dan perubahan jenis memicu reset.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "B",
+          "teks": "Perubahan jenis berkas mengharuskan pemeriksaan format video sebelum alur diteruskan.",
+          "bukti": "Aturan eksplisit perubahan ke video mengulang pemeriksaan format.",
+          "putusan": "Benar"
+        },
+        {
+          "opsi": "C",
+          "teks": "Kelulusan format gambar berlaku otomatis untuk video yang berasal dari karya sama.",
+          "bukti": "Kelulusan gambar tidak meluluskan format video yang belum diperiksa.",
+          "putusan": "Salah"
+        },
+        {
+          "opsi": "D",
+          "teks": "Setelah format baru lolos, atribusi versi video tetap harus diperiksa sebelum isi dinilai.",
+          "bukti": "Sesudah format video lolos, atribusi tetap gerbang sebelum penilaian isi.",
+          "putusan": "Benar"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 159,
+      "telaah_hots": "Pentas baru 09.00–09.30 berada dalam 08.00–12.00 sehingga pemeriksaan ruang tidak terpicu, tetapi benturan tetap harus diperiksa. C4 seleksi dampak perubahan dan pembedaan permintaan dengan pengesahan; penambahan durasi audit lama sudah memadai.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Pemeriksaan benturan perlu diulang walaupun ruang masih tersedia dalam rentang pemesanan.",
+          "bukti": "Perubahan jam selalu memicu ulang benturan, tidak bergantung status ruang.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "B",
+          "teks": "Pemeriksaan ruang tidak wajib diulang pada perubahan ini karena jam baru masih di dalam rentang yang dipesan.",
+          "bukti": "09.00 ditambah 30 menit adalah 09.30, masih dalam 08.00–12.00.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "C",
+          "teks": "Sesudah pemeriksaan ulang yang diwajibkan lolos, versi perubahan tetap perlu disahkan sebelum dipublikasikan.",
+          "bukti": "Pemeriksaan yang lolos tetap harus diikuti pengesahan versi perubahan.",
+          "putusan": "Tepat"
+        },
+        {
+          "opsi": "D",
+          "teks": "Permintaan perubahan jam oleh kepala sekolah otomatis merupakan pengesahan versi perubahan sehingga jadwal boleh langsung dipublikasikan.",
+          "bukti": "Meminta perubahan bukan mengesahkan versi setelah pemeriksaan ulang.",
+          "putusan": "Tidak tepat"
+        }
+      ],
+      "decision": "PERTAHANKAN_KONTEN",
+      "changes": [
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    },
+    {
+      "id": 160,
+      "telaah_hots": "Penolakan penulis memicu alur cadangan yang tetap anonim, disahkan, diizinkan lalu disunting. C4 lebih proporsional daripada C5 lama: sebagian besar opsi menguji pelompatan prasyarat eksplisit; tidak ada optimasi alternatif yang sungguh dibandingkan.",
+      "ulasan_opsi": [
+        {
+          "opsi": "A",
+          "teks": "Menghubungi penulis cadangan untuk izin sebelum naskahnya dinilai dan disahkan agar antrean lebih cepat.",
+          "bukti": "Cadangan harus dinilai serta disahkan sebelum penulis dihubungi.",
+          "putusan": "Tidak layak"
+        },
+        {
+          "opsi": "B",
+          "teks": "Menyunting bahasa naskah cadangan sambil menunggu izin karena penyuntingan bukan pencetakan.",
+          "bukti": "Izin merupakan syarat mulai penyuntingan, bukan hanya cetak.",
+          "putusan": "Tidak layak"
+        },
+        {
+          "opsi": "C",
+          "teks": "Meminta juri menilai dan mengesahkan naskah cadangan tanpa nama, kemudian meminta izin dan menyunting hanya jika izin diperoleh.",
+          "bukti": "Jalur cadangan tetap anonim lalu disahkan, dimintakan izin, dan disunting jika berizin.",
+          "putusan": "Layak"
+        },
+        {
+          "opsi": "D",
+          "teks": "Mencetak susunan akhir ketika satu naskah pengganti masih disunting, asalkan naskah lain sudah selesai.",
+          "bukti": "Semua pada susunan akhir mencakup pengganti yang masih disunting.",
+          "putusan": "Tidak layak"
+        }
+      ],
+      "decision": "KOREKSI_METADATA_KOGNITIF",
+      "changes": [
+        "Metadata kognitif: C5 → C4; bukti_hots dikoreksi karena tugas dominan analisis hubungan prasyarat, bukan evaluasi strategi. Kesulitan SULIT dipertahankan sebagai perkiraan editorial.",
+        "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan."
+      ]
+    }
+  ],
+  "limitations": [
+    "Audit editorial independen atas semua field 40 soal index 120–159 dan 160 opsi, dibandingkan dengan audit1 urutan 121–160 serta ringkasan/catatan revisinya. Audit lama tidak dijadikan bukti bahwa suatu klaim HOTS benar.",
+    "Pemetaan sesuai materi-topik.csv: SMP, Kelas 9, Bahasa Indonesia, Menemukan informasi, Urutan dan langkah. Pedoman AGENTS.md dibaca; tidak ada perubahan kode aplikasi Next.js.",
+    "Tingkat C4/C5 dan kesulitan adalah putusan editorial, bukan hasil uji siswa, daya pembeda, reliabilitas, DIF, atau pengukuran waktu.",
+    "Sebagian pengecoh sedang/sulit masih ekstrem, opsi benar cenderung panjang, dan pola gerbang persetujuan/prosedur berulang. HOTS sederhana tidak otomatis berarti sulit secara empiris; subopsi literal dapat tetap ada dalam tugas integratif.",
+    "Revisi konten nyata pada 132, 134, 137, 141, 142, 146, 147, 148 (8 soal). Koreksi level kognitif saja pada 157 dan 160 (2 soal); pembaruan catatan telaah independen pada seluruh 40 soal bukan dihitung sebagai revisi konten.",
+    "Seluruh kunci dipertahankan setelah verifikasi semantik. Sepuluh mudah non-HOTS; 30 sedang/sulit dipertahankan sebagai HOTS editorial C4/C5 dengan penajaman lima tugas rutin. Tidak mengklaim semua subopsi secara terpisah HOTS.",
+    "Nomor 159 telah memuat durasi 30 menit hasil audit terdahulu; tidak dihitung sebagai revisi baru. Sumber group1.json, audit1.json dan workbook tidak diubah.",
+    "Jejak SHA-256 sumber sebelum dan sesudah eksekusi helper diperiksa sama: {\"group1.json\":\"cd4fe64851b6ad60666f649612c911556a0b0822099c871eddea4eb3440080ef\",\"audit1.json\":\"cfbbfe44d47095c00c153b71543859fea2d5843b46f7012a4370e1c5bb0816a6\"}"
+  ]
+}

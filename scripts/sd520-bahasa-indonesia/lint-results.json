@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "eslint": {
+    "exit_code": 0,
+    "files": [
+      "build-final.mjs",
+      "revise-cross.mjs"
+    ]
+  },
+  "node_check": {
+    "exit_code": 0,
+    "files": [
+      "build-final.mjs",
+      "revise-cross.mjs"
+    ]
+  }
+}

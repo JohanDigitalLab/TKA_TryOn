@@ -1,0 +1,2422 @@
+{
+  "tanggal": "2026-12-01",
+  "waktuAudit": "2026-12-01T02:22:14.930Z",
+  "file": "batch01.json",
+  "sha256": "7da80530378ae42d791c187b3154b48a6230d689c803dfb3e540c021d2bfc5cd",
+  "status": "LULUS pemeriksaan struktur dan konsistensi; telaah pedagogis oleh penyusun",
+  "jumlah": 120,
+  "distribusi": [
+    {
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    }
+  ],
+  "totalTipe": {
+    "PG": 72,
+    "PGK": 24,
+    "Kategori": 24
+  },
+  "totalLevel": {
+    "C2": 12,
+    "C3": 18,
+    "C4": 73,
+    "C5": 17
+  },
+  "metode": {
+    "otomatis": "Parse JSON,skema,kode,urutan,rasio tipe,keunikan teks dan signature,kardinalitas kunci,kesesuaian label audit,rekalkulasi kasus terpilih.",
+    "matematis": "Penyusun menelaah 480 opsi saat penulisan dan koreksi; alasan spesifik tersimpan pada auditOpsi tiap soal. Tidak seluruh alasan teks diverifikasi oleh mesin.",
+    "hots": "Telaah penyusun terhadap keputusan,diagnosis kesalahan,kendala majemuk,relasi,atau evaluasi argumen pada 90 butir Sedang/Sulit. Label Bloom merupakan penilaian pedagogis, bukan hasil tes empiris.",
+    "orisinalitas": "Ditulis sebagai 120 objek literal,tanpa generator parameter dan tanpa membaca workbook lama atau math.mjs. Referensi untuk konsep, bukan menyalin soal. Tidak ada pembandingan dengan seluruh bank soal di internet."
+  },
+  "perbaikan": [
+    {
+      "kode": 1313,
+      "temuan": "Draf syarat habis dibagi7 tidak memiliki solusi pada rentang yang diberikan.",
+      "tindakan": "Ubah syarat menjadi habis dibagi5,kunciC=185;perbaiki seluruh alasan."
+    },
+    {
+      "kode": 1317,
+      "temuan": "Draf mempunyai empat opsi benar,melampaui batas PGK.",
+      "tindakan": "Ganti opsiD menjadi60 dan100,yang FPBnya20;pertahankan tiga kunciA,B,C."
+    },
+    {
+      "kode": 1256,
+      "temuan": "Angka hasil pada stimulus tidak konsisten dengan prosedur salah yang diceritakan.",
+      "tindakan": "Hasil klaim di stimulus diperbaiki menjadi14√3;koreksi benar tetap12√3."
+    },
+    {
+      "kode": 1301,
+      "temuan": "Pola rak terlalu mirip dengan optimasi pembagi paket.",
+      "tindakan": "Ganti seluruh butir dengan analisis bilangan yang tepat mempunyai tiga faktor."
+    },
+    {
+      "kode": 1267,
+      "temuan": "Pola kesetaraan akar terlalu mirip butir lain.",
+      "tindakan": "Ganti dengan persegi panjang bersisi irasional dan evaluasi luas rasional."
+    },
+    {
+      "kode": 1257,
+      "temuan": "Draf validasi satu faktor pertumbuhan terlalu dekat hitung langsung.",
+      "tindakan": "Ganti dengan evaluasi pertumbuhan absolut versus relatif dua kultur."
+    },
+    {
+      "kode": 1272,
+      "temuan": "Draf rekonsiliasi bentuk akar kurang kuat untuk Sulit.",
+      "tindakan": "Tambahkan evaluasi kesalahan aturan penilai dan ubah tuntutan menjadi C5."
+    }
+  ],
+  "kemiripanTersisa": "Beberapa konsep sengaja berulang dalam satu topik,misalnya jadwal berkala,paket identik,rata-rata laju,dan skala salinan. Variasi tuntutan meliputi fase awal,batas waktu,kendala aktif/tidak aktif,acuan waktu,serta validitas alasan. Keunikan signature bukan bukti otomatis tidak ada kemiripan struktural;penilaian tingkat keragaman tetap memerlukan editor manusia.",
+  "referensi": {
+    "berhasil": 4,
+    "gagal": 1,
+    "catatan": "Satu HTTP404 dicatat dan diganti dengan dua akses berhasil;berkas bukti disimpan sebelum batch ditulis."
+  },
+  "rekalkulasi": [
+    {
+      "kode": 1252,
+      "hasil": 29,
+      "harapan": 29,
+      "lulus": true
+    },
+    {
+      "kode": 1256,
+      "hasil": 12.000000000000002,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1257,
+      "hasil": 1.3333333333333333,
+      "harapan": 1.3333333333333333,
+      "lulus": true
+    },
+    {
+      "kode": 1262,
+      "hasil": 22,
+      "harapan": 22,
+      "lulus": true
+    },
+    {
+      "kode": 1276,
+      "hasil": 10,
+      "harapan": 10,
+      "lulus": true
+    },
+    {
+      "kode": 1291,
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1292,
+      "hasil": 24,
+      "harapan": 24,
+      "lulus": true
+    },
+    {
+      "kode": 1311,
+      "hasil": 88,
+      "harapan": 88,
+      "lulus": true
+    },
+    {
+      "kode": 1312,
+      "hasil": 63,
+      "harapan": 63,
+      "lulus": true
+    },
+    {
+      "kode": 1313,
+      "hasil": 185,
+      "harapan": 185,
+      "lulus": true
+    },
+    {
+      "kode": 1314,
+      "hasil": 12,
+      "harapan": 12,
+      "lulus": true
+    },
+    {
+      "kode": 1315,
+      "hasil": 36,
+      "harapan": 36,
+      "lulus": true
+    },
+    {
+      "kode": 1334,
+      "hasil": 14,
+      "harapan": 14,
+      "lulus": true
+    },
+    {
+      "kode": 1336,
+      "hasil": 28,
+      "harapan": 28,
+      "lulus": true
+    },
+    {
+      "kode": 1351,
+      "hasil": 4,
+      "harapan": 4,
+      "lulus": true
+    },
+    {
+      "kode": 1353,
+      "hasil": 2,
+      "harapan": 2,
+      "lulus": true
+    },
+    {
+      "kode": 1355,
+      "hasil": 132000,
+      "harapan": 132000,
+      "lulus": true
+    },
+    {
+      "kode": 1358,
+      "hasil": 60,
+      "harapan": 60,
+      "lulus": true
+    },
+    {
+      "kode": 1359,
+      "hasil": 0.3,
+      "harapan": 0.3,
+      "lulus": true
+    }
+  ],
+  "auditPerSoal": [
+    {
+      "kode": 1241,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali jenis bilangan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: √49 = 7 bilangan bulat.",
+        "Salah: 0,125 = 1/8.",
+        "Benar: 18 bukan kuadrat bilangan rasional.",
+        "Salah: −7/3 merupakan rasio dua bilangan bulat."
+      ]
+    },
+    {
+      "kode": 1242,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; penerapan langsung aturan pangkat.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 2 × (3+2) bukan aturan pangkat.",
+        "Salah: 16 = 2⁴.",
+        "Benar: 8 × 4 = 32.",
+        "Salah: 64 = 2⁶, bukan 2⁵."
+      ]
+    },
+    {
+      "kode": 1243,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung dua bentuk pangkat.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: menghilangkan suku 5⁰.",
+        "Benar: 1+1/4 = 5/4.",
+        "Salah: 2⁻² bukan 1/2.",
+        "Salah: pangkat nol bukan mempertahankan basis."
+      ]
+    },
+    {
+      "kode": 1244,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menyederhanakan akar langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: (6√2)² = 72.",
+        "Salah: (8√3)² = 192.",
+        "Salah: √36 = 6, bukan 36.",
+        "Salah: (12√6)² = 864."
+      ]
+    },
+    {
+      "kode": 1245,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengurutkan bilangan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: urutan −3, −2, 0, 0,5 meningkat.",
+        "Salah: −2 lebih besar daripada −3.",
+        "Salah: 0 bukan yang terkecil.",
+        "Salah: −2 seharusnya sebelum 0."
+      ]
+    },
+    {
+      "kode": 1246,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali bentuk baku.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: nilainya setara tetapi koefisien 56 bukan notasi ilmiah baku.",
+        "Benar: koefisien 5,6 memenuhi syarat dan nilainya 0,00056.",
+        "Salah: nilainya 56000.",
+        "Salah: nilainya setara tetapi koefisien 0,56 kurang dari 1."
+      ]
+    },
+    {
+      "kode": 1247,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; memahami tanda dan akar utama.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 2×2×2×2 = 16.",
+        "Benar: (−4)(−4) = 16.",
+        "Salah: pangkat didahulukan sehingga −(4²) = −16.",
+        "Benar: akar utama 256 adalah 16."
+      ]
+    },
+    {
+      "kode": 1248,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; membandingkan nilai.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: √5 sekitar 2,236.",
+        "Salah: √9 = 3 merupakan batas yang dikecualikan.",
+        "Benar: 2,5 berada dalam interval.",
+        "Salah: √3 kurang dari 2."
+      ]
+    },
+    {
+      "kode": 1249,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; substitusi langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 8 = 8.",
+        "Benar: 8+8 = 16.",
+        "Salah: 8×8 = 64.",
+        "Benar: 8/8 = 1."
+      ]
+    },
+    {
+      "kode": 1250,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; operasi bilangan bertanda.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: −4+7 = 3.",
+        "Salah: kenaikan adalah +7.",
+        "Benar: 3 > 0.",
+        "Benar: |−4| = 4."
+      ]
+    },
+    {
+      "kode": 1251,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mendiagnosis penggunaan sifat distributif yang tidak berlaku dan memilih koreksi beralasan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 5 tidak sama dengan 7.",
+        "Benar: menghitung radikan dahulu menghasilkan 5 dan menunjukkan kesalahan sifat.",
+        "Salah: 25 adalah radikan, bukan akarnya.",
+        "Salah: perkalian tidak terdapat pada bentuk semula."
+      ]
+    },
+    {
+      "kode": 1252,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan akar, batas kuadrat, dan kendala pembelian utuh untuk menilai keputusan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: keliling irasional, bukan tepat 29.",
+        "Salah: sisi adalah √50, bukan 25.",
+        "Benar: 28 < √800 < 29 sehingga pembulatan ke atas memberi 29.",
+        "Salah: 4×7 = 28 kurang dari keliling sebenarnya."
+      ]
+    },
+    {
+      "kode": 1253,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memisahkan jumlah dan ukuran berkas lalu mengevaluasi perbandingan total.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: jumlah berkas saja tidak menentukan total ukuran.",
+        "Benar: 2¹⁶/2¹⁵ = 2.",
+        "Salah: eksponen total berbeda.",
+        "Salah: selisih eksponen 1, bukan 2."
+      ]
+    },
+    {
+      "kode": 1254,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memilih contoh penyangkal dengan memperhatikan domain dan logika pernyataan universal.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: contoh ini mendukung, bukan menyangkal.",
+        "Benar: input positif tetapi kesimpulan berlawanan.",
+        "Salah: −2 di luar domain positif dan juga tidak menyangkal.",
+        "Salah: ketaksamaan justru berlaku."
+      ]
+    },
+    {
+      "kode": 1255,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan representasi pendekatan dan nilai eksak melalui pengujian klaim.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: layar membulatkan nilai.",
+        "Benar: pemeriksaan kuadrat membedakan kesamaan dari pendekatan.",
+        "Salah: akar bilangan bulat bukan kuadrat sempurna dapat irasional.",
+        "Salah: 707/500 = 1,414 < 2."
+      ]
+    },
+    {
+      "kode": 1256,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis batas luar gabungan dan menilai kekeliruan penghitungan sisi internal.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 8√3 merupakan keliling satu ubin, bukan gabungan.",
+        "Benar: 2(4√3+2√3) = 12√3.",
+        "Salah: menghitung dua sisi internal sebagai batas luar.",
+        "Salah: batas luar terdiri atas enam panjang sisi ubin."
+      ]
+    },
+    {
+      "kode": 1257,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan pertumbuhan absolut dan relatif dari dua pasangan notasi ilmiah untuk mengevaluasi laporan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:jumlah akhir tidak menentukan faktor pertumbuhan tanpa jumlah awal.",
+        "Benar:Q400>P300 meskipun kenaikan absolut P lebih besar.",
+        "Salah:faktor P300,bukan3000.",
+        "Salah:rasio koefisien juga memengaruhi faktor."
+      ]
+    },
+    {
+      "kode": 1258,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengidentifikasi syarat tersembunyi pada penyederhanaan simbolik.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: akar utama selalu nonnegatif.",
+        "Benar: nilai mutlak mempertahankan sifat nonnegatif akar utama.",
+        "Salah: (−5)² = 25.",
+        "Salah: pencoretan tersebut gagal pada x negatif."
+      ]
+    },
+    {
+      "kode": 1259,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengevaluasi alasan perbandingan dengan menyetarakan representasi.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: q bukan √5 saja.",
+        "Salah: faktor 3 juga terkandung pada p.",
+        "Benar: kedua bentuk identik.",
+        "Salah: penyederhanaan eksak cukup."
+      ]
+    },
+    {
+      "kode": 1260,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menelusuri dampak pembulatan terhadap besaran turunan dan menilai klaim eksak.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: membedakan besaran asli dan model pendekatan.",
+        "Salah: √10 > √9 = 3.",
+        "Salah: kuadrat akar 10 justru rasional.",
+        "Salah: operasi pencatatan tidak mengubah ukuran fisik."
+      ]
+    },
+    {
+      "kode": 1261,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memilih transformasi representasi yang memungkinkan perbandingan dan menolak alasan tak sah.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: membandingkan eksponen saja pada basis berbeda bukan alasan sah.",
+        "Benar: penyamaan basis menghasilkan rasio eksak 8.",
+        "Salah: pangkat bertingkat mengalikan eksponen, bukan menjumlahkan.",
+        "Salah: besar basis tidak cukup ketika eksponen berbeda."
+      ]
+    },
+    {
+      "kode": 1262,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membangun model batas gabungan dengan dua panjang akar berbeda.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: belum menghapus batas internal.",
+        "Benar: 16√2+12√2−6√2 = 22√2.",
+        "Salah: bukan setengah jumlah keliling.",
+        "Salah: menghapus seluruh keliling B, padahal tiga sisinya menjadi batas luar."
+      ]
+    },
+    {
+      "kode": 1263,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji aturan universal dengan syarat domain dan contoh penyangkal.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: sifat hasil kali akar berlaku pada a,b positif.",
+        "Salah: √2 ≠ 2 untuk a=b=1.",
+        "Benar: 2×3 = 6.",
+        "Salah: 1+1 = 2, sedangkan 1/(1+1) = 1/2."
+      ]
+    },
+    {
+      "kode": 1264,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "C",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan representasi luas dengan relasi sisi dan keliling serta mendeteksi pengurangan akar keliru.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: faktor √3 saling menghapus pada rasio.",
+        "Salah: √27−√12 = √3, bukan √15.",
+        "Benar: 4(3√3−2√3) = 4√3.",
+        "Benar: 3√3+2√3 = 5√3."
+      ]
+    },
+    {
+      "kode": 1265,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Merekonstruksi operasi majemuk dan mengecek konsistensi beberapa representasi laporan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 10⁵/10³ = 10².",
+        "Benar: 1/1000 = 10⁻³.",
+        "Salah: 0,008 adalah pembagian 100, bukan 1000.",
+        "Benar: faktor keseluruhan 1/1000."
+      ]
+    },
+    {
+      "kode": 1266,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis perubahan urutan akibat operasi pangkat, akar, dan kebalikan pada domain tertentu.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: x²−x = x(x−1) > 0.",
+        "Benar: membalik x > 1 memberi 1/x < 1.",
+        "Salah: x² > x sehingga x > √x.",
+        "Salah: x² > 1 sehingga 1/x² < 1."
+      ]
+    },
+    {
+      "kode": 1267,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji klaim sifat bilangan pada besaran turunan dengan menghubungkan bentuk akar,luas,dan keliling.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:√8=2√2 sehingga2√8=4√2.",
+        "Benar:3×4×2=24.",
+        "Benar:dua kali jumlah sisi adalah14√2.",
+        "Salah:hasil kali akar sejenis menghilangkan faktor irasional pada kasus ini."
+      ]
+    },
+    {
+      "kode": 1268,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis contoh pendukung, penyangkal, dan kekuatan logis masing-masing.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 9 > −3.",
+        "Benar: ketaksamaan ketat gagal sebab 0 = 0.",
+        "Salah: 1/16 < 1/4.",
+        "Benar: klaim untuk setiap real tidak boleh memiliki satu pun pengecualian."
+      ]
+    },
+    {
+      "kode": 1269,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menilai ketepatan dua model pengukuran dan propagasi pendekatan pada total.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: √(16×5) = 4√5.",
+        "Salah: 8,9² = 79,21, bukan 80.",
+        "Benar: akar mempertahankan urutan pada bilangan nonnegatif.",
+        "Salah: 26,7² = 712,89, sedangkan (3√80)² = 720."
+      ]
+    },
+    {
+      "kode": 1270,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan faktor perubahan besaran linear dan kuadrat untuk mengevaluasi hubungan sebab-akibat.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 64/16 = 4.",
+        "Salah: √64/√16 = 8/4 = 2.",
+        "Benar: 32/16 = 2 untuk keliling.",
+        "Benar: (2s)² = 4s²."
+      ]
+    },
+    {
+      "kode": 1271,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai validitas transformasi dan merumuskan domain maksimal, bukan sekadar substitusi.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: x=3 memberi 1 ≠ −1.",
+        "Salah: untuk x>2 ruas pengganti negatif.",
+        "Benar: pada x≤2 nilai mutlak sama dengan 2−x.",
+        "Salah: x=1 dan semua x≤2 juga memenuhi."
+      ]
+    },
+    {
+      "kode": 1272,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi kesimpulan dan aturan yang mendasarinya sekaligus menyintesis tiga representasi eksak.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:pengurangan radikan tidak dapat menggantikan pengurangan akar.",
+        "Salah:a juga sama dengan b.",
+        "Benar:normalisasi ketiganya ke3√2 membantah alasan dan keputusan penilai.",
+        "Salah:representasi berbeda dapat bernilai identik."
+      ]
+    },
+    {
+      "kode": 1273,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi alternatif berdasarkan kendala panjang dan biaya dengan menghindari perbandingan beda dimensi.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: pilihan murah gagal memenuhi batas panjang.",
+        "Benar: menguji kelayakan sebelum membandingkan biaya.",
+        "Salah: membandingkan luas dengan panjang tidak sah.",
+        "Salah: tidak ada persyaratan sisi harus bulat."
+      ]
+    },
+    {
+      "kode": 1274,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Memperbaiki identitas keliru sekaligus menentukan seluruh pengecualian valid melalui struktur eksponen.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: aturan pangkat hasil kali tidak berlaku pada penjumlahan.",
+        "Benar: memberi identitas sah dan seluruh kondisi kesamaan.",
+        "Salah: n=0 memberi 2 ≠ 1.",
+        "Salah: n=1 memberi 4 = 4."
+      ]
+    },
+    {
+      "kode": 1275,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Membedakan kesimpulan benar dari argumen valid dan menguji kecukupan premis pembatas.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: a+b < 36 tidak cukup menjamin √a+√b < 6, misalnya a=b=16.",
+        "Benar: kedua premis benar dan penjumlahannya sah.",
+        "Salah: akar tidak distributif terhadap penjumlahan.",
+        "Salah: √7 > 2 sehingga premis pertama keliru."
+      ]
+    },
+    {
+      "kode": 1276,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menerjemahkan batas geometri ke interval radikan diskret sambil mempertahankan ketaksamaan ketat.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 4 adalah jumlah sisi, bukan jumlah radikan.",
+        "Salah: rentang 26–35 mencakup kedua ujung dan berisi 10 nilai.",
+        "Benar: 35−26+1 = 10.",
+        "Salah: 25 dan 36 tidak memenuhi batas ketat."
+      ]
+    },
+    {
+      "kode": 1277,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menggabungkan dua domain dan menguji kepastian relasi dengan argumen serta contoh penyangkal.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: a²<a dan mengakarkan a²<a memberi a<√a.",
+        "Benar: 1/b<1 dan b²>1.",
+        "Salah: a=1/4,b=2 memberi ab=1/2.",
+        "Benar: 1/a>1>a."
+      ]
+    },
+    {
+      "kode": 1278,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai pengali minimal dan merumuskan keluarga solusi menggunakan paritas eksponen.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 72×1 bukan kuadrat, 72×2=144.",
+        "Benar: 72×8=576=24².",
+        "Salah: keterbagian tidak menjamin kuadrat; 14²<216<15².",
+        "Benar: 72×2t²=144t²=(12t)²."
+      ]
+    },
+    {
+      "kode": 1279,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi keamanan transformasi program berdasarkan cakupan domain dan merumuskan perbaikan universal.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: |x|=x untuk x≥0.",
+        "Salah: x negatif menghasilkan nilai berbeda.",
+        "Benar: √4=2 sedangkan x=−2.",
+        "Benar: nilai mutlak merupakan bentuk identik pada seluruh domain real."
+      ]
+    },
+    {
+      "kode": 1280,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis perambatan faktor pangkat pada besaran berdimensi berbeda dan mengevaluasi penalaran aditif.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 16/8=2.",
+        "Benar: 6×16² dibagi 6×8² adalah 4.",
+        "Salah: faktor volume 2×2×2=8, bukan 2×3.",
+        "Benar: (2s)³=8s³."
+      ]
+    },
+    {
+      "kode": 1281,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; pengenalan faktorisasi prima.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: hasil 84 dan semua basis prima.",
+        "Salah: hasilnya 126.",
+        "Salah: 4 dan 21 bukan prima.",
+        "Salah: 21 masih komposit."
+      ]
+    },
+    {
+      "kode": 1282,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menghitung FPB langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 6 faktor bersama tetapi bukan terbesar.",
+        "Benar: 12 membagi keduanya dan memuat pangkat bersama maksimal.",
+        "Salah: 18 tidak membagi 48.",
+        "Salah: 144 adalah KPK, bukan faktor."
+      ]
+    },
+    {
+      "kode": 1283,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; menerapkan aturan pangkat maksimum untuk menghitung KPK dua bilangan secara langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 4 adalah FPB.",
+        "Salah: 16 tidak habis dibagi 12.",
+        "Benar: kelipatan positif bersama terkecil 24.",
+        "Salah: 96 kelipatan bersama tetapi bukan terkecil."
+      ]
+    },
+    {
+      "kode": 1284,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengidentifikasi prima.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 1 hanya mempunyai satu faktor positif.",
+        "Salah: 21=3×7.",
+        "Benar: tidak habis dibagi 2,3,5 dan √29<6.",
+        "Salah: 39=3×13."
+      ]
+    },
+    {
+      "kode": 1285,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; konteks KPK langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 16 bukan kelipatan 6 ataupun 10.",
+        "Salah: 20 bukan kelipatan 6.",
+        "Benar: 30 kelipatan positif bersama pertama.",
+        "Salah: 60 juga bersama tetapi bukan pertama."
+      ]
+    },
+    {
+      "kode": 1286,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; penerapan FPB langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: bisa 6 paket sehingga 3 tidak maksimal.",
+        "Benar: tiap paket memuat 3 pensil dan 4 penghapus.",
+        "Salah: 18 tidak habis dibagi 12.",
+        "Salah: 72 melebihi jumlah tiap jenis barang dan tidak membaginya."
+      ]
+    },
+    {
+      "kode": 1287,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; memeriksa apakah pembagian bilangan30 oleh setiap kandidat menghasilkan bilangan bulat.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 5×6=30.",
+        "Benar: 6×5=30.",
+        "Salah: 8×3=24 dan 8×4=32.",
+        "Benar: 15×2=30."
+      ]
+    },
+    {
+      "kode": 1288,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali kelipatan bersama.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: habis dibagi 4 dan 6.",
+        "Salah: tidak habis dibagi 4.",
+        "Benar: 24/4=6 dan 24/6=4.",
+        "Salah: tidak habis dibagi 4."
+      ]
+    },
+    {
+      "kode": 1289,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; membaca faktorisasi.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: terdapat 2,3,5.",
+        "Salah: 4=2×2 sehingga bukan prima.",
+        "Benar: 15×4=60.",
+        "Benar: 60×2=120."
+      ]
+    },
+    {
+      "kode": 1290,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; penerapan definisi.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: faktor bersama terbesar 7.",
+        "Benar: kelipatan positif bersama terkecil 42.",
+        "Salah: 21/14=1,5 bukan bilangan bulat.",
+        "Benar: 14/7=2 dan 21/7=3."
+      ]
+    },
+    {
+      "kode": 1291,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menggabungkan syarat pembagi bersama dan batas isi minimal untuk optimasi diskret.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 24 paket hanya memberi 2 roti per paket.",
+        "Salah: 72 tidak habis dibagi 16.",
+        "Benar: 12 paket berisi 4 roti dan 6 susu.",
+        "Salah: layak tetapi tidak maksimal karena 12 layak."
+      ]
+    },
+    {
+      "kode": 1292,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis perbedaan fase awal dan menolak penerapan KPK tanpa penyesuaian.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 18 bukan kelipatan 12.",
+        "Benar: 24=2×12=6+18.",
+        "Salah: B tidak menyala pada 36 karena (36−6)/18 bukan bulat.",
+        "Salah: detik 24 memenuhi keduanya."
+      ]
+    },
+    {
+      "kode": 1293,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menyaring pembagi bersama menggunakan batas teknis, bukan mengambil FPB secara otomatis.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: melampaui batas 50.",
+        "Salah: 180 tidak habis dibagi 48.",
+        "Salah: 180 tidak habis dibagi 40.",
+        "Benar: 180/30=6,240/30=8; tidak ada pembagi 60 antara 30 dan 50."
+      ]
+    },
+    {
+      "kode": 1294,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengidentifikasi algoritme yang tertukar dari struktur eksponen dan mengoreksinya.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: penggabungan maksimum membentuk kelipatan, bukan faktor bersama.",
+        "Benar: 8×9×5=360 dan FPB=4×3=12.",
+        "Salah: faktor 2 dan 3 tetap bersama.",
+        "Salah: FPB tidak melebihi bilangan terkecil."
+      ]
+    },
+    {
+      "kode": 1295,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengubah dua kondisi sisa menjadi kelipatan bersama dan menerapkan kendala rentang digit.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 10 dibagi 6 bersisa 4.",
+        "Salah: 14 dibagi 8 bersisa 6.",
+        "Salah: 24 bersisa 0.",
+        "Benar: 26=4×6+2=3×8+2."
+      ]
+    },
+    {
+      "kode": 1296,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menyatukan tiga syarat keterbagian dengan interval ukuran tim.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 24/6=4,36/6=6,60/6=10.",
+        "Salah: 7 tidak membagi 24.",
+        "Salah: 8 tidak membagi 36 atau 60.",
+        "Salah: 9 tidak membagi 24 atau 60."
+      ]
+    },
+    {
+      "kode": 1297,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis batas interval terbuka setelah menentukan siklus bersama.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: tidak ada kelipatan positif 60 yang kurang dari 60.",
+        "Salah: menghitung kejadian 08.00 yang dikecualikan.",
+        "Salah: menghitung 07.00 dan 08.00 padahal keduanya dikecualikan.",
+        "Salah: pertemuan tidak terjadi tiap 20 menit."
+      ]
+    },
+    {
+      "kode": 1298,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menilai argumen validasi pasangan menggunakan dua invarian, bukan sekadar menerima hasil.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 48 ≠ 96 dan tidak ada identitas jumlah tersebut.",
+        "Benar: produk 540 dan FPB 6, sehingga KPK 90.",
+        "Salah: 90−18=72.",
+        "Salah: harus memenuhi faktor prima dan produk tertentu."
+      ]
+    },
+    {
+      "kode": 1299,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menggabungkan keterbagian, optimasi jarak, dan perbedaan jumlah titik dengan selang.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 84 tidak habis dibagi 10.",
+        "Benar: 84/7+1=13, paling sedikit.",
+        "Salah: jarak 6 memberi 15 bendera, bukan 14, dan bukan minimum.",
+        "Salah: 84 tidak habis dibagi 8."
+      ]
+    },
+    {
+      "kode": 1300,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan fleksibilitas dua skema pengemasan dari campuran kotak lalu menerapkan batas minimum.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 102 tidak habis dibagi 12 atau 18.",
+        "Benar: 108/12=9 dan 108/18=6.",
+        "Salah: 120 tidak habis dibagi 18.",
+        "Salah: 126 tidak habis dibagi 12."
+      ]
+    },
+    {
+      "kode": 1301,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis pola faktor melalui eksponen prima dan membedakan jumlah faktor prima dari jumlah seluruh faktor.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:faktor16 adalah1,2,4,8,16,sebanyak5.",
+        "Benar:faktor25 hanya1,5,25.",
+        "Salah:faktor27 adalah1,3,9,27,sebanyak4.",
+        "Salah:tiga prima berbeda menghasilkan2³=8faktor,tidak hanya3."
+      ]
+    },
+    {
+      "kode": 1302,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji klaim universal dan memilih contoh yang menunjukkan pengaruh faktor bersama.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: contoh tersebut justru memenuhi klaim.",
+        "Benar: memberikan satu pasangan dengan KPK berbeda dari produk.",
+        "Salah: kedua bilangan relatif prima sehingga produk memang KPK.",
+        "Salah: contoh ini bukan penyangkal."
+      ]
+    },
+    {
+      "kode": 1303,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menyusun himpunan solusi dengan batas minimum dan menilai konsekuensi pilihan optimal.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 42/7=6 dan 70/7=10.",
+        "Benar: 42/14=3 dan 70/14=5.",
+        "Salah: 42 tidak habis dibagi 10.",
+        "Benar: panjang maksimal FPB=14 menghasilkan 8 potong."
+      ]
+    },
+    {
+      "kode": 1304,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis arah hubungan pembagi dan kelipatan dari struktur prima.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: minimum eksponen memberi 2×3=6.",
+        "Benar: maksimum eksponen memberi 4×9=36.",
+        "Benar: setiap kelipatan bersama harus memuat 2² dan 3².",
+        "Salah: 1,2,3 adalah faktor bersama tetapi bukan kelipatan 6."
+      ]
+    },
+    {
+      "kode": 1305,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis frekuensi pertemuan dan status masing-masing alarm pada batas pengamatan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: KPK(8,12)=24.",
+        "Benar: 48=2×24.",
+        "Salah: hanya dua kejadian, bukan tiga.",
+        "Benar: 60/12=5 bulat sedangkan 60/8=7,5."
+      ]
+    },
+    {
+      "kode": 1306,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis kekurangan faktor prima untuk menyusun syarat perlu dan cukup pengali.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: faktor 2² dan 7 pada 84 menuntut tambahan 2×7.",
+        "Benar: 90×14=1260=84×15.",
+        "Salah: 90×7=630 tidak habis dibagi 84 karena kekurangan satu faktor 2.",
+        "Benar: 90×28=2520=84×30."
+      ]
+    },
+    {
+      "kode": 1307,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan syarat sudut dengan pembagi bersama dan membedakan lintasan tertutup dari terbuka.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 54/18=3 dan 90/18=5.",
+        "Salah: 90 tidak habis dibagi 27.",
+        "Benar: FPB kedua sisi 18.",
+        "Salah: pada keliling tertutup titik akhir sama dengan titik awal, sehingga 16 tiang."
+      ]
+    },
+    {
+      "kode": 1308,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan syarat perlu dari syarat cukup dalam validasi pasangan bilangan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: FPB(12,20)=4 dan KPK=60.",
+        "Benar: 4 membagi 60 sehingga FPB=4,KPK=60.",
+        "Salah: FPB 2 bukan 4.",
+        "Benar: pasangan 8,30 merupakan penyangkal kecukupan produk saja."
+      ]
+    },
+    {
+      "kode": 1309,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji apakah kendala tambahan aktif membatasi optimum FPB, bukan menganggap selalu mengubah jawaban.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 40/8=5≥4 dan 56/8=7.",
+        "Salah: 56/10 tidak bulat.",
+        "Benar: FPB=8 sudah layak di bawah batas 10 paket.",
+        "Benar: 4 paket berisi 10 jeruk dan 14 apel, sedangkan 8 juga layak."
+      ]
+    },
+    {
+      "kode": 1310,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis kecukupan eksponen prima untuk keterbagian dan pengali minimal.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: 210/15=14.",
+        "Salah: pangkat 2 pada 210 hanya satu.",
+        "Benar: 420/12=35 sedangkan 210/12 tidak bulat.",
+        "Benar: 3² tidak membagi faktorisasi 210."
+      ]
+    },
+    {
+      "kode": 1311,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menyusun seluruh pasangan faktor koprima untuk mengoptimalkan jumlah di bawah dua kendala.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar: pasangan 40 dan 48 menghasilkan jumlah 88,FPB8,KPK240.",
+        "Salah: 24 dan 80 layak tetapi jumlah104 lebih besar.",
+        "Salah: 16 dan120 layak tetapi jumlah136 lebih besar.",
+        "Salah: 8 dan240 layak tetapi bukan jumlah minimum."
+      ]
+    },
+    {
+      "kode": 1312,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menggabungkan fase berbeda, siklus ulang, dan batas waktu pencarian.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: 45−3=42 tidak habis dibagi12.",
+        "Salah: 48 tidak habis dibagi9.",
+        "Benar: 63/9=7 dan (63−3)/12=5, setelah pertemuan27.",
+        "Salah: 72−3=69 bukan kelipatan12."
+      ]
+    },
+    {
+      "kode": 1313,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menyatukan dua kondisi sisa menjadi kelas kelipatan bersama lalu menyaringnya dengan rentang dan keterbagian tambahan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:113 memenuhi dua sisa tetapi tidak habis dibagi5.",
+        "Salah:149 memenuhi dua sisa tetapi tidak habis dibagi5.",
+        "Benar:185=12×15+5=18×10+5 dan185/5=37.",
+        "Salah:161 dibagi18 bersisa17,bukan5."
+      ]
+    },
+    {
+      "kode": 1314,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi pembagi bersama dengan dua kendala yang berlawanan arah dan memilih optimum layak.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah: melampaui15 gelang.",
+        "Salah:15 tidak membagi72 atau120.",
+        "Benar:12 gelang masing-masing6 merah dan10 biru, total16≤20.",
+        "Salah:8 gelang masing-masing24 manik, melebihi20."
+      ]
+    },
+    {
+      "kode": 1315,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menggabungkan tuntutan kelipatan dengan nilai FPB eksak dan membuktikan minimalitas.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:FPB(18,60)=6.",
+        "Benar:36 kelipatan18 dan FPB dengan60 ialah12.",
+        "Salah:60 tidak habis dibagi18 serta FPBnya60.",
+        "Salah:FPB(180,60)=60."
+      ]
+    },
+    {
+      "kode": 1316,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menilai alternatif pengemasan tiga jenis dengan rentang kapasitas dan sasaran minimisasi jumlah wadah.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:layak tetapi memerlukan36 botol, lebih banyak.",
+        "Benar:terbesar di antara pembagi36 yang memenuhi rentang.",
+        "Salah:108 dan180 tidak habis dibagi24.",
+        "Salah:melampaui kapasitas maksimum30."
+      ]
+    },
+    {
+      "kode": 1317,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memeriksa nilai FPB eksak dan KPK serentak,serta menolak kandidat yang hanya memenuhi salah satu syarat.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:10 membagi300.",
+        "Benar:FPB20,150=10 dan produk3000.",
+        "Benar:FPB30,100=10 dan produk3000.",
+        "Salah:FPB(60,100)=20,bukan10,meskipun KPKnya300."
+      ]
+    },
+    {
+      "kode": 1318,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menarik syarat perlu dari FPB eksak serta membedakan batas eksponen pada prima yang berbeda.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:3 faktor FPB sehingga membagi n.",
+        "Benar:pangkat2 minimum dengan3 harus1 sehingga n genap tetapi bukan kelipatan4.",
+        "Salah:n=18 memenuhi FPB6 dan habis dibagi9.",
+        "Benar:identitas hasil kali memberi4n."
+      ]
+    },
+    {
+      "kode": 1319,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis jadwal dan dampak perubahan periode serta ketepatan hitungan dalam rentang.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:kelipatan42 positif di bawah101 hanya42 dan84.",
+        "Salah:63/14=4,5.",
+        "Benar:7 membagi21 sehinggaKPK21.",
+        "Salah:hanya dua;hari0 di luar rentang."
+      ]
+    },
+    {
+      "kode": 1320,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Salah",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi klaim, memilah penyangkal sah, dan menggantinya dengan generalisasi yang dapat dibuktikan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:2 dan3 keduanya prima, jadi bukan penyangkal.",
+        "Salah:5 dan7 prima, jadi kasus ini mendukung saja.",
+        "Benar:1 bukan prima dan9 komposit meskipun FPB keduanya1.",
+        "Benar:jika masih ada faktor bersama>1 maka d bukan FPB terbesar."
+      ]
+    },
+    {
+      "kode": 1321,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; menyederhanakan rasio.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:2 dan3 relatif prima.",
+        "Salah:urutan dibalik.",
+        "Salah:senilai tetapi belum paling sederhana.",
+        "Salah:rasio1/6 berbeda dari2/3."
+      ]
+    },
+    {
+      "kode": 1322,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; penggunaan skala langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:0,3 km=30000 cm.",
+        "Benar:100000 cm=1 km.",
+        "Salah:terlalu besar sepuluh kali.",
+        "Salah:terlalu besar seratus kali."
+      ]
+    },
+    {
+      "kode": 1323,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; rumus kecepatan langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:12×2=24.",
+        "Salah:mengurangi jarak dengan waktu tidak menghasilkan kecepatan.",
+        "Salah:menjumlahkan24 dan2 tidak sah secara satuan.",
+        "Salah:48 hasil perkalian, bukan pembagian."
+      ]
+    },
+    {
+      "kode": 1324,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; perbandingan senilai langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:hanya cukup untuk5 gelas.",
+        "Benar:200×6/4=300.",
+        "Salah:cukup untuk8 gelas.",
+        "Salah:mengabaikan pembagian4."
+      ]
+    },
+    {
+      "kode": 1325,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; perbandingan berbalik nilai langsung.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:jumlah pekerja dua kali,waktu setengah.",
+        "Salah:mengabaikan tambahan pekerja.",
+        "Salah:14 bukan hasil model berbalik nilai.",
+        "Salah:menggunakan perbandingan senilai."
+      ]
+    },
+    {
+      "kode": 1326,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; pembagian total menurut rasio.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:8 jumlah bagian, bukan kelereng merah.",
+        "Benar:satu bagian5,kelereng merah15.",
+        "Salah:24 bukan3/8 dari40.",
+        "Salah:25 adalah jumlah biru."
+      ]
+    },
+    {
+      "kode": 1327,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C2",
+      "alasanTuntutan": "Bukan HOTS; mengenali rasio senilai dengan menyederhanakan kedua suku menggunakan faktor yang sama.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:4/10=2/5.",
+        "Benar:6/15=2/5.",
+        "Salah:5/2 kebalikan2/5.",
+        "Benar:8/20=2/5."
+      ]
+    },
+    {
+      "kode": 1328,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; konversi satuan laju.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:10×3,6=36 km/jam.",
+        "Benar:600×60=36000 m/jam.",
+        "Salah:36 m/detik=129,6 km/jam.",
+        "Salah:1 km/menit=60 km/jam."
+      ]
+    },
+    {
+      "kode": 1329,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; penerapan skala linear.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:400/20=20.",
+        "Benar:rasio model:asli=1:20.",
+        "Salah:justru model lebih kecil.",
+        "Benar:pertambahan panjang mengikuti faktor1/20."
+      ]
+    },
+    {
+      "kode": 1330,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C3",
+      "alasanTuntutan": "Bukan HOTS; model debit konstan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:3×5=15.",
+        "Benar:30/3=10.",
+        "Salah:3×2=6.",
+        "Benar:rasio V/t tetap3."
+      ]
+    },
+    {
+      "kode": 1331,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Mengevaluasi klaim berdasarkan bagian terhadap keseluruhan, bukan jumlah absolut.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:mengabaikan air dan total campuran.",
+        "Benar:16/40>15/40.",
+        "Salah:selisih jumlah bukan kriteria konsentrasi.",
+        "Salah:fraksi konsentrat memungkinkan perbandingan."
+      ]
+    },
+    {
+      "kode": 1332,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis perubahan representasi peta dan membedakan dua objek perbandingan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:itu skala bila peta diperkecil setengah panjang.",
+        "Salah:pembesaran mengubah rasio panjang.",
+        "Benar:2 cm salinan mewakili50000 cm asli,sehingga1:25000.",
+        "Salah:2:1 membandingkan salinan dengan peta awal,bukan dengan bumi."
+      ]
+    },
+    {
+      "kode": 1333,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis bobot waktu dan mengoreksi model rata-rata yang tidak sah.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:durasi kedua laju berbeda.",
+        "Benar:total jarak dibagi total waktu.",
+        "Salah:menjumlah laju bukan rata-rata.",
+        "Salah:kesamaan jarak tidak membenarkan rata-rata aritmetika."
+      ]
+    },
+    {
+      "kode": 1334,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membagi proses menjadi dua fase dan mempertahankan beban kerja total saat sumber daya berubah.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:4+80/8=14.",
+        "Salah:120/8=15 menganggap8 pekerja sejak awal.",
+        "Salah:sisa10 hari tidak sama dengan12 hari lagi.",
+        "Salah:tidak sesuai beban sisa80."
+      ]
+    },
+    {
+      "kode": 1335,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menyusun model laju bersih dari aliran berlawanan dan memeriksa estimasi operasional.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:mengabaikan aliran keluar.",
+        "Salah:aliran keluar harus dikurangkan.",
+        "Benar:menggunakan neraca volume bersih.",
+        "Salah:2 liter/menit bukan laju pertambahan."
+      ]
+    },
+    {
+      "kode": 1336,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Merekonstruksi jumlah awal dari perubahan satu komponen dan dua rasio.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:k=2 memberi rasio12:8=3:2,bukan9:8.",
+        "Benar:awal12 dan16,setelah18:16=9:8.",
+        "Salah:k=6 memberi24:24=1:1.",
+        "Salah:k=8 memberi30:32=15:16."
+      ]
+    },
+    {
+      "kode": 1337,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menormalisasi paket berbeda ukuran dan menilai keputusan pembelian pada kebutuhan sama.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:arah hemat terbalik.",
+        "Benar:biayaA140000,B135000.",
+        "Salah:25500 adalah selisih harga paket berbeda massa,bukan selisih10kg.",
+        "Salah:benar tokonya,tetapi besar hemat tidak benar."
+      ]
+    },
+    {
+      "kode": 1338,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis perubahan fase gerak dan memilih titik awal waktu yang diminta.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:60/5 memakai laju A yang sudah nol.",
+        "Benar:jarak sisa60 dibagi laju B4.",
+        "Salah:60/1 berlaku bila A masih bergerak5,justru jarak terus bertambah.",
+        "Salah:75 adalah waktu sejak keberangkatan,bukan sejak berhenti."
+      ]
+    },
+    {
+      "kode": 1339,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan kesimpulan benar dengan alasan benar sambil menelusuri skala luas dan konversi satuan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:konversi dilakukan pada kedua panjang sebelum perkalian.",
+        "Salah:24cm²×10000=240000cm²=24m²,bukan2400.",
+        "Salah:terlalu kecil seratus kali.",
+        "Salah:alasan salah,faktor luas terhadap cm² adalah100²."
+      ]
+    },
+    {
+      "kode": 1340,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis hubungan dua rasio dengan komponen penghubung yang berbeda satuan bagian.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:menghubungkan rasio tanpa menyamakan Budi.",
+        "Benar:8/12×12/15=8/15.",
+        "Salah:3:4 bukan rasio Ana terhadap Cici.",
+        "Salah:6:15=2:5 tetap kesimpulan keliru."
+      ]
+    },
+    {
+      "kode": 1341,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghitung sumber daya tersisa sebelum menerapkan perbandingan berbalik pada populasi baru.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:10 adalah sisa durasi bila kambing tetap12.",
+        "Salah:tidak sesuai sisa120 kambing-hari.",
+        "Benar:8×15=120.",
+        "Salah:180/8=22,5 mengabaikan pakan terpakai."
+      ]
+    },
+    {
+      "kode": 1342,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memeriksa keputusan dan argumennya dengan normalisasi produksi terhadap waktu.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:menilai hasil keputusan terpisah dari validitas alasannya.",
+        "Salah:mengabaikan durasi produksi.",
+        "Salah:laju yang dihitung berbeda.",
+        "Salah:waktu lebih lama tidak berarti kecepatan lebih tinggi."
+      ]
+    },
+    {
+      "kode": 1343,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Membedakan jumlah zat tetap dari perubahan rasio terhadap air dan total.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:2:6=1:3 dan2:8=1:4.",
+        "Benar:bagian terhadap total turun0,25 menjadi0,2.",
+        "Salah:sirup tidak dikeluarkan dan tetap2liter.",
+        "Benar:fraksi konsentrat menurun."
+      ]
+    },
+    {
+      "kode": 1344,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menelusuri tiga representasi jarak dan skala akibat transformasi salinan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:6×0,5=3.",
+        "Benar:120000cm=1,2km.",
+        "Salah:itu untuk pembesaran dua kali.",
+        "Benar:penyebut berlipat dua ketika panjang peta dibagi dua."
+      ]
+    },
+    {
+      "kode": 1345,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menghubungkan laju relatif, waktu temu, dan pembagian jarak untuk mengaudit beberapa laporan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:gerak saling mendekat menjumlahkan laju.",
+        "Benar:90×2=180.",
+        "Salah:pengendara40 menempuh80km.",
+        "Benar:durasi sama membuat rasio jarak sama dengan rasio kecepatan."
+      ]
+    },
+    {
+      "kode": 1346,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menyimpulkan beban dari hasil parsial dan membedakan tenaga total dengan tambahan.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:setengah tersisa sama besar dengan yang selesai.",
+        "Benar:12/2=6.",
+        "Salah:5pekerja×2hari=10,kurang dari12.",
+        "Benar:6−4=2."
+      ]
+    },
+    {
+      "kode": 1347,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis pembobotan waktu dan menguji dua kandidat rata-rata.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:60 dibagi2=30.",
+        "Salah:45 rata-rata aritmetika dua laju,durasinya tidak sama.",
+        "Benar:120/3=40.",
+        "Benar:2/(1+2)=2/3."
+      ]
+    },
+    {
+      "kode": 1348,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis invarian rasio dan perubahan besaran luas di bawah pembesaran sebangun.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:15×2=30.",
+        "Benar:20/10=2.",
+        "Salah:600/150=4.",
+        "Benar:20:30=10:15=2:3."
+      ]
+    },
+    {
+      "kode": 1349,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menguji penilaian ekonomi dengan satuan pembanding konsisten dan mendeteksi kekeliruan harga absolut.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:12×3000=36000.",
+        "Benar:2500<3000.",
+        "Salah:membandingkan total pada kuota berbeda.",
+        "Benar:3000−2500=500."
+      ]
+    },
+    {
+      "kode": 1350,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memodelkan debit bertahap dengan waktu aktivasi berbeda dan mengaudit total volume.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:90/6=15.",
+        "Benar:15×3=45.",
+        "Salah:kedua aliran masuk dijumlahkan menjadi20.",
+        "Benar:45+(15+5)×3=105."
+      ]
+    },
+    {
+      "kode": 1351,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis penggantian campuran homogen dan konservasi volume untuk mencapai rasio target.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:sirup akhir2,5liter,rasio5:19.",
+        "Salah:sirup akhir2,25liter,rasio3:13.",
+        "Benar:sirup tersisa2liter,air10liter,rasio1:5.",
+        "Salah:sirup akhir1,5liter,air10,5liter,rasio1:7."
+      ]
+    },
+    {
+      "kode": 1352,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi batas waktu menyeluruh dan memilih laju minimum layak setelah fase perjalanan serta jeda.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:80/40=2jam sehingga total3,5jam.",
+        "Salah:80/48=5/3jam sehingga melewati3jam.",
+        "Benar:sisa perjalanan tepat1,5jam.",
+        "Salah:memenuhi tenggat,tetapi bukan minimum."
+      ]
+    },
+    {
+      "kode": 1353,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Menyusun neraca kerja lintas fase aktif dan berhenti,lalu mengoptimalkan tambahan tenaga dengan batas kalender.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:9×8=72<80.",
+        "Benar:(8+2)×8=80.",
+        "Salah:layak tetapi tidak minimal.",
+        "Salah:layak tetapi melebihi kebutuhan minimum."
+      ]
+    },
+    {
+      "kode": 1354,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "A"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Memisahkan dua komponen laju dari pengamatan berlawanan arah dan menghindari atribusi seluruh selisih pada satu arus.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:setengah selisih kedua laju adalah arus.",
+        "Salah:4 selisih laju,yang sama dengan dua kali arus.",
+        "Salah:10 adalah laju perahu relatif air.",
+        "Salah:20 jumlah laju,bukan arus."
+      ]
+    },
+    {
+      "kode": 1355,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "C"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis efek transfer dua arah pada selisih sekaligus konservasi jumlah.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:menganggap selisih hanya18000 sehingga satu bagian6000.",
+        "Salah:tidak memenuhi3bagian=36000.",
+        "Benar:awal48000 dan84000,akhir66000 masing-masing.",
+        "Salah:awal72000 dan126000,transfer18000 belum menyamakan."
+      ]
+    },
+    {
+      "kode": 1356,
+      "opsiDitelaah": 4,
+      "type": "PG",
+      "kunci": [
+        "B"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi keputusan berbasis komponen tarif dengan membandingkan biaya total pada volume tertentu.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Salah:padajumlah>100 A lebih murah.",
+        "Benar:36000−34000=2000.",
+        "Salah:justruB lebih mahal2000.",
+        "Salah:titik impas100lembar,bukan120."
+      ]
+    },
+    {
+      "kode": 1357,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menganalisis hubungan ukuran asli,luas,dan skala salinan setelah pembesaran nonbulat.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:8×250=2000cm dan12×250=3000cm.",
+        "Benar:20×30=600.",
+        "Salah:penyebut harus dibagi1,5,bukan dikalikan.",
+        "Benar:8×1,5=12 dan12×1,5=18."
+      ]
+    },
+    {
+      "kode": 1358,
+      "opsiDitelaah": 4,
+      "type": "PGK",
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "level": "C4",
+      "alasanTuntutan": "Menyelaraskan dua acuan waktu dan menguji konsistensi jarak pada gerak susul.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:6×20=120.",
+        "Benar:120/(8−6)=60.",
+        "Salah:detik sejakA mulai80,bukan60.",
+        "Benar:6×80=8×60=480."
+      ]
+    },
+    {
+      "kode": 1359,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi metode agregasi kadar serta mengidentifikasi kondisi yang membuat metode alternatif valid.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:10×0,2+5×0,5=4,5.",
+        "Salah:volumeA dua kaliB sehingga kadar berbobot,bukan rata-rata sederhana.",
+        "Benar:4,5/15=0,3.",
+        "Benar:volume sama menghasilkan bobot yang sama pada dua kadar."
+      ]
+    },
+    {
+      "kode": 1360,
+      "opsiDitelaah": 4,
+      "type": "Kategori",
+      "kunci": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "level": "C5",
+      "alasanTuntutan": "Mengevaluasi rencana bertahap dan rancangan alternatif dengan invarian beban serta syarat minimal tenaga.",
+      "status": "Konsisten secara struktur dan label kunci;ditelaah oleh penyusun",
+      "buktiOpsi": [
+        "Benar:5×4/60=1/3.",
+        "Benar:sisa40 dibagi8=5.",
+        "Salah:tim8 tidak bekerja sejak awal;total4+5=9hari.",
+        "Benar:9pekerja hanya36pekerja-hari,sedangkan10 tepat40."
+      ]
+    }
+  ],
+  "batasan": [
+    "Belum ditelaah ahli independen.",
+    "Belum diuji coba siswa;difficulty merupakan perkiraan penyusun.",
+    "Tidak dilakukan uji plagiarisme seluruh internet.",
+    "Rekalkulasi otomatis hanya pada kasus terpilih;tidak mengklaim pembuktian formal atas seluruh isi."
+  ],
+  "kesalahan": []
+}

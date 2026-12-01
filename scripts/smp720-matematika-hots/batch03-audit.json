@@ -1,0 +1,4857 @@
+{
+  "batch": "batch03",
+  "tanggalBukti": "2026-12-01",
+  "diauditPada": "2026-12-01T02:22:15.077Z",
+  "status": "LULUS",
+  "jumlahSoal": 120,
+  "rentangKode": [
+    1481,
+    1600
+  ],
+  "jumlahOpsiDiaudit": 480,
+  "jumlahHots": 90,
+  "distribusi": {
+    "Sistem persamaan linear dua variabel": {
+      "Mudah": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Relasi dan fungsi": {
+      "Mudah": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Barisan dan deret": {
+      "Mudah": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    }
+  },
+  "sha256": "24960b76aace52fe267f6515ba53586a15dfd10596a470f15696d2d9834d57de",
+  "metode": "Validasi struktur dan distribusi; rekalkulasi independen per nomor melalui tiga modul pemeriksa; pencocokan 480 nilai kebenaran terhadap kunci dan audit opsi. Telaah tuntutan analisis/evaluasi dicatat per soal, bukan inferensi label otomatis.",
+  "catatanOriginalitas": "120 pertanyaan literal individual; tidak menggunakan generator parameter. Keunikan teks dan signature diperiksa dalam batch; bukan klaim pencarian kemiripan seluruh internet.",
+  "referensi": "batch03-referensi.json",
+  "hasil": [
+    {
+      "kode": 1481,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Solusi via determinan: 6,3; uji kedua persamaan untuk setiap pasangan.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "(3,6)",
+          "benar": false,
+          "alasanMatematis": "Salah: selisihnya −3."
+        },
+        {
+          "huruf": "B",
+          "opsi": "(6,3)",
+          "benar": true,
+          "alasanMatematis": "Benar: jumlah 9 dan selisih 3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "(5,4)",
+          "benar": false,
+          "alasanMatematis": "Salah: selisihnya 1."
+        },
+        {
+          "huruf": "D",
+          "opsi": "(9,3)",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlahnya 12."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1482,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Buku=4000; pena=3000; substitusi dua transaksi lolos.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Rp2.000",
+          "benar": false,
+          "alasanMatematis": "Salah: bersama buku Rp4.000 hanya Rp6.000."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rp4.000",
+          "benar": false,
+          "alasanMatematis": "Salah: ini harga buku."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Rp5.000",
+          "benar": false,
+          "alasanMatematis": "Salah: total satu buku dan pena menjadi Rp9.000."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Rp3.000",
+          "benar": true,
+          "alasanMatematis": "Benar: 2(4.000)+3.000=11.000."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1483,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Dari y−2x=0 dan x+y=15: x=5, y=10.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "5",
+          "benar": true,
+          "alasanMatematis": "Benar: y=10 dan jumlahnya 15."
+        },
+        {
+          "huruf": "B",
+          "opsi": "10",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlah menjadi 30."
+        },
+        {
+          "huruf": "C",
+          "opsi": "3",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlah menjadi 9."
+        },
+        {
+          "huruf": "D",
+          "opsi": "7,5",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlah menjadi 22,5."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1484,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Solusi model A–D: [[19.5,14.5],[6,11],[11,6],[15.454545454545455,3.090909090909091]]; cek kembali keliling 34 dan selisih 5.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "p+l=34 dan p−l=5",
+          "benar": false,
+          "alasanMatematis": "Salah: setengah keliling adalah 17."
+        },
+        {
+          "huruf": "B",
+          "opsi": "p+l=17 dan l−p=5",
+          "benar": false,
+          "alasanMatematis": "Salah: tanda selisih terbalik."
+        },
+        {
+          "huruf": "C",
+          "opsi": "p+l=17 dan p−l=5",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua kalimat diterjemahkan tepat."
+        },
+        {
+          "huruf": "D",
+          "opsi": "2p+l=34 dan p=5l",
+          "benar": false,
+          "alasanMatematis": "Salah: keliling dan hubungan panjang keduanya keliru."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1485,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Titik potong=2,3; keempat titik diuji pada kedua garis.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "(2,4)",
+          "benar": false,
+          "alasanMatematis": "Salah: 2+2(4)=10."
+        },
+        {
+          "huruf": "B",
+          "opsi": "(3,2)",
+          "benar": false,
+          "alasanMatematis": "Salah: koordinat x bukan 2."
+        },
+        {
+          "huruf": "C",
+          "opsi": "(2,6)",
+          "benar": false,
+          "alasanMatematis": "Salah: 2+2(6)=14."
+        },
+        {
+          "huruf": "D",
+          "opsi": "(2,3)",
+          "benar": true,
+          "alasanMatematis": "Benar: 2+2(3)=8."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1486,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Umur kakak=15, adik=11; jumlah dan selisih terverifikasi.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "15 tahun",
+          "benar": false,
+          "alasanMatematis": "Salah: 15 adalah umur kakak."
+        },
+        {
+          "huruf": "B",
+          "opsi": "11 tahun",
+          "benar": true,
+          "alasanMatematis": "Benar: 11+15=26."
+        },
+        {
+          "huruf": "C",
+          "opsi": "13 tahun",
+          "benar": false,
+          "alasanMatematis": "Salah: umur sama tidak berselisih 4."
+        },
+        {
+          "huruf": "D",
+          "opsi": "9 tahun",
+          "benar": false,
+          "alasanMatematis": "Salah: 9+13=22."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1487,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PGK",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C",
+        "D"
+      ],
+      "rekalkulasi": "x=5, y=3; ekspresi [x,y,x+y,2x−y]=5,3,8,7.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "x=5",
+          "benar": true,
+          "alasanMatematis": "Benar: 3x=15."
+        },
+        {
+          "huruf": "B",
+          "opsi": "y=2",
+          "benar": false,
+          "alasanMatematis": "Salah: y=3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "x+y=8",
+          "benar": true,
+          "alasanMatematis": "Benar: 5+3=8."
+        },
+        {
+          "huruf": "D",
+          "opsi": "2x−y=7",
+          "benar": true,
+          "alasanMatematis": "Benar: 10−3=7."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1488,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "PGK",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "Jumlah koordinat kandidat=6,5,6,12; kedua ruas kiri berbanding dua.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "(1,5)",
+          "benar": true,
+          "alasanMatematis": "Benar: jumlah 6."
+        },
+        {
+          "huruf": "B",
+          "opsi": "(2,3)",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlah 5."
+        },
+        {
+          "huruf": "C",
+          "opsi": "(0,6)",
+          "benar": true,
+          "alasanMatematis": "Benar: jumlah 6."
+        },
+        {
+          "huruf": "D",
+          "opsi": "(6,6)",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlah 12."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1489,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "Kategori",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "Solusi=4,3; baris jumlah=2,0,8; kandidat (7,0) berselisih 7.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Solusinya (4,3).",
+          "benar": true,
+          "alasanMatematis": "Benar: 4+3=7 dan 4−3=1."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Nilai y adalah 4.",
+          "benar": false,
+          "alasanMatematis": "Salah: y=3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menjumlahkan persamaan memberi 2x=8.",
+          "benar": true,
+          "alasanMatematis": "Benar: suku y saling menghapus."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pasangan (7,0) memenuhi kedua persamaan.",
+          "benar": false,
+          "alasanMatematis": "Salah: selisihnya 7."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1490,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Mudah",
+      "type": "Kategori",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "rekalkulasi": "Roti=7 ribu, susu=5 ribu; dua susu=10; banding harga 7<5.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Harga roti Rp7.000.",
+          "benar": true,
+          "alasanMatematis": "Benar: 19−12=7."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Harga susu Rp5.000.",
+          "benar": true,
+          "alasanMatematis": "Benar: 12−7=5."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Dua susu berharga Rp14.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: 2s=10 ribu."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Roti lebih murah daripada susu.",
+          "benar": false,
+          "alasanMatematis": "Salah: 7>5."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1491,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Pengurangan baris=0,4,16; solusi terverifikasi (3,4); koefisien x menjadi nol.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Benar karena 3y−y=2y.",
+          "benar": false,
+          "alasanMatematis": "Salah: koefisien pada persamaan kedua adalah −1."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Salah; ruas kanan seharusnya 20.",
+          "benar": false,
+          "alasanMatematis": "Salah: 18−2=16."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Salah; 3y−(−y)=4y sehingga y=4.",
+          "benar": true,
+          "alasanMatematis": "Benar: tanda minus harus didistribusikan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Salah; x juga harus tetap muncul.",
+          "benar": false,
+          "alasanMatematis": "Salah: 2x−2x=0."
+        }
+      ],
+      "telaahHots": "Menganalisis letak kesalahan tanda dalam bukti eliminasi, bukan sekadar mencari solusi."
+    },
+    {
+      "kode": 1492,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Determinan tambahan A–D=0,1,0,0; hanya data independen memberi pasangan unik (5,3).",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "9a+6b=63",
+          "benar": false,
+          "alasanMatematis": "Salah: tiga kali catatan pertama."
+        },
+        {
+          "huruf": "B",
+          "opsi": "a+b=8",
+          "benar": true,
+          "alasanMatematis": "Benar: determinan 3−2=1 tidak nol."
+        },
+        {
+          "huruf": "C",
+          "opsi": "6a+4b=42",
+          "benar": false,
+          "alasanMatematis": "Salah: sama dengan catatan kedua."
+        },
+        {
+          "huruf": "D",
+          "opsi": "3a+2b=21",
+          "benar": false,
+          "alasanMatematis": "Salah: tidak menambah informasi."
+        }
+      ],
+      "telaahHots": "Membedakan informasi independen dari data berulang untuk keteridentifikasian solusi."
+    },
+    {
+      "kode": 1493,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Sepeda=8, becak=9; klaim 10 becak memberi roda 44; roda ganjil memang mungkin.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Setelah memberi setiap kendaraan 2 roda, tersisa 9 roda; jadi becak 9, bukan 10.",
+          "benar": true,
+          "alasanMatematis": "Benar: 43−34=9 adalah banyak becak."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Jumlah roda harus genap karena jumlah kendaraannya bulat.",
+          "benar": false,
+          "alasanMatematis": "Salah: roda becak berjumlah ganjil."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Becak harus lebih banyak daripada sepeda.",
+          "benar": false,
+          "alasanMatematis": "Salah: bukan syarat model; yang menentukan adalah total roda."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Sepeda dan becak tidak dapat dimodelkan dengan dua variabel.",
+          "benar": false,
+          "alasanMatematis": "Salah: dua jenis kendaraan tepat menjadi dua variabel."
+        }
+      ],
+      "telaahHots": "Menilai klaim dengan strategi dasar dua roda dan interpretasi sisa."
+    },
+    {
+      "kode": 1494,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Ruas koefisien kedua dua kali pertama; residu total=-2 ribu, sehingga tidak ada solusi bahkan di domain real.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Harga jus pasti Rp1.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: ketidakkonsistenan tidak menentukan harga jus."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ada tak hingga pasangan harga yang cocok.",
+          "benar": false,
+          "alasanMatematis": "Salah: total tidak sebanding."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Harga roti pasti negatif.",
+          "benar": false,
+          "alasanMatematis": "Salah: bahkan harga negatif tidak mengatasi 62≠60."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak ada pasangan harga yang memenuhi kedua catatan.",
+          "benar": true,
+          "alasanMatematis": "Benar: eliminasi menghasilkan 0=−2 ribu."
+        }
+      ],
+      "telaahHots": "Menganalisis konsistensi data transaksi sebelum menghitung harga."
+    },
+    {
+      "kode": 1495,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Isi gabungan kandidat=[[1,-1],[3,3],[6,3],[3,6]]; harga=1,15,24,21 ribu; target=3,3.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Mengurangkan harga A dan B, hasil Rp1.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: pengurangan mewakili pensil dikurangi penghapus."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menjumlahkan harga A dan B, hasil Rp15.000.",
+          "benar": true,
+          "alasanMatematis": "Benar: jumlah isi dan harga sesuai target."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengalikan harga A dengan 3, hasil Rp24.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: isinya 6 pensil dan 3 penghapus."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mengalikan harga B dengan 3, hasil Rp21.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: isinya 3 pensil dan 6 penghapus."
+        }
+      ],
+      "telaahHots": "Memilih kombinasi linear yang tepat untuk target tanpa menyelesaikan harga satuan."
+    },
+    {
+      "kode": 1496,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Baris Nia=8,0,24; baris Bayu=0,16,56; keduanya independen dari baris pertama dan mempertahankan solusi.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hanya cara Bayu sah.",
+          "benar": false,
+          "alasanMatematis": "Salah: 2y+(−2y)=0 menjamin cara Nia sah."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Hanya cara Nia sah.",
+          "benar": false,
+          "alasanMatematis": "Salah: perkalian tak nol dan pengurangan Bayu juga sah."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Keduanya sah, tetapi Nia langsung menghapus y tanpa perkalian awal.",
+          "benar": true,
+          "alasanMatematis": "Benar: keduanya ekuivalen, Nia lebih singkat pada langkah awal."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya tidak sah karena koefisien x berbeda.",
+          "benar": false,
+          "alasanMatematis": "Salah: cukup satu variabel memiliki koefisien berlawanan."
+        }
+      ],
+      "telaahHots": "Mengevaluasi keabsahan dan efisiensi dua strategi eliminasi."
+    },
+    {
+      "kode": 1497,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Kecil=6.333333333333333, besar=5.666666666666667; kelayakan bulat=false; total usulan C=63,D=66.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Catatan mustahil: kelebihan dari 48 harus kelipatan 3, sedangkan 17 bukan.",
+          "benar": true,
+          "alasanMatematis": "Benar: syarat kebulatan dilanggar."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Catatan pasti benar karena 65 berada antara 48 dan 84.",
+          "benar": false,
+          "alasanMatematis": "Salah: batas minimum-maksimum hanya syarat perlu."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada 5 kemasan besar dan 7 kecil.",
+          "benar": false,
+          "alasanMatematis": "Salah: totalnya 63."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Ada 6 kemasan besar dan 6 kecil.",
+          "benar": false,
+          "alasanMatematis": "Salah: totalnya 66."
+        }
+      ],
+      "telaahHots": "Menggabungkan model linear dengan syarat jumlah kemasan bulat untuk menguji kelayakan."
+    },
+    {
+      "kode": 1498,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Solusi tanpa koreksi=4,3; sesudah koreksi=3.3333333333333335,2.3333333333333335; bias=0.6666666666666665,0.6666666666666665.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hanya massa balok merah yang terlalu besar.",
+          "benar": false,
+          "alasanMatematis": "Salah: kedua variabel terkena bias."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kedua massa tetap benar karena wadahnya sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: penjumlahan masih memuat bias walau pengurangan menghapusnya."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kedua massa masing-masing terlalu besar 2 kg.",
+          "benar": false,
+          "alasanMatematis": "Salah: tambahan 2 terbagi pada tiga balok dalam tiap pembacaan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kedua massa masing-masing terlalu besar 2/3 kg.",
+          "benar": true,
+          "alasanMatematis": "Benar: 2(2/3)+2/3=2."
+        }
+      ],
+      "telaahHots": "Menelusuri propagasi kesalahan tetap pada solusi dua pengukuran."
+    },
+    {
+      "kode": 1499,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Tarif P=6+4d ribu; titik sama=3; selisih pada d=1,2,4 adalah 4,2,-2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "P selalu lebih murah.",
+          "benar": false,
+          "alasanMatematis": "Salah: pada 1 km, P=10 dan Q=6 ribu."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pada jarak 3 km tarif sama; lebih dari 3 km P lebih murah.",
+          "benar": true,
+          "alasanMatematis": "Benar: tanda 6−2d berubah setelah d=3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pada jarak 2 km tarif sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: P=14 dan Q=12 ribu pada 2 km."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Q lebih murah untuk semua jarak positif.",
+          "benar": false,
+          "alasanMatematis": "Salah: pada 4 km P=22 dan Q=24 ribu."
+        }
+      ],
+      "telaahHots": "Menyimpulkan ambang keputusan dari model tarif yang direkonstruksi."
+    },
+    {
+      "kode": 1500,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Kandidat memberi ruas kiri 10,17; solusi sebenarnya=4,6.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Benar, satu persamaan cukup.",
+          "benar": false,
+          "alasanMatematis": "Salah: memenuhi satu persamaan hanya syarat perlu."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Salah karena kedua koordinat harus sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: tidak ada syarat x=y."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Belum sah; 2(7)+3=17≠14, sehingga pasangan itu bukan solusi sistem.",
+          "benar": true,
+          "alasanMatematis": "Benar: substitusi kedua memberi kontradiksi."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Benar karena kedua koordinat positif.",
+          "benar": false,
+          "alasanMatematis": "Salah: tanda positif tidak menjamin kedua persamaan."
+        }
+      ],
+      "telaahHots": "Mengkritik kecukupan verifikasi dan memberikan bukti penyangkal."
+    },
+    {
+      "kode": 1501,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Jumlah asli=20,30; salah klasifikasi=25,25; selisih uang=40 ribu, jumlah tetap 50.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pendapatan catatan lebih besar Rp40.000 daripada pendapatan sebenarnya.",
+          "benar": true,
+          "alasanMatematis": "Benar: setiap salah klasifikasi menaikkan hitungan 8 ribu."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pendapatan catatan lebih kecil Rp40.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: arah perubahan justru naik."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jumlah tiket dalam catatan bertambah 5.",
+          "benar": false,
+          "alasanMatematis": "Salah: (d+5)+(a−5)=50."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pendapatan tidak berubah karena jumlah tiket sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: harga kedua jenis berbeda."
+        }
+      ],
+      "telaahHots": "Menganalisis perubahan dua variabel yang menjaga jumlah tetapi mengubah total berbobot."
+    },
+    {
+      "kode": 1502,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Solusi real=-2.5,12.500000000000002; batas garam maksimum=3 liter <3,5; volume nonnegatif=false.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Model menghasilkan x=2,5 dan y=7,5 sehingga layak.",
+          "benar": false,
+          "alasanMatematis": "Salah: campuran itu hanya mengandung 2,5 liter garam."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Campuran layak karena persamaan linear selalu punya solusi positif.",
+          "benar": false,
+          "alasanMatematis": "Salah: solusi unik tidak menjamin nonnegatif."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kadar akhir boleh melebihi kedua kadar awal.",
+          "benar": false,
+          "alasanMatematis": "Salah: rata-rata berbobot volume nonnegatif tidak melebihi 30%."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Solusi aljabarnya x=−2,5 dan y=12,5, sehingga tidak layak sebagai volume.",
+          "benar": true,
+          "alasanMatematis": "Benar: nilai negatif menunjukkan ketidaklayakan."
+        }
+      ],
+      "telaahHots": "Membedakan solusi aljabar dari kelayakan fisik dan batas campuran."
+    },
+    {
+      "kode": 1503,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B"
+      ],
+      "rekalkulasi": "Solusi asal=3,4; determinan pengganti=-14,-7,0,-7; (11,0) membuktikan C kehilangan informasi.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "7x=21, hasil persamaan pertama ditambah dua kali persamaan kedua.",
+          "benar": true,
+          "alasanMatematis": "Benar: dari x+2y=11 dan 7x=21 dapat dipulihkan 3x−y=5."
+        },
+        {
+          "huruf": "B",
+          "opsi": "4x+y=16, hasil menjumlahkan kedua persamaan.",
+          "benar": true,
+          "alasanMatematis": "Benar: mengurangi persamaan pertama dari persamaan baru memulihkan yang kedua."
+        },
+        {
+          "huruf": "C",
+          "opsi": "2x+4y=22, hasil menggandakan persamaan pertama.",
+          "benar": false,
+          "alasanMatematis": "Salah: kedua persamaan menjadi bergantung."
+        },
+        {
+          "huruf": "D",
+          "opsi": "3x−y=0, hasil menghapus ruas kanan kedua.",
+          "benar": false,
+          "alasanMatematis": "Salah: solusi asli (3,4) memberi 3x−y=5, bukan 0."
+        }
+      ],
+      "telaahHots": "Menganalisis reversibilitas transformasi dan risiko kehilangan informasi."
+    },
+    {
+      "kode": 1504,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B",
+        "C"
+      ],
+      "rekalkulasi": "Dua saksi=[[3,6],[6,4]]; jumlah harga=9,10; perubahan (3,−2) berbobot nol.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Harga m pasti 6.",
+          "benar": false,
+          "alasanMatematis": "Salah: m=3,n=6 juga memenuhi."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Harga 4 barang m dan 6 barang n adalah 48 ribu.",
+          "benar": true,
+          "alasanMatematis": "Benar: dua kali total 24."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jika m naik 3 ribu dengan total tetap, n harus turun 2 ribu.",
+          "benar": true,
+          "alasanMatematis": "Benar: 2(3)+3(−2)=0."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Harga m+n pasti 10 ribu.",
+          "benar": false,
+          "alasanMatematis": "Salah: contoh (3,6) berjumlah 9."
+        }
+      ],
+      "telaahHots": "Membedakan besaran teridentifikasi dari harga yang tidak tunggal serta menalar perubahan terikat."
+    },
+    {
+      "kode": 1505,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "Solusi meja=3,3; kapasitas seluruh susunan enam meja=12,14,16,18,20,22,24; usulan (5,2) berjumlah 7.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Usulan 3 meja A dan 3 meja B memenuhi kedua syarat.",
+          "benar": true,
+          "alasanMatematis": "Benar: 3+3=6 dan 6+12=18."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Usulan 5 meja A dan 2 meja B boleh karena kapasitasnya 18.",
+          "benar": false,
+          "alasanMatematis": "Salah: melanggar jumlah meja meskipun kapasitas benar."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengganti satu A dengan satu B sambil menjaga 6 meja menaikkan kapasitas 2.",
+          "benar": true,
+          "alasanMatematis": "Benar: −2+4=2."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Semua susunan 6 meja mempunyai kapasitas 18.",
+          "benar": false,
+          "alasanMatematis": "Salah: 6 meja A hanya memuat 12 orang."
+        }
+      ],
+      "telaahHots": "Mengevaluasi usulan terhadap dua kendala dan menganalisis pertukaran unit."
+    },
+    {
+      "kode": 1506,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "D(k)=3−k; titik tetap=0,9; k=2 menghasilkan 0,9; (9,0) gagal pada k=2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jika k=3, sistem memiliki tak hingga solusi real.",
+          "benar": true,
+          "alasanMatematis": "Benar: persamaan kedua menjadi tiga kali pertama."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Jika k=2, sistem tidak memiliki solusi.",
+          "benar": false,
+          "alasanMatematis": "Salah: k=2 memberi (0,9)."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jika k≠3, solusi tunggalnya (0,9).",
+          "benar": true,
+          "alasanMatematis": "Benar: faktor k−3 tidak nol memaksa x=0."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Untuk setiap k, (9,0) merupakan solusi.",
+          "benar": false,
+          "alasanMatematis": "Salah: 9k=27 hanya saat k=3."
+        }
+      ],
+      "telaahHots": "Mengelompokkan perilaku sistem menurut parameter, termasuk kasus pengecualian."
+    },
+    {
+      "kode": 1507,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "Residu eliminasi=0,0,0; saksi solusi berbeda (−1,9),(1,7),(2,6); dua saksi terakhir positif.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hasil 0=0 membuktikan x=y=0.",
+          "benar": false,
+          "alasanMatematis": "Salah: (0,0) bahkan gagal pada jumlah 8."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Persamaan kedua tidak memberi batasan baru.",
+          "benar": true,
+          "alasanMatematis": "Benar: persamaan kedua dua kali pertama."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pasangan (−1,9) juga solusi jika domainnya real.",
+          "benar": true,
+          "alasanMatematis": "Benar: −1+9=8."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tambahan syarat x dan y positif membuat solusi pasti tunggal.",
+          "benar": false,
+          "alasanMatematis": "Salah: (1,7) dan (2,6) sama-sama positif."
+        }
+      ],
+      "telaahHots": "Menafsirkan identitas eliminasi dan menguji klaim ketunggalan pada domain berbeda."
+    },
+    {
+      "kode": 1508,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "rekalkulasi": "Dengan 12 lembar=4,8; tanpa jumlah ada [[20,0],[0,10]]; dengan 25 lembar=30,-5.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Laporan jumlah lembar merupakan informasi independen.",
+          "benar": true,
+          "alasanMatematis": "Benar: koefisien (1,1) tidak sebanding dengan (1,2)."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Solusinya x=4 dan y=8.",
+          "benar": true,
+          "alasanMatematis": "Benar: 5(4)+10(8)=100 dan 4+8=12."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Sebelum laporan jumlah lembar, x dan y sudah tunggal karena harus bulat nonnegatif.",
+          "benar": false,
+          "alasanMatematis": "Salah: sedikitnya dua pasangan bulat nonnegatif memenuhi."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika laporan jumlah lembar diganti 25, kedua persamaan masih punya solusi real, tetapi bukan jumlah lembar yang layak.",
+          "benar": true,
+          "alasanMatematis": "Benar: y=−5 melanggar syarat jumlah lembar."
+        }
+      ],
+      "telaahHots": "Menilai kecukupan informasi dan membedakan keunikan real dari kelayakan diskret."
+    },
+    {
+      "kode": 1509,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "rekalkulasi": "Kecepatan darat=18,12; tenang=15, arus=3; waktu 30 km tanpa arus=2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Modelnya v+a=18 dan v−a=12.",
+          "benar": true,
+          "alasanMatematis": "Benar: jarak dibagi waktu dan arah arus menentukan tanda."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Mengurangkan dua kecepatan menghasilkan a=6 km/jam.",
+          "benar": false,
+          "alasanMatematis": "Salah: selisih adalah dua kali arus."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kecepatan kapal di air tenang adalah rata-rata 18 dan 12, yaitu 15 km/jam.",
+          "benar": true,
+          "alasanMatematis": "Benar: penjumlahan menghapus arus."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika arus menjadi nol, waktu menempuh 30 km adalah 2 jam.",
+          "benar": true,
+          "alasanMatematis": "Benar: menggunakan v, bukan kecepatan searah arus."
+        }
+      ],
+      "telaahHots": "Menganalisis makna penjumlahan dan selisih kecepatan serta transfer kondisi tanpa arus."
+    },
+    {
+      "kode": 1510,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "rekalkulasi": "Determinan=0, residu=3; konstanta koreksi menghasilkan baris 4,2,12 yang persis dua kali baris pertama.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kedua garis sebenarnya sejajar berbeda.",
+          "benar": true,
+          "alasanMatematis": "Benar: kemiringan sama dan konstanta berbeda."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Hasil eliminasi 0=3 menunjukkan tidak ada titik potong.",
+          "benar": true,
+          "alasanMatematis": "Benar: persamaan kedua dikurangi dua kali pertama menghasilkan 0=3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Gambar kasar dapat mengalahkan kontradiksi aljabar yang tepat.",
+          "benar": false,
+          "alasanMatematis": "Salah: bukti eksak menolak kesan dari gambar tidak teliti."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mengganti 15 dengan 12 membuat garis berimpit, bukan berpotongan tunggal.",
+          "benar": true,
+          "alasanMatematis": "Benar: semua titik garis pertama memenuhi yang kedua."
+        }
+      ],
+      "telaahHots": "Menilai kekuatan bukti visual dibanding kontradiksi eksak dan menguji perbaikan konstanta."
+    },
+    {
+      "kode": 1511,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Dua hipotesis menghasilkan [[2,6],[5,3]]; nilai pengukuran A–D=[[8,8],[24,24],[-4,2],[16,16]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Nilai x+y.",
+          "benar": false,
+          "alasanMatematis": "Salah: kedua kemungkinan memiliki jumlah 8."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Nilai 3x+3y.",
+          "benar": false,
+          "alasanMatematis": "Salah: keduanya menghasilkan 24."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Nilai x−y.",
+          "benar": true,
+          "alasanMatematis": "Benar: −4 berbeda dari 2 sehingga membedakan sensor."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Nilai 2x+2y.",
+          "benar": false,
+          "alasanMatematis": "Salah: keduanya menghasilkan 16."
+        }
+      ],
+      "telaahHots": "Membandingkan dua hipotesis kesalahan dan memilih pengukuran yang benar-benar diskriminatif."
+    },
+    {
+      "kode": 1512,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Awal=12,8, perubahan=10,-6, akhir=22,2; jumlah akhir=24, bobot=76.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Mungkin, dengan menambah 10 paket x dan mengurangi 6 paket y.",
+          "benar": true,
+          "alasanMatematis": "Benar: perubahan jumlah 4 dan bobot 30−30=0."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Mustahil, sebab setiap penambahan jumlah pasti menaikkan total berbobot.",
+          "benar": false,
+          "alasanMatematis": "Salah: penggantian jenis dapat menurunkan rata-rata bobot."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mungkin, dengan menambah 4 paket x tanpa mengubah y.",
+          "benar": false,
+          "alasanMatematis": "Salah: total berbobot naik 12."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mungkin, dengan mengurangi 10 paket x dan menambah 6 paket y.",
+          "benar": false,
+          "alasanMatematis": "Salah: perubahan jumlah −4, bukan +4."
+        }
+      ],
+      "telaahHots": "Menyusun sistem perubahan dan menguji kelayakan redistribusi yang mempertahankan invarian."
+    },
+    {
+      "kode": 1513,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Batas x positif a<6; batas y dalam domain itu a<3.6; irisan a<3.6. Saksi a=4: 2,-1, a=7: -4,17.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "a<6",
+          "benar": false,
+          "alasanMatematis": "Salah: a=4<6 memberi y=−1."
+        },
+        {
+          "huruf": "B",
+          "opsi": "a>6",
+          "benar": false,
+          "alasanMatematis": "Salah: penyebut negatif membuat x negatif."
+        },
+        {
+          "huruf": "C",
+          "opsi": "a>18/5",
+          "benar": false,
+          "alasanMatematis": "Salah: misalnya a=4 tidak memenuhi positif."
+        },
+        {
+          "huruf": "D",
+          "opsi": "a<18/5",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua pembilang dan penyebut positif; a≠6 otomatis."
+        }
+      ],
+      "telaahHots": "Menggabungkan ketunggalan parameter dengan dua kendala tanda dan menolak syarat perlu yang belum cukup."
+    },
+    {
+      "kode": 1514,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Pengali independen=3,1; koefisien tiga usulan=[[7,11],[7,6],[7,16]]; target bernilai 72.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Gunakan u=2,v=3 sehingga target bernilai 97.",
+          "benar": false,
+          "alasanMatematis": "Salah: koefisien menjadi (7,11), bukan (7,6)."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Gunakan u=3,v=1 sehingga target bernilai 72.",
+          "benar": true,
+          "alasanMatematis": "Benar: (6,3)+(1,3)=(7,6)."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Strategi mustahil karena target bukan kelipatan satu persamaan.",
+          "benar": false,
+          "alasanMatematis": "Salah: kombinasi dua persamaan tidak harus kelipatan salah satunya."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Gunakan u=1,v=5 sehingga target bernilai 122.",
+          "benar": false,
+          "alasanMatematis": "Salah: koefisien menjadi (7,16)."
+        }
+      ],
+      "telaahHots": "Mengevaluasi strategi kombinasi linear melalui sistem baru pada pengali, bukan rutin menyelesaikan variabel asal."
+    },
+    {
+      "kode": 1515,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Enumerasi seluruh 19 jumlah VIP; jarak minimum=10 ribu; nilai terdekat=700,720; VIP terkait=8,9.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hanya menjadi Rp700.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: 720 juga layak dan sama dekat."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Hanya menjadi Rp720.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: 700 juga layak dan sama dekat."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menjadi Rp700.000 atau Rp720.000; keduanya sama dekat.",
+          "benar": true,
+          "alasanMatematis": "Benar: keduanya nilai terdekat pada deret berjarak 20."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak perlu koreksi karena Rp710.000 berada dalam rentang pendapatan.",
+          "benar": false,
+          "alasanMatematis": "Salah: 710 memerlukan v=8,5."
+        }
+      ],
+      "telaahHots": "Menentukan koreksi minimum pada himpunan pendapatan diskret, termasuk dua optimum yang seri."
+    },
+    {
+      "kode": 1516,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Hipotesis A/B/C salah: [{\"bad\":0,\"p\":[6,2],\"valid\":true},{\"bad\":1,\"p\":[3,5],\"valid\":true},{\"bad\":2,\"p\":[4,3],\"valid\":true}]; setiap pasangan memenuhi dua catatan lain dan menolak catatan yang dianggap salah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "C pasti satu-satunya catatan salah.",
+          "benar": false,
+          "alasanMatematis": "Salah: A atau B juga bisa menjadi satu-satunya yang salah."
+        },
+        {
+          "huruf": "B",
+          "opsi": "A pasti salah karena koefisiennya paling kecil.",
+          "benar": false,
+          "alasanMatematis": "Salah: ukuran koefisien bukan bukti kesalahan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ketiganya konsisten karena 24 habis dibagi 3.",
+          "benar": false,
+          "alasanMatematis": "Salah: A+B memberi 21≠24."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Ada tiga kemungkinan catatan salah; tanpa informasi lain tidak bisa menunjuk satu secara pasti.",
+          "benar": true,
+          "alasanMatematis": "Benar: tiga pasangan saksi membuktikan ketidakpastian diagnosis."
+        }
+      ],
+      "telaahHots": "Mengevaluasi identifiabilitas kesalahan menggunakan tiga hipotesis dan pasangan saksi, bukan langsung menyalahkan data terakhir."
+    },
+    {
+      "kode": 1517,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "Solusi ujung e=−3,+3: [[1,7],[7,1]]; x(e)=4+e,y(e)=4−e; minimum=1, maksimum x=7; e=1: 5,3.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "x+y selalu 8.",
+          "benar": true,
+          "alasanMatematis": "Benar: kesalahan berlawanan saling menghapus."
+        },
+        {
+          "huruf": "B",
+          "opsi": "x−y selalu nol.",
+          "benar": false,
+          "alasanMatematis": "Salah: e=1 memberi selisih 2."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kedua variabel tetap positif untuk seluruh e yang diizinkan.",
+          "benar": true,
+          "alasanMatematis": "Benar: batas minimum keduanya 1."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Nilai x dapat mencapai 8.",
+          "benar": false,
+          "alasanMatematis": "Salah: maksimum x adalah 7."
+        }
+      ],
+      "telaahHots": "Menganalisis ketahanan invarian dan batas solusi terhadap seluruh rentang galat."
+    },
+    {
+      "kode": 1518,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "PGK",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rekalkulasi": "Residu biaya dikurangi empat kali zat: 3b=12 atau 11; awal=4,4, biaya 91=4.5,3.6666666666666665; determinan=6 menjamin tidak ada solusi utuh alternatif.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Modelnya 2a+3b=20 dan 8a+15b=92.",
+          "benar": true,
+          "alasanMatematis": "Benar: koefisien sesuai kontribusi dan biaya."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Solusi awal a=4,b=4, sehingga sudah berupa bungkus utuh.",
+          "benar": true,
+          "alasanMatematis": "Benar: 8+12=20 dan 32+60=92."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jika hanya biaya diubah menjadi 91 ribu, solusi real nonnegatif masih ada, tetapi bungkus utuh tidak mungkin.",
+          "benar": true,
+          "alasanMatematis": "Benar: solusi tunggal pecahan positif berarti tidak ada solusi bungkus utuh."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Setiap biaya antara 80 dan 100 ribu menghasilkan jumlah bungkus utuh.",
+          "benar": false,
+          "alasanMatematis": "Salah: biaya 91 adalah contoh penyangkal."
+        }
+      ],
+      "telaahHots": "Membedakan model kontinu dan diskret serta mengevaluasi klaim rentang melalui eliminasi dan contoh penyangkal."
+    },
+    {
+      "kode": 1519,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "Eliminasi simbolik: (k−2)y=−2(s−5); D=k−2. Pada (k,s)=(2,5):0=0; pada (2,4):0=2; selain k=2 pembagian sah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jika k=2 dan s=5, ada tak hingga solusi real.",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua persamaan menjadi x+y=5."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Jika k=2 dan s≠5, tidak ada solusi.",
+          "benar": true,
+          "alasanMatematis": "Benar: 0=10−2s memiliki ruas kanan tidak nol."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jika k≠2, sistem selalu memiliki solusi tunggal, apa pun s.",
+          "benar": true,
+          "alasanMatematis": "Benar: pembagian oleh k−2 sah dan menentukan y."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika s=5, solusi tunggal ada untuk semua k, termasuk k=2.",
+          "benar": false,
+          "alasanMatematis": "Salah: k=2,s=5 adalah kasus berimpit."
+        }
+      ],
+      "telaahHots": "Mengklasifikasikan sistem dengan dua parameter dan memeriksa kasus singular secara lengkap."
+    },
+    {
+      "kode": 1520,
+      "topik": "Sistem persamaan linear dua variabel",
+      "difficulty": "Sulit",
+      "type": "Kategori",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Benar"
+      ],
+      "rekalkulasi": "Semua solusi bulat positif=[[3,6],[6,4],[9,2]]; dengan jumlah 10=6,4; jumlah 9=3,6; kedua determinan tambahan=-2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Klaim bahwa x harus genap benar.",
+          "benar": false,
+          "alasanMatematis": "Salah: x=3,y=6 adalah contoh penyangkal."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pasangan (3,6) membuktikan x boleh ganjil.",
+          "benar": true,
+          "alasanMatematis": "Benar: 4(3)+6(6)=48 dan x ganjil."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jika ditambah syarat x+y=10, diperoleh solusi bulat positif tunggal.",
+          "benar": true,
+          "alasanMatematis": "Benar: eliminasi dengan 2(x+y)=20 memberi y=4,x=6."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika ditambah syarat x+y=9, diperoleh solusi bulat positif tunggal (3,6).",
+          "benar": true,
+          "alasanMatematis": "Benar: eliminasi memberi y=6,x=3 dan determinan tidak nol."
+        }
+      ],
+      "telaahHots": "Menguji klaim paritas melalui contoh penyangkal dan menilai kecukupan dua informasi tambahan yang berbeda."
+    },
+    {
+      "kode": 1521,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Jumlah keluaran per masukan: [[1,1,1],[2,1,1],[1,1,0],[1,0,1]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "{(1,a),(2,a),(3,b)}",
+          "benar": true,
+          "alasanMatematis": "Benar: ketiga masukan muncul sekali."
+        },
+        {
+          "huruf": "B",
+          "opsi": "{(1,a),(1,b),(2,a),(3,b)}",
+          "benar": false,
+          "alasanMatematis": "Salah: 1 mempunyai dua keluaran."
+        },
+        {
+          "huruf": "C",
+          "opsi": "{(1,a),(2,b)}",
+          "benar": false,
+          "alasanMatematis": "Salah: 3 belum dipasangkan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "{(1,a),(3,b)}",
+          "benar": false,
+          "alasanMatematis": "Salah: 2 belum dipasangkan."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1522,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Kuadrat domain menghasilkan 4,0,9; 1 tidak mempunyai prapeta.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "{−2,0,3}",
+          "benar": false,
+          "alasanMatematis": "Salah: ini domain."
+        },
+        {
+          "huruf": "B",
+          "opsi": "{0,1,4,9}",
+          "benar": false,
+          "alasanMatematis": "Salah: 1 tidak dicapai."
+        },
+        {
+          "huruf": "C",
+          "opsi": "{0,4,9}",
+          "benar": true,
+          "alasanMatematis": "Benar: semua keluaran tepat 0,4,9."
+        },
+        {
+          "huruf": "D",
+          "opsi": "{4,9}",
+          "benar": false,
+          "alasanMatematis": "Salah: keluaran 0 hilang."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1523,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Perkalian 3 dengan -2 memberi -6; sesudah dikurangi 5: -11.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "1",
+          "benar": false,
+          "alasanMatematis": "Salah: −6−5 bukan 1."
+        },
+        {
+          "huruf": "B",
+          "opsi": "−11",
+          "benar": true,
+          "alasanMatematis": "Benar: hasilnya −11."
+        },
+        {
+          "huruf": "C",
+          "opsi": "−1",
+          "benar": false,
+          "alasanMatematis": "Salah: −6−5 bukan −1."
+        },
+        {
+          "huruf": "D",
+          "opsi": "11",
+          "benar": false,
+          "alasanMatematis": "Salah: tanda hasil negatif."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1524,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Sisa pembagian empat kandidat: 1,1,1,0; kandidat ketiga juga di luar kodomain.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "(3,10)",
+          "benar": false,
+          "alasanMatematis": "Salah: 10 tidak habis dibagi 3."
+        },
+        {
+          "huruf": "B",
+          "opsi": "(5,6)",
+          "benar": false,
+          "alasanMatematis": "Salah: 6 tidak habis dibagi 5."
+        },
+        {
+          "huruf": "C",
+          "opsi": "(2,5)",
+          "benar": false,
+          "alasanMatematis": "Salah: 5 bukan anggota himpunan tujuan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "(3,6)",
+          "benar": true,
+          "alasanMatematis": "Benar: 6=3×2."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1525,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Domain komponen pertama: 2,4,6.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "{2,4,6}",
+          "benar": true,
+          "alasanMatematis": "Benar: komponen pertama adalah 2, 4, dan 6."
+        },
+        {
+          "huruf": "B",
+          "opsi": "{7,9}",
+          "benar": false,
+          "alasanMatematis": "Salah: {7,9} merupakan range, bukan domain."
+        },
+        {
+          "huruf": "C",
+          "opsi": "{2,4,6,7,9}",
+          "benar": false,
+          "alasanMatematis": "Salah: gabungan komponen pertama dan kedua bukan domain."
+        },
+        {
+          "huruf": "D",
+          "opsi": "{2,7}",
+          "benar": false,
+          "alasanMatematis": "Salah: pasangan pertama bukan himpunan semua masukan."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1526,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Enumerasi semua daftar keluaran dua masukan menghasilkan 9 fungsi.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "6",
+          "benar": false,
+          "alasanMatematis": "Salah: 2×3 bukan aturan pilihan independen."
+        },
+        {
+          "huruf": "B",
+          "opsi": "8",
+          "benar": false,
+          "alasanMatematis": "Salah: 2³ membalik peran himpunan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "9",
+          "benar": true,
+          "alasanMatematis": "Benar: 3²=9."
+        },
+        {
+          "huruf": "D",
+          "opsi": "3",
+          "benar": false,
+          "alasanMatematis": "Salah: hanya menghitung pilihan satu masukan."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1527,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PGK",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B"
+      ],
+      "rekalkulasi": "Nilai mutlak berurutan 3,1,1,3; masing-masing masukan dievaluasi tunggal.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Daerah hasilnya {1,3}.",
+          "benar": true,
+          "alasanMatematis": "Benar: hanya 1 dan 3 dicapai."
+        },
+        {
+          "huruf": "B",
+          "opsi": "f(−1)=f(1).",
+          "benar": true,
+          "alasanMatematis": "Benar: keduanya bernilai 1."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada masukan yang memiliki dua keluaran.",
+          "benar": false,
+          "alasanMatematis": "Salah: setiap masukan tetap satu keluaran."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Semua keluaran bernilai negatif.",
+          "benar": false,
+          "alasanMatematis": "Salah: seluruh keluaran positif."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1528,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "PGK",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "Empat hasil tabel: [[4,7,10],[3,7,11],[4,7,10],[12,15,18]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "y=3x+4",
+          "benar": true,
+          "alasanMatematis": "Benar: menghasilkan 4,7,10."
+        },
+        {
+          "huruf": "B",
+          "opsi": "y=4x+3",
+          "benar": false,
+          "alasanMatematis": "Salah: pada x=0 menghasilkan 3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "y=4+3x",
+          "benar": true,
+          "alasanMatematis": "Benar: penjumlahan komutatif memberi rumus yang sama."
+        },
+        {
+          "huruf": "D",
+          "opsi": "y=3(x+4)",
+          "benar": false,
+          "alasanMatematis": "Salah: pada x=0 menghasilkan 12."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1529,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "Kategori",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "Tiga panah [[\"a\",2],[\"b\",2],[\"c\",4]] dengan kodomain eksplisit 1,2,3,4.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Domainnya {a,b,c}.",
+          "benar": true,
+          "alasanMatematis": "Benar: a,b,c adalah semua masukan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kodomainnya {2,4}.",
+          "benar": false,
+          "alasanMatematis": "Salah: kodomain juga memuat 1 dan 3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Daerah hasilnya {2,4}.",
+          "benar": true,
+          "alasanMatematis": "Benar: hanya 2 dan 4 dicapai."
+        },
+        {
+          "huruf": "D",
+          "opsi": "h(b)=4.",
+          "benar": false,
+          "alasanMatematis": "Salah: panah b menuju 2."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1530,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Mudah",
+      "type": "Kategori",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "Keluaran untuk 0,3,5,-1: 10,4,0,12.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "g(0)=10.",
+          "benar": true,
+          "alasanMatematis": "Benar: 10−0=10."
+        },
+        {
+          "huruf": "B",
+          "opsi": "g(3)=6.",
+          "benar": false,
+          "alasanMatematis": "Salah: 10−6=4."
+        },
+        {
+          "huruf": "C",
+          "opsi": "g(5)=0.",
+          "benar": true,
+          "alasanMatematis": "Benar: 10−10=0."
+        },
+        {
+          "huruf": "D",
+          "opsi": "g(−1)=8.",
+          "benar": false,
+          "alasanMatematis": "Salah: 10+2=12."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1531,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Uji penghapusan baris 1 sampai 4: false,true,true,false. Konflik hanya masukan 2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menghapus (1,4)",
+          "benar": false,
+          "alasanMatematis": "Salah: 1 hilang dan konflik 2 tetap."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Menghapus (2,5)",
+          "benar": true,
+          "alasanMatematis": "Benar: tersisa satu keluaran untuk setiap 1,2,3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menghapus (3,7)",
+          "benar": false,
+          "alasanMatematis": "Salah: 3 hilang dan konflik 2 tetap."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menghapus sembarang pasangan",
+          "benar": false,
+          "alasanMatematis": "Salah: menghapus pasangan 1 merupakan contoh kegagalan."
+        }
+      ],
+      "telaahHots": "Mendiagnosis konflik data dan mengevaluasi perbaikan dengan domain tetap."
+    },
+    {
+      "kode": 1532,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Dua model sama pada 0,1,2, tetapi pada 3 bernilai 7 dan 13. Ini menolak implikasi global meskipun beda sampel tetap.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Benar, tiga titik selalu menentukan semua fungsi.",
+          "benar": false,
+          "alasanMatematis": "Salah: banyak fungsi dapat melewati tiga titik."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Benar, karena selisih keluaran sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: selisih pada sampel tidak mengendalikan masukan lain."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Belum terbukti; 2x+1+x(x−1)(x−2) juga cocok tetapi berbeda pada x=3.",
+          "benar": true,
+          "alasanMatematis": "Benar: rumus alternatif memberi 13, bukan 7, pada 3."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Salah, sebab tidak ada fungsi yang cocok.",
+          "benar": false,
+          "alasanMatematis": "Salah: 2x+1 sendiri cocok."
+        }
+      ],
+      "telaahHots": "Mengevaluasi validitas generalisasi melalui fungsi tandingan."
+    },
+    {
+      "kode": 1533,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Selisih tarif pada 1..6 adalah 4500,3000,1500,0,-1500,-3000; negatif hanya pada 5,6.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "1,2,3",
+          "benar": false,
+          "alasanMatematis": "Salah: pada 1 sampai 3 tarif A lebih mahal."
+        },
+        {
+          "huruf": "B",
+          "opsi": "4,5,6",
+          "benar": false,
+          "alasanMatematis": "Salah: 4 memberikan seri."
+        },
+        {
+          "huruf": "C",
+          "opsi": "4 saja",
+          "benar": false,
+          "alasanMatematis": "Salah: pada 4 tidak lebih murah."
+        },
+        {
+          "huruf": "D",
+          "opsi": "5,6",
+          "benar": true,
+          "alasanMatematis": "Benar: hanya 5 dan 6 memenuhi ketaksamaan ketat."
+        }
+      ],
+      "telaahHots": "Menganalisis dua model tarif dengan batas domain dan syarat ketat."
+    },
+    {
+      "kode": 1534,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Jumlah akar yang lolos untuk x=0,1,4: [[1,1,1],[0,2,2],[1,2,2],[0,1,1]]. Cabang nonnegatif tersedia tunggal secara umum.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "y≥0",
+          "benar": true,
+          "alasanMatematis": "Benar: y=√x tunggal dan selalu tersedia."
+        },
+        {
+          "huruf": "B",
+          "opsi": "y≠0",
+          "benar": false,
+          "alasanMatematis": "Salah: x=0 tidak terlayani, x>0 masih dua pasangan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "y boleh semua real",
+          "benar": false,
+          "alasanMatematis": "Salah: x=1 memiliki y=1 dan −1."
+        },
+        {
+          "huruf": "D",
+          "opsi": "y>0",
+          "benar": false,
+          "alasanMatematis": "Salah: x=0 tidak mempunyai pasangan."
+        }
+      ],
+      "telaahHots": "Menganalisis pembatasan cabang sekaligus keberadaan pasangan di batas domain."
+    },
+    {
+      "kode": 1535,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Perbaikan tunggal yang mungkin pada x=1,3,5 berturut-turut 4,9.5,13. Tidak ada lokasi yang dipaksa unik.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pasti benar karena dua baris pertama selalu benar.",
+          "benar": false,
+          "alasanMatematis": "Salah: tidak ada jaminan dua baris pertama benar."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Tidak pasti; setiap pasangan dua baris menentukan affine dan dapat menempatkan kesalahan pada baris sisanya.",
+          "benar": true,
+          "alasanMatematis": "Benar: kemiringan pasangan adalah 2,9/4,5/2 dan berbeda."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pasti salah karena baris x=1 harus salah.",
+          "benar": false,
+          "alasanMatematis": "Salah: mempertahankan dua baris pertama memberi kesalahan pada x=5."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tak ada perbaikan satu keluaran yang dapat membuat tabel affine.",
+          "benar": false,
+          "alasanMatematis": "Salah: mengganti 14 menjadi 13 sudah berhasil."
+        }
+      ],
+      "telaahHots": "Mengevaluasi keunikan diagnosis kesalahan dari data tidak konsisten."
+    },
+    {
+      "kode": 1536,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Enumerasi 4096 penempatan memberi 0 pembalikan sah; contoh semua klub terisi 0,0,0,1,2,3 tetap bertabrakan.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Selalu bisa karena semula merupakan fungsi.",
+          "benar": false,
+          "alasanMatematis": "Salah: pembalikan dapat memberi banyak keluaran."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Bisa jika semua siswa memilih klub sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: satu klub akan mempunyai enam keluaran dan tiga klub kosong."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mustahil: setiap klub harus mempunyai tepat satu siswa sehingga hanya empat siswa dapat dipasangkan.",
+          "benar": true,
+          "alasanMatematis": "Benar: kebutuhan tepat satu per klub bertentangan dengan enam siswa."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Bisa jika semua klub dipilih minimal sekali.",
+          "benar": false,
+          "alasanMatematis": "Salah: ketercakupan saja tidak mencegah klub berisi dua siswa."
+        }
+      ],
+      "telaahHots": "Menganalisis syarat pembalikan relasi melalui kendala banyak anggota."
+    },
+    {
+      "kode": 1537,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Koefisien x kedua model sama 2; konstanta 6 dan 3 berselisih 3.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Ada, yaitu 0.",
+          "benar": false,
+          "alasanMatematis": "Salah: pada 0 hasilnya 6 dan 3."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ada, yaitu −3.",
+          "benar": false,
+          "alasanMatematis": "Salah: pada −3 hasilnya 0 dan −3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada, yaitu 3.",
+          "benar": false,
+          "alasanMatematis": "Salah: pada 3 hasilnya 12 dan 9."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak ada, sebab P(x)−Q(x)=3 untuk setiap x.",
+          "benar": true,
+          "alasanMatematis": "Benar: selisih konstan tak nol menolak semua masukan."
+        }
+      ],
+      "telaahHots": "Membandingkan urutan operasi dan membuktikan kemustahilan secara umum."
+    },
+    {
+      "kode": 1538,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Enumerasi hasil 3,5,7,9,11,13,15,17,19,21,23,25,27,29,31,33,35,37,39,41; 24 perlu prapeta 11.5, 25 perlu 12.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "24 tidak sah; 25 sah untuk kursi 12.",
+          "benar": true,
+          "alasanMatematis": "Benar: paritas dan domain terpenuhi hanya oleh 25."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Keduanya sah karena di antara 3 dan 41.",
+          "benar": false,
+          "alasanMatematis": "Salah: berada dalam interval tidak cukup."
+        },
+        {
+          "huruf": "C",
+          "opsi": "24 sah untuk kursi 12; 25 tidak sah.",
+          "benar": false,
+          "alasanMatematis": "Salah: f(12)=25, bukan 24."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya tidak sah karena bukan anggota domain.",
+          "benar": false,
+          "alasanMatematis": "Salah: kode adalah keluaran, bukan harus anggota domain."
+        }
+      ],
+      "telaahHots": "Membedakan interval keluaran dan hasil diskret untuk mendeteksi kode tak sah."
+    },
+    {
+      "kode": 1539,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Enumerasi 9 domain sah; ukuran maksimum 3. Kuadrat tiap opsi [[4,1,0,1],[4,0,1],[4,1,0,1,4],[0,4]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "{−2,−1,0,1}",
+          "benar": false,
+          "alasanMatematis": "Salah: −1 dan 1 bertabrakan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "{−2,0,1}",
+          "benar": true,
+          "alasanMatematis": "Benar: hasil 4,0,1 berbeda dan ukuran tiga maksimal."
+        },
+        {
+          "huruf": "C",
+          "opsi": "{−2,−1,0,1,2}",
+          "benar": false,
+          "alasanMatematis": "Salah: dua pasang suhu menghasilkan keluaran sama."
+        },
+        {
+          "huruf": "D",
+          "opsi": "{0,2}",
+          "benar": false,
+          "alasanMatematis": "Salah: unik tetapi ukurannya belum maksimal."
+        }
+      ],
+      "telaahHots": "Mengoptimalkan pembatasan domain dengan kendala pemulihan masukan unik."
+    },
+    {
+      "kode": 1540,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Konstanta F dan G dalam persepuluh rupiah -110000,-100000; koreksi rupiah -1000. Koefisien harga sama.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menambah hasil G sebesar Rp1.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: penambahan memperbesar kesalahan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Mengurangi hasil G sebesar Rp10.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: selisih hanya 1000."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Mengurangi hasil G sebesar Rp1.000.",
+          "benar": true,
+          "alasanMatematis": "Benar: G−1000=F untuk seluruh domain."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak perlu koreksi karena rumus ekuivalen.",
+          "benar": false,
+          "alasanMatematis": "Salah: konstanta −11000 berbeda dari −10000."
+        }
+      ],
+      "telaahHots": "Menentukan koreksi universal dari kesalahan komposisi operasi harga."
+    },
+    {
+      "kode": 1541,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Seluruh solusi kendala: [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]; konsekuensi wajib diperiksa atas semua solusi.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "f(a)=f(c).",
+          "benar": false,
+          "alasanMatematis": "Salah: akan menyisakan paling banyak dua keluaran."
+        },
+        {
+          "huruf": "B",
+          "opsi": "f(a)=1.",
+          "benar": false,
+          "alasanMatematis": "Salah: permutasi (2,1,3) memenuhi syarat."
+        },
+        {
+          "huruf": "C",
+          "opsi": "f(c)=3.",
+          "benar": false,
+          "alasanMatematis": "Salah: permutasi (1,3,2) memenuhi syarat."
+        },
+        {
+          "huruf": "D",
+          "opsi": "f(a)≠f(c).",
+          "benar": true,
+          "alasanMatematis": "Benar: semua nilai harus berbeda."
+        }
+      ],
+      "telaahHots": "Menarik konsekuensi wajib dari gabungan kendala ketaksamaan dan cakupan."
+    },
+    {
+      "kode": 1542,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Pasangan relasi [[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]], total 6. Fungsi tandingan banyak-ke-satu [[1,4],[2,4],[3,4]] tetap sah.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Masukan 1 berpasangan dengan 2,3,4 sehingga keluaran tidak tunggal.",
+          "benar": true,
+          "alasanMatematis": "Benar: 1<2,1<3,1<4."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Dua masukan dapat menuju 4 sehingga pasti bukan fungsi.",
+          "benar": false,
+          "alasanMatematis": "Salah: banyak-ke-satu diperbolehkan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada sembilan pasangan karena |A|×|B|=9.",
+          "benar": false,
+          "alasanMatematis": "Salah: hanya pasangan yang memenuhi x<y dihitung, jumlahnya 6."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Domain dan kodomain berbeda sehingga tidak mungkin fungsi.",
+          "benar": false,
+          "alasanMatematis": "Salah: domain dan kodomain boleh berbeda."
+        }
+      ],
+      "telaahHots": "Memilih bukti penolakan yang sah sambil membedakan miskonsepsi banyak-ke-satu."
+    },
+    {
+      "kode": 1543,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "D"
+      ],
+      "rekalkulasi": "Selisih q-p pada pilihan masukan adalah 2,0,0,2; nol berarti eksperimen tidak membedakan.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "−1",
+          "benar": true,
+          "alasanMatematis": "Benar: p(−1)=1, q(−1)=3."
+        },
+        {
+          "huruf": "B",
+          "opsi": "0",
+          "benar": false,
+          "alasanMatematis": "Salah: keduanya 2."
+        },
+        {
+          "huruf": "C",
+          "opsi": "1",
+          "benar": false,
+          "alasanMatematis": "Salah: keduanya 3."
+        },
+        {
+          "huruf": "D",
+          "opsi": "2",
+          "benar": true,
+          "alasanMatematis": "Benar: p(2)=4, q(2)=6."
+        }
+      ],
+      "telaahHots": "Merancang eksperimen pembeda model, bukan sekadar mencari satu nilai fungsi."
+    },
+    {
+      "kode": 1544,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "Hasil pengalihan tujuan: [[\"c\",\"a\",\"b\"],[\"a\",\"a\",\"c\"],[\"a\",\"c\",\"b\"],[\"b\",\"a\",\"b\"]]; uji cakupan a,b,c pada setiap daftar.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Ubah 1→a menjadi 1→c.",
+          "benar": true,
+          "alasanMatematis": "Benar: tujuan menjadi c,a,b."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ubah 3→b menjadi 3→c.",
+          "benar": false,
+          "alasanMatematis": "Salah: b menjadi kosong."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ubah 2→a menjadi 2→c.",
+          "benar": true,
+          "alasanMatematis": "Benar: tujuan menjadi a,c,b."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Ubah 1→a menjadi 1→b.",
+          "benar": false,
+          "alasanMatematis": "Salah: c tetap kosong."
+        }
+      ],
+      "telaahHots": "Mengevaluasi perbaikan pemetaan dengan kendala cakupan dan satu perubahan."
+    },
+    {
+      "kode": 1545,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "Semua rumus polinomial adalah fungsi real; pasangan hasil pada 2 dan 5: [[7,7],[2,5],[0,0],[5,11]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "f(x)=7",
+          "benar": true,
+          "alasanMatematis": "Benar: f(2)=f(5)=7 dan fungsi tetap tunggal."
+        },
+        {
+          "huruf": "B",
+          "opsi": "f(x)=x",
+          "benar": false,
+          "alasanMatematis": "Salah: f(2)=2 berbeda dari 5."
+        },
+        {
+          "huruf": "C",
+          "opsi": "f(x)=(x−2)(x−5)",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua masukan menghasilkan 0."
+        },
+        {
+          "huruf": "D",
+          "opsi": "f(x)=2x+1",
+          "benar": false,
+          "alasanMatematis": "Salah: hasilnya 5 dan 11, tidak memenuhi premis."
+        }
+      ],
+      "telaahHots": "Memilih contoh tandingan yang memenuhi premis dan menolak kesimpulan keliru."
+    },
+    {
+      "kode": 1546,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B",
+        "D"
+      ],
+      "rekalkulasi": "Seluruh biaya sah 5000,7000,9000,11000,13000; prapeta laporan 0,2.5,4,5.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Rp5.000",
+          "benar": false,
+          "alasanMatematis": "Salah: dicapai saat n=0."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rp10.000",
+          "benar": true,
+          "alasanMatematis": "Benar: memerlukan n=2,5 yang bukan bilangan bulat."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Rp13.000",
+          "benar": false,
+          "alasanMatematis": "Salah: dicapai saat n=4."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Rp15.000",
+          "benar": true,
+          "alasanMatematis": "Benar: memerlukan n=5 di luar domain."
+        }
+      ],
+      "telaahHots": "Mendiagnosis dua jenis pelanggaran model: diskret dan batas kapasitas."
+    },
+    {
+      "kode": 1547,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "Prapeta 0=0, prapeta 4=-2,2; setelah membuang -2 hasil 0,4. Menambah kodomain tidak mengubah prapeta.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Keluaran 0 menentukan masukan secara unik.",
+          "benar": true,
+          "alasanMatematis": "Benar: hanya 0²=0."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Keluaran 4 menentukan masukan secara unik.",
+          "benar": false,
+          "alasanMatematis": "Salah: dua masukan menghasilkan 4."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Membuang −2 dari domain membuat semua masukan dapat dipulihkan unik.",
+          "benar": true,
+          "alasanMatematis": "Benar: sisa domain {0,2} memberi hasil berbeda."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menambah 3 ke kodomain menghilangkan ambiguitas keluaran 4.",
+          "benar": false,
+          "alasanMatematis": "Salah: panah dari ±2 tetap sama."
+        }
+      ],
+      "telaahHots": "Menganalisis strategi pemulihan masukan dan membedakan peran domain dengan kodomain."
+    },
+    {
+      "kode": 1548,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "rekalkulasi": "Model p dan q cocok=true,true; pada 2 hasilnya 6,5; interpolasi affine memberi a=2,b=2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Rumus f(x)=2x+2 cocok dengan data.",
+          "benar": true,
+          "alasanMatematis": "Benar: menghasilkan 4 dan 8."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Data itu memaksa f(2)=6.",
+          "benar": false,
+          "alasanMatematis": "Salah: rumus alternatif menghasilkan 5 pada 2."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jika dinyatakan f affine, f(2)=6 dapat disimpulkan.",
+          "benar": true,
+          "alasanMatematis": "Benar: gradiennya 2 dan konstantanya 2."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Rumus f(x)=2x+2+(x−1)(x−3) juga cocok dengan data.",
+          "benar": true,
+          "alasanMatematis": "Benar: faktor tambahan nol pada kedua titik data."
+        }
+      ],
+      "telaahHots": "Membedakan kecocokan model dan konsekuensi logis berdasarkan asumsi affine."
+    },
+    {
+      "kode": 1549,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "rekalkulasi": "Seluruh nomor 2,5,8,11,14,17,20,23,26,29; prapeta 20,21,32 adalah 7,7.333333333333333,11. Selisih keluaran 3(n-m) nol hanya jika n=m.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Nomor 20 sah karena berasal dari n=7.",
+          "benar": true,
+          "alasanMatematis": "Benar: 3(7)−1=20."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Nomor 21 sah karena berada antara keluaran terkecil dan terbesar.",
+          "benar": false,
+          "alasanMatematis": "Salah: 21 memerlukan n=22/3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Dua orang dengan n berbeda tidak mungkin memperoleh nomor sama.",
+          "benar": true,
+          "alasanMatematis": "Benar: koefisien 3 tak nol menjamin keunikan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Nomor 32 tidak sah meskipun memenuhi bentuk 3n−1 untuk suatu bilangan bulat.",
+          "benar": true,
+          "alasanMatematis": "Benar: prapetanya 11, di luar domain."
+        }
+      ],
+      "telaahHots": "Mengevaluasi validitas kode memakai kongruensi, batas, dan keunikan."
+    },
+    {
+      "kode": 1550,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "rekalkulasi": "Komposisi N∘M memiliki koefisien 2,5, M∘N 2,10; selisih konstanta 5 tanpa selisih koefisien x.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Urutan M lalu N menghasilkan 2x+5.",
+          "benar": true,
+          "alasanMatematis": "Benar: N(2x)=2x+5."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Urutan N lalu M menghasilkan 2x+10.",
+          "benar": true,
+          "alasanMatematis": "Benar: M(x+5)=2x+10."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Kedua urutan sama hanya saat x=5.",
+          "benar": false,
+          "alasanMatematis": "Salah: tidak ada x yang membuat selisih 5 menjadi nol."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Mengurangi hasil urutan N lalu M sebesar 5 menyamai urutan M lalu N untuk semua x.",
+          "benar": true,
+          "alasanMatematis": "Benar: 2x+10−5=2x+5."
+        }
+      ],
+      "telaahHots": "Menganalisis komposisi serta menguji klaim kesamaan dan koreksi universal."
+    },
+    {
+      "kode": 1551,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Uji semua tripel: [{\"skip\":0,\"a\":3,\"b\":0,\"ok\":false},{\"skip\":1,\"a\":2.5,\"b\":1,\"ok\":false},{\"skip\":2,\"a\":2,\"b\":1,\"ok\":true},{\"skip\":3,\"a\":2,\"b\":1,\"ok\":false}]. Hanya melewatkan indeks 2 memberi garis sah. Rata-rata selisih 2 tidak memuat semua laporan dan tidak mensertifikasi lokasi error tanpa pemeriksaan tambahan.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Ambil dua laporan pertama; laporan x=2 pasti salah tanpa memeriksa yang lain.",
+          "benar": false,
+          "alasanMatematis": "Salah: dua titik saja belum membuktikan keduanya benar; laporan keempat diperlukan untuk sertifikasi."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Bandingkan garis dari pasangan laporan; satu-satunya garis yang memuat tiga laporan adalah y=2x+1 sehingga laporan x=2 harus 5.",
+          "benar": true,
+          "alasanMatematis": "Benar: tiga titik konsisten dan titik (2,6) menyimpang satu."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Rata-ratakan semua kenaikan lalu gunakan hasilnya sebagai model tepat.",
+          "benar": false,
+          "alasanMatematis": "Salah: rata-rata kenaikan 2 tidak membuktikan lokasi kesalahan tanpa uji konsistensi."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak mungkin memperbaiki hanya satu laporan.",
+          "benar": false,
+          "alasanMatematis": "Salah: mengganti 6 dengan 5 sudah menghasilkan empat titik segaris."
+        }
+      ],
+      "telaahHots": "Mengevaluasi strategi diagnosis dan membuktikan keunikan koreksi melalui konsensus tiga titik."
+    },
+    {
+      "kode": 1552,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Enumerasi 3^4 daftar menghasilkan 6 solusi: [[\"a\",\"a\",\"b\",\"c\"],[\"a\",\"a\",\"c\",\"b\"],[\"b\",\"b\",\"a\",\"c\"],[\"b\",\"b\",\"c\",\"a\"],[\"c\",\"c\",\"a\",\"b\"],[\"c\",\"c\",\"b\",\"a\"]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "27, karena ada tiga pilihan untuk setiap 1,3,4.",
+          "benar": false,
+          "alasanMatematis": "Salah: 27 juga menghitung pemetaan yang tidak mencakup semua tujuan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "18, karena 1 dan 2 boleh berbeda.",
+          "benar": false,
+          "alasanMatematis": "Salah: melanggar syarat f(1)=f(2) dan hitungan 18 tidak sesuai."
+        },
+        {
+          "huruf": "C",
+          "opsi": "3, karena hanya keluaran bersama yang dipilih.",
+          "benar": false,
+          "alasanMatematis": "Salah: urutan dua keluaran tersisa masih mempunyai dua pilihan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "6, karena keluaran bersama dipilih 3 cara lalu dua keluaran tersisa ditempatkan 2 cara.",
+          "benar": true,
+          "alasanMatematis": "Benar: tiga blok membentuk permutasi ketiga tujuan."
+        }
+      ],
+      "telaahHots": "Merestrukturisasi kendala kesamaan menjadi blok lalu menerapkan cakupan untuk menghitung."
+    },
+    {
+      "kode": 1553,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Pencocokan koefisien memberi a²=4 dan b(a+1)=3; solusi [{\"a\":2,\"b\":1},{\"a\":-2,\"b\":-3}]. Akar kuadrat persamaan a²=4 hanya ±2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Keduanya benar dan tidak ada fungsi affine lain.",
+          "benar": true,
+          "alasanMatematis": "Benar: dua pilihan tanda a menghasilkan tepat dua solusi."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Hanya 2x+1 benar karena a harus positif.",
+          "benar": false,
+          "alasanMatematis": "Salah: a negatif juga berkuadrat 4."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Hanya −2x−3 benar karena b harus negatif.",
+          "benar": false,
+          "alasanMatematis": "Salah: b=1 dengan a=2 memenuhi."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya salah sebab komposisi affine tidak dapat memiliki konstanta 3.",
+          "benar": false,
+          "alasanMatematis": "Salah: konstanta komposisi b(a+1) dapat bernilai 3."
+        }
+      ],
+      "telaahHots": "Memeriksa kelengkapan dua model melalui kendala komposisi dan cabang tanda."
+    },
+    {
+      "kode": 1554,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Dari enam permutasi hanya [{\"ys\":[1,3,5],\"a\":2,\"b\":1,\"ok\":true},{\"ys\":[5,3,1],\"a\":-2,\"b\":5,\"ok\":true}] yang bergradien tetap.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hanya f(x)=2x+1.",
+          "benar": false,
+          "alasanMatematis": "Salah: urutan turun juga memenuhi."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ada enam fungsi karena semua permutasi keluaran diperbolehkan.",
+          "benar": false,
+          "alasanMatematis": "Salah: empat permutasi tidak memiliki beda keluaran tetap."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Tepat dua fungsi: f(x)=2x+1 dan f(x)=−2x+5.",
+          "benar": true,
+          "alasanMatematis": "Benar: hanya dua urutan aritmetis dengan himpunan hasil itu."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak ada fungsi karena kedua himpunan berbeda.",
+          "benar": false,
+          "alasanMatematis": "Salah: perbedaan himpunan bukan penghalang fungsi."
+        }
+      ],
+      "telaahHots": "Menggabungkan struktur affine dan pemetaan himpunan tanpa pasangan yang telah ditentukan."
+    },
+    {
+      "kode": 1555,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Enumerasi semua 256 fungsi, tersaring menjadi [[1,2,3,4],[1,3,2,4],[4,2,3,1],[4,3,2,1]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "16",
+          "benar": false,
+          "alasanMatematis": "Salah: 2⁴ menghitung fungsi yang keluarannya bertabrakan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "4",
+          "benar": true,
+          "alasanMatematis": "Benar: dua pilihan independen pada masing-masing dari dua blok."
+        },
+        {
+          "huruf": "C",
+          "opsi": "2",
+          "benar": false,
+          "alasanMatematis": "Salah: melupakan pilihan independen blok kedua."
+        },
+        {
+          "huruf": "D",
+          "opsi": "1",
+          "benar": false,
+          "alasanMatematis": "Salah: identitas bukan satu-satunya hasil; pembalikan penuh juga sah."
+        }
+      ],
+      "telaahHots": "Memecah relasi menjadi blok dan menyaring pilihan dengan kendala keunikan keluaran."
+    },
+    {
+      "kode": 1556,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Produksi layak 2,3,4,5,6, laba 5,8,9,8,5; enumerasi semua subset injektif memberi maksimum 3.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "5",
+          "benar": false,
+          "alasanMatematis": "Salah: lima masukan layak tetapi dua pasangan mempunyai laba sama."
+        },
+        {
+          "huruf": "B",
+          "opsi": "2",
+          "benar": false,
+          "alasanMatematis": "Salah: tiga masukan dengan laba berbeda masih mungkin."
+        },
+        {
+          "huruf": "C",
+          "opsi": "4",
+          "benar": false,
+          "alasanMatematis": "Salah: hanya tersedia tiga nilai laba yang memenuhi batas."
+        },
+        {
+          "huruf": "D",
+          "opsi": "3",
+          "benar": true,
+          "alasanMatematis": "Benar: batas tiga tercapai oleh {2,3,4}."
+        }
+      ],
+      "telaahHots": "Mengoptimalkan domain di bawah kendala laba dan pemulihan unik, dengan bukti batas atas serta konstruksi."
+    },
+    {
+      "kode": 1557,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C"
+      ],
+      "rekalkulasi": "Hasil komposisi masing-masing daftar: [[1,2,3],[3,1,2],[1,2,3],[1,1,3]]; harus tepat [1,2,3] berurutan.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "[1,2,3]",
+          "benar": true,
+          "alasanMatematis": "Benar: identitas dua kali tetap x."
+        },
+        {
+          "huruf": "B",
+          "opsi": "[2,3,1]",
+          "benar": false,
+          "alasanMatematis": "Salah: f(f(1))=3, bukan 1."
+        },
+        {
+          "huruf": "C",
+          "opsi": "[2,1,3]",
+          "benar": true,
+          "alasanMatematis": "Benar: pertukaran dua anggota pulih setelah dua langkah."
+        },
+        {
+          "huruf": "D",
+          "opsi": "[3,3,1]",
+          "benar": false,
+          "alasanMatematis": "Salah: f(f(2))=f(3)=1, bukan 2."
+        }
+      ],
+      "telaahHots": "Menganalisis struktur siklus dan ketergantungan nilai komposisi pada domain hingga."
+    },
+    {
+      "kode": 1558,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "PGK",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B",
+        "C"
+      ],
+      "rekalkulasi": "Perkalian koefisien faktor menghasilkan -1,0,1; pencoretan sah untuk x≠1. Pada 1 domain P=false, Q=true, nilai perluasan Q(1)=2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "P dan Q merupakan fungsi yang sama termasuk domainnya.",
+          "benar": false,
+          "alasanMatematis": "Salah: domain berbeda."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pada setiap masukan domain P, keluaran P dan Q sama.",
+          "benar": true,
+          "alasanMatematis": "Benar: faktor x−1 dapat dicoret untuk x≠1."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Menetapkan P(1)=2 menghasilkan perluasan fungsi yang sama dengan Q.",
+          "benar": true,
+          "alasanMatematis": "Benar: satu-satunya masukan yang kurang diisi dengan Q(1)=2."
+        },
+        {
+          "huruf": "D",
+          "opsi": "P(1)=0 karena pembilangnya nol.",
+          "benar": false,
+          "alasanMatematis": "Salah: bentuk 0/0 tidak terdefinisi."
+        }
+      ],
+      "telaahHots": "Mengevaluasi kesetaraan fungsi dengan memperhatikan domain dan perluasan setelah pencoretan faktor."
+    },
+    {
+      "kode": 1559,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "Kategori",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "rekalkulasi": "Dari 3125 fungsi lima anggota, 26 involusi. Semua satu-satu, mencakup tujuan, dan punya titik tetap; contoh bukan identitas [1,2,3,5,4]. Bukti umum melalui penerapan f lagi dan pasangan non-tetap.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jika f(u)=f(v), menerapkan f lagi membuktikan u=v.",
+          "benar": true,
+          "alasanMatematis": "Benar: f(f(u))=u dan f(f(v))=v."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Setiap y∈A tercapai, sebab y=f(f(y)).",
+          "benar": true,
+          "alasanMatematis": "Benar: f(y) adalah prapeta bagi y."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pasti f(x)=x untuk seluruh x.",
+          "benar": false,
+          "alasanMatematis": "Salah: pertukaran dua anggota memberi contoh bukan identitas."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika A memiliki lima anggota, setidaknya satu anggota harus dipetakan ke dirinya sendiri.",
+          "benar": true,
+          "alasanMatematis": "Benar: lima dikurangi kelompok dua-dua menyisakan paling sedikit satu titik tetap."
+        }
+      ],
+      "telaahHots": "Menilai bukti umum, membangun tandingan, dan memakai paritas struktur pertukaran."
+    },
+    {
+      "kode": 1560,
+      "topik": "Relasi dan fungsi",
+      "difficulty": "Sulit",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "rekalkulasi": "Hasil enkripsi 0,2,4,0,2,4; seluruh 15 subset ukuran empat diuji dan semuanya bertabrakan. Perubahan kodomain tidak mengubah daftar keluaran.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Domain penuh tidak dapat dipulihkan unik karena E(0)=E(3).",
+          "benar": true,
+          "alasanMatematis": "Benar: keduanya bersisa 0."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Mengganti kodomain menjadi {0,2,4} saja membuat pemulihan domain penuh menjadi unik.",
+          "benar": false,
+          "alasanMatematis": "Salah: perubahan kodomain tidak mengubah tabrakan panah."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Domain {0,1,2} memungkinkan pemulihan unik.",
+          "benar": true,
+          "alasanMatematis": "Benar: keluaran 0,2,4 berbeda."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak ada domain beranggota empat yang memungkinkan pemulihan unik.",
+          "benar": true,
+          "alasanMatematis": "Benar: empat masukan ke tiga keluaran pasti bertabrakan."
+        }
+      ],
+      "telaahHots": "Menganalisis enkripsi modular, menilai perbaikan, dan membuktikan batas kapasitas domain unik."
+    },
+    {
+      "kode": 1561,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Enam loker: 7,11,15,19,23,27; terakhir 27.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "23",
+          "benar": false,
+          "alasanMatematis": "Salah: 23 suku kelima."
+        },
+        {
+          "huruf": "B",
+          "opsi": "27",
+          "benar": true,
+          "alasanMatematis": "Benar: 7+20=27."
+        },
+        {
+          "huruf": "C",
+          "opsi": "31",
+          "benar": false,
+          "alasanMatematis": "Salah: 31 suku ketujuh."
+        },
+        {
+          "huruf": "D",
+          "opsi": "35",
+          "benar": false,
+          "alasanMatematis": "Salah: 35 suku kedelapan."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1562,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Penjumlahan lima panjang menghasilkan 50 cm.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "40 cm",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlahnya bukan 40."
+        },
+        {
+          "huruf": "B",
+          "opsi": "45 cm",
+          "benar": false,
+          "alasanMatematis": "Salah: pasangan ujung berjumlah 20, bukan 18."
+        },
+        {
+          "huruf": "C",
+          "opsi": "50 cm",
+          "benar": true,
+          "alasanMatematis": "Benar: dua pasangan 20 ditambah 10 menjadi 50."
+        },
+        {
+          "huruf": "D",
+          "opsi": "55 cm",
+          "benar": false,
+          "alasanMatematis": "Salah: 55 lebih besar 5 dari jumlah sebenarnya."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1563,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Penggandaan sel: 3,6,12,24,48.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "24",
+          "benar": false,
+          "alasanMatematis": "Salah: 24 pengamatan keempat."
+        },
+        {
+          "huruf": "B",
+          "opsi": "30",
+          "benar": false,
+          "alasanMatematis": "Salah: penggandaan tidak menghasilkan 30."
+        },
+        {
+          "huruf": "C",
+          "opsi": "48",
+          "benar": true,
+          "alasanMatematis": "Benar: 3×2⁴=48."
+        },
+        {
+          "huruf": "D",
+          "opsi": "96",
+          "benar": false,
+          "alasanMatematis": "Salah: 96 pengamatan keenam."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1564,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Substitusi indeks 8: 5*8-2=38.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "30",
+          "benar": false,
+          "alasanMatematis": "Salah: 30 bukan 40−2."
+        },
+        {
+          "huruf": "B",
+          "opsi": "35",
+          "benar": false,
+          "alasanMatematis": "Salah: 35 mengurangi 5 dari 40."
+        },
+        {
+          "huruf": "C",
+          "opsi": "38",
+          "benar": true,
+          "alasanMatematis": "Benar: 40−2=38."
+        },
+        {
+          "huruf": "D",
+          "opsi": "42",
+          "benar": false,
+          "alasanMatematis": "Salah: 42 memakai penjumlahan 2."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1565,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Urutan 32,27,22,17,12,7,2,-3; suku positif terakhir 2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "7",
+          "benar": false,
+          "alasanMatematis": "Salah: setelah 7 masih ada 2 yang positif."
+        },
+        {
+          "huruf": "B",
+          "opsi": "2",
+          "benar": true,
+          "alasanMatematis": "Benar: 2 positif dan berikutnya −3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "−3",
+          "benar": false,
+          "alasanMatematis": "Salah: −3 negatif."
+        },
+        {
+          "huruf": "D",
+          "opsi": "5",
+          "benar": false,
+          "alasanMatematis": "Salah: 5 tidak muncul dalam barisan."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1566,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PG",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Empat selang dengan beda 4, sisipan tengah 14.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "10",
+          "benar": false,
+          "alasanMatematis": "Salah: 10 sisipan pertama."
+        },
+        {
+          "huruf": "B",
+          "opsi": "12",
+          "benar": false,
+          "alasanMatematis": "Salah: 12 tidak berada pada barisan tersebut."
+        },
+        {
+          "huruf": "C",
+          "opsi": "14",
+          "benar": true,
+          "alasanMatematis": "Benar: sisipan tengah 14."
+        },
+        {
+          "huruf": "D",
+          "opsi": "18",
+          "benar": false,
+          "alasanMatematis": "Salah: 18 sisipan ketiga."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1567,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PGK",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B",
+        "D"
+      ],
+      "rekalkulasi": "Suku: 2,7,12,17,22,27,32,37,42,47; jumlah empat awal 38.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Bedanya 5.",
+          "benar": true,
+          "alasanMatematis": "Benar: 7−2=5."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Suku kesepuluhnya 47.",
+          "benar": true,
+          "alasanMatematis": "Benar: 2+9×5=47."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Rumusnya Uₙ=5n+2.",
+          "benar": false,
+          "alasanMatematis": "Salah: 5×1+2=7, bukan 2."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jumlah empat suku pertamanya 38.",
+          "benar": true,
+          "alasanMatematis": "Benar: 2+7+12+17=38."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1568,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "PGK",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B",
+        "C",
+        "D"
+      ],
+      "rekalkulasi": "Rasio 0.3333333333333333, lima suku 81,27,9,3,1; positif karena basis dan rasio positif.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Rasionya 3.",
+          "benar": false,
+          "alasanMatematis": "Salah: 27/81=1/3."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Suku kelimanya 1.",
+          "benar": true,
+          "alasanMatematis": "Benar: 3 dibagi 3 menjadi 1."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jumlah tiga suku pertamanya 117.",
+          "benar": true,
+          "alasanMatematis": "Benar: 81+27+9=117."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Semua suku bernomor asli positif.",
+          "benar": true,
+          "alasanMatematis": "Benar: 81(1/3)ⁿ⁻¹>0."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1569,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "Kategori",
+      "level": "C2",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "rekalkulasi": "Kuadrat 1,4,9,16,25; selisih 3,5,7,9.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tahap ketiga memuat 9 titik.",
+          "benar": true,
+          "alasanMatematis": "Benar: 3²=9."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pertambahan dari tahap kedua ke ketiga adalah 5 titik.",
+          "benar": true,
+          "alasanMatematis": "Benar: 9−4=5."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Banyak titik membentuk barisan aritmetika.",
+          "benar": false,
+          "alasanMatematis": "Salah: beda 3 dan 5 tidak sama."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tahap kelima memuat 20 titik.",
+          "benar": false,
+          "alasanMatematis": "Salah: 5²=25."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1570,
+      "topik": "Barisan dan deret",
+      "difficulty": "Mudah",
+      "type": "Kategori",
+      "level": "C3",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "Saldo ribuan 10,13,16,19,22,25,28; kenaikan ke hari lima 12.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Saldo hari keempat Rp19.000.",
+          "benar": true,
+          "alasanMatematis": "Benar: 10+3×3=19."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kenaikan dari hari pertama sampai kelima Rp15.000.",
+          "benar": false,
+          "alasanMatematis": "Salah: kenaikannya 4×3=12 ribu."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Saldo hari ketujuh Rp28.000.",
+          "benar": true,
+          "alasanMatematis": "Benar: 10+6×3=28."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Barisan saldo memiliki rasio tetap.",
+          "benar": false,
+          "alasanMatematis": "Salah: 13/10 berbeda dari 16/13."
+        }
+      ],
+      "telaahHots": "Non-HOTS sesuai alokasi"
+    },
+    {
+      "kode": 1571,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "C"
+      ],
+      "rekalkulasi": "Selisih tiap kandidat: [[6,6,4],[6,5,4],[5,5,5],[5,6,6]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Ganti 12 menjadi 11.",
+          "benar": false,
+          "alasanMatematis": "Salah: bedanya menjadi 6,6,4."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ganti 17 menjadi 18.",
+          "benar": false,
+          "alasanMatematis": "Salah: bedanya menjadi 6,5,4."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ganti 23 menjadi 22.",
+          "benar": true,
+          "alasanMatematis": "Benar: 12,17,22,27 memiliki beda 5."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Ganti 27 menjadi 29.",
+          "benar": false,
+          "alasanMatematis": "Salah: bedanya menjadi 5,6,6."
+        }
+      ],
+      "telaahHots": "Mendiagnosis satu data rusak dengan menguji konsistensi global, bukan meneruskan pola."
+    },
+    {
+      "kode": 1572,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Total P=180; Q=180; setoran terakhir P=40 tidak menjamin total lebih tinggi.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Alasannya cukup karena setoran terakhir menentukan total.",
+          "benar": false,
+          "alasanMatematis": "Salah: satu suku terakhir bukan jumlah seluruh suku."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Total keduanya sama sehingga alasan Rani tidak membuktikan keunggulan total P.",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua jumlah 180 ribu."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Total P lebih kecil 20 ribu.",
+          "benar": false,
+          "alasanMatematis": "Salah: selisihnya 0."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Total P lebih besar 60 ribu.",
+          "benar": false,
+          "alasanMatematis": "Salah: tidak ada kelebihan total P."
+        }
+      ],
+      "telaahHots": "Mengevaluasi keputusan berdasarkan pembeda suku terakhir dan jumlah kumulatif."
+    },
+    {
+      "kode": 1573,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Total untuk beda 1..5: 140,168,196,224,252; beda maksimum 3.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "2, sebab totalnya 168 sedangkan beda 3 menghasilkan 196.",
+          "benar": false,
+          "alasanMatematis": "Salah: 2 layak tetapi bukan terbesar karena 3 juga layak."
+        },
+        {
+          "huruf": "B",
+          "opsi": "3, sebab totalnya 196 sedangkan beda 4 menghasilkan 224.",
+          "benar": true,
+          "alasanMatematis": "Benar: 196≤200<224."
+        },
+        {
+          "huruf": "C",
+          "opsi": "4, sebab hanya baris terakhir yang perlu kurang dari 200.",
+          "benar": false,
+          "alasanMatematis": "Salah: kendala berlaku pada jumlah, bukan satu baris."
+        },
+        {
+          "huruf": "D",
+          "opsi": "5, sebab 14+7×5 kurang dari 200.",
+          "benar": false,
+          "alasanMatematis": "Salah: d=5 memberi total 252."
+        }
+      ],
+      "telaahHots": "Mengubah batas kapasitas menjadi kendala deret dan memilih maksimum diskret."
+    },
+    {
+      "kode": 1574,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Ada 20 suku, 10 pasangan berjumlah 63, total 630.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jumlah tiap pasangan seharusnya 60.",
+          "benar": false,
+          "alasanMatematis": "Salah: 3+60=63."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ada 10 pasangan sehingga hasilnya 630.",
+          "benar": true,
+          "alasanMatematis": "Benar: 10×63=630."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada 19 pasangan sehingga hasilnya 1197.",
+          "benar": false,
+          "alasanMatematis": "Salah: 19 bukan banyak pasangan dari 20 suku."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Metode pasangan tidak dapat dipakai untuk deret ini.",
+          "benar": false,
+          "alasanMatematis": "Salah: pasangan ujung sah karena deret aritmetika."
+        }
+      ],
+      "telaahHots": "Menemukan penghitungan ganda dalam strategi penjumlahan."
+    },
+    {
+      "kode": 1575,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Solusi tunggal 5,12,19,26; kartu y mempunyai sisa 4 modulo 5.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Dapat dilakukan dengan x=12 dan y=19.",
+          "benar": false,
+          "alasanMatematis": "Salah: y=19 tidak tersedia."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Tidak dapat dilakukan karena x yang wajib 12 cocok, tetapi y yang wajib 19 bukan kelipatan 5.",
+          "benar": true,
+          "alasanMatematis": "Benar: solusi aritmetika tunggal melanggar kendala kelipatan 5."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Dapat dilakukan dengan x=10 dan y=20.",
+          "benar": false,
+          "alasanMatematis": "Salah: beda 5,10,6 tidak tetap."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak dapat dilakukan karena bedanya harus 21.",
+          "benar": false,
+          "alasanMatematis": "Salah: 21 merupakan selisih ujung, bukan beda."
+        }
+      ],
+      "telaahHots": "Menganalisis kesesuaian solusi pola dengan dua batasan jenis kartu."
+    },
+    {
+      "kode": 1576,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Produksi P=6,12,18; Q=6,12,24; ketidaksamaan muncul pada indeks 3.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hari ketiga P=18 dan Q=24, jadi satu kesamaan tambahan tidak menetapkan seluruh barisan.",
+          "benar": true,
+          "alasanMatematis": "Benar: 12+6=18 sedangkan 12×2=24."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Hari kedua P sebenarnya 18.",
+          "benar": false,
+          "alasanMatematis": "Salah: hari kedua P=6+6=12."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Q selalu lebih besar sejak hari pertama.",
+          "benar": false,
+          "alasanMatematis": "Salah: hari pertama dan kedua sama."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya tidak dapat dibandingkan karena aturan berbeda.",
+          "benar": false,
+          "alasanMatematis": "Salah: nilai pada hari yang sama dapat dibandingkan."
+        }
+      ],
+      "telaahHots": "Mengevaluasi generalisasi dengan contoh tandingan dari dua aturan pertumbuhan."
+    },
+    {
+      "kode": 1577,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Sembilan suku 8,12,16,20,24,28,32,36,40; suku pusat 24, jumlah 216.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Salah, rata-rata selalu sama dengan U₁.",
+          "benar": false,
+          "alasanMatematis": "Salah: pada beda 4, U₁=8 bukan rata-rata 24."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Benar, U₅=24 dan pasangan simetris berjumlah 48 sehingga totalnya 216.",
+          "benar": true,
+          "alasanMatematis": "Benar: 4×48+24=216."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Benar, tetapi totalnya 9×48=432.",
+          "benar": false,
+          "alasanMatematis": "Salah: 48 jumlah dua suku, bukan rata-rata."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Salah, data dua suku tidak cukup menentukan beda.",
+          "benar": false,
+          "alasanMatematis": "Salah: (32−16)/4 menentukan beda 4."
+        }
+      ],
+      "telaahHots": "Menilai validitas strategi simetri penjumlahan dan menghindari penggandaan rata-rata."
+    },
+    {
+      "kode": 1578,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Rasio 1.5 memberi 8,12,18,27; semua hitungan bulat walau rasio pecahan, sehingga menjadi contoh tandingan syarat rasio bulat.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Penolakan benar karena rasio geometri wajib bulat.",
+          "benar": false,
+          "alasanMatematis": "Salah: definisi geometri tidak mensyaratkan rasio bulat."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Laporan konsisten: hari ketiga 18 dan rasio 3/2 memenuhi semua data.",
+          "benar": true,
+          "alasanMatematis": "Benar: 8,12,18,27 memiliki rasio 1,5."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Laporan tidak konsisten karena hari ketiga harus 16.",
+          "benar": false,
+          "alasanMatematis": "Salah: 16 tidak sama dengan 12×1,5."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Laporan konsisten hanya jika hari keempat diubah menjadi 24.",
+          "benar": false,
+          "alasanMatematis": "Salah: 27 sudah konsisten; 24 justru melanggar rasio."
+        }
+      ],
+      "telaahHots": "Menguji kritik berbasis syarat yang keliru terhadap konsistensi model geometri."
+    },
+    {
+      "kode": 1579,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Enumerasi sisi unik 10 persegi menghasilkan 31 batang, bukan 40.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Benar karena setiap persegi selalu menambah 4 batang baru.",
+          "benar": false,
+          "alasanMatematis": "Salah: persegi tambahan berbagi satu batang."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Salah; ada 9 sisi bersama yang terhitung dua kali, sehingga perlu 31 batang.",
+          "benar": true,
+          "alasanMatematis": "Benar: 40−9=31."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Salah; setiap persegi hanya perlu 2 batang, sehingga total 20.",
+          "benar": false,
+          "alasanMatematis": "Salah: tambahan sebenarnya 3 batang, bukan 2."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Benar jika persegi-persegi itu berbagi sisi.",
+          "benar": false,
+          "alasanMatematis": "Salah: berbagi sisi justru mengurangi kebutuhan dari 40."
+        }
+      ],
+      "telaahHots": "Menganalisis struktur berbagi sisi untuk mengoreksi model perkalian yang salah."
+    },
+    {
+      "kode": 1580,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Tiket valid 11,18,25,32,39,46,53,60,67,74,81,88,95; total 13, berikutnya 102.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Tetap 14 karena pembulatan ke atas selalu benar.",
+          "benar": false,
+          "alasanMatematis": "Salah: suku ke-14=102 melampaui 100."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ada 13; tiket terakhir 95 dan tiket berikutnya 102 melewati batas.",
+          "benar": true,
+          "alasanMatematis": "Benar: 95≤100<102."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada 12; banyak selang selalu sama dengan banyak suku.",
+          "benar": false,
+          "alasanMatematis": "Salah: ada 12 selang tetapi 13 suku."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Ada 15 karena tiket pertama harus dihitung dua kali.",
+          "benar": false,
+          "alasanMatematis": "Salah: tiket pertama hanya dihitung sekali."
+        }
+      ],
+      "telaahHots": "Mendiagnosis pembulatan dan perbedaan banyak selang versus banyak suku dalam batas diskret."
+    },
+    {
+      "kode": 1581,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Selisih dari data kumulatif: 4,7,10,13; AP periode=true, AP kumulatif=false.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hanya Nara benar untuk empat babak yang tercatat.",
+          "benar": true,
+          "alasanMatematis": "Benar: selisih kumulatif membentuk perolehan aritmetika."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Hanya Bima benar.",
+          "benar": false,
+          "alasanMatematis": "Salah: beda kumulatif tidak tetap."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Keduanya benar.",
+          "benar": false,
+          "alasanMatematis": "Salah: klaim Bima tidak benar."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Keduanya salah karena semua beda harus 4.",
+          "benar": false,
+          "alasanMatematis": "Salah: beda perolehan 3 diperbolehkan."
+        }
+      ],
+      "telaahHots": "Memisahkan data kumulatif dari data per periode melalui selisih berurutan."
+    },
+    {
+      "kode": 1582,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Suku 1,-2,4,-8; transisi 4 ke -8 turun, nilai mutlak 4 ke 8 naik.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Klaim benar karena −8 lebih besar dari 4.",
+          "benar": false,
+          "alasanMatematis": "Salah: −8<4."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Klaim salah: dari 4 ke −8 nilainya turun walaupun nilai mutlak naik.",
+          "benar": true,
+          "alasanMatematis": "Benar: satu transisi menolak klaim selalu naik."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Klaim salah karena nilai mutlak −8 adalah −8.",
+          "benar": false,
+          "alasanMatematis": "Salah: nilai mutlak −8 adalah 8."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Klaim benar hanya pada semua indeks genap.",
+          "benar": false,
+          "alasanMatematis": "Salah: menuju indeks genap justru turun dari positif ke negatif."
+        }
+      ],
+      "telaahHots": "Mengevaluasi argumen yang menyamakan pertumbuhan nilai mutlak dengan kenaikan nilai bertanda."
+    },
+    {
+      "kode": 1583,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B",
+        "D"
+      ],
+      "rekalkulasi": "Identitas pasangan =90/3=30; contoh tandingan U3: 10,12,14,16,18,20, U3=14.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jumlah tanaman baris pertama dan keenam 30.",
+          "benar": true,
+          "alasanMatematis": "Benar: S₆=3(U₁+U₆)=90."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Jumlah tanaman baris kedua dan kelima 30.",
+          "benar": true,
+          "alasanMatematis": "Benar: U₂+U₅=U₁+U₆."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Baris ketiga pasti 15 tanaman.",
+          "benar": false,
+          "alasanMatematis": "Salah: contoh 10,12,14,16,18,20 memberi U₃=14."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Memindahkan satu tanaman dari baris keenam ke pertama tidak mengubah total.",
+          "benar": true,
+          "alasanMatematis": "Benar: perubahan total +1−1=0."
+        }
+      ],
+      "telaahHots": "Menarik invarian dari total tanpa menentukan semua suku dan membantah kepastian semu."
+    },
+    {
+      "kode": 1584,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B",
+        "D"
+      ],
+      "rekalkulasi": "Pesan 5,10,20,40; total kini 75, sebelumnya 35, kenaikan 40.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Menggunakan 4×40 untuk total akan menghitung seolah semua hari sama dengan hari terakhir.",
+          "benar": true,
+          "alasanMatematis": "Benar: 160 bukan jumlah empat suku yang berbeda."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Total 75 karena 5+10+20+40=75.",
+          "benar": true,
+          "alasanMatematis": "Benar: penjumlahan menghasilkan 75."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Selisih total hari keempat dan ketiga adalah 20 pesan.",
+          "benar": false,
+          "alasanMatematis": "Salah: 75−35=40."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Total empat hari lebih kecil daripada dua kali pesan hari keempat.",
+          "benar": true,
+          "alasanMatematis": "Benar: 75<2×40=80."
+        }
+      ],
+      "telaahHots": "Membandingkan beberapa model total dan membedakan pertambahan kumulatif dari suku sebelumnya."
+    },
+    {
+      "kode": 1585,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rekalkulasi": "Kandidat empat suku [[13,9,5,1],[9,9,9,9],[4,9,14,19],[3,9,15,21]]; syarat positif seluruhnya dan suku akhir <20.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "d=−4",
+          "benar": true,
+          "alasanMatematis": "Benar: semua positif dan U₄=1<20."
+        },
+        {
+          "huruf": "B",
+          "opsi": "d=0",
+          "benar": true,
+          "alasanMatematis": "Benar: semua 9 dan 9<20."
+        },
+        {
+          "huruf": "C",
+          "opsi": "d=5",
+          "benar": true,
+          "alasanMatematis": "Benar: semua positif dan 19<20."
+        },
+        {
+          "huruf": "D",
+          "opsi": "d=6",
+          "benar": false,
+          "alasanMatematis": "Salah: U₄=21 tidak kurang dari 20."
+        }
+      ],
+      "telaahHots": "Menguji kelayakan beberapa parameter terhadap kendala seluruh suku dan batas ujung."
+    },
+    {
+      "kode": 1586,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "PGK",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C",
+        "D"
+      ],
+      "rekalkulasi": "Koefisien selisih kuadrat -1,2,0; gabungan persegi sebelumnya dan lapisan 0,0,1. Tambahan polinomial nol pada 1,2,3 tetapi pada 4 bernilai 6, jadi tiga contoh tidak membuktikan identitas universal.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Dari persegi (n−1)×(n−1), penambahan satu baris dan satu kolom tanpa menghitung sudut dua kali menambah 2n−1 titik.",
+          "benar": true,
+          "alasanMatematis": "Benar: n+n−1=2n−1."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Memeriksa n=1,2,3 saja sudah membuktikan semua n.",
+          "benar": false,
+          "alasanMatematis": "Salah: tiga kasus tidak mencakup semua bilangan asli."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Selisih n²−(n−1)² sama dengan suku ganjil ke-n.",
+          "benar": true,
+          "alasanMatematis": "Benar: pengembangan menghasilkan 2n−1."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika luas persegi sebelumnya (n−1)², penambahan 2n−1 menghasilkan n².",
+          "benar": true,
+          "alasanMatematis": "Benar: (n−1)²+2n−1=n²."
+        }
+      ],
+      "telaahHots": "Menilai kecukupan bukti umum, representasi geometris, dan keterbatasan verifikasi contoh."
+    },
+    {
+      "kode": 1587,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "rekalkulasi": "Tambahan untuk indeks 1..5: 0,0,0,0,0; pada indeks 6: 120.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kedua aturan menghasilkan 3,4,5,6,7 pada lima indeks pertama.",
+          "benar": true,
+          "alasanMatematis": "Benar: faktor nol menghilangkan tambahan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Kesamaan lima suku memaksa semua suku berikutnya sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: n=6 memberi contoh tandingan."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pada n=6, nilai B lebih besar 120 daripada A.",
+          "benar": true,
+          "alasanMatematis": "Benar: selisihnya 120."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tanpa aturan tambahan, lima suku awal tidak menjamin satu kelanjutan unik.",
+          "benar": true,
+          "alasanMatematis": "Benar: dua rumus eksplisit menghasilkan awalan sama namun kelanjutan berbeda."
+        }
+      ],
+      "telaahHots": "Menguji keunikan inferensi pola dengan dua aturan dan contoh tandingan eksplisit."
+    },
+    {
+      "kode": 1588,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Benar"
+      ],
+      "rekalkulasi": "Diferensiasi jumlah menghasilkan kursi 10,12,14,16,18; S3=36, U3=14.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Banyak kursi baris ke-n harus diperoleh dari Sₙ−Sₙ₋₁.",
+          "benar": true,
+          "alasanMatematis": "Benar: selisih dua jumlah berturut-turut menyisakan satu baris."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Banyak kursi baris ketiga 36.",
+          "benar": false,
+          "alasanMatematis": "Salah: 36−22=14."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Banyak kursi per baris membentuk aritmetika dengan beda 2.",
+          "benar": true,
+          "alasanMatematis": "Benar: (2(n+1)+8)−(2n+8)=2."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Menggunakan S₃ sebagai kursi baris ketiga menghitung ulang kursi dua baris sebelumnya.",
+          "benar": true,
+          "alasanMatematis": "Benar: 36=10+12+14."
+        }
+      ],
+      "telaahHots": "Mendiagnosis salah tafsir rumus kumulatif dan merekonstruksi suku dari selisih."
+    },
+    {
+      "kode": 1589,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "rekalkulasi": "U24=98, U25=102, sisa awal 2 modulo 4 dan beda 4 mempertahankannya.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Semua banyak baut yang mungkin bersisa 2 jika dibagi 4.",
+          "benar": true,
+          "alasanMatematis": "Benar: 4n+2 memiliki sisa 2."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Tahap ke-24 memakai 98 baut.",
+          "benar": true,
+          "alasanMatematis": "Benar: 4×24+2=98."
+        },
+        {
+          "huruf": "C",
+          "opsi": "100 baut dapat dicapai hanya dengan memperpanjang pola yang sama.",
+          "benar": false,
+          "alasanMatematis": "Salah: persamaan 4n+2=100 memberi n=24,5."
+        },
+        {
+          "huruf": "D",
+          "opsi": "102 adalah banyak baut pertama yang melampaui 100.",
+          "benar": true,
+          "alasanMatematis": "Benar: setelah 98 langsung 102."
+        }
+      ],
+      "telaahHots": "Menganalisis ketercapaian target melalui sisa pembagian dan indeks bilangan asli."
+    },
+    {
+      "kode": 1590,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sedang",
+      "type": "Kategori",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "rekalkulasi": "U=4,7,10,13,16, V=8,14,20,26,32, W=6,9,12,15,18; jumlah 50,100,60.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Beda barisan V adalah 6.",
+          "benar": true,
+          "alasanMatematis": "Benar: 2×3=6."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Beda barisan W adalah 5.",
+          "benar": false,
+          "alasanMatematis": "Salah: (Uₙ₊₁+2)−(Uₙ+2)=3."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Jumlah lima suku V dua kali jumlah lima suku U.",
+          "benar": true,
+          "alasanMatematis": "Benar: penjumlahan bersifat distributif terhadap faktor 2."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jumlah lima suku W hanya lebih besar 2 daripada jumlah lima suku U.",
+          "benar": false,
+          "alasanMatematis": "Salah: kenaikan total 5×2=10."
+        }
+      ],
+      "telaahHots": "Membedakan efek transformasi skala dan translasi terhadap beda serta jumlah deret."
+    },
+    {
+      "kode": 1591,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Enumerasi seluruh a,d bulat positif dengan ujung <=43: [{\"a\":7,\"d\":4,\"last\":43},{\"a\":16,\"d\":2,\"last\":34}]; minimum a=7.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Baris pertama 7, beda 4.",
+          "benar": true,
+          "alasanMatematis": "Benar: total 5(14+36)=250 dan akhir 43, dengan a minimum."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Baris pertama 2,5, beda 5.",
+          "benar": false,
+          "alasanMatematis": "Salah: pecahan kursi tidak sah dan akhir 47,5 melampaui 43."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Baris pertama 16, beda 2.",
+          "benar": false,
+          "alasanMatematis": "Salah: layak tetapi a=16 lebih besar dari 7."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Baris pertama 11,5, beda 3.",
+          "benar": false,
+          "alasanMatematis": "Salah: banyak kursi 11,5 tidak bulat."
+        }
+      ],
+      "telaahHots": "Menggabungkan total, batas ujung, integritas, dan optimasi untuk memilih rancangan diskret."
+    },
+    {
+      "kode": 1592,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Ujung berjumlah 20 dan berproduk 36; solusi lengkap [[2,6,18],[18,6,2]].",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Kesimpulan benar karena rasio geometri selalu lebih dari 1.",
+          "benar": false,
+          "alasanMatematis": "Salah: rasio positif dapat kurang dari 1."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ada juga 18,6,2; tanpa syarat urutan naik, rasio dapat 3 atau 1/3.",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua urutan berjumlah 26 dan memiliki rasio tetap."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada juga 10,6,10 karena jumlahnya 26.",
+          "benar": false,
+          "alasanMatematis": "Salah: 6/10 berbeda dari 10/6."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Tidak ada barisan yang memenuhi karena 26 tidak habis dibagi 3.",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlah geometri tidak wajib kelipatan banyak suku."
+        }
+      ],
+      "telaahHots": "Menguji kelengkapan solusi dengan invarian hasil kali serta ambiguitas urutan naik atau turun."
+    },
+    {
+      "kode": 1593,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Barisan 5,9,13,17,21,25,29,33,37; total 189; sisa 176; hilang 13 pada indeks 3.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Benar, U₅=21 pasti dihapus.",
+          "benar": false,
+          "alasanMatematis": "Salah: menghapus 21 mempertahankan rata-rata 21."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Salah, yang dihapus 13 yaitu U₃; total awal 189 dan total sisa 176.",
+          "benar": true,
+          "alasanMatematis": "Benar: 189−176=13=5+2×4."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Salah, yang dihapus 22 karena sama dengan rata-rata sisa.",
+          "benar": false,
+          "alasanMatematis": "Salah: 22 bahkan bukan suku barisan."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Data mustahil karena penghapusan selalu menurunkan rata-rata.",
+          "benar": false,
+          "alasanMatematis": "Salah: menghapus suku di bawah rata-rata menaikkan rata-rata."
+        }
+      ],
+      "telaahHots": "Merekonstruksi data hilang dari dua agregat dan mengevaluasi intuisi rata-rata yang keliru."
+    },
+    {
+      "kode": 1594,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A"
+      ],
+      "rekalkulasi": "Semua kandidat layak [{\"a\":9,\"d\":3,\"last\":30},{\"a\":16,\"d\":1,\"last\":23}]; ujung maksimum 30.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Pertama 9, beda 3, terakhir 30.",
+          "benar": true,
+          "alasanMatematis": "Benar: 8(9+30)/2=156, a≥8, dan akhir maksimal."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pertama 12,5, beda 2, terakhir 26,5.",
+          "benar": false,
+          "alasanMatematis": "Salah: kupon pecahan tidak sah."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Pertama 16, beda 1, terakhir 23.",
+          "benar": false,
+          "alasanMatematis": "Salah: layak tetapi akhir 23 lebih kecil dari 30."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pertama 5,5, beda 4, terakhir 33,5.",
+          "benar": false,
+          "alasanMatematis": "Salah: a<8 dan kupon pecahan."
+        }
+      ],
+      "telaahHots": "Mengoptimalkan ujung barisan di bawah kendala total, batas minimum, dan paritas parameter."
+    },
+    {
+      "kode": 1595,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C4",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "B"
+      ],
+      "rekalkulasi": "Hari 4..12: 11,13,15,17,19,21,23,25,27; benar 171; program 160; kehilangan 11.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Sudah benar karena batas bawah selalu dikurangkan langsung.",
+          "benar": false,
+          "alasanMatematis": "Salah: pengurangan S₄ membuang hari ke-4 juga."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Program melewatkan hari ke-4; seharusnya S₁₂−S₃, sehingga jumlah bertambah 11.",
+          "benar": true,
+          "alasanMatematis": "Benar: jumlah yang benar 171 sedangkan program 160, selisih 11."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Program menghitung hari ke-4 dua kali; kurangi lagi 11.",
+          "benar": false,
+          "alasanMatematis": "Salah: hari ke-4 tidak dihitung sama sekali."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Seharusnya U₁₂−U₄ karena yang diminta beberapa hari.",
+          "benar": false,
+          "alasanMatematis": "Salah: U₁₂−U₄=16 bukan total interval."
+        }
+      ],
+      "telaahHots": "Mengaudit logika batas inklusif pada penjumlahan parsial dan menentukan koreksi program."
+    },
+    {
+      "kode": 1596,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PG",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "D"
+      ],
+      "rekalkulasi": "Kumulatif A=4,12,24,40,60,84, B=2,6,14,30,62,126; peralihan pertama hari 5.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Hari ke-3, karena B₃>B₂.",
+          "benar": false,
+          "alasanMatematis": "Salah: total hari ketiga 14<24."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Hari ke-4, karena setoran B hari ke-4 sama dengan A.",
+          "benar": false,
+          "alasanMatematis": "Salah: total hari keempat 30<40 walau setorannya sama-sama 16."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Hari ke-6, karena total B=126>84, sedangkan sampai hari ke-5 total B=62<60.",
+          "benar": false,
+          "alasanMatematis": "Salah: 62<60 adalah pernyataan salah dan B sudah unggul hari kelima."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Hari ke-5, karena total B=62>60 dan pada hari 1–4 total B masih di bawah A.",
+          "benar": true,
+          "alasanMatematis": "Benar: peralihan pertama dari 30<40 menjadi 62>60 terjadi hari kelima."
+        }
+      ],
+      "telaahHots": "Mengevaluasi kriteria keunggulan kumulatif dan membuktikan waktu peralihan pertama."
+    },
+    {
+      "kode": 1597,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PGK",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "B"
+      ],
+      "rekalkulasi": "Kandidat lengkap [[2,9,16,23],[5,10,15,20],[8,11,14,17],[11,12,13,14]]; tengah prima []; 14 habis dibagi 2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Jika suku pertama a dan beda d, maka 2a+3d=25.",
+          "benar": true,
+          "alasanMatematis": "Benar: 4a+6d=50 setara persamaan itu."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Bedanya harus ganjil.",
+          "benar": true,
+          "alasanMatematis": "Benar: 3d ganjil agar 25−3d genap."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Ada tepat dua barisan yang memenuhi seluruh syarat.",
+          "benar": false,
+          "alasanMatematis": "Salah: tidak ada barisan dengan kedua tengah prima."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Barisan 8,11,14,17 memenuhi seluruh syarat karena jumlahnya 50.",
+          "benar": false,
+          "alasanMatematis": "Salah: 14 bukan prima."
+        }
+      ],
+      "telaahHots": "Menggabungkan paritas, enumerasi lengkap, dan syarat primalitas untuk menguji keberadaan solusi."
+    },
+    {
+      "kode": 1598,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "PGK",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "A",
+        "C",
+        "D"
+      ],
+      "rekalkulasi": "Iterasi rekursi 2,5,10,17,26,37; koefisien beda usulan 1,2, alternatif 2,2, target 1,2.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Rumus cocok dengan nilai awal dan setiap pertambahan yang diwajibkan.",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua syarat awal dan transisi terpenuhi."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Rumus alternatif Uₙ=n²+n juga sah karena sama-sama bernilai 2 pada n=1.",
+          "benar": false,
+          "alasanMatematis": "Salah: beda alternatif 2n+2, bukan 2n+1."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Dari aturan pertambahan, U₄ harus 17, bukan 16.",
+          "benar": true,
+          "alasanMatematis": "Benar: 2+3+5+7=17."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Kecocokan nilai awal saja tidak cukup; beda rumus juga harus cocok untuk semua n.",
+          "benar": true,
+          "alasanMatematis": "Benar: dua rumus bernilai awal sama dapat berbeda sejak tahap kedua."
+        }
+      ],
+      "telaahHots": "Memvalidasi rumus eksplisit terhadap rekursi dan menolak pembuktian berdasarkan satu nilai awal."
+    },
+    {
+      "kode": 1599,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "Kategori",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "rekalkulasi": "AP dengan ujung b-d,b+d memberi jumlah 2b dan produk b²-d²; GP memaksa d²=0. Identitas kuadrat selisih juga memberi (2²-4)b²=0; a=c, lalu b=a. Contoh 2,4,8 beda 2 dan 4.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Syaratnya memberi a+c=2b dan ac=b².",
+          "benar": true,
+          "alasanMatematis": "Benar: kedua identitas berasal dari beda dan rasio tetap."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Ketiga bilangan harus sama.",
+          "benar": true,
+          "alasanMatematis": "Benar: kuadrat selisih ujung nol memaksa semua sama."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Contoh 2,4,8 memenuhi kedua jenis barisan.",
+          "benar": false,
+          "alasanMatematis": "Salah: 4−2=2 tetapi 8−4=4."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Jika ditambahkan syarat a<c, tidak ada solusi.",
+          "benar": true,
+          "alasanMatematis": "Benar: solusi konstan tidak dapat memiliki a<c."
+        }
+      ],
+      "telaahHots": "Menganalisis kompatibilitas dua struktur melalui identitas aljabar untuk membuktikan ketidakmungkinan nonkonstan."
+    },
+    {
+      "kode": 1600,
+      "topik": "Barisan dan deret",
+      "difficulty": "Sulit",
+      "type": "Kategori",
+      "level": "C5",
+      "status": "LULUS",
+      "kunciTerverifikasi": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "rekalkulasi": "Rak A=5,7,9,11,13,15,17,19,21,23,25,27; B=8,10,12,14,16,18,14,16,18,20,22,24; total 192 dan 192; beda batas -4.",
+      "opsi": [
+        {
+          "huruf": "A",
+          "opsi": "Total kedua strategi tetap 192 buku.",
+          "benar": true,
+          "alasanMatematis": "Benar: penambahan 18 dan pengurangan 18 saling meniadakan."
+        },
+        {
+          "huruf": "B",
+          "opsi": "Pada B, rak keenam berisi 18 buku dan rak ketujuh 14 buku.",
+          "benar": true,
+          "alasanMatematis": "Benar: U₆+3=18 dan U₇−3=14."
+        },
+        {
+          "huruf": "C",
+          "opsi": "Total terjaga sudah cukup membuktikan beda antarsemua rak tetap.",
+          "benar": false,
+          "alasanMatematis": "Salah: jumlah merupakan invarian tetapi tidak menentukan semua selisih lokal."
+        },
+        {
+          "huruf": "D",
+          "opsi": "Pada B, beda dari rak kelima ke keenam 2, tetapi dari keenam ke ketujuh −4, sehingga klaim petugas salah.",
+          "benar": true,
+          "alasanMatematis": "Benar: rak 5=16 sehingga 18−16=2, sedangkan 14−18=−4."
+        }
+      ],
+      "telaahHots": "Membedakan konservasi total dari pelestarian struktur barisan dengan menganalisis batas transformasi parsial."
+    }
+  ]
+}

@@ -1,0 +1,1186 @@
+[
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ketika bel pulang berbunyi, Intan menemukan dompet di bawah bangkunya. Ia ingin segera mengejar angkot, tetapi membawa dompet itu ke ruang guru agar pemiliknya dapat mengambilnya. Ia pulang dengan angkot berikutnya.",
+    "pertanyaan": "Amanat yang paling tepat dari tindakan Intan adalah ...",
+    "options": [
+      "Utamakan kejujuran meskipun harus mengorbankan sedikit kenyamanan.",
+      "Simpan barang temuan sampai pemilik memberi imbalan.",
+      "Hindari angkot agar dapat membantu teman.",
+      "Serahkan semua urusan kepada guru tanpa berusaha."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Dompet diserahkan, sementara kepulangan ditunda; keduanya mendukung amanat kejujuran.",
+    "pembahasan": "Dompet diserahkan, sementara kepulangan ditunda; keduanya mendukung amanat kejujuran. A: Penyerahan dompet dan kesediaan menunggu angkot menunjukkan kejujuran yang menuntut pengorbanan kecil. B: Intan tidak menuntut imbalan atau menyimpan dompet untuk dirinya. C: Angkot bukan masalah moral cerita; Intan tetap menggunakannya. D: Intan aktif membawa dompet, bukan melepaskan tanggung jawab.",
+    "option_review": [
+      "Penyerahan dompet dan kesediaan menunggu angkot menunjukkan kejujuran yang menuntut pengorbanan kecil.",
+      "Intan tidak menuntut imbalan atau menyimpan dompet untuk dirinya.",
+      "Angkot bukan masalah moral cerita; Intan tetap menggunakannya.",
+      "Intan aktif membawa dompet, bukan melepaskan tanggung jawab."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Dompet diserahkan, sementara kepulangan ditunda; keduanya mendukung amanat kejujuran."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "‘Aku belum paham pembagian pecahan,’ kata Arga pelan. Dini menutup buku latihannya. ‘Kita coba dengan gambar potongan kue.’ Ketika Arga keliru lagi, Dini menggambar ulang tanpa mengejek.",
+    "pertanyaan": "Nilai yang menonjol dalam sikap Dini adalah ...",
+    "options": [
+      "Persaingan untuk memperoleh nilai tertinggi.",
+      "Kepatuhan kepada jadwal les.",
+      "Kesabaran dalam membantu teman belajar.",
+      "Keberanian menghadapi bahaya."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Menggambar ulang tanpa mengejek merupakan petunjuk langsung kesabaran.",
+    "pembahasan": "Menggambar ulang tanpa mengejek merupakan petunjuk langsung kesabaran. A: Tidak ada persaingan nilai dalam dialog. B: Jadwal les tidak disebutkan. C: Dini mengulang bantuan tanpa mengejek kesalahan. D: Kesulitan belajar bukan ancaman keselamatan dalam cerita.",
+    "option_review": [
+      "Tidak ada persaingan nilai dalam dialog.",
+      "Jadwal les tidak disebutkan.",
+      "Dini mengulang bantuan tanpa mengejek kesalahan.",
+      "Kesulitan belajar bukan ancaman keselamatan dalam cerita."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Menggambar ulang tanpa mengejek merupakan petunjuk langsung kesabaran."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk Kakak,\nAku memecahkan cangkir kesayangan Ibu saat mencuci piring. Tadinya kupindahkan pecahannya ke belakang lemari. Namun sebelum Ibu mencari, aku mengaku dan membersihkan lantai. Ibu masih sedih, tetapi tidak perlu mencurigai orang lain.\nAdikmu",
+    "pertanyaan": "Pesan yang dapat diambil dari surat tersebut adalah ...",
+    "options": [
+      "Kesalahan sebaiknya disembunyikan agar keluarga tenang.",
+      "Mengakui kesalahan mencegah orang lain menanggung kecurigaan.",
+      "Barang kesayangan tidak boleh digunakan keluarga.",
+      "Permintaan maaf selalu menghapus kesedihan seketika."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Pengakuan dihubungkan dengan berakhirnya kemungkinan salah menuduh.",
+    "pembahasan": "Pengakuan dihubungkan dengan berakhirnya kemungkinan salah menuduh. A: Penyembunyian justru ditinggalkan oleh penulis surat. B: Pengakuan membuat Ibu tidak mencurigai orang lain. C: Surat tidak melarang penggunaan cangkir. D: Ibu masih sedih setelah pengakuan.",
+    "option_review": [
+      "Penyembunyian justru ditinggalkan oleh penulis surat.",
+      "Pengakuan membuat Ibu tidak mencurigai orang lain.",
+      "Surat tidak melarang penggunaan cangkir.",
+      "Ibu masih sedih setelah pengakuan."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Pengakuan dihubungkan dengan berakhirnya kemungkinan salah menuduh."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan Saka, 8 September: Hari ini benih cabai belum tumbuh. Aku hampir membuang potnya. Kuingat pesan penjaga kebun: periksa kelembapan dan rawat teratur. Seminggu kemudian muncul dua daun kecil. Aku menandai hari penyiraman di kalender.",
+    "pertanyaan": "Amanat yang paling sesuai dengan catatan Saka adalah ...",
+    "options": [
+      "Hasil baik selalu diperoleh dalam satu hari.",
+      "Tanaman tidak memerlukan perhatian setelah ditanam.",
+      "Kegagalan pertama harus diikuti penghentian usaha.",
+      "Ketekunan merawat dapat membantu usaha mencapai hasil."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Perubahan dari hampir menyerah menjadi merawat menunjukkan ketekunan sederhana.",
+    "pembahasan": "Perubahan dari hampir menyerah menjadi merawat menunjukkan ketekunan sederhana. A: Pertumbuhan memerlukan waktu lebih dari satu hari. B: Saka justru melanjutkan perawatan. C: Keinginan membuang pot dibatalkan. D: Perawatan teratur mendahului munculnya daun.",
+    "option_review": [
+      "Pertumbuhan memerlukan waktu lebih dari satu hari.",
+      "Saka justru melanjutkan perawatan.",
+      "Keinginan membuang pot dibatalkan.",
+      "Perawatan teratur mendahului munculnya daun."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Perubahan dari hampir menyerah menjadi merawat menunjukkan ketekunan sederhana."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "PAYUNG DI BERANDA\nPayungku tak menahan seluruh hujan,\nnamun kugeser agar bahumu tidak basah.\nJalan masih panjang,\nkita melangkah di bawah lingkar yang sama.",
+    "pertanyaan": "Nilai yang disampaikan melalui tindakan aku lirik adalah ...",
+    "options": [
+      "Kepedulian dengan berbagi perlindungan yang dimiliki.",
+      "Kebanggaan karena memiliki barang paling mahal.",
+      "Keinginan menempuh perjalanan seorang diri.",
+      "Penolakan terhadap semua pertolongan."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Gambaran berbagi payung dipahami sebagai kepedulian.",
+    "pembahasan": "Gambaran berbagi payung dipahami sebagai kepedulian. A: Payung digeser untuk melindungi orang lain. B: Harga payung tidak dibicarakan. C: Aku lirik justru melangkah bersama. D: Berbagi perlindungan tidak menunjukkan penolakan bantuan.",
+    "option_review": [
+      "Payung digeser untuk melindungi orang lain.",
+      "Harga payung tidak dibicarakan.",
+      "Aku lirik justru melangkah bersama.",
+      "Berbagi perlindungan tidak menunjukkan penolakan bantuan."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Gambaran berbagi payung dipahami sebagai kepedulian."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Roda gerobak Pak Udin terperosok di depan sekolah. Tiga siswa yang sedang berfoto menyimpan teleponnya dan membantu mendorong. Setelah gerobak bergerak, mereka kembali berjalan tanpa meminta Pak Udin berpose bersama.",
+    "pertanyaan": "Amanat yang paling sesuai dengan cerita adalah ...",
+    "options": [
+      "Setiap bantuan perlu diumumkan kepada banyak orang.",
+      "Pekerjaan berat hanya menjadi tanggung jawab orang dewasa.",
+      "Menolong sebaiknya dilakukan tanpa menuntut publikasi sebagai balasan.",
+      "Telepon selalu menghalangi perbuatan baik."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Pertolongan dan ketiadaan tuntutan publikasi mendukung ketulusan.",
+    "pembahasan": "Pertolongan dan ketiadaan tuntutan publikasi mendukung ketulusan. A: Siswa tidak meminta dokumentasi sebagai balasan. B: Siswa ikut membantu pekerjaan berat. C: Mereka menolong lalu pergi tanpa meminta pose bersama. D: Cerita tidak menyatakan semua penggunaan telepon buruk.",
+    "option_review": [
+      "Siswa tidak meminta dokumentasi sebagai balasan.",
+      "Siswa ikut membantu pekerjaan berat.",
+      "Mereka menolong lalu pergi tanpa meminta pose bersama.",
+      "Cerita tidak menyatakan semua penggunaan telepon buruk."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Pertolongan dan ketiadaan tuntutan publikasi mendukung ketulusan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Nenek kesulitan membaca petunjuk obat yang hurufnya kecil. Rafi menyalin jadwal yang sudah dijelaskan petugas kesehatan dengan huruf besar, lalu menempelkannya di tempat yang disepakati Nenek. Ia tidak mengubah takaran obat.",
+    "pertanyaan": "Pilih semua nilai yang ditunjukkan tindakan Rafi.",
+    "options": [
+      "Kepedulian terhadap kebutuhan anggota keluarga.",
+      "Keberanian mengubah resep tanpa bertanya.",
+      "Tanggung jawab menyampaikan petunjuk secara tepat.",
+      "Keinginan mengatur semua keputusan Nenek."
+    ],
+    "kunci": "A,C",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Bantuan membaca dan penyalinan tepat menunjukkan kepedulian serta tanggung jawab.",
+    "pembahasan": "Bantuan membaca dan penyalinan tepat menunjukkan kepedulian serta tanggung jawab. A: Huruf besar membantu kebutuhan baca Nenek. B: Takaran tidak diubah. C: Jadwal disalin dari penjelasan petugas tanpa perubahan takaran. D: Tempat penempelan disepakati bersama, bukan ditentukan sepihak.",
+    "option_review": [
+      "Huruf besar membantu kebutuhan baca Nenek.",
+      "Takaran tidak diubah.",
+      "Jadwal disalin dari penjelasan petugas tanpa perubahan takaran.",
+      "Tempat penempelan disepakati bersama, bukan ditentukan sepihak."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Bantuan membaca dan penyalinan tepat menunjukkan kepedulian serta tanggung jawab."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Di akhir latihan paduan suara, Yuni mengembalikan map pinjaman. Ia mengajak teman melipat kursi dan memungut bungkus minuman miliknya sendiri. Ketika penjaga aula berterima kasih, Yuni berkata, ‘Kami yang memakai ruangan ini.’",
+    "pertanyaan": "Pilih semua nilai yang tampak pada perilaku Yuni.",
+    "options": [
+      "Tanggung jawab terhadap ruang yang digunakan.",
+      "Kerja sama dalam merapikan tempat.",
+      "Kedisiplinan mengembalikan barang pinjaman.",
+      "Persaingan untuk memperoleh hadiah dari penjaga."
+    ],
+    "kunci": "A,B,C",
+    "categories": [],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Tiga tindakan konkret memuat tiga nilai yang berbeda.",
+    "pembahasan": "Tiga tindakan konkret memuat tiga nilai yang berbeda. A: Yuni mengaitkan penggunaan ruang dengan kewajiban merapikan. B: Ia mengajak teman melipat kursi. C: Map pinjaman dikembalikan setelah latihan. D: Tidak ada hadiah atau persaingan yang disebutkan.",
+    "option_review": [
+      "Yuni mengaitkan penggunaan ruang dengan kewajiban merapikan.",
+      "Ia mengajak teman melipat kursi.",
+      "Map pinjaman dikembalikan setelah latihan.",
+      "Tidak ada hadiah atau persaingan yang disebutkan."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Tiga tindakan konkret memuat tiga nilai yang berbeda."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tomi mendengar temannya menirukan logat siswa baru hingga kelas tertawa. Ia berkata, ‘Kita bisa bercanda tanpa membuat orang malu.’ Setelah itu ia mengajak siswa baru duduk bersama saat istirahat.",
+    "pertanyaan": "Kelompokkan penafsiran berikut berdasarkan kesesuaiannya dengan amanat cerita.",
+    "options": [
+      "Perbedaan logat patut dihormati.",
+      "Bercanda membenarkan segala ejekan.",
+      "Membela teman dapat dilakukan tanpa membalas hinaan.",
+      "Mengajak teman bergabung merupakan bentuk kepedulian."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Tidak sesuai",
+      "C": "Sesuai",
+      "D": "Sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Teguran santun dan ajakan berteman memperlihatkan penghormatan.",
+    "pembahasan": "Teguran santun dan ajakan berteman memperlihatkan penghormatan. A: Tomi menolak mempermalukan siswa karena logatnya. B: Tomi justru membatasi candaan yang mempermalukan. C: Tomi menegur tanpa menghina peniru logat. D: Ajakan duduk bersama mengurangi pengucilan.",
+    "option_review": [
+      "Tomi menolak mempermalukan siswa karena logatnya.",
+      "Tomi justru membatasi candaan yang mempermalukan.",
+      "Tomi menegur tanpa menghina peniru logat.",
+      "Ajakan duduk bersama mengurangi pengucilan."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Teguran santun dan ajakan berteman memperlihatkan penghormatan."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Di buku piket, Lusi menulis bahwa ia lupa menyapu pada Senin. Ia tidak mencoret nama teman untuk menggantikannya. Besok pagi ia datang lebih awal dan menyelesaikan tugas yang tertunda.",
+    "pertanyaan": "Tentukan kesesuaian penafsiran nilai berikut dengan bacaan.",
+    "options": [
+      "Menghindari catatan kesalahan adalah bentuk kejujuran.",
+      "Memindahkan kesalahan kepada teman dibenarkan ketika lupa.",
+      "Tanggung jawab ditunjukkan dengan mengakui dan memperbaiki kelalaian.",
+      "Datang lebih awal membuat pengakuan tidak diperlukan."
+    ],
+    "kunci": {
+      "A": "Tidak sesuai",
+      "B": "Tidak sesuai",
+      "C": "Sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Hubungkan tindakan tokoh atau aku lirik dengan akibat dan sikap yang ditunjukkannya.",
+    "estimate_minutes": 1.5,
+    "cognitive_level": "C2",
+    "bukti_hots": "Bukan HOTS; pemahaman amanat sederhana. Pengakuan dan tindakan perbaikan merupakan satu rangkaian tanggung jawab.",
+    "pembahasan": "Pengakuan dan tindakan perbaikan merupakan satu rangkaian tanggung jawab. A: Lusi mencatat kesalahannya, bukan menyembunyikannya. B: Ia tidak mengganti namanya dengan nama teman. C: Pengakuan diikuti penyelesaian tugas. D: Lusi tetap mengaku meskipun kemudian memperbaiki tugas.",
+    "option_review": [
+      "Lusi mencatat kesalahannya, bukan menyembunyikannya.",
+      "Ia tidak mengganti namanya dengan nama teman.",
+      "Pengakuan diikuti penyelesaian tugas.",
+      "Lusi tetap mengaku meskipun kemudian memperbaiki tugas."
+    ],
+    "telaah_hots": "C2: menghubungkan tindakan dengan nilai yang dekat dan langsung, tanpa konflik kriteria kompleks. Pengakuan dan tindakan perbaikan merupakan satu rangkaian tanggung jawab."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ketua kelas memuji Reno karena menyerahkan laporan kelompok tepat waktu. Di halaman nama, Reno hanya menulis dirinya sebab ia yang mengetik. Saat melihat draf penuh catatan usulan anggota lain, ia menarik kembali laporan itu, menambahkan semua nama, lalu menyerahkannya lagi meskipun pujian sudah terlanjur diberikan kepadanya.",
+    "pertanyaan": "Simpulan amanat mana yang paling utuh menjelaskan perubahan tindakan Reno?",
+    "options": [
+      "Orang yang mengetik berhak mendapat seluruh penghargaan.",
+      "Kejujuran tentang kontribusi lebih penting daripada mempertahankan pujian pribadi.",
+      "Laporan tepat waktu membebaskan penulis dari kewajiban mencantumkan anggota.",
+      "Penghargaan kelompok mengharuskan semua anggota mengerjakan pekerjaan yang sama."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Bandingkan dasar klaim awal Reno sebagai pengetik dengan catatan usulan dan koreksi setelah pujian; nilai terletak pada pengakuan kontribusi, bukan sekadar ketepatan waktu.",
+    "pembahasan": "Bandingkan dasar klaim awal Reno sebagai pengetik dengan catatan usulan dan koreksi setelah pujian; nilai terletak pada pengakuan kontribusi, bukan sekadar ketepatan waktu. A: Catatan usulan membuktikan kontribusi selain mengetik. B: Reno mengoreksi daftar nama setelah menerima pujian; ia memilih pengakuan kontribusi. C: Reno tetap memperbaiki daftar meskipun laporan tepat waktu. D: Cerita menunjukkan kontribusi berbeda, bukan kewajiban tugas seragam.",
+    "option_review": [
+      "Catatan usulan membuktikan kontribusi selain mengetik.",
+      "Reno mengoreksi daftar nama setelah menerima pujian; ia memilih pengakuan kontribusi.",
+      "Reno tetap memperbaiki daftar meskipun laporan tepat waktu.",
+      "Cerita menunjukkan kontribusi berbeda, bukan kewajiban tugas seragam."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Bandingkan dasar klaim awal Reno sebagai pengetik dengan catatan usulan dan koreksi setelah pujian; nilai terletak pada pengakuan kontribusi, bukan sekadar ketepatan waktu. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "‘Kita buka semua foto penerima bantuan supaya penyumbang percaya,’ usul Bima. ‘Laporan jumlah dan kuitansi boleh diperiksa,’ jawab Sari, ‘tetapi beberapa keluarga meminta wajah anaknya tidak dipasang.’ Mereka akhirnya menerbitkan rincian belanja dan foto barang, sedangkan identitas penerima hanya dapat diperiksa petugas yang berwenang.",
+    "pertanyaan": "Amanat paling tepat dari penyelesaian dialog tersebut adalah ...",
+    "options": [
+      "Kepercayaan hanya dapat dibangun dengan menampilkan wajah penerima.",
+      "Privasi mengharuskan seluruh penggunaan sumbangan dirahasiakan.",
+      "Permintaan penyumbang selalu lebih utama daripada kehendak penerima.",
+      "Pertanggungjawaban bantuan perlu dijalankan sambil menghormati martabat penerima."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Integrasikan tuntutan transparansi dan permintaan privasi; solusi akhir menolak dua pilihan ekstrem, bukan memilih salah satu nilai secara mutlak.",
+    "pembahasan": "Integrasikan tuntutan transparansi dan permintaan privasi; solusi akhir menolak dua pilihan ekstrem, bukan memilih salah satu nilai secara mutlak. A: Laporan dan kuitansi menjadi alternatif keterbukaan tanpa wajah. B: Rincian belanja tetap diterbitkan. C: Permintaan keluarga justru membatasi publikasi. D: Keputusan menggabungkan bukti penggunaan dana dan perlindungan identitas.",
+    "option_review": [
+      "Laporan dan kuitansi menjadi alternatif keterbukaan tanpa wajah.",
+      "Rincian belanja tetap diterbitkan.",
+      "Permintaan keluarga justru membatasi publikasi.",
+      "Keputusan menggabungkan bukti penggunaan dana dan perlindungan identitas."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Integrasikan tuntutan transparansi dan permintaan privasi; solusi akhir menolak dua pilihan ekstrem, bukan memilih salah satu nilai secara mutlak. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan latihan teater: Aku menolak usul Wawan memendekkan adegan karena mengira ia malas. Saat latihan, dua pemeran berulang kali terlambat berpindah kostum. Kami mencoba usul Wawan; pergantian menjadi cukup tanpa menghilangkan inti cerita. Aku meminta maaf karena menilai niatnya sebelum menguji alasannya.",
+    "pertanyaan": "Penafsiran amanat yang paling didukung keseluruhan catatan adalah ...",
+    "options": [
+      "Nilailah usul melalui alasan dan pengujian, bukan prasangka terhadap pengusul.",
+      "Setiap pemendekan cerita pasti meningkatkan mutu pertunjukan.",
+      "Pengalaman latihan tidak dapat mengubah penilaian awal.",
+      "Persetujuan terhadap usul berarti semua keputusan pengusul selalu benar."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Hubungkan prasangka awal, hambatan objektif, dan hasil uji; simpulan harus membatasi generalisasi pada cara menilai usul.",
+    "pembahasan": "Hubungkan prasangka awal, hambatan objektif, dan hasil uji; simpulan harus membatasi generalisasi pada cara menilai usul. A: Dugaan malas dibantah kendala kostum dan keberhasilan percobaan. B: Hasil satu percobaan tidak mendukung semua pemendekan. C: Penulis justru mengubah penilaian setelah mencoba. D: Penerimaan usul tertentu bukan pembenaran semua keputusan Wawan.",
+    "option_review": [
+      "Dugaan malas dibantah kendala kostum dan keberhasilan percobaan.",
+      "Hasil satu percobaan tidak mendukung semua pemendekan.",
+      "Penulis justru mengubah penilaian setelah mencoba.",
+      "Penerimaan usul tertentu bukan pembenaran semua keputusan Wawan."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Hubungkan prasangka awal, hambatan objektif, dan hasil uji; simpulan harus membatasi generalisasi pada cara menilai usul. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "PAPAN JUARA\nNamaku dicat paling besar,\nnamamu tinggal debu kapur.\nSaat lampu panggung padam,\nkau masih menggulung kabel.\nBesok kupindahkan papan itu:\nada ruang bagi tangan yang tak disorot.",
+    "pertanyaan": "Pembacaan nilai yang paling kuat berdasarkan kontras dalam puisi adalah ...",
+    "options": [
+      "Pekerjaan di belakang panggung tidak memerlukan keterampilan.",
+      "Pengakuan hanya layak diberikan kepada orang yang tampil.",
+      "Penghargaan seharusnya juga menjangkau kontribusi yang tidak terlihat.",
+      "Papan juara sebaiknya dihapus karena semua prestasi tidak penting."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Tafsir menuntut penyatuan citra nama besar, kerja seusai lampu padam, dan tindakan akhir; satu larik saja tidak cukup menjelaskan koreksi ketimpangan.",
+    "pembahasan": "Tafsir menuntut penyatuan citra nama besar, kerja seusai lampu padam, dan tindakan akhir; satu larik saja tidak cukup menjelaskan koreksi ketimpangan. A: Puisi tidak membicarakan tingkat keterampilan, tetapi ketimpangan pengakuan. B: Tangan tak disorot justru diberi ruang pada akhir puisi. C: Nama besar dikontraskan dengan penggulung kabel lalu diselesaikan dengan perluasan pengakuan. D: Papan dipindahkan untuk memberi ruang, bukan untuk menghapus arti prestasi.",
+    "option_review": [
+      "Puisi tidak membicarakan tingkat keterampilan, tetapi ketimpangan pengakuan.",
+      "Tangan tak disorot justru diberi ruang pada akhir puisi.",
+      "Nama besar dikontraskan dengan penggulung kabel lalu diselesaikan dengan perluasan pengakuan.",
+      "Papan dipindahkan untuk memberi ruang, bukan untuk menghapus arti prestasi."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Tafsir menuntut penyatuan citra nama besar, kerja seusai lampu padam, dan tindakan akhir; satu larik saja tidak cukup menjelaskan koreksi ketimpangan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam rapat, warga sepakat kerja bakti dimulai pukul enam. Pagi itu Bu Lastri belum hadir karena membawa anaknya berobat. Seno mengusulkan agar namanya diumumkan sebagai warga malas. Ketua RT memeriksa kabar itu, membagi tugas yang belum selesai, lalu menawarkan Bu Lastri pekerjaan pencatatan pada sore hari setelah ia menyatakan bersedia.",
+    "pertanyaan": "Amanat mana yang paling tepat, tanpa mengabaikan kewajiban bersama?",
+    "options": [
+      "Kesepakatan warga boleh diabaikan tanpa penjelasan.",
+      "Tanggung jawab bersama perlu ditegakkan dengan memahami keadaan dan memberi penyesuaian yang wajar.",
+      "Semua warga yang terlambat harus dipermalukan agar tertib.",
+      "Memahami keadaan berarti membebaskan seseorang dari segala kontribusi selamanya."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Kewajiban kolektif dan keadaan darurat harus dibaca bersama; tugas sore mencegah simpulan keliru bahwa empati sama dengan pembebasan total.",
+    "pembahasan": "Kewajiban kolektif dan keadaan darurat harus dibaca bersama; tugas sore mencegah simpulan keliru bahwa empati sama dengan pembebasan total. A: Ketua memeriksa alasan dan tetap mengatur kontribusi. B: Kabar berobat diverifikasi, pekerjaan dibagi, dan tugas alternatif disepakati. C: Usul mempermalukan tidak dipakai setelah keadaan diperiksa. D: Bu Lastri tetap mengambil tugas pencatatan, bukan bebas selamanya.",
+    "option_review": [
+      "Ketua memeriksa alasan dan tetap mengatur kontribusi.",
+      "Kabar berobat diverifikasi, pekerjaan dibagi, dan tugas alternatif disepakati.",
+      "Usul mempermalukan tidak dipakai setelah keadaan diperiksa.",
+      "Bu Lastri tetap mengambil tugas pencatatan, bukan bebas selamanya."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Kewajiban kolektif dan keadaan darurat harus dibaca bersama; tugas sore mencegah simpulan keliru bahwa empati sama dengan pembebasan total. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kepada redaksi sekolah,\nSaya dahulu mendukung aturan semua tugas dikirim lewat video karena dianggap lebih kreatif. Setelah tiga teman bergantian memakai satu telepon keluarga, saya mengusulkan pilihan rekaman suara atau tulisan dengan tujuan penilaian yang sama. Usul ini bukan agar kami bekerja lebih sedikit, melainkan agar kemampuan menjelaskan tidak tertutup oleh kepemilikan alat.\nNadia",
+    "pertanyaan": "Nilai yang paling kuat mendasari usul Nadia adalah ...",
+    "options": [
+      "Keadilan akses dengan tetap mempertahankan tujuan penilaian.",
+      "Penolakan semua pemanfaatan teknologi di sekolah.",
+      "Pemberian nilai sama tanpa menilai kemampuan.",
+      "Kebebasan memilih tugas tanpa batas tujuan."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Gabungkan perubahan pendirian, kendala berbagi telepon, dan batas tujuan penilaian; nilai keadilan bukan penghapusan standar.",
+    "pembahasan": "Gabungkan perubahan pendirian, kendala berbagi telepon, dan batas tujuan penilaian; nilai keadilan bukan penghapusan standar. A: Pilihan format mengatasi kendala alat sambil menjaga tujuan penilaian. B: Rekaman suara masih memakai teknologi; larangan menyeluruh tidak diusulkan. C: Nadia mempertahankan penilaian kemampuan menjelaskan. D: Pilihan dibatasi kesamaan tujuan, bukan kebebasan tanpa syarat.",
+    "option_review": [
+      "Pilihan format mengatasi kendala alat sambil menjaga tujuan penilaian.",
+      "Rekaman suara masih memakai teknologi; larangan menyeluruh tidak diusulkan.",
+      "Nadia mempertahankan penilaian kemampuan menjelaskan.",
+      "Pilihan dibatasi kesamaan tujuan, bukan kebebasan tanpa syarat."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Gabungkan perubahan pendirian, kendala berbagi telepon, dan batas tujuan penilaian; nilai keadilan bukan penghapusan standar. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Irfan ingin membuat video penyelamatan burung. Ia membuka sangkar temannya agar burung itu dapat direkam terbang. Adiknya mengingatkan bahwa burung tersebut sedang dirawat karena sayapnya terluka. Irfan menutup kembali pintu sangkar, membatalkan rekaman, dan membantu mencari petugas yang memahami perawatan burung.",
+    "pertanyaan": "Evaluasi amanat yang paling tepat terhadap perubahan Irfan adalah ...",
+    "options": [
+      "Niat baik menjamin semua tindakan tidak membahayakan.",
+      "Menolong baru bernilai jika dapat direkam dengan menarik.",
+      "Hewan yang dirawat tidak pernah boleh dilepas dalam keadaan apa pun.",
+      "Niat menolong perlu disertai pemahaman kebutuhan pihak yang ditolong."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Pertentangkan simbol kebebasan dengan kebutuhan pemulihan; perubahan tindakan menunjukkan evaluasi dampak, bukan sekadar nasihat menyayangi hewan.",
+    "pembahasan": "Pertentangkan simbol kebebasan dengan kebutuhan pemulihan; perubahan tindakan menunjukkan evaluasi dampak, bukan sekadar nasihat menyayangi hewan. A: Luka sayap menunjukkan niat baik dapat menghasilkan risiko jika tidak memahami keadaan. B: Irfan membatalkan rekaman tetapi tetap mencari bantuan perawatan. C: Cerita hanya memberi alasan penundaan karena luka, bukan larangan seumur hidup. D: Perubahan dari membuka sangkar ke mencari petugas mengikuti kebutuhan burung.",
+    "option_review": [
+      "Luka sayap menunjukkan niat baik dapat menghasilkan risiko jika tidak memahami keadaan.",
+      "Irfan membatalkan rekaman tetapi tetap mencari bantuan perawatan.",
+      "Cerita hanya memberi alasan penundaan karena luka, bukan larangan seumur hidup.",
+      "Perubahan dari membuka sangkar ke mencari petugas mengikuti kebutuhan burung."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Pertentangkan simbol kebebasan dengan kebutuhan pemulihan; perubahan tindakan menunjukkan evaluasi dampak, bukan sekadar nasihat menyayangi hewan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Penjaga kantin menyediakan wadah makan pinjaman untuk mengurangi sampah. Pada minggu pertama, banyak wadah tidak kembali. Sebagian siswa meminta program dihentikan. Mira mengusulkan tempat pengembalian dekat gerbang dan pengingat tanpa menyebut nama peminjam. Seminggu sesudahnya, lebih banyak wadah kembali, meski beberapa masih hilang.",
+    "pertanyaan": "Amanat yang paling proporsional berdasarkan hasil tersebut adalah ...",
+    "options": [
+      "Program yang belum sempurna tidak perlu dievaluasi lagi.",
+      "Setiap kehilangan membuktikan semua siswa tidak dapat dipercaya.",
+      "Kepedulian lingkungan perlu disertai perbaikan sistem dan evaluasi berkelanjutan.",
+      "Pengingat selalu dapat menghapus seluruh masalah tanggung jawab."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Analisis menggabungkan kegagalan awal, perubahan sistem, dan hasil parsial; amanat tidak boleh digeser menjadi klaim keberhasilan mutlak.",
+    "pembahasan": "Analisis menggabungkan kegagalan awal, perubahan sistem, dan hasil parsial; amanat tidak boleh digeser menjadi klaim keberhasilan mutlak. A: Wadah yang masih hilang menunjukkan evaluasi masih diperlukan. B: Kenaikan pengembalian membantah penilaian buruk atas semua siswa. C: Masalah ditanggapi dengan perubahan tempat serta pengingat; hasil membaik tetapi belum tuntas. D: Masih ada kehilangan, sehingga klaim seluruh masalah selesai terlalu jauh.",
+    "option_review": [
+      "Wadah yang masih hilang menunjukkan evaluasi masih diperlukan.",
+      "Kenaikan pengembalian membantah penilaian buruk atas semua siswa.",
+      "Masalah ditanggapi dengan perubahan tempat serta pengingat; hasil membaik tetapi belum tuntas.",
+      "Masih ada kehilangan, sehingga klaim seluruh masalah selesai terlalu jauh."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Analisis menggabungkan kegagalan awal, perubahan sistem, dan hasil parsial; amanat tidak boleh digeser menjadi klaim keberhasilan mutlak. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di seleksi futsal, pelatih menunjuk Fajar sebagai kapten karena ia pemain paling terampil. Dalam dua latihan, Fajar memotong penjelasan anggota lain dan menolak mengatur giliran pemain cadangan. Nino, yang tembakannya biasa saja, justru merangkum usul dan memastikan semua memahami strategi. Tim meminta pelatih meninjau penunjukan kapten tanpa mengeluarkan Fajar dari tim.",
+    "pertanyaan": "Simpulan nilai yang paling sesuai dengan alasan tim adalah ...",
+    "options": [
+      "Pemimpin perlu kemampuan merangkul anggota, bukan hanya keunggulan teknis.",
+      "Pemain terampil tidak boleh memimpin dalam keadaan apa pun.",
+      "Kerukunan menuntut penghapusan penilaian keterampilan.",
+      "Pemain cadangan harus menentukan seluruh strategi sendiri."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Perbandingan dua bentuk kompetensi serta keputusan mempertahankan Fajar membatasi amanat pada syarat kepemimpinan, bukan penolakan prestasi.",
+    "pembahasan": "Perbandingan dua bentuk kompetensi serta keputusan mempertahankan Fajar membatasi amanat pada syarat kepemimpinan, bukan penolakan prestasi. A: Kontras Fajar dan Nino membedakan keterampilan bermain dari kecakapan memimpin. B: Tim meninjau keputusan tertentu, bukan melarang semua pemain terampil memimpin. C: Fajar tetap anggota sehingga keterampilannya tidak ditolak. D: Semua anggota diajak memahami, bukan menyerahkan kuasa mutlak pada cadangan.",
+    "option_review": [
+      "Kontras Fajar dan Nino membedakan keterampilan bermain dari kecakapan memimpin.",
+      "Tim meninjau keputusan tertentu, bukan melarang semua pemain terampil memimpin.",
+      "Fajar tetap anggota sehingga keterampilannya tidak ditolak.",
+      "Semua anggota diajak memahami, bukan menyerahkan kuasa mutlak pada cadangan."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Perbandingan dua bentuk kompetensi serta keputusan mempertahankan Fajar membatasi amanat pada syarat kepemimpinan, bukan penolakan prestasi. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di sudut pasar, Lala menaruh rak buku gratis. Ia kecewa karena rak cepat kosong dan hendak menempel tulisan ‘Warga tidak suka membaca’. Kemudian pedagang menunjukkan bahwa buku-buku dipinjam anak yang menjaga kios sampai malam. Lala mengganti tulisannya menjadi ajakan mengembalikan atau menyumbang buku dan menambah tempat pencatatan sederhana.",
+    "pertanyaan": "Apa amanat paling tepat dari hubungan dugaan awal dan tindakan akhir Lala?",
+    "options": [
+      "Rak kosong selalu membuktikan keberhasilan program membaca.",
+      "Penilaian terhadap orang lain perlu memeriksa konteks sebelum menetapkan sikap.",
+      "Pencatatan pinjaman menghilangkan kebutuhan mempercayai warga.",
+      "Kekecewaan membenarkan pemberian label buruk kepada seluruh warga."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Tautkan indikator yang disalahartikan, penjelasan penggunaan buku, dan revisi tindakan; bukan mengambil amanat umum hanya dari rak buku.",
+    "pembahasan": "Tautkan indikator yang disalahartikan, penjelasan penggunaan buku, dan revisi tindakan; bukan mengambil amanat umum hanya dari rak buku. A: Buku dipinjam dalam kasus ini; rak kosong sendiri tidak selalu bermakna berhasil. B: Informasi pedagang mengoreksi label tidak suka membaca dan mengubah respons Lala. C: Pencatatan mendukung pengembalian, bukan menghapus kepercayaan. D: Label awal dibatalkan setelah konteks diketahui.",
+    "option_review": [
+      "Buku dipinjam dalam kasus ini; rak kosong sendiri tidak selalu bermakna berhasil.",
+      "Informasi pedagang mengoreksi label tidak suka membaca dan mengubah respons Lala.",
+      "Pencatatan mendukung pengembalian, bukan menghapus kepercayaan.",
+      "Label awal dibatalkan setelah konteks diketahui."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Tautkan indikator yang disalahartikan, penjelasan penggunaan buku, dan revisi tindakan; bukan mengambil amanat umum hanya dari rak buku. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ketika lomba poster, karya kelompok Ina menang. Seusai pengumuman, mereka menemukan gambar utama ternyata disalin seorang anggota dari ilustrator tanpa izin. Anggota itu mengaku takut mengecewakan tim. Ina mengusulkan memberi tahu juri dan menerima penilaian ulang, sambil tetap mendampingi temannya membuat karya baru.",
+    "pertanyaan": "Amanat yang paling mencakup dua keputusan Ina adalah ...",
+    "options": [
+      "Kesetiaan kelompok mengharuskan menutupi pelanggaran anggota.",
+      "Pelanggaran karya hanya salah jika diketahui juri.",
+      "Orang yang berbuat salah harus kehilangan semua dukungan teman.",
+      "Integritas menuntut koreksi pelanggaran tanpa meniadakan kesempatan memperbaiki diri."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Keputusan melapor dan tetap mendampingi harus diintegrasikan; masing-masing membantah ekstrem menutupi kesalahan atau mengucilkan pelaku.",
+    "pembahasan": "Keputusan melapor dan tetap mendampingi harus diintegrasikan; masing-masing membantah ekstrem menutupi kesalahan atau mengucilkan pelaku. A: Ina justru memberi tahu juri meski kemenangan kelompok terancam. B: Penyalinan diakui bermasalah sebelum juri mengetahuinya. C: Ina tetap mendampingi pembuatan karya baru. D: Penilaian ulang menjaga kejujuran, pendampingan menjaga kesempatan belajar.",
+    "option_review": [
+      "Ina justru memberi tahu juri meski kemenangan kelompok terancam.",
+      "Penyalinan diakui bermasalah sebelum juri mengetahuinya.",
+      "Ina tetap mendampingi pembuatan karya baru.",
+      "Penilaian ulang menjaga kejujuran, pendampingan menjaga kesempatan belajar."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Keputusan melapor dan tetap mendampingi harus diintegrasikan; masing-masing membantah ekstrem menutupi kesalahan atau mengucilkan pelaku. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "BAYANGAN POHON\nKami menanam bibit di halaman,\nlalu saling menunjuk siapa pemilik teduhnya.\nMusim kering datang;\nseorang anak yang namanya tak ada di papan\nmembawa air setiap petang.\nDi bawah daun pertama,\npertanyaan kami terdengar semakin kecil.",
+    "pertanyaan": "Penafsiran amanat yang paling kuat atas perubahan makna ‘pertanyaan kami’ adalah ...",
+    "options": [
+      "Hak menikmati teduh hanya dimiliki orang yang namanya di papan.",
+      "Perdebatan kepemilikan lebih penting daripada perawatan pohon.",
+      "Manfaat bersama lebih layak dijaga melalui tindakan daripada diperebutkan sebagai kebanggaan.",
+      "Menanam pohon merupakan tindakan sia-sia karena daunnya sedikit."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Tafsir memadukan pertanyaan kepemilikan, ancaman musim kering, pelaku tanpa pengakuan, dan larik penutup yang mengoreksi sikap awal.",
+    "pembahasan": "Tafsir memadukan pertanyaan kepemilikan, ancaman musim kering, pelaku tanpa pengakuan, dan larik penutup yang mengoreksi sikap awal. A: Anak tanpa nama di papan justru menjadi penjaga bibit. B: Perawatan saat kering membuat perdebatan kepemilikan tampak kecil. C: Kontras perebutan teduh dan penyiraman membentuk kritik terhadap kebanggaan tanpa perawatan. D: Daun pertama menandai pertumbuhan, bukan kesia-siaan.",
+    "option_review": [
+      "Anak tanpa nama di papan justru menjadi penjaga bibit.",
+      "Perawatan saat kering membuat perdebatan kepemilikan tampak kecil.",
+      "Kontras perebutan teduh dan penyiraman membentuk kritik terhadap kebanggaan tanpa perawatan.",
+      "Daun pertama menandai pertumbuhan, bukan kesia-siaan."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Tafsir memadukan pertanyaan kepemilikan, ancaman musim kering, pelaku tanpa pengakuan, dan larik penutup yang mengoreksi sikap awal. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "‘Kita harus memilih ketua tercepat menjawab,’ kata Yasa. Seli menunjukkan catatan rapat: pada tiga kesempatan, usul singkat Damar baru dipahami setelah Rika meminta semua peserta menjelaskan alasannya. Akhirnya mereka menilai calon melalui simulasi rapat yang memberi waktu bicara setara, bukan lomba menjawab cepat.",
+    "pertanyaan": "Pilih semua penilaian amanat yang didukung dialog dan penyelesaiannya.",
+    "options": [
+      "Kelancaran menjawab tidak cukup menjadi ukuran kemampuan memimpin diskusi.",
+      "Keadilan proses dapat dibantu dengan memberi kesempatan bicara yang setara.",
+      "Orang yang lambat menjawab pasti lebih bijaksana daripada orang lain.",
+      "Penilaian calon sebaiknya menggunakan kegiatan yang relevan dengan tugasnya."
+    ],
+    "kunci": "A,B,D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Bandingkan ukuran awal, bukti tiga rapat, dan rancangan seleksi baru untuk membedakan kriteria kepemimpinan dari stereotip kecepatan.",
+    "pembahasan": "Bandingkan ukuran awal, bukti tiga rapat, dan rancangan seleksi baru untuk membedakan kriteria kepemimpinan dari stereotip kecepatan. A: Catatan rapat memperlihatkan peran penggalian alasan yang tidak terukur oleh kecepatan. B: Simulasi memberi waktu setara, menanggapi masalah kesempatan menjelaskan. C: Teks tidak menetapkan hubungan pasti antara kelambatan dan kebijaksanaan. D: Simulasi rapat menguji pekerjaan ketua lebih langsung daripada lomba kecepatan.",
+    "option_review": [
+      "Catatan rapat memperlihatkan peran penggalian alasan yang tidak terukur oleh kecepatan.",
+      "Simulasi memberi waktu setara, menanggapi masalah kesempatan menjelaskan.",
+      "Teks tidak menetapkan hubungan pasti antara kelambatan dan kebijaksanaan.",
+      "Simulasi rapat menguji pekerjaan ketua lebih langsung daripada lomba kecepatan."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Bandingkan ukuran awal, bukti tiga rapat, dan rancangan seleksi baru untuk membedakan kriteria kepemimpinan dari stereotip kecepatan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Surat kepada pengurus sanggar:\nSaya menolak usul mengganti seluruh gerak tari lama agar tampak modern. Namun saya juga melihat panggung kita terlalu sempit untuk satu bagian gerak asli. Mari minta penjelasan pelatih tentang maknanya, lalu cari penyesuaian ruang yang tidak menghilangkan makna itu. Menghormati warisan bukan berarti menutup percakapan.\nAyu",
+    "pertanyaan": "Pilih semua simpulan nilai yang dapat dipertanggungjawabkan berdasarkan surat.",
+    "options": [
+      "Setiap perubahan gerak merupakan penghinaan terhadap tradisi.",
+      "Pelestarian perlu memahami makna sebelum menentukan penyesuaian.",
+      "Pertimbangan kondisi panggung dapat dibicarakan bersama penjaga pengetahuan tari.",
+      "Tampilan modern selalu lebih penting daripada makna gerak."
+    ],
+    "kunci": "B,C",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Integrasikan penolakan penggantian total dan pengakuan kendala panggung; keduanya menuntut tafsir pelestarian yang tidak kaku maupun serba bebas.",
+    "pembahasan": "Integrasikan penolakan penggantian total dan pengakuan kendala panggung; keduanya menuntut tafsir pelestarian yang tidak kaku maupun serba bebas. A: Ayu membuka kemungkinan penyesuaian yang menjaga makna. B: Ia meminta penjelasan makna sebelum perubahan ditentukan. C: Keterbatasan panggung dan konsultasi pelatih dipertimbangkan bersama. D: Penolakan penggantian seluruh gerak justru membatasi orientasi tampilan.",
+    "option_review": [
+      "Ayu membuka kemungkinan penyesuaian yang menjaga makna.",
+      "Ia meminta penjelasan makna sebelum perubahan ditentukan.",
+      "Keterbatasan panggung dan konsultasi pelatih dipertimbangkan bersama.",
+      "Penolakan penggantian seluruh gerak justru membatasi orientasi tampilan."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Integrasikan penolakan penggantian total dan pengakuan kendala panggung; keduanya menuntut tafsir pelestarian yang tidak kaku maupun serba bebas. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Catatan bendahara: Harga bahan naik. Jika membeli seperti rencana, uang kegiatan kurang. Ketua menyarankan menurunkan jumlah paket tanpa mengumumkannya agar laporan terlihat sesuai. Aku mengusulkan membuka rincian biaya baru, meminta persetujuan perubahan jumlah, dan menyediakan waktu bertanya. Rapat memilih usulku meskipun persiapannya menjadi lebih lama.",
+    "pertanyaan": "Pilih semua amanat yang didukung konflik dan keputusan rapat.",
+    "options": [
+      "Perubahan yang memengaruhi hak peserta perlu dijelaskan secara terbuka.",
+      "Laporan rapi membenarkan perbedaan tersembunyi antara janji dan pelaksanaan.",
+      "Keterbatasan dana harus ditutupi agar pengurus dipercaya.",
+      "Kepercayaan layak dijaga melalui persetujuan yang didasarkan pada informasi."
+    ],
+    "kunci": "A,D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Hubungkan tekanan biaya, tawaran menyembunyikan pengurangan, dan konsekuensi waktu dari keterbukaan; amanat harus membedakan efisiensi semu dari akuntabilitas.",
+    "pembahasan": "Hubungkan tekanan biaya, tawaran menyembunyikan pengurangan, dan konsekuensi waktu dari keterbukaan; amanat harus membedakan efisiensi semu dari akuntabilitas. A: Jumlah paket menyangkut janji kepada peserta sehingga perubahan dibuka dan dimintakan persetujuan. B: Rapat menolak cara membuat laporan tampak sesuai tanpa keterbukaan. C: Rincian biaya justru dibuka untuk menjaga pertanggungjawaban. D: Biaya baru serta ruang bertanya memungkinkan persetujuan yang memahami keadaan.",
+    "option_review": [
+      "Jumlah paket menyangkut janji kepada peserta sehingga perubahan dibuka dan dimintakan persetujuan.",
+      "Rapat menolak cara membuat laporan tampak sesuai tanpa keterbukaan.",
+      "Rincian biaya justru dibuka untuk menjaga pertanggungjawaban.",
+      "Biaya baru serta ruang bertanya memungkinkan persetujuan yang memahami keadaan."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Hubungkan tekanan biaya, tawaran menyembunyikan pengurangan, dan konsekuensi waktu dari keterbukaan; amanat harus membedakan efisiensi semu dari akuntabilitas. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Buku kas kelas menunjukkan dua pengeluaran belum disertai bukti. Teman-teman langsung menuduh Bayu karena ia memegang uang. Nesa meminta mereka menunda tuduhan. Setelah diperiksa, satu kuitansi terselip di map acara, sedangkan pengeluaran kedua memang dicatat Bayu dengan angka keliru. Bayu memperbaiki angka dan meminta pemeriksaan bersama pada transaksi berikutnya.",
+    "pertanyaan": "Pilih semua penilaian nilai yang sesuai dengan keseluruhan kejadian.",
+    "options": [
+      "Kehati-hatian menilai harus disertai pemeriksaan bukti, bukan tuduhan spontan.",
+      "Satu tuduhan yang tidak terbukti berarti semua catatan Bayu pasti benar.",
+      "Mengakui kesalahan yang terbukti merupakan bagian tanggung jawab.",
+      "Kepercayaan dapat diperkuat dengan pemeriksaan bersama yang jelas."
+    ],
+    "kunci": "A,C,D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Dua pengeluaran menghasilkan temuan berbeda; siswa harus menolak baik tuduhan total maupun pembenaran total serta menilai solusi pemeriksaan bersama.",
+    "pembahasan": "Dua pengeluaran menghasilkan temuan berbeda; siswa harus menolak baik tuduhan total maupun pembenaran total serta menilai solusi pemeriksaan bersama. A: Kuitansi terselip menunjukkan perlunya pemeriksaan sebelum menyimpulkan. B: Angka transaksi kedua tetap salah sehingga pembebasan menyeluruh tidak sah. C: Bayu memperbaiki angka yang keliru, bukan menyangkal semua masalah. D: Pemeriksaan bersama menanggapi kelemahan pencatatan tanpa tuduhan liar.",
+    "option_review": [
+      "Kuitansi terselip menunjukkan perlunya pemeriksaan sebelum menyimpulkan.",
+      "Angka transaksi kedua tetap salah sehingga pembebasan menyeluruh tidak sah.",
+      "Bayu memperbaiki angka yang keliru, bukan menyangkal semua masalah.",
+      "Pemeriksaan bersama menanggapi kelemahan pencatatan tanpa tuduhan liar."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Dua pengeluaran menghasilkan temuan berbeda; siswa harus menolak baik tuduhan total maupun pembenaran total serta menilai solusi pemeriksaan bersama. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Di lokakarya menulis, karya Mita disebut terlalu sederhana. Ia hendak menambah kata-kata sulit sebanyak mungkin. Pembimbing meminta peserta membaca dua versinya. Versi baru membuat pembaca keliru memahami siapa yang meminta maaf, sedangkan versi awal jelas tetapi akhir konfliknya tergesa. Mita mempertahankan bahasa yang jernih dan memperbaiki bagian akhir.",
+    "pertanyaan": "Klasifikasikan penafsiran amanat berikut sebagai sesuai atau tidak sesuai.",
+    "options": [
+      "Kritik perlu diolah berdasarkan masalah karya, bukan sekadar kesan bergengsi.",
+      "Bahasa sederhana menjamin seluruh bagian cerita sudah baik.",
+      "Umpan balik pembaca dapat membantu memilih unsur yang perlu diperbaiki.",
+      "Mempertahankan semua bagian versi awal adalah satu-satunya cara menerima kritik."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Tidak sesuai",
+      "C": "Sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Pisahkan mutu bahasa dan mutu penyelesaian konflik pada dua versi; amanat revisi selektif lahir dari bukti kelebihan serta kekurangan keduanya.",
+    "pembahasan": "Pisahkan mutu bahasa dan mutu penyelesaian konflik pada dua versi; amanat revisi selektif lahir dari bukti kelebihan serta kekurangan keduanya. A: Kata sulit tidak memecahkan masalah akhir cerita dan justru mengaburkan pelaku. B: Versi awal masih memiliki penyelesaian konflik yang tergesa. C: Perbandingan pemahaman pembaca membantu Mita menjaga kejernihan dan merevisi akhir. D: Mita mempertahankan bahasa tetapi mengubah akhir, bukan membekukan seluruh versi.",
+    "option_review": [
+      "Kata sulit tidak memecahkan masalah akhir cerita dan justru mengaburkan pelaku.",
+      "Versi awal masih memiliki penyelesaian konflik yang tergesa.",
+      "Perbandingan pemahaman pembaca membantu Mita menjaga kejernihan dan merevisi akhir.",
+      "Mita mempertahankan bahasa tetapi mengubah akhir, bukan membekukan seluruh versi."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Pisahkan mutu bahasa dan mutu penyelesaian konflik pada dua versi; amanat revisi selektif lahir dari bukti kelebihan serta kekurangan keduanya. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Rombongan kelas mengunjungi kampung pengrajin. Seorang siswa menyebut anyaman yang bentuknya tidak seragam sebagai hasil kerja ceroboh. Setelah pengrajin menjelaskan perbedaan bentuk mengikuti fungsi membawa hasil kebun, siswa itu menarik ucapannya. Namun ia tetap bertanya mengapa satu pegangan mudah lepas; pengrajin memeriksa dan sepakat memperbaikinya.",
+    "pertanyaan": "Tentukan kesesuaian setiap penafsiran nilai dengan keseluruhan bacaan.",
+    "options": [
+      "Menghormati budaya menuntut meniadakan semua pertanyaan mutu.",
+      "Memahami fungsi dan konteks perlu dilakukan sebelum memberi penilaian.",
+      "Kesalahan penilaian awal sebaiknya dipertahankan agar tidak malu.",
+      "Penjelasan tradisi membuktikan setiap produk pasti tanpa cacat."
+    ],
+    "kunci": {
+      "A": "Tidak sesuai",
+      "B": "Sesuai",
+      "C": "Tidak sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Bedakan variasi fungsional dari cacat pegangan; penghormatan budaya tidak sama dengan meniadakan evaluasi mutu yang berdasar.",
+    "pembahasan": "Bedakan variasi fungsional dari cacat pegangan; penghormatan budaya tidak sama dengan meniadakan evaluasi mutu yang berdasar. A: Pertanyaan tentang pegangan diterima dan berujung perbaikan. B: Fungsi membawa hasil kebun menjelaskan variasi yang semula disalahnilai. C: Siswa justru menarik ucapannya setelah memahami fungsi. D: Pegangan lepas tetap diakui sebagai masalah meskipun variasi bentuk beralasan.",
+    "option_review": [
+      "Pertanyaan tentang pegangan diterima dan berujung perbaikan.",
+      "Fungsi membawa hasil kebun menjelaskan variasi yang semula disalahnilai.",
+      "Siswa justru menarik ucapannya setelah memahami fungsi.",
+      "Pegangan lepas tetap diakui sebagai masalah meskipun variasi bentuk beralasan."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Bedakan variasi fungsional dari cacat pegangan; penghormatan budaya tidak sama dengan meniadakan evaluasi mutu yang berdasar. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Jurnal relawan: Kami memilih membacakan cerita kepada anak-anak di pos pengungsian. Beberapa anak malah menutup telinga. Semula kami mengira mereka tidak menghargai persiapan kami. Seorang pendamping menjelaskan bahwa suara keras membuat mereka teringat kejadian menakutkan. Kami mengecilkan suara dan menawarkan kegiatan menggambar tanpa mewajibkan siapa pun ikut.",
+    "pertanyaan": "Kelompokkan penafsiran amanat berikut berdasarkan dukungan bacaan.",
+    "options": [
+      "Bantuan yang baik mempertimbangkan respons serta keadaan penerimanya.",
+      "Persiapan relawan memberi hak untuk memaksa penerima berpartisipasi.",
+      "Meninjau prasangka setelah memperoleh penjelasan merupakan sikap terbuka.",
+      "Menghormati pilihan penerima dapat menjadi bagian kepedulian."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Tidak sesuai",
+      "C": "Sesuai",
+      "D": "Sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C4",
+    "bukti_hots": "Integrasikan prasangka relawan, penjelasan pemicu trauma, dan perubahan bentuk bantuan; jangan menyamakan ketidakikutsertaan dengan ketidakberterimaan kasih.",
+    "pembahasan": "Integrasikan prasangka relawan, penjelasan pemicu trauma, dan perubahan bentuk bantuan; jangan menyamakan ketidakikutsertaan dengan ketidakberterimaan kasih. A: Suara diubah setelah kebutuhan emosional anak diketahui. B: Kegiatan akhir justru tidak diwajibkan. C: Dugaan tidak menghargai diganti pemahaman tentang pemicu ketakutan. D: Tawaran menggambar tanpa paksaan memberi ruang bagi kebutuhan berbeda.",
+    "option_review": [
+      "Suara diubah setelah kebutuhan emosional anak diketahui.",
+      "Kegiatan akhir justru tidak diwajibkan.",
+      "Dugaan tidak menghargai diganti pemahaman tentang pemicu ketakutan.",
+      "Tawaran menggambar tanpa paksaan memberi ruang bagi kebutuhan berbeda."
+    ],
+    "telaah_hots": "Analisis hubungan bukti yang berlawanan dan penyelesaiannya: Integrasikan prasangka relawan, penjelasan pemicu trauma, dan perubahan bentuk bantuan; jangan menyamakan ketidakikutsertaan dengan ketidakberterimaan kasih. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Surat pembaca: Di halte ada tulisan ‘Orang baik selalu memberi uang kepada siapa pun yang meminta’. Kemarin seorang petugas menemani anak tersesat menghubungi keluarganya, tetapi tidak memberikan uang. Saya mengusulkan tulisan baru: ‘Peduli dengan bantuan yang aman dan sesuai kebutuhan’. Kita tidak sedang melarang sedekah; kita sedang mengingatkan bahwa bantuan tidak hanya berbentuk uang.",
+    "pertanyaan": "Klasifikasikan evaluasi amanat berikut berdasarkan ketepatannya terhadap surat.",
+    "options": [
+      "Tulisan awal terlalu sempit karena menyamakan kebaikan dengan satu bentuk bantuan.",
+      "Contoh petugas membuktikan semua pemberian uang pasti berbahaya.",
+      "Tulisan baru mempertahankan kepedulian sambil menambahkan pertimbangan kebutuhan.",
+      "Amanat surat adalah menolak membantu orang yang tidak dikenal."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Tidak sesuai",
+      "C": "Sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 2.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Uji klaim universal slogan dengan contoh tandingan lalu nilai cakupan revisinya; kritik terhadap keharusan memberi uang bukan larangan bersedekah.",
+    "pembahasan": "Uji klaim universal slogan dengan contoh tandingan lalu nilai cakupan revisinya; kritik terhadap keharusan memberi uang bukan larangan bersedekah. A: Petugas membantu tanpa uang, membantah kata selalu pada ukuran kebaikan. B: Satu bentuk bantuan tanpa uang tidak membuktikan semua sedekah berbahaya. C: Rumusan aman dan sesuai kebutuhan mencakup tindakan petugas tanpa menolak sedekah. D: Petugas tetap membantu anak tersesat, bukan menghindarinya.",
+    "option_review": [
+      "Petugas membantu tanpa uang, membantah kata selalu pada ukuran kebaikan.",
+      "Satu bentuk bantuan tanpa uang tidak membuktikan semua sedekah berbahaya.",
+      "Rumusan aman dan sesuai kebutuhan mencakup tindakan petugas tanpa menolak sedekah.",
+      "Petugas tetap membantu anak tersesat, bukan menghindarinya."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Uji klaim universal slogan dengan contoh tandingan lalu nilai cakupan revisinya; kritik terhadap keharusan memberi uang bukan larangan bersedekah. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada pemilihan karya mural, panitia menerima dua rancangan. Rancangan K memuat sejarah kampung dengan indah, tetapi menggunakan lambang keluarga tertentu tanpa izin. Rancangan L sudah mendapat izin penggunaan lambang, tetapi menghapus peran warga pendatang dalam sejarahnya. Ketua mengusulkan memilih K karena lebih indah; wakilnya memilih L karena izinnya lengkap. Seorang anggota meminta keduanya diperbaiki sebelum pemilihan: izin K harus diminta, dan kisah L harus diperiksa bersama warga lama serta pendatang.",
+    "pertanyaan": "Evaluasi amanat mana paling kuat terhadap usul anggota tersebut?",
+    "options": [
+      "Keindahan dapat menggantikan kebutuhan memperoleh izin selama tema mural baik.",
+      "Penghormatan hak dan keadilan representasi perlu dipenuhi bersama, bukan saling menggantikan.",
+      "Izin lambang menjamin seluruh isi sejarah sudah adil bagi semua kelompok.",
+      "Karya yang memiliki kekurangan tidak boleh diperbaiki atau dipertimbangkan lagi."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Evaluasi dua alternatif yang masing-masing memenuhi satu nilai tetapi melanggar nilai lain; simpulan harus menjelaskan mengapa keindahan, izin, dan representasi tidak dapat dipertukarkan.",
+    "pembahasan": "Evaluasi dua alternatif yang masing-masing memenuhi satu nilai tetapi melanggar nilai lain; simpulan harus menjelaskan mengapa keindahan, izin, dan representasi tidak dapat dipertukarkan. A: K tetap diminta memperoleh izin; keindahan tidak menghapus hak keluarga. B: Usul memperbaiki kekurangan berbeda pada K dan L menjaga dua ukuran yang sama-sama penting. C: L memiliki izin tetapi tetap menghapus peran pendatang, sehingga izin bukan jaminan keadilan isi. D: Anggota meminta perbaikan sebelum pemilihan, bukan penolakan permanen.",
+    "option_review": [
+      "K tetap diminta memperoleh izin; keindahan tidak menghapus hak keluarga.",
+      "Usul memperbaiki kekurangan berbeda pada K dan L menjaga dua ukuran yang sama-sama penting.",
+      "L memiliki izin tetapi tetap menghapus peran pendatang, sehingga izin bukan jaminan keadilan isi.",
+      "Anggota meminta perbaikan sebelum pemilihan, bukan penolakan permanen."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Evaluasi dua alternatif yang masing-masing memenuhi satu nilai tetapi melanggar nilai lain; simpulan harus menjelaskan mengapa keindahan, izin, dan representasi tidak dapat dipertukarkan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "‘Pengurus adil harus membagi air sama banyak,’ kata Edo ketika kemarau. Catatan warga menunjukkan satu rumah berisi dua orang dan rumah lain menampung delapan pengungsi sementara. Namun jika dibagi hanya menurut jumlah penghuni tanpa batas, persediaan untuk pos kesehatan terancam. Rapat menetapkan kebutuhan dasar per orang, jatah khusus pos kesehatan, serta pemeriksaan jumlah penghuni setiap dua hari. Edo menerima keputusan itu setelah melihat hitungannya.",
+    "pertanyaan": "Amanat paling dapat dipertanggungjawabkan dari perubahan pendirian Edo adalah ...",
+    "options": [
+      "Keadilan menuntut pertimbangan kebutuhan yang terverifikasi dan kepentingan bersama, bukan kesamaan angka semata.",
+      "Rumah dengan penghuni terbanyak berhak mengambil persediaan tanpa batas.",
+      "Aturan yang adil tidak boleh berubah meskipun keadaan penghuninya berubah.",
+      "Kebutuhan pos kesehatan menghapus seluruh hak rumah tangga atas air."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Bandingkan kesamaan per rumah, pembagian berdasarkan penghuni tanpa batas, dan kompromi terverifikasi; nilai adil harus mencakup kebutuhan individual sekaligus layanan bersama.",
+    "pembahasan": "Bandingkan kesamaan per rumah, pembagian berdasarkan penghuni tanpa batas, dan kompromi terverifikasi; nilai adil harus mencakup kebutuhan individual sekaligus layanan bersama. A: Jatah per orang, cadangan pos kesehatan, dan pemeriksaan berkala menggabungkan kebutuhan serta keberlanjutan. B: Ancaman pada pos kesehatan justru menjadi alasan menolak pembagian tanpa batas. C: Verifikasi dua hari sekali mengantisipasi perubahan penghuni. D: Rumah tangga tetap menerima kebutuhan dasar per orang.",
+    "option_review": [
+      "Jatah per orang, cadangan pos kesehatan, dan pemeriksaan berkala menggabungkan kebutuhan serta keberlanjutan.",
+      "Ancaman pada pos kesehatan justru menjadi alasan menolak pembagian tanpa batas.",
+      "Verifikasi dua hari sekali mengantisipasi perubahan penghuni.",
+      "Rumah tangga tetap menerima kebutuhan dasar per orang."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Bandingkan kesamaan per rumah, pembagian berdasarkan penghuni tanpa batas, dan kompromi terverifikasi; nilai adil harus mencakup kebutuhan individual sekaligus layanan bersama. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "SEBELUM PINTU DIBUKA\nKau berkata: semua boleh masuk.\nNamun tangga menjulang di depan kursi rodaku.\nKau turunkan satu papan tipis,\naku berterima kasih, tetapi rodaku tergelincir.\nEsok kau tak memasang spanduk baru;\nkau bertanya, mengukur, memanggil tukang.\nAku datang bukan untuk diangkat beramai-ramai,\nmelainkan melewati pintu dengan tenagaku sendiri.",
+    "pertanyaan": "Penilaian amanat yang paling utuh dengan mempertimbangkan perubahan tindakan dan penutup puisi adalah ...",
+    "options": [
+      "Pernyataan penerimaan sudah cukup walaupun hambatan fisik tetap ada.",
+      "Semua bantuan orang lain harus ditolak demi kemandirian.",
+      "Kegagalan papan pertama membuktikan akses tidak mungkin diperbaiki.",
+      "Kepedulian yang inklusif perlu diwujudkan dalam akses aman yang menghormati kemandirian pengguna."
+    ],
+    "kunci": "D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Evaluasi jarak antara slogan, bantuan darurat yang tidak aman, dan perbaikan yang dikonsultasikan; penutup membatasi tafsir kepedulian agar tidak paternalistik.",
+    "pembahasan": "Evaluasi jarak antara slogan, bantuan darurat yang tidak aman, dan perbaikan yang dikonsultasikan; penutup membatasi tafsir kepedulian agar tidak paternalistik. A: Tangga membantah kecukupan pernyataan semua boleh masuk. B: Aku lirik menerima upaya perbaikan, tetapi menginginkan akses yang tidak bergantung pada pengangkatan. C: Tindakan mengukur dan memanggil tukang menunjukkan proses perbaikan, bukan kemustahilan. D: Papan gagal dikoreksi melalui konsultasi dan perancangan; penutup menegaskan otonomi pengguna.",
+    "option_review": [
+      "Tangga membantah kecukupan pernyataan semua boleh masuk.",
+      "Aku lirik menerima upaya perbaikan, tetapi menginginkan akses yang tidak bergantung pada pengangkatan.",
+      "Tindakan mengukur dan memanggil tukang menunjukkan proses perbaikan, bukan kemustahilan.",
+      "Papan gagal dikoreksi melalui konsultasi dan perancangan; penutup menegaskan otonomi pengguna."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Evaluasi jarak antara slogan, bantuan darurat yang tidak aman, dan perbaikan yang dikonsultasikan; penutup membatasi tafsir kepedulian agar tidak paternalistik. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kepada sahabatku,\nAku menolak menandatangani petisi penebangan pohon sekolah karena mengira semua penebangan merusak lingkungan. Lalu laporan ahli menunjukkan dua batang rapuh mengancam jalur siswa, sedangkan enam pohon sehat masih bisa dirawat. Panitia mengubah petisi: hanya dua batang ditangani sesuai rekomendasi ahli, pohon sehat dipertahankan, dan penggantian tanaman diawasi. Aku mendukung versi ini, bukan petisi awal yang meminta semua pohon ditebang.\nLaras",
+    "pertanyaan": "Tanggapan terhadap konsistensi nilai Laras yang paling tepat adalah ...",
+    "options": [
+      "Laras meninggalkan kepedulian lingkungan karena menyetujui penanganan dua pohon.",
+      "Pendapat yang berubah setelah laporan ahli selalu menunjukkan ketiadaan prinsip.",
+      "Laras mempertahankan kepedulian lingkungan sambil menyesuaikan keputusan berdasarkan bukti risiko.",
+      "Laras mendukung penebangan semua pohon asalkan ada janji penggantian."
+    ],
+    "kunci": "C",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Timbang prinsip perlindungan lingkungan, bukti keselamatan, dan cakupan dua versi petisi; perubahan keputusan tidak otomatis berarti perubahan nilai dasar.",
+    "pembahasan": "Timbang prinsip perlindungan lingkungan, bukti keselamatan, dan cakupan dua versi petisi; perubahan keputusan tidak otomatis berarti perubahan nilai dasar. A: Enam pohon sehat dipertahankan dan penggantian diawasi, sehingga kepedulian tidak ditinggalkan. B: Perubahan mengikuti bukti risiko dan pembatasan tindakan, bukan perubahan tanpa dasar. C: Dukungan dibatasi pada dua batang berisiko sesuai ahli sambil melindungi pohon sehat. D: Surat tegas membedakan versi baru dari tuntutan menebang semua.",
+    "option_review": [
+      "Enam pohon sehat dipertahankan dan penggantian diawasi, sehingga kepedulian tidak ditinggalkan.",
+      "Perubahan mengikuti bukti risiko dan pembatasan tindakan, bukan perubahan tanpa dasar.",
+      "Dukungan dibatasi pada dua batang berisiko sesuai ahli sambil melindungi pohon sehat.",
+      "Surat tegas membedakan versi baru dari tuntutan menebang semua."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Timbang prinsip perlindungan lingkungan, bukti keselamatan, dan cakupan dua versi petisi; perubahan keputusan tidak otomatis berarti perubahan nilai dasar. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di ruang redaksi, laporan tentang air sungai menghitam hampir terbit dengan judul ‘Bengkel Baru Meracuni Kampung’. Foto memperlihatkan aliran hitam di dekat bengkel, tetapi catatan hujan menunjukkan aliran itu berasal dari saluran yang juga menerima buangan tiga usaha lain. Pemilik bengkel menawarkan dana kegiatan jika berita dibatalkan. Redaksi menolak tawaran itu, menunda tuduhan penyebab, dan menerbitkan temuan warna air beserta permintaan pengujian sumber pencemar.",
+    "pertanyaan": "Amanat mana paling tepat menjelaskan tiga keputusan redaksi sekaligus?",
+    "options": [
+      "Dugaan visual boleh diterbitkan sebagai kepastian jika masalahnya mendesak.",
+      "Independensi perlu disertai ketelitian bukti; menolak suap tidak membenarkan tuduhan yang belum teruji.",
+      "Ketidakpastian penyebab mengharuskan semua gejala pencemaran disembunyikan.",
+      "Dana dari narasumber dapat diterima selama redaksi tetap memakai judul awal."
+    ],
+    "kunci": "B",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Satukan konflik kepentingan, ambiguitas sebab pencemaran, dan kewajiban memberi informasi; ketiga keputusan tidak bisa dijelaskan hanya oleh keberanian atau kehati-hatian semata.",
+    "pembahasan": "Satukan konflik kepentingan, ambiguitas sebab pencemaran, dan kewajiban memberi informasi; ketiga keputusan tidak bisa dijelaskan hanya oleh keberanian atau kehati-hatian semata. A: Aliran dari beberapa usaha melemahkan kepastian penyebab tunggal berdasarkan foto. B: Penolakan dana menjaga independensi, penundaan tuduhan menjaga akurasi, dan publikasi gejala menjaga kepentingan warga. C: Warna air tetap diberitakan sambil meminta pengujian. D: Dana bersyarat pembatalan berita ditolak karena memengaruhi keputusan redaksi.",
+    "option_review": [
+      "Aliran dari beberapa usaha melemahkan kepastian penyebab tunggal berdasarkan foto.",
+      "Penolakan dana menjaga independensi, penundaan tuduhan menjaga akurasi, dan publikasi gejala menjaga kepentingan warga.",
+      "Warna air tetap diberitakan sambil meminta pengujian.",
+      "Dana bersyarat pembatalan berita ditolak karena memengaruhi keputusan redaksi."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Satukan konflik kepentingan, ambiguitas sebab pencemaran, dan kewajiban memberi informasi; ketiga keputusan tidak bisa dijelaskan hanya oleh keberanian atau kehati-hatian semata. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Catatan pembina lomba: Pada seleksi pertama, seluruh peserta mengerjakan soal dengan waktu yang sama. Dafa yang membaca dengan perangkat pembaca layar kehabisan waktu karena alatnya perlu membacakan tabel satu per satu. Panitia lalu memberi tambahan waktu berdasarkan uji penggunaan alat, tanpa mengubah soal atau batas nilai kelulusan. Seorang peserta memprotes karena menganggap adil harus berarti perlakuan identik. Hasil uji menunjukkan tambahan itu mengganti waktu akses, bukan waktu pengerjaan inti.",
+    "pertanyaan": "Evaluasi nilai keadilan yang paling kuat berdasarkan catatan tersebut adalah ...",
+    "options": [
+      "Penyesuaian yang didasarkan pada hambatan akses dapat menjaga standar tanpa mewajibkan perlakuan identik.",
+      "Tambahan waktu membuktikan panitia menginginkan Dafa menang tanpa penilaian.",
+      "Penggunaan alat bantu selalu memberi keunggulan sehingga harus dilarang.",
+      "Standar kelulusan perlu dihapus agar perbedaan akses tidak terlihat."
+    ],
+    "kunci": "A",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Bedakan kesamaan perlakuan dari kesetaraan akses dengan menguji fungsi tambahan waktu dan unsur standar yang tetap; protes harus dinilai melalui hasil uji, bukan slogan adil saja.",
+    "pembahasan": "Bedakan kesamaan perlakuan dari kesetaraan akses dengan menguji fungsi tambahan waktu dan unsur standar yang tetap; protes harus dinilai melalui hasil uji, bukan slogan adil saja. A: Uji alat membatasi tambahan pada waktu akses, sementara soal dan batas nilai tetap. B: Tidak ada jaminan menang; standar kelulusan tidak diubah. C: Data justru menunjukkan alat membutuhkan waktu tambahan membaca tabel. D: Batas nilai tetap dipertahankan, bukan dihapus.",
+    "option_review": [
+      "Uji alat membatasi tambahan pada waktu akses, sementara soal dan batas nilai tetap.",
+      "Tidak ada jaminan menang; standar kelulusan tidak diubah.",
+      "Data justru menunjukkan alat membutuhkan waktu tambahan membaca tabel.",
+      "Batas nilai tetap dipertahankan, bukan dihapus."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Bedakan kesamaan perlakuan dari kesetaraan akses dengan menguji fungsi tambahan waktu dan unsur standar yang tetap; protes harus dinilai melalui hasil uji, bukan slogan adil saja. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua kelompok mengusulkan kegiatan untuk lansia. Kelompok P ingin membagikan telepon pintar yang sama kepada semua orang; wawancara menunjukkan sebagian lansia hanya membutuhkan nomor darurat yang mudah dihubungi. Kelompok Q menolak teknologi sama sekali karena takut penipuan; padahal beberapa lansia sudah menggunakan panggilan video untuk menemui keluarga jauh. Rapat memutuskan menawarkan pilihan alat sesuai kebutuhan, latihan keamanan, dan hak menolak tanpa kehilangan layanan kunjungan.",
+    "pertanyaan": "Pilih semua amanat yang kuat setelah mempertimbangkan kelemahan kedua usul dan keputusan rapat.",
+    "options": [
+      "Kepedulian perlu mendengar kebutuhan penerima, bukan menyeragamkan bantuan.",
+      "Risiko teknologi membuktikan semua lansia sebaiknya dijauhkan dari alat komunikasi.",
+      "Pemberdayaan mencakup dukungan keamanan sekaligus penghormatan terhadap pilihan.",
+      "Layanan dasar tidak patut dijadikan tekanan agar penerima menerima alat tertentu."
+    ],
+    "kunci": "A,C,D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Bandingkan paternalistik serba-memberi dan serba-melarang dengan solusi berbasis kebutuhan, keamanan, serta kebebasan; tiga nilai harus ditarik dari unsur keputusan yang berbeda.",
+    "pembahasan": "Bandingkan paternalistik serba-memberi dan serba-melarang dengan solusi berbasis kebutuhan, keamanan, serta kebebasan; tiga nilai harus ditarik dari unsur keputusan yang berbeda. A: Wawancara menunjukkan kebutuhan berbeda yang tidak terwadahi paket seragam P. B: Manfaat panggilan video membantah penolakan teknologi secara total oleh Q. C: Latihan keamanan dan pilihan alat menjawab risiko tanpa mengambil alih keputusan penerima. D: Hak menolak tanpa kehilangan kunjungan mencegah pemaksaan melalui layanan.",
+    "option_review": [
+      "Wawancara menunjukkan kebutuhan berbeda yang tidak terwadahi paket seragam P.",
+      "Manfaat panggilan video membantah penolakan teknologi secara total oleh Q.",
+      "Latihan keamanan dan pilihan alat menjawab risiko tanpa mengambil alih keputusan penerima.",
+      "Hak menolak tanpa kehilangan kunjungan mencegah pemaksaan melalui layanan."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Bandingkan paternalistik serba-memberi dan serba-melarang dengan solusi berbasis kebutuhan, keamanan, serta kebebasan; tiga nilai harus ditarik dari unsur keputusan yang berbeda. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah arsip kampung menyimpan surat tentang perselisihan lama. Pengelola A ingin memajangnya utuh agar sejarah tidak ditutupi. Pengelola B ingin memusnahkannya karena alamat dan keadaan pribadi keluarga masih tercantum. Keluarga mengizinkan isi sejarah dipakai tetapi meminta data pribadi disamarkan. Tim akhirnya menyimpan dokumen asli dengan akses terbatas, membuat salinan pameran yang disamarkan, dan memberi keterangan bagian yang disunting.",
+    "pertanyaan": "Pilih semua evaluasi amanat yang dapat dipertanggungjawabkan.",
+    "options": [
+      "Kejujuran sejarah menuntut membuka setiap data pribadi kepada semua pengunjung.",
+      "Pelestarian pengetahuan dapat berjalan bersama perlindungan privasi melalui pembatasan yang dijelaskan.",
+      "Penyamaran data membuat seluruh peristiwa sejarah otomatis palsu.",
+      "Keterbukaan tentang penyuntingan membantu pembaca memahami batas salinan pameran."
+    ],
+    "kunci": "B,D",
+    "categories": [],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Uji tuntutan transparansi mutlak dan pemusnahan total terhadap izin terbatas keluarga; simpulan mengintegrasikan pelestarian, privasi, serta kejujuran tentang penyuntingan.",
+    "pembahasan": "Uji tuntutan transparansi mutlak dan pemusnahan total terhadap izin terbatas keluarga; simpulan mengintegrasikan pelestarian, privasi, serta kejujuran tentang penyuntingan. A: Izin keluarga membedakan isi sejarah dari data pribadi; akses utuh tidak diperlukan untuk semua orang. B: Asli disimpan dan isi dipamerkan sambil melindungi data yang diminta keluarga. C: Penyamaran alamat tidak membatalkan peristiwa dan dijelaskan dalam keterangan. D: Keterangan suntingan mencegah salinan disalahpahami sebagai reproduksi tanpa perubahan.",
+    "option_review": [
+      "Izin keluarga membedakan isi sejarah dari data pribadi; akses utuh tidak diperlukan untuk semua orang.",
+      "Asli disimpan dan isi dipamerkan sambil melindungi data yang diminta keluarga.",
+      "Penyamaran alamat tidak membatalkan peristiwa dan dijelaskan dalam keterangan.",
+      "Keterangan suntingan mencegah salinan disalahpahami sebagai reproduksi tanpa perubahan."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Uji tuntutan transparansi mutlak dan pemusnahan total terhadap izin terbatas keluarga; simpulan mengintegrasikan pelestarian, privasi, serta kejujuran tentang penyuntingan. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Di sekolah beredar tangkapan layar yang seolah menunjukkan Nara mengejek temannya. Pengurus diminta segera mengumumkan hukuman agar dianggap tegas. Nara menunjukkan percakapan lengkap: kalimat itu kutipan ejekan yang sedang ia laporkan. Namun ia juga mengakui telah meneruskan foto korban tanpa izin. Pengurus membatalkan tuduhan mengejek, meminta Nara menghapus foto dan meminta maaf atas penyebarannya, serta melindungi identitas korban dalam pengumuman koreksi.",
+    "pertanyaan": "Klasifikasikan penilaian nilai berikut sesuai atau tidak sesuai dengan penyelesaian yang didukung seluruh bukti.",
+    "options": [
+      "Keadilan menuntut memisahkan tuduhan yang gugur dari kesalahan lain yang tetap terbukti.",
+      "Batalnya tuduhan mengejek menghapus tanggung jawab atas penyebaran foto.",
+      "Ketegasan dapat diwujudkan melalui koreksi yang akurat dan pemulihan privasi, bukan sekadar hukuman cepat.",
+      "Pengumuman koreksi harus memuat foto korban agar pengurus terlihat transparan."
+    ],
+    "kunci": {
+      "A": "Sesuai",
+      "B": "Tidak sesuai",
+      "C": "Sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Integrasikan konteks kutipan, pengakuan pelanggaran lain, dan risiko pengumuman; evaluasi menolak penghakiman cepat maupun pembebasan total.",
+    "pembahasan": "Integrasikan konteks kutipan, pengakuan pelanggaran lain, dan risiko pengumuman; evaluasi menolak penghakiman cepat maupun pembebasan total. A: Percakapan lengkap menggugurkan ejekan, sedangkan pengakuan menetapkan penyebaran foto tanpa izin. B: Kesalahan foto berdiri pada bukti tersendiri sehingga tetap harus diperbaiki. C: Pembatalan tuduhan dan kewajiban penghapusan serta maaf merespons bukti yang berbeda. D: Koreksi justru melindungi identitas agar pelanggaran privasi tidak diulang.",
+    "option_review": [
+      "Percakapan lengkap menggugurkan ejekan, sedangkan pengakuan menetapkan penyebaran foto tanpa izin.",
+      "Kesalahan foto berdiri pada bukti tersendiri sehingga tetap harus diperbaiki.",
+      "Pembatalan tuduhan dan kewajiban penghapusan serta maaf merespons bukti yang berbeda.",
+      "Koreksi justru melindungi identitas agar pelanggaran privasi tidak diulang."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Integrasikan konteks kutipan, pengakuan pelanggaran lain, dan risiko pengumuman; evaluasi menolak penghakiman cepat maupun pembebasan total. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  },
+  {
+    "theme": "Menyimpulkan isi bacaan",
+    "topic": "Amanat dan nilai",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Jurnal tim wisata: Kami membuat rute ‘ramah semua’ tanpa mencoba jalurnya. Pemandu pengguna tongkat kemudian menemukan permukaan licin, sementara warga mengingatkan bahwa jalur alternatif melewati kebun yang belum memberi izin. Membuka rute pertama berbahaya; memakai kebun tanpa izin juga bukan penyelesaian. Kami menunda peluncuran, menguji perbaikan permukaan bersama calon pengguna, dan merundingkan jalur lain dengan pemilik lahan. Brosur baru akan memakai hasil uji, bukan janji awal.",
+    "pertanyaan": "Tentukan kesesuaian setiap evaluasi amanat dengan jurnal tim.",
+    "options": [
+      "Tujuan inklusi membenarkan penggunaan lahan orang lain tanpa persetujuan.",
+      "Label ramah semua cukup sah karena tim memiliki niat baik.",
+      "Tanggung jawab menuntut menguji klaim akses sambil menghormati keselamatan dan hak pihak lain.",
+      "Menunda peluncuran selalu membuktikan tim menolak menerima pengunjung dengan kebutuhan berbeda."
+    ],
+    "kunci": {
+      "A": "Tidak sesuai",
+      "B": "Tidak sesuai",
+      "C": "Sesuai",
+      "D": "Tidak sesuai"
+    },
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Bandingkan pendirian awal, bukti yang mengubah penilaian, dan batas keputusan akhirnya. Hindari simpulan yang mengabaikan salah satu bukti.",
+    "estimate_minutes": 3.5,
+    "cognitive_level": "C5",
+    "bukti_hots": "Timbang tiga tuntutan yang tidak dapat saling meniadakan: akses, keselamatan, dan persetujuan pemilik; nilai keputusan ditentukan tindak lanjut berbukti, bukan label maupun penundaan semata.",
+    "pembahasan": "Timbang tiga tuntutan yang tidak dapat saling meniadakan: akses, keselamatan, dan persetujuan pemilik; nilai keputusan ditentukan tindak lanjut berbukti, bukan label maupun penundaan semata. A: Rundingan dengan pemilik diperlukan; inklusi tidak menghapus hak lahan. B: Permukaan licin membantah kecukupan niat dan label tanpa uji. C: Perbaikan diuji bersama pengguna, izin dirundingkan, dan brosur mengikuti bukti. D: Penundaan disertai perbaikan serta pelibatan pengguna, bukan penolakan pengunjung.",
+    "option_review": [
+      "Rundingan dengan pemilik diperlukan; inklusi tidak menghapus hak lahan.",
+      "Permukaan licin membantah kecukupan niat dan label tanpa uji.",
+      "Perbaikan diuji bersama pengguna, izin dirundingkan, dan brosur mengikuti bukti.",
+      "Penundaan disertai perbaikan serta pelibatan pengguna, bukan penolakan pengunjung."
+    ],
+    "telaah_hots": "Evaluasi alternatif dan cakupan klaim: Timbang tiga tuntutan yang tidak dapat saling meniadakan: akses, keselamatan, dan persetujuan pemilik; nilai keputusan ditentukan tindak lanjut berbukti, bukan label maupun penundaan semata. Jawaban tidak dapat ditentukan hanya dengan mengambil satu rincian tersurat; pilihan lain diuji melalui bukti pada ulasan masing-masing."
+  }
+]

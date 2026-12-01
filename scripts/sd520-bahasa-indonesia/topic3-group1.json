@@ -1,0 +1,899 @@
+[
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel letak bahan bacaan di perpustakaan kelas\nJenis bacaan | Rak\nCerita rakyat | A\nEnsiklopedia anak | B\nPuisi | C\nKomik pendidikan | D\nHuruf menunjukkan nama rak, bukan urutan mutu buku.",
+    "pertanyaan": "Raka ingin mencari penjelasan tentang berbagai jenis gunung dalam ensiklopedia anak. Ke rak mana ia harus menuju?",
+    "options": [
+      "Rak A",
+      "Rak B",
+      "Rak C",
+      "Rak D"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Temukan jenis buku yang disebut dalam kebutuhan Raka, lalu baca kolom rak pada baris yang sama.",
+    "pembahasan": "Raka membutuhkan ensiklopedia anak. Pada baris Ensiklopedia anak, kolom Rak berisi B. Jadi, ia harus menuju rak B, bukan rak cerita, puisi, atau komik.",
+    "strategy": "Cocokkan kebutuhan pembaca dengan nama jenis bacaan, lalu ikuti barisnya ke kolom lokasi.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram pilihan kegiatan Jumat siswa kelas VI\nMendongeng : ■■■■\nMembaca puisi : ■■\nMembuat poster : ■■■\nLegenda: setiap ■ mewakili 3 siswa. Semua siswa memilih satu kegiatan.",
+    "pertanyaan": "Kegiatan manakah yang paling banyak dipilih?",
+    "options": [
+      "Membaca puisi",
+      "Membuat poster",
+      "Mendongeng",
+      "Ketiganya sama banyak"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Karena semua simbol bernilai sama, bandingkan panjang deretan simbolnya.",
+    "pembahasan": "Deretan Mendongeng memiliki empat simbol, lebih banyak daripada Membuat poster yang memiliki tiga dan Membaca puisi yang memiliki dua. Pilihan terbanyak adalah Mendongeng.",
+    "strategy": "Baca legenda, kemudian bandingkan banyak simbol pada setiap baris.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jadwal layanan pojok bahasa\nHari | Layanan\nSenin | Meminjam buku\nSelasa | Mencari arti kata\nRabu | Berlatih bercerita\nKamis | Mengembalikan buku\nSetiap layanan berlangsung pukul 09.00–10.00.",
+    "pertanyaan": "Pada hari apa Sinta dapat mengikuti layanan mencari arti kata?",
+    "options": [
+      "Senin",
+      "Rabu",
+      "Kamis",
+      "Selasa"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Cari frasa Mencari arti kata pada kolom layanan.",
+    "pembahasan": "Layanan Mencari arti kata tercantum pada baris Selasa. Waktu semua layanan sama sehingga informasi yang menentukan jawaban adalah nama harinya.",
+    "strategy": "Telusuri kolom layanan terlebih dahulu, kemudian baca hari pada baris yang cocok.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel peminjaman buku perpustakaan sekolah\nJenis buku | Banyak peminjaman selama September\nPetualangan | 28\nPengetahuan alam | 19\nBiografi | 11\nPuisi | 14\nSatuan data: kali peminjaman.",
+    "pertanyaan": "Judul laporan manakah yang paling sesuai dengan isi tabel?",
+    "options": [
+      "Peminjaman Buku Menurut Jenisnya pada September",
+      "Jumlah Buku Baru yang Dibeli Sekolah",
+      "Daftar Siswa yang Gemar Membaca Puisi",
+      "Perubahan Peminjaman Buku Sepanjang Tahun"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan objek, pengelompokan, dan waktu pengamatan pada kepala tabel.",
+    "pembahasan": "Tabel berisi banyak peminjaman, dikelompokkan menurut jenis buku, dalam satu bulan yaitu September. Tabel tidak memuat pembelian buku, nama siswa, atau data sepanjang tahun.",
+    "strategy": "Gabungkan informasi judul, kepala kolom, dan periode menjadi judul laporan yang tepat.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram pengumpulan cerita keluarga\nSenin : ●●\nSelasa : ●●●\nRabu : ●\nKamis : ●●●●\nLegenda: ● berarti 2 naskah cerita yang diterima pada hari tersebut.",
+    "pertanyaan": "Apa arti satu lambang ● pada diagram tersebut?",
+    "options": [
+      "Dua siswa yang menulis bersama",
+      "Satu naskah yang belum selesai",
+      "Dua naskah cerita yang diterima",
+      "Satu hari pengumpulan cerita"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Makna lambang dijelaskan dalam legenda, bukan ditentukan oleh panjang baris.",
+    "pembahasan": "Legenda menyatakan bahwa satu ● mewakili dua naskah cerita yang diterima. Lambang itu tidak menyatakan banyak penulis, naskah belum selesai, ataupun lama kegiatan.",
+    "strategy": "Baca keterangan lambang sebelum menafsirkan diagram.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel tugas tim majalah dinding\nNama | Tugas\nDamar | Menulis berita\nLani | Menggambar ilustrasi\nBima | Memeriksa ejaan\nRuri | Menata hasil karya\nSetiap anak memperoleh satu tugas utama.",
+    "pertanyaan": "Siapa yang sebaiknya dihubungi ketika tim menemukan kata yang penulisannya meragukan?",
+    "options": [
+      "Damar",
+      "Bima",
+      "Lani",
+      "Ruri"
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Keraguan tentang penulisan kata berhubungan dengan ejaan.",
+    "pembahasan": "Memeriksa ejaan adalah tugas Bima. Oleh karena itu, Bima merupakan anggota yang paling sesuai untuk dihubungi mengenai penulisan kata, bukan penulis berita, ilustrator, atau penata karya.",
+    "strategy": "Hubungkan masalah yang dihadapi dengan tugas yang tercantum.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel kegiatan kunjungan kelas VI ke taman bacaan\nWaktu | Kegiatan | Tempat\n08.00 | Pengarahan | Teras\n08.30 | Membaca bebas | Ruang baca\n09.15 | Berbagi cerita | Aula\n10.00 | Penutupan | Teras\nWaktu menunjukkan awal setiap kegiatan.",
+    "pertanyaan": "Pilih semua informasi yang sesuai dengan jadwal kunjungan tersebut.",
+    "options": [
+      "Pengarahan dimulai pukul 08.00 di teras.",
+      "Berbagi cerita berlangsung di ruang baca.",
+      "Penutupan dimulai pukul 10.00.",
+      "Membaca bebas dimulai sebelum pengarahan."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Cocokkan kegiatan, waktu mulai, dan tempat pada baris yang sama.",
+    "pembahasan": "A sesuai dengan baris Pengarahan dan C sesuai dengan baris Penutupan. B keliru karena berbagi cerita bertempat di aula. D keliru karena membaca bebas dimulai pukul 08.30, sesudah pengarahan pukul 08.00.",
+    "strategy": "Periksa setiap pernyataan secara terpisah terhadap tiga kolom jadwal.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Diagram pesanan penanda buku untuk bazar\nDaun : ★★★\nAwan : ★\nIkan : ★★★\nBintang : ★★\nLegenda: ★ mewakili 5 pesanan. Nama di kiri menunjukkan motif penanda buku.",
+    "pertanyaan": "Pilih semua pernyataan yang tepat berdasarkan diagram pesanan.",
+    "options": [
+      "Motif Awan dipesan paling banyak.",
+      "Motif Daun dan Ikan memiliki pesanan sama banyak.",
+      "Motif Bintang memiliki pesanan lebih banyak daripada Daun.",
+      "Motif Awan memiliki pesanan paling sedikit."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Bandingkan jumlah bintang; semua bintang memiliki nilai yang sama.",
+    "pembahasan": "Daun dan Ikan sama-sama memiliki tiga bintang sehingga B benar. Awan hanya memiliki satu bintang, paling sedikit, sehingga D benar. Bintang memiliki dua lambang, lebih sedikit daripada Daun, bukan lebih banyak.",
+    "strategy": "Temukan deretan yang sama panjang dan deretan paling pendek.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel lokasi stan pameran kelas\nStan | Lokasi\nCerita daerah | Dekat pintu masuk\nKamus mini | Samping jendela\nKomik siswa | Tengah ruangan\nPoster ajakan | Dekat pintu keluar\nTabel ini merupakan panduan lokasi, bukan urutan kunjungan wajib.",
+    "pertanyaan": "Tentukan apakah setiap pernyataan sesuai dengan panduan lokasi stan.",
+    "options": [
+      "Stan Cerita daerah berada dekat pintu masuk.",
+      "Stan Kamus mini berada di tengah ruangan.",
+      "Stan Komik siswa berada dekat pintu keluar.",
+      "Stan Poster ajakan berada di samping jendela."
+    ],
+    "categories": [
+      "Sesuai",
+      "Tidak sesuai"
+    ],
+    "answers": [
+      "Sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai",
+      "Tidak sesuai"
+    ],
+    "clue": "Periksa pasangan nama stan dan lokasi satu per satu.",
+    "pembahasan": "Hanya pernyataan A sesuai. Kamus mini berada di samping jendela, Komik siswa di tengah ruangan, dan Poster ajakan dekat pintu keluar. Ketiga pernyataan terakhir menukar lokasi yang tercantum.",
+    "strategy": "Gunakan satu baris tabel untuk memeriksa satu pernyataan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Diagram buku sumbangan yang sudah diperiksa\nCerita : ▮▮▮▮\nSains : ▮▮\nPuisi : ▮\nSejarah : ▮▮▮\nLegenda: setiap ▮ mewakili 4 buku. Semua baris menggunakan satuan yang sama.",
+    "pertanyaan": "Kelompokkan pernyataan berikut menjadi Benar atau Salah berdasarkan diagram.",
+    "options": [
+      "Buku Cerita lebih banyak daripada buku Sains.",
+      "Buku Puisi merupakan kelompok paling sedikit.",
+      "Buku Sejarah lebih banyak daripada buku Sains.",
+      "Buku Sains dan Sejarah sama banyak."
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "clue": "Panjang deretan dapat dibandingkan langsung karena nilai lambangnya sama.",
+    "pembahasan": "Cerita memiliki empat lambang, Sains dua, Puisi satu, dan Sejarah tiga. Jadi, tiga perbandingan pertama benar, sedangkan Sains dan Sejarah tidak sama banyak.",
+    "strategy": "Urutkan deretan simbol dari terpendek ke terpanjang sebelum menilai pernyataan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel pendaftar lokakarya bahasa\nKegiatan | Sasaran peserta | Tempat\nCerita bergambar | Kelas IV–VI | Studio\nMengenal pantun | Kelas V–VI | Aula\nMembaca nyaring | Kelas I–III | Teras\nWawancara tokoh | Kelas VI | Ruang media\nNara duduk di kelas VI dan ingin belajar mengajukan pertanyaan kepada narasumber.",
+    "pertanyaan": "Kegiatan dan tempat mana yang paling sesuai dengan kebutuhan Nara?",
+    "options": [
+      "Cerita bergambar di studio",
+      "Mengenal pantun di aula",
+      "Membaca nyaring di teras",
+      "Wawancara tokoh di ruang media"
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Pertimbangkan sasaran kelas sekaligus keterampilan yang ingin dipelajari.",
+    "pembahasan": "Nara termasuk sasaran kelas VI. Kebutuhannya adalah mengajukan pertanyaan kepada narasumber, yang sesuai dengan kegiatan Wawancara tokoh di ruang media. Dua kegiatan lain memang menerima kelas VI, tetapi tidak paling sesuai dengan tujuannya.",
+    "strategy": "Saring kegiatan berdasarkan sasaran peserta, lalu cocokkan tujuan belajar dan lokasi.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram kunjungan pojok baca saat istirahat\nSenin : ███\nSelasa : █████\nRabu : ████\nKamis : ██████\nJumat : ████\nLegenda: █ mewakili 5 kunjungan. Satu anak dapat tercatat lagi pada hari berbeda.",
+    "pertanyaan": "Kalimat laporan manakah yang paling tepat menggambarkan pola diagram?",
+    "options": [
+      "Kunjungan bertambah setiap hari tanpa penurunan.",
+      "Kunjungan naik pada Selasa, turun pada Rabu, lalu mencapai puncak pada Kamis.",
+      "Jumlah anak yang berbeda selama seminggu pasti sama dengan seluruh kunjungan.",
+      "Jumat merupakan hari dengan kunjungan paling sedikit."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Ikuti urutan hari, bukan hanya membandingkan baris pertama dan terakhir.",
+    "pembahasan": "Dari Senin ke Selasa deretan bertambah, pada Rabu berkurang, dan Kamis menjadi yang terpanjang. Jumat kembali berkurang. Catatan memperbolehkan anak yang sama tercatat pada hari berbeda sehingga jumlah kunjungan tidak otomatis sama dengan jumlah anak berbeda.",
+    "strategy": "Baca perubahan secara berurutan dan pertahankan satuan kunjungan dalam laporan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel hasil jajak pendapat bentuk petunjuk peminjaman\nBentuk petunjuk | Siswa yang memilih\nTeks singkat | 12\nGambar berurutan | 21\nRekaman suara | 7\nSetiap responden memilih satu bentuk yang paling disukai. Survei menanyakan kesukaan, bukan menguji pemahaman.",
+    "pertanyaan": "Simpulan manakah yang didukung oleh tabel?",
+    "options": [
+      "Gambar berurutan merupakan bentuk yang paling disukai responden.",
+      "Gambar berurutan pasti paling mudah dipahami semua siswa.",
+      "Siswa yang memilih rekaman suara belum dapat membaca.",
+      "Teks singkat tidak diperlukan lagi di perpustakaan."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bedakan data tentang kesukaan dengan bukti tentang kemampuan atau kebutuhan.",
+    "pembahasan": "Gambar berurutan dipilih 21 siswa, lebih banyak daripada bentuk lain. Tabel hanya mendukung simpulan tentang kesukaan responden. Kemudahan memahami, kemampuan membaca, dan keputusan menghapus bentuk lain tidak diuji.",
+    "strategy": "Sesuaikan kekuatan simpulan dengan hal yang benar-benar ditanyakan dalam survei.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Daftar usulan buku dari kotak saran\nTema | Jumlah usulan\nLingkungan | 16\nPersahabatan | 24\nOlahraga | 10\nSejarah lokal | 14\nSatu lembar saran berisi satu tema. Tabel tidak memuat alasan pemberi saran.",
+    "pertanyaan": "Sebuah berita ditulis: 'Tema persahabatan mendapat usulan terbanyak karena siswa sedang sering bertengkar.' Perbaikan manakah yang paling tepat agar berita sesuai data?",
+    "options": [
+      "Ganti persahabatan menjadi lingkungan, tetapi pertahankan alasannya.",
+      "Nyatakan bahwa semua siswa menolak tema olahraga.",
+      "Hapus alasan pertengkaran dan laporkan bahwa persahabatan mendapat usulan terbanyak.",
+      "Tambahkan bahwa tema sejarah lokal tidak pernah dibaca."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Periksa bagian berita yang bersumber dari angka dan bagian yang hanya merupakan dugaan.",
+    "pembahasan": "Angka 24 mendukung bahwa persahabatan mendapat usulan terbanyak. Namun, tabel tidak menjelaskan alasan pilihan. Bagian tentang pertengkaran harus dihapus, bukan diganti dengan dugaan baru.",
+    "strategy": "Pisahkan temuan langsung dari penjelasan sebab yang tidak disediakan data.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel bahan untuk tugas mengenal permainan tradisional\nBahan | Isi utama | Bentuk\nJejak Congklak | Riwayat congklak | Artikel\nAyo Bermain Egrang | Langkah bermain egrang | Poster urutan\nSuara Lapangan | Pengalaman pemain gobak sodor | Wawancara\nNama Permainan Kita | Arti istilah permainan | Kamus mini\nTio perlu menjelaskan urutan cara bermain, bukan sejarah atau arti kata.",
+    "pertanyaan": "Bahan mana yang paling tepat dijadikan rujukan utama oleh Tio?",
+    "options": [
+      "Jejak Congklak karena berbentuk artikel.",
+      "Suara Lapangan karena memuat pengalaman pemain.",
+      "Nama Permainan Kita karena menjelaskan istilah.",
+      "Ayo Bermain Egrang karena memuat langkah bermain."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Pilih bahan berdasarkan isi yang dibutuhkan, bukan sekadar bentuk atau judul yang menarik.",
+    "pembahasan": "Tio membutuhkan urutan cara bermain. Ayo Bermain Egrang memuat langkah bermain dalam poster urutan, sehingga paling tepat. Riwayat, pengalaman, dan arti istilah bukan isi utama yang sedang dibutuhkan.",
+    "strategy": "Tentukan kata kunci kebutuhan, lalu cocokkan dengan kolom isi utama.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel hasil penyuntingan majalah kelas\nBagian naskah | Status | Tindak lanjut\nJudul | Selesai | Siap ditata\nIsi berita | Perlu perbaikan | Lengkapi tempat kejadian\nKeterangan foto | Perlu perbaikan | Tambahkan nama kegiatan\nPenutup | Selesai | Siap ditata\nStatus Selesai berarti tidak ada perbaikan isi yang diminta dalam pemeriksaan ini.",
+    "pertanyaan": "Pesan editor manakah yang sesuai dengan tabel?",
+    "options": [
+      "Tulis ulang judul dan penutup karena keduanya belum diperiksa.",
+      "Lengkapi lokasi pada isi berita serta nama kegiatan pada keterangan foto.",
+      "Hapus seluruh foto karena semua keterangannya sudah lengkap.",
+      "Cetak sekarang sebab semua bagian sudah berstatus Selesai."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Fokuskan pesan pada baris berstatus Perlu perbaikan dan tindak lanjutnya.",
+    "pembahasan": "Dua bagian masih perlu diperbaiki: isi berita harus dilengkapi tempat kejadian, sedangkan keterangan foto memerlukan nama kegiatan. Judul dan penutup sudah selesai dalam pemeriksaan ini.",
+    "strategy": "Baca status sebagai penanda tindakan, kemudian rangkum dua tindak lanjut tanpa menukarnya.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram peminatan klub literasi\nKeterangan: setiap huruf K atau L mewakili 2 pendaftar; K = kelas V, L = kelas VI.\nKlub dongeng : KKK LLLL\nKlub puisi : KKKK LL\nKlub berita : KK LLL\nSpasi hanya memisahkan kelompok kelas, bukan menyatakan nilai tambahan.",
+    "pertanyaan": "Pernyataan perbandingan antarkelas manakah yang tepat?",
+    "options": [
+      "Pendaftar kelas V lebih banyak daripada kelas VI di semua klub.",
+      "Klub puisi memiliki pendaftar kelas VI lebih banyak daripada kelas V.",
+      "Di klub berita, pendaftar kelas VI lebih banyak daripada kelas V.",
+      "Di klub dongeng, kedua kelas memiliki pendaftar sama banyak."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Bandingkan banyak K dan L pada klub yang sama; jangan menggabungkan dua kelas lebih dahulu.",
+    "pembahasan": "Klub berita memiliki dua K dan tiga L, sehingga pendaftar kelas VI lebih banyak. Di dongeng terdapat tiga K dan empat L, sedangkan puisi memiliki empat K dan dua L. Ketiga pilihan lain tidak cocok dengan pasangan simbolnya.",
+    "strategy": "Pisahkan makna kelompok kelas dan nilai setiap simbol sebelum membandingkan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel pilihan tempat membaca saat survei\nTempat | Kelas VI A | Kelas VI B\nDalam kelas | 9 | 7\nTaman | 13 | 10\nPerpustakaan | 8 | 13\nSetiap siswa memilih satu tempat favorit. Angka menunjukkan banyak pemilih di kelas masing-masing.",
+    "pertanyaan": "Ringkasan mana yang tepat untuk membandingkan pilihan terpopuler kedua kelas?",
+    "options": [
+      "Taman terpopuler di VI A, sedangkan perpustakaan terpopuler di VI B.",
+      "Perpustakaan terpopuler di kedua kelas.",
+      "Dalam kelas menjadi pilihan utama VI A dan VI B.",
+      "Taman merupakan pilihan paling sedikit di VI B."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Cari angka terbesar dalam setiap kolom kelas secara terpisah.",
+    "pembahasan": "Pada VI A, angka terbesar adalah 13 untuk Taman. Pada VI B, angka terbesar juga 13, tetapi untuk Perpustakaan. Jadi, kedua kelas memiliki tempat favorit teratas yang berbeda.",
+    "strategy": "Tentukan puncak setiap kelompok terlebih dahulu, lalu buat kalimat perbandingan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel pemantauan pemahaman petunjuk permainan\nPetunjuk yang digunakan | Siswa mencoba | Siswa dapat menjelaskan kembali\nTeks saja | 18 | 11\nTeks dengan gambar | 18 | 16\nPeserta berasal dari dua kelompok berbeda. Belum ada informasi tentang kemampuan awal kedua kelompok.",
+    "pertanyaan": "Kalimat manakah yang paling hati-hati dan sesuai data?",
+    "options": [
+      "Gambar menjamin setiap siswa langsung memahami semua permainan.",
+      "Kelompok teks saja pasti tidak suka membaca.",
+      "Kemampuan awal kedua kelompok sudah terbukti sama.",
+      "Pada pengamatan ini, lebih banyak siswa kelompok teks dengan gambar dapat menjelaskan kembali."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Laporkan hasil pengamatan tanpa menganggap kemampuan awal atau penyebabnya sudah diketahui.",
+    "pembahasan": "Tabel mencatat 16 siswa dapat menjelaskan kembali pada kelompok teks dengan gambar, dibandingkan 11 pada kelompok teks saja. Hasil ini boleh dilaporkan untuk pengamatan tersebut, tetapi tidak membuktikan jaminan keberhasilan, minat membaca, atau kesamaan kemampuan awal.",
+    "strategy": "Gunakan pembatas Pada pengamatan ini agar simpulan tidak melampaui cakupan data.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Alur pengajuan karya untuk buletin\nKarya masuk → Pemeriksaan kelengkapan → Penyuntingan → Penataan halaman → Terbit\nCabang dari Pemeriksaan kelengkapan: jika nama penulis belum ada → Kembali kepada pengirim → Pemeriksaan kelengkapan.\nPanah menunjukkan urutan proses. Karya hanya masuk Penyuntingan setelah dinyatakan lengkap.",
+    "pertanyaan": "Naskah Sari belum mencantumkan nama penulis saat diperiksa. Apa proses berikutnya menurut diagram?",
+    "options": [
+      "Langsung ditata agar tidak terlambat terbit.",
+      "Dikembalikan kepada pengirim untuk dilengkapi.",
+      "Diterbitkan tanpa melalui penyuntingan.",
+      "Dipindahkan langsung ke tahap Penyuntingan."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Ikuti cabang yang sesuai dengan kondisi naskah Sari, bukan hanya alur utama.",
+    "pembahasan": "Nama penulis yang belum ada membuat naskah mengikuti cabang kembali kepada pengirim. Setelah dilengkapi, naskah diperiksa lagi sebelum dapat masuk penyuntingan. Naskah tidak langsung ditata atau diterbitkan.",
+    "strategy": "Kenali kondisi pada cabang, lalu ikuti arah panah yang relevan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel pengamatan cara pengunjung menemukan buku\nCara pertama yang digunakan | Jumlah pengunjung\nMembaca papan rak | 15\nBertanya kepada petugas | 9\nMencari lewat katalog | 6\nPengamatan hanya dilakukan pada Selasa pukul 09.00–10.00 di perpustakaan sekolah.",
+    "pertanyaan": "Judul mana yang paling tepat agar cakupan laporan tidak berlebihan?",
+    "options": [
+      "Kebiasaan Seluruh Pembaca Indonesia Mencari Buku",
+      "Alasan Katalog Tidak Berguna bagi Siswa",
+      "Cara Pertama Mencari Buku pada Pengamatan Selasa Pagi di Perpustakaan Sekolah",
+      "Perubahan Cara Mencari Buku Selama Satu Tahun"
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Judul harus menjaga batas tempat, waktu, dan jenis informasi yang diamati.",
+    "pembahasan": "Data terbatas pada cara pertama mencari buku di satu perpustakaan selama satu jam pada Selasa. Judul C mempertahankan batas tersebut. Data tidak menjelaskan kebiasaan nasional, kegunaan katalog, atau perubahan tahunan.",
+    "strategy": "Cocokkan setiap unsur judul dengan cakupan pengamatan yang tertulis.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel penyiapan pameran cerita\nKarya | Teks | Ilustrasi | Izin penulis\nPayung Nenek | Siap | Siap | Ada\nJalan ke Muara | Siap | Belum | Ada\nSurat dari Bukit | Siap | Siap | Belum\nBiji di Saku | Belum | Siap | Ada\nSyarat dipajang: teks dan ilustrasi siap serta izin penulis ada.",
+    "pertanyaan": "Karya mana yang sudah memenuhi seluruh syarat untuk dipajang?",
+    "options": [
+      "Payung Nenek",
+      "Jalan ke Muara",
+      "Surat dari Bukit",
+      "Biji di Saku"
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Periksa ketiga syarat sekaligus pada setiap baris.",
+    "pembahasan": "Payung Nenek memiliki teks siap, ilustrasi siap, dan izin penulis ada. Jalan ke Muara belum memiliki ilustrasi siap, Surat dari Bukit belum memiliki izin, dan Biji di Saku belum memiliki teks siap.",
+    "strategy": "Gunakan daftar syarat sebagai penyaring; satu syarat yang belum terpenuhi menggugurkan kesiapan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel layanan perpustakaan keliling\nLokasi | Hari | Jenis layanan\nBalai desa | Senin | Pinjam dan kembali\nTaman utara | Rabu | Baca di tempat\nLapangan selatan | Jumat | Pinjam dan kembali\nSemua layanan berlangsung pukul 15.00–17.00. Buku pada layanan Baca di tempat tidak dibawa pulang.",
+    "pertanyaan": "Pilih semua saran yang sesuai dengan kebutuhan dan aturan layanan.",
+    "options": [
+      "Dina yang ingin membawa buku pinjaman pulang dapat datang ke balai desa pada Senin.",
+      "Arga dapat mengembalikan buku melalui layanan taman utara pada Rabu.",
+      "Keluarga yang ingin membaca bersama di tempat dapat memanfaatkan layanan taman utara pada Rabu.",
+      "Siswa yang hendak meminjam buku dapat mendatangi lapangan selatan pada Jumat pukul 16.00."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "clue": "Periksa jenis layanan, tempat, hari, dan waktu; kehadiran mobil perpustakaan tidak berarti semua layanan tersedia.",
+    "pembahasan": "A dan D cocok dengan layanan Pinjam dan kembali, dan pukul 16.00 termasuk jam layanan. C cocok dengan Baca di tempat. B tidak tepat karena taman utara hanya mencantumkan layanan membaca di tempat, bukan pengembalian.",
+    "strategy": "Uji setiap saran dengan seluruh unsur pada baris lokasi yang dituju.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Diagram naskah yang diterima redaksi selama tiga pekan\nLegenda: satu ● = 2 naskah; data menunjukkan naskah masuk, belum tentu terbit.\nPekan 1 : ●●●\nPekan 2 : ●●●●●\nPekan 3 : ●●●●\nTidak ada keterangan tentang alasan perubahan jumlah naskah.",
+    "pertanyaan": "Pilih semua kalimat laporan yang dapat dipertanggungjawabkan berdasarkan diagram.",
+    "options": [
+      "Semua naskah pada Pekan 2 sudah diterbitkan.",
+      "Naskah masuk paling banyak tercatat pada Pekan 2.",
+      "Berkurangnya naskah pada Pekan 3 membuktikan siswa bosan menulis.",
+      "Pekan 3 menerima lebih banyak naskah daripada Pekan 1."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Gunakan satuan naskah masuk dan hindari menambahkan status terbit atau alasan perubahan.",
+    "pembahasan": "Pekan 2 mempunyai lima simbol, terbanyak, sehingga B benar. Pekan 3 memiliki empat simbol, melebihi tiga simbol pada Pekan 1, sehingga D benar. Diagram tidak menyatakan naskah terbit atau alasan penurunan.",
+    "strategy": "Bandingkan panjang diagram sambil memeriksa batas makna variabelnya.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel sumber informasi untuk berita kebun sekolah\nSumber | Informasi yang tersedia\nBuku harian petugas | Tanggal penanaman dan penyiraman\nWawancara siswa | Kesan saat merawat tanaman\nDenah kebun | Letak petak tanaman\nDaftar alat | Nama alat dan tempat penyimpanan\nRedaksi ingin memeriksa kapan bibit ditanam dan di petak mana bibit berada.",
+    "pertanyaan": "Pilih semua sumber yang langsung sesuai untuk memeriksa dua informasi yang dibutuhkan redaksi.",
+    "options": [
+      "Buku harian petugas",
+      "Wawancara siswa",
+      "Denah kebun",
+      "Daftar alat"
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Pisahkan kebutuhan waktu dan kebutuhan letak, lalu cari sumber untuk masing-masing.",
+    "pembahasan": "Buku harian petugas menyediakan tanggal penanaman, sedangkan denah kebun menunjukkan letak petak. Wawancara hanya dicatat berisi kesan siswa, dan daftar alat berisi alat beserta tempat penyimpanannya, bukan lokasi bibit.",
+    "strategy": "Pasangkan setiap pertanyaan pemeriksaan dengan kolom informasi sumber yang paling langsung.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Diagram alur penggunaan kamus digital sekolah\nMulai → Ketik kata → Hasil ditemukan?\nJika Ya → Baca arti dan contoh → Selesai\nJika Tidak → Periksa kembali ejaan → Ketik ulang kata → Hasil ditemukan?\nPanah menunjukkan langkah berikutnya; Ya dan Tidak adalah hasil pencarian.",
+    "pertanyaan": "Pilih semua pernyataan yang sesuai dengan alur penggunaan kamus.",
+    "options": [
+      "Jika hasil tidak ditemukan, pengguna langsung membaca contoh pemakaian.",
+      "Pemeriksaan ejaan dilakukan setelah pengguna menyatakan selesai.",
+      "Jika hasil ditemukan, pengguna membaca arti dan contoh sebelum selesai.",
+      "Ketika hasil tidak ditemukan, pengguna memeriksa ejaan sebelum mengetik ulang kata."
+    ],
+    "categories": [],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "clue": "Ikuti jalur Tidak sampai kembali ke tahap pencarian.",
+    "pembahasan": "Jika hasil ditemukan, alur menuju membaca arti dan contoh lalu selesai. Jika hasil belum ditemukan, pengguna memeriksa ejaan sebelum mengetik ulang. Karena itu C dan D benar; A melompati pemeriksaan dan B membalik urutan.",
+    "strategy": "Baca hubungan langkah berdasarkan cabang, bukan berdasarkan kemunculan kata semata.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel pemesanan buku kelas VI\nJudul | Pemesan | Status kiriman\nLangit di Desa | 12 siswa | Diterima\nSahabat Sungai | 15 siswa | Dalam perjalanan\nKisah Ranting | 8 siswa | Diterima\nPeta Bintang | 10 siswa | Belum dikirim\nStatus kiriman menjelaskan keadaan pesanan saat tabel dibuat, bukan jaminan tanggal tiba.",
+    "pertanyaan": "Kategorikan setiap pernyataan berdasarkan kesesuaiannya dengan tabel.",
+    "options": [
+      "Sahabat Sungai memiliki pemesan terbanyak.",
+      "Peta Bintang sudah dapat dibagikan karena kirimannya diterima.",
+      "Langit di Desa dan Kisah Ranting berstatus Diterima.",
+      "Sahabat Sungai dipastikan tiba besok pagi."
+    ],
+    "categories": [
+      "Didukung tabel",
+      "Tidak didukung tabel"
+    ],
+    "answers": [
+      "Didukung tabel",
+      "Tidak didukung tabel",
+      "Didukung tabel",
+      "Tidak didukung tabel"
+    ],
+    "clue": "Bedakan jumlah pemesan, keadaan kiriman, dan kepastian waktu tiba.",
+    "pembahasan": "A didukung karena 15 merupakan jumlah pemesan terbesar. C menyebut dua judul yang memang Diterima. B bertentangan dengan status Belum dikirim. D tidak didukung karena Dalam perjalanan tidak memberikan tanggal tiba.",
+    "strategy": "Periksa angka dan status secara terpisah, lalu tolak kepastian waktu yang tidak tertulis.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Diagram penilaian peserta terhadap panduan pameran\nJelas : ■■■■■\nCukup jelas : ■■■\nPerlu diperjelas : ■■\nLegenda: ■ mewakili 4 lembar tanggapan. Satu lembar berisi satu penilaian. Tanggapan dikumpulkan dari pengunjung yang bersedia mengisi, bukan seluruh pengunjung.",
+    "pertanyaan": "Tentukan apakah setiap simpulan didukung oleh diagram dan keterangannya.",
+    "options": [
+      "Semua pengunjung menyatakan panduan sudah jelas.",
+      "Kelompok penilaian Jelas memiliki tanggapan terbanyak.",
+      "Tidak ada tanggapan yang meminta panduan diperjelas.",
+      "Pengunjung yang tidak mengisi pasti menilai Cukup jelas."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Tidak didukung",
+      "Didukung",
+      "Tidak didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Data tanggapan sukarela tidak mewakili jawaban setiap orang yang hadir.",
+    "pembahasan": "Hanya B didukung: Jelas memiliki lima simbol, paling banyak. A salah karena ada dua kelompok penilaian lain dan tidak semua pengunjung mengisi. C bertentangan dengan dua simbol Perlu diperjelas. D menebak penilaian orang yang tidak memberikan tanggapan.",
+    "strategy": "Gabungkan pembacaan simbol dengan batas siapa yang masuk dalam data.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel bahan tayang kanal sekolah\nBahan | Pemeriksaan fakta | Izin narasumber\nProfil penjaga sekolah | Selesai | Ada\nCerita pedagang kantin | Belum | Ada\nWawancara pelatih | Selesai | Belum\nKanal hanya menayangkan bahan yang pemeriksaan faktanya selesai dan izin narasumbernya ada.",
+    "pertanyaan": "Nilailah pernyataan berikut sebagai Tepat atau Tidak tepat menurut tabel dan aturan tayang.",
+    "options": [
+      "Profil penjaga sekolah sudah memenuhi syarat tayang.",
+      "Cerita pedagang kantin masih memerlukan pemeriksaan fakta.",
+      "Wawancara pelatih masih memerlukan izin narasumber.",
+      "Semua bahan boleh ditayangkan karena sudah mempunyai judul."
+    ],
+    "categories": [
+      "Tepat",
+      "Tidak tepat"
+    ],
+    "answers": [
+      "Tepat",
+      "Tepat",
+      "Tepat",
+      "Tidak tepat"
+    ],
+    "clue": "Judul bukan syarat tayang yang dinyatakan; periksa dua kolom persyaratan.",
+    "pembahasan": "Profil penjaga sekolah memenuhi kedua syarat. Cerita pedagang kantin belum selesai diperiksa faktanya, dan Wawancara pelatih belum mendapat izin. Jadi A, B, C tepat, sedangkan D tidak tepat karena memiliki judul tidak menggantikan dua syarat tayang.",
+    "strategy": "Bandingkan keadaan tiap bahan dengan syarat gabungan yang berlaku.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel tema pertanyaan kepada petugas museum\nTema | Pertanyaan tertulis yang masuk\nAsal benda | 18\nCara merawat | 11\nFungsi benda | 18\nUsia benda | 7\nTabel menghitung pertanyaan, bukan orang. Seorang pengunjung boleh menulis lebih dari satu pertanyaan.",
+    "pertanyaan": "Kategorikan ketepatan setiap pernyataan berikut.",
+    "options": [
+      "Asal benda dan Fungsi benda sama-sama paling banyak ditanyakan.",
+      "Tepat 18 orang menanyakan asal benda.",
+      "Usia benda mendapat pertanyaan paling sedikit.",
+      "Semua pengunjung hanya mengajukan satu pertanyaan."
+    ],
+    "categories": [
+      "Sesuai data",
+      "Tidak sesuai data"
+    ],
+    "answers": [
+      "Sesuai data",
+      "Tidak sesuai data",
+      "Sesuai data",
+      "Tidak sesuai data"
+    ],
+    "clue": "Jangan mengubah banyak pertanyaan menjadi banyak orang tanpa informasi tambahan.",
+    "pembahasan": "A sesuai karena dua tema sama-sama memiliki 18 pertanyaan, tertinggi. C sesuai karena 7 adalah jumlah paling sedikit. B tidak dapat dipastikan sebab 18 pertanyaan dapat berasal dari jumlah orang yang berbeda. D tidak didukung karena pengunjung boleh menulis beberapa pertanyaan.",
+    "strategy": "Baca peringkat tema dan pertahankan perbedaan antara satuan pertanyaan dan orang.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel calon bahan siaran sekolah\nBahan | Fakta diperiksa | Izin suara | Durasi\nJejak Mata Air | Ya | Ada | 4 menit\nPasar Pagi | Ya | Belum | 3 menit\nCerita Anyaman | Ya | Ada | 7 menit\nKabar Kebun | Belum | Ada | 4 menit\nCatatan redaksi: slot kali ini paling lama 5 menit. Bahan hanya boleh dipilih jika fakta sudah diperiksa dan izin suara sudah ada. Pemotongan durasi tidak dilakukan pada slot ini.",
+    "pertanyaan": "Rekomendasi manakah yang sepenuhnya memenuhi ketentuan redaksi?",
+    "options": [
+      "Pilih Cerita Anyaman karena izin dan pemeriksaan faktanya lengkap meskipun berdurasi 7 menit.",
+      "Pilih Pasar Pagi karena durasinya paling singkat sehingga izin suara dapat diabaikan.",
+      "Pilih Jejak Mata Air karena lolos pemeriksaan, memiliki izin, dan sesuai batas durasi.",
+      "Pilih Kabar Kebun karena izin suara cukup untuk menggantikan pemeriksaan fakta."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Uji tiga syarat sekaligus dan perhatikan bahwa durasi tidak boleh dipotong.",
+    "pembahasan": "Jejak Mata Air memenuhi seluruh syarat: fakta diperiksa, izin ada, dan durasi empat menit tidak melebihi lima menit. Cerita Anyaman melampaui durasi, Pasar Pagi belum berizin, dan Kabar Kebun belum diperiksa faktanya. Tidak ada catatan yang membolehkan pengabaian syarat.",
+    "strategy": "Buat penyaringan berurutan berdasarkan fakta, izin, lalu batas durasi tanpa mengarang pengecualian.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua penyajian penggunaan layanan baca\nTabel A: pendaftar menurut kegiatan\nMembaca nyaring | 20 anak\nDiskusi buku | 16 anak\n\nDiagram B: kehadiran pada pertemuan pertama\nMembaca nyaring : ■■■\nDiskusi buku : ■■■■\nLegenda: ■ = 4 anak hadir. Kedua kegiatan berlangsung bersamaan sehingga seorang anak hanya dapat hadir di satu kegiatan. Pendaftar belum tentu hadir; diagram hanya mencatat pertemuan pertama.",
+    "pertanyaan": "Ringkasan manakah yang akurat ketika kedua penyajian dipadukan?",
+    "options": [
+      "Membaca nyaring memiliki pendaftar lebih banyak, tetapi Diskusi buku dihadiri lebih banyak anak pada pertemuan pertama.",
+      "Kegiatan dengan pendaftar terbanyak selalu memiliki kehadiran terbanyak pada setiap pertemuan.",
+      "Semua pendaftar Membaca nyaring hadir pada pertemuan pertama.",
+      "Diskusi buku pasti lebih menarik karena kehadirannya lebih banyak."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Bandingkan pendaftar dalam tabel dan kehadiran dalam diagram sebagai dua hal berbeda.",
+    "pembahasan": "Tabel menunjukkan pendaftar Membaca nyaring 20, lebih banyak daripada Diskusi buku 16. Diagram menunjukkan kehadiran Membaca nyaring tiga simbol atau 12 anak, sedangkan Diskusi buku empat simbol atau 16 anak. Data tidak menjelaskan daya tarik kegiatan atau pola setiap pertemuan.",
+    "strategy": "Tetapkan variabel dan waktu setiap penyajian sebelum menyusun ringkasan lintasdata.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel tanggapan atas papan petunjuk baru\nLokasi | Tanggapan masuk | Menyatakan jelas\nGedung timur | 30 | 24\nGedung barat | 20 | 16\nCatatan: tanggapan diberikan secara sukarela. Tidak tersedia data semua pengguna gedung, kemampuan membaca responden, atau keadaan sebelum papan baru dipasang. Kedua gedung menggunakan rancangan papan yang sama.",
+    "pertanyaan": "Redaksi ingin menulis laporan tanpa melampaui bukti. Kalimat manakah yang paling tepat?",
+    "options": [
+      "Papan baru terbukti meningkatkan pemahaman semua pengguna kedua gedung.",
+      "Pengguna gedung timur lebih pandai membaca karena tanggapan jelasnya lebih banyak.",
+      "Papan yang sama menjamin setiap pengguna memberi penilaian yang sama.",
+      "Dalam tanggapan yang terkumpul, penilaian jelas lebih banyak daripada penilaian selain jelas di masing-masing gedung."
+    ],
+    "categories": [],
+    "answers": [
+      "D"
+    ],
+    "clue": "Tanggapan sukarela dan tidak adanya data sebelum pemasangan membatasi simpulan yang boleh dibuat.",
+    "pembahasan": "Di timur, 24 dari 30 tanggapan menyatakan jelas, sehingga sisanya lebih sedikit. Di barat, 16 dari 20 juga melebihi sisanya. D hanya merangkum tanggapan yang ada. Klaim peningkatan, kemampuan membaca, dan jaminan kesamaan penilaian tidak didukung oleh informasi yang tersedia.",
+    "strategy": "Pisahkan deskripsi tanggapan dari klaim perubahan, kemampuan, dan generalisasi ke seluruh pengguna.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel jadwal kelas kunjungan arsip\nSesi | Waktu | Kegiatan\nA | 08.00–08.40 | Mengenali foto lama\nB | 08.40–09.20 | Membaca surat lama\nC | 09.20–10.00 | Menelusuri peta kota\n\nCatatan kunjungan: rombongan kelas VI baru tiba pukul 08.50 dan harus berangkat pulang tepat pukul 10.00. Peserta tidak boleh masuk sesi yang sudah dimulai. Tujuan utama rombongan ialah belajar memakai sumber visual untuk memahami perubahan tempat; foto dan peta termasuk sumber visual.",
+    "pertanyaan": "Saran manakah yang memenuhi aturan waktu sekaligus mendukung tujuan rombongan?",
+    "options": [
+      "Masuk sesi A karena foto lama sesuai tujuan, walaupun sesinya sudah selesai.",
+      "Ikuti sesi C secara utuh karena belum dimulai saat rombongan tiba dan memakai peta kota.",
+      "Masuk sesi B pukul 08.50 karena surat lama selalu lebih penting daripada sumber visual.",
+      "Minta sesi C dilanjutkan setelah pukul 10.00 agar semua kegiatan dapat diikuti."
+    ],
+    "categories": [],
+    "answers": [
+      "B"
+    ],
+    "clue": "Pilih sesi yang belum dimulai saat tiba, selesai sebelum keberangkatan, dan selaras dengan tujuan.",
+    "pembahasan": "Sesi C dimulai pukul 09.20, sesudah rombongan tiba, dan berakhir tepat saat batas keberangkatan. Peta kota juga termasuk sumber visual yang sesuai tujuan. Sesi A sudah selesai dan B sudah dimulai ketika rombongan tiba; memperpanjang C melanggar batas pulang.",
+    "strategy": "Saring berdasarkan waktu yang mungkin diikuti secara utuh, lalu uji relevansi isi kegiatannya.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua catatan perpustakaan selama Oktober\nTabel pengembalian menurut jenis buku\nCerita | 32 kali\nPengetahuan | 24 kali\nPuisi | 12 kali\n\nDiagram buku yang masuk meja perawatan\nCerita : ◆◆\nPengetahuan : ◆◆◆\nPuisi : ◆\nLegenda: ◆ = 2 buku. Catatan: meja perawatan menerima buku dari pengembalian maupun pemeriksaan rak. Kedua catatan tidak menyediakan identitas buku yang sama. Perawatan mencakup sampul longgar dan label lepas, bukan hanya kerusakan halaman.",
+    "pertanyaan": "Pernyataan manakah yang paling dapat dipertanggungjawabkan berdasarkan kedua catatan?",
+    "options": [
+      "Buku Pengetahuan lebih banyak masuk perawatan daripada Cerita, tetapi tidak dapat dipastikan bahwa semuanya berasal dari pengembalian Oktober.",
+      "Semua buku yang dikembalikan pada Oktober pasti masuk meja perawatan.",
+      "Buku Pengetahuan yang masuk perawatan membuktikan peminjamnya paling ceroboh.",
+      "Seluruh perawatan dilakukan karena halaman buku robek saat dipinjam."
+    ],
+    "categories": [],
+    "answers": [
+      "A"
+    ],
+    "clue": "Perhatikan perbedaan satuan dan asal buku pada kedua catatan; jangan menghubungkan tiap kejadian tanpa identitas yang cocok.",
+    "pembahasan": "Pengetahuan memiliki tiga simbol perawatan, melebihi Cerita yang dua. Namun, buku perawatan dapat berasal dari pemeriksaan rak sehingga tidak semuanya dapat dikaitkan dengan pengembalian Oktober. Tidak ada bukti tentang kecerobohan peminjam atau bahwa semua perawatan disebabkan halaman robek.",
+    "strategy": "Gabungkan perbandingan yang sah sambil menjaga batas hubungan antardata yang tidak dapat dilacak.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tabel calon narasumber rubrik Sejarah Kampung\nNarasumber | Pengetahuan utama | Ketersediaan | Izin wawancara\nBu Mirah | Perubahan nama jalan | Sabtu pagi | Ada\nPak Galih | Permainan masa kecil | Jumat sore | Ada\nBu Suri | Perubahan nama jalan | Jumat sore | Belum\nPak Jaya | Resep makanan keluarga | Jumat sore | Ada\nCatatan tim: wawancara hanya dapat dilakukan Jumat sore, izin harus sudah ada, dan edisi ini membahas perubahan nama jalan. Pertemuan daring atau penggantian tema belum diizinkan.",
+    "pertanyaan": "Keputusan manakah yang paling tepat berdasarkan tabel dan seluruh batasan tim?",
+    "options": [
+      "Pilih Bu Mirah karena keahlian yang cocok membuat jadwal tidak perlu diperhatikan.",
+      "Pilih Pak Galih dan tulis seolah ia menjelaskan perubahan nama jalan.",
+      "Belum ada calon yang memenuhi seluruh syarat; tim perlu menyelesaikan kendala sebelum menetapkan narasumber.",
+      "Wawancarai Bu Suri segera karena kesesuaian tema menggantikan kebutuhan izin."
+    ],
+    "categories": [],
+    "answers": [
+      "C"
+    ],
+    "clue": "Jangan memaksa memilih jika setiap calon masih gagal memenuhi sedikitnya satu syarat wajib.",
+    "pembahasan": "Bu Mirah cocok tema dan sudah berizin, tetapi tidak tersedia Jumat sore. Bu Suri cocok tema dan waktu, tetapi belum berizin. Pak Galih dan Pak Jaya cocok waktu serta izin, tetapi pengetahuan utamanya tidak sesuai tema. Jadi, belum ada calon yang lolos seluruh syarat.",
+    "strategy": "Susun irisan tema, waktu, dan izin; akui ketika irisan itu belum memiliki anggota.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab?"
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel laporan kelas tentang buletin digital\nKelas | Siswa di kelas | Siswa yang mengirim tanggapan | Menilai mudah dibaca\nVI A | 30 | 20 | 16\nVI B | 30 | 15 | 12\nCatatan: satu siswa paling banyak mengirim satu tanggapan. Siswa yang tidak mengirim tidak diminta menyatakan penilaian. Tabel tidak mencatat jenis perangkat atau alasan penilaian. Penilaian selain mudah dibaca termasuk seluruh tanggapan lain yang masuk.",
+    "pertanyaan": "Pilih semua pernyataan yang didukung oleh tabel beserta catatannya.",
+    "options": [
+      "Di masing-masing kelas, tanggapan mudah dibaca lebih banyak daripada tanggapan lainnya yang masuk.",
+      "Seluruh siswa yang tidak mengirim tanggapan pasti menilai buletin sulit dibaca.",
+      "VI A memiliki lebih banyak pengirim tanggapan daripada VI B.",
+      "Perbedaan jumlah tanggapan terjadi karena perangkat siswa VI B lebih buruk."
+    ],
+    "categories": [],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "clue": "Bedakan seluruh siswa, pengirim tanggapan, dan bagian pengirim yang memberi penilaian tertentu.",
+    "pembahasan": "VI A memiliki 16 tanggapan mudah dibaca dari 20, sehingga tanggapan lainnya hanya 4. VI B memiliki 12 dari 15, sehingga lainnya 3. A didukung. C didukung oleh 20 pengirim dibandingkan 15. B memberi penilaian kepada siswa yang tidak menjawab, sedangkan D mengarang sebab tentang perangkat yang tidak dicatat.",
+    "strategy": "Gunakan kelompok pembanding yang benar, lalu uji apakah alasan atau penilaian yang disebut benar-benar tersedia.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Tabel hasil pemeriksaan bahan pameran\nBahan | Sumber disebut | Izin gambar | Teks terbaca\nRiwayat Jembatan | Ya | Ada | Ya\nPasar Tempo Dulu | Ya | Belum | Ya\nPeta Perjalanan | Tidak | Ada | Ya\nCerita Dermaga | Ya | Ada | Tidak\n\nAlur keputusan: Semua syarat terpenuhi → Pajang. Ada syarat belum terpenuhi → Perbaiki bagian terkait → Periksa ulang.\nCatatan: syaratnya sumber disebut, izin gambar ada, dan teks terbaca. Bahan tidak boleh dipajang selama menunggu perbaikan.",
+    "pertanyaan": "Pilih semua tindak lanjut yang sesuai dengan tabel, alur, dan catatan pameran.",
+    "options": [
+      "Pajang Pasar Tempo Dulu sambil menunggu izin gambarnya.",
+      "Lengkapi penyebutan sumber pada Peta Perjalanan, lalu periksa ulang sebelum memajangnya.",
+      "Terbitkan Cerita Dermaga tanpa perbaikan karena sumber dan izinnya lengkap.",
+      "Riwayat Jembatan dapat masuk tahap Pajang karena semua syarat telah terpenuhi."
+    ],
+    "categories": [],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "clue": "Alur mewajibkan pemeriksaan ulang setelah perbaikan dan melarang pemajangan sambil menunggu.",
+    "pembahasan": "Peta Perjalanan belum menyebut sumber sehingga B mengikuti perbaikan yang tepat dan pemeriksaan ulang. Riwayat Jembatan memenuhi semua syarat sehingga D benar. Pasar Tempo Dulu belum memiliki izin dan Cerita Dermaga belum terbaca; keduanya tidak boleh melewati perbaikan.",
+    "strategy": "Hubungkan kekurangan pada baris tabel dengan cabang alur serta larangan dalam catatan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Periksa setiap opsi secara terpisah."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua penyajian kegiatan pojok cerita\nTabel jadwal\nSenin | Cerita rakyat | Ruang A\nRabu | Cerita sains | Ruang B\nJumat | Cerita rakyat | Ruang B\n\nDiagram kehadiran\nSenin : ●●●\nRabu : ●●●●\nJumat : ●●\nLegenda: ● = 5 kehadiran anak pada sesi tersebut. Anak yang sama boleh hadir pada beberapa hari. Catatan: belum ada data alasan memilih sesi, jumlah anak yang berbeda, atau pengaruh ruangan terhadap kehadiran.",
+    "pertanyaan": "Kategorikan setiap simpulan berdasarkan dukungan kedua penyajian dan catatannya.",
+    "options": [
+      "Sesi dengan kehadiran paling banyak adalah Cerita sains di Ruang B pada Rabu.",
+      "Ruang B selalu membuat kehadiran lebih banyak daripada Ruang A.",
+      "Seluruh simbol kehadiran dapat langsung dipakai untuk menyatakan jumlah anak yang berbeda.",
+      "Kehadiran Jumat lebih sedikit karena anak-anak tidak menyukai cerita rakyat."
+    ],
+    "categories": [
+      "Didukung",
+      "Tidak didukung"
+    ],
+    "answers": [
+      "Didukung",
+      "Tidak didukung",
+      "Tidak didukung",
+      "Tidak didukung"
+    ],
+    "clue": "Gabungkan identitas sesi dengan puncak diagram, tetapi hindari menyimpulkan jumlah anak unik dan penyebab.",
+    "pembahasan": "Rabu memiliki empat simbol, terbanyak, dan tabel memasangkannya dengan Cerita sains di Ruang B sehingga A didukung. B tidak terbukti, bahkan Jumat di Ruang B lebih sedikit daripada Senin di Ruang A. C mengabaikan kemungkinan anak hadir berulang. D memberi alasan yang tidak dikumpulkan.",
+    "strategy": "Gunakan hari sebagai penghubung kedua penyajian, lalu periksa batas identitas peserta dan sebab-akibat.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  },
+  {
+    "topic": "Membaca tabel dan diagram",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tabel pesanan dan kedatangan paket bacaan\nPaket | Dipesan | Tiba | Lolos pemeriksaan kondisi\nCerita Nusantara | 20 buku | 20 buku | 18 buku\nSains Sekitar | 15 buku | 12 buku | 12 buku\nPuisi Pagi | 10 buku | 10 buku | 10 buku\nCatatan: hanya buku yang lolos pemeriksaan boleh dibagikan. Buku yang belum tiba belum diperiksa. Kekurangan kedatangan tidak otomatis berarti pesanan dibatalkan. Tidak dicatat penyebab buku belum lolos pemeriksaan.",
+    "pertanyaan": "Tentukan apakah setiap pernyataan dapat diterima berdasarkan tabel dan catatan.",
+    "options": [
+      "Semua buku Cerita Nusantara yang tiba sudah boleh dibagikan.",
+      "Seluruh buku Sains Sekitar yang sudah tiba telah lolos pemeriksaan.",
+      "Puisi Pagi sudah tiba lengkap sesuai pesanan dan seluruhnya boleh dibagikan.",
+      "Buku Cerita Nusantara yang belum lolos pasti rusak karena kelalaian pengirim."
+    ],
+    "categories": [
+      "Dapat diterima",
+      "Tidak dapat diterima"
+    ],
+    "answers": [
+      "Tidak dapat diterima",
+      "Dapat diterima",
+      "Dapat diterima",
+      "Tidak dapat diterima"
+    ],
+    "clue": "Pisahkan tahap dipesan, tiba, dan lolos pemeriksaan; jangan menebak penyebab selisihnya.",
+    "pembahasan": "A tidak dapat diterima karena hanya 18 dari 20 buku Cerita Nusantara yang tiba sudah lolos. B dapat diterima karena 12 buku Sains Sekitar yang tiba semuanya lolos, meskipun pesanan belum lengkap. C dapat diterima karena Puisi Pagi dipesan 10, tiba 10, dan lolos 10. D tidak dapat diterima karena penyebab belum lolos tidak dicatat.",
+    "strategy": "Telusuri setiap tahap dalam satu baris dan gunakan aturan pembagian hanya pada kolom lolos pemeriksaan.",
+    "check": "Apakah pilihanmu sesuai judul, satuan, legenda, dan seluruh data yang relevan tanpa menambahkan dugaan penyebab? Nilai setiap pernyataan secara mandiri; jangan menebak pola kategori."
+  }
+]

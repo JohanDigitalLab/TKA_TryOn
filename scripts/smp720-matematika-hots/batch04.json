@@ -1,0 +1,3361 @@
+[
+  {
+    "kode": 1601,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Sinar OB berada di antara OA dan OC pada sudut lurus AOC. Jika ∠AOB=47°, berapa ∠BOC?",
+    "opsi": [
+      "43°",
+      "47°",
+      "133°",
+      "143°"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Sudut berpelurus berjumlah 180°; 180−47=133°.",
+    "auditOpsi": [
+      "Salah: 43 adalah komplemen 47.",
+      "Salah: sudut tidak harus sama.",
+      "Benar: 47+133=180.",
+      "Salah: 47+143=190."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan jumlah sudut lurus secara langsung.",
+    "signature": "garis-pelurus-sinar"
+  },
+  {
+    "kode": 1602,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Garis AB dan CD berpotongan di O. ∠AOC=68°. Sudut yang bertolak belakang dengannya adalah ...",
+    "opsi": [
+      "∠BOD=68°",
+      "∠AOD=68°",
+      "∠BOC=68°",
+      "∠BOD=112°"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Sinar OB berlawanan dengan OA dan OD berlawanan dengan OC; ∠BOD=∠AOC.",
+    "auditOpsi": [
+      "Benar: pasangan bertolak belakang sama besar.",
+      "Salah: AOD berpelurus, besarnya 112°.",
+      "Salah: BOC juga 112°.",
+      "Salah: BOD bukan sudut pelurus AOC."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali pasangan sudut bertolak belakang.",
+    "signature": "garis-bertolak-identifikasi"
+  },
+  {
+    "kode": 1603,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua sudut saling berpenyiku. Salah satunya 32°. Sudut lainnya ...",
+    "opsi": [
+      "148°",
+      "58°",
+      "62°",
+      "122°"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Sudut berpenyiku berjumlah 90° sehingga 90−32=58°.",
+    "auditOpsi": [
+      "Salah: itu pelurus 32°.",
+      "Benar: 32+58=90.",
+      "Salah: jumlahnya 94°.",
+      "Salah: jumlahnya 154°."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung komplemen sebuah sudut.",
+    "signature": "garis-komplemen"
+  },
+  {
+    "kode": 1604,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua garis sejajar dipotong transversal. Sepasang sudut dalam sepihak masing-masing 3x° dan 2x°. Nilai x ...",
+    "opsi": [
+      "18",
+      "30",
+      "36",
+      "60"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Dalam sepihak berjumlah 180°: 5x=180 sehingga x=36.",
+    "auditOpsi": [
+      "Salah: menghasilkan jumlah 90°.",
+      "Salah: menghasilkan jumlah 150°.",
+      "Benar: 108+72=180.",
+      "Salah: menghasilkan jumlah 300°."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan relasi dalam sepihak langsung.",
+    "signature": "garis-sepihak-persamaan"
+  },
+  {
+    "kode": 1605,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Sudut kecil antara jarum jam tepat pukul 03.00 adalah ...",
+    "opsi": [
+      "30°",
+      "60°",
+      "90°",
+      "120°"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Tiga interval jam, masing-masing 30°, menghasilkan 90°.",
+    "auditOpsi": [
+      "Salah: hanya satu interval.",
+      "Salah: hanya dua interval.",
+      "Benar: 3×30=90.",
+      "Salah: empat interval."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; membaca sudut jam pada waktu bulat.",
+    "signature": "garis-jam-tepat"
+  },
+  {
+    "kode": 1606,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Sinar OP membagi ∠AOB=84° menjadi dua sudut sama besar. Besar ∠AOP ...",
+    "opsi": [
+      "42°",
+      "84°",
+      "96°",
+      "168°"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Pembagi sudut membagi 84° menjadi dua bagian 42°.",
+    "auditOpsi": [
+      "Benar: 84/2=42.",
+      "Salah: itu seluruh sudut.",
+      "Salah: itu pelurus sudut awal.",
+      "Salah: menggandakan sudut."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menggunakan definisi pembagi sudut.",
+    "signature": "garis-bisektor-dasar"
+  },
+  {
+    "kode": 1607,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua pasangan besar sudut yang berpelurus.",
+    "opsi": [
+      "65° dan 115°",
+      "90° dan 90°",
+      "40° dan 50°",
+      "120° dan 70°"
+    ],
+    "kunci": [
+      "A",
+      "B"
+    ],
+    "pembahasan": "Pasangan berpelurus memiliki jumlah 180°.",
+    "auditOpsi": [
+      "Benar: jumlah 180°.",
+      "Benar: jumlah 180°.",
+      "Salah: jumlah 90°.",
+      "Salah: jumlah 190°."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; memeriksa definisi sudut berpelurus.",
+    "signature": "garis-pilih-pelurus"
+  },
+  {
+    "kode": 1608,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Dua garis sejajar dipotong transversal. Pilih hubungan yang selalu benar.",
+    "opsi": [
+      "Sudut sehadap sama besar",
+      "Sudut dalam berseberangan sama besar",
+      "Sudut dalam sepihak berjumlah 180°",
+      "Semua sudut yang terbentuk 90°"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Kesejajaran memberi tiga relasi pertama; transversal tidak harus tegak lurus.",
+    "auditOpsi": [
+      "Benar: sifat sehadap.",
+      "Benar: sifat dalam berseberangan.",
+      "Benar: sifat dalam sepihak.",
+      "Salah: transversal boleh miring."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali sifat dasar garis sejajar.",
+    "signature": "garis-sifat-paralel"
+  },
+  {
+    "kode": 1609,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Tentukan Benar/Salah untuk klasifikasi sudut berikut.",
+    "opsi": [
+      "89° adalah sudut lancip",
+      "90° adalah sudut tumpul",
+      "180° adalah sudut lurus",
+      "270° adalah sudut refleks"
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Lancip kurang dari 90°; siku-siku 90°; lurus 180°; refleks antara 180° dan 360°.",
+    "auditOpsi": [
+      "Benar: 0<89<90.",
+      "Salah: 90° siku-siku.",
+      "Benar: definisi sudut lurus.",
+      "Benar: 180<270<360."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; klasifikasi besar sudut langsung.",
+    "signature": "garis-klasifikasi-sudut"
+  },
+  {
+    "kode": 1610,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "AB dan CD berpotongan tegak lurus di O. Nilai kebenaran pernyataan berikut.",
+    "opsi": [
+      "∠AOC=90°",
+      "∠AOD=180°",
+      "OA dan OB berlawanan arah",
+      "∠BOC dan ∠BOD sama besar"
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Dua garis tegak lurus menghasilkan empat sudut siku-siku; A,O,B segaris.",
+    "auditOpsi": [
+      "Benar: definisi tegak lurus.",
+      "Salah: AOD=90°.",
+      "Benar: O di antara A dan B.",
+      "Benar: keduanya 90°."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca konfigurasi dua garis tegak lurus.",
+    "signature": "garis-ortogonal-empat"
+  },
+  {
+    "kode": 1611,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Garis p dan q dipotong t. Dua sudut dalam sepihak terukur 72° dan 108°. Raka menyatakan p sejajar q karena kedua sudut itu sama besar. Penilaian tepat ...",
+    "opsi": [
+      "Kesimpulan benar, alasan salah; jumlahnya 180°",
+      "Kesimpulan salah karena 72≠108",
+      "Kesimpulan benar karena semua sudut sepihak sama",
+      "Data tidak dapat membuktikan kesejajaran"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kebalikan teorema sudut dalam sepihak membuktikan sejajar dari jumlah 180°, bukan kesamaan.",
+    "auditOpsi": [
+      "Benar: 72+108=180 tetapi nilainya berbeda.",
+      "Salah: kesamaan bukan syarat sepihak.",
+      "Salah: sepihak tidak harus sama.",
+      "Salah: pasangan sepihak suplementer mencukupi."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan validitas kesimpulan dengan validitas alasan pembuktian kesejajaran.",
+    "signature": "garis-evaluasi-alasan-sepihak"
+  },
+  {
+    "kode": 1612,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "A,O,B segaris dengan O di antara A dan B. Sinar OC dan OD berada pada sisi yang sama dari AB, berurutan OA,OC,OD,OB. ∠AOC=35° dan ∠BOD=55°. Nia menulis ∠COD=35+55. Evaluasi ...",
+    "opsi": [
+      "Salah, harus 180−35−55=90°",
+      "Benar, karena kedua sudut mengapit COD",
+      "Salah, harus 55−35=20°",
+      "Tidak dapat ditentukan tanpa panjang OA"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tiga sudut berurutan membentuk sudut lurus. Kebetulan 35+55=90 sama dengan hasil benar, tetapi prosedurnya tidak sah secara umum.",
+    "auditOpsi": [
+      "Benar: dekomposisi sudut lurus sah.",
+      "Salah: hasil kebetulan sama tidak membenarkan penjumlahan pengapit.",
+      "Salah: selisih mengabaikan sudut lurus.",
+      "Salah: panjang sinar tidak relevan."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai metode yang menghasilkan jawaban benar secara kebetulan melalui dekomposisi konfigurasi.",
+    "signature": "garis-hasil-kebetulan-prosedur"
+  },
+  {
+    "kode": 1613,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua garis dipotong transversal. Sudut sehadap diberi (2x+15)° dan (3x−10)°. Seorang teknisi mensyaratkan garis sejajar dan sudut tersebut lancip. Pilihan x yang memenuhi kedua syarat ...",
+    "opsi": [
+      "25, karena kedua sudut 65°",
+      "35, karena jumlah sudut 180°",
+      "5, karena selisih koefisien satu",
+      "Tidak ada, karena koefisien berbeda"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kesejajaran memerlukan 2x+15=3x−10 sehingga x=25; sudut 65° lancip.",
+    "auditOpsi": [
+      "Benar: kesamaan dan batas lancip terpenuhi.",
+      "Salah: sudut 85° dan95° tidak sehadap sama.",
+      "Salah: sudut25° dan5° berbeda.",
+      "Salah: ekspresi berbeda dapat bernilai sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Memadukan kebalikan relasi sehadap dengan pemeriksaan batas sudut yang disyaratkan.",
+    "signature": "garis-sehadap-kendala-lancip"
+  },
+  {
+    "kode": 1614,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "p sejajar q, sedangkan r memotong keduanya. Sudut lancip antara r dan p adalah 38°. Dito mengklaim sudut tumpul antara r dan q adalah 52° karena 90−38. Koreksi paling tepat ...",
+    "opsi": [
+      "142°, memakai pelurus sudut sehadap",
+      "52°, sebab garis sejajar tegak lurus",
+      "38°, sebab semua sudut sama",
+      "Tidak ada sudut tumpul"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Sudut lancip di q juga38°, sehingga sudut tumpul142°. Pengurangan dari90 hanya untuk penyiku.",
+    "auditOpsi": [
+      "Benar: 180−38=142.",
+      "Salah: sejajar bukan tegak lurus.",
+      "Salah:38° bukan tumpul.",
+      "Salah: transversal miring menghasilkan pasangan tumpul."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis pemakaian komplemen yang keliru pada rantai kesejajaran dan pelurus.",
+    "signature": "garis-diagnosis-penyiku"
+  },
+  {
+    "kode": 1615,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sinar OA mengarah ke timur. OB diputar 70° berlawanan jarum jam dari OA. OC diputar 40° searah jarum jam dari OA. Rini menghitung sudut kecil BOC sebagai 70−40. Penilaian tepat ...",
+    "opsi": [
+      "Salah, karena kedua sinar di sisi berbeda; sudutnya110°",
+      "Benar, sudutnya30°",
+      "Salah, sudutnya250° sebagai sudut kecil",
+      "Benar hanya jika OB lebih panjang"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Arah OB=70° dan OC=−40°, selisih110°; sudut lainnya250° bukan sudut kecil.",
+    "auditOpsi": [
+      "Benar:70−(−40)=110.",
+      "Salah: pengurangan besar menganggap sisi sama.",
+      "Salah:250° adalah refleks.",
+      "Salah: panjang sinar tidak mengubah sudut."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis arah putaran bertanda sebelum memilih operasi besar sudut.",
+    "signature": "garis-arah-putaran-berbeda"
+  },
+  {
+    "kode": 1616,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua sudut berpelurus berselisih 28°. Siswa menyatakan sudut kecil 28° karena itulah selisihnya. Respons yang membetulkan model ...",
+    "opsi": [
+      "Sudut kecil76° sebab dua kali sudut kecil ditambah28° adalah180°",
+      "Sudut kecil152° sebab180−28=152",
+      "Sudut kecil14° sebab28/2=14",
+      "Sudut kecil90° karena berpelurus selalu sama"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jika kecil a, besar a+28; 2a+28=180 sehingga a=76 dan besar104.",
+    "auditOpsi": [
+      "Benar:76+104=180 dan104−76=28.",
+      "Salah:152° bukan sudut kecil dan pasangannya28° berselisih124°.",
+      "Salah:14° dan166° berselisih152°.",
+      "Salah:selisihnya menjadi0°."
+    ],
+    "level": "C4",
+    "alasanHots": "Membangun relasi jumlah dan selisih untuk membongkar salah tafsir besaran.",
+    "signature": "garis-model-jumlah-selisih"
+  },
+  {
+    "kode": 1617,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada segitiga ABC, ∠A=48° dan ∠B=67°. BC diperpanjang melewati C ke D. Sari menyatakan ∠ACD=65°. Evaluasi ...",
+    "opsi": [
+      "Sari tertukar sudut dalam dan luar; ACD=115°",
+      "Sari benar karena jumlah sudut segitiga180°",
+      "ACD=19° karena67−48",
+      "ACD tidak ditentukan karena CD tidak diketahui"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Sudut dalam C=65°, sedangkan luar ACD=180−65=115°, sama dengan48+67.",
+    "auditOpsi": [
+      "Benar: membedakan interior dan eksterior.",
+      "Salah:65° adalah ACB.",
+      "Salah:selisih tidak menjadi sudut luar.",
+      "Salah:panjang perpanjangan tidak dibutuhkan."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai identifikasi sudut sasaran melalui hubungan segitiga dan perpanjangan garis.",
+    "signature": "garis-segitiga-luar-tertukar"
+  },
+  {
+    "kode": 1618,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tiga garis berbeda melalui O membentuk enam sudut kecil berurutan. Tiga sudut berturutan pada satu sisi suatu garis adalah a,2a,3a. Laporan menyebut semua enam sudut sama. Alasan penolakan terbaik ...",
+    "opsi": [
+      "a=30° sehingga ada sudut30°,60°,90°",
+      "Enam sudut harus masing-masing30°",
+      "Tiga garis selalu membentuk60°",
+      "a=60° sehingga sudut terbesar180°"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Pada setengah putaran a+2a+3a=180 sehingga a30; sudut berlawanan mengulang30,60,90.",
+    "auditOpsi": [
+      "Benar: nilai berbeda menyangkal laporan.",
+      "Salah:enam kali30 hanya180.",
+      "Salah:garis tidak diwajibkan berjarak arah sama.",
+      "Salah:jumlah tiga sudut menjadi360°."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan urutan sudut pada setengah bidang dan simetri sudut berlawanan.",
+    "signature": "garis-tiga-garis-enam-sektor"
+  },
+  {
+    "kode": 1619,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada jam analog pukul03.20, siswa menganggap jarum jam tetap menunjuk3 sehingga sudut kecil30°. Penilaian yang benar ...",
+    "opsi": [
+      "Salah; jarum jam bergerak10°, sehingga sudut20°",
+      "Benar; jarum jam hanya bergerak tiap jam",
+      "Salah; sudut selalu120° pada menit20",
+      "Salah; sudut40° karena jarum jam mundur"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jarum menit120° dari12; jarum jam90+20×0,5=100°; selisih20°.",
+    "auditOpsi": [
+      "Benar: memperhitungkan kedua gerak.",
+      "Salah:jarum jam bergerak kontinu.",
+      "Salah:120° hanya arah jarum menit.",
+      "Salah:jarum jam maju, bukan mundur."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi asumsi model gerak satu jarum yang diabaikan dalam perbandingan arah.",
+    "signature": "garis-jam-gerak-kontinu"
+  },
+  {
+    "kode": 1620,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua garis p dan q masing-masing tegak lurus garis t dalam satu bidang. Aldi menyimpulkan p sejajar q; Beni menyimpulkan p tegak lurus q. Mana evaluasi tepat?",
+    "opsi": [
+      "Aldi benar untuk p dan q yang berbeda",
+      "Beni benar karena sama-sama90°",
+      "Keduanya benar",
+      "Tidak ada hubungan yang dapat disimpulkan"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Dua garis berbeda dalam satu bidang yang tegak lurus garis sama memiliki arah sejajar.",
+    "auditOpsi": [
+      "Benar: sudut sehadap90° menjamin sejajar.",
+      "Salah:arah keduanya sama, bukan berselisih90°.",
+      "Salah:garis berbeda tidak sekaligus sejajar dan tegak lurus.",
+      "Salah:syarat cukup untuk kesejajaran."
+    ],
+    "level": "C5",
+    "alasanHots": "Membandingkan dua inferensi dan memakai syarat sebidang serta garis berbeda.",
+    "signature": "garis-dua-normal-sebidang"
+  },
+  {
+    "kode": 1621,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah robot mula-mula menghadap utara, lalu berputar kanan110° dan kiri35°. Program menyebut arah akhirnya75° ke kiri dari utara. Perbaikan tepat ...",
+    "opsi": [
+      "75° ke kanan dari utara",
+      "145° ke kanan dari utara",
+      "75° ke kiri dari selatan",
+      "35° ke kanan dari utara"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Ambil kanan positif:110−35=75; besar benar tetapi tanda arah pada program salah.",
+    "auditOpsi": [
+      "Benar:resultan75° searah jarum jam.",
+      "Salah:menjumlahkan putaran berlainan arah.",
+      "Salah:arah itu105° ke kanan dari utara.",
+      "Salah:mengabaikan putaran awal."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonsiliasi besar dan orientasi putaran untuk menemukan kesalahan tanda program.",
+    "signature": "garis-robot-tanda-arah"
+  },
+  {
+    "kode": 1622,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sudut dalam sepihak pada dua garis yang dipotong t dilaporkan84° dan95°. Alat ukur dianggap tepat. Inspektur menyatakan garis pasti sejajar karena jumlahnya hampir180°. Evaluasi ...",
+    "opsi": [
+      "Tidak sah;179° bukan180° sehingga garis tidak sejajar",
+      "Sah;selisih1° selalu diabaikan dalam geometri eksak",
+      "Tidak sah;sejajar justru memerlukan jumlah90°",
+      "Sah karena keduanya kurang180°"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Dengan data eksak, syarat sepihak harus tepat180°. Jumlah179° menolak kesejajaran.",
+    "auditOpsi": [
+      "Benar: menggunakan ketepatan asumsi pengukuran.",
+      "Salah:tidak diberi toleransi.",
+      "Salah:syaratnya180°, bukan90°.",
+      "Salah:batas masing-masing tidak cukup."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi klaim pendekatan terhadap syarat teorema eksak dan asumsi alat ukur.",
+    "signature": "garis-eksak-versus-toleransi"
+  },
+  {
+    "kode": 1623,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "p dan q dipotong t. Pilih semua data yang masing-masing cukup membuktikan p sejajar q.",
+    "opsi": [
+      "Sepasang sudut sehadap sama besar",
+      "Sepasang sudut dalam sepihak berjumlah180°",
+      "Sepasang sudut bertolak belakang di satu titik sama besar",
+      "Sepasang sudut dalam berseberangan sama besar"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Tiga kebalikan teorema kesejajaran berlaku. Sudut bertolak belakang selalu sama meski p dan q tidak sejajar.",
+    "auditOpsi": [
+      "Benar:kebalikan sehadap.",
+      "Benar:kebalikan sepihak.",
+      "Salah:tidak menghubungkan dua titik potong.",
+      "Benar:kebalikan berseberangan."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilah syarat cukup lintas dua perpotongan dari identitas lokal yang tidak informatif.",
+    "signature": "garis-syarat-cukup-paralel"
+  },
+  {
+    "kode": 1624,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "OA dan OB berlawanan. OC berada pada satu sisi AB dengan ∠AOC=64°. OD membagi ∠COB sama besar dan berada di dalamnya. Pilih kesimpulan benar.",
+    "opsi": [
+      "∠COB=116°",
+      "∠COD=58°",
+      "∠AOD=122°",
+      "∠AOD=58°"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "COB=180−64=116; setengahnya58; AOD=64+58=122.",
+    "auditOpsi": [
+      "Benar:pelurus64.",
+      "Benar:setengah116.",
+      "Benar:gabungan64 dan58.",
+      "Salah:58 adalah COD atau DOB."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengurai sudut bertingkat untuk membedakan bagian bisektor dan sudut gabungan.",
+    "signature": "garis-bisektor-pelurus-rantai"
+  },
+  {
+    "kode": 1625,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Seorang siswa mengklaim setiap dua sudut yang jumlahnya180° pasti bersebelahan membentuk garis lurus. Pilih semua bantahan yang sah.",
+    "opsi": [
+      "Sudut100° di titik P dan80° di titik Q dapat berjumlah180° tanpa berbagi titik",
+      "Jumlah besar sudut tidak menentukan letak sinarnya",
+      "Dua sudut berpelurus justru berjumlah90°",
+      "Dua sudut siku-siku pada titik berbeda juga menjadi contoh penyangkal"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Suplementer adalah hubungan besar; berpelurus sebagai pasangan bersebelahan memerlukan hubungan posisi tambahan.",
+    "auditOpsi": [
+      "Benar:contoh tanpa titik sudut bersama.",
+      "Benar:informasi metrik tidak menentukan insidensi.",
+      "Salah:berpelurus berjumlah180°.",
+      "Benar:90+90=180 namun tidak bersebelahan."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai implikasi terbalik dengan membangun contoh penyangkal berbasis posisi.",
+    "signature": "garis-suplementer-bukan-posisi"
+  },
+  {
+    "kode": 1626,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "A,B,C adalah tiga titik berbeda. Diketahui ∠ABC=180°. Pilih kesimpulan yang dipaksa data.",
+    "opsi": [
+      "A,B,C segaris",
+      "B berada di antara A dan C",
+      "AB=BC",
+      "Sinar BA dan BC berlawanan"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Sudut lurus pada B berarti BA dan BC berlawanan, jadi B di antara A,C; panjang tidak ditentukan.",
+    "auditOpsi": [
+      "Benar:sinar berlawanan ada pada satu garis.",
+      "Benar:B adalah titik sudut di antara kedua ujung.",
+      "Salah:misalnya AB1 danBC2 tetap mungkin.",
+      "Benar:definisi sudut180°."
+    ],
+    "level": "C4",
+    "alasanHots": "Memisahkan konsekuensi insidensi dan urutan titik dari dugaan kesamaan panjang.",
+    "signature": "garis-sudut-lurus-urutan-titik"
+  },
+  {
+    "kode": 1627,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "p sejajar q dipotong t dengan sudut lancip50°. Tentukan Benar/Salah penalaran berikut.",
+    "opsi": [
+      "Semua sudut tumpul yang terbentuk130°",
+      "Sudut dalam sepihak selalu masing-masing90°",
+      "Ada empat sudut50° pada dua titik potong",
+      "Mengubah jarak p dan q tanpa mengubah arah garis tidak mengubah sudut"
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Di tiap titik potong ada dua sudut50 dan dua130; jarak garis tidak memengaruhi arah.",
+    "auditOpsi": [
+      "Benar:180−50=130.",
+      "Salah:pasangannya50 dan130.",
+      "Benar:dua per titik, totalempat.",
+      "Benar:sudut bergantung arah bukan jarak."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan pola sudut lokal, jumlah lintas titik, dan invariansi terhadap pergeseran.",
+    "signature": "garis-invariansi-jarak"
+  },
+  {
+    "kode": 1628,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Sinar OA,OB,OC berurutan dalam satu sudut AOC yang kurang180°. OB membagi AOC sama besar. Nilai kebenaran kesimpulan berikut.",
+    "opsi": [
+      "∠AOB=∠BOC",
+      "Jika ∠AOC naik20° dan OB tetap pembagi, masing-masing bagian naik10°",
+      "OA harus tegak lurus OC",
+      "Kesamaan OA dan OC sebagai panjang ruas diperlukan untuk pembagian sudut"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "pembahasan": "Bisektor mengatur besar arah, bukan panjang; setengah perubahan total diterima setiap bagian.",
+    "auditOpsi": [
+      "Benar:definisi bisektor.",
+      "Benar:20/2=10.",
+      "Salah:misalnya AOC60°.",
+      "Salah:sinar tidak mempunyai panjang terbatas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis perubahan dan memilah syarat sudut dari panjang yang tidak relevan.",
+    "signature": "garis-bisektor-perubahan"
+  },
+  {
+    "kode": 1629,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Segitiga ABC mempunyai ∠A=∠B. Sisi AB diperpanjang melewati B ke D. Tentukan validitas klaim.",
+    "opsi": [
+      "∠CBD=180°−∠ABC",
+      "∠CBD=∠A+∠C",
+      "∠CBD pasti dua kali∠A",
+      "Jika ∠C=40°, maka ∠CBD=110°"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Sudut luar B adalah A+C; jika C40 maka A=B70 dan luar110. Dua kali A tidak wajib.",
+    "auditOpsi": [
+      "Benar:BA danBD berlawanan.",
+      "Benar:teorema sudut luar.",
+      "Salah:contoh A70,C40 menghasilkan110 bukan140.",
+      "Benar:(180−40)/2=70 lalu180−70=110."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji pernyataan umum menggunakan relasi sudut dan contoh penyangkal terikat.",
+    "signature": "garis-segitiga-sama-kaki-luar"
+  },
+  {
+    "kode": 1630,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dua garis berbeda dalam bidang dipotong transversal. Satu pasang sudut sehadap adalah x° dan (180−x)°, dengan0<x<180. Tentukan Benar/Salah.",
+    "opsi": [
+      "Garis sejajar tepat ketika x=90",
+      "Untuk x=60 kedua garis pasti tidak sejajar",
+      "Kedua sudut selalu berjumlah180 sehingga garis selalu sejajar",
+      "Jika sejajar maka transversal tegak lurus keduanya"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Sehadap harus sama: x=180−x menghasilkan90. Jumlah180 saja pada pasangan sehadap bukan kriteria umum.",
+    "auditOpsi": [
+      "Benar:persamaan memberi90.",
+      "Benar:60≠120.",
+      "Salah:tercampur dengan kriteria dalam sepihak.",
+      "Benar:kedua sudut sehadap90°."
+    ],
+    "level": "C4",
+    "alasanHots": "Menentukan kasus khusus ketika dua relasi sudut berbeda berimpit dan menguji generalisasi.",
+    "signature": "garis-sehadap-suplementer-kasus"
+  },
+  {
+    "kode": 1631,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua garis p dan q dipotong t. Sudut dalam sepihak berturut-turut(3x+10)° dan(5x−6)°. Laporan menetapkan p sejajar q dan kedua sudut lancip. Evaluasi paling lengkap ...",
+    "opsi": [
+      "Mustahil: kesejajaran memberi x22 sehingga sudut76° dan104°",
+      "Mungkin: x22 membuat keduanya lancip",
+      "Mustahil karena sudut sepihak harus sama",
+      "Mungkin: x2 membuat keduanya lancip dan sejajar"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jumlah180 memberi8x+4=180,x22. Satu sudut104° tumpul, jadi dua syarat tidak konsisten.",
+    "auditOpsi": [
+      "Benar:menunjukkan konflik syarat konkret.",
+      "Salah:104° bukan lancip.",
+      "Salah:sepihak boleh berbeda.",
+      "Salah:x2 memberi16° dan4°, jumlah20°."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji konsistensi sistem syarat dan menolak kesimpulan melalui kontradiksi sudut.",
+    "signature": "garis-konflik-dua-lancip"
+  },
+  {
+    "kode": 1632,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "A,O,B segaris. Sinar OC ada di satu sisi AB dengan ∠AOC=θ,0<θ<180. OP membagi AOC, OQ membagi COB, keduanya di sisi yang sama tersebut. Seorang siswa menduga ∠POQ berubah jika θ berubah. Evaluasi ...",
+    "opsi": [
+      "Salah; POQ selalu90° karena setengah jumlah sudut pelurus",
+      "Benar; POQ=θ/2",
+      "Benar; POQ=180−θ",
+      "Salah; POQ selalu180°"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "POQ=POC+COQ=θ/2+(180−θ)/2=90. Ketergantungan padaθ saling hapus.",
+    "auditOpsi": [
+      "Benar:invarian90° untuk seluruh rentang.",
+      "Salah:hanya POC yangθ/2.",
+      "Salah:itu COB.",
+      "Salah:bisektor tidak berlawanan."
+    ],
+    "level": "C5",
+    "alasanHots": "Membuktikan invariansi terhadap parameter melalui dekomposisi dua pembagi sudut berpelurus.",
+    "signature": "garis-invarian-dua-bisektor"
+  },
+  {
+    "kode": 1633,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Robot menempuh batas segitiga cembung searah jarum jam, menghadap sepanjang sisi berikutnya sesudah tiap belokan. Dua putaran luar kanan adalah110° dan125°. Programmer memasukkan putaran ketiga sebagai180−110−125. Koreksi logis ...",
+    "opsi": [
+      "Gunakan360−110−125=125° karena total putaran satu putaran penuh",
+      "Gunakan55° karena jumlah sudut dalam180°",
+      "Gunakan−55° sehingga robot berbelok kiri",
+      "Gunakan235° agar sama dengan jumlah dua putaran"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Total putaran luar untuk lintasan cembung tertutup360°. Sudut dalam terkait70°,55°,55°, sehingga luar ketiga125°.",
+    "auditOpsi": [
+      "Benar:menjaga penutupan arah.",
+      "Salah:55° adalah sudut dalam ketiga.",
+      "Salah:memakai jumlah dalam pada belokan luar.",
+      "Salah:total menjadi470°."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi model navigasi dengan membedakan sudut dalam dan total perubahan arah lintasan tertutup.",
+    "signature": "garis-total-putaran-lintasan"
+  },
+  {
+    "kode": 1634,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua garis sejajar horizontal dipotong ruas miring AB, A pada garis atas dan B pada garis bawah, dengan B di kanan A. Sinar mendatar dari A ke kanan membentuk sudut35° dengan AB. Di B dibuat BC dalam pita di antara garis, menuju kiri-atas, dengan ∠ABC=20°; BC lebih mendatar daripada BA. Sudut lancip BC terhadap garis bawah ...",
+    "opsi": [
+      "15°, karena arah kiri-atas BA35° di atas arah kiri dikurangi20°",
+      "55°, karena selalu menjumlah35 dan20",
+      "145°, karena pelurus35",
+      "Tidak dapat ditentukan tanpa panjang AB"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "BA mengarah35° di atas arah kiri. Karena BC lebih mendatar dan berada dalam pita, arah BC15° di atas kiri.",
+    "auditOpsi": [
+      "Benar:35−20=15 dengan cabang arah ditentukan.",
+      "Salah:55° memberi BC lebih curam, melanggar syarat.",
+      "Salah:145° bukan sudut lancip.",
+      "Salah:arah cukup, panjang tidak diperlukan."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih cabang konfigurasi sudut menggunakan posisi pita dan syarat kemiringan agar tidak ambigu.",
+    "signature": "garis-zigzag-cabang-arah"
+  },
+  {
+    "kode": 1635,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dalam segitiga ABC, pembagi sudut dalam B dan C bertemu di I. Raka mengklaim ∠BIC=∠A/2 karena telah membagi dua sudut. Bukti koreksi yang tepat ...",
+    "opsi": [
+      "Pada BIC, jumlah dua sudut di B,C=(180−A)/2; maka BIC=90+A/2",
+      "BIC=A karena dua pembagian saling meniadakan",
+      "BIC=90−A/2 karena sudut I lancip",
+      "BIC tidak bergantung pada A dan selalu90"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "∠IBC=B/2 dan∠ICB=C/2; ∠BIC=180−(B+C)/2=90+A/2.",
+    "auditOpsi": [
+      "Benar:menjumlahkan sudut pada segitiga BIC.",
+      "Salah:tidak ada prinsip saling meniadakan demikian.",
+      "Salah:BIC justru lebih90 karena A positif.",
+      "Salah:ada suku A/2."
+    ],
+    "level": "C5",
+    "alasanHots": "Merekonstruksi bukti lintas dua segitiga untuk mengoreksi generalisasi pembagian sudut.",
+    "signature": "garis-pusat-dalam-bukti"
+  },
+  {
+    "kode": 1636,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tiga garis berbeda p,q,r sebidang. p sejajar q. Garis t memotong semuanya. Sudut sehadap pada p dan r berturut-turut(2x+20)° dan(4x−30)°. Klaim r sejajar q hanya sah untuk nilai x tertentu. Mana argumen lengkap?",
+    "opsi": [
+      "x25; sehadap70° membuktikan r sejajar p, lalu transitif dengan q",
+      "x5; sudut30° dan−10° membuktikan sejajar",
+      "Semua x; karena p sejajar q otomatis r sejajar",
+      "x35; sudut90° dan110° sama-sama tidak lancip"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Agar r sejajar p,2x+20=4x−30 menghasilkan25 dan sudut70. Kesejajaran transitif pada garis sebidang.",
+    "auditOpsi": [
+      "Benar:syarat sudut dan transitivitas dipenuhi.",
+      "Salah:selain berbeda,−10° tidak sah.",
+      "Salah:r tidak otomatis berarah sama.",
+      "Salah:90≠110 sehingga tidak sehadap sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan kebalikan teorema sehadap dan transitivitas sambil memeriksa admissibilitas sudut.",
+    "signature": "garis-transitivitas-bersyarat"
+  },
+  {
+    "kode": 1637,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Dua sudut positif α dan β berjumlah180°. Pembagi internalnya akan tegak lurus jika kedua sudut bersebelahan membentuk garis lurus. Pilih pernyataan sah untuk mengevaluasi klaim tanpa syarat posisi itu.",
+    "opsi": [
+      "Jumlah180° saja tidak cukup menentukan arah dua pembagi",
+      "Dua sudut90° pada titik berbeda dapat memiliki pembagi sejajar",
+      "Jika bersebelahan berpelurus, sudut antarpembagi90°",
+      "Untuk semua penempatan pembagi pasti berpotongan90°"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Besar sudut tidak mengatur orientasi absolut. Contoh dua sudut siku-siku berorientasi sama di titik berbeda memiliki bisektor sejajar.",
+    "auditOpsi": [
+      "Benar:posisi diperlukan.",
+      "Benar:translasi mempertahankan arah bisektor.",
+      "Benar:setengah180=90.",
+      "Salah:contoh pembagi sejajar menyangkalnya."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji batas berlakunya teorema dengan membedakan syarat metrik dan konfigurasi geometris.",
+    "signature": "garis-bisektor-syarat-posisi"
+  },
+  {
+    "kode": 1638,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Sebuah sudut θ memenuhi0<θ<90. Pelurusnya P dan penyikunya Q. Pilih semua hubungan yang benar untuk setiap θ.",
+    "opsi": [
+      "P−Q=90°",
+      "P selalu lebih dari dua kali Q",
+      "P+Q=270°−2θ",
+      "P/Q selalu2"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "P=180−θ,Q=90−θ. Selisih90; P−2Q=θ>0; jumlah270−2θ; rasio tidak konstan.",
+    "auditOpsi": [
+      "Benar:sukuθ hilang.",
+      "Benar:selisih P dengan2Q adalahθ positif.",
+      "Benar:menjumlahkan kedua ekspresi.",
+      "Salah:θ30 memberi150/60=2,5."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan identitas dan ketaksamaan universal lalu menolak rasio konstan dengan contoh.",
+    "signature": "garis-pelurus-penyiku-universal"
+  },
+  {
+    "kode": 1639,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Pada segitiga ABC, sudut luar di A,B,C masing-masing dipilih sebagai pelurus sudut dalam. Tentukan validitas klaim.",
+    "opsi": [
+      "Jumlah ketiga sudut luar360°",
+      "Ketiganya dapat sekaligus lancip",
+      "Jika dua sudut luar120° dan135°, sudut dalam ketiga75°",
+      "Jika satu sudut luar90°, dua lainnya berjumlah270°"
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Total luar540−180=360. Ketiganya lancip akan berjumlah kurang270. Luar ketiga105 sehingga dalam75.",
+    "auditOpsi": [
+      "Benar:3×180−180=360.",
+      "Salah:bertentangan jumlah360.",
+      "Benar:180−(360−120−135)=75.",
+      "Benar:360−90=270."
+    ],
+    "level": "C4",
+    "alasanHots": "Memeriksa kemungkinan global dan konsistensi data dengan invarian jumlah sudut luar.",
+    "signature": "garis-luar-konsistensi-global"
+  },
+  {
+    "kode": 1640,
+    "topik": "Sudut dan garis",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Dua garis berbeda p dan q dalam bidang dipotong t. Sudut dalam sepihak adalah a dan b. Seorang siswa memakai syarat a=b untuk menyatakan sejajar. Nilai klaim berikut.",
+    "opsi": [
+      "Syarat a=b saja belum cukup",
+      "Jika ditambah a+b=180°, maka a=b=90°",
+      "Jika a=b=80°, garis tidak sejajar",
+      "Jika a=b, t pasti tegak lurus p dan q meskipun a+b tidak diketahui"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Kesejajaran memerlukan suplementer. Kesamaan hanya mencukupi dalam kasus khusus keduanya90.",
+    "auditOpsi": [
+      "Benar:contoh80 dan80 gagal suplementer.",
+      "Benar:2a=180.",
+      "Benar:jumlah160 bukan180.",
+      "Salah:kesamaan80 tidak memberi tegak lurus."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi syarat yang tidak cukup dan menentukan tambahan yang membuatnya valid.",
+    "signature": "garis-kesamaan-sepihak-batas"
+  },
+  {
+    "kode": 1641,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Segitiga siku-siku memiliki kaki6 cm dan8 cm. Sisi miringnya ...",
+    "opsi": [
+      "10 cm",
+      "14 cm",
+      "7 cm",
+      "√28 cm"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Sisi miring√(36+64)=10 cm.",
+    "auditOpsi": [
+      "Benar:10²=100.",
+      "Salah:menjumlah panjang kaki.",
+      "Salah:49 bukan100.",
+      "Salah:selisih kuadrat bukan sisi miring."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penerapan langsung teorema Pythagoras.",
+    "signature": "pyth-kaki-dasar"
+  },
+  {
+    "kode": 1642,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Segitiga ABC siku-siku di B. AB=5 cm dan AC=13 cm. BC ...",
+    "opsi": [
+      "8 cm",
+      "12 cm",
+      "18 cm",
+      "√194 cm"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "AC sisi miring, BC²=169−25=144 sehingga BC12.",
+    "auditOpsi": [
+      "Salah:13−5 bukan panjang kaki.",
+      "Benar:25+144=169.",
+      "Salah:lebih panjang dari sisi miring.",
+      "Salah:menjumlah bukan mengurangi kuadrat."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; mencari satu kaki dari sisi miring.",
+    "signature": "pyth-kaki-hilang"
+  },
+  {
+    "kode": 1643,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Diagonal persegi dengan sisi7 cm adalah ...",
+    "opsi": [
+      "14 cm",
+      "49 cm",
+      "7√2 cm",
+      "√14 cm"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Diagonal²=7²+7²=98 sehingga diagonal7√2.",
+    "auditOpsi": [
+      "Salah:jumlah sisi bukan diagonal.",
+      "Salah:49 luas, bukan panjang.",
+      "Benar:(7√2)²=98.",
+      "Salah:14 bukan jumlah kuadrat."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung diagonal persegi langsung.",
+    "signature": "pyth-diagonal-persegi"
+  },
+  {
+    "kode": 1644,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Persegi panjang bersisi9 m dan12 m memiliki diagonal ...",
+    "opsi": [
+      "21 m",
+      "15 m",
+      "3 m",
+      "√63 m"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Diagonal√(81+144)=15 m.",
+    "auditOpsi": [
+      "Salah:itu jumlah sisi.",
+      "Benar:225=15².",
+      "Salah:itu selisih sisi.",
+      "Salah:selisih kuadrat tidak dipakai."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; penggunaan langsung diagonal persegi panjang.",
+    "signature": "pyth-diagonal-persegipanjang"
+  },
+  {
+    "kode": 1645,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Titik P=(1,2) dan Q=(4,6) pada bidang koordinat bersatuan cm. Jarak PQ ...",
+    "opsi": [
+      "3 cm",
+      "4 cm",
+      "5 cm",
+      "7 cm"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "Selisih koordinat3 dan4; jarak√(9+16)=5.",
+    "auditOpsi": [
+      "Salah:hanya selisih mendatar.",
+      "Salah:hanya selisih tegak.",
+      "Benar:segitiga3-4-5.",
+      "Salah:panjang lintasan siku-siku bukan jarak langsung."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung jarak dua titik langsung.",
+    "signature": "pyth-jarak-koordinat"
+  },
+  {
+    "kode": 1646,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Manakah tiga panjang sisi yang membentuk segitiga siku-siku?",
+    "opsi": [
+      "4,5,6",
+      "7,8,9",
+      "8,15,17",
+      "5,6,10"
+    ],
+    "kunci": [
+      "C"
+    ],
+    "pembahasan": "8²+15²=64+225=289=17².",
+    "auditOpsi": [
+      "Salah:16+25≠36.",
+      "Salah:49+64≠81.",
+      "Benar:64+225=289.",
+      "Salah:25+36≠100."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali tripel Pythagoras.",
+    "signature": "pyth-tripel-identifikasi"
+  },
+  {
+    "kode": 1647,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua tripel Pythagoras berikut.",
+    "opsi": [
+      "3,4,5",
+      "5,12,13",
+      "6,8,10",
+      "4,6,8"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Kuadrat dua sisi pendek pada tiga pilihan pertama menjumlah kuadrat sisi terpanjang.",
+    "auditOpsi": [
+      "Benar:9+16=25.",
+      "Benar:25+144=169.",
+      "Benar:36+64=100.",
+      "Salah:16+36=52 bukan64."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; pemeriksaan identitas kuadrat langsung.",
+    "signature": "pyth-pilih-tripel"
+  },
+  {
+    "kode": 1648,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "ABC siku-siku di A. Pilih persamaan yang benar.",
+    "opsi": [
+      "BC²=AB²+AC²",
+      "AB²=BC²−AC²",
+      "AC²=AB²+BC²",
+      "AC²=BC²−AB²"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "BC berhadapan dengan sudut siku-siku, sehingga menjadi sisi miring.",
+    "auditOpsi": [
+      "Benar:rumus pokok.",
+      "Benar:penataan ulang rumus.",
+      "Salah:AC bukan sisi miring.",
+      "Benar:penataan ulang untuk AC."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali persamaan dasar dan bentuk setaranya.",
+    "signature": "pyth-persamaan-sisi"
+  },
+  {
+    "kode": 1649,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Nilai Benar/Salah sifat segitiga siku-siku berikut.",
+    "opsi": [
+      "Sisi miring berhadapan dengan sudut90°",
+      "Sisi miring adalah sisi terpendek",
+      "Dua kaki saling tegak lurus",
+      "Jumlah kuadrat kaki sama dengan kuadrat sisi miring"
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Sisi miring paling panjang dan kedua kaki mengapit sudut siku-siku.",
+    "auditOpsi": [
+      "Benar:definisi sisi miring.",
+      "Salah:sisi miring paling panjang.",
+      "Benar:kaki mengapit90°.",
+      "Benar:teorema Pythagoras."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; pengenalan sifat segitiga siku-siku.",
+    "signature": "pyth-sifat-dasar"
+  },
+  {
+    "kode": 1650,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Segitiga memiliki kaki9 cm dan12 cm serta sisi miring15 cm. Tentukan Benar/Salah.",
+    "opsi": [
+      "9²+12²=15²",
+      "Kelilingnya36 cm",
+      "Luasnya108 cm²",
+      "Sisi terpanjang15 cm"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "81+144=225; keliling36; luas setengah9×12=54.",
+    "auditOpsi": [
+      "Benar:225=225.",
+      "Benar:9+12+15=36.",
+      "Salah:luas54 bukan108.",
+      "Benar:15 lebih dari9 dan12."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung besaran langsung dari data lengkap.",
+    "signature": "pyth-luas-keliling-dasar"
+  },
+  {
+    "kode": 1651,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tangga13 m bersandar pada dinding vertikal, kaki5 m dari dinding. Agar ujung mencapai12 m, Arif menyatakan tangga harus dipanjangkan karena13−5=8. Evaluasi ...",
+    "opsi": [
+      "Tidak perlu; tinggi√(13²−5²)=12 m",
+      "Perlu tambahan4 m karena12−8=4",
+      "Tidak perlu karena13+5=18",
+      "Tidak dapat dinilai tanpa sudut tangga"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Dinding dan lantai tegak lurus; tangga sisi miring. Model selisih panjang salah, konfigurasi5-12-13 sudah memenuhi target.",
+    "auditOpsi": [
+      "Benar:169−25=144.",
+      "Salah:berdasar model linear keliru.",
+      "Salah:penjumlahan tidak menunjukkan tinggi.",
+      "Salah:dua sisi dan sudut siku-siku cukup."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis model linear keliru dan mengevaluasi kebutuhan perubahan desain.",
+    "signature": "pyth-tangga-model-linear"
+  },
+  {
+    "kode": 1652,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua rute dari A ke C: lewat B dengan AB=8 km ke timur dan BC=6 km ke utara, atau jalan lurus AC. Biaya jalan lurus Rp12 juta/km, rute lewat B Rp8 juta/km. Pilih rekomendasi biaya pembangunan lebih murah.",
+    "opsi": [
+      "Lewat B,112 juta dibanding lurus120 juta",
+      "Lurus, karena selalu lebih pendek maka pasti lebih murah",
+      "Lewat B, karena panjangnya10 km",
+      "Biayanya sama karena ujung sama"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "AC10 km, rute B14 km. Biaya120 dan112 juta; rute lebih panjang justru lebih murah.",
+    "auditOpsi": [
+      "Benar:14×8=112 dan10×12=120.",
+      "Salah:tarif berbeda membatalkan inferensi.",
+      "Salah:10 adalah panjang lurus.",
+      "Salah:tarif dan panjang berbeda."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan tujuan biaya dengan jarak dan menolak asumsi rute terpendek selalu termurah.",
+    "signature": "pyth-rute-biaya-beda"
+  },
+  {
+    "kode": 1653,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Bingkai segitiga bersisi7,24,25 cm diklaim siku-siku. Pemeriksa memakai7+24>25 sebagai bukti. Penilaian ...",
+    "opsi": [
+      "Kesimpulan benar tetapi bukti hanya menjamin segitiga; gunakan49+576=625",
+      "Kesimpulan salah karena7+24 bukan25",
+      "Bukti benar karena semua segitiga siku-siku memenuhi ketaksamaan",
+      "Data tidak cukup karena sudut belum diukur"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Ketaksamaan segitiga tidak membuktikan sudut siku-siku. Kebalikan Pythagoras membuktikannya.",
+    "auditOpsi": [
+      "Benar:membedakan eksistensi dan klasifikasi.",
+      "Salah:jumlah kaki tidak harus sama sisi miring.",
+      "Salah:syarat perlu tidak otomatis cukup.",
+      "Salah:tiga sisi cukup lewat kebalikan teorema."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai perbedaan syarat perlu dan syarat cukup dalam pembuktian geometri.",
+    "signature": "pyth-bukti-ketaksamaan-tidak-cukup"
+  },
+  {
+    "kode": 1654,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pintu persegi panjang lebar90 cm tinggi120 cm. Batang lurus panjang151 cm harus melewati bidang pintu dengan seluruh batang berada pada bidang itu saat melintas. Klaim batang muat karena151<90+120. Evaluasi ...",
+    "opsi": [
+      "Tidak muat; bentang maksimum diagonal150 cm",
+      "Muat karena keliling420 cm",
+      "Muat karena151<210",
+      "Tidak muat karena lebih tinggi dari120 saja"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Segmen terpanjang dalam persegi panjang adalah diagonal√(90²+120²)=150.151 melebihinya.",
+    "auditOpsi": [
+      "Benar:batas diagonal relevan.",
+      "Salah:keliling bukan bentang lurus.",
+      "Salah:jumlah sisi bukan bentang.",
+      "Salah:batang di atas120 bisa muat secara diagonal; alasan tidak cukup."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih batas geometris yang tepat untuk mengevaluasi kelayakan dengan syarat bidang eksplisit.",
+    "signature": "pyth-batang-bidang-pintu"
+  },
+  {
+    "kode": 1655,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Kapal bergerak9 km ke timur lalu12 km ke utara. Kapten menyebut jarak ke titik awal21 km dan panjang lintasan15 km. Koreksi ...",
+    "opsi": [
+      "Keduanya tertukar: jarak15 km, lintasan21 km",
+      "Keduanya21 km",
+      "Keduanya15 km",
+      "Jarak3 km, lintasan21 km"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Lintasan menambah9+12=21; perpindahan lurus√(81+144)=15.",
+    "auditOpsi": [
+      "Benar:memisahkan lintasan dan jarak langsung.",
+      "Salah:jarak langsung bukan21.",
+      "Salah:lintasan bukan15.",
+      "Salah:selisih sisi tidak menjadi perpindahan tegak lurus."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis dua ukuran perjalanan yang tertukar dalam laporan.",
+    "signature": "pyth-lintasan-perpindahan"
+  },
+  {
+    "kode": 1656,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Sebuah segitiga bersisi6,8,11 cm. Siswa menamainya siku-siku karena dua sisi pertama mirip tripel6-8-10. Penilaian benar ...",
+    "opsi": [
+      "Tumpul, sebab11²>6²+8²",
+      "Siku-siku, sebab6 dan8 sudah menentukan nama",
+      "Lancip, sebab11<6+8",
+      "Tidak membentuk segitiga"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "6+8>11 sehingga segitiga ada.121>100 berarti sudut di depan11 tumpul.",
+    "auditOpsi": [
+      "Benar:perbandingan kuadrat mengklasifikasi.",
+      "Salah:sisi ketiga juga harus cocok.",
+      "Salah:ketaksamaan segitiga bukan kriteria lancip.",
+      "Salah:semua ketaksamaan segitiga terpenuhi."
+    ],
+    "level": "C4",
+    "alasanHots": "Memeriksa eksistensi dan klasifikasi secara terpisah untuk menolak kemiripan pola angka.",
+    "signature": "pyth-klasifikasi-tumpul"
+  },
+  {
+    "kode": 1657,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua tiang vertikal setinggi5 m dan14 m berdiri pada tanah datar dengan kaki berjarak12 m. Kabel menghubungkan puncaknya. Rani memakai tinggi19 m sebagai kaki segitiga. Koreksi ...",
+    "opsi": [
+      "Gunakan selisih tinggi9 m; kabel15 m",
+      "Gunakan jumlah tinggi19 m; kabel√505 m",
+      "Gunakan14 m saja; kabel√340 m",
+      "Kabel12 m karena kaki tiang berjarak12 m"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Puncak-puncak berbeda tinggi9 dan berbeda mendatar12, sehingga kabel√(81+144)=15.",
+    "auditOpsi": [
+      "Benar:memilih komponen perpindahan antarpuncak.",
+      "Salah:jumlah tinggi bukan selisih vertikal.",
+      "Salah:menganggap puncak pertama di tanah.",
+      "Salah:kabel miring lebih panjang12."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis pemilihan komponen vertikal pada konfigurasi dua objek berbeda tinggi.",
+    "signature": "pyth-kabel-dua-puncak"
+  },
+  {
+    "kode": 1658,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Segitiga sama kaki memiliki sisi sama13 cm dan alas10 cm. Siswa menghitung tinggi√(13²−10²). Evaluasi ...",
+    "opsi": [
+      "Salah; tinggi membagi alas menjadi5 cm, sehingga tingginya12 cm",
+      "Benar; tinggi√69 cm",
+      "Salah; tinggi13−10=3 cm",
+      "Tidak dapat ditentukan tanpa sudut puncak"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tinggi dari puncak segitiga sama kaki juga median; kaki mendatar setengah alas5, tinggi√144=12.",
+    "auditOpsi": [
+      "Benar:memakai simetri untuk memilih setengah alas.",
+      "Salah:10 bukan kaki segitiga kecil.",
+      "Salah:panjang tidak dikurang linear.",
+      "Salah:tiga sisi cukup menentukan tinggi."
+    ],
+    "level": "C5",
+    "alasanHots": "Memilih subsegitiga yang benar melalui sifat simetri sebelum mengevaluasi rumus.",
+    "signature": "pyth-sama-kaki-setengah-alas"
+  },
+  {
+    "kode": 1659,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Layar persegi panjang memiliki diagonal25 inci dan lebar20 inci. Dua usul tinggi ialah15 inci dan5 inci. Mana argumen pemilihan yang sah?",
+    "opsi": [
+      "15, sebab20²+15²=25²;5 hanya selisih panjang",
+      "5, sebab25−20=5",
+      "15, sebab25+20=45 dan45/3=15",
+      "Keduanya mungkin tergantung kemiringan layar"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Lebar dan tinggi tegak lurus. Kuadrat tinggi625−400=225; posisi layar di ruang tidak mengubah dimensinya.",
+    "auditOpsi": [
+      "Benar:identitas kuadrat memenuhi.",
+      "Salah:selisih bukan tinggi.",
+      "Salah:hasil benar tetapi alasan rata-rata tak relevan.",
+      "Salah:dimensi ditetapkan dua data."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan jawaban numerik benar dari justifikasi yang sah di antara prosedur bersaing.",
+    "signature": "pyth-layar-justifikasi"
+  },
+  {
+    "kode": 1660,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Taman persegi bersisi10 m. Jalan diagonal dipilih daripada dua sisi berurutan. Panitia mengklaim penghematan tepat10 m. Evaluasi ...",
+    "opsi": [
+      "Salah; hemat20−10√2 m, antara5 dan6 m",
+      "Benar; diagonal sama dengan satu sisi",
+      "Salah; hemat10√2 m",
+      "Salah; tidak ada penghematan"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jalan tepi20; diagonal10√2≈14,14; hemat≈5,86.",
+    "auditOpsi": [
+      "Benar:selisih dua rute sekitar5,86.",
+      "Salah:diagonal lebih panjang sisi.",
+      "Salah:itu panjang diagonal bukan selisih.",
+      "Salah:14,14<20."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi klaim penghematan dengan membedakan jarak baru dan selisih rute serta batas hasil.",
+    "signature": "pyth-hemat-diagonal-batas"
+  },
+  {
+    "kode": 1661,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada bidang koordinat, A=(0,0),B=(6,0),C=(2,4). Siswa menganggap ABC siku-siku di C karena C berada di atas AB. Penilaian ...",
+    "opsi": [
+      "Salah; AC²20,BC²32,AB²36 tidak memenuhi Pythagoras",
+      "Benar; setiap titik di atas AB memberi sudut siku-siku",
+      "Benar;6²=2²+4²",
+      "Salah; ketiga titik segaris"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "AC²=2²+4²=20;BC²=4²+4²=32. Sisi terpanjang AB²36<52 sehingga segitiga lancip.",
+    "auditOpsi": [
+      "Benar:20+32≠36.",
+      "Salah:posisi di atas bukan syarat siku-siku.",
+      "Salah: kuadrat AB adalah36, sedangkan2²+4² hanya20.",
+      "Salah:C memiliki ordinat4 sedangkan AB pada0."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji klaim visual dengan tiga jarak kuadrat tanpa bergantung gambar.",
+    "signature": "pyth-koordinat-uji-visual"
+  },
+  {
+    "kode": 1662,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Tangga panjang10 m mula-mula berkaki6 m dari dinding vertikal. Kaki digeser menjauh menjadi8 m. Siswa menyatakan ujung naik2 m mengikuti pertambahan jarak kaki. Evaluasi ...",
+    "opsi": [
+      "Salah; tinggi turun dari8 ke6 m",
+      "Benar; tinggi berubah dari8 ke10 m",
+      "Salah; tinggi tetap8 m",
+      "Benar; kedua perubahan selalu searah"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tinggi awal√(100−36)=8, akhir√(100−64)=6; sisi miring tetap membuat tinggi menurun saat jarak kaki naik.",
+    "auditOpsi": [
+      "Benar:turun2 bukan naik2.",
+      "Salah:tinggi10 dengan kaki8 memerlukan tangga lebih panjang.",
+      "Salah:kuadrat jumlah menjadi128.",
+      "Salah:hubungannya berlawanan untuk sisi miring tetap."
+    ],
+    "level": "C5",
+    "alasanHots": "Menganalisis perubahan dua komponen dengan kendala panjang tetap dan membantah hubungan searah.",
+    "signature": "pyth-tangga-perubahan-kendala"
+  },
+  {
+    "kode": 1663,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Empat calon batang penyangga dipasang sebagai diagonal persegi panjang6 m×8 m tanpa memotong atau menekuk. Pilih pernyataan benar.",
+    "opsi": [
+      "Batang10 m tepat cocok",
+      "Batang9 m terlalu pendek",
+      "Batang11 m dapat tepat cocok hanya dengan mengubah kemiringan dalam bingkai yang sama",
+      "Panjang diagonal tidak berubah bila bingkai diputar kaku"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Diagonal tetap10 m; putaran kaku tidak mengubah panjang. Mengubah kemiringan tidak mengubah titik sudut sasaran.",
+    "auditOpsi": [
+      "Benar:√100=10.",
+      "Benar: batang9 m lebih pendek daripada diagonal10 m.",
+      "Salah:ujung diagonal tetap berjarak10.",
+      "Benar:jarak invarian pada putaran."
+    ],
+    "level": "C4",
+    "alasanHots": "Menilai kelayakan dan invariansi panjang di bawah batas pemasangan yang tetap.",
+    "signature": "pyth-penyangga-invarian"
+  },
+  {
+    "kode": 1664,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua kaki segitiga siku-siku a dan b positif, sisi miring c. Pilih pernyataan yang selalu benar.",
+    "opsi": [
+      "c>a dan c>b",
+      "c<a+b",
+      "c=a+b",
+      "Jika a tetap dan b bertambah maka c bertambah"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "c²=a²+b² melebihi setiap kuadrat kaki; (a+b)²=c²+2ab>c². Pertambahan b menambah c².",
+    "auditOpsi": [
+      "Benar:kuadrat positif kaki lain menambah.",
+      "Benar: (a+b)²−c²=2ab positif, sehingga a+b lebih panjang c.",
+      "Salah:bertentangan2ab positif.",
+      "Benar:akar meningkat pada bilangan positif."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan ketaksamaan dan hubungan monoton dari identitas kuadrat umum.",
+    "signature": "pyth-ketaksamaan-monoton"
+  },
+  {
+    "kode": 1665,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah segitiga memiliki sisi10,10,12 cm. Pilih semua kesimpulan yang sah.",
+    "opsi": [
+      "Tinggi ke alas12 cm adalah8 cm",
+      "Segitiga bukan siku-siku karena12²≠10²+10²",
+      "Luasnya48 cm²",
+      "Tinggi ke alas12 cm adalah√(100−144) cm"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Tinggi membagi alas menjadi6; tinggi√(100−36)=8. Luas½×12×8=48; sisi terbesar12 tidak memenuhi kebalikan Pythagoras.",
+    "auditOpsi": [
+      "Benar:6-8-10.",
+      "Benar:144≠200.",
+      "Benar: luas segitiga adalah setengah12 dikali8, yaitu48 cm².",
+      "Salah:memakai seluruh alas dan menghasilkan akar negatif."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan sifat sama kaki, subsegitiga siku-siku, dan klasifikasi segitiga keseluruhan.",
+    "signature": "pyth-sama-kaki-klasifikasi-luas"
+  },
+  {
+    "kode": 1666,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "P=(−3,0),Q=(3,0),R=(0,4). Pilih kesimpulan benar tanpa mengandalkan sketsa.",
+    "opsi": [
+      "PR=QR=5",
+      "PQ=6",
+      "PQR siku-siku di R",
+      "Luas PQR=12"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Selisih mendatar3 dan tegak4 memberi sisi5. Alas6 tinggi4 memberi luas12.25+25≠36 sehingga bukan siku-siku.",
+    "auditOpsi": [
+      "Benar:9+16=25.",
+      "Benar:3−(−3)=6.",
+      "Salah: jumlah kuadrat dua sisi5 adalah50, bukan kuadrat alas36.",
+      "Benar:½×6×4=12."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis koordinat simetris untuk menguji sekaligus panjang, luas, dan klaim sudut.",
+    "signature": "pyth-koordinat-simetris"
+  },
+  {
+    "kode": 1667,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Kaki segitiga siku-siku masing-masing dikalikan2. Tentukan Benar/Salah konsekuensi berikut.",
+    "opsi": [
+      "Sisi miring menjadi dua kali",
+      "Kuadrat sisi miring menjadi empat kali",
+      "Luas menjadi dua kali",
+      "Perbandingan kedua kaki tetap"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "c baru=√(4a²+4b²)=2c; luas hasil kali kaki menjadi4 kali.",
+    "auditOpsi": [
+      "Benar:faktor2 keluar akar.",
+      "Benar:(2c)²=4c².",
+      "Salah:luas menjadi4 kali.",
+      "Benar:2a/2b=a/b."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan pengaruh penskalaan pada panjang, kuadrat panjang, dan luas.",
+    "signature": "pyth-skala-kuadrat-luas"
+  },
+  {
+    "kode": 1668,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Segitiga bersisi a≤b≤c positif memenuhi a+b>c dan a²+b²>c². Nilai kebenaran berikut.",
+    "opsi": [
+      "Segitiga dapat dibentuk",
+      "Sudut terbesar lancip",
+      "Segitiga pasti sama sisi",
+      "Memeriksa sisi c sebagai calon sisi miring tepat karena c terpanjang"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Ketaksamaan sisi menjamin segitiga dan perbandingan kuadrat menunjukkan sudut terbesar kurang90. Kesamaan sisi tidak dipaksa.",
+    "auditOpsi": [
+      "Benar:dua ketaksamaan lain otomatis oleh urutan positif.",
+      "Benar:kriteria segitiga lancip.",
+      "Salah:4,5,6 memenuhi tetapi tidak sama sisi.",
+      "Benar:sisi di depan sudut terbesar adalah c."
+    ],
+    "level": "C4",
+    "alasanHots": "Menggabungkan kriteria eksistensi, pengurutan sisi, dan klasifikasi sudut tanpa menganggap kesamaan.",
+    "signature": "pyth-klasifikasi-simbolik"
+  },
+  {
+    "kode": 1669,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Kabel tegang menghubungkan puncak tiang vertikal8 m ke patok di tanah datar6 m dari kaki. Patok dipindah menjadi10 m dari kaki, tiang tetap. Tentukan Benar/Salah.",
+    "opsi": [
+      "Kabel awal10 m",
+      "Kabel baru√164 m",
+      "Tambahan kabel tepat4 m",
+      "Kabel baru lebih pendek14 m"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Awal√100=10; baru√164≈12,806. Tambah≈2,806 bukan4;164<196 sehingga baru<14.",
+    "auditOpsi": [
+      "Benar:6-8-10.",
+      "Benar:64+100=164.",
+      "Salah:perubahan mendatar tidak sama perubahan miring.",
+      "Benar:√164<√196."
+    ],
+    "level": "C4",
+    "alasanHots": "Menguji perubahan nonlinier dan batas panjang tanpa menyamakan pertambahan komponen.",
+    "signature": "pyth-kabel-perubahan-batas"
+  },
+  {
+    "kode": 1670,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Rina menghitung sisi miring kaki2 cm dan3 cm sebagai√4+√9=5 cm. Tentukan penilaian berikut.",
+    "opsi": [
+      "Rina keliru karena√(4+9) tidak sama dengan√4+√9",
+      "Hasil benar adalah√13 cm",
+      "Nilai5 cm bahkan melanggar ketaksamaan segitiga untuk sisi2,3,5",
+      "Rumus Rina berlaku untuk semua kaki positif"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Akar tidak distributif terhadap penjumlahan.5 sama dengan jumlah dua kaki sehingga segitiga degenerat.",
+    "auditOpsi": [
+      "Benar: akar jumlah13 adalah√13, bukan jumlah akar4 dan9 yang bernilai5.",
+      "Benar:2²+3²=13.",
+      "Benar:harus2+3>c bukan sama.",
+      "Salah:untuk kaki positif ada suku silang2ab pada(a+b)²."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis kesalahan aljabar serta memverifikasi ketidaklayakan hasil lewat prinsip geometri lain.",
+    "signature": "pyth-akar-distributif-salah"
+  },
+  {
+    "kode": 1671,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Tangga17 m mencapai dinding vertikal dengan kaki8 m dari dinding. Zona aman meminta tinggi ujung sedikitnya15 m dan jarak kaki sedikitnya9 m. Tangga dan dinding tetap. Pilih kesimpulan beserta bukti.",
+    "opsi": [
+      "Tidak mungkin; tinggi≥15 menuntut jarak kaki≤8, bertentangan≥9",
+      "Mungkin;geser kaki1 m dan tinggi tetap15",
+      "Mungkin;17−9=8 adalah tinggi yang cukup",
+      "Tidak mungkin karena17<15+9 saja sudah menjadi kriteria tepat"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "h²+d²=289. h≥15 memberi d²≤64,d≤8. Ini tidak kompatibel d≥9; bukan sekadar membandingkan jumlah panjang.",
+    "auditOpsi": [
+      "Benar:kontradiksi kendala eksplisit.",
+      "Salah:tinggi turun bila kaki menjauh.",
+      "Salah:8<15 dan rumus linear keliru.",
+      "Salah:17<24 bukan kriteria ketidakmungkinan siku-siku."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai kelayakan dua kendala berlawanan melalui batas kuadrat dan membedakan bukti yang sah.",
+    "signature": "pyth-kendala-zona-aman"
+  },
+  {
+    "kode": 1672,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Persegi panjang memiliki keliling34 cm dan diagonal13 cm. Desainer mengusulkan sisi5 dan12 cm atau8 dan9 cm. Manakah keputusan yang sah?",
+    "opsi": [
+      "Hanya5 dan12; jumlah17 dan jumlah kuadrat169",
+      "Hanya8 dan9; jumlah17 cukup",
+      "Keduanya karena keliling sama",
+      "Tak satu pun karena diagonal harus17"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kedua usul memenuhi keliling, tetapi8²+9²=145 bukan169.5²+12²=169 memenuhi kedua data.",
+    "auditOpsi": [
+      "Benar:dua kendala serentak.",
+      "Salah:mengabaikan diagonal.",
+      "Salah:keliling tidak menetapkan diagonal yang sama.",
+      "Salah:diagonal bukan jumlah sisi."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi calon desain berdasarkan kendala linear dan kuadrat secara bersamaan.",
+    "signature": "pyth-keliling-diagonal-desain"
+  },
+  {
+    "kode": 1673,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua tiang setinggi6 m dan14 m berjarak15 m pada tanah datar. Kabel dari puncak pertama ke puncak kedua harus diberi cadangan10% dari panjang lurus, lalu dibeli per meter bulat ke atas. Petugas memesan19 m. Evaluasi ...",
+    "opsi": [
+      "Tepat minimum; panjang lurus17 m, kebutuhan18,7 m dibulatkan19",
+      "Berlebih; panjang lurus15 m sehingga cukup17",
+      "Kurang; gunakan jumlah tinggi20 m dan jarak15 sehingga perlu28",
+      "Tepat karena6+14−15=5 lalu ditambah14"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Selisih tinggi8, jarak15; panjang√289=17. Dengan10% menjadi18,7 sehingga minimum pembelian19.",
+    "auditOpsi": [
+      "Benar:komponen dan pembulatan memenuhi aturan.",
+      "Salah:mengabaikan beda tinggi.",
+      "Salah:jumlah tinggi bukan beda tinggi.",
+      "Salah:hasil19 kebetulan dengan prosedur tak sah."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengaudit keputusan pembelian melalui model selisih tinggi, cadangan proporsional, dan pembulatan satuan.",
+    "signature": "pyth-kabel-cadangan-pembelian"
+  },
+  {
+    "kode": 1674,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dalam segitiga siku-siku, satu kaki7 cm lebih panjang daripada kaki lain, sedangkan sisi miring17 cm. Kandidat kaki pendek adalah8 atau10 cm. Siswa memilih10 karena dekat17−7. Keputusan benar ...",
+    "opsi": [
+      "8, karena8²+15²=17²; kandidat10 memberi sisi17 sebagai kaki sehingga mustahil",
+      "10, karena10+7=17 sesuai sisi miring",
+      "8, karena17−7−2=8 merupakan aturan umum",
+      "Keduanya dapat dipakai dengan sudut berbeda"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Jika kaki pendek8, kaki panjang15 memenuhi289. Jika10, kaki panjang17 sama dengan sisi miring, mustahil dengan kaki lain positif.",
+    "auditOpsi": [
+      "Benar:uji identitas dan syarat sisi terpanjang.",
+      "Salah:17 adalah kaki panjang menurut model itu, bukan solusi.",
+      "Salah:prosedur ad hoc tidak menjadi bukti.",
+      "Salah:siku-siku dan tiga sisi tidak bebas sudutnya."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji kandidat pada relasi selisih dan kuadrat serta menilai alasan numerik yang kebetulan.",
+    "signature": "pyth-selisih-kaki-kandidat"
+  },
+  {
+    "kode": 1675,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "A=(0,0),B=(10,0),P=(x,4),dengan0≤x≤10. Kurir harus memilih lokasi P pada ruas horizontal itu untuk meminimalkan AP+PB. Dua usul adalahx0 danx5. Mana bukti terkuat?",
+    "opsi": [
+      "x5; cerminkan B ke B′=(10,8), panjang minimum AB′=√164 tercapai di P=(5,4)",
+      "x0; satu ruas menjadi vertikal sehingga pasti minimum",
+      "x5; jumlah jarak selalu10 untuk semua P",
+      "x0 danx5 sama karena ketinggian sama"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "PB=PB′ oleh pencerminan terhadap y4. Lintasan A-P-B′ minimal saat segaris; AB′ memotong y4 di x5. Nilai2√41=√164.",
+    "auditOpsi": [
+      "Benar:memberi batas bawah dan titik pencapai.",
+      "Salah:x0 memberi4+√116≈14,77 lebih besar12,81.",
+      "Salah:jarak minimal lebih10 karena tinggi4.",
+      "Salah:nilai berbeda sebagaimana perhitungan."
+    ],
+    "level": "C5",
+    "alasanHots": "Membuktikan optimalitas dengan pencerminan, ketaksamaan lintasan, dan Pythagoras bukan sekadar mencoba angka.",
+    "signature": "pyth-optimum-refleksi-rute"
+  },
+  {
+    "kode": 1676,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Papan persegi panjang30×40 cm memiliki diagonal50 cm. Akan dipotong persegi di salah satu sudut dengan sisi10 cm. Klaim: jarak dua sudut asli yang berlawanan dan tidak terpotong menjadi40 cm karena diagonal dikurangi10. Evaluasi ...",
+    "opsi": [
+      "Salah; jarak dua titik asli tetap50 cm meskipun lintasan pada papan berubah",
+      "Benar; semua panjang berkurang10 cm",
+      "Salah; jaraknya menjadi√(20²+30²)",
+      "Benar jika luas potongan100 cm²"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Ambil sudut potong(0,0), dua titik asli tak terpotong(30,0) dan(0,40). Selisih koordinat tetap30,40; jarak lurus tetap50 walau sebagian segmen bisa di luar bahan.",
+    "auditOpsi": [
+      "Benar:jarak titik tidak dipengaruhi penghilangan bahan.",
+      "Salah:pemotongan tidak mentranslasi titik.",
+      "Salah:koordinat kedua ujung tidak berubah demikian.",
+      "Salah:luas potongan tidak menentukan jarak tersebut."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan jarak Euclidean dua titik tetap dari lintasan yang harus berada pada bahan tersisa.",
+    "signature": "pyth-potongan-jarak-tetap"
+  },
+  {
+    "kode": 1677,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Persegi panjang mempunyai luas60 cm² dan diagonal13 cm. Sisinya a,b positif. Pilih semua langkah sah untuk menilai usul sisi5 dan12.",
+    "opsi": [
+      "ab=60 dan a²+b²=169",
+      "(a+b)²=289 sehingga a+b=17",
+      "(a−b)²=49 sehingga selisih sisi7",
+      "a+b=13 karena diagonal menjumlah sisi"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Tambah2ab pada169 memberi289; kurangi2ab memberi49. Jumlah17 dan selisih7 menentukan sisi12 dan5.",
+    "auditOpsi": [
+      "Benar:luas dan Pythagoras.",
+      "Benar:169+120=289.",
+      "Benar:169−120=49.",
+      "Salah:diagonal bukan jumlah sisi."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi sisi dari kendala hasil kali dan kuadrat melalui identitas aljabar yang saling terkait.",
+    "signature": "pyth-luas-diagonal-identitas"
+  },
+  {
+    "kode": 1678,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Segitiga siku-siku mempunyai kaki a,b positif dan sisi miring c. Jumlah a+b ditetapkan20 cm. Pilih pernyataan yang benar.",
+    "opsi": [
+      "c²=400−2ab",
+      "c paling kecil saat a=b=10",
+      "c minimum10√2 cm",
+      "c selalu20 cm karena jumlah kaki tetap"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "(a−b)²≥0 memberi ab≤100. Maka c²=400−2ab≥200 dengan kesamaan saat a=b10.",
+    "auditOpsi": [
+      "Benar:identitas kuadrat jumlah.",
+      "Benar:hasil kali maksimum100 meminimalkan c².",
+      "Benar:√200=10√2.",
+      "Salah:untuk kaki positif c<20 dan berubah menurut ab."
+    ],
+    "level": "C5",
+    "alasanHots": "Membuktikan optimum global menggunakan batas hasil kali dan syarat kesamaan, bukan hitung rutin.",
+    "signature": "pyth-optimum-jumlah-kaki"
+  },
+  {
+    "kode": 1679,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Belah ketupat memiliki diagonal saling tegak lurus16 cm dan30 cm yang saling membagi dua. Nilai klaim berikut.",
+    "opsi": [
+      "Setiap sisi17 cm",
+      "Menggunakan16²+30² untuk satu sisi berarti memakai diagonal utuh secara keliru",
+      "Keliling68 cm",
+      "Jika kedua diagonal digandakan, sisi menjadi empat kali"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Setengah diagonal8 dan15 menjadi kaki segitiga kecil; sisi17. Keliling68. Penskalaan diagonal2 kali membuat sisi2 kali.",
+    "auditOpsi": [
+      "Benar:64+225=289.",
+      "Benar:sisi menghubungkan ujung setengah diagonal.",
+      "Benar:4×17=68.",
+      "Salah:sisi menjadi34 bukan68."
+    ],
+    "level": "C4",
+    "alasanHots": "Memilih subkonfigurasi yang tepat dan mengevaluasi efek skala pada jaringan diagonal.",
+    "signature": "pyth-belahketupat-subkonfigurasi"
+  },
+  {
+    "kode": 1680,
+    "topik": "Teorema Pythagoras",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Tiga batang panjang5,12,13 cm membentuk segitiga siku-siku. Batang13 dipotong menjadi12 cm, dua lainnya tetap. Nilai klaim perubahan berikut.",
+    "opsi": [
+      "Segitiga baru masih dapat dibentuk",
+      "Segitiga baru tetap siku-siku karena dua batang tetap",
+      "Segitiga baru lancip sebab12²<12²+5²",
+      "Luas baru pasti sama dengan luas lama karena dua sisi tetap"
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Sisi baru5,12,12 memenuhi ketaksamaan. Terpanjang12 dan144<169 sehingga lancip. Luas lama30; tinggi alas5 pada sama kaki baru√(144−6,25), luas≈29,34 berbeda.",
+    "auditOpsi": [
+      "Benar:5+12>12.",
+      "Salah:144≠144+25.",
+      "Benar:perbandingan kuadrat sisi terbesar.",
+      "Salah:sudut apit berubah sehingga luas tidak tetap."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai perubahan eksistensi, klasifikasi, dan luas ketika hanya satu sisi diubah.",
+    "signature": "pyth-potong-sisi-dampak"
+  },
+  {
+    "kode": 1681,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga sebangun mempunyai sisi bersesuaian4 cm dan10 cm. Faktor skala dari segitiga pertama ke kedua ...",
+    "opsi": [
+      "0,4",
+      "2,5",
+      "6",
+      "14"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Faktor skala panjang10/4=2,5.",
+    "auditOpsi": [
+      "Salah:itu faktor arah sebaliknya.",
+      "Benar:4×2,5=10.",
+      "Salah:selisih bukan faktor.",
+      "Salah:jumlah bukan faktor."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung faktor skala langsung.",
+    "signature": "sebangun-faktor-dasar"
+  },
+  {
+    "kode": 1682,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "ΔABC sebangun ΔDEF dengan korespondensi A-D,B-E,C-F. AB=6,BC=8,DE=9. Panjang EF ...",
+    "opsi": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Skala9/6=1,5 sehingga EF=8×1,5=12.",
+    "auditOpsi": [
+      "Salah:rasio10/8 bukan1,5.",
+      "Benar:12/8=9/6.",
+      "Salah:rasio14/8 bukan1,5.",
+      "Salah:faktor2 bukan1,5."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; proporsi sisi bersesuaian diberikan eksplisit.",
+    "signature": "sebangun-sisi-korespondensi"
+  },
+  {
+    "kode": 1683,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga kongruen. Pernyataan yang selalu benar adalah ...",
+    "opsi": [
+      "Hanya luasnya sama",
+      "Sisi dan sudut bersesuaian sama",
+      "Sisinya selalu dua kali",
+      "Posisinya harus sama"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Kongruen berarti bentuk dan ukuran sama meskipun posisi atau orientasi berbeda.",
+    "auditOpsi": [
+      "Salah:kongruensi memberi lebih dari kesamaan luas saja.",
+      "Benar:definisi kongruensi.",
+      "Salah:faktor skala1 bukan2.",
+      "Salah:bangun boleh bergeser atau berputar."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali pengertian kongruensi.",
+    "signature": "kongruen-definisi"
+  },
+  {
+    "kode": 1684,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga sebangun memiliki perbandingan panjang sisi2:3. Perbandingan kelilingnya ...",
+    "opsi": [
+      "2:3",
+      "4:9",
+      "8:27",
+      "1:1"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Keliling mengikuti faktor skala panjang sehingga2:3.",
+    "auditOpsi": [
+      "Benar:semua sisi berskala sama.",
+      "Salah:itu rasio luas.",
+      "Salah:itu rasio volume bangun ruang.",
+      "Salah:ukuran tidak sama."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; sifat skala keliling secara langsung.",
+    "signature": "sebangun-keliling-dasar"
+  },
+  {
+    "kode": 1685,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Foto4 cm×6 cm diperbesar sebangun dengan sisi pendek menjadi10 cm. Sisi panjang baru ...",
+    "opsi": [
+      "12 cm",
+      "15 cm",
+      "16 cm",
+      "20 cm"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Skala10/4=2,5; sisi panjang6×2,5=15.",
+    "auditOpsi": [
+      "Salah:faktor2 bukan2,5.",
+      "Benar:10:15=4:6.",
+      "Salah:penambahan10 tidak seragam sebagai faktor.",
+      "Salah:rasio1:2 berbeda."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menerapkan perbesaran sebangun langsung.",
+    "signature": "sebangun-foto-dasar"
+  },
+  {
+    "kode": 1686,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PG",
+    "pertanyaan": "Segitiga PQR kongruen XYZ dengan urutan P-X,Q-Y,R-Z. Jika ∠Q=58°, sudut yang pasti58° adalah ...",
+    "opsi": [
+      "∠X",
+      "∠Y",
+      "∠Z",
+      "Semua sudut XYZ"
+    ],
+    "kunci": [
+      "B"
+    ],
+    "pembahasan": "Urutan korespondensi memasangkan Q dengan Y.",
+    "auditOpsi": [
+      "Salah:X berpasangan P.",
+      "Benar:Y bersesuaian Q.",
+      "Salah:Z berpasangan R.",
+      "Salah:tidak dinyatakan sama sisi."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; membaca korespondensi kongruensi eksplisit.",
+    "signature": "kongruen-sudut-urutan"
+  },
+  {
+    "kode": 1687,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih semua syarat yang cukup membuktikan dua segitiga kongruen.",
+    "opsi": [
+      "Tiga sisi bersesuaian sama",
+      "Dua sisi dan sudut apit bersesuaian sama",
+      "Tiga sudut bersesuaian sama saja",
+      "Dua sudut dan sisi apit bersesuaian sama"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "SSS,SAS,ASA menjamin kongruensi; AAA hanya menjamin kesebangunan.",
+    "auditOpsi": [
+      "Benar:kriteria SSS.",
+      "Benar:kriteria SAS.",
+      "Salah:ukuran masih dapat berbeda.",
+      "Benar:kriteria ASA."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali kriteria kongruensi dasar.",
+    "signature": "kongruen-kriteria-dasar"
+  },
+  {
+    "kode": 1688,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "PGK",
+    "pertanyaan": "Pilih pasangan bangun yang pasti sebangun.",
+    "opsi": [
+      "Dua persegi sebarang",
+      "Dua lingkaran sebarang",
+      "Dua segitiga sama sisi sebarang",
+      "Dua persegi panjang sebarang"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Persegi,lingkaran,segitiga sama sisi masing-masing mempunyai bentuk tetap; rasio sisi persegi panjang bisa berbeda.",
+    "auditOpsi": [
+      "Benar:rasio semua sisi1 dan sudut90.",
+      "Benar:radius menjadi satu faktor skala.",
+      "Benar:semua sudut60.",
+      "Salah:2×3 dan2×4 tidak sebangun."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali keluarga bentuk sebangun.",
+    "signature": "sebangun-keluarga-bentuk"
+  },
+  {
+    "kode": 1689,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Tentukan Benar/Salah sifat kesebangunan berikut.",
+    "opsi": [
+      "Sudut bersesuaian sama besar",
+      "Sisi bersesuaian mempunyai rasio tetap",
+      "Semua sisi dua bangun harus sama panjang",
+      "Bangun kongruen pasti sebangun"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Kesebangunan mempertahankan bentuk; kongruensi adalah kesebangunan faktor1.",
+    "auditOpsi": [
+      "Benar:syarat sudut kesebangunan.",
+      "Benar:satu faktor skala.",
+      "Salah:skala dapat bukan1.",
+      "Benar:rasio sisi1."
+    ],
+    "level": "C2",
+    "alasanHots": "Bukan HOTS; mengenali sifat definisional kesebangunan.",
+    "signature": "sebangun-sifat-definisi"
+  },
+  {
+    "kode": 1690,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Mudah",
+    "type": "Kategori",
+    "pertanyaan": "Dua persegi bersisi3 cm dan6 cm. Nilai pernyataan berikut.",
+    "opsi": [
+      "Keduanya sebangun",
+      "Keduanya kongruen",
+      "Perbandingan keliling1:2",
+      "Perbandingan luas1:4"
+    ],
+    "kunci": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Skala panjang2 sehingga keliling2 kali dan luas4 kali; ukuran berbeda berarti tidak kongruen.",
+    "auditOpsi": [
+      "Benar:semua persegi sebangun.",
+      "Salah: sisi3 cm dan6 cm berbeda, sehingga kedua persegi tidak kongruen.",
+      "Benar:12:24=1:2.",
+      "Benar:9:36=1:4."
+    ],
+    "level": "C3",
+    "alasanHots": "Bukan HOTS; menghitung rasio pada dua persegi langsung.",
+    "signature": "sebangun-persegi-rasio"
+  },
+  {
+    "kode": 1691,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga bersudut40°,60°,80°. Siswa menyatakan keduanya kongruen karena tiga sudut sama. Penilaian ...",
+    "opsi": [
+      "Hanya sebangun; satu panjang bersesuaian masih diperlukan untuk memastikan kongruen",
+      "Pasti kongruen menurut AAA",
+      "Tidak sebangun karena sisi tidak diketahui",
+      "Pasti berbeda luas"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "AAA menetapkan bentuk tetapi tidak ukuran. Bila satu sisi bersesuaian juga sama, skala menjadi1.",
+    "auditOpsi": [
+      "Benar:ukuran belum ditentukan.",
+      "Salah:AAA bukan kriteria kongruensi.",
+      "Salah:kesamaan sudut cukup untuk sebangun.",
+      "Salah:luas bisa sama bila skala1."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi kekuatan data sudut dan menentukan informasi tambahan yang cukup.",
+    "signature": "sebangun-aaa-batas-kongruensi"
+  },
+  {
+    "kode": 1692,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Poster20×30 cm diperbesar menjadi30×40 cm. Percetakan mengklaim sebangun karena kedua sisi ditambah10 cm. Evaluasi ...",
+    "opsi": [
+      "Tidak sebangun; faktor sisi1,5 dan4/3 berbeda",
+      "Sebangun karena selisih sisi tetap10",
+      "Sebangun karena semua sudut siku-siku",
+      "Kongruen karena bentuk persegi panjang"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Rasio20:30=2:3 sedangkan30:40=3:4; penambahan sama tidak sama dengan perkalian seragam.",
+    "auditOpsi": [
+      "Benar:30/20≠40/30.",
+      "Salah:selisih tetap bukan kriteria.",
+      "Salah:kesamaan sudut saja tidak cukup untuk segiempat.",
+      "Salah:ukuran berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis kekeliruan skala aditif dan keterbatasan kesamaan sudut pada segiempat.",
+    "signature": "sebangun-poster-aditif"
+  },
+  {
+    "kode": 1693,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Segitiga A mempunyai sisi4,6,8 cm. Calon B bersisi6,9,12 dan calon C bersisi6,8,10. Editor menyebut keduanya sebangun A karena setiap sisi bertambah. Keputusan ...",
+    "opsi": [
+      "Hanya B; rasio1,5 seragam sedangkan C tidak",
+      "Hanya C; semua sisinya genap",
+      "Keduanya; urutan sisi meningkat",
+      "Tidak satu pun; harus ada sisi sama"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Sisi terurut A dikali1,5 menjadi B. Pada C,rasio1,5;4/3;1,25 berbeda.",
+    "auditOpsi": [
+      "Benar:uji SSS kesebangunan.",
+      "Salah:keparitasan tidak relevan.",
+      "Salah:urutan panjang bukan rasio seragam.",
+      "Salah:kesebangunan tidak menuntut sisi sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Membandingkan dua kandidat dengan rasio semua sisi dan menolak indikator peningkatan semata.",
+    "signature": "sebangun-sss-dua-kandidat"
+  },
+  {
+    "kode": 1694,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada waktu sama dan tanah datar, tongkat vertikal1,5 m berbayang2 m dan pohon vertikal berbayang8 m. Bima memakai rasio1,5/8=tinggi/2. Koreksi ...",
+    "opsi": [
+      "Tinggi6 m; pasangkan tinggi dengan tinggi dan bayangan dengan bayangan",
+      "Tinggi0,375 m; rasio Bima benar",
+      "Tinggi10,67 m; balik semua rasio secara sepihak",
+      "Tidak dapat digunakan karena ukuran berbeda"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Arah sinar matahari sama memberi segitiga sebangun. h/1,5=8/2=4 sehingga h6.",
+    "auditOpsi": [
+      "Benar:korespondensi konsisten.",
+      "Salah:mencampur besaran yang tidak bersesuaian.",
+      "Salah:8×2/1,5 bukan model tepat.",
+      "Salah:perbedaan ukuran justru ditangani kesebangunan."
+    ],
+    "level": "C5",
+    "alasanHots": "Mendiagnosis korespondensi proporsi berdasarkan kondisi fisik yang menjamin sudut sama.",
+    "signature": "sebangun-bayangan-korespondensi"
+  },
+  {
+    "kode": 1695,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "ΔABC sebangun ΔPQR. Sudut A35°,B65°,P80°,Q35°. Rani memasangkan AB dengan PQ sesuai urutan penulisan, tetapi urutan kesebangunan belum dinyatakan. Koreksi ...",
+    "opsi": [
+      "A-Q,B-R,C-P sehingga AB bersesuaian QR",
+      "A-P,B-Q,C-R sehingga AB bersesuaian PQ",
+      "AB dapat berpasangan sisi mana saja",
+      "Data sudut bertentangan sehingga tidak sebangun"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "C80°,R65°. Pasangkan berdasarkan sudut sama, bukan urutan nama yang belum ditetapkan.",
+    "auditOpsi": [
+      "Benar:35 ke35,65 ke65,80 ke80.",
+      "Salah:35≠80 dan65≠35.",
+      "Salah:pasangan ditentukan sudut berbeda.",
+      "Salah:kumpulan sudut sama."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi korespondensi dari informasi sudut sebelum menggunakan rasio sisi.",
+    "signature": "sebangun-rekonstruksi-korespondensi"
+  },
+  {
+    "kode": 1696,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada ΔABC,D pada AB,E pada AC,DE sejajar BC. AD=4,DB=6,AE=5 cm. Siswa menulis AE/AC=4/6. Penilaian ...",
+    "opsi": [
+      "Salah;rasio kecil terhadap besar4/10 sehingga AC12,5 cm",
+      "Benar;AC7,5 cm",
+      "Salah;AC harus5+6=11 cm",
+      "Tidak cukup karena BC belum diketahui"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "AB10; AD/AB=AE/AC=4/10. DB adalah bagian sisa, bukan sisi penuh yang bersesuaian.",
+    "auditOpsi": [
+      "Benar:5×10/4=12,5.",
+      "Salah:mencampur sisi penuh dengan bagian sisa.",
+      "Salah:panjang sisa pada dua sisi tidak sama otomatis.",
+      "Salah:AA dan rasio sudah cukup."
+    ],
+    "level": "C5",
+    "alasanHots": "Membedakan keseluruhan dan bagian sisa dalam proporsi segitiga bersarang.",
+    "signature": "sebangun-bersarang-bagian-utuh"
+  },
+  {
+    "kode": 1697,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga memiliki sisi6 dan8 cm yang mengapit sudut50° pada segitiga pertama dan70° pada kedua. Siswa memakai kriteria SAS untuk kongruensi. Evaluasi ...",
+    "opsi": [
+      "Tidak sah karena sudut apit berbeda",
+      "Sah karena dua sisi cukup",
+      "Sah karena keduanya sudut lancip",
+      "Tidak sah hanya karena sisi ketiga belum diukur"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "SAS memerlukan dua sisi bersesuaian sama dan sudut apit sama. Data sudut50 dan70 justru membedakan bentuk.",
+    "auditOpsi": [
+      "Benar:syarat apit gagal.",
+      "Salah:dua sisi tanpa sudut tidak cukup.",
+      "Salah:jenis lancip bukan kesamaan besar.",
+      "Salah:SAS tidak memerlukan pengukuran sisi ketiga jika syaratnya terpenuhi."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengevaluasi pemakaian kriteria pembuktian dan membedakan data yang hilang dari syarat yang gagal.",
+    "signature": "kongruen-sas-sudut-gagal"
+  },
+  {
+    "kode": 1698,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua ubin segitiga bersisi5,7,9 cm. Ubin kedua merupakan bayangan cermin pertama. Tukang menolak kongruensi karena orientasi berbeda. Penilaian ...",
+    "opsi": [
+      "Tetap kongruen menurut SSS; pencerminan tidak mengubah ukuran",
+      "Tidak kongruen karena harus ditumpuk tanpa dibalik",
+      "Hanya sebangun dengan skala−1",
+      "Tidak dapat dibandingkan tanpa sudut"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "SSS menentukan bentuk dan ukuran hingga gerak kaku termasuk refleksi. Faktor skala panjang tetap1, bukan negatif.",
+    "auditOpsi": [
+      "Benar:semua sisi bersesuaian sama.",
+      "Salah:kongruensi mengizinkan refleksi.",
+      "Salah:rasio panjang positif1.",
+      "Salah:SSS cukup."
+    ],
+    "level": "C5",
+    "alasanHots": "Menilai peran orientasi terhadap kongruensi dan membedakan refleksi dari perubahan skala panjang.",
+    "signature": "kongruen-cermin-orientasi"
+  },
+  {
+    "kode": 1699,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Model segitiga diperbesar dengan faktor panjang3. Desainer menganggarkan bahan lembaran tiga kali luas lama. Evaluasi ...",
+    "opsi": [
+      "Kurang;luas menjadi9 kali karena dua dimensi sama-sama dikali3",
+      "Tepat;semua besaran dikali3",
+      "Berlebih;luas tetap karena bentuk sama",
+      "Kurang;luas menjadi27 kali"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Luas½alas×tinggi; keduanya berskala3 menghasilkan faktor9.27 berlaku untuk volume pada tiga dimensi.",
+    "auditOpsi": [
+      "Benar: faktor luas adalah kuadrat faktor panjang, yakni3²=9.",
+      "Salah:mencampur panjang dan luas.",
+      "Salah:kesamaan bentuk tidak mempertahankan ukuran.",
+      "Salah:menggunakan pangkat tiga pada luas."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengaudit anggaran berdasarkan dimensi besaran dan alasan kuadrat faktor skala.",
+    "signature": "sebangun-anggaran-luas"
+  },
+  {
+    "kode": 1700,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga sebangun mempunyai luas25 dan100 cm². Sebuah sisi segitiga kecil6 cm. Laporan menyebut sisi bersesuaian24 cm memakai rasio luas4. Koreksi ...",
+    "opsi": [
+      "12 cm;faktor panjang akar4=2",
+      "24 cm;rasio luas sama dengan rasio sisi",
+      "3 cm;faktor panjang1/2 dari kecil ke besar",
+      "Tidak dapat ditentukan walaupun sisi bersesuaian jelas"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Luas besar/kecil4 sehingga skala panjang2. Sisi6 menjadi12.",
+    "auditOpsi": [
+      "Benar:12²/6²=4.",
+      "Salah:24 memberi skala4 dan luas16 kali.",
+      "Salah:arah skala dibalik.",
+      "Salah:rasio luas dan kesebangunan cukup."
+    ],
+    "level": "C4",
+    "alasanHots": "Merekonstruksi faktor panjang dari informasi luas untuk mengoreksi penggunaan rasio langsung.",
+    "signature": "sebangun-luas-ke-panjang"
+  },
+  {
+    "kode": 1701,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Dua persegi panjang memiliki luas sama24 cm²: pertama4×6, kedua3×8. Siswa menyatakan kongruen sebab luas sama. Argumen penolak yang tepat ...",
+    "opsi": [
+      "Sisi terurut berbeda dan rasionya4/3≠6/8;bahkan tidak sebangun",
+      "Tetap kongruen karena semua sudut90°",
+      "Tidak kongruen hanya karena luas berbeda",
+      "Sebangun karena hasil kali sisi sama"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Kesamaan luas tidak menentukan bentuk. Rasio pendek:panjang2:3 berbeda3:8; panjang sisi juga berbeda.",
+    "auditOpsi": [
+      "Benar:ukuran dan proporsi tidak cocok.",
+      "Salah:kesamaan sudut segiempat tidak cukup.",
+      "Salah:luas justru sama.",
+      "Salah:hasil kali tidak menentukan rasio."
+    ],
+    "level": "C5",
+    "alasanHots": "Menggunakan contoh penyangkal untuk membedakan luas sama, kesebangunan, dan kongruensi.",
+    "signature": "kongruen-luas-sama-penyangkal"
+  },
+  {
+    "kode": 1702,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PG",
+    "pertanyaan": "Pada ΔABC, titik D di AB dan E di AC. AD/AB=AE/AC=2/5. Dina mengklaim DE sejajar BC. Beni menolak karena sudut belum diukur. Evaluasi ...",
+    "opsi": [
+      "Dina benar; sudut A sama dan dua sisi pengapit proporsional memberi kesebangunan",
+      "Beni benar; proporsi tidak pernah membuktikan sejajar",
+      "Dina benar karena AD=AE pasti",
+      "Tidak dapat disimpulkan karena panjang BC tidak ada"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "ΔADE dan ABC sebangun menurut SAS kesebangunan dengan sudut A bersama. Sudut bersesuaian sama memberi DE sejajar BC.",
+    "auditOpsi": [
+      "Benar:rantai pembuktian lengkap.",
+      "Salah:proporsi sisi di kedua sinar cukup dengan sudut bersama.",
+      "Salah:rasio sama tidak mengharuskan AD=AE.",
+      "Salah:BC tidak diperlukan untuk membuktikan arah."
+    ],
+    "level": "C5",
+    "alasanHots": "Merekonstruksi pembuktian kebalikan teorema perbandingan menggunakan sudut bersama dan SAS.",
+    "signature": "sebangun-kebalikan-pembagi-sisi"
+  },
+  {
+    "kode": 1703,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua segitiga diketahui sebangun dengan faktor panjang dari kecil ke besar2. Pilih pernyataan benar.",
+    "opsi": [
+      "Rasio keliling besar:kecil2:1",
+      "Rasio luas besar:kecil4:1",
+      "Sudut besar dua kali sudut kecil",
+      "Jika satu sisi kecil7 cm,sisi pasangannya14 cm"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Panjang dan keliling berskala2,luas4,sudut tetap.",
+    "auditOpsi": [
+      "Benar:keliling linear.",
+      "Benar:luas kuadratik.",
+      "Salah:sudut bersesuaian sama.",
+      "Benar:7×2=14."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengklasifikasi besaran yang berubah linear,kuadratik,atau tetap dalam perbesaran.",
+    "signature": "sebangun-dimensi-tiga-besaran"
+  },
+  {
+    "kode": 1704,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Dua segitiga masing-masing mempunyai satu sisi10 cm dan satu sudut40°, tanpa keterangan letak. Pilih penilaian yang sah.",
+    "opsi": [
+      "Data belum cukup untuk menyimpulkan kongruen",
+      "Data belum cukup untuk menyimpulkan sebangun",
+      "Jika ditambah dua sisi lain bersesuaian sama,maka SSS memberi kongruen",
+      "Sudut40° pasti berhadapan dengan sisi10 cm"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Satu sisi dan satu sudut menyisakan kebebasan bentuk. Tiga sisi sama cukup; posisi sudut relatif terhadap sisi tidak diberikan.",
+    "auditOpsi": [
+      "Benar:masih banyak konfigurasi.",
+      "Benar:dua sudut lain dapat berbeda.",
+      "Benar:kriteria SSS.",
+      "Salah:tidak ada informasi insidensi itu."
+    ],
+    "level": "C4",
+    "alasanHots": "Mengevaluasi kecukupan informasi dan menghindari asumsi korespondensi yang tidak dinyatakan.",
+    "signature": "kongruen-data-minimal-tidak-cukup"
+  },
+  {
+    "kode": 1705,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "ΔABC siku-siku di C dan ΔDEF siku-siku di F. AB=DE=13 dan AC=DF=5. Pilih kesimpulan sah.",
+    "opsi": [
+      "BC=EF=12",
+      "Kedua segitiga kongruen",
+      "Kesamaan sisi miring dan satu kaki cukup dalam kasus siku-siku ini",
+      "Kedua segitiga bisa mempunyai sisi ketiga berbeda"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Pythagoras menentukan kaki lain√(169−25)=12 pada keduanya, sehingga SSS memberi kongruensi.",
+    "auditOpsi": [
+      "Benar:12²=144.",
+      "Benar:tiga sisi sama.",
+      "Benar:kriteria sisi miring-kaki diturunkan dari Pythagoras.",
+      "Salah:kaki lain sudah unik12."
+    ],
+    "level": "C4",
+    "alasanHots": "Menurunkan kriteria kongruensi khusus dari penentuan sisi ketiga,bukan sekadar menghafal nama.",
+    "signature": "kongruen-siku-miring-kaki-bukti"
+  },
+  {
+    "kode": 1706,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "PGK",
+    "pertanyaan": "Sebuah persegi panjang2×5 diperbesar menjadi6×15. Operator lalu memutar hasil90°. Pilih semua penilaian benar.",
+    "opsi": [
+      "Hasil tetap sebangun dengan asli",
+      "Faktor panjang3 walaupun orientasi berubah",
+      "Luas hasil9 kali luas asli",
+      "Hasil menjadi kongruen asli karena diputar"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "Rotasi tidak mengubah ukuran hasil perbesaran; faktor3 dan rasio luas9 tetap. Kongruensi dengan asli gagal karena sisi berbeda.",
+    "auditOpsi": [
+      "Benar:rotasi mempertahankan kesebangunan.",
+      "Benar:6/2=15/5=3.",
+      "Benar:90/10=9.",
+      "Salah:rotasi tidak mengecilkan hasil."
+    ],
+    "level": "C4",
+    "alasanHots": "Memisahkan efek perbesaran dan rotasi dalam komposisi perubahan bangun.",
+    "signature": "sebangun-komposisi-rotasi"
+  },
+  {
+    "kode": 1707,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "ΔABC dan ΔDEF mempunyai A=D,B=E,AB=DE. Nilai klaim berikut.",
+    "opsi": [
+      "C=F",
+      "Keduanya kongruen menurut ASA",
+      "Keduanya hanya bisa disimpulkan sebangun,bukan kongruen",
+      "Jika AB=DE dihapus,kongruensi tidak lagi dijamin"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Dua sudut sama memberi sudut ketiga sama; sisi apit sama menetapkan skala1.",
+    "auditOpsi": [
+      "Benar:180−A−B sama.",
+      "Benar:AB diapit A,B.",
+      "Salah:ada sisi bersesuaian sama sehingga kongruen.",
+      "Benar:AAA membiarkan ukuran bebas."
+    ],
+    "level": "C4",
+    "alasanHots": "Menganalisis peran tiap data dengan menghapus satu syarat dan menilai kekuatan kesimpulan.",
+    "signature": "kongruen-asa-hapus-syarat"
+  },
+  {
+    "kode": 1708,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Pada ΔABC,D dan E adalah titik tengah AB dan AC. Tentukan Benar/Salah.",
+    "opsi": [
+      "ΔADE sebangun ΔABC dengan faktor1/2",
+      "DE=BC/2",
+      "Luas ADE setengah luas ABC",
+      "Luas trapesium DBCE adalah3/4 luas ABC"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Rasio panjang1/2 memberi luas segitiga kecil1/4; bagian sisa3/4.",
+    "auditOpsi": [
+      "Benar:dua sisi pengapit dan sudut A memberi SAS.",
+      "Benar:sisi bersesuaian berskala1/2.",
+      "Salah:luas seperempat.",
+      "Benar:1−1/4=3/4."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan titik tengah,skala panjang,dan luas bagian komplemen.",
+    "signature": "sebangun-titik-tengah-komplemen"
+  },
+  {
+    "kode": 1709,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dua segitiga memiliki keliling sama. Nilai klaim berikut tanpa syarat tambahan.",
+    "opsi": [
+      "Keduanya pasti kongruen",
+      "Keduanya pasti sebangun",
+      "Jika juga sebangun,maka kongruen",
+      "Contoh sisi3,4,5 dan2,5,5 membantah klaim kongruensi umum"
+    ],
+    "kunci": [
+      "Salah",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "pembahasan": "Keliling12 dapat dimiliki bentuk berbeda. Jika sudah sebangun,rasio keliling1 berarti faktor panjang1 sehingga kongruen.",
+    "auditOpsi": [
+      "Salah:keliling tidak menentukan semua sisi.",
+      "Salah:rasio sisi dapat berbeda.",
+      "Benar:faktor skala dipaksa1.",
+      "Benar:kedua tripel valid dan keliling12,tetapi sisi berbeda."
+    ],
+    "level": "C5",
+    "alasanHots": "Menguji implikasi umum dengan contoh penyangkal lalu menemukan syarat tambahan yang mencukupi.",
+    "signature": "kongruen-keliling-dan-syarat"
+  },
+  {
+    "kode": 1710,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sedang",
+    "type": "Kategori",
+    "pertanyaan": "Dua segitiga sebangun mempunyai perbandingan sisi kecil:besar3:5. Nilai klaim tentang bagian luas.",
+    "opsi": [
+      "Luas kecil9/25 dari luas besar",
+      "Selisih luas16/25 dari luas besar",
+      "Selisih luas2/5 dari luas besar",
+      "Jika luas besar200,maka selisih luas128"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "Rasio luas9:25,selisih bagian1−9/25=16/25;200×16/25=128.",
+    "auditOpsi": [
+      "Benar:(3/5)²=9/25.",
+      "Benar:25/25−9/25=16/25.",
+      "Salah:2/5 adalah selisih relatif panjang,bukan luas.",
+      "Benar:200−72=128."
+    ],
+    "level": "C4",
+    "alasanHots": "Membedakan selisih relatif panjang dari selisih relatif luas serta menentukan acuan persentase.",
+    "signature": "sebangun-selisih-luas-acuan"
+  },
+  {
+    "kode": 1711,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Pada ΔABC,DE sejajar BC,D pada AB,E pada AC. Luas ADE:luas trapesium DBCE=4:5. Tukang mengklaim AD:DB=4:5. Koreksi dengan alasan ...",
+    "opsi": [
+      "AD:DB=2:1;luas kecil:total4:9 memberi panjang2:3",
+      "AD:DB=4:5;rasio luas langsung menjadi panjang",
+      "AD:DB=2:√5;akar masing-masing luas bagian memberi sisi sisa",
+      "AD:DB=4:9;gunakan luas total saja"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Rasio luas ADE:ABC=4:9,sehingga AD:AB=2:3. Sisa DB satu bagian dari total tiga,AD dua bagian.",
+    "auditOpsi": [
+      "Benar:dua tahap total dan akar lalu selisih.",
+      "Salah:luas tidak linear terhadap panjang.",
+      "Salah:trapesium bukan segitiga sebangun yang dapat diakar langsung.",
+      "Salah:4:9 masih rasio luas,bukan AD:DB."
+    ],
+    "level": "C5",
+    "alasanHots": "Menganalisis rasio bagian terhadap sisa melalui total,akar skala,dan pengurangan panjang.",
+    "signature": "sebangun-luas-trapesium-ke-ruas"
+  },
+  {
+    "kode": 1712,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Segitiga ABC mempunyai AB=10 cm,AC=8 cm,dan ∠B=30°. Tetapkan B=(0,0),A=(5√3,5),dan C pada sinar sumbu x positif. Guru memperingatkan bahwa data dua sisi dan sudut bukan apit ini tidak menentukan satu segitiga. Bukti angka paling tepat ...",
+    "opsi": [
+      "Tinggi dari A ke garis BC=5<AC8<AB10,sehingga lingkaran pusat A radius8 memotong sinar BC dua kali",
+      "AB+AC=18 sehingga ada18 segitiga",
+      "Karena30° lancip,semua data SSA pasti ambigu",
+      "AC<AB sehingga tidak ada segitiga"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Tetapkan B=(0,0),A=(10cos30°,5),dan BC sinar sumbu x positif. Lingkaran(A,8) memotongnya pada x=5√3±√39,keduanya positif. Ada dua panjang BC berbeda.",
+    "auditOpsi": [
+      "Benar:tinggi5 dan proyeksi5√3 menghasilkan dua perpotongan positif.",
+      "Salah:jumlah panjang tidak menghitung konfigurasi.",
+      "Salah:SSA lancip tidak selalu ambigu;bergantung hubungan sisi dan tinggi.",
+      "Salah:5<8<10 justru memungkinkan dua solusi."
+    ],
+    "level": "C5",
+    "alasanHots": "Menjelaskan ambiguitas SSA melalui tinggi,perpotongan lingkaran,dan pemeriksaan dua solusi positif.",
+    "signature": "kongruen-ssa-dua-solusi"
+  },
+  {
+    "kode": 1713,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Foto12×18 cm harus diperbesar sebangun agar menutupi seluruh papan20×25 cm,tanpa celah,boleh dipotong di tepi. Sisi pendek foto disejajarkan sisi20 papan. Operator memakai faktor25/18. Evaluasi ...",
+    "opsi": [
+      "Faktor itu kurang;minimum20/12=5/3,hasil20×30 lalu pangkas5 cm pada arah panjang",
+      "Faktor25/18 cukup karena panjang tepat25",
+      "Minimum faktor2 agar kedua sisi lebih besar",
+      "Tidak mungkin menutupi karena rasio berbeda meskipun boleh dipangkas"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Untuk menutup,k≥20/12 dan k≥25/18. Batas terbesar5/3 memberi20×30. Faktor25/18 memberi pendek16⅔,masih bercelah.",
+    "auditOpsi": [
+      "Benar:memenuhi dua kendala minimum.",
+      "Salah:sisi pendek belum20.",
+      "Salah:2 memenuhi tetapi bukan minimum.",
+      "Salah:pemangkasan mengatasi perbedaan rasio."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengoptimalkan faktor skala dengan dua kendala cakupan dan membedakan menutup dari sekadar memuat.",
+    "signature": "sebangun-foto-cover-optimum"
+  },
+  {
+    "kode": 1714,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Pada trapesium ABCD,AB sejajar CD,AB=6,CD=15. Diagonal AC dan BD bertemu O di dalam trapesium. Seorang siswa mengklaim AO:OC=1:2 karena diagonal dibagi dua bagian. Pilih pembuktian koreksi.",
+    "opsi": [
+      "ΔAOB sebangun ΔCOD dari sudut berlawanan dan sejajar,sehingga AO:OC=6:15=2:5",
+      "Diagonal selalu saling membagi dua,sehingga1:1",
+      "AO:OC=√(6:15) karena semua rasio harus diakar",
+      "Tidak cukup sebab tinggi trapesium tidak diketahui"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Pasangan sudut AOB dan COD bertolak belakang; sudut pada alas sejajar bersesuaian. Sisi AB dengan CD memberi skala2:5.",
+    "auditOpsi": [
+      "Benar:AA menentukan proporsi diagonal.",
+      "Salah:sifat membagi dua berlaku jajargenjang,bukan trapesium umum.",
+      "Salah:6:15 sudah rasio panjang.",
+      "Salah:tinggi tidak dibutuhkan untuk rasio ini."
+    ],
+    "level": "C5",
+    "alasanHots": "Merekonstruksi kesebangunan pada segitiga berhadapan dan menolak transfer sifat dari keluarga bangun lain.",
+    "signature": "sebangun-trapesium-diagonal"
+  },
+  {
+    "kode": 1715,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Segitiga ABC memiliki AB=AC. D titik tengah BC. Siswa membuktikan ΔABD kongruen ΔACD memakai AB=AC,BD=DC,dan AD=AD,lalu menyimpulkan AD tegak lurus BC. Mana evaluasi lengkap?",
+    "opsi": [
+      "Sah;SSS memberi ADB=ADC,keduanya berpelurus sehingga masing-masing90°",
+      "Tidak sah karena sisi bersama tidak boleh dipakai",
+      "Sah tetapi sudut sama itu masing-masing60°",
+      "Tidak sah karena harus mengasumsikan AD tegak lurus dahulu"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "SSS tidak memakai asumsi tegak lurus. Sudut di D sama dan berjumlah180 karena B,D,C segaris;masing-masing90.",
+    "auditOpsi": [
+      "Benar:bukti tidak melingkar.",
+      "Salah:kesamaan refleksif sisi sah.",
+      "Salah:jumlahnya harus180 bukan120.",
+      "Salah:SSS cukup sebelum mengetahui sudut."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengaudit rantai bukti kongruensi menuju tegak lurus dan memastikan tidak ada penalaran melingkar.",
+    "signature": "kongruen-sama-kaki-bukti-normal"
+  },
+  {
+    "kode": 1716,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PG",
+    "pertanyaan": "Dua segitiga sebangun mempunyai keliling18 dan30 cm. Luas segitiga kecil27 cm². Panitia ingin selisih luas tepat48 cm² dan mengklaim data mendukung. Evaluasi ...",
+    "opsi": [
+      "Benar;skala5/3,luas besar75,selisih48",
+      "Salah;luas besar45,selisih18",
+      "Benar;selisih keliling12 dikali4 selalu memberi selisih luas",
+      "Salah;luas besar125 karena skala dipangkatkan tiga"
+    ],
+    "kunci": [
+      "A"
+    ],
+    "pembahasan": "Faktor keliling sama dengan panjang5/3;luas besar27×25/9=75,selisih48. Alasan mengali selisih keliling4 tidak berdasar.",
+    "auditOpsi": [
+      "Benar:menggunakan kuadrat skala.",
+      "Salah:mengalikan luas dengan faktor panjang.",
+      "Salah:hasil48 kebetulan tanpa prinsip dimensi yang sah.",
+      "Salah:volume memakai pangkat tiga,bukan luas."
+    ],
+    "level": "C5",
+    "alasanHots": "Memvalidasi target luas dari rasio keliling serta membedakan alasan sah dari kecocokan aritmetis.",
+    "signature": "sebangun-target-selisih-keliling"
+  },
+  {
+    "kode": 1717,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "ΔABC siku-siku di C. CD adalah tinggi ke sisi miring AB,dengan D di antara A,B. Pilih hubungan yang dapat dibuktikan dari kesebangunan segitiga-segitiga kecil.",
+    "opsi": [
+      "AC²=AB×AD",
+      "BC²=AB×BD",
+      "CD²=AD×BD",
+      "CD=AD+BD"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pembahasan": "AA memberi ABC sebangun ACD dan CBD;rasio kaki-proyeksi menghasilkan dua identitas pertama. ACD sebangun CBD memberi CD/AD=BD/CD.",
+    "auditOpsi": [
+      "Benar:AC/AB=AD/AC.",
+      "Benar:BC/AB=BD/BC.",
+      "Benar:perkalian silang rasio tinggi.",
+      "Salah:AD+BD=AB sisi miring,lebih panjang tinggi."
+    ],
+    "level": "C4",
+    "alasanHots": "Melacak korespondensi pada tiga segitiga dengan orientasi berbeda untuk menurunkan identitas produk.",
+    "signature": "sebangun-tinggi-sisi-miring"
+  },
+  {
+    "kode": 1718,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "PGK",
+    "pertanyaan": "Dua segitiga sebangun luasnya sama dan positif. Editor menyatakan hal ini cukup untuk kongruensi,tetapi tanpa kesebangunan kesimpulan gagal. Pilih alasan atau contoh yang sah.",
+    "opsi": [
+      "Jika faktor panjang k>0,maka k²=1 sehingga k=1",
+      "Segitiga siku-siku berkaki3 dan8 serta4 dan6 sama-sama luas12 tetapi tidak kongruen",
+      "Kesamaan luas saja memaksa semua sisi sama",
+      "Dengan kesebangunan,sudut sama dan faktor1 memberi sisi bersesuaian sama"
+    ],
+    "kunci": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pembahasan": "Rasio luas1 memaksa skala1 pada bangun sebangun. Contoh dua segitiga siku-siku tersebut mempunyai kaki dan sisi miring berbeda meski luas sama.",
+    "auditOpsi": [
+      "Benar:faktor panjang positif menolak−1.",
+      "Benar:½×3×8=½×4×6=12,tetapi tripel sisi berbeda.",
+      "Salah:contoh B menyangkal.",
+      "Benar:syarat kongruensi terpenuhi."
+    ],
+    "level": "C5",
+    "alasanHots": "Membuktikan klaim bersyarat secara simbolik dan menilai pentingnya syarat lewat contoh penyangkal.",
+    "signature": "kongruen-sebangun-luas-sama-bukti"
+  },
+  {
+    "kode": 1719,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "Pada ΔABC,DE sejajar BC,D pada AB,E pada AC. AD:DB=2:3. Tentukan Benar/Salah klaim yang saling terkait.",
+    "opsi": [
+      "Luas ADE:luas ABC=4:25",
+      "Luas DBCE:luas ABC=21:25",
+      "Luas ADE:luas DBCE=2:3",
+      "Jika DE=6 maka BC=15"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "AD/AB=2/5;rasio luas4/25 dan sisa21/25. Rasio kecil:sisa4:21,bukan2:3. BC=6×5/2=15.",
+    "auditOpsi": [
+      "Benar:(2/5)²=4/25.",
+      "Benar:1−4/25=21/25.",
+      "Salah:4:21 adalah rasio luas bagian.",
+      "Benar:skala besar/kecil5/2."
+    ],
+    "level": "C4",
+    "alasanHots": "Menghubungkan rasio ruas bagian,sisi bersesuaian,luas kuadrat,dan luas sisa secara konsisten.",
+    "signature": "sebangun-rantai-bagian-luas-sisi"
+  },
+  {
+    "kode": 1720,
+    "topik": "Kesebangunan dan kekongruenan",
+    "tema": "Geometri dan Pengukuran",
+    "difficulty": "Sulit",
+    "type": "Kategori",
+    "pertanyaan": "ΔABC dan ΔDEF masing-masing memiliki AB=DE=8,AC=DF=6,∠A=∠D=60°. Auditor memakai SAS. Tentukan validitas lanjutan bukti.",
+    "opsi": [
+      "Kongruensi sah karena sudut yang sama diapit dua sisi yang sama",
+      "BC=EF mengikuti kongruensi",
+      "Jika sudut60° diganti menjadi informasi ∠B=∠E saja,kriteria SAS yang sama tetap langsung berlaku",
+      "Kesamaan luas kedua segitiga mengikuti kongruensi,tetapi kesamaan luas saja bukan pengganti SAS"
+    ],
+    "kunci": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "pembahasan": "A diapit AB,AC dan D diapit DE,DF. Jika yang sama sudut B,E maka bukan sudut apit pasangan sisi itu,sehingga tidak langsung memenuhi SAS. Luas sama adalah akibat,bukan kriteria umum kongruensi.",
+    "auditOpsi": [
+      "Benar:syarat SAS tepat.",
+      "Benar:sisi ketiga bersesuaian.",
+      "Salah:posisi sudut berubah menjadi bukan apit.",
+      "Benar:kongruensi menjaga luas,konversnya tidak umum."
+    ],
+    "level": "C5",
+    "alasanHots": "Mengaudit ketergantungan kriteria pada posisi sudut dan membedakan akibat dari syarat pembuktian.",
+    "signature": "kongruen-sas-audit-ketergantungan"
+  }
+]

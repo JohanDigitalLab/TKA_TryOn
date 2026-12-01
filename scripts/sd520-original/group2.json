@@ -1,0 +1,2711 @@
+[
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua potong pita masing-masing panjangnya 2/7 meter dan 3/7 meter disambung tanpa tumpang tindih.",
+    "pertanyaan": "Berapa panjang pita setelah disambung?",
+    "options": [
+      "5/14 meter",
+      "6/7 meter",
+      "5/7 meter",
+      "1/7 meter"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Penyebut sudah sama, sehingga pembilang dijumlahkan: 2/7 + 3/7 = 5/7 meter.",
+    "clue": "Ukuran setiap bagian tetap sepertujuh meter.",
+    "strategy": "Menggabungkan bagian seukuran",
+    "check": "(2+3)/7=5/7."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu loyang kue dipotong menjadi 8 bagian sama besar. Lima potong tersedia, lalu dua potong dimakan.",
+    "pertanyaan": "Berapa bagian dari satu loyang yang masih tersedia?",
+    "options": [
+      "3/8",
+      "2/8",
+      "3/6",
+      "7/8"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Lima perdelapan dikurangi dua perdelapan menyisakan tiga perdelapan loyang.",
+    "clue": "Penyebut tetap menunjukkan delapan potongan dalam satu loyang.",
+    "strategy": "Mengurangi bagian pada model kue",
+    "check": "5/8−2/8=3/8."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu takaran minuman memerlukan 1/4 liter sirup. Lani membuat 3 takaran yang sama.",
+    "pertanyaan": "Berapa liter sirup yang diperlukan?",
+    "options": [
+      "1/12",
+      "1/7",
+      "1/4",
+      "3/4"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Tiga takaran berarti 3 × 1/4 = 3/4 liter.",
+    "clue": "Jumlahkan seperempat sebanyak tiga kali.",
+    "strategy": "Perkalian sebagai penjumlahan berulang",
+    "check": "1/4+1/4+1/4=3/4."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebanyak 1/2 batang cokelat dibagikan sama banyak kepada 2 anak.",
+    "pertanyaan": "Berapa bagian dari satu batang utuh yang diterima setiap anak?",
+    "options": [
+      "1 batang",
+      "1/4 batang",
+      "1/2 batang",
+      "2 batang"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Separuh batang dibagi dua menghasilkan seperempat batang untuk setiap anak.",
+    "clue": "Bagilah bagian setengah itu sekali lagi menjadi dua.",
+    "strategy": "Pembagian melalui pemartisian",
+    "check": "1/2÷2=1/4; 2×1/4=1/2."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Diagram pita satu meter dibagi menjadi 6 ruas sama panjang. Tiga ruas diberi warna biru dan satu ruas lain diberi warna kuning.",
+    "pertanyaan": "Berapa bagian pita yang berwarna?",
+    "options": [
+      "4/12",
+      "1/6",
+      "2/3",
+      "1/2"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Ada 4 dari 6 ruas berwarna. Pecahan 4/6 disederhanakan menjadi 2/3.",
+    "clue": "Gabungkan ruas biru dan kuning, lalu sederhanakan.",
+    "strategy": "Membaca diagram bagian",
+    "check": "3/6+1/6=4/6=2/3."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Raka menulis 1/3 + 1/3 = 2/6 karena ia menjumlahkan pembilang dan penyebut.",
+    "pertanyaan": "Perbaikan hasil yang tepat adalah ....",
+    "options": [
+      "2/3",
+      "1/6",
+      "1/3",
+      "3/2"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Pada penjumlahan pecahan berpenyebut sama, penyebut tidak dijumlahkan. Dua bagian sepertiga adalah 2/3.",
+    "clue": "Nama ukuran bagiannya tetap sepertiga.",
+    "strategy": "Diagnosis kesalahan penyebut",
+    "check": "1/3+1/3=(1+1)/3=2/3."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah kartu menampilkan bilangan sasaran 3/4.",
+    "pertanyaan": "Pilih semua operasi yang hasilnya sama dengan bilangan sasaran.",
+    "options": [
+      "1/4 + 1/2",
+      "1 − 1/4",
+      "3 × 1/4",
+      "3/4 ÷ 2"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Tiga operasi pertama menghasilkan 3/4. Operasi terakhir menghasilkan 3/8.",
+    "clue": "Samakan penyebut untuk penjumlahan; periksa pembagian secara terpisah.",
+    "strategy": "Mencocokkan beberapa representasi operasi",
+    "check": "A=3/4; B=3/4; C=3/4; D=3/8."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Tersedia 5/6 meter tali. Sebanyak 1/6 meter dipotong untuk mengikat sebuah kotak.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Tali tersisa 4/6 meter.",
+      "Tali tersisa 2/3 meter.",
+      "Tali yang dipotong lebih panjang daripada sisanya.",
+      "Jika dipotong lagi 1/6 meter, sisanya 1/2 meter."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sisa pertama 4/6 = 2/3 meter, lebih panjang dari 1/6 meter. Sisa setelah pemotongan kedua 3/6 = 1/2 meter.",
+    "clue": "Nyatakan seluruh panjang dalam satuan seperenam meter.",
+    "strategy": "Menelusuri dua tahap pemotongan",
+    "check": "5/6−1/6=4/6; 4/6−1/6=3/6."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah botol berisi 3/4 liter air. Dituangkan 1/4 liter ke gelas tanpa ada air yang tumpah.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Air tersisa 1/2 liter.",
+      "Air tersisa 2/4 liter.",
+      "Air tersisa 2/0 liter.",
+      "Air yang dituang lebih banyak daripada air yang tersisa."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Sisa air 3/4 − 1/4 = 2/4 = 1/2 liter. Penyebut tidak dikurangi, dan 1/4 lebih kecil daripada 1/2.",
+    "clue": "Kurangi banyak bagian, bukan ukuran bagiannya.",
+    "strategy": "Menilai makna pengurangan pecahan",
+    "check": "Sisa=2/4; dituang=1/4<2/4; pembagian oleh nol tidak terdefinisi."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua kantong masing-masing berisi 1/3 kilogram kacang. Seluruh kacang digabung, lalu dibagi rata ke dua wadah.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Massa gabungan adalah 2/6 kilogram.",
+      "Setiap wadah berisi 1/6 kilogram.",
+      "Massa gabungan adalah 2/3 kilogram.",
+      "Setiap wadah berisi 1/3 kilogram."
+    ],
+    "answers": [
+      "Salah",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Gabungan dua kantong adalah 2 × 1/3 = 2/3 kilogram. Membaginya rata menjadi dua mengembalikan massa setiap bagian menjadi 1/3 kilogram.",
+    "clue": "Pisahkan tahap menggabungkan dan tahap membagi.",
+    "strategy": "Operasi berbalik pada konteks massa",
+    "check": "2×1/3=2/3; (2/3)÷2=1/3."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Untuk membuat adonan, ibu mencampurkan 2/3 kilogram tepung terigu dengan 1/4 kilogram tepung beras.",
+    "pertanyaan": "Berapa kilogram massa kedua tepung itu?",
+    "options": [
+      "3/7",
+      "5/12",
+      "11/12",
+      "1 1/12"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "KPK dari 3 dan 4 adalah 12. Jumlahnya 8/12 + 3/12 = 11/12 kilogram.",
+    "clue": "Gunakan bagian berukuran seperdua belas.",
+    "strategy": "Penjumlahan penyebut berbeda",
+    "check": "2/3+1/4=8/12+3/12=11/12."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Papan sepanjang 2 1/4 meter dipotong sepanjang 5/6 meter untuk sebuah rak.",
+    "pertanyaan": "Berapa meter panjang papan yang tersisa?",
+    "options": [
+      "1 5/12",
+      "1 7/12",
+      "2 7/12",
+      "1 1/6"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Ubah ke perdua belas: 2 1/4 = 27/12 dan 5/6 = 10/12. Sisanya 17/12 = 1 5/12 meter.",
+    "clue": "Ubah pecahan campuran menjadi pecahan biasa sebelum mengurangi.",
+    "strategy": "Pengurangan pecahan campuran",
+    "check": "9/4−5/6=27/12−10/12=17/12."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah resep untuk satu loyang membutuhkan 3/4 cangkir gula. Dina hanya membuat 2/3 dari resep itu.",
+    "pertanyaan": "Berapa cangkir gula yang diperlukan?",
+    "options": [
+      "1 5/12",
+      "9/8",
+      "5/7",
+      "1/2"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Bagian resep dikalikan kebutuhan gula: 2/3 × 3/4 = 6/12 = 1/2 cangkir.",
+    "clue": "Kata 'dari' pada bagian resep menunjukkan perkalian.",
+    "strategy": "Mengalikan pecahan sebagai penskalaan resep",
+    "check": "(2/3)×(3/4)=1/2."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebanyak 3/2 liter madu akan dimasukkan ke botol-botol berkapasitas 1/4 liter, semuanya diisi penuh.",
+    "pertanyaan": "Berapa botol yang diperlukan?",
+    "options": [
+      "3",
+      "6",
+      "8",
+      "3/8"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Banyak botol adalah 3/2 ÷ 1/4 = 3/2 × 4 = 6.",
+    "clue": "Hitung banyak seperempat liter dalam satu setengah liter.",
+    "strategy": "Pembagian sebagai pengukuran kapasitas",
+    "check": "6×1/4=3/2 liter."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada garis bilangan, sebuah titik berawal di 1/6. Titik digeser 1/2 satuan ke kanan, lalu 1/3 satuan ke kiri.",
+    "pertanyaan": "Di bilangan berapa titik itu berakhir?",
+    "options": [
+      "0",
+      "2/3",
+      "1/3",
+      "1"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Gerak ke kanan menambah dan ke kiri mengurangi. Hasilnya 1/6 + 3/6 − 2/6 = 2/6 = 1/3.",
+    "clue": "Terjemahkan arah gerak menjadi tambah dan kurang.",
+    "strategy": "Lintasan pada garis bilangan",
+    "check": "1/6+1/2−1/3=2/6=1/3."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kotak bilangan memenuhi □ + 3/8 = 5/6.",
+    "pertanyaan": "Bilangan apa yang harus mengisi kotak?",
+    "options": [
+      "11/24",
+      "2/2",
+      "8/14",
+      "29/24"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Kurangi 5/6 dengan 3/8: 20/24 − 9/24 = 11/24.",
+    "clue": "Gunakan pengurangan untuk membalik penjumlahan.",
+    "strategy": "Masalah terbalik dengan bilangan hilang",
+    "check": "11/24+9/24=20/24=5/6."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Arif menghitung 3/5 ÷ 2/3 menjadi 3/5 × 2/3 = 2/5.",
+    "pertanyaan": "Hasil pembagian yang benar adalah ....",
+    "options": [
+      "2/5",
+      "5/9",
+      "1 1/9",
+      "9/10"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Untuk membagi dengan 2/3, kalikan dengan kebalikannya, 3/2. Hasilnya 9/10.",
+    "clue": "Yang dibalik adalah pecahan pembagi.",
+    "strategy": "Diagnosis salah membalik pembagi",
+    "check": "(3/5)÷(2/3)=(3/5)×(3/2)=9/10."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di papan tertulis 1/2 + 3/4 × 2/3 tanpa tanda kurung.",
+    "pertanyaan": "Berapa hasil operasi itu?",
+    "options": [
+      "5/6",
+      "1",
+      "2/3",
+      "3/2"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Perkalian dikerjakan dahulu: 3/4 × 2/3 = 1/2. Kemudian 1/2 + 1/2 = 1.",
+    "clue": "Jangan menjumlahkan sebelum menyelesaikan perkalian.",
+    "strategy": "Prioritas operasi pecahan",
+    "check": "1/2+(3/4×2/3)=1/2+1/2=1."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah tangki mula-mula terisi 3/4 bagian. Air sebanyak 1/3 dari air yang ada digunakan untuk mencuci.",
+    "pertanyaan": "Berapa bagian kapasitas tangki yang masih berisi air?",
+    "options": [
+      "5/12",
+      "2/3",
+      "1/2",
+      "1/4"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Air terpakai 1/3 × 3/4 = 1/4 kapasitas. Sisanya 3/4 − 1/4 = 1/2 kapasitas.",
+    "clue": "Sepertiga yang dipakai dihitung dari air yang ada, bukan dari kapasitas tangki.",
+    "strategy": "Membedakan acuan bagian",
+    "check": "3/4×(1−1/3)=3/4×2/3=1/2."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panjang rute jalan santai 7/8 kilometer. Peserta sudah melewati 1/4 kilometer dan kemudian 1/3 kilometer lagi.",
+    "pertanyaan": "Berapa kilometer lagi sampai garis akhir?",
+    "options": [
+      "7/24",
+      "5/12",
+      "1/8",
+      "11/24"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jarak tersisa 7/8 − 1/4 − 1/3 = 21/24 − 6/24 − 8/24 = 7/24 kilometer.",
+    "clue": "Kurangkan kedua ruas yang sudah ditempuh dari panjang rute.",
+    "strategy": "Selisih rute dengan dua ruas perjalanan",
+    "check": "7/24+1/4+1/3=21/24=7/8."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu gulung tali sepanjang 2 2/3 meter dipotong menjadi bagian-bagian sepanjang 2/3 meter tanpa sisa.",
+    "pertanyaan": "Berapa banyak potongan yang diperoleh?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Panjang awal 8/3 meter. Banyak potongan 8/3 ÷ 2/3 = 4.",
+    "clue": "Bandingkan banyak bagian sepertiga pada panjang awal dan setiap potongan.",
+    "strategy": "Pembagian pecahan campuran dengan pecahan",
+    "check": "4×2/3=8/3=2 2/3."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kendi berisi 2/3 liter air. Air ditambah sampai isinya tepat 1 1/4 liter.",
+    "pertanyaan": "Berapa liter air yang ditambahkan?",
+    "options": [
+      "11/12",
+      "7/12",
+      "1/2",
+      "1 11/12"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Tambahan adalah selisih target dan isi awal: 5/4 − 2/3 = 15/12 − 8/12 = 7/12 liter.",
+    "clue": "Cari selisih, bukan jumlah kedua isi.",
+    "strategy": "Melengkapi volume menuju target",
+    "check": "2/3+7/12=8/12+7/12=5/4."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah kelompok membandingkan cara menghitung 5/6 − 1/4.",
+    "pertanyaan": "Pilih semua cara atau hasil yang benar.",
+    "options": [
+      "Mengubahnya menjadi 10/12 − 3/12.",
+      "Hasilnya 7/12.",
+      "Menghitung (5 − 1)/(6 − 4).",
+      "Memeriksa hasil dengan 7/12 + 1/4 = 5/6."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Penyebut disamakan menjadi 12 sehingga hasilnya 7/12. Penjumlahan kembali membuktikan hasil; mengurangi pembilang dan penyebut langsung tidak sah.",
+    "clue": "Pecahan harus memakai satuan bagian yang sama.",
+    "strategy": "Membandingkan strategi dan pemeriksaan balik",
+    "check": "10/12−3/12=7/12; 7/12+3/12=10/12; C=2≠7/12."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Dari 3/4 kilogram beras, sebanyak 2/5 bagiannya digunakan untuk memasak.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Beras yang digunakan 3/10 kilogram.",
+      "Beras yang tersisa 7/20 kilogram.",
+      "Beras yang tersisa 9/20 kilogram.",
+      "Massa awal sama dengan 5/2 kali massa yang digunakan."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Yang digunakan 2/5 × 3/4 = 3/10. Sisanya 15/20 − 6/20 = 9/20. Perbandingan awal terhadap penggunaan adalah 5/2.",
+    "clue": "Hitung dahulu bagian yang digunakan, lalu kurangkan dari massa awal.",
+    "strategy": "Bagian dari pecahan dan hubungan kebalikan",
+    "check": "Pakai=3/10; sisa=9/20; (3/4)÷(3/10)=5/2."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sari mencari operasi yang menghasilkan bilangan lebih besar daripada 1/2.",
+    "pertanyaan": "Pilih semua operasi yang memenuhi syarat.",
+    "options": [
+      "3/4 − 1/3",
+      "2/3 × 3/4",
+      "1/3 + 1/4",
+      "3/4 ÷ 1/2"
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Hasil berurutan adalah 5/12, 1/2, 7/12, dan 3/2. Hanya dua hasil terakhir yang lebih besar daripada 1/2.",
+    "clue": "'Lebih besar' tidak mencakup hasil yang tepat sama.",
+    "strategy": "Membandingkan hasil dengan nilai batas",
+    "check": "A=5/12<6/12; B=1/2; C=7/12>6/12; D=3/2."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Untuk membuat 4 hiasan yang sama, tersedia pita 1 1/2 meter. Setiap hiasan memerlukan 1/3 meter pita.",
+    "pertanyaan": "Pilih semua kesimpulan yang benar.",
+    "options": [
+      "Empat hiasan memerlukan 4/3 meter pita.",
+      "Pita yang tersedia kurang 1/6 meter.",
+      "Setelah empat hiasan dibuat, pita tersisa 1/6 meter.",
+      "Pita tersedia cukup untuk lima hiasan utuh."
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Empat hiasan memakai 4/3 meter. Sisa 3/2 − 4/3 = 1/6 meter, belum cukup untuk hiasan kelima yang memerlukan 1/3 meter.",
+    "clue": "Bandingkan sisa dengan kebutuhan satu hiasan.",
+    "strategy": "Kecukupan bahan dan sisa potongan",
+    "check": "3/2−4/3=1/6; 5/3>3/2."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Satu wadah berisi 5/6 liter jus. Setiap gelas diisi tepat 1/3 liter, tanpa tumpah.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Dua gelas penuh menggunakan 2/3 liter jus.",
+      "Setelah dua gelas penuh, sisa jus 1/6 liter.",
+      "Jus cukup untuk tiga gelas penuh.",
+      "Banyak gelas penuh dihitung dengan 5/6 × 1/3."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Dua gelas memakai 4/6 liter sehingga sisa 1/6 liter. Tiga gelas memerlukan 1 liter. Banyak gelas diperoleh dengan pembagian, bukan perkalian.",
+    "clue": "Bedakan banyak gelas secara teoritis dan banyak gelas yang benar-benar penuh.",
+    "strategy": "Pembagian dengan batas gelas penuh",
+    "check": "(5/6)÷(1/3)=5/2; dua penuh, sisa 1/6; tiga butuh 1 liter."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pita sepanjang 3/4 meter dipotong menjadi potongan sepanjang 1/8 meter. Setiap potongan harus utuh dan tidak ada panjang yang hilang.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Diperoleh 6 potongan.",
+      "Banyak potongan dihitung dengan 3/4 × 1/8.",
+      "Setelah mengambil 2 potongan, tersisa 1/2 meter.",
+      "Sisa setelah mengambil 2 potongan adalah 1/4 meter."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Pembagian pengukuran memberi (3/4) ÷ (1/8) = 6 potongan. Dua potongan memakai 2/8 = 1/4 meter, sehingga sisa 3/4 − 1/4 = 1/2 meter.",
+    "clue": "Tanyakan berapa bagian berukuran 1/8 yang termuat dalam 3/4.",
+    "strategy": "Pembagian pengukuran pecahan dan inventaris potongan",
+    "check": "A: 6 × 1/8 = 3/4, jadi 6 potongan. B: Perkalian menghasilkan 3/32, bukan banyak potongan; perlu pembagian. C: 3/4 − 2 × 1/8 = 1/2. D: 1/4 adalah panjang terpakai, bukan sisa."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah persegi panjang memiliki panjang 3/4 meter dan lebar 2/3 meter.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luasnya 1/2 meter persegi.",
+      "Kelilingnya 17/12 meter.",
+      "Luas diperoleh dengan menjumlahkan panjang dan lebar.",
+      "Kelilingnya 2 5/6 meter."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas 3/4 × 2/3 = 1/2. Keliling 2 × (3/4 + 2/3) = 2 × 17/12 = 17/6 = 2 5/6 meter.",
+    "clue": "Luas memakai perkalian, sedangkan keliling menjumlahkan empat sisi.",
+    "strategy": "Memilih operasi pecahan sesuai besaran",
+    "check": "L=6/12=1/2; K=2×17/12=17/6."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah mesin membagi bilangan masukan dengan 3/4. Bilangan masukannya 1/2.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Bilangan keluarannya 3/8.",
+      "Bilangan keluarannya 2/3.",
+      "Bilangan keluarannya lebih besar daripada masukannya.",
+      "Pembagian ini sama dengan mengalikan masukan dengan 3/4."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Membagi dengan 3/4 sama dengan mengalikan 4/3. Hasil 2/3 lebih besar daripada 1/2.",
+    "clue": "Membagi dengan bilangan positif kurang dari satu memperbesar nilai.",
+    "strategy": "Memahami efek pembagi pecahan",
+    "check": "(1/2)÷(3/4)=2/3; 2/3−1/2=1/6>0."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Persediaan tepung dipakai 1/3 bagiannya untuk roti. Kemudian 1/4 dari sisa tepung dipakai untuk kue. Tepung yang masih ada 3/2 kilogram.",
+    "pertanyaan": "Berapa kilogram persediaan tepung semula?",
+    "options": [
+      "2 4/7",
+      "3",
+      "3 3/5",
+      "4 1/2"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Bagian akhir adalah 2/3 × 3/4 = 1/2 dari persediaan awal. Jika setengahnya 3/2 kilogram, persediaan awal 3 kilogram.",
+    "clue": "Hitung bagian yang tersisa pada setiap tahap, lalu bekerja mundur.",
+    "strategy": "Masalah terbalik dengan sisa bertingkat",
+    "check": "3×2/3×3/4=3/2 kilogram."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu botol pewarna 5/6 liter dipakai untuk 4 poster. Setiap poster menghabiskan 1/8 liter. Sisa pewarna dibagi rata untuk 2 kartu besar.",
+    "pertanyaan": "Berapa liter pewarna untuk setiap kartu besar?",
+    "options": [
+      "1/3",
+      "2/3",
+      "1/12",
+      "1/6"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Empat poster memakai 4/8 = 1/2 liter. Sisa 5/6 − 1/2 = 1/3 liter; tiap kartu mendapat 1/3 ÷ 2 = 1/6 liter.",
+    "clue": "Selesaikan penggunaan poster sebelum membagi sisanya.",
+    "strategy": "Operasi campuran dalam alokasi bertahap",
+    "check": "(5/6−4×1/8)÷2=(1/3)÷2=1/6."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua pipa bekerja dengan laju tetap. Pipa A mengisi 1/3 kapasitas bak per jam, sedangkan pipa B mengisi 1/6 kapasitas bak per jam. Bak awalnya kosong.",
+    "pertanyaan": "Berapa jam waktu yang diperlukan untuk mengisi 3/4 kapasitas bak jika kedua pipa dibuka bersama?",
+    "options": [
+      "1 1/2",
+      "2",
+      "3/8",
+      "4 1/2"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Laju gabungan 1/3 + 1/6 = 1/2 kapasitas per jam. Waktu untuk 3/4 kapasitas adalah 3/4 ÷ 1/2 = 3/2 jam.",
+    "clue": "Jumlahkan laju terlebih dahulu; waktu adalah bagian kapasitas dibagi laju.",
+    "strategy": "Penjumlahan laju pecahan",
+    "check": "(1/3+1/6)×3/2=1/2×3/2=3/4."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Nina ingin menambahkan tepung pada 2/3 kilogram tepung yang tersedia. Jumlah akhirnya harus lebih dari 1 kilogram tetapi kurang dari 1 1/4 kilogram.",
+    "pertanyaan": "Tambahan tepung mana yang memenuhi kedua batas tersebut?",
+    "options": [
+      "1/3 kilogram",
+      "7/12 kilogram",
+      "1/2 kilogram",
+      "2/3 kilogram"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Tambahan harus lebih dari 1/3 dan kurang dari 7/12 kilogram. Hanya 1/2 yang berada di antara kedua batas. Jumlahnya 7/6 kilogram.",
+    "clue": "Nilai yang tepat menyentuh batas tidak memenuhi kata 'lebih' atau 'kurang'.",
+    "strategy": "Menentukan interval tambahan pecahan",
+    "check": "A total=1; B=5/4; C=7/6 antara 1 dan 5/4; D=4/3."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah wadah berisi 2 1/4 liter jus. Jus dituangkan ke gelas berukuran 2/5 liter, masing-masing harus penuh. Tidak ada jus yang tumpah.",
+    "pertanyaan": "Berapa gelas penuh terbanyak dan berapa liter jus yang tersisa?",
+    "options": [
+      "5 gelas; sisa 1/4 liter",
+      "5 gelas; sisa 1/10 liter",
+      "6 gelas; sisa 3/20 liter",
+      "4 gelas; sisa 1/4 liter"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Lima gelas menggunakan 5 × 2/5 = 2 liter sehingga sisa 1/4 liter. Enam gelas memerlukan 12/5 liter, melebihi 9/4 liter.",
+    "clue": "Bulatkan banyak gelas ke bawah, lalu hitung sisa dari volume sebenarnya.",
+    "strategy": "Hasil bagi pecahan dengan kendala benda utuh",
+    "check": "(9/4)÷(2/5)=45/8=5 5/8; sisa=9/4−2=1/4."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua cara meracik cat dibandingkan. Cara P mencampur 3/4 liter cat dengan 2/3 liter cat, kemudian memakai setengah campuran. Cara Q memakai seluruh campuran 1/2 liter dan 1/6 liter cat.",
+    "pertanyaan": "Bagaimana perbandingan volume cat yang dipakai?",
+    "options": [
+      "P lebih sedikit 1/24 liter.",
+      "P dan Q sama banyak.",
+      "P lebih banyak 1/12 liter.",
+      "P lebih banyak 1/24 liter."
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "P memakai (3/4 + 2/3) ÷ 2 = 17/24 liter. Q memakai 1/2 + 1/6 = 16/24 liter. P lebih banyak 1/24 liter.",
+    "clue": "Hitung volume yang dipakai, bukan hanya volume campuran awal.",
+    "strategy": "Membandingkan dua prosedur peracikan",
+    "check": "P=17/24; Q=2/3=16/24; P−Q=1/24."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah toko memiliki 3 1/2 kilogram kacang. Kacang akan dikemas dalam paket 3/4 kilogram. Paket harus penuh dan sisanya tetap disimpan.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Dapat dibuat paling banyak 4 paket penuh.",
+      "Sisa kacang setelah 4 paket adalah 1/2 kilogram.",
+      "Lima paket penuh membutuhkan tambahan 1/4 kilogram.",
+      "Sisa setelah 4 paket cukup untuk satu paket penuh lagi."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Empat paket memakai 3 kilogram, menyisakan 1/2 kilogram. Lima paket memerlukan 15/4 kilogram, lebih banyak 1/4 kilogram daripada persediaan 14/4 kilogram.",
+    "clue": "Uji kebutuhan empat dan lima paket terhadap persediaan.",
+    "strategy": "Optimasi jumlah kemasan dan kekurangan",
+    "check": "4×3/4=3; 7/2−3=1/2; 15/4−14/4=1/4."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah bilangan positif x memenuhi x × 3/4 + 1/6 = 2/3.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Nilai x × 3/4 adalah 1/2.",
+      "Nilai x adalah 3/8.",
+      "Nilai x adalah 2/3.",
+      "Mengurangi kedua ruas dengan 1/6 merupakan langkah awal yang sah."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Setelah dikurangi 1/6, diperoleh x × 3/4 = 1/2. Membagi 1/2 dengan 3/4 menghasilkan x = 2/3.",
+    "clue": "Balik operasi dari yang terakhir dilakukan.",
+    "strategy": "Menilai langkah penyelesaian persamaan pecahan",
+    "check": "2/3−1/6=1/2; (1/2)÷(3/4)=2/3; (2/3)×3/4+1/6=2/3."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebidang lahan dibagi: 2/5 bagian untuk sayur. Dari lahan yang belum digunakan, 1/3 bagiannya untuk kolam. Sisanya untuk jalan dan taman.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Kolam menempati 1/3 dari seluruh lahan.",
+      "Kolam menempati 1/5 dari seluruh lahan.",
+      "Jalan dan taman menempati 2/5 dari seluruh lahan.",
+      "Bagian sayur dan kolam bersama-sama adalah 11/15 dari seluruh lahan."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Sisa setelah sayur 3/5. Kolam mengambil 1/3 × 3/5 = 1/5 seluruh lahan. Sisa akhir 2/5; sayur dan kolam bersama-sama 3/5.",
+    "clue": "Perhatikan bahwa sepertiga dihitung dari lahan yang belum digunakan.",
+    "strategy": "Membedakan bagian keseluruhan dan bagian sisa",
+    "check": "Kolam=1/5; sisa=1−2/5−1/5=2/5; terpakai=3/5≠11/15."
+  },
+  {
+    "topic": "Operasi hitung pecahan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua siswa menaksir hasil H = 7/8 ÷ 5/6 tanpa mengubahnya menjadi desimal.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "H lebih besar daripada 1.",
+      "H lebih kecil daripada 7/8.",
+      "H sama dengan 21/20.",
+      "H lebih besar daripada 3/2."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Karena 7/8 > 5/6, hasil baginya melebihi 1. Nilai tepatnya 7/8 × 6/5 = 21/20, yang masih kurang dari 3/2 dan lebih besar dari 7/8.",
+    "clue": "Bandingkan pembilang pembagian dengan pembaginya untuk menaksir terhadap satu.",
+    "strategy": "Estimasi hasil bagi dan verifikasi eksak",
+    "check": "7/8−5/6=1/24>0; H=42/40=21/20; 1<21/20<3/2."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kotak berisi 100 manik-manik. Sebanyak 35 di antaranya berwarna hijau.",
+    "pertanyaan": "Berapa persen manik-manik yang berwarna hijau?",
+    "options": [
+      "3,5%",
+      "65%",
+      "350%",
+      "35%"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Persen berarti per seratus. Sebanyak 35 dari 100 adalah 35%.",
+    "clue": "Jumlah seluruh manik sudah tepat seratus.",
+    "strategy": "Makna persen sebagai per seratus",
+    "check": "35/100×100%=35%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada layar timbangan, massa sebuah paket tertulis 0,5 kilogram.",
+    "pertanyaan": "Pecahan paling sederhana yang menyatakan massa itu adalah ....",
+    "options": [
+      "1/5 kilogram",
+      "1/2 kilogram",
+      "5/100 kilogram",
+      "5/2 kilogram"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "0,5 = 5/10. Membagi pembilang dan penyebut dengan 5 menghasilkan 1/2.",
+    "clue": "Satu angka di belakang koma menunjukkan persepuluhan.",
+    "strategy": "Konversi desimal ke pecahan sederhana",
+    "check": "0,5=5/10=1/2."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Satu persegi dibagi menjadi 4 petak sama luas. Tiga petak diarsir.",
+    "pertanyaan": "Bilangan desimal yang menyatakan bagian diarsir adalah ....",
+    "options": [
+      "0,75",
+      "0,25",
+      "0,34",
+      "0,43"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Bagian diarsir 3/4 = 75/100 = 0,75.",
+    "clue": "Ubah penyebut empat menjadi seratus.",
+    "strategy": "Konversi diagram pecahan ke desimal",
+    "check": "3/4=75/100=0,75."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua botol berlabel isi 0,7 liter dan 0,65 liter.",
+    "pertanyaan": "Pernyataan perbandingan yang tepat adalah ....",
+    "options": [
+      "0,7 < 0,65",
+      "0,7 = 0,65",
+      "0,7 > 0,65",
+      "0,7 < 0,60"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Tuliskan 0,7 sebagai 0,70. Karena 70 perseratus lebih besar daripada 65 perseratus, 0,7 > 0,65.",
+    "clue": "Samakan banyak angka di belakang koma dengan menambahkan nol di akhir.",
+    "strategy": "Perbandingan berdasarkan nilai tempat",
+    "check": "0,70−0,65=0,05>0."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Indikator baterai menunjukkan 25% dari kapasitas penuh.",
+    "pertanyaan": "Bagian kapasitas baterai itu setara dengan ....",
+    "options": [
+      "1/5",
+      "1/25",
+      "3/4",
+      "1/4"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "25% = 25/100 = 1/4 kapasitas.",
+    "clue": "Sederhanakan dua puluh lima per seratus.",
+    "strategy": "Konversi persen ke pecahan",
+    "check": "25/100=1/4."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Ari membaca 0,08 sebagai delapan persepuluh.",
+    "pertanyaan": "Bacaan nilai yang benar untuk 0,08 adalah ....",
+    "options": [
+      "Delapan satuan",
+      "Delapan perseratus",
+      "Delapan persepuluh",
+      "Delapan perseribu"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Angka 8 berada pada tempat perseratus, sehingga 0,08 = 8/100.",
+    "clue": "Hitung posisi angka delapan dari tanda koma.",
+    "strategy": "Diagnosis salah membaca nilai tempat",
+    "check": "0,08=8×1/100, bukan 8×1/10."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah kartu menyatakan setengah bagian dari sebuah benda utuh.",
+    "pertanyaan": "Pilih semua penulisan yang senilai dengan kartu itu.",
+    "options": [
+      "0,5",
+      "50%",
+      "5%",
+      "2/4"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Setengah sama dengan 0,5, 50%, dan 2/4. Sementara 5% hanya 5/100.",
+    "clue": "Nyatakan setiap pilihan sebagai bagian dari seratus.",
+    "strategy": "Mengidentifikasi kesetaraan lintas representasi",
+    "check": "1/2=0,5=50/100=2/4; 5%=1/20."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Tiga kartu bernilai 0,2; 1/4; dan 30% diletakkan di meja.",
+    "pertanyaan": "Pilih semua pernyataan perbandingan yang benar.",
+    "options": [
+      "0,2 lebih kecil daripada 1/4.",
+      "30% lebih kecil daripada 0,2.",
+      "1/4 lebih kecil daripada 30%.",
+      "0,2 sama dengan 20%."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Nilai ketiga kartu adalah 0,20; 0,25; dan 0,30. Urutannya 0,2 < 1/4 < 30%.",
+    "clue": "Ubah semua kartu menjadi desimal dua angka.",
+    "strategy": "Mengurutkan pecahan desimal dan persen",
+    "check": "0,20<0,25<0,30; 0,2×100%=20%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah gambar terdiri atas 10 kotak sama luas. Empat kotak diwarnai merah.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Bagian merah adalah 4/10.",
+      "Bagian merah adalah 0,4.",
+      "Bagian merah adalah 4%.",
+      "Bagian yang tidak merah adalah 0,4."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Empat dari sepuluh adalah 4/10 = 0,4 = 40%. Bagian yang tidak merah 6/10 = 0,6.",
+    "clue": "Ada enam kotak yang tidak diwarnai.",
+    "strategy": "Menghubungkan model sepuluh bagian dengan simbol",
+    "check": "Merah=4/10=0,4=40%; bukan merah=6/10=0,6."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Label dua wadah menunjukkan 0,6 liter dan 0,60 liter.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Wadah kedua berisi sepuluh kali isi wadah pertama.",
+      "Kedua isi sama banyak.",
+      "0,6 setara dengan 6%.",
+      "0,60 setara dengan 60/100."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Nol di akhir bagian desimal tidak mengubah nilai. Jadi 0,6 = 0,60 = 60/100 = 60%, bukan 6%.",
+    "clue": "Bedakan nol di akhir desimal dan perpindahan tanda koma.",
+    "strategy": "Menilai pengaruh nol di belakang desimal",
+    "check": "6/10=60/100; 6%=0,06≠0,6."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dalam survei, 3/8 dari peserta memilih permainan papan.",
+    "pertanyaan": "Berapa persen peserta yang memilih permainan papan?",
+    "options": [
+      "37,5%",
+      "3,8%",
+      "38%",
+      "62,5%"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "3 ÷ 8 = 0,375. Dikalikan 100% menjadi 37,5%.",
+    "clue": "Seperdelapan sama dengan 12,5%.",
+    "strategy": "Mengubah pecahan dengan penyebut delapan menjadi persen",
+    "check": "3/8×100%=300/8%=37,5%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada garis bilangan, empat titik diberi label 0,45; 2/5; 48%; dan 1/2.",
+    "pertanyaan": "Urutan label dari kiri ke kanan adalah ....",
+    "options": [
+      "0,45; 2/5; 48%; 1/2",
+      "2/5; 48%; 0,45; 1/2",
+      "1/2; 48%; 0,45; 2/5",
+      "2/5; 0,45; 48%; 1/2"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Nilai desimalnya 0,45; 0,40; 0,48; dan 0,50. Dari terkecil urutannya 2/5; 0,45; 48%; 1/2.",
+    "clue": "Titik paling kiri memiliki nilai paling kecil.",
+    "strategy": "Mengurutkan representasi campuran di garis bilangan",
+    "check": "0,40<0,45<0,48<0,50."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kelas berisi 32 siswa. Sebanyak 75% siswa membawa bekal.",
+    "pertanyaan": "Berapa siswa yang membawa bekal?",
+    "options": [
+      "8",
+      "24",
+      "25",
+      "30"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "75% = 3/4. Maka 3/4 × 32 = 24 siswa.",
+    "clue": "Gunakan pecahan sederhana yang setara dengan 75%.",
+    "strategy": "Menghitung persen dari banyak benda",
+    "check": "0,75×32=24."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Harga sebuah tas Rp80.000. Toko memberikan diskon 15% dari harga tersebut.",
+    "pertanyaan": "Berapa harga tas setelah diskon?",
+    "options": [
+      "Rp12.000",
+      "Rp65.000",
+      "Rp68.000",
+      "Rp92.000"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Diskon 15% × Rp80.000 = Rp12.000. Harga setelah diskon Rp80.000 − Rp12.000 = Rp68.000.",
+    "clue": "Yang ditanyakan harga bayar, bukan besar potongan.",
+    "strategy": "Menghitung harga setelah persentase pengurangan",
+    "check": "80000×(1−0,15)=68000."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dari 40 bibit yang ditanam, 6 bibit tidak tumbuh.",
+    "pertanyaan": "Berapa persen bibit yang tumbuh?",
+    "options": [
+      "85%",
+      "15%",
+      "60%",
+      "94%"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Bibit yang tumbuh 40 − 6 = 34. Persentasenya 34/40 × 100% = 85%.",
+    "clue": "Tentukan jumlah yang tumbuh sebelum menghitung persentase.",
+    "strategy": "Persentase komplemen keberhasilan",
+    "check": "34/40=0,85=85%; gagal=15%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panjang dua ruas lintasan adalah 0,85 kilometer dan 3/5 kilometer.",
+    "pertanyaan": "Berapa kilometer panjang gabungan kedua ruas?",
+    "options": [
+      "0,88",
+      "1,15",
+      "1,35",
+      "1,45"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Ubah 3/5 menjadi 0,6. Jumlahnya 0,85 + 0,60 = 1,45 kilometer.",
+    "clue": "Samakan bentuk bilangan sebelum menjumlahkan.",
+    "strategy": "Penjumlahan pecahan dan desimal dalam pengukuran",
+    "check": "0,85+3/5=0,85+0,6=1,45."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sinta mengubah 0,125 menjadi 125% dengan langsung menuliskan angka 125 di depan tanda persen.",
+    "pertanyaan": "Perbaikan yang tepat adalah ....",
+    "options": [
+      "0,125%",
+      "12,5%",
+      "1,25%",
+      "1250%"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Untuk mengubah desimal ke persen, kalikan nilainya dengan 100. Jadi 0,125 = 12,5%.",
+    "clue": "Tanda persen menyatakan pembagian dengan seratus.",
+    "strategy": "Diagnosis kesalahan letak koma pada persen",
+    "check": "0,125×100%=12,5%; 12,5/100=0,125."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Persediaan beras di dapur 2,4 kilogram. Sebanyak 25% dari persediaan dipakai untuk makan siang.",
+    "pertanyaan": "Berapa kilogram beras yang tersisa?",
+    "options": [
+      "0,6",
+      "2,15",
+      "1,8",
+      "1,9"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Beras tersisa 75% dari 2,4 kilogram, yaitu 0,75 × 2,4 = 1,8 kilogram.",
+    "clue": "Bagian yang tersisa adalah seratus persen dikurangi bagian terpakai.",
+    "strategy": "Persentase sisa pada besaran desimal",
+    "check": "Pakai=2,4×0,25=0,6; sisa=2,4−0,6=1,8."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah indikator menunjukkan 60% pekerjaan telah selesai. Angka itu mewakili 18 halaman yang sudah diperiksa.",
+    "pertanyaan": "Berapa jumlah seluruh halaman yang harus diperiksa?",
+    "options": [
+      "30",
+      "10,8",
+      "36",
+      "48"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jika 60% sama dengan 18 halaman, seluruh halaman adalah 18 ÷ 0,6 = 30.",
+    "clue": "Delapan belas merupakan bagian, bukan keseluruhan.",
+    "strategy": "Mencari keseluruhan dari persentase yang diketahui",
+    "check": "60%×30=18."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pelari P menempuh 0,78 dari rute. Pelari Q menempuh 4/5 dari rute yang sama.",
+    "pertanyaan": "Berapa persen dari seluruh rute selisih jarak keduanya?",
+    "options": [
+      "0,2%",
+      "20%",
+      "18%",
+      "2%"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "4/5 = 0,80. Selisih 0,80 − 0,78 = 0,02 dari rute, yaitu 2% dari seluruh rute.",
+    "clue": "Acuan persentasenya seluruh rute, bukan jarak salah satu pelari.",
+    "strategy": "Selisih bagian rute dalam persen",
+    "check": "4/5−0,78=0,02=2%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Layar alat ukur menampilkan 0,746 meter. Petugas mencatat hasil hingga dua angka di belakang koma dengan pembulatan biasa.",
+    "pertanyaan": "Angka yang dicatat adalah ....",
+    "options": [
+      "0,74 meter",
+      "0,75 meter",
+      "0,70 meter",
+      "0,80 meter"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Angka perseribu adalah 6, sehingga angka perseratus 4 dinaikkan menjadi 5. Hasilnya 0,75 meter.",
+    "clue": "Perhatikan angka tepat di kanan tempat yang akan dipertahankan.",
+    "strategy": "Pembulatan desimal berdasarkan nilai tempat",
+    "check": "0,746 dibulatkan ke 0,01 terdekat menjadi 0,75."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Di rak ada 50 buku. Buku cerita berjumlah 18 buah, sisanya buku pengetahuan.",
+    "pertanyaan": "Pecahan desimal yang menyatakan bagian buku pengetahuan adalah ....",
+    "options": [
+      "0,36",
+      "0,32",
+      "0,64",
+      "0,68"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Buku pengetahuan ada 32. Bagiannya 32/50 = 64/100 = 0,64.",
+    "clue": "Hitung kelompok yang ditanyakan, bukan kelompok yang jumlahnya langsung diberikan.",
+    "strategy": "Konversi bagian komplemen ke desimal",
+    "check": "(50−18)/50=32/50=0,64."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah papan menampilkan bilangan 0,375.",
+    "pertanyaan": "Pilih semua bentuk yang senilai dengan bilangan pada papan.",
+    "options": [
+      "3/8",
+      "37,5%",
+      "375/100",
+      "375/1000"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "0,375 = 375/1000 = 3/8 = 37,5%. Sementara 375/100 = 3,75.",
+    "clue": "Tiga angka di belakang koma menyatakan perseribuan.",
+    "strategy": "Kesetaraan desimal tiga tempat",
+    "check": "375/1000÷(125/125)=3/8; 0,375×100%=37,5%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah toko mengiklankan potongan harga 20% untuk barang seharga Rp150.000.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Potongan harganya Rp30.000.",
+      "Pembeli membayar 20% dari harga awal.",
+      "Harga setelah potongan Rp120.000.",
+      "Potongan tersebut sama dengan 1/5 harga awal."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "20% = 1/5 sehingga potongannya Rp30.000. Yang dibayar adalah 80% harga awal, yaitu Rp120.000.",
+    "clue": "Persentase potongan berbeda dari persentase harga yang dibayar.",
+    "strategy": "Menghubungkan pecahan diskon dengan harga bayar",
+    "check": "150000×0,2=30000; 150000−30000=120000; 20%=1/5."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Tersedia empat kartu: 0,49; 51%; 1/2; dan 0,505.",
+    "pertanyaan": "Pilih semua kartu yang nilainya lebih besar daripada 0,5.",
+    "options": [
+      "0,49",
+      "51%",
+      "1/2",
+      "0,505"
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "51% = 0,51 dan 0,505 keduanya melebihi 0,5. Nilai 1/2 tepat sama dengan 0,5, sedangkan 0,49 lebih kecil.",
+    "clue": "Bandingkan sampai tempat perseribu bila perlu.",
+    "strategy": "Menguji nilai terhadap batas setengah",
+    "check": "0,490<0,500; 0,510>0,500; 1/2=0,500; 0,505>0,500."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah kantong berisi 80 kelereng. Sebanyak 30% berwarna biru dan 1/4 berwarna merah; sisanya putih.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kelereng biru berjumlah 24.",
+      "Kelereng merah berjumlah 25.",
+      "Kelereng putih berjumlah 36.",
+      "Bagian kelereng putih adalah 45%."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Biru 0,3 × 80 = 24 dan merah 80/4 = 20. Putih 80 − 24 − 20 = 36, atau 45%.",
+    "clue": "Ubah seperempat menjadi 25% bila ingin menghitung bagian putih langsung.",
+    "strategy": "Komposisi tiga kelompok dengan representasi campuran",
+    "check": "Biru=24; merah=20; putih=36; 36/80=0,45."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah bilangan ditulis sebagai 1,25.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Bilangan itu setara dengan 125%.",
+      "Bilangan itu setara dengan 1 1/4.",
+      "Bilangan itu lebih kecil daripada 100%.",
+      "Bilangan itu setara dengan 125/10."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "1,25 = 125/100 = 5/4 = 1 1/4 = 125%, sehingga nilainya melebihi 100%. Pecahan 125/10 bernilai 12,5.",
+    "clue": "Persen boleh bernilai lebih dari seratus.",
+    "strategy": "Menafsirkan desimal lebih dari satu",
+    "check": "1,25=125%=5/4>1; 125/10=12,5."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dari 60 kursi di aula, 45 kursi terisi dan 15 kursi kosong.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Kursi terisi adalah 0,45 dari seluruh kursi.",
+      "Kursi kosong adalah 25% dari seluruh kursi.",
+      "Kursi terisi adalah 3/4 dari seluruh kursi.",
+      "Kursi kosong adalah 1/3 dari seluruh kursi."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Bagian terisi 45/60 = 3/4 = 0,75. Bagian kosong 15/60 = 1/4 = 25%.",
+    "clue": "Jumlah kursi bukan langsung nilai desimal; bagi dahulu dengan keseluruhan.",
+    "strategy": "Membedakan jumlah dan proporsi",
+    "check": "45/60=0,75; 15/60=0,25≠1/3."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Nilai awal sebuah persediaan adalah 200 unit. Persediaan bertambah 10% dari jumlah awal.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Pertambahannya 10 unit.",
+      "Jumlah akhirnya 210 unit.",
+      "Pertambahannya 20 unit.",
+      "Jumlah akhir sama dengan 110% jumlah awal."
+    ],
+    "answers": [
+      "Salah",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "10% dari 200 adalah 20, bukan 10. Jumlah akhir 220, yaitu 110% dari 200.",
+    "clue": "Sepuluh persen adalah sepersepuluh dari jumlah acuan.",
+    "strategy": "Menilai persentase pertambahan",
+    "check": "200×0,10=20; 200+20=220=1,10×200."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pada pengukuran yang tepat, panjang P adalah 0,305 meter dan panjang Q adalah 3/10 meter.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "P lebih panjang daripada Q.",
+      "Selisih P dan Q adalah 0,05 meter.",
+      "Q setara dengan 30% dari satu meter.",
+      "P setara dengan 305% dari satu meter."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Q = 0,300 meter. P lebih panjang 0,005 meter. Q adalah 30% satu meter, sedangkan P adalah 30,5% satu meter.",
+    "clue": "Tuliskan 0,3 sebagai 0,300 agar selisih terlihat jelas.",
+    "strategy": "Ketelitian nilai tempat pada perbandingan",
+    "check": "0,305−0,300=0,005; 0,3=30%; 0,305=30,5%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Harga jaket Rp200.000 mendapat diskon 20%. Setelah itu, harga yang sudah didiskon mendapat potongan lagi 10%.",
+    "pertanyaan": "Berapa persen potongan total terhadap harga awal?",
+    "options": [
+      "30%",
+      "32%",
+      "28%",
+      "18%"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Harga akhir 0,8 × 0,9 = 0,72 dari harga awal. Jadi potongan total 1 − 0,72 = 0,28 = 28%.",
+    "clue": "Potongan kedua dihitung dari harga yang sudah berkurang.",
+    "strategy": "Persentase berturut-turut dengan acuan berubah",
+    "check": "200000×0,8×0,9=144000; potongan=56000/200000=28%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Setelah didiskon 25%, sebuah sepatu berharga Rp180.000.",
+    "pertanyaan": "Berapa harga sepatu sebelum diskon?",
+    "options": [
+      "Rp240.000",
+      "Rp225.000",
+      "Rp205.000",
+      "Rp720.000"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Harga bayar adalah 75% dari harga awal. Maka harga awal Rp180.000 ÷ 0,75 = Rp240.000.",
+    "clue": "Harga setelah diskon bukan seratus persen dari harga awal.",
+    "strategy": "Mencari harga awal melalui persen sisa",
+    "check": "240000×75%=180000."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Target awal pengumpulan dana Rp800.000. Dana yang terkumpul sudah 75% dari target awal. Panitia lalu menaikkan target menjadi Rp1.000.000.",
+    "pertanyaan": "Berapa persen pencapaian dana terhadap target baru?",
+    "options": [
+      "75%",
+      "80%",
+      "50%",
+      "60%"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Dana yang sudah terkumpul 75% × Rp800.000 = Rp600.000. Terhadap target baru, nilainya 600.000/1.000.000 = 60%.",
+    "clue": "Jumlah dana tetap, tetapi acuannya berubah.",
+    "strategy": "Mengganti dasar perhitungan persentase",
+    "check": "0,75×800000=600000; 600000/1000000=0,60."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Campuran minuman 2 liter mengandung sirup sebanyak 30% volumenya. Air murni ditambahkan sehingga sirup menjadi 20% dari volume akhir. Tidak ada cairan yang terbuang. Anggap volume campuran sama dengan jumlah volume cairan penyusunnya.",
+    "pertanyaan": "Berapa liter air yang ditambahkan?",
+    "options": [
+      "0,2",
+      "1",
+      "0,6",
+      "3"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Sirup tetap 0,3 × 2 = 0,6 liter. Agar menjadi 20%, volume akhir harus 0,6 ÷ 0,2 = 3 liter. Tambahan air 3 − 2 = 1 liter.",
+    "clue": "Volume sirup tidak berubah ketika hanya air yang ditambahkan.",
+    "strategy": "Masalah terbalik pengenceran persentase",
+    "check": "Sirup=0,6; akhir=3; 0,6/3=20%; tambahan=1."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Panitia ingin lebih dari 62% tetapi kurang dari 2/3 dari 150 kursi terisi.",
+    "pertanyaan": "Jumlah kursi terisi mana yang memenuhi kedua syarat?",
+    "options": [
+      "93",
+      "100",
+      "96",
+      "102"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "62% dari 150 adalah 93, dan 2/3 dari 150 adalah 100. Jumlah harus lebih dari 93 dan kurang dari 100. Hanya 96 yang memenuhi.",
+    "clue": "Kedua batas tidak termasuk dalam rentang yang diperbolehkan.",
+    "strategy": "Batas terbuka dengan representasi persen dan pecahan",
+    "check": "93<96<100; 96/150=64%; 62%<64%<66 2/3%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kelas A mengumpulkan 80 botol dan 75% di antaranya layak didaur ulang. Kelas B mengumpulkan 120 botol dan 50% di antaranya layak didaur ulang.",
+    "pertanyaan": "Berapa persen botol layak didaur ulang dari gabungan kedua kelas?",
+    "options": [
+      "60%",
+      "62,5%",
+      "65%",
+      "125%"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Botol layak dari A sebanyak 60 dan dari B sebanyak 60. Total 120 dari 200 botol, yaitu 60%. Persentase tidak dirata-ratakan langsung karena jumlah botol berbeda.",
+    "clue": "Gabungkan jumlah botol layak dan jumlah seluruh botol secara terpisah.",
+    "strategy": "Persentase gabungan berbobot",
+    "check": "(0,75×80+0,5×120)/(80+120)=120/200=60%."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Harga sebuah barang naik dari Rp120.000 menjadi Rp150.000. Toko ingin menurunkannya kembali menjadi Rp120.000.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kenaikan terhadap harga semula adalah 25%.",
+      "Penurunan terhadap harga Rp150.000 yang diperlukan adalah 20%.",
+      "Kenaikan dan penurunan itu memiliki persentase yang sama.",
+      "Rp120.000 adalah 0,8 kali Rp150.000."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Selisih harga Rp30.000. Kenaikan memakai dasar Rp120.000 sehingga 25%; penurunan memakai dasar Rp150.000 sehingga 20%. Harga awal adalah 80% harga baru.",
+    "clue": "Selisih rupiahnya sama, tetapi penyebut untuk persentasenya berbeda.",
+    "strategy": "Membandingkan persen naik dan turun dengan acuan berbeda",
+    "check": "30000/120000=25%; 30000/150000=20%; 120000/150000=0,8."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Di antara peserta klub, 40% memilih melukis. Dari peserta yang tidak memilih melukis, 25% memilih musik. Sisanya memilih teater. Setiap peserta memilih tepat satu kegiatan.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Peserta musik adalah 25% dari seluruh peserta.",
+      "Peserta musik adalah 15% dari seluruh peserta.",
+      "Peserta teater adalah 45% dari seluruh peserta.",
+      "Bagian peserta melukis dan musik bersama-sama adalah 0,55."
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Yang tidak melukis 60%. Musik adalah 25% × 60% = 15% seluruh peserta. Teater 60% − 15% = 45%, sementara melukis dan musik 55%.",
+    "clue": "Persentase musik dihitung dari kelompok yang tidak memilih melukis.",
+    "strategy": "Persentase bersyarat dalam pembagian kelompok",
+    "check": "Musik=0,25×0,60=0,15; teater=0,45; melukis+musik=0,55."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah alat menampilkan 0,625 dari kapasitas penuh. Siswa membandingkannya dengan 5/8 dan 62,5%.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Ketiga penulisan tersebut senilai.",
+      "Bagian kapasitas yang belum terisi adalah 37,5%.",
+      "0,625 lebih kecil daripada 0,62.",
+      "Jika dibulatkan ke dua angka di belakang koma dengan pembulatan biasa, hasilnya 0,62."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "5/8 = 0,625 = 62,5%, sehingga sisanya 37,5%. Nilai 0,625 melebihi 0,620 dan dibulatkan ke dua angka desimal menjadi 0,63.",
+    "clue": "Pisahkan nilai tepat, nilai komplemen, dan nilai hasil pembulatan.",
+    "strategy": "Kesetaraan dan pembulatan pada satu konteks",
+    "check": "5/8=0,625; 1−0,625=0,375; 0,625>0,620; pembulatan=0,63."
+  },
+  {
+    "topic": "Pecahan, desimal, dan persen",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah tanaman awalnya setinggi 50 sentimeter. Tingginya bertambah 20% pada bulan pertama, lalu 10% dari tinggi saat itu pada bulan kedua.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Tinggi akhir tanaman 65 sentimeter.",
+      "Pertambahan bulan kedua 6 sentimeter.",
+      "Tinggi akhir 132% dari tinggi awal.",
+      "Total pertambahan tepat 30% dari tinggi awal."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Setelah bulan pertama tinggi 60 sentimeter. Pertambahan kedua 6 sentimeter sehingga tinggi akhir 66 sentimeter, yaitu 132% tinggi awal dan bertambah total 32%.",
+    "clue": "Pertambahan kedua memakai tinggi setelah bulan pertama.",
+    "strategy": "Pertumbuhan persen bertahap",
+    "check": "50×1,2=60; 60×0,1=6; 66/50=1,32; kenaikan=32%."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah pita memiliki panjang 3 meter. Penggaris yang dipakai memiliki skala sentimeter.",
+    "pertanyaan": "Berapa sentimeter panjang pita itu?",
+    "options": [
+      "30 sentimeter",
+      "300 sentimeter",
+      "3.000 sentimeter",
+      "0,3 sentimeter"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Setiap 1 meter sama dengan 100 sentimeter. Jadi 3 meter sama dengan 300 sentimeter.",
+    "clue": "Ada seratus sentimeter dalam satu meter.",
+    "strategy": "Konversi meter ke sentimeter",
+    "check": "3×100=300 cm."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kantong gula berlabel 2 kilogram.",
+    "pertanyaan": "Massa gula tersebut dalam gram adalah ....",
+    "options": [
+      "20 gram",
+      "200 gram",
+      "20.000 gram",
+      "2.000 gram"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "1 kilogram = 1.000 gram, sehingga 2 kilogram = 2.000 gram.",
+    "clue": "Satu kilogram terdiri atas seribu gram.",
+    "strategy": "Konversi kilogram ke gram",
+    "check": "2×1000=2000 g."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Botol minuman berkapasitas 1 liter akan diisi menggunakan gelas ukur berskala mililiter.",
+    "pertanyaan": "Angka berapa mililiter yang setara dengan kapasitas botol?",
+    "options": [
+      "1.000 mililiter",
+      "100 mililiter",
+      "10 mililiter",
+      "10.000 mililiter"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Satu liter sama dengan seribu mililiter.",
+    "clue": "Awalan mili menyatakan seperseribu satuan utama.",
+    "strategy": "Hubungan dasar liter dan mililiter",
+    "check": "1 L=1000 mL."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jarak rumah ke pos ronda adalah 500 meter. Jarak rumah ke sekolah adalah 1 kilometer.",
+    "pertanyaan": "Pernyataan yang benar adalah ....",
+    "options": [
+      "Pos ronda lebih jauh 499 meter daripada sekolah.",
+      "Kedua jarak sama.",
+      "Sekolah lebih jauh 500 meter daripada pos ronda.",
+      "Sekolah lebih dekat 500 meter daripada pos ronda."
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Jarak ke sekolah 1.000 meter, lebih jauh 1.000 − 500 = 500 meter daripada jarak ke pos ronda.",
+    "clue": "Ubah kilometer menjadi meter sebelum membandingkan.",
+    "strategy": "Membandingkan panjang beda satuan",
+    "check": "1 km=1000 m; 1000−500=500 m."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah penghapus kecil akan ditimbang. Pilihan satuan yang tersedia adalah gram, ton, kilometer, dan liter.",
+    "pertanyaan": "Satuan yang paling sesuai untuk menyatakan massa penghapus adalah ....",
+    "options": [
+      "Ton",
+      "Gram",
+      "Kilometer",
+      "Liter"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Penghapus adalah benda ringan, sehingga massa praktisnya dinyatakan dalam gram. Ton untuk massa besar, kilometer untuk panjang, dan liter untuk volume.",
+    "clue": "Tentukan dulu besaran yang diukur dan besar kecil bendanya.",
+    "strategy": "Memilih satuan berdasarkan besaran dan skala",
+    "check": "Penghapus bermassa beberapa gram; ton terlalu besar; km panjang; L volume."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah garis pada penggaris dimulai pada angka 2 sentimeter dan berakhir pada angka 9 sentimeter.",
+    "pertanyaan": "Berapa panjang garis itu?",
+    "options": [
+      "9 sentimeter",
+      "11 sentimeter",
+      "2 sentimeter",
+      "7 sentimeter"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Panjang garis adalah selisih bacaan ujung dan pangkal: 9 − 2 = 7 sentimeter.",
+    "clue": "Pangkal garis tidak berada pada angka nol.",
+    "strategy": "Membaca penggaris dengan titik awal bukan nol",
+    "check": "9 cm−2 cm=7 cm."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah tabel satuan memuat meter, sentimeter, kilogram, dan liter.",
+    "pertanyaan": "Pilih semua pasangan ukuran yang sama besar.",
+    "options": [
+      "1 meter dan 100 sentimeter",
+      "1 kilogram dan 100 gram",
+      "1 liter dan 1.000 mililiter",
+      "1 kilometer dan 1.000 meter"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Hubungan yang benar adalah 1 m = 100 cm, 1 L = 1.000 mL, dan 1 km = 1.000 m. Satu kilogram setara 1.000 gram, bukan 100 gram.",
+    "clue": "Periksa faktor seratus atau seribu sesuai pasangan satuannya.",
+    "strategy": "Mencocokkan kesetaraan satuan dasar",
+    "check": "A 100=100 cm; B 1000≠100 g; C 1000=1000 mL; D 1000=1000 m."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah botol berisi 600 mililiter air. Gelas pertama diisi 200 mililiter dari botol tersebut.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Air dalam botol tersisa 400 mililiter.",
+      "Isi awal botol sama dengan 6 liter.",
+      "Sisa air cukup untuk dua gelas lagi yang masing-masing berisi 200 mililiter.",
+      "Isi awal botol sama dengan 0,6 liter."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sisa air 600 − 200 = 400 mililiter, cukup untuk dua gelas masing-masing 200 mililiter. Isi awal 600/1.000 = 0,6 liter.",
+    "clue": "Gunakan mililiter untuk menghitung gelas dan liter untuk memeriksa label.",
+    "strategy": "Sisa volume dan kesetaraan satuan",
+    "check": "600−200=400 mL; 400÷200=2; 600 mL=0,6 L."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah paket memiliki massa 1 kilogram. Di sebelahnya ada paket lain bermassa 750 gram.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Paket pertama lebih berat daripada paket kedua.",
+      "Selisih massa kedua paket adalah 250 gram.",
+      "Paket kedua bermassa 750 kilogram.",
+      "Massa gabungan kedua paket kurang dari 1 kilogram."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Paket pertama 1.000 gram, sehingga lebih berat 250 gram. Gabungan massanya 1.750 gram atau 1,75 kilogram.",
+    "clue": "Nyatakan kedua massa dalam gram terlebih dahulu.",
+    "strategy": "Membandingkan dan menjumlahkan massa",
+    "check": "1000>750; 1000−750=250; jumlah=1750 g>1 kg."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah tali panjangnya 80 sentimeter. Tersedia pula sebatang kayu sepanjang 1 meter.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Tali lebih panjang daripada kayu.",
+      "Panjang tali sama dengan 0,8 meter.",
+      "Selisih panjang kayu dan tali adalah 20 sentimeter.",
+      "Satu meter sama dengan 10 sentimeter."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Kayu 100 sentimeter, sehingga lebih panjang daripada tali 80 sentimeter. Panjang tali 0,8 meter dan selisihnya 20 sentimeter.",
+    "clue": "Gunakan hubungan satu meter sama dengan seratus sentimeter.",
+    "strategy": "Kesetaraan dan selisih panjang",
+    "check": "80/100=0,8 m; 100−80=20 cm; 1 m=100 cm."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rute sepeda terdiri atas ruas pertama 1,25 kilometer dan ruas kedua 850 meter.",
+    "pertanyaan": "Berapa meter panjang seluruh rute?",
+    "options": [
+      "975 meter",
+      "1.335 meter",
+      "2.100 meter",
+      "21.000 meter"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Ruas pertama 1,25 × 1.000 = 1.250 meter. Total 1.250 + 850 = 2.100 meter.",
+    "clue": "Ubah semua ruas menjadi meter sebelum menjumlahkan.",
+    "strategy": "Menjumlahkan panjang campuran kilometer dan meter",
+    "check": "1250+850=2100 m."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah resep memerlukan 1,5 kilogram tepung. Persediaan yang sudah ditimbang 875 gram.",
+    "pertanyaan": "Berapa gram tepung lagi yang diperlukan?",
+    "options": [
+      "625 gram",
+      "725 gram",
+      "237,5 gram",
+      "2.375 gram"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Kebutuhan 1,5 kilogram sama dengan 1.500 gram. Kekurangannya 1.500 − 875 = 625 gram.",
+    "clue": "Jangan mengurangkan gram langsung dari bilangan kilogram.",
+    "strategy": "Melengkapi kebutuhan massa beda satuan",
+    "check": "875+625=1500 g=1,5 kg."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah dispenser berisi 4,5 liter air. Air digunakan untuk mengisi 6 botol, masing-masing 600 mililiter.",
+    "pertanyaan": "Berapa mililiter air yang tersisa?",
+    "options": [
+      "3.900 mililiter",
+      "1.500 mililiter",
+      "90 mililiter",
+      "900 mililiter"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Isi awal 4.500 mililiter. Enam botol memakai 3.600 mililiter sehingga tersisa 900 mililiter.",
+    "clue": "Hitung total isi enam botol dahulu.",
+    "strategy": "Pengurangan volume setelah pengisian berulang",
+    "check": "4500−6×600=900 mL."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Tiga paket memiliki massa 0,75 kilogram, 650 gram, dan 8 ons. Gunakan 1 ons = 100 gram.",
+    "pertanyaan": "Paket mana yang massanya paling besar?",
+    "options": [
+      "Paket 0,75 kilogram",
+      "Paket 8 ons",
+      "Paket 650 gram",
+      "Ketiganya sama berat"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Ketiga massa dalam gram adalah 750, 650, dan 800. Jadi paket 8 ons paling besar massanya.",
+    "clue": "Satu ons Indonesia sama dengan seratus gram.",
+    "strategy": "Mengurutkan massa dalam tiga satuan",
+    "check": "0,75 kg=750 g; 8 ons=800 g; 800>750>650."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah bak berbentuk balok memiliki ukuran bagian dalam 40 sentimeter × 25 sentimeter × 20 sentimeter. Gunakan 1.000 sentimeter kubik = 1 liter.",
+    "pertanyaan": "Berapa liter kapasitas bak tersebut?",
+    "options": [
+      "2 liter",
+      "200 liter",
+      "20 liter",
+      "85 liter"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Volume bak 40 × 25 × 20 = 20.000 sentimeter kubik. Kapasitasnya 20.000/1.000 = 20 liter.",
+    "clue": "Kalikan tiga ukuran untuk memperoleh volume, lalu ubah ke liter.",
+    "strategy": "Menghubungkan volume balok dan kapasitas",
+    "check": "40×25×20=20000 cm³=20 L."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bacaan volume pada gelas ukur mula-mula menunjukkan 350 mililiter. Setelah batu padat kedap air terendam seluruhnya tanpa gelembung udara yang menempel, skala menunjukkan 425 mililiter. Tidak ada air yang tumpah.",
+    "pertanyaan": "Berapa volume batu tersebut?",
+    "options": [
+      "75 sentimeter kubik",
+      "775 sentimeter kubik",
+      "425 sentimeter kubik",
+      "7,5 sentimeter kubik"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Volume batu sama dengan kenaikan volume air: 425 − 350 = 75 mililiter. Karena 1 mililiter = 1 sentimeter kubik, volume batu 75 sentimeter kubik.",
+    "clue": "Gunakan selisih bacaan, bukan bacaan akhir saja.",
+    "strategy": "Mengukur volume benda lewat perpindahan air",
+    "check": "425−350=75 mL=75 cm³."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Timbangan menunjukkan massa kotak beserta isinya 2,3 kilogram. Massa kotak kosong 350 gram.",
+    "pertanyaan": "Berapa gram massa isi kotak?",
+    "options": [
+      "2.650 gram",
+      "1.650 gram",
+      "230 gram",
+      "1.950 gram"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Massa total 2.300 gram. Massa isi 2.300 − 350 = 1.950 gram.",
+    "clue": "Kurangi massa wadah dari massa total.",
+    "strategy": "Mencari massa bersih melalui tara",
+    "check": "1950+350=2300 g=2,3 kg."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bima menulis 2,4 meter = 24 sentimeter. Ia hanya mengalikan dengan 10.",
+    "pertanyaan": "Perbaikan konversi yang benar adalah ....",
+    "options": [
+      "2,4 sentimeter",
+      "240 sentimeter",
+      "2.400 sentimeter",
+      "0,024 sentimeter"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Dari meter ke sentimeter faktor pengalinya 100, bukan 10. Jadi 2,4 meter = 240 sentimeter.",
+    "clue": "Meter ke sentimeter melewati desimeter.",
+    "strategy": "Diagnosis salah faktor konversi panjang",
+    "check": "2,4×100=240 cm."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebanyak 3 kilogram 200 gram kacang dibagikan sama rata ke 8 kantong.",
+    "pertanyaan": "Berapa gram isi setiap kantong?",
+    "options": [
+      "40 gram",
+      "250 gram",
+      "400 gram",
+      "4.000 gram"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Massa total 3.200 gram. Setiap kantong berisi 3.200 ÷ 8 = 400 gram.",
+    "clue": "Gabungkan kilogram dan gram dalam satu satuan dahulu.",
+    "strategy": "Pembagian massa campuran satuan",
+    "check": "3×1000+200=3200; 3200÷8=400 g."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kabel sepanjang 5 meter dipotong menjadi 6 bagian sepanjang 65 sentimeter. Sisa kabel tidak dipotong lagi.",
+    "pertanyaan": "Berapa sentimeter panjang kabel yang tersisa?",
+    "options": [
+      "110 sentimeter",
+      "390 sentimeter",
+      "435 sentimeter",
+      "10 sentimeter"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Kabel awal 500 sentimeter. Enam potongan memakai 6 × 65 = 390 sentimeter. Sisanya 110 sentimeter.",
+    "clue": "Hitung panjang seluruh potongan, bukan hanya satu potongan.",
+    "strategy": "Sisa panjang setelah pemotongan berulang",
+    "check": "500−6×65=110 cm."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah wadah berkapasitas 2 liter sudah berisi 1.350 mililiter minuman.",
+    "pertanyaan": "Berapa mililiter lagi yang dapat ditambahkan agar wadah tepat penuh?",
+    "options": [
+      "750 mililiter",
+      "1.650 mililiter",
+      "3.350 mililiter",
+      "650 mililiter"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Kapasitas 2 liter adalah 2.000 mililiter. Ruang tersisa 2.000 − 1.350 = 650 mililiter.",
+    "clue": "Cari selisih kapasitas dan isi yang sudah ada.",
+    "strategy": "Masalah terbalik menuju kapasitas penuh",
+    "check": "1350+650=2000 mL=2 L."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah truk boleh membawa paling banyak 1 ton muatan. Sudah ada 7 karung, masing-masing bermassa 125 kilogram. Gunakan 1 ton = 1.000 kilogram.",
+    "pertanyaan": "Berapa kilogram muatan tambahan paling banyak yang masih diperbolehkan?",
+    "options": [
+      "875 kilogram",
+      "125 kilogram",
+      "75 kilogram",
+      "1.125 kilogram"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Muatan saat ini 7 × 125 = 875 kilogram. Tambahan maksimum 1.000 − 875 = 125 kilogram.",
+    "clue": "Batas maksimum mencakup massa semua karung yang sudah dimuat.",
+    "strategy": "Selisih massa terhadap batas angkut",
+    "check": "7×125+125=1000 kg=1 ton."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah gulungan kain panjangnya 2,5 meter.",
+    "pertanyaan": "Pilih semua ukuran yang sama dengan panjang kain tersebut.",
+    "options": [
+      "250 sentimeter",
+      "25 desimeter",
+      "2.500 milimeter",
+      "0,25 kilometer"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "2,5 meter setara 250 sentimeter, 25 desimeter, dan 2.500 milimeter. Nilai 0,25 kilometer adalah 250 meter.",
+    "clue": "Pastikan setiap konversi kembali menghasilkan 2,5 meter.",
+    "strategy": "Memeriksa kesetaraan beberapa satuan panjang",
+    "check": "250/100=2,5 m; 25/10=2,5 m; 2500/1000=2,5 m; 0,25 km=250 m."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah teko berisi 1,8 liter teh. Teh dituangkan ke 5 cangkir, masing-masing 250 mililiter.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Total teh dalam lima cangkir adalah 1.250 mililiter.",
+      "Sisa teh dalam teko adalah 550 mililiter.",
+      "Sisa teh dalam teko adalah 0,55 liter.",
+      "Teh yang tersisa cukup untuk tiga cangkir penuh lagi dengan ukuran sama."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Isi awal 1.800 mililiter. Lima cangkir memakai 1.250 mililiter, menyisakan 550 mililiter atau 0,55 liter. Tiga cangkir tambahan memerlukan 750 mililiter, melebihi sisa.",
+    "clue": "Gunakan mililiter untuk seluruh perhitungan sebelum mengubah sisa ke liter.",
+    "strategy": "Alokasi volume dan uji kecukupan",
+    "check": "5×250=1250; 1800−1250=550 mL=0,55 L; 3×250=750>550."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Seorang pedagang menerima 2 kilogram apel dan 15 ons jeruk. Gunakan 1 ons = 100 gram.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Massa apel 2.000 gram.",
+      "Massa jeruk 150 gram.",
+      "Massa gabungan buah 3,5 kilogram.",
+      "Apel lebih berat 500 gram daripada jeruk."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Apel 2.000 gram dan jeruk 1.500 gram. Total 3.500 gram = 3,5 kilogram, dengan selisih 500 gram.",
+    "clue": "Lima belas ons berarti lima belas kali seratus gram.",
+    "strategy": "Gabungan dan selisih massa kilogram-ons",
+    "check": "15×100=1500 g; 2000+1500=3500 g; 2000−1500=500 g."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Diagram rute lurus: Rumah — 750 m — Toko — 1,2 km — Taman. Semua jarak diukur sepanjang rute itu.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Jarak rumah ke taman adalah 1,95 kilometer.",
+      "Jarak toko ke taman adalah 120 meter.",
+      "Jarak rumah ke taman adalah 1.950 meter.",
+      "Perjalanan rumah–taman–rumah sepanjang rute itu adalah 3,9 kilometer."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jarak rumah ke taman 750 + 1.200 = 1.950 meter = 1,95 kilometer. Pulang pergi menjadi 3,9 kilometer.",
+    "clue": "Baca dua ruas berurutan pada diagram, lalu gandakan untuk pulang pergi.",
+    "strategy": "Membaca diagram rute tekstual",
+    "check": "750+1200=1950 m=1,95 km; 2×1,95=3,9 km."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah akuarium memiliki volume bagian dalam 24.000 sentimeter kubik. Gunakan 1 liter = 1.000 sentimeter kubik.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Kapasitas akuarium 24 liter.",
+      "Setengah kapasitasnya 12 liter.",
+      "Kapasitas akuarium 240 liter.",
+      "Kapasitas akuarium 2.400 mililiter."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "24.000 sentimeter kubik sama dengan 24 liter atau 24.000 mililiter. Setengahnya 12 liter.",
+    "clue": "Bagi volume sentimeter kubik dengan seribu untuk mendapatkan liter.",
+    "strategy": "Konversi volume kubik menjadi kapasitas",
+    "check": "24000/1000=24 L; 24/2=12 L; 24 L=24000 mL."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah meja panjangnya 1,2 meter. Di atasnya diletakkan papan sepanjang 95 sentimeter, sejajar dengan sisi panjang meja.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Meja panjangnya 12 sentimeter.",
+      "Meja lebih panjang 25 sentimeter daripada papan.",
+      "Papan panjangnya 0,95 meter.",
+      "Papan lebih panjang daripada meja."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Panjang meja 120 sentimeter. Selisih dengan papan 120 − 95 = 25 sentimeter. Papan 95 sentimeter sama dengan 0,95 meter.",
+    "clue": "Ubah panjang meja ke sentimeter untuk melihat perbandingannya.",
+    "strategy": "Perbandingan ukuran benda beda satuan",
+    "check": "1,2 m=120 cm; 120−95=25 cm; 95 cm=0,95 m."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Enam botol masing-masing berisi 0,75 liter air. Seluruh air dipindahkan ke wadah berkapasitas 5 liter tanpa tumpah.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Total air 450 mililiter.",
+      "Wadah akan meluap.",
+      "Total air 4,5 liter.",
+      "Masih tersedia ruang 500 mililiter di wadah."
+    ],
+    "answers": [
+      "Salah",
+      "Salah",
+      "Benar",
+      "Benar"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Total air 6 × 0,75 = 4,5 liter, kurang dari kapasitas 5 liter. Ruang yang tersisa 0,5 liter = 500 mililiter.",
+    "clue": "Jumlahkan isi semua botol, kemudian bandingkan dengan kapasitas wadah.",
+    "strategy": "Kapasitas gabungan dan ruang tersisa",
+    "check": "6×0,75=4,5 L=4500 mL; 5−4,5=0,5 L=500 mL."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Timbangan digital menunjukkan 1,075 kilogram untuk sebuah paket.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Massa paket 1 kilogram 75 gram.",
+      "Massa paket 1 kilogram 750 gram.",
+      "Massa paket 1.075 gram.",
+      "Massa paket kurang dari 1 kilogram."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "1,075 kilogram = 1 kilogram + 0,075 kilogram = 1 kilogram 75 gram = 1.075 gram, sehingga lebih dari 1 kilogram.",
+    "clue": "Bagian 0,075 kilogram harus dikalikan seribu, bukan sepuluh ribu.",
+    "strategy": "Menafsirkan massa desimal tiga tempat",
+    "check": "1,075×1000=1075 g; 1075−1000=75 g."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah bak berbentuk balok memiliki ukuran bagian dalam: panjang 50 sentimeter, lebar 40 sentimeter, dan tinggi 30 sentimeter. Bak sudah berisi air setinggi 18 sentimeter. Gunakan 1 liter = 1.000 sentimeter kubik.",
+    "pertanyaan": "Berapa liter air lagi yang diperlukan agar bak penuh?",
+    "options": [
+      "36 liter",
+      "60 liter",
+      "12 liter",
+      "24 liter"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Tinggi ruang kosong 30 − 18 = 12 sentimeter. Volume ruang kosong 50 × 40 × 12 = 24.000 sentimeter kubik = 24 liter.",
+    "clue": "Hitung volume ruang yang belum terisi, bukan volume air yang sudah ada.",
+    "strategy": "Volume ruang kosong balok dengan konversi",
+    "check": "50×40×(30−18)=24000 cm³=24 L."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah koper kosong bermassa 2,4 kilogram. Di dalamnya ada 6 buku masing-masing 350 gram dan pakaian 1,75 kilogram. Batas massa koper beserta isinya adalah 7 kilogram.",
+    "pertanyaan": "Berapa gram barang tambahan paling banyak yang dapat dimasukkan?",
+    "options": [
+      "650 gram",
+      "750 gram",
+      "1.250 gram",
+      "6.250 gram"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Massa saat ini 2.400 + 6 × 350 + 1.750 = 6.250 gram. Batasnya 7.000 gram sehingga tambahan maksimum 750 gram.",
+    "clue": "Massa koper kosong tetap dihitung dalam batas total.",
+    "strategy": "Batas massa total dengan beberapa komponen",
+    "check": "2400+2100+1750=6250; 7000−6250=750 g."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah papan sepanjang 2,5 meter akan dipotong menjadi potongan sepanjang 60 sentimeter. Setiap pemotongan menghilangkan 0,5 sentimeter papan sebagai serbuk. Untuk mengambil setiap potongan dari papan yang masih bersisa diperlukan satu pemotongan.",
+    "pertanyaan": "Berapa potongan 60 sentimeter terbanyak yang dapat diambil dan berapa panjang papan sisanya?",
+    "options": [
+      "4 potongan; sisa 8 sentimeter",
+      "4 potongan; sisa 10 sentimeter",
+      "4 potongan; sisa 8,5 sentimeter",
+      "5 potongan; sisa 0 sentimeter"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Empat potongan membutuhkan panjang 4 × 60 ditambah serbuk dari 4 pemotongan, yaitu 4 × 0,5. Total 242 sentimeter, sehingga sisa 250 − 242 = 8 sentimeter. Lima potongan tidak mungkin karena panjang potongannya saja sudah 300 sentimeter.",
+    "clue": "Selain panjang produk, perhitungkan bahan yang hilang pada setiap pemotongan.",
+    "strategy": "Optimasi pemotongan dengan kehilangan bahan",
+    "check": "250−4×60−4×0,5=8 cm; 5×60>250."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah jeriken berisi 8 liter minuman. Minuman dipakai untuk mengisi 9 botol masing-masing 650 mililiter. Sisa minuman dikemas dalam gelas 300 mililiter, semuanya harus penuh.",
+    "pertanyaan": "Berapa gelas penuh terbanyak yang dapat dibuat dan berapa mililiter sisa akhirnya?",
+    "options": [
+      "6 gelas; sisa 350 mililiter",
+      "8 gelas; sisa 50 mililiter",
+      "7 gelas; sisa 50 mililiter",
+      "7 gelas; sisa 150 mililiter"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Sembilan botol memakai 5.850 mililiter, menyisakan 2.150 mililiter. Tujuh gelas memakai 2.100 mililiter sehingga sisa akhir 50 mililiter.",
+    "clue": "Selesaikan tahap botol sebelum menghitung gelas penuh dari sisanya.",
+    "strategy": "Pembagian volume bertahap dengan sisa",
+    "check": "8000−9×650=2150; 2150=7×300+50."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lintasan latihan berbentuk persegi panjang berukuran 125 meter × 75 meter. Seorang siswa menempuh 3 putaran penuh lalu berjalan lagi 0,35 kilometer.",
+    "pertanyaan": "Berapa kilometer seluruh jarak yang ditempuh?",
+    "options": [
+      "0,95 kilometer",
+      "1,20 kilometer",
+      "1,85 kilometer",
+      "1,55 kilometer"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Satu putaran 2 × (125 + 75) = 400 meter. Tiga putaran 1.200 meter. Ditambah 350 meter menjadi 1.550 meter = 1,55 kilometer.",
+    "clue": "Satu putaran memakai keliling lintasan, bukan luasnya.",
+    "strategy": "Keliling, pengulangan, dan konversi jarak",
+    "check": "3×2×(125+75)+350=1550 m=1,55 km."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah pabrik harus mengirim 12 kilogram biskuit bersih dalam 30 kotak dengan isi sama. Setiap kotak kosong bermassa 45 gram.",
+    "pertanyaan": "Berapa gram massa satu kotak setelah diisi?",
+    "options": [
+      "400 gram",
+      "445 gram",
+      "355 gram",
+      "1.750 gram"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Biskuit per kotak 12.000 ÷ 30 = 400 gram. Ditambah kotak kosong 45 gram, massa satu kotak berisi 445 gram.",
+    "clue": "Massa bersih hanya biskuit; massa kemasan ditambahkan sesudah pembagian.",
+    "strategy": "Mencari massa bruto satu kemasan",
+    "check": "12000/30+45=445 g; 30×(445−45)=12000 g."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah tangki memiliki kapasitas 0,8 meter kubik dan berisi 650 liter air. Air ditambahkan menggunakan ember berisi tepat 15 liter. Gunakan 1 meter kubik = 1.000 liter.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Ruang kosong tangki 150 liter.",
+      "Diperlukan 10 ember untuk tepat memenuhi tangki.",
+      "Kapasitas tangki 8.000 liter.",
+      "Setelah 8 ember ditambahkan, masih ada ruang 30 liter."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Kapasitas tangki 800 liter sehingga ruang kosong 150 liter. Sepuluh ember mengisi tepat 150 liter. Delapan ember menambah 120 liter sehingga ruang tersisa 30 liter.",
+    "clue": "Ubah meter kubik menjadi liter sebelum menghitung ember.",
+    "strategy": "Kapasitas kubik dan pengisian diskret",
+    "check": "0,8×1000=800 L; 800−650=150; 150/15=10; 150−8×15=30."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Paket P bermassa 1,25 kilogram. Paket Q terdiri atas 8 benda masing-masing 150 gram dan bungkus 80 gram. Kurir membatasi massa satu paket paling banyak 1,3 kilogram.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Paket Q bermassa 1.280 gram.",
+      "Paket Q lebih ringan 30 gram daripada paket P.",
+      "Kedua paket memenuhi batas massa kurir.",
+      "Paket P masih boleh ditambah barang bermassa 50 gram tanpa melampaui batas."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Paket Q 8 × 150 + 80 = 1.280 gram, lebih berat 30 gram daripada P yang 1.250 gram. Keduanya tidak melebihi 1.300 gram. P dapat ditambah tepat 50 gram.",
+    "clue": "Batas 'paling banyak' membolehkan massa tepat sama dengan batas.",
+    "strategy": "Membandingkan massa rakitan dan batas pengiriman",
+    "check": "Q=1280 g; P=1250 g; Q−P=30 g; keduanya≤1300; 1250+50=1300."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Denah taman berbentuk persegi panjang dengan ukuran sebenarnya 2,4 meter × 150 sentimeter. Pagar dipasang di seluruh keliling kecuali pintu selebar 80 sentimeter. Tiang pagar tidak menambah panjang yang dibutuhkan.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Keliling taman sebelum dikurangi pintu adalah 7,8 meter.",
+      "Panjang pagar yang diperlukan adalah 7 meter.",
+      "Panjang pagar yang diperlukan adalah 7,72 meter.",
+      "Lebar taman 15 meter."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Lebar taman 150 sentimeter = 1,5 meter. Keliling 2 × (2,4 + 1,5) = 7,8 meter. Pintu 80 sentimeter = 0,8 meter, sehingga pagar 7 meter.",
+    "clue": "Ubah ukuran taman dan pintu menjadi meter sebelum menghitung.",
+    "strategy": "Keliling dengan bukaan dan campuran satuan",
+    "check": "150 cm=1,5 m; 80 cm=0,8 m; 2×(2,4+1,5)−0,8=7 m."
+  },
+  {
+    "topic": "Satuan panjang, berat, dan volume",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah wadah berisi 1,5 liter air. Benda padat kedap air yang tidak larut, bervolume 200 sentimeter kubik, ditenggelamkan seluruhnya tanpa gelembung udara yang menempel. Wadah berkapasitas 1,8 liter dan tidak ada air yang tumpah. Gunakan 1 sentimeter kubik = 1 mililiter.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Volume air berubah menjadi 1,7 liter.",
+      "Air dan benda bersama-sama menempati 1,7 liter ruang wadah.",
+      "Masih ada ruang 100 mililiter sebelum wadah penuh.",
+      "Benda tersebut bervolume 2 liter."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Volume air tetap 1,5 liter. Benda menambah ruang yang ditempati sebesar 200 mililiter = 0,2 liter sehingga totalnya 1,7 liter. Sisa ruang 1,8 − 1,7 = 0,1 liter atau 100 mililiter.",
+    "clue": "Bedakan volume air dengan total ruang yang ditempati air dan benda.",
+    "strategy": "Perpindahan air dan ruang tersisa",
+    "check": "Benda=200 mL=0,2 L; ruang terpakai=1,5+0,2=1,7 L; sisa=0,1 L=100 mL."
+  }
+]

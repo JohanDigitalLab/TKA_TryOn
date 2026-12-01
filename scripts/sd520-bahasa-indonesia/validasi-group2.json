@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "empirical_testing": false,
+  "checks": [
+    {
+      "name": "120 soal, 120 audit, 480 ulasan",
+      "status": "PASS"
+    },
+    {
+      "name": "Skema urut, opsi, kunci, kategori, clue, kode",
+      "status": "PASS"
+    },
+    {
+      "name": "Distribusi per topik dan blok kesulitan",
+      "status": "PASS"
+    },
+    {
+      "name": "Stimulus unik dan seluruh 7140 pasangan dihitung",
+      "status": "PASS"
+    },
+    {
+      "name": "Pola kategori bervariasi dan bukan semuanya 2:2",
+      "status": "PASS"
+    }
+  ],
+  "distributions": [
+    {
+      "topic": 1,
+      "difficulty": "MUDAH",
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "topic": 1,
+      "difficulty": "SEDANG",
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "topic": 1,
+      "difficulty": "SULIT",
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "topic": 2,
+      "difficulty": "MUDAH",
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "topic": 2,
+      "difficulty": "SEDANG",
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "topic": 2,
+      "difficulty": "SULIT",
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "topic": 3,
+      "difficulty": "MUDAH",
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "topic": 3,
+      "difficulty": "SEDANG",
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "topic": 3,
+      "difficulty": "SULIT",
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    }
+  ],
+  "category_patterns": [
+    "0111",
+    "0001",
+    "1010",
+    "1101",
+    "0110",
+    "0100",
+    "1011",
+    "0010",
+    "1110",
+    "0101",
+    "1001",
+    "1000"
+  ],
+  "similarity_pairs": 7140,
+  "highest_similarity": {
+    "kode_a": 1855,
+    "kode_b": 1870,
+    "jaccard": 0.2
+  },
+  "items_changed": 17,
+  "field_changes": 27
+}

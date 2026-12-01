@@ -1,0 +1,70 @@
+{
+  "status": "LULUS",
+  "jumlah": 120,
+  "opsi": 480,
+  "hots": 90,
+  "distribusi": {
+    "Estimasi": {
+      "Mudah": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "total": 20,
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Bentuk aljabar": {
+      "Mudah": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "total": 20,
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    },
+    "Persamaan dan pertidaksamaan linear": {
+      "Mudah": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      },
+      "Sedang": {
+        "total": 20,
+        "PG": 12,
+        "PGK": 4,
+        "Kategori": 4
+      },
+      "Sulit": {
+        "total": 10,
+        "PG": 6,
+        "PGK": 2,
+        "Kategori": 2
+      }
+    }
+  },
+  "numerik": 32,
+  "errors": []
+}

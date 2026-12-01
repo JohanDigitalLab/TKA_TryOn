@@ -1,0 +1,354 @@
+{
+  "pairs": 258840,
+  "method": "Jaccard token pertanyaan dan opsi, angka dimasking, stopword; threshold 0.5 plus 35 lintasbatch tertinggi",
+  "selected": [
+    {
+      "a": 1441,
+      "b": 1443,
+      "score": 1,
+      "cross": false
+    },
+    {
+      "a": 1441,
+      "b": 1445,
+      "score": 1,
+      "cross": false
+    },
+    {
+      "a": 1443,
+      "b": 1445,
+      "score": 1,
+      "cross": false
+    },
+    {
+      "a": 1483,
+      "b": 1487,
+      "score": 0.8,
+      "cross": false
+    },
+    {
+      "a": 1487,
+      "b": 1488,
+      "score": 0.625,
+      "cross": false
+    },
+    {
+      "a": 1244,
+      "b": 1321,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1402,
+      "b": 1483,
+      "score": 0.6,
+      "cross": true
+    },
+    {
+      "a": 1441,
+      "b": 1442,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1442,
+      "b": 1443,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1442,
+      "b": 1445,
+      "score": 0.6,
+      "cross": false
+    },
+    {
+      "a": 1448,
+      "b": 1449,
+      "score": 0.5555555555555556,
+      "cross": false
+    },
+    {
+      "a": 1765,
+      "b": 1806,
+      "score": 0.5454545454545454,
+      "cross": false
+    },
+    {
+      "a": 1887,
+      "b": 1889,
+      "score": 0.5454545454545454,
+      "cross": false
+    },
+    {
+      "a": 1406,
+      "b": 1482,
+      "score": 0.5384615384615384,
+      "cross": true
+    },
+    {
+      "a": 1642,
+      "b": 1648,
+      "score": 0.5384615384615384,
+      "cross": false
+    },
+    {
+      "a": 1771,
+      "b": 1783,
+      "score": 0.53125,
+      "cross": false
+    },
+    {
+      "a": 1243,
+      "b": 1282,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1243,
+      "b": 1283,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1247,
+      "b": 1408,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1277,
+      "b": 1407,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1281,
+      "b": 1405,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1348,
+      "b": 1685,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1401,
+      "b": 1441,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1401,
+      "b": 1443,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1401,
+      "b": 1445,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1402,
+      "b": 1410,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1402,
+      "b": 1481,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1402,
+      "b": 1487,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1483,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1447,
+      "b": 1481,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1447,
+      "b": 1487,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1481,
+      "b": 1483,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1483,
+      "b": 1488,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1485,
+      "b": 1725,
+      "score": 0.5,
+      "cross": true
+    },
+    {
+      "a": 1812,
+      "b": 1831,
+      "score": 0.5,
+      "cross": false
+    },
+    {
+      "a": 1447,
+      "b": 1557,
+      "score": 0.4444444444444444,
+      "cross": true
+    },
+    {
+      "a": 1643,
+      "b": 1801,
+      "score": 0.4444444444444444,
+      "cross": true
+    },
+    {
+      "a": 1402,
+      "b": 1485,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1481,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1487,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1410,
+      "b": 1530,
+      "score": 0.42857142857142855,
+      "cross": true
+    },
+    {
+      "a": 1248,
+      "b": 1363,
+      "score": 0.4166666666666667,
+      "cross": true
+    },
+    {
+      "a": 1264,
+      "b": 1824,
+      "score": 0.40625,
+      "cross": true
+    },
+    {
+      "a": 1244,
+      "b": 1403,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1249,
+      "b": 1407,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1401,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1401,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1404,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1441,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1441,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1443,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1443,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1445,
+      "b": 1483,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1445,
+      "b": 1525,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1448,
+      "b": 1488,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1644,
+      "b": 1802,
+      "score": 0.4,
+      "cross": true
+    },
+    {
+      "a": 1354,
+      "b": 1509,
+      "score": 0.3793103448275862,
+      "cross": true
+    },
+    {
+      "a": 1242,
+      "b": 1885,
+      "score": 0.375,
+      "cross": true
+    }
+  ]
+}

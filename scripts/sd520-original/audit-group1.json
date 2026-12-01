@@ -1,0 +1,5539 @@
+{
+  "review_type": "Telaah independen AI, bukan telaah/pengesahan guru dan bukan bukti kebenaran otomatis.",
+  "source": "group1.json",
+  "method": "Seluruh isi 120 item dibaca, termasuk stimulus, pertanyaan, setiap opsi, kategori, kunci, pembahasan, clue, strategy dan check. Hitungan dan penilaian opsi berikut disusun mandiri, bukan menyalin check. Validasi mesin hanya memeriksa struktur dan kelengkapan, bukan membuktikan kebenaran semantik.",
+  "index_convention": "Indeks global berbasis nol 0..119; kode AI-20261130-SD-(1081+index global).",
+  "summary": {
+    "total_items": 120,
+    "valid": 119,
+    "valid_with_editorial_note": 1,
+    "incorrect_keys": 0,
+    "answer_affecting_ambiguities": 0,
+    "corrected_items": 0,
+    "source_modified": false
+  },
+  "findings": [
+    {
+      "code": "AI-20261130-SD-1099",
+      "severity": "catatan_redaksional",
+      "detail": "Frasa tanpa menghitung tepat kurang selaras dengan pembahasan yang menghitung 1029. Estimasi 1000 tetap lebih kecil; kompensasi memberi selisih 50-20-1=29. Tidak mengubah jawaban dan tidak perlu koreksi sumber."
+    }
+  ],
+  "items": [
+    {
+      "global_index": 0,
+      "code": "AI-20261130-SD-1081",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "1275-248+96=1123; hanya B, bukan A931,C1427,D1619.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "931",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "1.123",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "1.427",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1.619",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 1,
+      "code": "AI-20261130-SD-1082",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "8 kali7=56 lalu36+56=92; A308,B84,D364 salah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "308",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "84",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "92",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "364",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 2,
+      "code": "AI-20261130-SD-1083",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "174/6=29; opsi lain28,180,1044 bila dikali6 tidak memberi174.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "29",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "28",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "180",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1.044",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 3,
+      "code": "AI-20261130-SD-1084",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "7 kali18=126 lalu kurangi9 menjadi117;135,126,108 bukan kursi layak.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "135",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "126",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "108",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "117",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 4,
+      "code": "AI-20261130-SD-1085",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "240/6=40; hasil kali opsi dengan6 adalah2400,240,144,84; hanya B cocok.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "400",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "40",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "24",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "14",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 5,
+      "code": "AI-20261130-SD-1086",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "398 dibulatkan400 dan605 menjadi600; jumlah1000;900,1100 salah,1003 hasil tepat bukan perkiraan tersebut.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "900",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "1.100",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "1.000",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1.003",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 6,
+      "code": "AI-20261130-SD-1087",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "C"
+      ],
+      "verified_answers": [
+        "A",
+        "C"
+      ],
+      "reasoning": "Target120 kapur; A120,B29,C100+20=120,D96; hanya A,C.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "24 × 5",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "24 + 5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "(20 × 5) + (4 × 5)",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "24 + 24 + 24 + 24",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 7,
+      "code": "AI-20261130-SD-1088",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "Nilai A72,B72,C82,D72; C bukan72.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "9 × 8",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "144 ÷ 2",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "60 + 22",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "100 − 28",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 8,
+      "code": "AI-20261130-SD-1089",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "Datang40; sebelum jual120; akhir95 bukan105; ekspresi D bernilai69 bukan95.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Jumlah pensil yang datang adalah 40.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Sebelum penjualan tersedia 120 pensil.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Sesudah penjualan tersisa 105 pensil.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah akhir dihitung dengan 80 + 4 + 10 − 25.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 9,
+      "code": "AI-20261130-SD-1090",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "48/6=8 bukan7; selisih42,jumlah54; hasil kali288 bukan248.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "48 ÷ 6 = 7.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "48 − 6 = 42.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "48 + 6 = 54.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "48 × 6 = 248.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 10,
+      "code": "AI-20261130-SD-1091",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Persediaan12 kali25=300; total dibagikan168 sehingga sisa132. Enam kelas masing-masing28 tidak mengubah sisa;22,282,468 salah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "22",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "132",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "282",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "468",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 11,
+      "code": "AI-20261130-SD-1092",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Dua mobil hanya12 tempat; tiga memberi18 cukup16;4 dan6 bukan minimum.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "2",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "3",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "6",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 12,
+      "code": "AI-20261130-SD-1093",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Pembagian180/6=30 didahulukan;720-30=690.90 berasal urutan salah;540,120 tidak sesuai.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "690",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "90",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "540",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "120",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 13,
+      "code": "AI-20261130-SD-1094",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "Harga buku=(19500-4500)/3=5000;6500,8000,4500 tidak memenuhi total.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Rp6.500",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Rp8.000",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Rp4.500",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Rp5.000",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 14,
+      "code": "AI-20261130-SD-1095",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "25 kali48=1200; A4800,B1200,C300,D4400; B memakai48=4 kali12.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "100 × 48",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "100 × 12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "25 × 12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "100 × 44",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 15,
+      "code": "AI-20261130-SD-1096",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Bilangan kedua450-178=272; selisih94.272 bukan selisih;628,178 salah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "272",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "628",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "94",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "178",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 16,
+      "code": "AI-20261130-SD-1097",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Biaya24000+24000=48000;50000-48000=2000;4000,10000,26000 salah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Rp2.000",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Rp4.000",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Rp10.000",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Rp26.000",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 17,
+      "code": "AI-20261130-SD-1098",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "Muatan630; sisa270;270/45=6 peti;5 bukan maksimum,7 dan20 melebihi900.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "7",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "20",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "6",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 18,
+      "code": "AI-20261130-SD-1099",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid_dengan_catatan_redaksional",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Estimasi50 kali20=1000. Selisih (50-1)(20+1)-1000=50-20-1=29 positif; estimasi lebih kecil. A salah arah,C danD salah estimasi.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Jawaban tetap tunggal; catatan frasa tanpa menghitung tepat dicantumkan pada findings.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1.000, lebih besar dari hasil tepat",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "1.000, lebih kecil dari hasil tepat",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "1.050, sama dengan hasil tepat",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "980, lebih besar dari hasil tepat",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": "Ketidakselarasan redaksional nonfatal; tidak menghasilkan jawaban alternatif."
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 19,
+      "code": "AI-20261130-SD-1100",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Iterasi5 menjadi13,29,61;29 baru langkah2;32 dan64 tidak menjalankan aturan.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "29",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "32",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "61",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "64",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 20,
+      "code": "AI-20261130-SD-1101",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Awal216,dimakan216-156=60; tamu60/3=20;52,60,72 bukan jumlah tamu.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "20",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "52",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "60",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "72",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 21,
+      "code": "AI-20261130-SD-1102",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Terbesar852,terkecil258;selisih594 bukan596,684,1110.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "594",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "596",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "684",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1.110",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 22,
+      "code": "AI-20261130-SD-1103",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "C"
+      ],
+      "verified_answers": [
+        "A",
+        "C"
+      ],
+      "reasoning": "Target30; A360/3/4=30,B360/7,C20+10=30,D60 kali2=120.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "360 ÷ 3 ÷ 4",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "360 ÷ (3 + 4)",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "(240 ÷ 12) + (120 ÷ 12)",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "360 ÷ 6 × 2",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 23,
+      "code": "AI-20261130-SD-1104",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B"
+      ],
+      "verified_answers": [
+        "A",
+        "B"
+      ],
+      "reasoning": "Pendapatan28 kali15000=420000; laba120000;720000 salah dan pendapatan bukan kurang400000.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Pendapatan seluruhnya Rp420.000.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Keuntungan seluruhnya Rp120.000.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Keuntungan seluruhnya Rp720.000.",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Pendapatan kurang dari Rp400.000.",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 24,
+      "code": "AI-20261130-SD-1105",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "Untuk0,7,8,6 hasil kali7 adalah0,49,56,42; hanya56 gagal kurang50; nol termasuk cacah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "0",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "7",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "6",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 25,
+      "code": "AI-20261130-SD-1106",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reasoning": "Target3663; A3700-37=3663,B3699,C2970+693=3663,D99 kali37=3663.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "100 × 37 − 37",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "100 × 37 − 1",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "99 × 30 + 99 × 7",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "(100 − 1) × (40 − 3)",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 26,
+      "code": "AI-20261130-SD-1107",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "245=30 kali8+5;30 penuh,5 sisa; semua perlu31 kantong; isi kantong penuh240 bukan245.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Ada 30 kantong penuh.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Ada 5 jeruk yang tidak masuk kantong penuh.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Diperlukan hanya 30 kantong untuk menampung semua jeruk.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah jeruk dalam kantong penuh adalah 245.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 27,
+      "code": "AI-20261130-SD-1108",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "reasoning": "P84/6=14,Q60+4=64;tidak sama;Q-P=50.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Nilai P adalah 64.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "Nilai Q adalah 64.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "P dan Q mempunyai nilai sama.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "Selisih Q dan P adalah 50.",
+          "verdict": "Benar"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 28,
+      "code": "AI-20261130-SD-1109",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "Biaya3 kali750000=2250000; iuran90 kali25000=2250000 bukan2500000; tepat cukup tanpa kekurangan.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Biaya seluruh bus Rp2.250.000.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Uang peserta berjumlah Rp2.500.000.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "C",
+          "text": "Uang peserta tepat menutup biaya bus.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Panitia kekurangan Rp250.000.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 29,
+      "code": "AI-20261130-SD-1110",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "1008/8=126; A125+8=133; B120+6=126;126 tidak kurang120.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1.008 ÷ 8 sama dengan 1.000 ÷ 8 + 8.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "1.008 ÷ 8 sama dengan 960 ÷ 8 + 48 ÷ 8.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Hasil pembagiannya adalah 126.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Hasil pembagiannya lebih kecil dari 120.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 30,
+      "code": "AI-20261130-SD-1111",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Isi awal rak kedua74-18=56;total3 kali56=168;222,276,114 salah;akhir38+74+56 tetap168.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "168",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "222",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "276",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "114",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 31,
+      "code": "AI-20261130-SD-1112",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "22 baris terbuka memuat396 kursi;terisi396-37=359;395,396,431 salah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "395",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "359",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "396",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "431",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 32,
+      "code": "AI-20261130-SD-1113",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "17 kali48+65=881;kurang119;9 kelompok108 kurang,10 kelompok120 cukup;11 dan12 bukan minimum.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "11",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "10",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "12",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 33,
+      "code": "AI-20261130-SD-1114",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "Empat bagian864 memberi216 per bagian;bilangan648 dan216;selisih432 bukan216,288,648.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "216",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "288",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "648",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "432",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 34,
+      "code": "AI-20261130-SD-1115",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "A120/12 kali3=30;B15+12=27;C19 kali3=57;D120/20=6 minimum.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "120 ÷ (8 + 4) × 3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "120 ÷ 8 + (4 × 3)",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "(120 ÷ 8 + 4) × 3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "120 ÷ (8 + 4 × 3)",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 35,
+      "code": "AI-20261130-SD-1116",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Awal220000,neto200000;per anggota8000;kembalian2000 bukan1200,800,8000.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Rp1.200",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Rp2.000",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Rp800",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Rp8.000",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 36,
+      "code": "AI-20261130-SD-1117",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "B",
+        "C",
+        "D"
+      ],
+      "verified_answers": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reasoning": "9n-17 untuk9,10,12,13 menghasilkan64,73,91,100; hanya64 di luar[70,100].",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "10",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "13",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 37,
+      "code": "AI-20261130-SD-1118",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "Paket mungkin0,1,2 untuk tepat14; biaya252000,244000,236000. A,B benar,C terbalik,D hemat16000 benar.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Membeli 14 satuan memerlukan Rp252.000.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Dua paket dan dua satuan berharga Rp236.000.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Satu paket dan delapan satuan lebih murah daripada dua paket dan dua satuan.",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Cara termurah untuk tepat 14 barang menghemat Rp16.000 dibandingkan membeli semua satuan.",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 38,
+      "code": "AI-20261130-SD-1119",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "Kirim595;sisa655 bukan665;655=54 kali12+7;54 penuh benar,sisa bukan5.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Beras yang dikirim seluruhnya 595 kg.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Sisa sebelum dikemas adalah 665 kg.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "C",
+          "text": "Dapat dibuat 54 kantong penuh.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Sisa beras di luar kantong penuh adalah 5 kg.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 39,
+      "code": "AI-20261130-SD-1120",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "Laju42/jam;5 jam210 bukan200;lolos194;model C benar; tambahan1 jam menambah42 bukan26.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Sebelum pemeriksaan ada 200 kotak.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "Jumlah kotak lolos adalah 194.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "(18 + 24) × 5 − 16 memodelkan jumlah kotak lolos.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Jika waktu kerja ditambah satu jam untuk kedua mesin dan penolakan tetap 16, kotak lolos bertambah 26.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 40,
+      "code": "AI-20261130-SD-1121",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "36 dibagi8,9,10,14 bersisa4,0,6,8;hanya9 faktor.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "9",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "10",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "14",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 41,
+      "code": "AI-20261130-SD-1122",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "28=4 kali7;20,25,30 bukan kelipatan7.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "20",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "25",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "28",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "30",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 42,
+      "code": "AI-20261130-SD-1123",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Kelipatan4:4,8,12;6:6,12;minimum12;10 dan2 gagal,24 bukan minimum.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "10",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "24",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "2",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 43,
+      "code": "AI-20261130-SD-1124",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "FPB18,24=6 kantong dengan3 merah4 biru;3 bukan maksimum,12 dan9 gagal membagi keduanya.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "6",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 44,
+      "code": "AI-20261130-SD-1125",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Faktor1 hanya1;2 memiliki1,2;9 memiliki1,3,9;hanya2 prima,termasuk menolak opsi gabungan1 dan9.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1 dan 9",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 45,
+      "code": "AI-20261130-SD-1126",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "27+9=36 suku berikut;30,35,45 bukan suku berikut.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "30",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "35",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "36",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "45",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 46,
+      "code": "AI-20261130-SD-1127",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "reasoning": "24/2=12,24/4=6,24/6=4;24/10 bersisa4 sehingga D gagal.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "2",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 47,
+      "code": "AI-20261130-SD-1128",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reasoning": "Harus kelipatan15;15,30,45 memenuhi;20 tidak habis dibagi3.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "15",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "20",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "30",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "45",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 48,
+      "code": "AI-20261130-SD-1129",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "30=6 kali5;6 faktor30 dan30 kelipatan6;arah terbalik pada C,D salah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "6 adalah faktor 30.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "30 adalah kelipatan 6.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "30 adalah faktor 6.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "6 adalah kelipatan 30.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 49,
+      "code": "AI-20261130-SD-1130",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Salah",
+        "Benar"
+      ],
+      "reasoning": "Faktor12 adalah1,2,3,4,6,12 berjumlah6 bukan5;3 kali4=12;5 bukan faktor;1 dan12 faktor.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "12 mempunyai lima faktor positif.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "3 dan 4 merupakan pasangan faktor 12.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "5 termasuk faktor 12.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "1 dan 12 termasuk faktor 12.",
+          "verdict": "Benar"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 50,
+      "code": "AI-20261130-SD-1131",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "KPK8,12=24;4,20 gagal kelipatan bersama;96 bukan pertemuan pertama.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "4",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "20",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "24",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "96",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 51,
+      "code": "AI-20261130-SD-1132",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "126-84=42;84=2 kali42 sehingga FPB42;21,14 bukan terbesar,252 melebihi papan.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "42 cm",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "21 cm",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "14 cm",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "252 cm",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 52,
+      "code": "AI-20261130-SD-1133",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "216/12=18,216/18=12 maka A,C salah;6 adalah FPB bukan KPK;KPK36 sehingga D benar.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "216 bukan kelipatan 12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "KPK sebenarnya 6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "216 bukan kelipatan 18",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "216 kelipatan persekutuan, tetapi yang terkecil adalah 36",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 53,
+      "code": "AI-20261130-SD-1134",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "A36,B72,C216;D72 tetapi faktor12 bukan prima;hanya B faktorisasi prima72.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "2² × 3²",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "2³ × 3²",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "2³ × 3³",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "2 × 3 × 12",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 54,
+      "code": "AI-20261130-SD-1135",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "FPB48,60=12 paket;isi4 roti5 susu;B tidak sesuai persediaan,C tertukar,D hanya6 paket bukan maksimum.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "4 roti dan 5 susu",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "12 roti dan 12 susu",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "5 roti dan 4 susu",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "8 roti dan 10 susu",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 55,
+      "code": "AI-20261130-SD-1136",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "KPK6,8=24;kelipatan dalam(30,60) hanya48;36,40,56 gagal salah satu pembagi.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "36",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "40",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "48",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "56",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 56,
+      "code": "AI-20261130-SD-1137",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "14 dan25 relatif prima;KPK14 kali25=350;39,175,70 gagal dibagi keduanya.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "39",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "175",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "70",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "350",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 57,
+      "code": "AI-20261130-SD-1138",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "KPK15,20=60 menit;07.10+60=08.10;opsi lain selang35,50,80 menit bukan pertemuan.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "07.45",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "08.10",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "08.00",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "08.30",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 58,
+      "code": "AI-20261130-SD-1139",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Pasangan40 adalah1x40,2x20,4x10,5x8;4 susunan tanpa putaran,bukan3,5,8.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "4",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "8",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 59,
+      "code": "AI-20261130-SD-1140",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Jumlah digit6+d kelipatan9 hanya d3;d2,6,9 memberi8,12,15 bukan kelipatan9.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "3",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "9",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 60,
+      "code": "AI-20261130-SD-1141",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "KPK10,14=70;0<t<=100 hanya t70;jumlah1 bukan0,2,7.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "0",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "7",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 61,
+      "code": "AI-20261130-SD-1142",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Faktor32 dalam[3,10] hanya4,8;dua ukuran bukan1,3,4.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "4",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 62,
+      "code": "AI-20261130-SD-1143",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "60/12=5,60/15=4,60/18=10/3,60/20=3;18 bukan faktor.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "15",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "18",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "20",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 63,
+      "code": "AI-20261130-SD-1144",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "6 paket memberi6 bendera9 pita;9 memberi4,6;12 memberi3,4.5 tidak bulat;18 memberi2,3.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "6 paket",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "9 paket",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "12 paket",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "18 paket",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 64,
+      "code": "AI-20261130-SD-1145",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "FPB16,24=8;KPK48;48 kelipatan bersama;8 sendiri menyangkal setiap kelipatan8 juga kelipatan16,24.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "FPB keduanya 8.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "KPK keduanya 48.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Setiap kelipatan 8 pasti kelipatan 16 dan 24.",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "48 merupakan kelipatan persekutuan keduanya.",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 65,
+      "code": "AI-20261130-SD-1146",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "Pertemuan positif pertama36;9 kali12/3=36;2 kuadrat kali3 kuadrat=36;pangkat terkecil bukan metode KPK.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Cari bilangan positif pertama yang muncul pada kedua daftar kelipatan.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Kalikan 9 dan 12, lalu bagi dengan FPB keduanya.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Ambil pangkat terkecil setiap faktor prima yang muncul.",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Ambil 2² × 3² dari faktorisasi kedua bilangan.",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 66,
+      "code": "AI-20261130-SD-1147",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "FPB45,75=15;potongan pertama3 bukan5,kedua5;total8 bukan6.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Panjang setiap potongan 15 cm.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Tali pertama menghasilkan 5 potongan.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "C",
+          "text": "Tali kedua menghasilkan 5 potongan.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah seluruh potongan adalah 6.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 67,
+      "code": "AI-20261130-SD-1148",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "KPK6,9=18;09.15 gagal;selang18 benar;09.36 benar;dalam40 menit hanya18,36 dua kali bukan3.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Keduanya bersama lagi pukul 09.15.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "Selang bunyi bersama adalah 18 menit.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Pukul 09.36 keduanya berbunyi bersama.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Dalam 40 menit setelah 09.00, keduanya bersama lagi sebanyak tiga kali.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 68,
+      "code": "AI-20261130-SD-1149",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "28=4 kali7,42=2 kali3 kali7 benar;FPB14 bukan7,KPK84 bukan168.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "28 = 2² × 7.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "42 = 2 × 3 × 7.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "FPB keduanya 7.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "KPK keduanya 168.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 69,
+      "code": "AI-20261130-SD-1150",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "135 ganjil;135/5=27,135/9=15;memiliki faktor tambahan sehingga komposit bukan prima.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "135 habis dibagi 2.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "135 habis dibagi 5.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "135 habis dibagi 9.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "135 merupakan bilangan prima.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 70,
+      "code": "AI-20261130-SD-1151",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "KPK12,18=36 lalu KPK36,30=180;60,90 gagal salah satu periode;360 bukan pertama.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "60",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "90",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "180",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "360",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 71,
+      "code": "AI-20261130-SD-1152",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "18n=6 kali72 memberi24;FPB18,24=6,KPK72;12 memberiKPK36,36 memberiFPB18,48 memberiKPK144.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "24",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "36",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "48",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 72,
+      "code": "AI-20261130-SD-1153",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "KPK8,12=24;kandidat72,96;sisa bagi5 masing-masing2,1;60,84 gagal dibagi8.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "60",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "72",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "84",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "96",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 73,
+      "code": "AI-20261130-SD-1154",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "FPB72,90,126=18;isi4+5+7=16;ruang20-16=4 bukan2,6,16.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "2",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "16",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 74,
+      "code": "AI-20261130-SD-1155",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "FPB180,252=36;susunan5 kali7=35 ubin;bukan12,24,70.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "24",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "35",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "70",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 75,
+      "code": "AI-20261130-SD-1156",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "KPK12,15=60;kelipatan tiga digit pertama120;100 gagal,180 dan300 bukan terkecil.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "120",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "100",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "180",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "300",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 76,
+      "code": "AI-20261130-SD-1157",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "FPB dengan30 untuk12,18,30,36 adalah6,6,30,6;semua kurang40 tetapi C gagal FPB tepat6.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "18",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "30",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "36",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 77,
+      "code": "AI-20261130-SD-1158",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reasoning": "KPK16,24=48;selang opsi48,72,96,144 menit;72 bukan kelipatan48;lainnya memenuhi sebelum150 menit.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "08.48",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "09.12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "09.36",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "10.24",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 78,
+      "code": "AI-20261130-SD-1159",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "ab=4 kali60=240;12,20 memberiFPB4,KPK60;8,30 memberiFPB2,KPK120;12 bukan kelipatan60 menyangkal D.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Hasil kali a dan b adalah 240.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Pasangan 12 dan 20 dapat menjadi a dan b.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Pasangan 8 dan 30 dapat menjadi a dan b.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "Kedua bilangan harus sama-sama kelipatan 60.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 79,
+      "code": "AI-20261130-SD-1160",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "KPK6,10=30;kandidat90,120;90 bukan kelipatan60 maupun4;tepat dua kandidat.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "N harus merupakan kelipatan 60.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "Nilai N yang mungkin adalah 90 dan 120.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Ada tepat dua nilai N yang memenuhi.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "N pasti habis dibagi 4.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 80,
+      "code": "AI-20261130-SD-1161",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Tiap seperempat dibelah2;3 bagian menjadi6 dari8;3,5,7 tidak menyatakan3/4.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "7",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 81,
+      "code": "AI-20261130-SD-1162",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Gelas identik:5/7>2/7;B membalik,C salah kesetaraan,D mengabaikan ukuran sama.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Gelas berisi 5/7",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Gelas berisi 2/7",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Keduanya sama banyak",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Tidak dapat dibandingkan",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 82,
+      "code": "AI-20261130-SD-1163",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "1/3=2/6>1/6 dan1/3<1;A,B,C salah,D benar.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1/3 < 1/6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "1/3 = 1/6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "1/3 > 1",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1/3 > 1/6",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 83,
+      "code": "AI-20261130-SD-1164",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "6/10 dibagi2 menjadi3/5 dengan FPB1;6/5,3/10,2/5 berbeda nilai.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "6/5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "3/5",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "3/10",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "2/5",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 84,
+      "code": "AI-20261130-SD-1165",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Penyebut8 sama,urut pembilang1<3<5;A menurun,B danD memuat pasangan terbalik.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "5/8, 3/8, 1/8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "3/8, 1/8, 5/8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "1/8, 3/8, 5/8",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1/8, 5/8, 3/8",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 85,
+      "code": "AI-20261130-SD-1166",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Tanda kedua2/6=1/3;opsi1/2,2/3,1/6 menunjuk tanda3,4,1.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1/3",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "1/2",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "2/3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1/6",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 86,
+      "code": "AI-20261130-SD-1167",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "2/4=1/2,3/6=1/2,4/6=2/3 bukan1/2,5/10=1/2.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "2/4",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "3/6",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "4/6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "5/10",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 87,
+      "code": "AI-20261130-SD-1168",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "B",
+        "C"
+      ],
+      "verified_answers": [
+        "B",
+        "C"
+      ],
+      "reasoning": "Pembilang2,5,7,4 dibanding4;hanya5 dan7 lebih besar;4 sama bukan lebih besar.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "2/9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "5/9",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "7/9",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "4/9",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 88,
+      "code": "AI-20261130-SD-1169",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "Arsir6/12=1/2;6/6=1 berbeda;sisa6/12 sama luas bukan lebih kecil.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Bagian diarsir menyatakan 6/12.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Bagian diarsir sama dengan 1/2 persegi.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Bagian diarsir sama dengan 6/6 persegi.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "Bagian tidak diarsir lebih kecil daripada bagian diarsir.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 89,
+      "code": "AI-20261130-SD-1170",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "1/5<1/4;3/7<6/7;2/3=4/6;2/8=1/4 berbeda2/4=1/2.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1/5 lebih besar dari 1/4.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "3/7 lebih kecil dari 6/7.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "2/3 senilai dengan 4/6.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "2/8 senilai dengan 2/4.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 90,
+      "code": "AI-20261130-SD-1171",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "3/4=9/12<10/12=5/6;A membalik,B salah sama,D gagal karena tangki identik.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Tangki 3/4 karena 4 lebih kecil dari 6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Keduanya sama penuh",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Tangki 5/6 karena 10/12 lebih besar dari 9/12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Tidak dapat dibandingkan tanpa volume tangki",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 91,
+      "code": "AI-20261130-SD-1172",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "36/12=3;7 kali3=21;19,14,28 tidak memberi7/12.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "21",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "19",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "14",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "28",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 92,
+      "code": "AI-20261130-SD-1173",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "Perkalian silang10 tidak sama12;A aturan tambah salah,B pembilang saja tidak cukup,C penyebut sama bukan syarat pecahan senilai.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Benar, menambah bilangan sama selalu menjaga nilai pecahan",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Benar, karena 4 lebih besar dari 2",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Salah, pecahan senilai harus selalu berpenyebut sama",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Salah, 2 × 5 tidak sama dengan 3 × 4",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 93,
+      "code": "AI-20261130-SD-1174",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Per30 nilai A20,B18,C25,D21;minimum18/30=3/5.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Pelari 2/3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "Pelari 3/5",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Pelari 5/6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Pelari 7/10",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 94,
+      "code": "AI-20261130-SD-1175",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Pembilang dikali7 menjadi35;penyebut8 kali7=56;40,48,64 tidak senilai.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "40",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "48",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "56",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "64",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 95,
+      "code": "AI-20261130-SD-1176",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Per20:4/5=16,3/4=15,7/10=14;hanya A mengurutkan16>15>14;B,C,D gagal.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "4/5, 3/4, 7/10",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "7/10, 3/4, 4/5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "4/5, 7/10, 3/4",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "3/4, 4/5, 7/10",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 96,
+      "code": "AI-20261130-SD-1177",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "Batas6/12 dan8/12;7/12 memenuhi;3/8 di bawah,2/3 batas dilarang,5/6 di atas.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "3/8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "2/3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "5/6",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "7/12",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 97,
+      "code": "AI-20261130-SD-1178",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "8/9-7/8=1/72 positif;komplemen1/9<1/8;A,D salah arah,C salah kesetaraan.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "7/8 lebih besar karena 8 lebih kecil dari 9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "8/9 lebih besar karena kekurangannya 1/9 lebih kecil daripada 1/8",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Keduanya sama karena selisih pembilang dan penyebutnya satu",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "7/8 lebih besar karena pembilangnya lebih kecil",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 98,
+      "code": "AI-20261130-SD-1179",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "15/24 dibagi3 menjadi5/8;3/8,5/12,2/3 menunjuk posisi berbeda.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "3/8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "5/12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "5/8",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "2/3",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 99,
+      "code": "AI-20261130-SD-1180",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Semua opsi senilai3/4;penyebut4,8,12,16;4 minimum sehingga A.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "3/4",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "6/8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "9/12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "12/16",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 100,
+      "code": "AI-20261130-SD-1181",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "5/7-5/9=10/63 positif;D menjelaskan unit sepertujuh lebih besar;A salah arah,B salah sama,C alasan7>5 bukan pembandingan dua pecahan.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "5/7 < 5/9 karena 7 < 9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "5/7 = 5/9 karena pembilangnya sama",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "5/7 > 5/9 karena 7 > 5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "5/7 > 5/9 karena setiap sepertujuh lebih besar daripada setiap sepersembilan",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 101,
+      "code": "AI-20261130-SD-1182",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "11/20=22/40<25/40=5/8;nilai positif lebih kecil lebih dekat nol;A,C,D salah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "5/8",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "11/20",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "Keduanya sama dekat",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Tidak ada karena keduanya melebihi 1/2",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 102,
+      "code": "AI-20261130-SD-1183",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "12/20,9/15,21/35 menyederhana3/5;15/20=3/4 sehingga C gagal.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "12/20",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "9/15",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "15/20",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "21/35",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 103,
+      "code": "AI-20261130-SD-1184",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "Dua kali pembilang8<9,10<12,14>12,6<8;C di atas setengah,semua lainnya di bawah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "4/9",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "5/12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "7/12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "3/8",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 104,
+      "code": "AI-20261130-SD-1185",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "Per60 batas24 dan45;opsi30,40,48,42;C48 melewati atas,ketiga lainnya di dalam.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1/2",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "2/3",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "4/5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "7/10",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 105,
+      "code": "AI-20261130-SD-1186",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "reasoning": "A per35 memberi20<21;B perkalian silang20<21;D komplemen3/7>2/5 karena15>14;C pembilang saja tidak sah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "4/7 = 20/35 dan 3/5 = 21/35.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "4 × 5 = 20 lebih kecil dari 3 × 7 = 21.",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "4 lebih besar dari 3 sehingga 4/7 lebih kecil.",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "Kekurangan 4/7 dari satu adalah 3/7, lebih besar dari 2/5 yang merupakan kekurangan 3/5.",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 106,
+      "code": "AI-20261130-SD-1187",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Salah",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "4/6=6/9=2/3;8/10=4/5>2/3 sebab12>10;opsi2 bukan lebih besar,opsi4 tidak semua senilai.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "2/3 dan 4/6 senilai.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "6/9 lebih besar daripada 2/3.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "C",
+          "text": "8/10 lebih besar daripada 2/3.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Keempat pecahan semuanya senilai.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 107,
+      "code": "AI-20261130-SD-1188",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "P8/20=2/5 bukan4/5;Q15/20=3/4;8<15 maka P kiriQ;8<10 maka P kiri1/2 bukan kanan.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Posisi P adalah 4/5.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "Posisi Q adalah 3/4.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "P terletak di kiri Q.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "P terletak di kanan 1/2.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 108,
+      "code": "AI-20261130-SD-1189",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "Per12:nilai10,7,8;10/12 senilai5/6;urutan7<8<10 benar;2/3 bukan di bawah7/12;5/6 terbesar bukan terkecil.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "5/6 senilai dengan 10/12.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "Urutan naiknya adalah 7/12, 2/3, 5/6.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "2/3 lebih kecil dari 7/12.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "5/6 adalah pecahan terkecil.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 109,
+      "code": "AI-20261130-SD-1190",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "9/12=15/20=3/4 jadi tidak lebih besar;perkalian silang180=180;9/4 bukan bentuk sederhana.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "15/20 lebih besar karena pembilangnya lebih besar.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "Kedua pecahan senilai dengan 3/4.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "Hasil kali 9 × 20 dan 15 × 12 sama.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Bentuk paling sederhana 9/12 adalah 9/4.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 110,
+      "code": "AI-20261130-SD-1191",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Batas16/24 dan18/24;16<n<18 hanya17;16,18 batas dilarang,19 di atas.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "16",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "17",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "18",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "19",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 111,
+      "code": "AI-20261130-SD-1192",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Per60:55,52,51;menaik51<52<55 sesuai C;A,B,D tidak menaik.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "11/12, 13/15, 17/20",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "13/15, 17/20, 11/12",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "17/20, 13/15, 11/12",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "17/20, 11/12, 13/15",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 112,
+      "code": "AI-20261130-SD-1193",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "A"
+      ],
+      "verified_answers": [
+        "A"
+      ],
+      "reasoning": "Rasio4:7 total11 bagian;55/11=5;20/35;opsi lain jumlah55 tetapi24/31,16/39,28/27 tidak senilai4/7.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "20/35",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "24/31",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "16/39",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "28/27",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 113,
+      "code": "AI-20261130-SD-1194",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "D"
+      ],
+      "verified_answers": [
+        "D"
+      ],
+      "reasoning": "n18 kali5/6=15;7/9=14/18;15/18 lebih besar;A salah n,B salah sama,C salah arah.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "n = 12 dan n/18 < 7/9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "n = 15 dan n/18 = 7/9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "n = 15 dan n/18 < 7/9",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "n = 15 dan n/18 > 7/9",
+          "verdict": "memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 114,
+      "code": "AI-20261130-SD-1195",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "B"
+      ],
+      "verified_answers": [
+        "B"
+      ],
+      "reasoning": "Batas6/14 dan8/14;7/14 di dalam;5/14 di bawah,8/14 tepat batas,9/14 di atas.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "5/14",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "7/14",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "8/14",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "9/14",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 115,
+      "code": "AI-20261130-SD-1196",
+      "question_type": "PG_TUNGGAL",
+      "status": "valid",
+      "original_answers": [
+        "C"
+      ],
+      "verified_answers": [
+        "C"
+      ],
+      "reasoning": "Per60:A100,B96,C102,D105;urutan105>102>100>96;C peringkat2,A3,B4,D1.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "1 2/3",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "8/5",
+          "verdict": "tidak_memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "17/10",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "1 3/4",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 116,
+      "code": "AI-20261130-SD-1197",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "reasoning": "Batas inklusif18/30 dan25/30;18,22,25 diterima;26 di luar.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "18",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "22",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "25",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "26",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 117,
+      "code": "AI-20261130-SD-1198",
+      "question_type": "PGK_MA",
+      "status": "valid",
+      "original_answers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified_answers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "reasoning": "Semua senilai7/9 dengan pengali3,4,5,6;penyebut27,36,45 di rentang,54 di luar.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "21/27",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "B",
+          "text": "28/36",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "C",
+          "text": "35/45",
+          "verdict": "memenuhi"
+        },
+        {
+          "label": "D",
+          "text": "42/54",
+          "verdict": "tidak_memenuhi"
+        }
+      ],
+      "categories_review": "Kategori kosong sesuai tipe PG/MA.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 118,
+      "code": "AI-20261130-SD-1199",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Benar",
+        "Benar",
+        "Salah",
+        "Salah"
+      ],
+      "reasoning": "5/8=15/24=30/48;7/12=14/24=28/48;5/8 lebih besar;29/48 terletak di antara menyangkal opsi4.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "5/8 senilai dengan 15/24.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "B",
+          "text": "7/12 senilai dengan 14/24.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "5/8 lebih kecil dari 7/12 karena 5 lebih kecil dari 7.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "D",
+          "text": "Tidak ada pecahan berpenyebut 48 yang terletak ketat di antara 5/8 dan 7/12.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    },
+    {
+      "global_index": 119,
+      "code": "AI-20261130-SD-1200",
+      "question_type": "PGK_KATEGORI",
+      "status": "valid",
+      "original_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "verified_answers": [
+        "Salah",
+        "Benar",
+        "Benar",
+        "Salah"
+      ],
+      "reasoning": "a21 bukan24;b28;3/4=15/20<16/20=4/5;28/100<21/28 menyangkal klaim universal pembilang.",
+      "stimulus_review": "Data cukup dan konsisten dengan perhitungan mandiri.",
+      "question_review": "Pertanyaan menentukan jawaban atau himpunan jawaban yang jelas.",
+      "option_reviews": [
+        {
+          "label": "A",
+          "text": "Nilai a adalah 24.",
+          "verdict": "Salah"
+        },
+        {
+          "label": "B",
+          "text": "Nilai b adalah 28.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "C",
+          "text": "a/28 lebih kecil daripada b/35.",
+          "verdict": "Benar"
+        },
+        {
+          "label": "D",
+          "text": "Karena b lebih besar dari a, setiap pecahan dengan pembilang b pasti lebih besar daripada setiap pecahan dengan pembilang a.",
+          "verdict": "Salah"
+        }
+      ],
+      "categories_review": "Benar/Salah sesuai; label diverifikasi menurut urutan keempat pernyataan.",
+      "explanation_review": "Pembahasan sesuai perhitungan mandiri dan kesimpulan pada reasoning.",
+      "ambiguity": {
+        "present": false,
+        "note": null
+      },
+      "corrections": []
+    }
+  ],
+  "corrections": [],
+  "scope": "Tidak mengubah group1.json karena tidak ditemukan kesalahan nyata atau ambiguitas jawaban. Tidak menyentuh aplikasi, DB, workbook atau build.",
+  "source_sha256": "313bdfbe5e3e973f1f9c102c98c8c684a2b011c8ad4ab1b787347f3b06728aa2"
+}

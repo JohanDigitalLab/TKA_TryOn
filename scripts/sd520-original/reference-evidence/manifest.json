@@ -1,0 +1,141 @@
+[
+  {
+    "id": "fractions",
+    "url": "https://www.mathsisfun.com/fractions.html",
+    "final_url": "https://www.mathsisfun.com/fractions.html",
+    "status": 200,
+    "title": "Fractions",
+    "fetched_at": "2026-11-30T16:47:35.914Z",
+    "text_path": "reference-evidence/fractions.txt",
+    "html_path": "reference-evidence/fractions.html",
+    "snippets": [
+      "Fractions Fractions Fractions show how many equal parts we have from a whole Slice a pizza, and we get fractions: 1 2 (One-Half) 1 4 (One-Quarter) 3 8 (Three-Eighths) The top number says how many slices we have. The bottom number says how many equal slices the whole pizza was cut into . Have a try yourself: numbers/images/ani-",
+      "frac-pick.js Equivalent Fractions Some fractions may look different, but are really the same, for example: 4 8 = 2 4 = 1 2 (Four-Eighths) (Two-Quarters) (One-Half) = = It is usually best to show an answer using the simplest fraction ( 1 2 in this case ). That's called Simplifying , or Reducing the Fraction. Numerator / Denominator We call the to",
+      "p number the Numerator , it is the number of parts we have . We call the bottom number the Denominator , it is the number of parts the whole is divided into . Numerator Denominator You just have to remember those names! (If you forget just think \"Down\"-ominator) Example: A Pizza Fraction Imagine we have a pizza sliced into 8 equal parts. But there are only 3 slices left. The fraction of the pizza le",
+      "ft is 3 8 The numerator is 3 (how many slices left), and The denominator is 8 (how many slices the whole pizza was divided into) Adding Fractions It is easy to add fractions with the same denominator (same bottom number): 1 4 + 1 4 = 2 4 = 1 2 (One-Quarter) (One-Quarter) (Two-Quarters) (One-Half) + = = One-quarter plus one-quarter equals two-quarters, equals one-half Do",
+      "n't add the denominators together. When we add 1 4 + 1 4 we get 2 4 , not 2 8 The bottom number simply names what kind of slice we are counting, like quarters, so it stays the same. Another example: 5 8 + 1 8 = 6 8 = 3 4 + = = Five-eighths plus one-eighth equals six-eighths, equals three-quarters Adding Fractions with Dif",
+      "ferent Denominators But what about when the denominators (the bottom numbers) aren't the same? Such as adding slices of pizza that aren't the same size: 3 8 + 1 4 = ? + = Three-eighths plus one-quarter equals ... what? We must somehow make the denominators the same. In this case it is easy, because we know that 1 4 is the same as 2 8 : 3 8 + 2 8 = 5 8 +",
+      " = Three-eighths plus two-eighths equals five-eighths There are two popular methods to make the denominators the same : Least Common Denominator , or Common Denominator (They both work nicely, use the one you prefer.) Other Things We Can Do With Fractions We can also: Subtract Fractions Multiply Fractions Divide Fractions Visit the Fractions Index to discover even more. 904,905, 1367, 1368, 3524, 3525, 3",
+      "526,906, 1369, 3527 Fractions Index Equivalent Fractions Adding Fractions Subtracting Fractions Multiplying Fractions Dividing Fractions Greatest Common Factor Least Common Multiple Copyright 2026 Rod Pierce"
+    ],
+    "usage": "Dibaca pascapenulisan group1..4.json untuk memeriksa konsep; bukan sumber salinan soal. Tidak membuktikan seluruh jawaban telah ditelaah guru."
+  },
+  {
+    "id": "percentage",
+    "url": "https://www.mathsisfun.com/percentage.html",
+    "final_url": "https://www.mathsisfun.com/percentage.html",
+    "status": 200,
+    "title": "Introduction to Percents",
+    "fetched_at": "2026-11-30T16:47:36.335Z",
+    "text_path": "reference-evidence/percentage.txt",
+    "html_path": "reference-evidence/percentage.html",
+    "snippets": [
+      "Introduction to Percents Percents (%) When we say \"Percent\" we are really saying \"per 100\" One percent ( 1% ) means 1 per 100. 1% of this line is shaded green: it is very small isn't it? Percents help us understand numbers in comparison to 100. This is useful for many real-world applications like sales and statistics. 50% means 50 per 100 (50% of this box is green) 25% means 25 per 100 (25% of this ",
+      "box is green) Try it Yourself: numbers/images/ani-pct.js Examples: 100% means all Example: 100% of 80 is 100 100 × 80 = 80 50% means half Example: 50% of 80 is 50 100 × 80 = 40 5% means 5 100 ths Example: 5% of 80 is 5 100 × 80 = 4 Using Percent numbers/images/percentage.js Use the slider and try some different numbers (What is 40% of 80? What is 10% of 200? What is 90% of 10?) Because \"Perc",
+      "ent\" means \"per 100\" think: \"this should be divided by 100\" So 75% really means 75 100 And 100% is 100 100 , or exactly 1 (100% of any number is just the number, unchanged) And 200% is 200 100 , or exactly 2 (200% of any number is twice the number) A Percent can also be expressed as a Decimal or a Fraction A Half can be written... As a percentage: 50% As a decimal: 0.5 As a fraction: 1 2 Read more a",
+      "bout this at Decimals, Fractions and Percentages . Some Worked Examples Example: Calculate 25% of 80 25% = 25 100 And 25 100 × 80 = 20 So 25% of 80 is 20 Example: 15% of 200 apples are bad. How many apples are bad? 15% = 15 100 And 15 100 × 200 = 15 × 200 100 = 15 × 2 = 30 apples 30 apples are bad Example: if only 10 of the 200 apples are bad",
+      ", what percent is that? As a fraction, 10 200 = 0.05 As a percentage it is: 10 200 x 100 = 5% 5% of those apples are bad Example: Imagine your favorite skateboard is reduced 25% in price. The old price was $120. Find the new price. First, find 25% of $120: 25% = 25 100 And 25 100 × $120 = $30 25% of $120 is $30 So the reduction is $30 Take the reduction from the original price $120 − $",
+      "the math easier. 8% of 50 is the same as 50% of 8 And 50% of 8 is 4 So 8% of 50 is also 4 The Word \"Percent\" comes from the latin Per Centum . The latin word Centum means 100, for example a Century is 100 years. Percent vs Percentage My Dictionary says \"Percentage\" is the \"result obtained by multiplying a quantity by a percent\". So 10 percent of 50 apples is 5 apples: the 5 apples is the percentage . But",
+      "in practice people use both words the same way. 877,878,879, 1301, 1302,880, 1303, 1304, 3501, 3502 Percentage Calculator Percentage Difference Percentage Points Decimals, Fractions and Percentages Introduction to Fractions Introduction to Decimals Percents Index Copyright 2025 Rod Pierce"
+    ],
+    "usage": "Dibaca pascapenulisan group1..4.json untuk memeriksa konsep; bukan sumber salinan soal. Tidak membuktikan seluruh jawaban telah ditelaah guru."
+  },
+  {
+    "id": "gcf",
+    "url": "https://www.mathsisfun.com/greatest-common-factor.html",
+    "final_url": "https://www.mathsisfun.com/greatest-common-factor.html",
+    "status": 200,
+    "title": "Greatest Common Factor",
+    "fetched_at": "2026-11-30T16:47:36.734Z",
+    "text_path": "reference-evidence/gcf.txt",
+    "html_path": "reference-evidence/gcf.html",
+    "snippets": [
+      "Greatest Common Factor Greatest Common Factor The highest number that divides exactly into two or more numbers. It is the \"greatest\" thing for simplifying fractions! Let us start with an Example ... Greatest Common Factor of 12 and 16 Find all the Factors of each number, Circle the Common factors, Choose the Greatest of those So ... what is a ",
+      "\"Factor\" ? Factors are numbers we can multiply together to get another number: A number can have many factors: Factors of 12 are 1, 2, 3, 4, 6 and 12 ... ... because 2 × 6 = 12, or 4 × 3 = 12, or 1 × 12 = 12. (Read how to find All the Factors of a Number . In our case we don't need the negative ones.) What is a \"Com",
+      "mon Factor\" ? Say we have worked out the factors of two numbers: Example: Factors of 12 and 30 Factors of 12 are 1, 2, 3, 4, 6 and 12 Factors of 30 are 1, 2, 3, 5, 6, 10, 15 and 30 Then the common factors are those that are found in both lists: Notice that 1, 2, 3 and 6 appear in both lists? So, the common factors of 12 and 30 are: 1, 2, 3 and 6 It is a common factor when it is a factor of two (or ",
+      "more) numbers. Here is another example with three numbers: Example: The common factors of 15, 30 and 105 Factors of 15 are 1, 3, 5, and 15 Factors of 30 are 1, 2, 3, 5, 6, 10, 15 and 30 Factors of 105 are 1, 3, 5, 7, 15, 21, 35 and 105 The factors that are common to all three numbers are 1, 3, 5 and 15 In other words, the common factors of 15, 30 and 105 are 1, 3, 5 and 15 What is t",
+      "he \"Greatest Common Factor\" ? It is simply the largest of the common factors. In our previous example, the largest of the common factors is 15, so the Greatest Common Factor of 15, 30 and 105 is 15 The \"Greatest Common Factor\" is the largest of the common factors (of two or more numbers) Why is this Useful? One of the most useful things is when we want to simplify a fracti",
+      "on: Example: How do we simplify 12 30 ? Earlier we found that the Common Factors of 12 and 30 are 1, 2, 3 and 6, and so the Greatest Common Factor is 6 . So the largest number we can divide both 12 and 30 exactly by is 6 , like this: ÷ 6 12 30 = 2 5 ÷ 6 The Greatest Common Factor of 12 and 30 is 6 . And so 12 30 can be simplified to 2 5 One? 1 is a common factor of any set of ",
+      "whole numbers! If 1 is the only common factor, then the GCF is 1 and the fraction is already as simple as it can be. Finding the Greatest Common Factor Here are three ways: 1. We can: find all factors of both numbers (use the All Factors Calculator ), then find the ones that are common to both, and then choose the greatest Example: Two Numbers",
+      " Factors Common Factors Greatest Common Factor Example Simplified Fraction 9 and 12 9 : 1, 3, 9 12 : 1, 2, 3, 4, 6, 12 1, 3 3 9 12 = 3 4 And another example: Two Numbers Factors Common Factors Greatest Common Factor Example Simplified Fraction 6 and 18 6 : 1, 2, 3, 6 18 : 1, 2, 3, 6, 9, 18 1, 2, 3, 6 6 6 18 = 1 3 2 . Or we can find the prime fa"
+    ],
+    "usage": "Dibaca pascapenulisan group1..4.json untuk memeriksa konsep; bukan sumber salinan soal. Tidak membuktikan seluruh jawaban telah ditelaah guru."
+  },
+  {
+    "id": "geometry",
+    "url": "https://www.mathsisfun.com/area.html",
+    "final_url": "https://www.mathsisfun.com/area.html",
+    "status": 200,
+    "title": "Area of Plane Shapes",
+    "fetched_at": "2026-11-30T16:47:37.153Z",
+    "text_path": "reference-evidence/geometry.txt",
+    "html_path": "reference-evidence/geometry.html",
+    "snippets": [
+      "Area of Plane Shapes Area of Plane Shapes Area is the size of a surface! Learn more about Area , or try the Area Calculator . Triangle Area = ½ × b × h b = base h = vertical height Square Area = a 2 a = length of side Rectangle Area = w × h w = width h = height Parallelogram Area = b × h b = base h = vertical height Trapezoid (US) Trapezium (UK) Area = ½(a+b) × h h = vertical height Circle A",
+      "rea = π r 2 r = radius Ellipse Area = π ab Sector Area = ½ × r 2 × θ r = radius θ = angle in radians Note: h is at right angles to b Example: What's the area of this rectangle? The formula is: Area = w × h w = width h = height We know w = 5 and h = 3 , so: Area = 5 × 3 = 15 Example: What's the area of this circle? Radius = r = 3 Area = π × r 2 = π × 3 ",
+      "2 = π × (3 × 3) = 3.14159... × 9 = 28.27 (to 2 decimal places) Example: What's the area of this triangle? Height = h = 12 Base = b = 20 Area = ½ × b × h = ½ × 20 × 12 = 120 A harder example: Example: Sam cuts grass at $0.10 per square meter How much does Sam earn cutting this area: Let's break the area into two parts: Part A is a square: Area of A = a 2 = 20m × 20m = 400m 2 Part B is ",
+      "a triangle. Viewed sideways it has a base of 20m and a height of 14m. Area of B = ½b × h = ½ × 20m × 14m = 140m 2 So the total area is: Area = Area of A + Area of B = 400m 2 + 140m 2 = 540m 2 Sam earns $0.10 per square meter Sam earns = $0.10 × 540m 2 = $54 1754, 1755, 1756, 1757, 1758, 1759, 1760, 1761, 3250, 3251 Area Calculation Tool Area Area of Irregular Polygons Geo"
+    ],
+    "usage": "Dibaca pascapenulisan group1..4.json untuk memeriksa konsep; bukan sumber salinan soal. Tidak membuktikan seluruh jawaban telah ditelaah guru."
+  },
+  {
+    "id": "units",
+    "url": "https://www.mathsisfun.com/measure/metric-system.html",
+    "final_url": "https://www.mathsisfun.com/measure/metric-system.html",
+    "status": 200,
+    "title": "Metric System of Measurement",
+    "fetched_at": "2026-11-30T16:47:37.481Z",
+    "text_path": "reference-evidence/units.txt",
+    "html_path": "reference-evidence/units.html",
+    "snippets": [
+      "orrectly called \" SI \") The metric system is a system of measuring . It has three main units: m the meter for length kg the kilogram for mass s the second for time With those three simple measurements we can measure nearly everything in the world! Examples: Meter The length of this guitar is about 1 meter : When unfolded this ruler measures 2 meters : Kilogram This gold bar has a mass of 1 kilogram : A",
+      " dictionary also has a mass of about 1 kilogram : Second 1 second is about as long as it takes to say \"one thousand one\" images/clock-drag.js?w=300 Larger or Smaller But what if we want to talk about really big or really small things? Answer: we can use Metric Number Prefixes like \"kilo\" (a thousand) and \"milli\" (one thousandth) and so on Exampl",
+      "es: something that's 1,000 meters is a \" kilo meter\" a very short time of one thousandth of a second is a \" milli second\" In fact the kilogram already uses this method, as it's a thousand grams , a kilo gram. Here's a quick summary of the special prefixes: Common Big and Small Numbers Name The Number Prefix Symbol trillion 1,000,000,000,000 tera T b",
+      "001 micro µ billionth 0.000 000 001 nano n trillionth 0.000 000 000 001 pico p Examples: A thousand meters is a kilometer and abbreviated km (k for kilo, m for meter) A million liters is a megaliter and abbreviated ML A millionth of a second is a microsecond and abbreviated µs (µ is the greek symbol \"mu\") These prefixes are used for computers too! A megabyte (MB) is a million bytes, a gigabyte (GB) is ",
+      "w times, they sort of rhyme and become easy to remember. Making Other Units We can also combine the meter, kilogram and second to make new Units of Measurement ! Example: Speed Speed is how far something moves over a period of time So it can be measured in meters per second It means: How many meters does something travel in one second We can write it as meters/second , or more simply m/s Here are a few",
+      " common units that are based on the meter , kilogram and second : Area Square Meter Area is length by length, so the basic unit of area is a square that's 1 meter on each side, in other words one square meter. The Unit is meters × meters , which is written m 2 Volume Cubic Meter Volume is length by length by length, so the basic unit of volume is a cube that's 1 meter on each side",
+      " , in other words one cubic meter. The Unit is meters × meters × meters , which is written m 3 Liter A cube that's 1 meter on each side is also equal to 1,000 liters . 1 m 3 = 1,000 liters Liter is abbreviated L (some people use lowercase l , but that looks too much like 1 ). So a liter is actually one-thousandth of a cubic meter. 1 liter = 1 1000 m 3 Another way of t",
+      "hinking about a liter is: A box that's 0.1 meters (10 cm) on each side, One square meter that's millimeter thick Time Hour An hour is 60 minutes, and a minute is 60 seconds, so an hour is: 60 × 60 = 3,600 seconds Day A day is 24 hours so: 1 day = 24 × 60 × 60 = 86,400 second Speed Speed in meters per second (m/s) This is a combination of two units (meters and seconds) to make a new one"
+    ],
+    "usage": "Dibaca pascapenulisan group1..4.json untuk memeriksa konsep; bukan sumber salinan soal. Tidak membuktikan seluruh jawaban telah ditelaah guru."
+  },
+  {
+    "id": "time",
+    "url": "https://www.mathsisfun.com/measure/metric-system.html",
+    "final_url": "https://www.mathsisfun.com/measure/metric-system.html",
+    "status": 200,
+    "title": "Metric System of Measurement",
+    "fetched_at": "2026-11-30T16:47:37.860Z",
+    "text_path": "reference-evidence/time.txt",
+    "html_path": "reference-evidence/time.html",
+    "snippets": [
+      "ystem of measuring . It has three main units: m the meter for length kg the kilogram for mass s the second for time With those three simple measurements we can measure nearly everything in the world! Examples: Meter The length of this guitar is about 1 meter : When unfolded this ruler measures 2 meters : Kilogram This gold bar has a mass of 1 kilogram : A dictionary also has a mass of about 1 kilogram :",
+      " Second 1 second is about as long as it takes to say \"one thousand one\" images/clock-drag.js?w=300 Larger or Smaller But what if we want to talk about really big or really small things? Answer: we can use Metric Number Prefixes like \"kilo\" (a thousand) and \"milli\" (one thousandth) and so on Examples: something that",
+      "'s 1,000 meters is a \" kilo meter\" a very short time of one thousandth of a second is a \" milli second\" In fact the kilogram already uses this method, as it's a thousand grams , a kilo gram. Here's a quick summary of the special prefixes: Common Big and Small Numbers Name The Number Prefix Symbol trillion 1,000,000,000,000 tera T billion 1,000,000,000 giga G million 1,000,000 mega M thousand 1,000 k",
+      "ed km (k for kilo, m for meter) A million liters is a megaliter and abbreviated ML A millionth of a second is a microsecond and abbreviated µs (µ is the greek symbol \"mu\") These prefixes are used for computers too! A megabyte (MB) is a million bytes, a gigabyte (GB) is a billion bytes, and so on. How to remember? For large values (each one a thousand times bigger) say: \"kilo mega giga tera\" And for smal",
+      "f rhyme and become easy to remember. Making Other Units We can also combine the meter, kilogram and second to make new Units of Measurement ! Example: Speed Speed is how far something moves over a period of time So it can be measured in meters per second It means: How many meters does something travel in one second We can write it as meters/second , or more simply m/s Here are a few common units that ar",
+      "e based on the meter , kilogram and second : Area Square Meter Area is length by length, so the basic unit of area is a square that's 1 meter on each side, in other words one square meter. The Unit is meters × meters , which is written m 2 Volume Cubic Meter Volume is length by length by length, so the basic unit of volume is a cube that's ",
+      "ter is: A box that's 0.1 meters (10 cm) on each side, One square meter that's millimeter thick Time Hour An hour is 60 minutes, and a minute is 60 seconds, so an hour is: 60 × 60 = 3,600 seconds Day A day is 24 hours so: 1 day = 24 × 60 × 60 = 86,400 second Speed Speed in meters per second (m/s) This is a combination of two units (meters and seconds) to make a new one (m/s). If something is moving at ",
+      "1 m/s it moves 1 meter every second . Speed in kilometers per hour (km/h) A kilometer has 1000 meters, and an hour has 3600 seconds, so a kilometer per hour is: 1000 / 3600 = 1/3.6 = 0.277... m/s How did I know to make it 1000/3600 , and not 3600/1000 (the other way around)? Read how to Safely Convert From One Unit to Another . Acceleration Acceleration is how fas"
+    ],
+    "usage": "Dibaca pascapenulisan group1..4.json untuk memeriksa konsep; bukan sumber salinan soal. Tidak membuktikan seluruh jawaban telah ditelaah guru."
+  },
+  {
+    "id": "data",
+    "url": "https://www.mathsisfun.com/mean.html",
+    "final_url": "https://www.mathsisfun.com/mean.html",
+    "status": 200,
+    "title": "How to Find the Mean",
+    "fetched_at": "2026-11-30T16:47:38.261Z",
+    "text_path": "reference-evidence/data.txt",
+    "html_path": "reference-evidence/data.html",
+    "snippets": [
+      "How to Find the Mean How to Find the Mean The mean is the average of the numbers. It is easy to calculate: add up all the numbers, then divide by how many numbers there are. In other words it is the sum divided by the count . Example 1: What's the Mean of these numbers? 6, 11, 7 Add the numbers: 6 + 11 + 7 = 24 Divide by how many numbers (there are",
+      " 3 numbers): 24 / 3 = 8 The Mean is 8 Why Does This Work? It is because 6, 11 and 7 added together is the same as 3 lots of 8: It is like you are flattening out the numbers Example 2: Look at these numbers: 3, 7, 5, 13, 20, 23, 39, 23, 40, 23, 14, 12, 56, 23, 29 The sum of these numbers is 330 There are fifteen numbers. The mean is equal to 330 / 15 = 22 The mean of the above numbers ",
+      "is 22 Negative Numbers How do you handle negative numbers? Adding a negative number is the same as subtracting the number (without the negative). For example 3 + ( 2) = 3 2 = 1. Knowing this, let's try an example: Example 3: Find the mean of these numbers: 3, 7, 5, 13, 2 The sum of these numbers is 3 7 + 5 + 13 2 = 12 There are 5 numbers The mean is equal to 1",
+      "2 5 = 2.4 The mean of the above numbers is 2.4 Here it is in one line: Mean = 3 7 + 5 + 13 2 5 = 12 5 = 2.4 Try it yourself! --> numbers/images/mean-user.js Now try The Mean Machine ... Advanced Topic: the mean we have just looked at is also called the Arithmetic Mean , because there are other means such as the Geometric Mean and Harmonic Mean . 691, 1453, 1454, 692, 1455,",
+      " 1456, 2179, 2180, 3053, 3054 The Mean Machine Median Mode Central Measures Transforming Data Data Index Copyright 2026 Rod Pierce"
+    ],
+    "usage": "Dibaca pascapenulisan group1..4.json untuk memeriksa konsep; bukan sumber salinan soal. Tidak membuktikan seluruh jawaban telah ditelaah guru."
+  }
+]

@@ -1,0 +1,2713 @@
+[
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lokakarya dimulai pukul 08.15 dan berakhir 09.00 pada hari yang sama.",
+    "pertanyaan": "Berapa lama lokakarya berlangsung?",
+    "options": [
+      "35 menit",
+      "45 menit",
+      "55 menit",
+      "75 menit"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Dari 08.15 ke 09.00 terdapat 45 menit.",
+    "clue": "Lengkapi menit menuju jam berikutnya.",
+    "strategy": "Selisih waktu pada jam",
+    "check": "60−15=45 menit."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Mobil bergerak tetap 50 km/jam selama 2 jam tanpa berhenti.",
+    "pertanyaan": "Berapa jarak yang ditempuh?",
+    "options": [
+      "25 km",
+      "52 km",
+      "100 km",
+      "150 km"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Jarak adalah kecepatan dikali waktu: 50 × 2 = 100 km.",
+    "clue": "Setiap jam menambah jarak yang sama.",
+    "strategy": "Akumulasi jarak",
+    "check": "50×2=100."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pesepeda menempuh 24 km dalam 2 jam tanpa berhenti dengan kecepatan tetap.",
+    "pertanyaan": "Berapa kecepatannya?",
+    "options": [
+      "12 km/jam",
+      "22 km/jam",
+      "26 km/jam",
+      "48 km/jam"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Kecepatan 24 ÷ 2 = 12 km/jam.",
+    "clue": "Cari jarak dalam satu jam.",
+    "strategy": "Laju satuan",
+    "check": "12×2=24."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jalan lurus sepanjang 18 km dilalui sepeda dengan kecepatan tetap 9 km/jam tanpa jeda.",
+    "pertanyaan": "Berapa waktu tempuhnya?",
+    "options": [
+      "9 jam",
+      "27 jam",
+      "3 jam",
+      "2 jam"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Waktu 18 ÷ 9 = 2 jam.",
+    "clue": "Bagi jarak dengan jarak per jam.",
+    "strategy": "Mencari durasi perjalanan",
+    "check": "9×2=18."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pemutaran film mulai pukul 13.40 dan berlangsung 35 menit tanpa iklan.",
+    "pertanyaan": "Pukul berapa film berakhir?",
+    "options": [
+      "13.75",
+      "14.05",
+      "14.15",
+      "14.35"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "20 menit menuju 14.00, lalu 15 menit lagi menjadi 14.15.",
+    "clue": "Satu jam hanya memiliki 60 menit.",
+    "strategy": "Penjumlahan waktu lintas jam",
+    "check": "13.40+20 menit+15 menit=14.15."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua anak melewati lintasan sama sepanjang 600 m. P menyelesaikannya dalam 5 menit, Q dalam 6 menit.",
+    "pertanyaan": "Siapa memiliki kecepatan rata-rata lebih besar?",
+    "options": [
+      "P, karena waktunya lebih singkat",
+      "Q, karena waktunya lebih lama",
+      "Sama, karena jaraknya sama",
+      "Tidak bisa dibandingkan"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Untuk jarak sama, waktu lebih singkat berarti kecepatan lebih besar. P 120 m/menit, Q 100 m/menit.",
+    "clue": "Bandingkan waktu untuk jarak yang sama.",
+    "strategy": "Perbandingan laju kualitatif",
+    "check": "600/5=120>600/6=100."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Latihan berlangsung tepat 1 jam 30 menit.",
+    "pertanyaan": "Pilih semua durasi yang setara.",
+    "options": [
+      "90 menit",
+      "1,5 jam",
+      "130 menit",
+      "5.400 detik"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Satu jam 30 menit adalah 90 menit atau 1,5 jam, setara 5.400 detik.",
+    "clue": "Gunakan 60 menit per jam dan 60 detik per menit.",
+    "strategy": "Kesetaraan durasi",
+    "check": "60+30=90; 90×60=5400; 90/60=1,5."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Robot bergerak lurus dengan kecepatan tetap 4 m/menit tanpa berhenti.",
+    "pertanyaan": "Pilih semua pasangan waktu dan jarak yang mungkin.",
+    "options": [
+      "2 menit dan 8 m",
+      "3 menit dan 7 m",
+      "5 menit dan 20 m",
+      "10 menit dan 40 m"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Setiap jarak harus empat kali angka waktunya. Pilihan kedua seharusnya 12 m.",
+    "clue": "Kalikan setiap waktu dengan empat.",
+    "strategy": "Membaca pasangan laju tetap",
+    "check": "2×4=8; 3×4=12≠7; 5×4=20; 10×4=40."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bus berangkat 07.10 dan tiba 08.00 pada hari yang sama.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Perjalanan berlangsung 50 menit.",
+      "Perjalanan kurang dari satu jam.",
+      "Perjalanan berlangsung 90 menit.",
+      "Bus tiba sebelum pukul 07.50."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Durasi 50 menit, kurang dari 60 menit. Kedatangan 08.00 lebih lambat daripada 07.50.",
+    "clue": "Tentukan selisih jam berangkat dan tiba.",
+    "strategy": "Menilai jadwal sederhana",
+    "check": "08.00−07.10=50 menit; 50<60; 08.00>07.50."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Pelari bergerak dengan kecepatan tetap 100 m/menit selama 4 menit.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Jaraknya 25 m.",
+      "Jaraknya 400 m.",
+      "Dalam 2 menit ia menempuh 200 m.",
+      "Kecepatannya 400 m/menit."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jarak diperoleh dengan mengalikan 100 dengan durasi. Kecepatan tetap 100 m/menit.",
+    "clue": "Jangan menukar jarak total dan kecepatan.",
+    "strategy": "Membedakan besaran gerak",
+    "check": "100×4=400; 100×2=200; v=100."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kereta berangkat 09.25, berjalan 50 menit, berhenti 15 menit, lalu berjalan 40 menit.",
+    "pertanyaan": "Pukul berapa kereta tiba?",
+    "options": [
+      "10.55",
+      "11.10",
+      "11.25",
+      "10.40"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Total 105 menit atau 1 jam 45 menit. Ditambah 09.25 menjadi 11.10.",
+    "clue": "Waktu berhenti tetap masuk jadwal kedatangan.",
+    "strategy": "Jadwal dengan jeda",
+    "check": "50+15+40=105; 09.25+105 menit=11.10."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sepeda motor melaju tetap 48 km/jam selama 25 menit tanpa berhenti.",
+    "pertanyaan": "Berapa jaraknya?",
+    "options": [
+      "12 km",
+      "19,2 km",
+      "20 km",
+      "25 km"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "25 menit adalah 25/60 jam. Jarak 48 × 25/60 = 20 km.",
+    "clue": "Samakan satuan waktu dengan satuan pada kecepatan.",
+    "strategy": "Konversi menit sebelum menghitung jarak",
+    "check": "48/60×25=20."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Denah rute menunjukkan rumah–pos 750 m dan pos–sekolah 450 m. Anak berjalan melalui pos dengan laju tetap 60 m/menit tanpa jeda.",
+    "pertanyaan": "Berapa menit waktu tempuhnya?",
+    "options": [
+      "5",
+      "12",
+      "15",
+      "20"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jarak rute 1.200 m. Waktu 1.200 ÷ 60 = 20 menit.",
+    "clue": "Gunakan panjang rute, bukan garis lurus antartujuan.",
+    "strategy": "Rute dua ruas",
+    "check": "(750+450)/60=20."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Grafik jarak kumulatif robot dinyatakan dengan titik (menit, meter): (0,0), (4,200), (7,200), (9,320). Antar titik grafik berupa garis lurus.",
+    "pertanyaan": "Berapa lama robot berhenti?",
+    "options": [
+      "3 menit",
+      "4 menit",
+      "5 menit",
+      "7 menit"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jarak tidak berubah dari menit 4 sampai menit 7. Robot berhenti selama 3 menit.",
+    "clue": "Bagian mendatar menunjukkan jarak tidak bertambah.",
+    "strategy": "Membaca grafik tekstual mendatar",
+    "check": "7−4=3 menit."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah mobil menempuh 30 km dalam 30 menit, lalu 30 km lagi dalam 60 menit. Tidak ada jeda.",
+    "pertanyaan": "Berapa kecepatan rata-rata seluruh perjalanan?",
+    "options": [
+      "45 km/jam",
+      "40 km/jam",
+      "60 km/jam",
+      "30 km/jam"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Total jarak 60 km dan waktu 1,5 jam. Rata-rata 60 ÷ 1,5 = 40 km/jam, bukan rata-rata langsung kedua kecepatan.",
+    "clue": "Bagi jarak total dengan waktu total.",
+    "strategy": "Rata-rata berbobot durasi",
+    "check": "60/(0,5+1)=40."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pertemuan dimulai 10.00. Perjalanan menuju tempatnya perlu 35 menit. Peserta harus tiba 10 menit sebelum mulai.",
+    "pertanyaan": "Paling lambat pukul berapa peserta berangkat?",
+    "options": [
+      "09.25",
+      "09.35",
+      "09.15",
+      "09.50"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Batas tiba 09.50. Mundur 35 menit menghasilkan 09.15.",
+    "clue": "Tentukan batas tiba sebelum menghitung keberangkatan.",
+    "strategy": "Perencanaan mundur jadwal",
+    "check": "09.15+35 menit=09.50; 09.50+10 menit=10.00."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua pejalan berangkat bersamaan dari dua ujung yang berbeda pada jalan lurus sepanjang 18 km. Keduanya bergerak saling mendekat dengan kecepatan tetap 4 km/jam dan 5 km/jam tanpa berhenti.",
+    "pertanyaan": "Setelah berapa jam mereka bertemu?",
+    "options": [
+      "2 jam",
+      "3 jam",
+      "4 jam",
+      "18 jam"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jarak antarmereka berkurang 9 km tiap jam. Waktu bertemu 18 ÷ 9 = 2 jam.",
+    "clue": "Untuk saling mendekat, jumlahkan kecepatannya.",
+    "strategy": "Laju mendekat",
+    "check": "(4+5)×2=18."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jam dinding terlambat 7 menit. Ketika seorang petugas melihatnya, jam menunjukkan 14.48.",
+    "pertanyaan": "Pukul berapa waktu sebenarnya?",
+    "options": [
+      "14.41",
+      "14.48",
+      "15.01",
+      "14.55"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Jam yang terlambat menunjukkan waktu lebih kecil. Waktu sebenarnya 7 menit setelah 14.48, yaitu 14.55.",
+    "clue": "Tentukan arah koreksi jam yang terlambat.",
+    "strategy": "Koreksi alat penunjuk waktu",
+    "check": "14.55−7 menit=14.48."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Perjalanan malam dimulai Senin 23.35 dan selesai Selasa 00.20.",
+    "pertanyaan": "Berapa lama perjalanannya?",
+    "options": [
+      "85 menit",
+      "45 menit",
+      "55 menit",
+      "35 menit"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Menuju tengah malam 25 menit, lalu 20 menit setelahnya. Total 45 menit.",
+    "clue": "Pecah perhitungan pada pukul 00.00.",
+    "strategy": "Selisih waktu lintas hari",
+    "check": "25+20=45."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Seorang siswa menyatakan 72 km/jam sama dengan 72 m/detik.",
+    "pertanyaan": "Nilai yang benar dalam m/detik adalah ....",
+    "options": [
+      "2",
+      "12",
+      "20",
+      "120"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "72 km adalah 72.000 m dan satu jam 3.600 detik. Hasil bagi 20 m/detik.",
+    "clue": "Ubah pembilang dan penyebut satuan sekaligus.",
+    "strategy": "Diagnosis konversi kecepatan",
+    "check": "72000/3600=20."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rute A sepanjang 6 km dapat dilalui tetap 12 km/jam. Rute B sepanjang 8 km dapat dilalui tetap 20 km/jam. Tidak ada jeda di kedua rute.",
+    "pertanyaan": "Rute mana lebih cepat dan berapa selisih waktunya?",
+    "options": [
+      "A, 2 menit",
+      "A, 6 menit",
+      "B, 2 menit",
+      "B, 6 menit"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Waktu A 30 menit dan B 24 menit. B lebih cepat 6 menit meskipun lebih jauh.",
+    "clue": "Bandingkan waktu, bukan hanya panjang rute.",
+    "strategy": "Pemilihan rute tercepat",
+    "check": "6/12×60=30; 8/20×60=24; selisih=6."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kendaraan menempuh 90 km. Waktu sejak berangkat sampai tiba 2 jam, termasuk berhenti 30 menit. Saat bergerak kecepatannya tetap.",
+    "pertanyaan": "Berapa kecepatan ketika bergerak?",
+    "options": [
+      "60 km/jam",
+      "45 km/jam",
+      "75 km/jam",
+      "90 km/jam"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Waktu bergerak 1,5 jam sehingga kecepatannya 90 ÷ 1,5 = 60 km/jam.",
+    "clue": "Keluarkan waktu berhenti untuk menghitung laju saat bergerak.",
+    "strategy": "Memisahkan durasi gerak dan jeda",
+    "check": "2−0,5=1,5; 90/1,5=60."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Jadwal kapal: berangkat 06.45, tiba pulau 08.15, berlabuh sampai 08.45, tiba tujuan 10.00 pada hari yang sama.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Pelayaran pertama 90 menit.",
+      "Berlabuh selama 30 menit.",
+      "Total sejak berangkat sampai tiba 3 jam 15 menit.",
+      "Total waktu berlayar 3 jam 15 menit."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dua pelayaran berlangsung 90 dan 75 menit. Total termasuk labuh 195 menit; waktu berlayar saja 165 menit.",
+    "clue": "Pisahkan waktu berlayar dan berlabuh.",
+    "strategy": "Mengurai tabel jadwal",
+    "check": "90+30+75=195; 90+75=165."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Grafik jarak kumulatif sepeda terdiri atas garis lurus melalui (0 menit,0 km), (10 menit,2 km), (20 menit,2 km), dan (30 menit,5 km).",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kecepatan ruas pertama 12 km/jam.",
+      "Sepeda berhenti selama 20 menit.",
+      "Kecepatan ruas terakhir 18 km/jam.",
+      "Rata-rata seluruh 30 menit adalah 10 km/jam."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Ruas pertama 2 km per 10 menit, jeda 10 menit, ruas terakhir 3 km per 10 menit. Total 5 km per setengah jam.",
+    "clue": "Gunakan perubahan jarak pada setiap ruas, bukan angka jarak kumulatifnya.",
+    "strategy": "Kemiringan grafik tekstual",
+    "check": "2×6=12; jeda=10; 3×6=18; 5/0,5=10."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Kurir berangkat pukul 08.00 menuju lokasi sejauh 15 km dengan laju tetap 30 km/jam. Setelah tiba ia menunggu 10 menit.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kurir tiba pukul 08.30.",
+      "Kurir selesai menunggu pukul 08.40.",
+      "Waktu bergerak 40 menit.",
+      "Laju 30 km/jam setara 500 m/menit."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Waktu bergerak setengah jam. Menunggu menambah 10 menit setelah tiba. Konversi laju menghasilkan 30.000/60 = 500 m/menit.",
+    "clue": "Menunggu tidak menambah jarak perjalanan.",
+    "strategy": "Jadwal kurir dan kesetaraan laju",
+    "check": "15/30=0,5 jam; 08.30+10=08.40; 30000/60=500."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Peserta harus menempuh 10 km dalam waktu paling lama 2 jam. Setiap pilihan adalah kecepatan tetap tanpa jeda.",
+    "pertanyaan": "Pilih semua kecepatan yang memenuhi batas waktu.",
+    "options": [
+      "4 km/jam",
+      "5 km/jam",
+      "6 km/jam",
+      "8 km/jam"
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Laju minimal 10/2 = 5 km/jam. Batas waktu mengizinkan tepat 2 jam.",
+    "clue": "Paling lama mencakup waktu yang sama dengan batas.",
+    "strategy": "Batas minimum kecepatan",
+    "check": "10/4=2,5; 10/5=2; 10/6<2; 10/8=1,25."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Dua pelari menempuh lintasan 1.200 m. A selesai 6 menit, B selesai 8 menit.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Laju rata-rata A 200 m/menit.",
+      "Laju rata-rata B 150 m/menit.",
+      "B lebih cepat daripada A.",
+      "Selisih laju keduanya 2 m/menit."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Laju A 200 dan B 150 m/menit. A lebih cepat dengan selisih 50 m/menit.",
+    "clue": "Selisih waktu tidak sama dengan selisih laju.",
+    "strategy": "Perbandingan hasil bagi jarak sama",
+    "check": "1200/6=200; 1200/8=150; 200−150=50."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Tur dimulai 08.20. Peserta berjalan 40 menit, istirahat 15 menit, kemudian berjalan 25 menit.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Tur selesai pukul 09.25.",
+      "Waktu berjalan total 65 menit.",
+      "Tur selesai pukul 09.40.",
+      "Istirahat berakhir pukul 09.05."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Jalan pertama berakhir 09.00, istirahat sampai 09.15, akhir tur 09.40. Total berjalan 65 menit.",
+    "clue": "Susun waktu akhir setiap tahap secara berurutan.",
+    "strategy": "Garis waktu tiga tahap",
+    "check": "40+15+25=80; 08.20+80=09.40; jeda berakhir 09.15."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Mobil menempuh 120 km dalam 3 jam termasuk satu kali berhenti selama 1 jam. Selama bergerak kecepatannya tetap.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Laju rata-rata sejak berangkat sampai tiba 40 km/jam.",
+      "Laju saat bergerak 40 km/jam.",
+      "Waktu bergerak 2 jam.",
+      "Jeda tidak memengaruhi rata-rata seluruh perjalanan."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Rata-rata keseluruhan 120/3 = 40. Laju bergerak 120/2 = 60. Jeda memperbesar penyebut pada rata-rata keseluruhan.",
+    "clue": "Ada dua jenis durasi sebagai penyebut.",
+    "strategy": "Membedakan rata-rata perjalanan dan laju gerak",
+    "check": "120/3=40; 3−1=2; 120/2=60."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Papan rute menyatakan 3 km ditempuh dalam 15 menit dengan kecepatan tetap.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Kecepatannya 0,2 km/jam.",
+      "Kecepatannya 12 km/jam.",
+      "Dalam 5 menit ditempuh 1 km.",
+      "Dalam 30 menit ditempuh 9 km."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Laju 0,2 km/menit sama dengan 12 km/jam. Lima menit menghasilkan 1 km dan 30 menit 6 km.",
+    "clue": "Perhatikan apakah laju per menit atau per jam.",
+    "strategy": "Proporsi waktu dan jarak",
+    "check": "3/15=0,2 km/menit; ×60=12; 5×0,2=1; 30×0,2=6."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pesepeda A berangkat 07.00 dengan laju tetap 12 km/jam. Pesepeda B menyusul dari tempat yang sama pukul 07.30 dengan laju tetap 18 km/jam melalui rute sama. Tidak ada jeda.",
+    "pertanyaan": "Pukul berapa B menyusul A?",
+    "options": [
+      "08.00",
+      "08.30",
+      "09.00",
+      "09.30"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Saat B berangkat, A unggul 6 km. Selisih laju 6 km/jam sehingga B perlu 1 jam untuk menyusul.",
+    "clue": "Hitung keunggulan awal pada saat pengejar mulai.",
+    "strategy": "Pengejaran dengan waktu berangkat berbeda",
+    "check": "12×1,5=18; 18×1=18; temu 08.30."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah mobil harus menempuh 150 km dalam 3 jam sejak berangkat. Sebanyak 60 km pertama ditempuh dalam 1,5 jam, lalu mobil berhenti 15 menit. Sisa jalan dilalui dengan laju tetap.",
+    "pertanyaan": "Berapa laju minimum pada sisa jalan agar tepat memenuhi batas waktu?",
+    "options": [
+      "60 km/jam",
+      "66 km/jam",
+      "72 km/jam",
+      "90 km/jam"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Sisa jarak 90 km, sisa waktu 3 − 1,5 − 0,25 = 1,25 jam. Laju minimum 90/1,25 = 72 km/jam.",
+    "clue": "Kurangkan waktu jeda dari jatah waktu yang tersisa.",
+    "strategy": "Laju sisa di bawah tenggat",
+    "check": "1,5+0,25+90/72=3."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kereta panjangnya 120 m melaju tetap 54 km/jam. Waktu sejak bagian depan mulai masuk terowongan sampai bagian belakang keluar seluruhnya adalah 28 detik.",
+    "pertanyaan": "Berapa panjang terowongan?",
+    "options": [
+      "300 m",
+      "420 m",
+      "540 m",
+      "108 m"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Laju 54 km/jam = 15 m/detik. Selama 28 detik bagian depan menempuh 420 m, yaitu panjang terowongan ditambah panjang kereta. Panjang terowongan = 420 − 120 = 300 m.",
+    "clue": "Saat seluruh kereta keluar, bagian depan sudah melewati ujung terowongan sejauh panjang kereta.",
+    "strategy": "Memodelkan jarak bebas kereta dari dua peristiwa batas",
+    "check": "A: 15 × 28 − 120 = 300 m. B: 420 m adalah jarak depan kereta, bukan panjang terowongan. C: 540 m keliru menambahkan panjang kereta. D: 108 m tidak memenuhi 28 detik: (108+120)/15=15,2 detik."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua bus berangkat bersamaan dari dua ujung rute yang sama sepanjang 210 km dan saling mendekat. Bus P melaju tetap 40 km/jam tanpa berhenti. Bus Q melaju tetap 60 km/jam; setelah menempuh 60 km, Q berhenti selama tepat 30 menit, lalu melanjutkan dengan laju semula.",
+    "pertanyaan": "Berapa lama sejak berangkat sampai keduanya bertemu?",
+    "options": [
+      "2 jam 24 menit",
+      "2 jam 6 menit",
+      "2 jam 30 menit",
+      "3 jam"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jam pertama jarak berkurang 100 km. Selama Q berhenti setengah jam, P menempuh 20 km. Sisa jarak 90 km ditempuh bersama dalam 0,9 jam. Total 2,4 jam.",
+    "clue": "Bagi gerak menjadi sebelum jeda, saat jeda, dan sesudahnya.",
+    "strategy": "Pertemuan dengan jeda salah satu kendaraan",
+    "check": "40×2,4+60×1,9=96+114=210; 2,4 jam=144 menit."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pengunjung tiba di halte pukul 08.07. Bus berangkat setiap 20 menit mulai 08.00. Bus perlu 35 menit ke terminal. Dari terminal ia berjalan 12 menit ke museum. Semua jadwal tepat waktu.",
+    "pertanyaan": "Pukul berapa paling cepat ia tiba di museum?",
+    "options": [
+      "08.54",
+      "09.07",
+      "08.47",
+      "09.00"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Bus pertama yang dapat dinaiki berangkat 08.20. Tiba terminal 08.55 dan museum 09.07.",
+    "clue": "Tidak dapat menaiki keberangkatan sebelum tiba di halte.",
+    "strategy": "Koneksi jadwal berkala",
+    "check": "08.20+35+12 menit=09.07; tunggu=13 menit."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Grafik posisi di jalan lurus dinyatakan titik (menit, meter): (0,0), (5,300), (8,300), (12,100). Antar titik gerak berkecepatan tetap.",
+    "pertanyaan": "Berapa laju rata-rata, yaitu total jarak dibagi total waktu, selama 12 menit tersebut?",
+    "options": [
+      "8 1/3 m/menit",
+      "25 m/menit",
+      "41 2/3 m/menit",
+      "50 m/menit"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Robot bergerak maju 300 m, diam selama 3 menit, lalu kembali sejauh 200 m. Total jarak 500 m selama 12 menit, sehingga laju rata-ratanya 500/12 = 41 2/3 m/menit. Kecepatan rata-rata berdasarkan perpindahan adalah (100 − 0)/12 = 8 1/3 m/menit; ini bukan besaran yang ditanyakan.",
+    "clue": "Posisi akhir bukan total jarak ketika arah berbalik.",
+    "strategy": "Membedakan posisi dan jarak lintasan",
+    "check": "(300+0+200)/12=500/12=41 2/3."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah truk menempuh 40 km dengan laju 40 km/jam, berhenti 30 menit, lalu menempuh 60 km dengan laju 60 km/jam.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Waktu bergerak total 2 jam.",
+      "Rata-rata termasuk jeda 40 km/jam.",
+      "Rata-rata termasuk jeda 50 km/jam.",
+      "Rata-rata hanya saat bergerak 50 km/jam."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Masing-masing ruas memerlukan 1 jam. Total perjalanan 2,5 jam untuk 100 km. Tanpa jeda penyebutnya 2 jam.",
+    "clue": "Tentukan dengan jelas jeda dimasukkan atau tidak.",
+    "strategy": "Audit dua definisi rata-rata",
+    "check": "t gerak=1+1=2; 100/2,5=40; 100/2=50."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Siswa harus tiba paling lambat 07.30. Jalan kaki ke halte perlu 8 menit, bus berangkat 07.00 dan 07.15 dengan perjalanan 20 menit, lalu jalan ke sekolah 5 menit. Bus hanya dapat dinaiki jika siswa sudah tiba di halte saat keberangkatan.",
+    "pertanyaan": "Pilih semua rencana yang menjamin tiba tepat waktu berdasarkan durasi tersebut.",
+    "options": [
+      "Berangkat rumah 06.50 dan naik bus 07.00.",
+      "Berangkat rumah 07.05 dan naik bus 07.15.",
+      "Berangkat rumah 06.52 dan naik bus 07.00.",
+      "Berangkat rumah 06.55 dan naik bus 07.15."
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Bus 07.00 mengantar siswa ke sekolah 07.25. Bus 07.15 baru menghasilkan 07.40. Untuk bus pertama siswa harus berangkat rumah selambatnya 06.52.",
+    "clue": "Periksa dua syarat: sempat menaiki bus dan tiba sebelum tenggat.",
+    "strategy": "Penyaringan rencana perjalanan",
+    "check": "A halte06.58; C halte07.00; tiba07.25. B,D tiba07.40."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "A berangkat dari pos pukul 08.00 dengan kecepatan tetap 4 km/jam. B berangkat dari pos yang sama pukul 08.30, searah, dengan kecepatan tetap 6 km/jam tanpa jeda.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Saat B mulai, A unggul 2 km.",
+      "B menyusul A pukul 09.00.",
+      "Mereka bertemu 6 km dari pos.",
+      "Waktu pengejaran dihitung dengan 2 ÷ (4 + 6) jam."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Keunggulan A 2 km dan selisih laju 2 km/jam. Pengejaran 1 jam sehingga bertemu 09.30 pada jarak 6 km.",
+    "clue": "Pada gerak searah gunakan selisih laju.",
+    "strategy": "Menilai strategi pengejaran",
+    "check": "4×0,5=2; 2/(6−4)=1; 6×1=6; temu09.30."
+  },
+  {
+    "topic": "Waktu dan kecepatan",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Rute X sepanjang 18 km dilalui tetap 36 km/jam dan memerlukan jeda 10 menit. Rute Y sepanjang 24 km dilalui tetap 48 km/jam tanpa jeda. Kedua perjalanan dimulai bersamaan.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "X tiba lebih dahulu karena lebih pendek.",
+      "Waktu bergerak kedua rute sama.",
+      "Y tiba 10 menit lebih dahulu.",
+      "Rata-rata perjalanan X termasuk jeda adalah 36 km/jam."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Kedua waktu bergerak 30 menit. X perlu total 40 menit, Y 30 menit. Rata-rata X 18/(2/3) = 27 km/jam.",
+    "clue": "Panjang rute saja tidak menentukan urutan tiba.",
+    "strategy": "Perbandingan rute dengan hambatan waktu",
+    "check": "18/36=24/48=0,5; X=40 menit; 18/(40/60)=27."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kartu berbentuk persegi memiliki sisi 7 cm.",
+    "pertanyaan": "Berapa keliling kartu?",
+    "options": [
+      "14 cm",
+      "28 cm",
+      "49 cm",
+      "21 cm"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Keempat sisinya sama panjang. Keliling 4 × 7 = 28 cm.",
+    "clue": "Keliling adalah panjang seluruh batas.",
+    "strategy": "Menjumlah sisi persegi",
+    "check": "7+7+7+7=28."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Denah meja berbentuk persegi panjang berukuran 8 cm × 5 cm.",
+    "pertanyaan": "Berapa luas denah meja?",
+    "options": [
+      "13 cm²",
+      "26 cm²",
+      "40 cm²",
+      "80 cm²"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Luas persegi panjang 8 × 5 = 40 cm².",
+    "clue": "Luas menghitung banyak petak satuan di bagian dalam.",
+    "strategy": "Perkalian panjang dan lebar",
+    "check": "8×5=40."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bendera segitiga mempunyai alas 10 cm dan tinggi tegak lurus alas 6 cm.",
+    "pertanyaan": "Berapa luas bendera?",
+    "options": [
+      "30 cm²",
+      "60 cm²",
+      "16 cm²",
+      "32 cm²"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Luas segitiga setengah kali alas kali tinggi, yaitu 30 cm².",
+    "clue": "Segitiga memakai setengah luas persegi panjang dengan alas dan tinggi sama.",
+    "strategy": "Luas segitiga",
+    "check": "10×6/2=30."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah taman berbentuk persegi panjang berukuran 9 m × 4 m.",
+    "pertanyaan": "Berapa panjang satu putaran pada batas taman?",
+    "options": [
+      "13 m",
+      "36 m",
+      "18 m",
+      "26 m"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Keliling 2 × (9 + 4) = 26 m.",
+    "clue": "Ada dua sisi panjang dan dua sisi lebar.",
+    "strategy": "Keliling persegi panjang",
+    "check": "9+4+9+4=26."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Gambar tersusun dari 3 baris petak, setiap baris berisi 5 petak. Semua petak persegi bersisi 1 cm, tidak bertumpuk.",
+    "pertanyaan": "Berapa luas seluruh gambar?",
+    "options": [
+      "8 cm²",
+      "16 cm²",
+      "15 cm²",
+      "30 cm²"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Ada 3 × 5 = 15 petak, masing-masing luasnya 1 cm².",
+    "clue": "Hitung banyak petak satuannya.",
+    "strategy": "Representasi luas pada kisi",
+    "check": "3×5×1=15 cm²."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Siswa menghitung luas persegi bersisi 6 cm dengan 4 × 6 = 24 cm².",
+    "pertanyaan": "Perbaikan hasil luas yang tepat adalah ....",
+    "options": [
+      "36 cm²",
+      "12 cm²",
+      "24 cm²",
+      "18 cm²"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Rumus 4 × sisi untuk keliling. Luas seharusnya sisi × sisi = 36 cm².",
+    "clue": "Bedakan ukuran batas dan ukuran daerah.",
+    "strategy": "Diagnosis tertukar keliling dan luas",
+    "check": "L=6×6=36; K=4×6=24 cm."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah persegi memiliki sisi 5 m.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kelilingnya 20 m.",
+      "Luasnya 25 m².",
+      "Luasnya 10 m².",
+      "Ada empat sisi yang sama panjang."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Keliling 4 × 5 = 20 m dan luas 5 × 5 = 25 m². Semua sisi persegi sama panjang.",
+    "clue": "Gunakan rumus yang berbeda untuk keliling dan luas.",
+    "strategy": "Menghubungkan sifat dan ukuran persegi",
+    "check": "K=20; L=25; jumlah sisi=4."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Diperlukan potongan kertas berbentuk persegi panjang dengan luas tepat 24 cm².",
+    "pertanyaan": "Pilih semua ukuran yang memenuhi.",
+    "options": [
+      "3 cm × 8 cm",
+      "4 cm × 6 cm",
+      "2 cm × 10 cm",
+      "1 cm × 24 cm"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Hasil kali ukuran A, B, D adalah 24. Pilihan C luasnya 20 cm².",
+    "clue": "Periksa hasil kali, bukan jumlah ukurannya.",
+    "strategy": "Mengenali pasangan faktor luas",
+    "check": "3×8=24; 4×6=24; 2×10=20; 1×24=24."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah motif terdiri atas 5 persegi satuan berjajar mendatar, masing-masing bersisi 1 cm. Di luar sisi atas persegi paling kiri ditempel 1 persegi satuan lagi; kedua persegi berbagi satu sisi penuh. Tidak ada tumpang tindih.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luas motif adalah 6 cm².",
+      "Keliling motif adalah 14 cm.",
+      "Keliling motif adalah 24 cm.",
+      "Sisi yang saling menempel dihitung sebagai batas luar motif."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Enam persegi menutupi 6 cm². Ada 5 pasangan sisi menempel (4 di baris dan 1 di atas), sehingga keliling 6 × 4 − 2 × 5 = 14 cm. Sisi dalam bukan batas luar.",
+    "clue": "Hitung petak untuk luas dan telusuri hanya batas luar untuk keliling.",
+    "strategy": "Menghitung luas petak dan menghapus sisi internal",
+    "check": "A: 6 petak × 1 cm² = 6 cm². B: 24 sisi awal dikurangi 10 sisi internal = 14 cm. C: 24 menghitung sisi internal dua kali. D: Sisi tempel berada di dalam motif, bukan pada keliling."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Segitiga memiliki alas 8 cm dan tinggi tegak lurus 5 cm.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luas segitiga 40 cm².",
+      "Luas segitiga 20 cm².",
+      "Persegi panjang dengan alas dan tinggi sama luasnya 40 cm².",
+      "Keliling segitiga pasti 13 cm."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas segitiga 8 × 5/2 = 20. Alas dan tinggi saja tidak menyatakan semua sisi untuk menentukan keliling.",
+    "clue": "Tinggi belum tentu salah satu sisi segitiga.",
+    "strategy": "Kecukupan informasi luas dan keliling",
+    "check": "L segitiga=20; L persegi panjang=40; sisi lain belum diketahui."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Taman persegi panjang berukuran 12 m × 8 m akan dipagari pada seluruh batas kecuali pintu sepanjang 2 m.",
+    "pertanyaan": "Berapa meter pagar yang diperlukan?",
+    "options": [
+      "40 m",
+      "38 m",
+      "42 m",
+      "94 m"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Keliling taman 40 m. Bagian pintu tidak dipagari sehingga kebutuhan 38 m.",
+    "clue": "Kurangkan celah pintu setelah menghitung keliling.",
+    "strategy": "Keliling dengan batas terbuka",
+    "check": "2×(12+8)−2=38."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Luas papan persegi panjang 72 cm² dan panjangnya 12 cm.",
+    "pertanyaan": "Berapa keliling papan?",
+    "options": [
+      "24 cm",
+      "30 cm",
+      "36 cm",
+      "84 cm"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Lebar 72/12 = 6 cm. Keliling 2 × (12 + 6) = 36 cm.",
+    "clue": "Cari ukuran yang hilang sebelum menghitung batas.",
+    "strategy": "Balik luas menuju keliling",
+    "check": "72/12=6; 2×18=36."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Denah skala 1:100 menunjukkan ruang persegi panjang 6 cm × 4 cm.",
+    "pertanyaan": "Berapa luas ruang sebenarnya?",
+    "options": [
+      "24 cm²",
+      "240 m²",
+      "2.400 m²",
+      "24 m²"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Ukuran nyata 600 cm × 400 cm, yaitu 6 m × 4 m. Luas 24 m².",
+    "clue": "Skalakan kedua panjang, lalu ubah ke meter.",
+    "strategy": "Luas dari denah berskala",
+    "check": "6×100/100=6 m; 4×100/100=4 m; L=24."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bangun L dibuat dari persegi panjang 10 cm × 8 cm dengan membuang persegi panjang 4 cm × 3 cm pada sudut kanan atas.",
+    "pertanyaan": "Berapa luas bangun L?",
+    "options": [
+      "68 cm²",
+      "80 cm²",
+      "56 cm²",
+      "92 cm²"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Luas awal 80 cm² dikurangi potongan 12 cm² menjadi 68 cm².",
+    "clue": "Gunakan luas bingkai penuh dikurangi daerah terbuang.",
+    "strategy": "Luas gabungan melalui pengurangan",
+    "check": "10×8−4×3=68."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua persegi bersisi 6 cm ditempel berdampingan tepat sepanjang satu sisi penuh tanpa tumpang tindih.",
+    "pertanyaan": "Berapa keliling bangun gabungannya?",
+    "options": [
+      "48 cm",
+      "36 cm",
+      "24 cm",
+      "72 cm"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Gabungan menjadi persegi panjang 12 cm × 6 cm. Keliling 36 cm; sisi pertemuan bukan batas luar.",
+    "clue": "Sisi yang saling menempel hilang dari batas luar.",
+    "strategy": "Keliling gabungan dengan sisi bersama",
+    "check": "2×24−2×6=36."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lingkaran memiliki jari-jari 7 cm. Gunakan π = 22/7.",
+    "pertanyaan": "Berapa luas lingkaran?",
+    "options": [
+      "44 cm²",
+      "49 cm²",
+      "154 cm²",
+      "308 cm²"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Luas πr² = 22/7 × 7 × 7 = 154 cm².",
+    "clue": "Kuadratkan jari-jari, bukan diameternya.",
+    "strategy": "Luas lingkaran dengan pi tertentu",
+    "check": "22/7×49=154."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Piring berbentuk lingkaran berdiameter 20 cm. Gunakan π = 3,14.",
+    "pertanyaan": "Berapa panjang tepi piring?",
+    "options": [
+      "62,8 cm",
+      "31,4 cm",
+      "125,6 cm",
+      "314 cm"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Keliling lingkaran πd = 3,14 × 20 = 62,8 cm.",
+    "clue": "Data sudah berupa diameter.",
+    "strategy": "Keliling lingkaran dari diameter",
+    "check": "3,14×20=62,8."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Trapesium mempunyai sisi sejajar 14 cm dan 8 cm serta tinggi tegak lurus 5 cm.",
+    "pertanyaan": "Berapa luasnya?",
+    "options": [
+      "110 cm²",
+      "70 cm²",
+      "40 cm²",
+      "55 cm²"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Luas setengah jumlah sisi sejajar kali tinggi: (14 + 8) × 5/2 = 55 cm².",
+    "clue": "Gunakan rata-rata panjang dua sisi sejajar.",
+    "strategy": "Luas trapesium",
+    "check": "(14+8)/2×5=55."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Jajargenjang memiliki alas 12 cm, sisi miring 7 cm, dan tinggi tegak lurus alas 5 cm.",
+    "pertanyaan": "Berapa luas jajargenjang?",
+    "options": [
+      "84 cm²",
+      "60 cm²",
+      "38 cm²",
+      "30 cm²"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Luas memakai tinggi tegak lurus, bukan sisi miring. Hasil 12 × 5 = 60 cm².",
+    "clue": "Pilih tinggi yang tegak lurus alas.",
+    "strategy": "Memilah tinggi dan sisi miring",
+    "check": "L=12×5=60; 12×7 bukan luas."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lantai 4 m × 3 m ditutup ubin persegi bersisi 50 cm. Ubin dipasang rapat tanpa celah dan tidak ada yang dipotong.",
+    "pertanyaan": "Berapa ubin diperlukan?",
+    "options": [
+      "24",
+      "36",
+      "48",
+      "60"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Ukuran lantai 400 × 300 cm. Ada 8 ubin sepanjang lantai dan 6 sepanjang lebar, total 48.",
+    "clue": "Samakan satuan sebelum menghitung baris dan kolom.",
+    "strategy": "Penutupan bidang dengan ubin",
+    "check": "400/50×300/50=8×6=48."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kebun 15 m × 10 m memiliki kolam persegi 4 m × 4 m di dalamnya. Sisa kebun ditanami rumput.",
+    "pertanyaan": "Berapa luas rumput?",
+    "options": [
+      "150 m²",
+      "146 m²",
+      "166 m²",
+      "134 m²"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Luas kebun 150 m², kolam 16 m², sehingga rumput 134 m².",
+    "clue": "Kolam mengambil daerah di dalam kebun.",
+    "strategy": "Luas daerah dengan lubang",
+    "check": "15×10−4×4=134."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kawat sepanjang 32 cm dibentuk menjadi persegi panjang dengan lebar 6 cm. Seluruh kawat digunakan tanpa tumpang tindih.",
+    "pertanyaan": "Berapa luas persegi panjang itu?",
+    "options": [
+      "60 cm²",
+      "96 cm²",
+      "120 cm²",
+      "156 cm²"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Panjang + lebar = 16 cm sehingga panjang 10 cm. Luas 10 × 6 = 60 cm².",
+    "clue": "Separuh keliling adalah jumlah panjang dan lebar.",
+    "strategy": "Balik keliling menuju luas",
+    "check": "32/2−6=10; 10×6=60."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Persegi panjang P berukuran 8 cm × 3 cm, sedangkan Q berukuran 6 cm × 4 cm.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Luas P dan Q sama.",
+      "Keliling P 22 cm.",
+      "Keliling Q lebih besar daripada P.",
+      "Keliling Q 20 cm."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Keduanya luas 24 cm². Keliling P 22 cm dan Q 20 cm sehingga luas sama tidak menjamin keliling sama.",
+    "clue": "Hitung luas dan keliling secara terpisah.",
+    "strategy": "Membandingkan bangun berluas sama",
+    "check": "8×3=6×4=24; Kp=22; Kq=20."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Halaman persegi bersisi 10 m memiliki petak bunga persegi bersisi 4 m seluruhnya di dalam halaman.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Luas halaman 100 m².",
+      "Luas daerah selain bunga 84 m².",
+      "Keliling batas luar halaman 56 m.",
+      "Keliling petak bunga 16 m."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Luas halaman 100, petak bunga 16, sisanya 84 m². Keliling luar tetap 40 m; 16 m adalah keliling bunga.",
+    "clue": "Batas luar dan batas petak di dalam bukan hal yang sama.",
+    "strategy": "Membedakan dua batas pada denah",
+    "check": "100−16=84; K luar=4×10=40; K bunga=4×4=16."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Belah ketupat memiliki diagonal 12 cm dan 16 cm serta sisi 10 cm.",
+    "pertanyaan": "Pilih semua hasil atau cara yang benar.",
+    "options": [
+      "Luasnya 96 cm².",
+      "Luasnya 192 cm².",
+      "Kelilingnya 40 cm.",
+      "Luas dihitung dengan setengah hasil kali diagonal."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Luas 12 × 16/2 = 96 cm² dan keliling 4 × 10 = 40 cm.",
+    "clue": "Diagonal digunakan untuk luas, sisi untuk keliling.",
+    "strategy": "Memilih ukuran relevan belah ketupat",
+    "check": "12×16/2=96; 4×10=40."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Tersedia pita sepanjang 30 cm untuk membingkai satu persegi panjang. Pita boleh dipotong dan disisakan; sambungan bingkai tidak bertumpuk.",
+    "pertanyaan": "Pilih semua ukuran bingkai yang dapat dibuat.",
+    "options": [
+      "10 cm × 5 cm",
+      "9 cm × 7 cm",
+      "8 cm × 6 cm",
+      "12 cm × 3 cm"
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Keliling tiap pilihan berturut-turut 30, 32, 28, 30 cm. Hanya pilihan kedua melebihi persediaan.",
+    "clue": "Pita mengukur keliling, bukan luas.",
+    "strategy": "Kecukupan bahan pembatas",
+    "check": "2×15=30; 2×16=32; 2×14=28; 2×15=30."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Persegi panjang 10 cm × 6 cm dipotong persegi 2 cm × 2 cm tepat di salah satu sudutnya.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luas tersisa 56 cm².",
+      "Keliling tersisa 32 cm.",
+      "Keliling berkurang 8 cm.",
+      "Luas tersisa 58 cm²."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas berkurang 4 cm². Dua ruas batas masing-masing 2 cm yang terbuang diganti dua ruas baru dengan panjang sama sehingga keliling tetap 32 cm.",
+    "clue": "Telusuri batas baru di sudut yang terpotong.",
+    "strategy": "Efek pemotongan sudut",
+    "check": "60−4=56; K=32−2−2+2+2=32."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Setengah lingkaran berjari-jari 7 cm dipotong dari kertas. Gunakan π = 22/7.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luasnya 154 cm².",
+      "Luasnya 77 cm².",
+      "Panjang seluruh batasnya 36 cm.",
+      "Panjang seluruh batasnya 22 cm."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas separuh 154 = 77. Batasnya busur setengah lingkaran 22 cm ditambah diameter 14 cm, total 36 cm.",
+    "clue": "Seluruh batas setengah lingkaran juga mencakup sisi lurus.",
+    "strategy": "Busur versus keliling bangun",
+    "check": "L=154/2=77; K=44/2+14=36."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sisi persegi diperbesar dari 3 cm menjadi 6 cm.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Keliling menjadi dua kali semula.",
+      "Luas menjadi dua kali semula.",
+      "Luas baru 36 cm².",
+      "Keliling baru 36 cm."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Keliling berubah dari 12 ke 24 cm. Luas dari 9 ke 36 cm², yaitu empat kali semula.",
+    "clue": "Pembesaran panjang memengaruhi dua faktor pada luas.",
+    "strategy": "Dampak penskalaan sisi",
+    "check": "24/12=2; 36/9=4; K baru=24."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Luas segitiga adalah 48 cm² dan alasnya 12 cm.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Tingginya 4 cm.",
+      "Tingginya 8 cm.",
+      "Persegi panjang beralas dan bertinggi sama luasnya 96 cm².",
+      "Keliling segitiga pasti 32 cm."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Tinggi 2 × 48/12 = 8 cm. Luas persegi panjang 12 × 8 = 96. Dua sisi lain belum ditentukan sehingga keliling tidak pasti.",
+    "clue": "Balik rumus luas segitiga dengan faktor dua.",
+    "strategy": "Masalah terbalik dan kecukupan data",
+    "check": "12×8/2=48; 12×8=96; keliling tidak tunggal."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Taman 14 m × 10 m dikelilingi jalan selebar 2 m di bagian luar, termasuk di keempat sudut. Batas luar jalan berbentuk persegi panjang.",
+    "pertanyaan": "Berapa luas jalan?",
+    "options": [
+      "96 m²",
+      "112 m²",
+      "140 m²",
+      "252 m²"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Ukuran luar 18 m × 14 m. Luas jalan 252 − 140 = 112 m².",
+    "clue": "Lebar jalan ditambahkan di kedua ujung setiap ukuran.",
+    "strategy": "Luas bingkai luar",
+    "check": "(14+4)×(10+4)−14×10=112."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pagar 24 m digunakan untuk tiga sisi kebun persegi panjang; sisi keempat menempel tembok lurus dan tidak dipagari. Lebar tegak lurus tembok harus bilangan bulat meter positif.",
+    "pertanyaan": "Berapa luas terbesar kebun yang dapat dibuat?",
+    "options": [
+      "64 m²",
+      "70 m²",
+      "72 m²",
+      "144 m²"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Jika lebar x, panjang 24 − 2x dan luas x(24 − 2x) = 72 − 2(x − 6)². Nilai terbesar 72 saat lebar 6 m dan panjang 12 m.",
+    "clue": "Dua sisi lebar dan satu sisi panjang memakai pagar.",
+    "strategy": "Optimasi luas dengan tiga sisi pagar",
+    "check": "2×6+12=24; L=6×12=72; L=72−2(x−6)²≤72."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bangun terdiri atas persegi panjang 14 cm × 10 cm dan setengah lingkaran yang diameternya menempel tepat pada salah satu sisi 14 cm. Tidak ada tumpang tindih daerah. Gunakan π = 22/7.",
+    "pertanyaan": "Berapa keliling batas luar gabungan?",
+    "options": [
+      "78 cm",
+      "70 cm",
+      "48 cm",
+      "56 cm"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Sisi lurus luar 10 + 14 + 10 = 34 cm. Busur berjari-jari 7 cm panjangnya 22 cm. Total 56 cm.",
+    "clue": "Diameter yang menempel bukan batas luar.",
+    "strategy": "Keliling gabungan lengkung dan lurus",
+    "check": "10+14+10+(22/7×14)/2=56."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah bingkai persegi mempunyai sisi luar 20 cm dan lebar bingkai seragam 3 cm ke arah dalam.",
+    "pertanyaan": "Berapa luas bahan bingkai?",
+    "options": [
+      "204 cm²",
+      "196 cm²",
+      "120 cm²",
+      "111 cm²"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Lubang tengah bersisi 20 − 2 × 3 = 14 cm. Luas bahan 400 − 196 = 204 cm².",
+    "clue": "Kurangi lebar bingkai pada kedua sisi lubang.",
+    "strategy": "Bingkai dengan tebal bidang seragam",
+    "check": "20²−(20−6)²=400−196=204."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Lapangan persegi panjang berkeliling 50 m. Panjangnya 5 m lebih besar daripada lebarnya.",
+    "pertanyaan": "Berapa luas lapangan?",
+    "options": [
+      "125 m²",
+      "150 m²",
+      "175 m²",
+      "250 m²"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah panjang dan lebar 25 m. Setelah selisih 5 m disisihkan, lebar (25 − 5)/2 = 10 m, panjang 15 m, luas 150 m².",
+    "clue": "Ubah keliling menjadi jumlah dua ukuran terlebih dahulu.",
+    "strategy": "Balik keliling dengan selisih ukuran",
+    "check": "2×(15+10)=50; 15−10=5; 15×10=150."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Pada kertas petak 1 cm, bangun bertitik sudut berurutan (0,0), (8,0), (8,3), (5,3), (5,6), (0,6), lalu kembali ke awal. Semua koordinat dalam cm.",
+    "pertanyaan": "Berapa luas bangun?",
+    "options": [
+      "48 cm²",
+      "33 cm²",
+      "39 cm²",
+      "42 cm²"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Bangun adalah persegi panjang 8 × 6 yang kehilangan sudut kanan atas 3 × 3. Luas 48 − 9 = 39 cm².",
+    "clue": "Bayangkan persegi panjang pembungkus seluruh titik.",
+    "strategy": "Membaca denah koordinat siku-siku",
+    "check": "8×6−(8−5)×(6−3)=39."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Dua persegi panjang P berukuran 12 m × 8 m dan Q berukuran 10 m × 10 m. Keduanya akan dipagari penuh dan ditanami seluruh daerahnya.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kebutuhan pagar keduanya sama.",
+      "Luas Q lebih besar 4 m² daripada P.",
+      "Luas sama karena keliling sama.",
+      "Di antara persegi panjang berkeliling 40 m, persegi 10 m × 10 m memiliki luas terbesar."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Keliling keduanya 40 m. Luas P 96 dan Q 100 m². Untuk jumlah panjang dan lebar 20, luas = 100 − (panjang − 10)², paling besar 100.",
+    "clue": "Keliling yang sama belum tentu memberi luas sama.",
+    "strategy": "Perbandingan dan optimasi keliling tetap",
+    "check": "Kp=Kq=40; 100−96=4; x(20−x)=100−(x−10)²."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Lingkaran berjari-jari 7 cm berada di dalam persegi bersisi 14 cm dan menyentuh keempat sisinya. Gunakan π = 22/7.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Luas persegi 196 cm².",
+      "Luas di dalam persegi tetapi di luar lingkaran 42 cm².",
+      "Luas lingkaran 44 cm².",
+      "Keliling persegi lebih panjang 12 cm daripada keliling lingkaran."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Luas lingkaran 154 cm², persegi 196 cm², selisih 42. Keliling masing-masing 44 dan 56 cm, selisih 12.",
+    "clue": "Bedakan selisih luas dengan selisih panjang batas.",
+    "strategy": "Daerah sisa persegi dan lingkaran",
+    "check": "196−154=42; 4×14−2×22/7×7=56−44=12."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Persegi panjang 12 cm × 8 cm dipotong lekukan persegi panjang selebar 4 cm dan sedalam 3 cm dari tengah sisi atas. Lekukan tidak menyentuh sudut dan menembus seluruh ketebalan kertas.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luas tersisa 84 cm².",
+      "Keliling tetap 40 cm.",
+      "Keliling baru 46 cm.",
+      "Keliling berkurang 4 cm."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas berkurang 4 × 3 = 12. Ruas atas 4 cm diganti ruas dasar lekukan 4 cm dan dua sisi 3 cm, sehingga keliling bertambah 6 cm.",
+    "clue": "Lekukan di tengah sisi berbeda efeknya dari potongan sudut.",
+    "strategy": "Audit batas lekukan",
+    "check": "96−12=84; K=40−4+4+3+3=46."
+  },
+  {
+    "topic": "Keliling dan luas bangun datar",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah denah skala 1:200 menampilkan taman 5 cm × 3 cm. Jalan selebar 1 m dibuat di dalam taman sepanjang keempat sisinya, menyisakan daerah tengah persegi panjang.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luas taman sebenarnya 15 m².",
+      "Ukuran daerah tengah 8 m × 4 m.",
+      "Luas jalan 28 m².",
+      "Luas jalan dihitung dengan 32 m × 1 m tanpa koreksi sudut."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Taman sebenarnya 10 × 6 m. Daerah tengah 8 × 4 = 32 m², jalan 60 − 32 = 28 m². Mengalikan keliling luar 32 m dengan lebar menghitung sudut berlebihan.",
+    "clue": "Cari luas luar dan luas bagian tengah secara terpisah.",
+    "strategy": "Skala dan bingkai dalam serta kesalahan sudut",
+    "check": "5×200=1000 cm=10 m; 3×200=6 m; 60−8×4=28."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kubus kayu pejal memiliki panjang rusuk 4 cm.",
+    "pertanyaan": "Berapa volumenya?",
+    "options": [
+      "16 cm³",
+      "64 cm³",
+      "48 cm³",
+      "12 cm³"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Volume kubus 4 × 4 × 4 = 64 cm³.",
+    "clue": "Kalikan rusuk sebanyak tiga faktor.",
+    "strategy": "Volume kubus dari rusuk",
+    "check": "4³=64."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Balok pejal memiliki panjang 6 cm, lebar 3 cm, dan tinggi 2 cm.",
+    "pertanyaan": "Berapa volumenya?",
+    "options": [
+      "11 cm³",
+      "22 cm³",
+      "36 cm³",
+      "18 cm³"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Volume 6 × 3 × 2 = 36 cm³.",
+    "clue": "Ada 18 kubus satuan per lapis dan dua lapis.",
+    "strategy": "Volume balok sebagai tumpukan lapisan",
+    "check": "6×3×2=36."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Susunan rapat berbentuk balok terdiri atas 3 kubus satuan sepanjangnya, 2 selebar, dan 2 setinggi. Setiap kubus satuan bervolume 1 cm³.",
+    "pertanyaan": "Berapa volume susunan?",
+    "options": [
+      "12 cm³",
+      "7 cm³",
+      "10 cm³",
+      "6 cm³"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Banyak kubus satuan 3 × 2 × 2 = 12, sehingga volumenya 12 cm³.",
+    "clue": "Hitung semua kubus, termasuk yang tidak tampak dari depan.",
+    "strategy": "Menghitung kubus pada susunan penuh",
+    "check": "3×2=6 per lapis; 6×2=12."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Wadah berbentuk balok memiliki ukuran bagian dalam 10 cm × 5 cm × 4 cm dan terisi penuh.",
+    "pertanyaan": "Berapa volume isinya?",
+    "options": [
+      "19 cm³",
+      "100 cm³",
+      "400 cm³",
+      "200 cm³"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Karena ukuran sudah bagian dalam, kapasitas langsung 10 × 5 × 4 = 200 cm³.",
+    "clue": "Gunakan ketiga ukuran ruang di dalam wadah.",
+    "strategy": "Kapasitas dengan ukuran dalam",
+    "check": "10×5×4=200."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Siswa menghitung volume kubus rusuk 3 cm dengan 3 × 3 = 9 cm³.",
+    "pertanyaan": "Berapa hasil yang benar?",
+    "options": [
+      "18 cm³",
+      "9 cm³",
+      "27 cm³",
+      "12 cm³"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Dua faktor baru memberi luas satu sisi. Volume memerlukan tiga faktor: 3 × 3 × 3 = 27 cm³.",
+    "clue": "Volume memiliki tiga arah ukuran.",
+    "strategy": "Diagnosis faktor tinggi yang hilang",
+    "check": "3²×3=27."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kotak P berukuran 4 cm × 3 cm × 2 cm, kotak Q 3 cm × 3 cm × 3 cm. Keduanya pejal.",
+    "pertanyaan": "Kotak mana bervolume lebih besar?",
+    "options": [
+      "Q, lebih besar 3 cm³",
+      "P, lebih besar 3 cm³",
+      "Sama besar",
+      "P, lebih besar 1 cm³"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Volume P 24 cm³ dan Q 27 cm³. Q lebih besar 3 cm³.",
+    "clue": "Jangan membandingkan satu ukuran saja.",
+    "strategy": "Perbandingan volume bentuk berbeda",
+    "check": "3³−4×3×2=27−24=3."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Kubus pejal memiliki rusuk 2 cm.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Volumenya 8 cm³.",
+      "Volumenya dihitung dengan 2 × 2 × 2.",
+      "Volumenya 6 cm³.",
+      "Volumenya setara delapan kubus satuan 1 cm³."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Volume rusuk 2 cm adalah 8 cm³, terdiri atas delapan kubus satuan.",
+    "clue": "Bayangkan susunan 2 baris, 2 kolom, dan 2 lapis.",
+    "strategy": "Kesetaraan model dan rumus kubus",
+    "check": "2×2×2=8; 8×1=8."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_MA",
+    "stimulus": "Sebuah balok harus bervolume 24 cm³.",
+    "pertanyaan": "Pilih semua ukuran yang memenuhi.",
+    "options": [
+      "6 cm × 2 cm × 2 cm",
+      "4 cm × 3 cm × 2 cm",
+      "3 cm × 3 cm × 3 cm",
+      "8 cm × 3 cm × 1 cm"
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Volume A, B, D adalah 24 cm³, sedangkan C 27 cm³.",
+    "clue": "Kalikan ketiga ukuran setiap pilihan.",
+    "strategy": "Pasangan tiga faktor volume",
+    "check": "6×2×2=24; 4×3×2=24; 3³=27; 8×3×1=24."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Balok memiliki panjang 5 cm, lebar 4 cm, dan tinggi 3 cm.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Luas alasnya 20 cm².",
+      "Volumenya 60 cm³.",
+      "Volumenya 12 cm³.",
+      "Volume diperoleh dengan 2 × (5 + 4 + 3)."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas alas 5 × 4 = 20 dan volume 20 × 3 = 60. Menjumlah ukuran tidak menghasilkan volume.",
+    "clue": "Volume adalah luas alas dikali tinggi.",
+    "strategy": "Mengaitkan luas alas dan volume",
+    "check": "5×4=20; 20×3=60; 2×12=24≠60."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "MUDAH",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Susunan kubus satuan rapat memiliki 4 kubus pada arah panjang, 2 pada lebar, dan 3 pada tinggi. Tiap kubus satuan bervolume 1 cm³.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Ada 9 kubus satuan seluruhnya.",
+      "Setiap lapis mendatar berisi 8 kubus.",
+      "Volume seluruh susunan 24 cm³.",
+      "Susunan ini berbentuk kubus."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Setiap lapis 4 × 2 = 8 kubus dan ada 3 lapis. Ukuran tidak sama sehingga bentuknya balok, bukan kubus.",
+    "clue": "Pisahkan banyak kubus per lapis dan jumlah lapisan.",
+    "strategy": "Membaca susunan tiga dimensi",
+    "check": "4×2=8; 8×3=24; 4≠2≠3."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Balok mempunyai volume 240 cm³, panjang 10 cm, dan lebar 6 cm.",
+    "pertanyaan": "Berapa tingginya?",
+    "options": [
+      "6 cm",
+      "4 cm",
+      "24 cm",
+      "40 cm"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Luas alas 60 cm². Tinggi 240/60 = 4 cm.",
+    "clue": "Bagi volume dengan luas alas.",
+    "strategy": "Balik volume mencari tinggi",
+    "check": "10×6×4=240."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah kubus pejal bervolume 125 cm³.",
+    "pertanyaan": "Berapa panjang rusuknya?",
+    "options": [
+      "25 cm",
+      "15 cm",
+      "5 cm",
+      "4 cm"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Bilangan yang dikalikan dirinya tiga kali menghasilkan 125 adalah 5.",
+    "clue": "Cari bilangan dengan pangkat tiga 125.",
+    "strategy": "Akar pangkat tiga pada masalah terbalik",
+    "check": "5×5×5=125."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Akuarium berbentuk balok mempunyai ukuran bagian dalam: panjang 40 cm, lebar 25 cm, dan tinggi 30 cm. Air mencapai tinggi 20 cm dari dasar.",
+    "pertanyaan": "Berapa liter air di dalamnya?",
+    "options": [
+      "30 liter",
+      "2 liter",
+      "200 liter",
+      "20 liter"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Volume air 40 × 25 × 20 = 20.000 cm³ = 20 liter. Tinggi wadah bukan tinggi air.",
+    "clue": "Gunakan tinggi permukaan air.",
+    "strategy": "Volume isi sebagian dan konversi liter",
+    "check": "40×25×20=20000 cm³; 20000/1000=20 L."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Balok kayu 12 cm × 8 cm × 6 cm dipotong menjadi kubus rusuk 2 cm. Pemotongan sejajar sisi balok dan ketebalan bekas gergaji diabaikan.",
+    "pertanyaan": "Berapa kubus yang diperoleh?",
+    "options": [
+      "72",
+      "48",
+      "36",
+      "24"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Jumlah potongan pada tiga arah adalah 6, 4, dan 3. Total 72 kubus.",
+    "clue": "Hitung jumlah rusuk kubus yang muat pada tiap arah.",
+    "strategy": "Pemotongan balok menjadi kubus",
+    "check": "(12/2)×(8/2)×(6/2)=72."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kotak berbentuk balok berukuran bagian dalam 15 cm × 10 cm × 6 cm akan diisi sebanyak mungkin kubus rusuk 5 cm yang diletakkan sejajar sisi kotak. Kubus tidak boleh dipotong dan ruang sisa boleh dibiarkan kosong.",
+    "pertanyaan": "Berapa kubus paling banyak yang muat dengan susunan tersebut?",
+    "options": [
+      "7",
+      "6",
+      "9",
+      "10"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Muat 3 kubus pada panjang, 2 pada lebar, dan hanya 1 pada tinggi. Total 6; sisa tinggi 1 cm tidak cukup untuk lapisan lain.",
+    "clue": "Bulatkan kapasitas tiap arah ke bawah.",
+    "strategy": "Pengisian kubus dengan sisa ruang",
+    "check": "floor(15/5)×floor(10/5)×floor(6/5)=3×2×1=6."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Dua balok pejal, masing-masing 8 cm × 5 cm × 3 cm dan 4 cm × 5 cm × 2 cm, disatukan pada sebagian permukaannya tanpa tumpang tindih isi.",
+    "pertanyaan": "Berapa volume gabungan?",
+    "options": [
+      "120 cm³",
+      "200 cm³",
+      "160 cm³",
+      "80 cm³"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Volume balok pertama 120 dan kedua 40 cm³. Karena tidak bertumpang tindih, total 160 cm³.",
+    "clue": "Penempelan permukaan tidak mengurangi volume.",
+    "strategy": "Menjumlah volume gabungan",
+    "check": "8×5×3+4×5×2=120+40=160."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kubus pejal rusuk 6 cm diambil satu kubus kecil rusuk 2 cm dari salah satu sudutnya. Tidak ada bahan lain yang hilang.",
+    "pertanyaan": "Berapa volume sisa?",
+    "options": [
+      "208 cm³",
+      "214 cm³",
+      "200 cm³",
+      "224 cm³"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Volume awal 216 cm³, potongan 8 cm³. Sisanya 208 cm³.",
+    "clue": "Kurangkan volume potongan, bukan panjang rusuknya.",
+    "strategy": "Volume sisa pemotongan sudut",
+    "check": "6³−2³=216−8=208."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Air 3 liter dituangkan ke bak kosong berbentuk balok dengan alas bagian dalam 25 cm × 20 cm dan dinding tegak. Bak cukup tinggi, tidak bocor, dan tidak berisi benda lain.",
+    "pertanyaan": "Berapa tinggi air?",
+    "options": [
+      "3 cm",
+      "5 cm",
+      "15 cm",
+      "6 cm"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "3 liter = 3.000 cm³. Luas alas 500 cm², tinggi air 3.000/500 = 6 cm.",
+    "clue": "Ubah liter ke cm³ sebelum membagi luas alas.",
+    "strategy": "Balik volume cairan menuju tinggi",
+    "check": "3000/(25×20)=6."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kotak kayu tertutup memiliki ukuran luar 12 cm × 10 cm × 8 cm. Tebal semua dinding, dasar, dan tutup seragam 1 cm. Rongga dalam berbentuk balok.",
+    "pertanyaan": "Berapa volume rongga dalam?",
+    "options": [
+      "693 cm³",
+      "480 cm³",
+      "960 cm³",
+      "720 cm³"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Setiap ukuran dalam berkurang 2 cm karena dua sisi. Rongga 10 × 8 × 6 = 480 cm³.",
+    "clue": "Ada dua lapisan kayu pada tiap arah ukuran.",
+    "strategy": "Kapasitas dari ukuran luar dan tebal dinding",
+    "check": "(12−2)×(10−2)×(8−2)=480."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bak berbentuk balok mempunyai ukuran bagian dalam: panjang 50 cm, lebar 40 cm, dan tinggi 30 cm. Air mula-mula setinggi 10 cm lalu ditambah hingga setinggi 25 cm, tanpa tumpah.",
+    "pertanyaan": "Berapa liter air yang ditambahkan?",
+    "options": [
+      "20 liter",
+      "50 liter",
+      "30 liter",
+      "60 liter"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Kenaikan tinggi 15 cm. Tambahan volume 50 × 40 × 15 = 30.000 cm³ = 30 liter.",
+    "clue": "Gunakan selisih tinggi permukaan air.",
+    "strategy": "Perubahan volume pada alas tetap",
+    "check": "50×40×(25−10)/1000=30."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Rusuk sebuah kubus diperbesar dari 3 cm menjadi 6 cm.",
+    "pertanyaan": "Berapa kali volume baru dibanding volume lama?",
+    "options": [
+      "2 kali",
+      "3 kali",
+      "4 kali",
+      "8 kali"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Setiap ukuran menjadi dua kali, maka volume menjadi 2 × 2 × 2 = 8 kali.",
+    "clue": "Faktor pembesaran berlaku pada tiga arah.",
+    "strategy": "Penskalaan volume kubus",
+    "check": "6³/3³=216/27=8."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Balok bervolume 360 cm³ mempunyai luas alas 45 cm².",
+    "pertanyaan": "Berapa tinggi balok?",
+    "options": [
+      "8 cm",
+      "9 cm",
+      "16 cm",
+      "315 cm"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Volume sama dengan luas alas dikali tinggi, sehingga tinggi 360/45 = 8 cm.",
+    "clue": "Tidak perlu mengetahui panjang dan lebar secara terpisah.",
+    "strategy": "Memakai informasi luas alas langsung",
+    "check": "45×8=360."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Kubus pejal rusuk 8 cm dipotong menjadi kubus rusuk 2 cm, sejajar sisi. Tebal potongan diabaikan.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Volume awal 512 cm³.",
+      "Dihasilkan 64 kubus kecil.",
+      "Setiap kubus kecil bervolume 4 cm³.",
+      "Ada 16 kubus kecil pada setiap lapisan mendatar."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Setiap arah memuat 4 kubus. Tiap lapis 16 kubus dan ada 4 lapis, total 64. Volume kubus kecil 8 cm³.",
+    "clue": "Bedakan luas satu sisi kecil dan volume kubus kecil.",
+    "strategy": "Konsistensi pemotongan dan kekekalan volume",
+    "check": "8³=512; (8/2)³=64; 2³=8; 4²=16."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Akuarium berbentuk balok berukuran bagian dalam: panjang 30 cm, lebar 20 cm, dan tinggi 25 cm. Air setinggi 15 cm. Tidak ada benda di dalamnya.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Volume air 9 liter.",
+      "Kapasitas penuh 15 liter.",
+      "Tambahan 6 liter akan tepat memenuhi akuarium.",
+      "Air yang ada 15 liter."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Luas alas 600 cm². Air 9.000 cm³, kapasitas 15.000 cm³, selisih 6.000 cm³.",
+    "clue": "Kapasitas penuh dan volume air saat ini memakai tinggi berbeda.",
+    "strategy": "Membandingkan isi dan kapasitas",
+    "check": "600×15/1000=9; 600×25/1000=15; 15−9=6."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Balok P berukuran 10 cm × 6 cm × 4 cm. Balok Q berukuran 8 cm × 5 cm × 6 cm.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Kedua volume sama.",
+      "Volume P 240 cm³.",
+      "Q lebih besar karena tingginya lebih besar.",
+      "Mengubah orientasi P tanpa memotongnya tidak mengubah volume."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Hasil kali ketiga ukuran keduanya 240 cm³. Tinggi saja tidak menentukan volume, dan memutar benda tidak mengubah isinya.",
+    "clue": "Periksa tiga ukuran sekaligus.",
+    "strategy": "Volume sama pada bentuk dan orientasi berbeda",
+    "check": "10×6×4=8×5×6=240; 4×10×6=240."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_MA",
+    "stimulus": "Kotak berbentuk balok berukuran bagian dalam: panjang 12 cm, lebar 8 cm, dan tinggi 4 cm. Kubus rusuk 4 cm akan disusun sejajar sisi, tanpa dipotong.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Muat 6 kubus.",
+      "Muat 3 kubus pada arah panjang.",
+      "Muat 2 lapisan pada arah tinggi.",
+      "Jika terisi penuh, volume kubus seluruhnya 384 cm³."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Susunannya 3 × 2 × 1 kubus. Enam kubus masing-masing 64 cm³ mengisi tepat volume kotak 384 cm³.",
+    "clue": "Jumlah lapisan ditentukan tinggi kotak dibagi rusuk kubus.",
+    "strategy": "Pengisian tepat tanpa sisa",
+    "check": "12/4=3; 8/4=2; 4/4=1; 6×64=384."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Balok memiliki volume 480 cm³, panjang 12 cm, dan lebar 8 cm.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Tingginya 5 cm.",
+      "Luas alasnya 96 cm².",
+      "Tingginya 20 cm.",
+      "Tinggi dihitung dengan 480 ÷ (12 + 8)."
+    ],
+    "answers": [
+      "Benar",
+      "Benar",
+      "Salah",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas alas 12 × 8 = 96, tinggi 480/96 = 5. Penjumlahan panjang dan lebar bukan luas alas.",
+    "clue": "Penyebut untuk mencari tinggi adalah luas, bukan jumlah panjang.",
+    "strategy": "Audit pembalikan rumus volume",
+    "check": "12×8=96; 480/96=5; 480/20=24≠5."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Sebuah balok tanah liat pejal berukuran 8 cm × 4 cm × 3 cm dibentuk ulang seluruhnya menjadi kubus-kubus kecil dengan rusuk 2 cm. Volume tanah liat tetap, tanpa rongga dan tanpa bahan hilang.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Volume setiap kubus kecil adalah 4 cm³.",
+      "Dapat dibuat 12 kubus kecil.",
+      "Jika semua kubus kecil disusun satu baris rapat, panjang barisnya 24 cm.",
+      "Jumlah volume semua kubus kecil lebih kecil daripada volume balok awal."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Volume awal 8 × 4 × 3 = 96 cm³. Setiap kubus 2³ = 8 cm³ sehingga banyaknya 12. Satu baris panjangnya 12 × 2 = 24 cm. Pembentukan ulang mempertahankan volume, bukan mengurangi volume.",
+    "clue": "Bentuk ulang memungkinkan penggunaan seluruh bahan; jangan memakai pembulatan banyak kubus yang muat dalam balok.",
+    "strategy": "Kekekalan volume pembentukan ulang dan panjang susunan",
+    "check": "A: 2³=8, bukan 4 cm³. B: 96/8=12 kubus. C: 12 kubus masing-masing panjang 2 cm menghasilkan 24 cm. D: 12 ×8=96 cm³, sama dengan volume awal."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Bak berbentuk balok mempunyai ukuran bagian dalam: panjang 20 cm, lebar 15 cm, dan tinggi 20 cm. Bak berisi air 3 liter. Permukaan air mendatar dan tidak ada benda di dalam bak.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Tinggi air 10 cm.",
+      "Bak sudah penuh.",
+      "Kapasitas bak 6 liter.",
+      "Perlu tambahan 6 liter agar bak penuh."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Luas alas 300 cm², tinggi air 3.000/300 = 10 cm. Kapasitas 6 liter sehingga tambahan hanya 3 liter.",
+    "clue": "Bandingkan tinggi air dengan tinggi wadah.",
+    "strategy": "Balik isi cairan dan sisa kapasitas",
+    "check": "3000/300=10; 300×20/1000=6; tambahan=6−3=3."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SEDANG",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Panjang sebuah balok digandakan, sedangkan lebar dan tingginya tetap.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Volume menjadi delapan kali semula.",
+      "Volume menjadi dua kali semula.",
+      "Jika volume awal 50 cm³, volume baru 100 cm³.",
+      "Volume tetap karena lebar dan tinggi tetap."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Hanya satu faktor pada panjang × lebar × tinggi yang menjadi dua kali, sehingga volume juga dua kali.",
+    "clue": "Perhatikan berapa arah ukuran yang berubah.",
+    "strategy": "Penskalaan satu dimensi balok",
+    "check": "(2p)lt=2(plt); 2×50=100."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Wadah terbuka berbentuk balok mempunyai ukuran luar: panjang 24 cm, lebar 18 cm, dan tinggi 13 cm. Tebal empat dinding dan dasar masing-masing 1 cm. Bagian atas tidak bertutup. Rongga berbentuk balok.",
+    "pertanyaan": "Berapa kapasitas wadah?",
+    "options": [
+      "3.872 cm³",
+      "4.224 cm³",
+      "5.616 cm³",
+      "4.080 cm³"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Ukuran dalam panjang 22 cm, lebar 16 cm, tinggi 12 cm karena tinggi hanya dikurangi dasar. Kapasitas 22 × 16 × 12 = 4.224 cm³.",
+    "clue": "Wadah terbuka tidak memiliki lapisan tutup untuk mengurangi tinggi.",
+    "strategy": "Kapasitas kotak terbuka berdinding tebal",
+    "check": "(24−2)×(18−2)×(13−1)=4224."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Bak A berbentuk balok beralas bagian dalam 30 cm × 20 cm berisi air setinggi 18 cm. Seluruh air dipindah ke bak B kosong berbentuk balok beralas bagian dalam 24 cm × 15 cm. Kedua bak berdinding tegak. Bak B cukup tinggi dan tidak ada air tumpah.",
+    "pertanyaan": "Berapa tinggi air di bak B?",
+    "options": [
+      "18 cm",
+      "24 cm",
+      "30 cm",
+      "36 cm"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Volume tetap 30 × 20 × 18 = 10.800 cm³. Tinggi baru 10.800/(24 × 15) = 30 cm.",
+    "clue": "Yang tetap saat dipindahkan adalah volume air, bukan tingginya.",
+    "strategy": "Kekekalan volume antardua wadah",
+    "check": "600×18=10800; 10800/360=30."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Akuarium berbentuk balok beralas bagian dalam 25 cm × 20 cm berisi air setinggi 10 cm. Balok pejal kedap air yang tidak larut, berukuran 10 cm × 5 cm × 4 cm, dimasukkan hingga seluruhnya terendam tanpa gelembung udara yang menempel. Tidak ada air tumpah dan wadah cukup tinggi.",
+    "pertanyaan": "Berapa tinggi akhir permukaan air?",
+    "options": [
+      "10,2 cm",
+      "10,5 cm",
+      "14 cm",
+      "10,4 cm"
+    ],
+    "answers": [
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Balok menggantikan ruang 200 cm³. Kenaikan permukaan 200/500 = 0,4 cm. Tinggi akhir 10,4 cm.",
+    "clue": "Kenaikan tinggi sama dengan volume benda terendam dibagi luas alas.",
+    "strategy": "Perpindahan cairan oleh balok pejal",
+    "check": "10×5×4=200; 200/(25×20)=0,4; akhir=10,4."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kubus rusuk 9 cm dicat pada seluruh permukaan luar, lalu dipotong sejajar sisi menjadi kubus rusuk 3 cm. Tebal cat dan bekas potongan diabaikan.",
+    "pertanyaan": "Berapa kubus kecil yang tidak terkena cat sama sekali?",
+    "options": [
+      "1",
+      "6",
+      "8",
+      "9"
+    ],
+    "answers": [
+      "A"
+    ],
+    "categories": [],
+    "pembahasan": "Ada 3 kubus kecil pada setiap arah. Setelah lapisan luar pada kedua ujung dikeluarkan, tersisa (3 − 2)³ = 1 kubus di pusat.",
+    "clue": "Kubus tanpa cat tidak boleh menyentuh permukaan luar semula.",
+    "strategy": "Pemotongan kubus dan bagian interior",
+    "check": "9/3=3; interior=(3−2)³=1."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Kubus-kubus rusuk 2 cm disusun rapat menjadi balok dengan alas 12 cm × 8 cm. Tersedia 120 kubus dan seluruhnya digunakan, tanpa rongga.",
+    "pertanyaan": "Berapa tinggi balok hasil susunan?",
+    "options": [
+      "5 cm",
+      "10 cm",
+      "12 cm",
+      "20 cm"
+    ],
+    "answers": [
+      "B"
+    ],
+    "categories": [],
+    "pembahasan": "Setiap lapis memuat 6 × 4 = 24 kubus. Ada 120/24 = 5 lapis, tiap lapis tinggi 2 cm. Tinggi balok 10 cm.",
+    "clue": "Jumlah lapisan bukan langsung tinggi dalam sentimeter.",
+    "strategy": "Balik pengisian kubus menuju tinggi",
+    "check": "120×2³=960; 960/(12×8)=10."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PG_TUNGGAL",
+    "stimulus": "Sebuah balok 18 cm × 12 cm × 8 cm akan dipotong habis menjadi kubus identik sebesar mungkin. Rusuk kubus harus bilangan bulat sentimeter, pemotongan sejajar sisi, dan tebal bekas gergaji diabaikan.",
+    "pertanyaan": "Berapa banyak kubus yang dihasilkan?",
+    "options": [
+      "27",
+      "108",
+      "216",
+      "432"
+    ],
+    "answers": [
+      "C"
+    ],
+    "categories": [],
+    "pembahasan": "Rusuk terbesar yang membagi ketiga ukuran adalah FPB(18,12,8) = 2 cm. Banyak kubus 9 × 6 × 4 = 216.",
+    "clue": "Cari rusuk terbesar yang membagi semua ukuran tanpa sisa.",
+    "strategy": "Optimasi ukuran potongan dengan FPB",
+    "check": "FPB=2; 18×12×8/2³=1728/8=216."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Bak berbentuk balok mempunyai ukuran bagian dalam: panjang 40 cm, lebar 30 cm, dan tinggi 25 cm. Bak berisi air setinggi 15 cm. Kubus pejal kedap air yang tidak larut dengan rusuk 10 cm dimasukkan hingga terendam seluruhnya tanpa gelembung udara yang menempel. Tidak ada tumpahan.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Volume air tetap 18 liter.",
+      "Volume ruang yang digantikan kubus 1 liter.",
+      "Permukaan air naik 10 cm.",
+      "Volume ruang kosong di atas permukaan akhir 11 liter."
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Air 18.000 cm³ dan kubus 1.000 cm³. Tinggi naik 1.000/1.200 = 5/6 cm. Kapasitas 30 liter, sehingga ruang kosong 30 − 18 − 1 = 11 liter.",
+    "clue": "Pisahkan volume air, volume benda, dan ruang kosong.",
+    "strategy": "Neraca volume air dan benda terendam",
+    "check": "40×30×15/1000=18; 10³/1000=1; kosong=30−19=11; kenaikan=5/6 cm."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PGK_MA",
+    "stimulus": "Balok pejal 12 cm × 10 cm × 8 cm dipotong menjadi kubus identik rusuk bilangan bulat cm. Semua ukuran potongan sejajar sisi, seluruh bahan harus terpakai, dan tebal bekas potongan diabaikan.",
+    "pertanyaan": "Pilih semua pernyataan yang benar.",
+    "options": [
+      "Rusuk 2 cm dapat dipilih.",
+      "Rusuk 4 cm dapat dipilih tanpa sisa.",
+      "Jika rusuk 2 cm, diperoleh 120 kubus.",
+      "Rusuk terbesar tanpa sisa adalah 2 cm."
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "categories": [],
+    "pembahasan": "Rusuk harus membagi 12, 10, dan 8. FPB ketiganya 2. Ukuran 4 tidak membagi 10; ukuran 2 menghasilkan 960/8 = 120 kubus.",
+    "clue": "Pembagian volume saja tidak menjamin potongan pas pada setiap arah.",
+    "strategy": "Kelayakan geometris dan jumlah potongan",
+    "check": "FPB(12,10,8)=2; 10/4=2,5; 6×5×4=120."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Kubus rusuk 6 cm dilubangi dengan terowongan lurus berpenampang persegi 2 cm × 2 cm dari tengah satu sisi sampai sisi seberangnya. Lubang sejajar satu rusuk, menembus sepanjang 6 cm, dan tidak ada bahan lain terbuang.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Volume bahan awal 216 cm³.",
+      "Volume yang diambil 8 cm³.",
+      "Volume sisa 192 cm³.",
+      "Volume sisa diperoleh dengan (6 − 2)³."
+    ],
+    "answers": [
+      "Benar",
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Lubang berbentuk balok 2 × 2 × 6 sehingga volumenya 24 cm³. Sisa 216 − 24 = 192 cm³, bukan kubus rusuk 4 cm.",
+    "clue": "Panjang lubang sama dengan panjang lintas kubus.",
+    "strategy": "Pengurangan volume terowongan balok",
+    "check": "6³=216; 2×2×6=24; 216−24=192; 4³=64."
+  },
+  {
+    "topic": "Volume kubus dan balok",
+    "difficulty": "SULIT",
+    "question_type": "PGK_KATEGORI",
+    "stimulus": "Kotak tertutup berbentuk kubus memiliki rusuk luar 10 cm dan tebal dinding, dasar, serta tutup seragam 1 cm. Rongga dalam berbentuk kubus dan bahan tidak berongga selain ruang tersebut.",
+    "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan.",
+    "options": [
+      "Rusuk rongga dalam 9 cm.",
+      "Kapasitas rongga 512 cm³.",
+      "Volume bahan kotak 488 cm³.",
+      "Volume bahan dihitung dengan 6 × 10 × 10 × 1 tanpa koreksi pertemuan sisi."
+    ],
+    "answers": [
+      "Salah",
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "categories": [
+      "Benar",
+      "Salah"
+    ],
+    "pembahasan": "Rusuk dalam 10 − 2 = 8 cm sehingga rongga 512 cm³. Volume bahan 1.000 − 512 = 488 cm³. Menjumlah enam lempeng luar penuh menghitung pertemuan rusuk dan sudut berulang.",
+    "clue": "Gunakan volume luar dikurangi rongga agar pertemuan dinding tidak dihitung ganda.",
+    "strategy": "Volume bahan cangkang kubus dan audit tumpang tindih",
+    "check": "(10−2)³=512; 10³−8³=488; 6×100=600≠488."
+  }
+]

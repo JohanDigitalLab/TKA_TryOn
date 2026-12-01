@@ -1,0 +1,32 @@
+[
+  {
+    "file": "bank-soal-tka-20261130.xlsx",
+    "sha256": "5ff52bf16512894a749a7148d87a1f771f67666a187687b08c4a24048ef1a7d0",
+    "sha256_after": "5ff52bf16512894a749a7148d87a1f771f67666a187687b08c4a24048ef1a7d0"
+  },
+  {
+    "file": "public/downloads/bank-soal-AI-20261130-2280-soal.xlsx",
+    "sha256": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d",
+    "sha256_after": "ce2f86c3f0de25a3f3001cdf6e0f848ebdbd7640bd2b68fc0e1f63fb33c85b4d"
+  },
+  {
+    "file": "public/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+    "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+    "sha256_after": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b"
+  },
+  {
+    "file": "public/downloads/bank-soal-sd-matematika-520-20261130.xlsx",
+    "sha256": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506",
+    "sha256_after": "df5d55f423c9a0b62660c66e0b495dd873a6f37428204c4f795bf93a7e7d1506"
+  },
+  {
+    "file": "public/downloads/soal-sd6-bilangan-operasi-40-20261130.xlsx",
+    "sha256": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989",
+    "sha256_after": "d3e3eea2bce9457c54d503ecfe4f5c639313408b286126806dc968f7d0792989"
+  },
+  {
+    "file": "scripts/sd520-original/history-before-semantic-revision/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+    "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+    "sha256_after": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47"
+  }
+]

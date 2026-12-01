@@ -1,0 +1,91 @@
+{
+  "status": "LULUS pemeriksaan struktur dan konsistensi; telaah pedagogis oleh penyusun",
+  "jumlah": 120,
+  "totalTipe": {
+    "PG": 72,
+    "PGK": 24,
+    "Kategori": 24
+  },
+  "totalLevel": {
+    "C2": 12,
+    "C3": 18,
+    "C4": 73,
+    "C5": 17
+  },
+  "rekalkulasi": 19,
+  "kesalahan": [],
+  "distribusi": [
+    {
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Bilangan real, pangkat, dan akar",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Faktorisasi prima, KPK, dan FPB",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Mudah",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    },
+    {
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Sedang",
+      "jumlah": 20,
+      "PG": 12,
+      "PGK": 4,
+      "Kategori": 4
+    },
+    {
+      "topik": "Perbandingan, skala, dan laju",
+      "difficulty": "Sulit",
+      "jumlah": 10,
+      "PG": 6,
+      "PGK": 2,
+      "Kategori": 2
+    }
+  ]
+}

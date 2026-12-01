@@ -1,0 +1,53 @@
+{
+  "tanggal_akses": "2026-12-01",
+  "jenjang": "SMP",
+  "kelas": 9,
+  "theme": "Menilai dan menanggapi",
+  "topic": "Menerapkan isi bacaan",
+  "sumber_lokal_dibaca": [
+    "TKA_TryOn/AGENTS.md",
+    "TKA_TryOn/docs/materi-topik.csv:58",
+    "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group1.json",
+    "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group2.json",
+    "TKA_TryOn/scripts/smp520-bahasa-indonesia-hots/group3.json"
+  ],
+  "cakupan_pembacaan_lokal": "AGENTS dibaca penuh; CSV diperiksa baris topik; group1/2/3 diperiksa daftar properti serta contoh PGK_MA dan PGK_KATEGORI. Tidak mengklaim membaca setiap soal pada ketiga kelompok.",
+  "schema": {
+    "properti": ["theme", "topic", "difficulty", "question_type", "stimulus", "pertanyaan", "options", "kunci", "categories", "clue", "estimate_minutes", "cognitive_level", "bukti_hots", "pembahasan", "option_review", "telaah_hots"],
+    "PG_TUNGGAL": "kunci satu huruf A–D; categories array kosong",
+    "PGK_MA": "kunci string huruf dipisah koma, misalnya A,C atau A,B,C; categories array kosong",
+    "PGK_KATEGORI": "kunci objek dengan properti A,B,C,D bernilai salah satu dari dua label categories"
+  },
+  "internet": [
+    {
+      "url": "https://www.ruangguru.com/blog/wp-json/wp/v2/posts/2842",
+      "judul": "Contoh Soal AKM Numerasi & Literasi di Asesmen Nasional 2024",
+      "waktu_bukti_utc": "2026-12-01T07:31:24.053Z",
+      "http_status": 200,
+      "metode": "Pengambilan langsung dengan fetch Node melalui terminal, parsing JSON, ekstraksi teks content.rendered. Pengambilan kedua dipakai untuk menampilkan bagian Literasi Membaca secara khusus sebelum penulisan soal.",
+      "bukti_terminal": "cmd-1796110277875.txt dan hasil terminal pengambilan bagian literasi berikutnya",
+      "cuplikan_nyata": [
+        "Pilihan ganda kompleks: memilih lebih dari satu jawaban benar dalam satu soal.",
+        "Manakah pernyataan yang merupakan fakta atau opini terkait ironi konsumsi ikan di Indonesia.",
+        "Seorang pengamat nutrisi mengatakan bahwa slogan “ Sehat cerdas dan pintar karena makan ikan ” adalah berlebihan.",
+        "Namun, tidak terdapat informasi bahwa ikan merupakan satu-satunya bahan makanan yang dapat membuat kita sehat, cerdas, dan pintar."
+      ],
+      "contoh_dibaca": [
+        "Literasi Membaca 1: manfaat ikan, satu jawaban dan pembahasan setiap pengecoh.",
+        "Literasi Membaca 2: empat pernyataan dikelompokkan sebagai Fakta atau Opini.",
+        "Literasi Membaca 3: evaluasi slogan kesehatan dan penolakan klaim satu-satunya sebab.",
+        "Literasi Membaca 4–6: pertanyaan pemahaman, interpretasi, dan refleksi cerita tanah liat; pertanyaan dan pembahasan terbaca, stimulus visual tidak direkonstruksi."
+      ],
+      "pemanfaatan": "Mengambil prinsip bentuk respons tunggal/majemuk/kategori dan kebutuhan membatasi klaim sesuai bukti. Pada soal baru prinsip itu dikembangkan menjadi evaluasi alternatif dengan konflik akses, izin, keselamatan, sumber bukti, serta pengecualian. Tidak menyalin stimulus, opsi, tokoh, angka, atau pertanyaan sumber.",
+      "batas_dan_kegagalan": [
+        "Tidak semua infografis dan stimulus bergambar tersedia sebagai teks; gambar tidak diunduh dan tidak diklaim sudah dianalisis.",
+        "Sumber adalah contoh AKM umum, bukan verifikasi resmi kisi-kisi TKA SMP kelas 9 tahun 2026.",
+        "Pembahasan sumber tidak diadopsi sebagai otoritas tanpa batas; contoh klaim kesehatan hanya dipakai untuk membaca cara evaluasi, bukan sebagai materi faktual soal baru.",
+        "Pemanggilan read_command_output dengan pencarian dan offset tidak mengembalikan bagian literasi yang dibutuhkan. Dilakukan fetch kedua dan bagian Literasi Membaca berhasil ditampilkan serta dibaca.",
+        "Tidak ada kegagalan HTTP pada pengambilan yang ditampilkan; status pengambilan pertama 200. Status pengambilan kedua tidak dicetak sehingga tidak dicatat sebagai bukti status terpisah."
+      ]
+    }
+  ],
+  "orisinalitas": "Keempat puluh stimulus dan butir ditulis individual dalam tugas ini. Tidak menggunakan generator soal atau mengganti nama dalam templat lokal/internet. Referensi lokal hanya untuk schema; referensi internet hanya untuk bentuk respons dan prinsip evaluasi. Pemeriksaan duplikasi literal lokal dicatat dalam audit; bukan jaminan ketiadaan kemiripan dengan seluruh internet.",
+  "batas_penilaian": "Telaah HOTS adalah penilaian editorial berdasarkan operasi berpikir dan konflik syarat, bukan hasil uji psikometrik pada siswa. Tingkat kesulitan belum dikalibrasi secara empiris."
+}

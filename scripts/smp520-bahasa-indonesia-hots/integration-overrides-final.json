@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "status": "SIAP_INTEGRASI_BELUM_DITERAPKAN",
+  "created_at": "2026-12-01T11:28:50.409Z",
+  "scope": "Lima rekomendasi audit semantik; pengganti lengkap soal dan review, bukan perubahan final-review sumber.",
+  "schema": {
+    "root": "Objek metadata dengan overrides berupa array lima entri.",
+    "entry": "id, candidate, source_file, source_item (1-based), source_sha256, reason, changed_question_fields, question, review",
+    "application": "Resolusi source_file relatif direktori override. Verifikasi hash sumber dan identitas review; ganti questions[source_item-1] dan reviews[source_item-1] secara atomik dalam salinan integrasi. Jangan menimpa sumber. Jangan deep-merge array opsi, kunci kategori, atau review.",
+    "question": "Mengikuti field persis soal sumber: 16 field untuk final-review1/3; final-review4 menambah source_index. options dan option_review empat string tanpa label. PGK_MA memakai kunci koma; PGK_KATEGORI memakai objek A-D dan dua categories.",
+    "review": "Mengikuti struktur lokal sumber: review1 memakai id dan telaah string; review3 memakai source_index dan telaah objek; review4 memakai source_index, telaah string, change_classification dan perubahan berstruktur."
+  },
+  "source_integrity": [
+    {
+      "file": "final-review1.json",
+      "sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+      "questions": 160
+    },
+    {
+      "file": "final-review2.json",
+      "sha256": "02679710725b96d777dff306789c0eb07a1b684be286f88d5dbc9db74cdbe5a3",
+      "questions": 120
+    },
+    {
+      "file": "final-review3.json",
+      "sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839",
+      "questions": 120
+    },
+    {
+      "file": "final-review4.json",
+      "sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5",
+      "questions": 120
+    }
+  ],
+  "overrides": [
+    {
+      "id": "SMP-11",
+      "candidate": "C1",
+      "source_file": "final-review1.json",
+      "source_item": 11,
+      "source_sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+      "reason": "Mengganti ralat lokakarya dengan rekonsiliasi identitas dokumen dan kelengkapan pengiriman; konflik bukan lagi lokasi, jam atau perlengkapan.",
+      "changed_question_fields": [
+        "stimulus",
+        "pertanyaan",
+        "options",
+        "kunci",
+        "clue",
+        "bukti_hots",
+        "pembahasan",
+        "option_review",
+        "telaah_hots"
+      ],
+      "question": {
+        "theme": "Menemukan informasi",
+        "topic": "Informasi tersurat",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "CATATAN PENERIMAAN KARYA MAJALAH\nDaftar kelas: Naskah Jendela Pagi karya Nara berkode N-17; naskah Hujan di Atap karya Raka berkode R-08.\nLog kotak masuk: Berkas bernama Jendela Pagi diterima dengan kode R-08 dan lampiran izin lengkap. Berkas bernama Hujan di Atap diterima dengan kode N-17 tanpa lampiran izin.\nKetentuan redaksi: Identitas karya ditentukan oleh kode pada formulir, bukan nama berkas. Naskah baru diteruskan ke penyunting setelah lampiran izin lengkap.",
+        "pertanyaan": "Pengurus mencatat Jendela Pagi sudah lengkap karena melihat nama berkasnya. Catatan pengganti mana yang sesuai jika daftar kelas, log, dan ketentuan redaksi disatukan?",
+        "options": [
+          "Karya Nara lengkap; karya Raka belum lengkap, mengikuti nama berkas yang diterima.",
+          "Kedua karya lengkap karena masing-masing sudah tercatat di kotak masuk.",
+          "Karya Raka lengkap; karya Nara masih memerlukan lampiran izin, mengikuti kode formulir.",
+          "Kedua karya belum lengkap karena perbedaan nama berkas otomatis membatalkan semua lampiran."
+        ],
+        "kunci": "C",
+        "categories": [],
+        "clue": "Cocokkan kode dengan pemilik karya sebelum menilai kelengkapan lampirannya.",
+        "estimate_minutes": 2,
+        "cognitive_level": "C4",
+        "bukti_hots": "C4: menghubungkan kode lintas daftar dan log, lalu menerapkan syarat kelengkapan; nama berkas merupakan bukti pengganggu yang harus dipisahkan dari identitas.",
+        "pembahasan": "R-08 menunjuk karya Raka dan memiliki izin lengkap walaupun nama berkasnya Jendela Pagi. N-17 menunjuk karya Nara dan belum memiliki izin. Nama berkas tidak menjadi penentu identitas.",
+        "option_review": [
+          "Nama berkas tertukar terhadap kode; R-08 bukan karya Nara.",
+          "Tercatat masuk tidak sama dengan lengkap; N-17 belum memiliki izin.",
+          "R-08 milik Raka berizin lengkap; N-17 milik Nara belum berizin.",
+          "Aturan memakai kode dan tidak menyatakan lampiran batal akibat nama berkas berbeda."
+        ],
+        "telaah_hots": "C4: menghubungkan kode lintas daftar dan log, lalu menerapkan syarat kelengkapan; nama berkas merupakan bukti pengganggu yang harus dipisahkan dari identitas."
+      },
+      "review": {
+        "id": 11,
+        "telaah_hots": "C4: menghubungkan kode lintas daftar dan log, lalu menerapkan syarat kelengkapan; nama berkas merupakan bukti pengganggu yang harus dipisahkan dari identitas.",
+        "ulasan_opsi": [
+          {
+            "opsi": "A",
+            "teks": "Karya Nara lengkap; karya Raka belum lengkap, mengikuti nama berkas yang diterima.",
+            "bukti": "Nama berkas tertukar terhadap kode; R-08 bukan karya Nara.",
+            "putusan": "Salah"
+          },
+          {
+            "opsi": "B",
+            "teks": "Kedua karya lengkap karena masing-masing sudah tercatat di kotak masuk.",
+            "bukti": "Tercatat masuk tidak sama dengan lengkap; N-17 belum memiliki izin.",
+            "putusan": "Salah"
+          },
+          {
+            "opsi": "C",
+            "teks": "Karya Raka lengkap; karya Nara masih memerlukan lampiran izin, mengikuti kode formulir.",
+            "bukti": "R-08 milik Raka berizin lengkap; N-17 milik Nara belum berizin.",
+            "putusan": "Benar"
+          },
+          {
+            "opsi": "D",
+            "teks": "Kedua karya belum lengkap karena perbedaan nama berkas otomatis membatalkan semua lampiran.",
+            "bukti": "Aturan memakai kode dan tidak menyatakan lampiran batal akibat nama berkas berbeda.",
+            "putusan": "Salah"
+          }
+        ],
+        "decision": "REVISI_SUBSTANTIF_OVERRIDE_BELUM_DIINTEGRASIKAN",
+        "changes": [
+          "Mengganti ralat lokakarya dengan rekonsiliasi identitas dokumen dan kelengkapan pengiriman; konflik bukan lagi lokasi, jam atau perlengkapan."
+        ]
+      }
+    },
+    {
+      "id": "SMP-127",
+      "candidate": "C5",
+      "source_file": "final-review1.json",
+      "source_item": 127,
+      "source_sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+      "reason": "Mengganti rantai potong-lipat-rekat dengan pengukuran berulang yang menunggu kondisi indikator; tetap C2 mudah.",
+      "changed_question_fields": [
+        "stimulus",
+        "pertanyaan",
+        "options",
+        "kunci",
+        "clue",
+        "bukti_hots",
+        "pembahasan",
+        "option_review",
+        "telaah_hots"
+      ],
+      "question": {
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "MUDAH",
+        "question_type": "PGK_MA",
+        "stimulus": "PETUNJUK MENGUKUR SUHU RUANG\nLetakkan termometer digital di meja yang tidak terkena sinar matahari langsung. Tekan tombol mulai. Selama lambang jam pasir masih muncul, biarkan alat tetap di meja dan jangan mencatat angka. Setelah lambang itu hilang, catat angka suhu beserta waktu pengukuran. Jika ingin mengukur lagi, tekan mulai dan tunggu lambang jam pasir hilang kembali.",
+        "pertanyaan": "Pilih semua pernyataan yang sesuai dengan petunjuk.",
+        "options": [
+          "Angka dicatat ketika lambang jam pasir masih muncul.",
+          "Waktu pengukuran dicatat bersama angka setelah lambang jam pasir hilang.",
+          "Pengukuran ulang tidak perlu menunggu karena alat sudah pernah digunakan.",
+          "Setiap pengukuran ulang dimulai dengan menekan mulai dan menunggu lambang jam pasir hilang."
+        ],
+        "kunci": "B,D",
+        "categories": [],
+        "clue": "Perhatikan tanda selesainya pengukuran dan ketentuan pengukuran ulang.",
+        "estimate_minutes": 1.5,
+        "cognitive_level": "C2",
+        "bukti_hots": "Non-HOTS C2: mengenali syarat pencatatan dan pengulangan yang tertulis eksplisit; bentuk jawaban majemuk bukan bukti analisis tingkat tinggi.",
+        "pembahasan": "Pencatatan suhu dan waktu menunggu lambang jam pasir hilang. Pengukuran ulang kembali dimulai dengan tombol mulai dan tetap harus menunggu tanda itu hilang.",
+        "option_review": [
+          "Petunjuk melarang pencatatan selama lambang jam pasir masih muncul.",
+          "Suhu dan waktu dicatat setelah lambang hilang, sesuai instruksi.",
+          "Pengukuran ulang tetap harus menunggu lambang hilang kembali.",
+          "Instruksi ulang menyebut tekan mulai lalu tunggu lambang hilang kembali."
+        ],
+        "telaah_hots": "Non-HOTS C2: mengenali syarat pencatatan dan pengulangan yang tertulis eksplisit; bentuk jawaban majemuk bukan bukti analisis tingkat tinggi."
+      },
+      "review": {
+        "id": 127,
+        "telaah_hots": "Non-HOTS C2: mengenali syarat pencatatan dan pengulangan yang tertulis eksplisit; bentuk jawaban majemuk bukan bukti analisis tingkat tinggi.",
+        "ulasan_opsi": [
+          {
+            "opsi": "A",
+            "teks": "Angka dicatat ketika lambang jam pasir masih muncul.",
+            "bukti": "Petunjuk melarang pencatatan selama lambang jam pasir masih muncul.",
+            "putusan": "Salah"
+          },
+          {
+            "opsi": "B",
+            "teks": "Waktu pengukuran dicatat bersama angka setelah lambang jam pasir hilang.",
+            "bukti": "Suhu dan waktu dicatat setelah lambang hilang, sesuai instruksi.",
+            "putusan": "Benar"
+          },
+          {
+            "opsi": "C",
+            "teks": "Pengukuran ulang tidak perlu menunggu karena alat sudah pernah digunakan.",
+            "bukti": "Pengukuran ulang tetap harus menunggu lambang hilang kembali.",
+            "putusan": "Salah"
+          },
+          {
+            "opsi": "D",
+            "teks": "Setiap pengukuran ulang dimulai dengan menekan mulai dan menunggu lambang jam pasir hilang.",
+            "bukti": "Instruksi ulang menyebut tekan mulai lalu tunggu lambang hilang kembali.",
+            "putusan": "Benar"
+          }
+        ],
+        "decision": "REVISI_SUBSTANTIF_OVERRIDE_BELUM_DIINTEGRASIKAN",
+        "changes": [
+          "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan.",
+          "Mengganti rantai potong-lipat-rekat dengan pengukuran berulang yang menunggu kondisi indikator; tetap C2 mudah."
+        ]
+      }
+    },
+    {
+      "id": "SMP-130",
+      "candidate": "C6",
+      "source_file": "final-review1.json",
+      "source_item": 130,
+      "source_sha256": "927c2714bee26360c5b293d185e5ed67f27de3e0a24f0e8cb81ec17be0be7a79",
+      "reason": "Mengganti resep linear dengan prosedur pencarian bercabang: hasil tidak ditemukan memicu koreksi kata pencarian dan pengulangan, bukan lanjut ke tahap berikut.",
+      "changed_question_fields": [
+        "stimulus",
+        "pertanyaan",
+        "options",
+        "kunci",
+        "clue",
+        "bukti_hots",
+        "pembahasan",
+        "option_review",
+        "telaah_hots"
+      ],
+      "question": {
+        "theme": "Menemukan informasi",
+        "topic": "Urutan dan langkah",
+        "difficulty": "MUDAH",
+        "question_type": "PGK_KATEGORI",
+        "stimulus": "PETUNJUK MENCARI BUKU DI KATALOG\nKetik judul pada kotak pencarian, lalu tekan Cari. Jika hasil tidak ditemukan, periksa ejaan judul, perbaiki bila keliru, lalu tekan Cari kembali. Jika hasil ditemukan, buka rincian buku dan catat nomor raknya.\nDita mengetik judul dengan satu huruf keliru. Layar menampilkan Hasil tidak ditemukan.",
+        "pertanyaan": "Kelompokkan setiap usul tindak lanjut bagi Dita sebagai Sesuai atau Tidak sesuai dengan petunjuk.",
+        "options": [
+          "Memeriksa ejaan judul yang tadi diketik.",
+          "Mencatat nomor rak sebelum ada hasil buku yang ditemukan.",
+          "Memperbaiki huruf yang keliru, lalu menekan Cari kembali.",
+          "Membuka rincian buku meskipun belum ada hasil yang ditemukan."
+        ],
+        "kunci": {
+          "A": "Sesuai",
+          "B": "Tidak sesuai",
+          "C": "Sesuai",
+          "D": "Tidak sesuai"
+        },
+        "categories": [
+          "Sesuai",
+          "Tidak sesuai"
+        ],
+        "clue": "Gunakan cabang hasil tidak ditemukan; rincian buku baru dibuka pada cabang hasil ditemukan.",
+        "estimate_minutes": 1.5,
+        "cognitive_level": "C3",
+        "bukti_hots": "Non-HOTS C3: menerapkan satu cabang prosedur eksplisit pada hasil pencarian yang sudah diketahui; bukan evaluasi strategi kompleks.",
+        "pembahasan": "Hasil tidak ditemukan mengarahkan Dita untuk memeriksa dan memperbaiki ejaan, kemudian mencari ulang. Membuka rincian dan mencatat nomor rak menunggu hasil ditemukan.",
+        "option_review": [
+          "Hasil tidak ditemukan secara eksplisit memerintahkan pemeriksaan ejaan.",
+          "Nomor rak dicatat dari rincian setelah hasil ditemukan, bukan sebelumnya.",
+          "Karena ada huruf keliru, perbaikan dan Cari kembali sesuai cabang yang berlaku.",
+          "Rincian hanya dibuka jika hasil ditemukan; kondisi itu belum terpenuhi."
+        ],
+        "telaah_hots": "Non-HOTS C3: menerapkan satu cabang prosedur eksplisit pada hasil pencarian yang sudah diketahui; bukan evaluasi strategi kompleks."
+      },
+      "review": {
+        "id": 130,
+        "telaah_hots": "Non-HOTS C3: menerapkan satu cabang prosedur eksplisit pada hasil pencarian yang sudah diketahui; bukan evaluasi strategi kompleks.",
+        "ulasan_opsi": [
+          {
+            "opsi": "A",
+            "teks": "Memeriksa ejaan judul yang tadi diketik.",
+            "bukti": "Hasil tidak ditemukan secara eksplisit memerintahkan pemeriksaan ejaan.",
+            "putusan": "Sesuai"
+          },
+          {
+            "opsi": "B",
+            "teks": "Mencatat nomor rak sebelum ada hasil buku yang ditemukan.",
+            "bukti": "Nomor rak dicatat dari rincian setelah hasil ditemukan, bukan sebelumnya.",
+            "putusan": "Tidak sesuai"
+          },
+          {
+            "opsi": "C",
+            "teks": "Memperbaiki huruf yang keliru, lalu menekan Cari kembali.",
+            "bukti": "Karena ada huruf keliru, perbaikan dan Cari kembali sesuai cabang yang berlaku.",
+            "putusan": "Sesuai"
+          },
+          {
+            "opsi": "D",
+            "teks": "Membuka rincian buku meskipun belum ada hasil yang ditemukan.",
+            "bukti": "Rincian hanya dibuka jika hasil ditemukan; kondisi itu belum terpenuhi.",
+            "putusan": "Tidak sesuai"
+          }
+        ],
+        "decision": "REVISI_SUBSTANTIF_OVERRIDE_BELUM_DIINTEGRASIKAN",
+        "changes": [
+          "Metadata: telaah_hots diganti dengan pertimbangan independen berbukti spesifik, termasuk batas kedalaman tugas bila relevan.",
+          "Mengganti resep linear dengan prosedur pencarian bercabang: hasil tidak ditemukan memicu koreksi kata pencarian dan pengulangan, bukan lanjut ke tahap berikut."
+        ]
+      }
+    },
+    {
+      "id": "SMP-324",
+      "candidate": "C7",
+      "source_file": "final-review3.json",
+      "source_item": 44,
+      "source_sha256": "663e87d0a2ba6fa2902d4ec97bfcf2f092b543b697211a8d624842e310dba839",
+      "reason": "Puisi ditulis ulang dengan citraan rumah dan penantian yang berubah menjadi lega; tidak memakai panggung, getaran lutut atau kertas, maupun suara menemukan jalan.",
+      "changed_question_fields": [
+        "stimulus",
+        "pertanyaan",
+        "options",
+        "kunci",
+        "clue",
+        "bukti_hots",
+        "pembahasan",
+        "option_review",
+        "telaah_hots"
+      ],
+      "question": {
+        "theme": "Menyimpulkan isi bacaan",
+        "topic": "Bahasa kias dan puisi",
+        "difficulty": "MUDAH",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "Puisi: Lampu Teras\nSejak senja cangkir kedua tetap kosong,\njam dinding mengunyah sepi pelan-pelan.\nLalu ketukan yang kukenal sampai di pintu;\nIbu berdiri dengan payung menetes.\nKulepas napas panjang,\nmalam tak lagi terasa sepanjang tadi.",
+        "pertanyaan": "Perasaan aku setelah melihat Ibu di pintu paling tepat digambarkan sebagai ...",
+        "options": [
+          "lega karena orang yang ditunggu akhirnya tiba.",
+          "kecewa karena Ibu membawa payung basah.",
+          "bosan karena harus membeli jam dinding baru.",
+          "marah karena cangkir kedua telah pecah."
+        ],
+        "kunci": "A",
+        "categories": [],
+        "clue": "Perhatikan napas yang dilepas dan perubahan kesan terhadap panjangnya malam.",
+        "estimate_minutes": 1,
+        "cognitive_level": "C2",
+        "bukti_hots": "Non-HOTS C2: memahami perasaan lega dari perubahan suasana dan tanda napas yang jelas; tidak menuntut perbandingan tafsir kompleks.",
+        "pembahasan": "Kehadiran Ibu disusul napas panjang dan malam yang tidak lagi terasa panjang menunjukkan kelegaan setelah menunggu. Tidak ada cangkir pecah, rencana membeli jam, atau keluhan terhadap payung.",
+        "option_review": [
+          "Kedatangan Ibu diikuti napas yang dilepas dan berakhirnya kesan malam panjang, mendukung kelegaan.",
+          "Payung menetes adalah rincian kedatangan, bukan bukti kekecewaan.",
+          "Jam mengunyah sepi menggambarkan penantian; tidak ada pembelian jam.",
+          "Cangkir disebut kosong, bukan pecah, dan tidak ada kemarahan."
+        ],
+        "telaah_hots": "Non-HOTS C2: memahami perasaan lega dari perubahan suasana dan tanda napas yang jelas; tidak menuntut perbandingan tafsir kompleks."
+      },
+      "review": {
+        "source_index": 324,
+        "telaah_hots": {
+          "hots": false,
+          "level": "C2",
+          "analisis": "Non-HOTS C2: memahami perasaan lega dari perubahan suasana dan tanda napas yang jelas; tidak menuntut perbandingan tafsir kompleks."
+        },
+        "ulasan_opsi": [
+          {
+            "opsi": "lega karena orang yang ditunggu akhirnya tiba.",
+            "putusan": "Benar",
+            "bukti": "Kedatangan Ibu diikuti napas yang dilepas dan berakhirnya kesan malam panjang, mendukung kelegaan."
+          },
+          {
+            "opsi": "kecewa karena Ibu membawa payung basah.",
+            "putusan": "Salah",
+            "bukti": "Payung menetes adalah rincian kedatangan, bukan bukti kekecewaan."
+          },
+          {
+            "opsi": "bosan karena harus membeli jam dinding baru.",
+            "putusan": "Salah",
+            "bukti": "Jam mengunyah sepi menggambarkan penantian; tidak ada pembelian jam."
+          },
+          {
+            "opsi": "marah karena cangkir kedua telah pecah.",
+            "putusan": "Salah",
+            "bukti": "Cangkir disebut kosong, bukan pecah, dan tidak ada kemarahan."
+          }
+        ],
+        "decision": "REVISI_SUBSTANTIF_OVERRIDE_BELUM_DIINTEGRASIKAN",
+        "changes": [
+          "Puisi ditulis ulang dengan citraan rumah dan penantian yang berubah menjadi lega; tidak memakai panggung, getaran lutut atau kertas, maupun suara menemukan jalan."
+        ]
+      }
+    },
+    {
+      "id": "SMP-501",
+      "candidate": "C16",
+      "source_file": "final-review4.json",
+      "source_item": 101,
+      "source_sha256": "e6cf7f39aad5164383dbfd4a36082c2fc2d03d289ae4655e0234bd7412fc2aa5",
+      "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275.",
+      "changed_question_fields": [
+        "stimulus",
+        "pertanyaan",
+        "options",
+        "kunci",
+        "clue",
+        "bukti_hots",
+        "pembahasan",
+        "option_review",
+        "telaah_hots"
+      ],
+      "question": {
+        "theme": "Menilai dan menanggapi",
+        "topic": "Menerapkan isi bacaan",
+        "difficulty": "SEDANG",
+        "question_type": "PG_TUNGGAL",
+        "stimulus": "PANDUAN MEMILIH KARYA UNTUK PAMERAN\nNilai karya dihitung dari ketepatan isi 50%, kejelasan penyajian 30%, dan tampilan 20%. Penilaian proses kerja kelompok dilaporkan terpisah dan hanya memakai jurnal proses yang dikonfirmasi anggota; nilai karya tidak boleh dipakai untuk menyimpulkan pembagian kerja.\nKasus: Karya kelompok L memperoleh nilai tertinggi untuk ketepatan isi dan kejelasan penyajian. Karya kelompok M paling menarik tampilannya. Angka lengkap setiap aspek belum tersedia, dan jurnal kedua kelompok belum dikonfirmasi. Panitia ingin langsung menetapkan M sebagai karya terbaik sekaligus kelompok dengan kerja paling merata.",
+        "pertanyaan": "Tanggapan mana yang paling dapat dipertanggungjawabkan dengan menerapkan panduan pada kasus?",
+        "options": [
+          "Tetapkan M sebagai karya terbaik dan kerja paling merata karena tampilan merupakan hasil akhir kerja kelompok.",
+          "Tetapkan L sebagai karya terbaik dan kerja paling merata karena unggul pada dua aspek berbobot terbesar.",
+          "Tunda semua penilaian karya sampai jurnal dikonfirmasi karena jurnal menggantikan skor setiap aspek.",
+          "Minta skor lengkap untuk menghitung nilai berbobot; nilai pemerataan kerja secara terpisah setelah jurnal dikonfirmasi."
+        ],
+        "kunci": "D",
+        "categories": [],
+        "clue": "Bedakan dasar penetapan nilai karya dari bukti proses; peringkat per aspek belum menyatakan selisih skor.",
+        "estimate_minutes": 2.5,
+        "cognitive_level": "C5",
+        "bukti_hots": "C5: mengevaluasi kecukupan informasi peringkat bagi agregasi berbobot serta menolak perpindahan indikator mutu produk menjadi pemerataan proses; memilih dua jalur bukti yang sesuai.",
+        "pembahasan": "Peringkat aspek tidak memberikan selisih skor sehingga total berbobot L dan M belum dapat ditetapkan. Pemerataan kerja juga tidak dapat disimpulkan dari mutu karya; panduan memerlukan jurnal terkonfirmasi sebagai dasar penilaian proses yang terpisah.",
+        "option_review": [
+          "Tampilan hanya berbobot 20% dan tidak menjadi bukti pembagian kerja; kedua penetapan tidak didukung.",
+          "Dua keunggulan tidak memberi selisih skor untuk menghitung total; mutu karya juga bukan bukti pemerataan kerja.",
+          "Jurnal adalah bukti proses terpisah, bukan pengganti skor aspek karya atau syarat menghitungnya.",
+          "Skor lengkap memungkinkan perhitungan bobot 50:30:20; jurnal terkonfirmasi diperlukan khusus untuk penilaian proses."
+        ],
+        "telaah_hots": "C5: mengevaluasi kecukupan informasi peringkat bagi agregasi berbobot serta menolak perpindahan indikator mutu produk menjadi pemerataan proses; memilih dua jalur bukti yang sesuai.",
+        "source_index": 501
+      },
+      "review": {
+        "source_index": 501,
+        "telaah_hots": "C5: mengevaluasi kecukupan informasi peringkat bagi agregasi berbobot serta menolak perpindahan indikator mutu produk menjadi pemerataan proses; memilih dua jalur bukti yang sesuai.",
+        "ulasan_opsi": [
+          {
+            "label": "A",
+            "teks": "Tetapkan M sebagai karya terbaik dan kerja paling merata karena tampilan merupakan hasil akhir kerja kelompok.",
+            "putusan": "Salah",
+            "bukti_spesifik": "Tampilan hanya berbobot 20% dan tidak menjadi bukti pembagian kerja; kedua penetapan tidak didukung.",
+            "alasan": "Tampilan hanya berbobot 20% dan tidak menjadi bukti pembagian kerja; kedua penetapan tidak didukung."
+          },
+          {
+            "label": "B",
+            "teks": "Tetapkan L sebagai karya terbaik dan kerja paling merata karena unggul pada dua aspek berbobot terbesar.",
+            "putusan": "Salah",
+            "bukti_spesifik": "Dua keunggulan tidak memberi selisih skor untuk menghitung total; mutu karya juga bukan bukti pemerataan kerja.",
+            "alasan": "Dua keunggulan tidak memberi selisih skor untuk menghitung total; mutu karya juga bukan bukti pemerataan kerja."
+          },
+          {
+            "label": "C",
+            "teks": "Tunda semua penilaian karya sampai jurnal dikonfirmasi karena jurnal menggantikan skor setiap aspek.",
+            "putusan": "Salah",
+            "bukti_spesifik": "Jurnal adalah bukti proses terpisah, bukan pengganti skor aspek karya atau syarat menghitungnya.",
+            "alasan": "Jurnal adalah bukti proses terpisah, bukan pengganti skor aspek karya atau syarat menghitungnya."
+          },
+          {
+            "label": "D",
+            "teks": "Minta skor lengkap untuk menghitung nilai berbobot; nilai pemerataan kerja secara terpisah setelah jurnal dikonfirmasi.",
+            "putusan": "Benar",
+            "bukti_spesifik": "Skor lengkap memungkinkan perhitungan bobot 50:30:20; jurnal terkonfirmasi diperlukan khusus untuk penilaian proses.",
+            "alasan": "Skor lengkap memungkinkan perhitungan bobot 50:30:20; jurnal terkonfirmasi diperlukan khusus untuk penilaian proses."
+          }
+        ],
+        "decision": "REVISI_SUBSTANTIF_OVERRIDE_BELUM_DIINTEGRASIKAN",
+        "changes": [
+          {
+            "field": "option_review",
+            "before": [
+              "Korelasi lokasi tidak cukup membuktikan penyebab.",
+              "Membedakan fakta terlihat dari penyebab yang belum diketahui.",
+              "Ketiadaan uji bukan bukti keamanan.",
+              "Fakta visual dapat diterbitkan dengan batas klaim yang jelas."
+            ],
+            "after": [
+              "Kedekatan busa dengan bengkel tidak membuktikan aliran limbah bengkel sebagai sumbernya.",
+              "Foto membuktikan busa terlihat di sungai dekat bengkel, tetapi tanpa uji air atau catatan limbah penyebab belum pasti.",
+              "Tidak adanya uji air berarti belum ada kepastian keamanan, bukan sungai pasti aman.",
+              "Keberadaan busa merupakan pengamatan yang sah; dapat ditulis tanpa tuduhan sehingga tidak perlu dihapus."
+            ],
+            "kind": "metadata",
+            "reason": "Perbedaan aktual baseline-final; metadata/penjelasan pendukung, bukan revisi isi."
+          },
+          {
+            "field": "stimulus",
+            "before": "Panduan pameran foto: Foto dapat memperlihatkan masalah lingkungan, tetapi keterangan harus memisahkan yang terlihat dari dugaan penyebab. Tuduhan kepada pihak tertentu memerlukan bukti tambahan.\nKasus: Foto memperlihatkan busa di sungai dekat bengkel. Tidak ada uji air atau catatan aliran limbah. Editor mengusulkan judul 'Bengkel X Meracuni Sungai'.\n",
+            "after": "PANDUAN MEMILIH KARYA UNTUK PAMERAN\nNilai karya dihitung dari ketepatan isi 50%, kejelasan penyajian 30%, dan tampilan 20%. Penilaian proses kerja kelompok dilaporkan terpisah dan hanya memakai jurnal proses yang dikonfirmasi anggota; nilai karya tidak boleh dipakai untuk menyimpulkan pembagian kerja.\nKasus: Karya kelompok L memperoleh nilai tertinggi untuk ketepatan isi dan kejelasan penyajian. Karya kelompok M paling menarik tampilannya. Angka lengkap setiap aspek belum tersedia, dan jurnal kedua kelompok belum dikonfirmasi. Panitia ingin langsung menetapkan M sebagai karya terbaik sekaligus kelompok dengan kerja paling merata.",
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "pertanyaan",
+            "before": "Keputusan keterangan foto yang paling layak adalah ...",
+            "after": "Tanggapan mana yang paling dapat dipertanggungjawabkan dengan menerapkan panduan pada kasus?",
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "options",
+            "before": [
+              "Memakai judul editor karena lokasi dekat selalu membuktikan penyebab.",
+              "Menulis bahwa busa terlihat di sungai dekat bengkel dan penyebabnya belum dipastikan.",
+              "Menyatakan sungai pasti aman karena belum ada uji air.",
+              "Menghapus fakta adanya busa agar tidak perlu penyelidikan."
+            ],
+            "after": [
+              "Tetapkan M sebagai karya terbaik dan kerja paling merata karena tampilan merupakan hasil akhir kerja kelompok.",
+              "Tetapkan L sebagai karya terbaik dan kerja paling merata karena unggul pada dua aspek berbobot terbesar.",
+              "Tunda semua penilaian karya sampai jurnal dikonfirmasi karena jurnal menggantikan skor setiap aspek.",
+              "Minta skor lengkap untuk menghitung nilai berbobot; nilai pemerataan kerja secara terpisah setelah jurnal dikonfirmasi."
+            ],
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "kunci",
+            "before": "B",
+            "after": "D",
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "clue",
+            "before": "Kedekatan tempat tidak otomatis membuktikan sumber pencemaran.",
+            "after": "Bedakan dasar penetapan nilai karya dari bukti proses; peringkat per aspek belum menyatakan selisih skor.",
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "pembahasan",
+            "before": "B menyampaikan pengamatan nyata dan membatasi klaim sebab. Tidak ada dasar untuk menuduh bengkel maupun menyatakan air aman.",
+            "after": "Peringkat aspek tidak memberikan selisih skor sehingga total berbobot L dan M belum dapat ditetapkan. Pemerataan kerja juga tidak dapat disimpulkan dari mutu karya; panduan memerlukan jurnal terkonfirmasi sebagai dasar penilaian proses yang terpisah.",
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "option_review",
+            "before": [
+              "Kedekatan busa dengan bengkel tidak membuktikan aliran limbah bengkel sebagai sumbernya.",
+              "Foto membuktikan busa terlihat di sungai dekat bengkel, tetapi tanpa uji air atau catatan limbah penyebab belum pasti.",
+              "Tidak adanya uji air berarti belum ada kepastian keamanan, bukan sungai pasti aman.",
+              "Keberadaan busa merupakan pengamatan yang sah; dapat ditulis tanpa tuduhan sehingga tidak perlu dihapus."
+            ],
+            "after": [
+              "Tampilan hanya berbobot 20% dan tidak menjadi bukti pembagian kerja; kedua penetapan tidak didukung.",
+              "Dua keunggulan tidak memberi selisih skor untuk menghitung total; mutu karya juga bukan bukti pemerataan kerja.",
+              "Jurnal adalah bukti proses terpisah, bukan pengganti skor aspek karya atau syarat menghitungnya.",
+              "Skor lengkap memungkinkan perhitungan bobot 50:30:20; jurnal terkonfirmasi diperlukan khusus untuk penilaian proses."
+            ],
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "bukti_hots",
+            "before": "Menguji kekuatan bukti visual dan menolak baik tuduhan maupun kepastian aman yang melampaui data.",
+            "after": "C5: mengevaluasi kecukupan informasi peringkat bagi agregasi berbobot serta menolak perpindahan indikator mutu produk menjadi pemerataan proses; memilih dua jalur bukti yang sesuai.",
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          },
+          {
+            "field": "telaah_hots",
+            "before": "Evaluasi mencakup dua arah klaim berlebihan dan pilihan publikasi bertanggung jawab; C5.",
+            "after": "C5: mengevaluasi kecukupan informasi peringkat bagi agregasi berbobot serta menolak perpindahan indikator mutu produk menjadi pemerataan proses; memilih dua jalur bukti yang sesuai.",
+            "kind": "substantive",
+            "reason": "Mengganti atribusi pencemaran dari foto dengan evaluasi pembobotan rubrik dan keabsahan bukti kerja kelompok; tidak lagi mengulang inti SMP-275."
+          }
+        ],
+        "change_classification": "substantive"
+      }
+    }
+  ],
+  "limitations": [
+    "Belum diterapkan pada keluaran integrasi atau workbook.",
+    "Validasi mekanis bukan pengesahan guru, kalibrasi psikometrik, atau jaminan orisinalitas universal.",
+    "Revisi ditelaah terhadap alasan lima pasangan audit; pemindaian semantik global terhadap versi terintegrasi belum dijalankan.",
+    "Keputusan, bukti, skor kemiripan dan limitations audit lama tetap merekam keadaan sumber sebelum override."
+  ]
+}

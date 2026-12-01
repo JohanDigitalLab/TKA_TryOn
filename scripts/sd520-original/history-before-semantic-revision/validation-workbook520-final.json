@@ -1,0 +1,674 @@
+{
+  "created_at": "2026-11-30T18:04:56.454Z",
+  "sources": [
+    {
+      "file": "group1.json",
+      "sha256": "313bdfbe5e3e973f1f9c102c98c8c684a2b011c8ad4ab1b787347f3b06728aa2"
+    },
+    {
+      "file": "group2.json",
+      "sha256": "ab54064fc8144821ee49c123bb567877ee519cf75572b801f30ea55f2a92c28f"
+    },
+    {
+      "file": "group3.json",
+      "sha256": "f77c0642a3acb7b3c2792c22ce1f4edf90dc081a29d08896b7f1c654783013d2"
+    },
+    {
+      "file": "group4.json",
+      "sha256": "4da2168cd33a29eb25c1c68ad05bb3eb71309391d1580ef2fe08054e732d61de"
+    }
+  ],
+  "csv": {
+    "file": "docs/materi-topik.csv",
+    "sha256": "736b0cfd356c0ae7e1f7c0c3c1ab9da7ba172d13c5234450b3620493d4913d51",
+    "rows": "2–14",
+    "theme_header": "Tema"
+  },
+  "output": "public/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+  "count": 520,
+  "code_range": [
+    "AI-20261130-SD-1081",
+    "AI-20261130-SD-1600"
+  ],
+  "structural_validation": "PASS",
+  "distribution": [
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung bilangan cacah",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung bilangan cacah",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung bilangan cacah",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Kelipatan, faktor, KPK, dan FPB",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Kelipatan, faktor, KPK, dan FPB",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Kelipatan, faktor, KPK, dan FPB",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan senilai dan urutan pecahan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan senilai dan urutan pecahan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan senilai dan urutan pecahan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung pecahan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung pecahan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Operasi hitung pecahan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan, desimal, dan persen",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan, desimal, dan persen",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Bilangan",
+      "topic": "Pecahan, desimal, dan persen",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Satuan panjang, berat, dan volume",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Satuan panjang, berat, dan volume",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Satuan panjang, berat, dan volume",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Waktu dan kecepatan",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Waktu dan kecepatan",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Waktu dan kecepatan",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Keliling dan luas bangun datar",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Keliling dan luas bangun datar",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Keliling dan luas bangun datar",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Volume kubus dan balok",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Volume kubus dan balok",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Volume kubus dan balok",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Bangun datar dan bangun ruang",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Bangun datar dan bangun ruang",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Bangun datar dan bangun ruang",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Sudut",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Sudut",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Geometri dan Pengukuran",
+      "topic": "Sudut",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Data",
+      "topic": "Membaca tabel dan diagram",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "MUDAH",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    },
+    {
+      "theme": "Data",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "SEDANG",
+      "total": 20,
+      "PG_TUNGGAL": 12,
+      "PGK_MA": 4,
+      "PGK_KATEGORI": 4
+    },
+    {
+      "theme": "Data",
+      "topic": "Rata-rata, median, dan modus",
+      "difficulty": "SULIT",
+      "total": 10,
+      "PG_TUNGGAL": 6,
+      "PGK_MA": 2,
+      "PGK_KATEGORI": 2
+    }
+  ],
+  "roundtrip": {
+    "status": "PASS",
+    "sheets": [
+      "SOAL",
+      "REFERENSI",
+      "PETUNJUK",
+      "RINGKASAN",
+      "AUDIT",
+      "KOREKSI",
+      "SEMANTIK"
+    ],
+    "cells": 16348,
+    "comparison": "Seluruh nilai sel, tipe nilai, baris, kolom, dan nama sheet sama setelah baca ulang; bukan perbandingan style."
+  },
+  "references": {
+    "successful": 7,
+    "unique_urls": 6,
+    "all_status_200": true,
+    "read_notes": {
+      "fractions": "Dibaca: 1/4 + 1/4 = 2/4 = 1/2; penyebut tidak dijumlahkan; pecahan senilai menyatakan nilai sama.",
+      "percentage": "Dibaca: persen berarti per 100; 25% dari 80 = 20; 50% = 0,5 = 1/2.",
+      "gcf": "Dibaca: faktor bersama terbesar 12 dan 30 adalah 6; 12/30 disederhanakan menjadi 2/5.",
+      "geometry": "Dibaca: luas persegi panjang 5 × 3 = 15; luas segitiga 1/2 × 20 × 12 = 120.",
+      "units": "Dibaca: kilo berarti seribu; 1 m³ = 1.000 liter; volume memakai satuan kubik.",
+      "time": "Dibaca pada halaman sistem metrik yang sama: 1 jam = 60 menit = 3.600 detik; kecepatan jarak per waktu; 1 km/jam = 1/3,6 m/detik.",
+      "data": "Dibaca: mean adalah jumlah data dibagi banyak data; 6 + 11 + 7 = 24, lalu 24/3 = 8."
+    },
+    "initial_failed_urls": [
+      "https://www.mathsisfun.com/metric-units.html",
+      "https://www.mathsisfun.com/measure/time.html"
+    ]
+  },
+  "semantic_review": {
+    "pattern_groups": 0,
+    "candidates": 13,
+    "file": "semantic-review-candidates.json",
+    "claim": "Kandidat untuk review, bukan kesimpulan semantik otomatis",
+    "decisions_file": "semantic-review-decisions.json",
+    "original_pairs": 13,
+    "topic_reviews": 13
+  },
+  "corrections": [
+    {
+      "question_code": "AI-20261130-SD-1274",
+      "field": "stimulus",
+      "before": "Campuran minuman 2 liter mengandung sirup sebanyak 30% volumenya. Air murni ditambahkan sehingga sirup menjadi 20% dari volume akhir. Tidak ada cairan yang terbuang.",
+      "after": "Campuran minuman 2 liter mengandung sirup sebanyak 30% volumenya. Air murni ditambahkan sehingga sirup menjadi 20% dari volume akhir. Tidak ada cairan yang terbuang. Anggap volume campuran sama dengan jumlah volume cairan penyusunnya.",
+      "reason": "Model pengenceran membutuhkan asumsi volume aditif; volume campuran nyata tidak selalu tepat merupakan jumlah volume komponennya."
+    },
+    {
+      "question_code": "AI-20261130-SD-1296",
+      "field": "stimulus",
+      "before": "Tinggi air pada gelas ukur mula-mula menunjukkan 350 mililiter. Setelah batu terendam seluruhnya, skala menunjukkan 425 mililiter. Tidak ada air yang tumpah.",
+      "after": "Bacaan volume pada gelas ukur mula-mula menunjukkan 350 mililiter. Setelah batu padat kedap air terendam seluruhnya tanpa gelembung udara yang menempel, skala menunjukkan 425 mililiter. Tidak ada air yang tumpah.",
+      "reason": "Skala mililiter adalah bacaan volume, bukan tinggi. Sifat kedap air dan ketiadaan gelembung memperjelas bahwa selisih bacaan tepat mengukur volume batu."
+    },
+    {
+      "question_code": "AI-20261130-SD-1311",
+      "field": "stimulus",
+      "before": "Sebuah bak berbentuk balok memiliki ukuran bagian dalam 50 sentimeter × 40 sentimeter × 30 sentimeter. Bak sudah berisi air setinggi 18 sentimeter. Gunakan 1 liter = 1.000 sentimeter kubik.",
+      "after": "Sebuah bak berbentuk balok memiliki ukuran bagian dalam: panjang 50 sentimeter, lebar 40 sentimeter, dan tinggi 30 sentimeter. Bak sudah berisi air setinggi 18 sentimeter. Gunakan 1 liter = 1.000 sentimeter kubik.",
+      "reason": "Urutan tiga ukuran sebelumnya tidak secara eksplisit menetapkan tinggi. Jika tinggi ditafsirkan 40 atau 50 cm, volume tambahan menjadi 33 atau 38,4 liter, bukan 24 liter."
+    },
+    {
+      "question_code": "AI-20261130-SD-1320",
+      "field": "stimulus",
+      "before": "Sebuah wadah berisi 1,5 liter air. Benda padat bervolume 200 sentimeter kubik ditenggelamkan seluruhnya. Wadah berkapasitas 1,8 liter dan tidak ada air yang tumpah. Gunakan 1 sentimeter kubik = 1 mililiter.",
+      "after": "Sebuah wadah berisi 1,5 liter air. Benda padat kedap air yang tidak larut, bervolume 200 sentimeter kubik, ditenggelamkan seluruhnya tanpa gelembung udara yang menempel. Wadah berkapasitas 1,8 liter dan tidak ada air yang tumpah. Gunakan 1 sentimeter kubik = 1 mililiter.",
+      "reason": "Memperjelas model perpindahan air: benda tidak menyerap air, tidak larut, dan tidak membawa gelembung sehingga ruang yang ditambahkan tepat 200 mililiter."
+    },
+    {
+      "question_code": "AI-20261130-SD-1337",
+      "field": "stimulus",
+      "before": "Dua pejalan berangkat bersamaan dari ujung jalan sepanjang 18 km, saling mendekat dengan kecepatan tetap 4 km/jam dan 5 km/jam.",
+      "after": "Dua pejalan berangkat bersamaan dari dua ujung yang berbeda pada jalan lurus sepanjang 18 km. Keduanya bergerak saling mendekat dengan kecepatan tetap 4 km/jam dan 5 km/jam tanpa berhenti.",
+      "reason": "Frasa dari ujung jalan sebelumnya tidak tegas menyatakan ujung berbeda; jarak awal 18 km dan gerak terus-menerus diperjelas agar laju mendekat berlaku."
+    },
+    {
+      "question_code": "AI-20261130-SD-1354",
+      "field": "stimulus",
+      "before": "Dua bus berangkat bersamaan dari kota berbeda yang berjarak 210 km dan saling mendekat. Bus P tetap 40 km/jam. Bus Q tetap 60 km/jam, tetapi berhenti tepat 30 menit setelah menempuh 60 km, lalu melanjutkan dengan laju semula.",
+      "after": "Dua bus berangkat bersamaan dari dua ujung rute yang sama sepanjang 210 km dan saling mendekat. Bus P melaju tetap 40 km/jam tanpa berhenti. Bus Q melaju tetap 60 km/jam; setelah menempuh 60 km, Q berhenti selama tepat 30 menit, lalu melanjutkan dengan laju semula.",
+      "reason": "Berhenti tepat 30 menit setelah menempuh dapat dibaca sebagai waktu mulai berhenti, bukan durasi. Kata selama menetapkan durasi jeda; ujung rute yang sama dan P tanpa jeda menetapkan model pertemuan."
+    },
+    {
+      "question_code": "AI-20261130-SD-1356",
+      "field": "pertanyaan",
+      "before": "Berapa kecepatan rata-rata sebagai total jarak dibagi total waktu?",
+      "after": "Berapa laju rata-rata, yaitu total jarak dibagi total waktu, selama 12 menit tersebut?",
+      "reason": "Dalam grafik posisi dengan gerak balik, kecepatan rata-rata adalah perpindahan/waktu (8 1/3 m/menit), sedangkan kunci memakai laju rata-rata (41 2/3). Definisi operasional sebelumnya mengarahkan jawaban tetapi istilahnya bertentangan; diganti laju."
+    },
+    {
+      "question_code": "AI-20261130-SD-1356",
+      "field": "pembahasan",
+      "before": "Jalan maju 300 m, diam, lalu kembali 200 m. Total jarak 500 m dalam 12 menit, yaitu 41 2/3 m/menit.",
+      "after": "Robot bergerak maju 300 m, diam selama 3 menit, lalu kembali sejauh 200 m. Total jarak 500 m selama 12 menit, sehingga laju rata-ratanya 500/12 = 41 2/3 m/menit. Kecepatan rata-rata berdasarkan perpindahan adalah (100 − 0)/12 = 8 1/3 m/menit; ini bukan besaran yang ditanyakan.",
+      "reason": "Membedakan secara eksplisit laju rata-rata dari kecepatan rata-rata agar pengecoh perpindahan tidak mengajarkan istilah yang salah."
+    },
+    {
+      "question_code": "AI-20261130-SD-1386",
+      "field": "stimulus",
+      "before": "Pita sepanjang paling banyak 30 cm tersedia untuk membingkai satu persegi panjang tanpa sambungan bertumpuk.",
+      "after": "Tersedia pita sepanjang 30 cm untuk membingkai satu persegi panjang. Pita boleh dipotong dan disisakan; sambungan bingkai tidak bertumpuk.",
+      "reason": "Tersedia paling banyak 30 cm hanya menyatakan batas atas, bukan memastikan persediaan cukup untuk bingkai 28 atau 30 cm. Menetapkan persediaan 30 cm dan mengizinkan sisa mempertahankan maksud opsi."
+    },
+    {
+      "question_code": "AI-20261130-SD-1413",
+      "field": "stimulus",
+      "before": "Akuarium mempunyai ukuran dalam 40 cm × 25 cm × 30 cm. Air mencapai tinggi 20 cm dari dasar.",
+      "after": "Akuarium berbentuk balok mempunyai ukuran bagian dalam: panjang 40 cm, lebar 25 cm, dan tinggi 30 cm. Air mencapai tinggi 20 cm dari dasar.",
+      "reason": "Menetapkan panjang, lebar, dan tinggi secara eksplisit; tiga ukuran tanpa label memungkinkan orientasi tinggi berbeda yang mengubah volume isi, kapasitas, atau jumlah lapisan."
+    },
+    {
+      "question_code": "AI-20261130-SD-1415",
+      "field": "stimulus",
+      "before": "Kotak berukuran dalam 15 cm × 10 cm × 6 cm diisi penuh kubus rusuk 5 cm yang diletakkan sejajar sisi kotak. Kubus tidak boleh dipotong.",
+      "after": "Kotak berbentuk balok berukuran bagian dalam 15 cm × 10 cm × 6 cm akan diisi sebanyak mungkin kubus rusuk 5 cm yang diletakkan sejajar sisi kotak. Kubus tidak boleh dipotong dan ruang sisa boleh dibiarkan kosong.",
+      "reason": "Diisi penuh bertentangan dengan dimensi yang menyisakan ruang setinggi satu cm. Ganti menjadi sebanyak mungkin dan izinkan ruang sisa; maksimum tetap enam."
+    },
+    {
+      "question_code": "AI-20261130-SD-1418",
+      "field": "stimulus",
+      "before": "Air 3 liter dituangkan ke bak kosong dengan alas bagian dalam 25 cm × 20 cm. Bak cukup tinggi dan tidak bocor.",
+      "after": "Air 3 liter dituangkan ke bak kosong berbentuk balok dengan alas bagian dalam 25 cm × 20 cm dan dinding tegak. Bak cukup tinggi, tidak bocor, dan tidak berisi benda lain.",
+      "reason": "Bentuk alas saja tidak memastikan luas penampang tetap ke atas. Bak balok berdinding tegak diperlukan agar tinggi=volume/luas alas."
+    },
+    {
+      "question_code": "AI-20261130-SD-1420",
+      "field": "stimulus",
+      "before": "Bak mempunyai ukuran dalam 50 cm × 40 cm × 30 cm. Air mula-mula setinggi 10 cm lalu ditambah hingga setinggi 25 cm, tanpa tumpah.",
+      "after": "Bak berbentuk balok mempunyai ukuran bagian dalam: panjang 50 cm, lebar 40 cm, dan tinggi 30 cm. Air mula-mula setinggi 10 cm lalu ditambah hingga setinggi 25 cm, tanpa tumpah.",
+      "reason": "Menetapkan panjang, lebar, dan tinggi secara eksplisit; tiga ukuran tanpa label memungkinkan orientasi tinggi berbeda yang mengubah volume isi, kapasitas, atau jumlah lapisan."
+    },
+    {
+      "question_code": "AI-20261130-SD-1424",
+      "field": "stimulus",
+      "before": "Akuarium berukuran dalam 30 cm × 20 cm × 25 cm. Air setinggi 15 cm. Tidak ada benda di dalamnya.",
+      "after": "Akuarium berbentuk balok berukuran bagian dalam: panjang 30 cm, lebar 20 cm, dan tinggi 25 cm. Air setinggi 15 cm. Tidak ada benda di dalamnya.",
+      "reason": "Menetapkan panjang, lebar, dan tinggi secara eksplisit; tiga ukuran tanpa label memungkinkan orientasi tinggi berbeda yang mengubah volume isi, kapasitas, atau jumlah lapisan."
+    },
+    {
+      "question_code": "AI-20261130-SD-1426",
+      "field": "stimulus",
+      "before": "Kotak bagian dalam berukuran 12 cm × 8 cm × 4 cm. Kubus rusuk 4 cm akan disusun sejajar sisi, tanpa dipotong.",
+      "after": "Kotak berbentuk balok berukuran bagian dalam: panjang 12 cm, lebar 8 cm, dan tinggi 4 cm. Kubus rusuk 4 cm akan disusun sejajar sisi, tanpa dipotong.",
+      "reason": "Menetapkan panjang, lebar, dan tinggi secara eksplisit; tiga ukuran tanpa label memungkinkan orientasi tinggi berbeda yang mengubah volume isi, kapasitas, atau jumlah lapisan."
+    },
+    {
+      "question_code": "AI-20261130-SD-1429",
+      "field": "stimulus",
+      "before": "Bak bagian dalam 20 cm × 15 cm × 20 cm berisi air 3 liter. Permukaan air mendatar dan tidak ada benda di dalam bak.",
+      "after": "Bak berbentuk balok mempunyai ukuran bagian dalam: panjang 20 cm, lebar 15 cm, dan tinggi 20 cm. Bak berisi air 3 liter. Permukaan air mendatar dan tidak ada benda di dalam bak.",
+      "reason": "Menetapkan panjang, lebar, dan tinggi secara eksplisit; tiga ukuran tanpa label memungkinkan orientasi tinggi berbeda yang mengubah volume isi, kapasitas, atau jumlah lapisan."
+    },
+    {
+      "question_code": "AI-20261130-SD-1431",
+      "field": "stimulus",
+      "before": "Wadah terbuka mempunyai ukuran luar 24 cm × 18 cm × 13 cm. Tebal empat dinding dan dasar masing-masing 1 cm. Bagian atas tidak bertutup. Rongga berbentuk balok.",
+      "after": "Wadah terbuka berbentuk balok mempunyai ukuran luar: panjang 24 cm, lebar 18 cm, dan tinggi 13 cm. Tebal empat dinding dan dasar masing-masing 1 cm. Bagian atas tidak bertutup. Rongga berbentuk balok.",
+      "reason": "Menetapkan panjang, lebar, dan tinggi secara eksplisit; tiga ukuran tanpa label memungkinkan orientasi tinggi berbeda yang mengubah volume isi, kapasitas, atau jumlah lapisan."
+    },
+    {
+      "question_code": "AI-20261130-SD-1432",
+      "field": "stimulus",
+      "before": "Bak A beralas bagian dalam 30 cm × 20 cm berisi air setinggi 18 cm. Seluruh air dipindah ke bak B kosong beralas bagian dalam 24 cm × 15 cm. Bak B cukup tinggi dan tidak ada air tumpah.",
+      "after": "Bak A berbentuk balok beralas bagian dalam 30 cm × 20 cm berisi air setinggi 18 cm. Seluruh air dipindah ke bak B kosong berbentuk balok beralas bagian dalam 24 cm × 15 cm. Kedua bak berdinding tegak. Bak B cukup tinggi dan tidak ada air tumpah.",
+      "reason": "Alas persegi panjang tidak sendirinya menjamin penampang tetap; bentuk balok memastikan kedua pemakaian volume=luas alas×tinggi."
+    },
+    {
+      "question_code": "AI-20261130-SD-1433",
+      "field": "stimulus",
+      "before": "Akuarium beralas bagian dalam 25 cm × 20 cm berisi air setinggi 10 cm. Balok pejal 10 cm × 5 cm × 4 cm dimasukkan hingga seluruhnya terendam. Tidak ada air tumpah dan wadah cukup tinggi.",
+      "after": "Akuarium berbentuk balok beralas bagian dalam 25 cm × 20 cm berisi air setinggi 10 cm. Balok pejal kedap air yang tidak larut, berukuran 10 cm × 5 cm × 4 cm, dimasukkan hingga seluruhnya terendam tanpa gelembung udara yang menempel. Tidak ada air tumpah dan wadah cukup tinggi.",
+      "reason": "Model perpindahan membutuhkan penampang wadah tetap dan benda yang tidak menyerap, melarut, atau membawa udara; pejal saja belum memastikan hal itu."
+    },
+    {
+      "question_code": "AI-20261130-SD-1437",
+      "field": "stimulus",
+      "before": "Bak bagian dalam 40 cm × 30 cm × 25 cm berisi air setinggi 15 cm. Kubus pejal rusuk 10 cm dimasukkan hingga terendam seluruhnya. Tidak ada tumpahan.",
+      "after": "Bak berbentuk balok mempunyai ukuran bagian dalam: panjang 40 cm, lebar 30 cm, dan tinggi 25 cm. Bak berisi air setinggi 15 cm. Kubus pejal kedap air yang tidak larut dengan rusuk 10 cm dimasukkan hingga terendam seluruhnya tanpa gelembung udara yang menempel. Tidak ada tumpahan.",
+      "reason": "Menetapkan panjang, lebar, dan tinggi secara eksplisit; tiga ukuran tanpa label memungkinkan orientasi tinggi berbeda yang mengubah volume isi, kapasitas, atau jumlah lapisan. Benda dibuat kedap air, tidak larut, dan tanpa gelembung agar volume perpindahan tepat sama dengan volume kubus."
+    },
+    {
+      "question_code": "AI-20261130-SD-1477",
+      "field": "stimulus",
+      "before": "Dua bangun datar disebut kongruen bila dapat saling menutup tepat melalui geser, putar, atau balik. Dua persegi panjang masing-masing berukuran 3×8 cm dan 8×3 cm. Sebuah persegi berukuran 6×6 cm juga tersedia.",
+      "after": "Dua bangun datar disebut kongruen bila dapat saling menutup tepat melalui geser, putar, atau balik. Dua persegi panjang masing-masing berukuran 3×8 cm dan 8×3 cm diletakkan dengan sisi yang disebut pertama mendatar dan sisi kedua tegak pada bidang yang sama. Sebuah persegi berukuran 6×6 cm juga tersedia.",
+      "reason": "Ukuran saja tidak menetapkan orientasi awal. Orientasi eksplisit diperlukan agar klaim putaran seperempat untuk menyelaraskan arah panjang tidak bergantung gambar yang tidak tersedia."
+    },
+    {
+      "question_code": "AI-20261130-SD-1478",
+      "field": "stimulus",
+      "before": "Bayangan benda pada layar dibuat oleh sinar sejajar. Sumbu tabung tegak lurus alasnya. Sebuah bola dan tabung sama-sama dapat disinari dari arah berbeda.",
+      "after": "Bayangan benda pada layar dibuat oleh sinar sejajar. Dalam semua pengamatan pada soal ini, layar tegak lurus arah sinar. Tabung yang digunakan adalah tabung lingkaran tegak, dengan sumbu tegak lurus alasnya. Sebuah bola dan tabung dapat disinari dari arah berbeda.",
+      "reason": "Tanpa menetapkan orientasi layar untuk semua opsi, proyeksi tabung sepanjang sumbu pada layar miring dapat elips, bukan lingkaran. Asumsi layar normal dan tabung lingkaran tegak dibuat eksplisit."
+    },
+    {
+      "question_code": "AI-20261130-SD-1569",
+      "field": "options",
+      "before": [
+        "Median data adalah 2",
+        "Modus data adalah 7",
+        "Jumlah data adalah 15",
+        "Rata-rata data adalah 5"
+      ],
+      "after": [
+        "Median data adalah 2",
+        "Modus data adalah 7",
+        "Jumlah seluruh nilai data adalah 15",
+        "Rata-rata data adalah 5"
+      ],
+      "reason": "Jumlah data lazim berarti banyak entri (5), tetapi maksud opsi adalah penjumlahan nilai (15). Redaksi diperjelas tanpa mengganti kunci."
+    },
+    {
+      "question_code": "AI-20261130-SD-1585",
+      "field": "options",
+      "before": [
+        "Banyak data 9",
+        "Median 7",
+        "Modus 7",
+        "Jumlah nilai 28"
+      ],
+      "after": [
+        "Banyak data 9",
+        "Median 7",
+        "Modus 7",
+        "Jumlah seluruh nilai data 28"
+      ],
+      "reason": "Membedakan banyak entri 9 dengan jumlah nilai tertimbang61; opsi D tetap salah tetapi tidak rancu antara banyak data dan total nilai."
+    },
+    {
+      "question_code": "AI-20261130-SD-1595",
+      "field": "pertanyaan",
+      "before": "Nilai x yang memenuhi adalah ....",
+      "after": "Di antara pilihan berikut, nilai x yang memenuhi kedua syarat adalah ....",
+      "reason": "Dalam domain0 sampai10 terdapat dua solusi,8 dan10; hanya8 tersedia pada opsi. Menegaskan pemilihan di antara opsi mencegah kesan x unik di seluruh domain."
+    },
+    {
+      "question_code": "AI-20261130-SD-1595",
+      "field": "pembahasan",
+      "before": "x=8 memberi urutan 4,5,5,7,8,9, median 6 dan hanya 5 berfrekuensi dua. x=7 atau 9 menciptakan modus lain, sedangkan x=5 memberi median 5.",
+      "after": "Di antara pilihan yang tersedia, x=8 memberi urutan 4,5,5,7,8,9, median (5+7)/2=6 dan modus tunggal 5. x=7 atau 9 menciptakan modus seri, sedangkan x=5 memberi median 5. Dalam seluruh domain bilangan bulat 0 sampai 10, x=10 juga memenuhi, tetapi tidak tersedia sebagai pilihan.",
+      "reason": "Mencatat seluruh solusi domain, bukan menyalin klaim seolah hanya8 mungkin."
+    },
+    {
+      "question_code": "AI-20261130-SD-1595",
+      "field": "check",
+      "before": "x8:median(5+7)/2=6;f5=2, lainnya1. x7 atau9 seri modus; x5 median5.",
+      "after": "Solusi seluruh domain x∈{8,10}; solusi di antara opsi hanya C (x=8). x=7 atau9 membuat modus seri, x=5 median5.",
+      "reason": "Cek sebelumnya tidak mencantumkan solusi lain dalam domain."
+    }
+  ],
+  "limits": [
+    "Tidak ada telaah guru yang diklaim",
+    "Validasi struktur bukan bukti semua kunci benar secara matematis"
+  ],
+  "bytes": 618550,
+  "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+  "http": {
+    "url": "http://localhost:3000/downloads/bank-soal-sd-matematika-520-20261130-audited.xlsx",
+    "status": 200,
+    "bytes": 618550,
+    "sha256": "fb7bc4389f6ef9f446582aa0d147d2b80dcc7efa0c01cf06f028f16941fb7c47",
+    "byte_identical": true,
+    "server_restarted": false
+  },
+  "overall": "PASS",
+  "content_audit": {
+    "summary": {
+      "total_items": 520,
+      "option_reviews": 2080,
+      "corrected_items": 24,
+      "unchanged_items": 496,
+      "changed_keys": 0,
+      "editorial_notes": 1,
+      "group_counts": [
+        120,
+        120,
+        120,
+        160
+      ],
+      "correction_records": 27
+    },
+    "source_consistency_items": 520,
+    "sha256": "2c8bce6371c1802d00b31f6914e000438a8faa2f4b46bd9834950585d8157479"
+  },
+  "old_workbook_unchanged": true
+}

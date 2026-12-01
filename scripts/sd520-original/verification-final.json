@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "workbook_rows_compared": 520,
+  "audit_rows": 520,
+  "option_reviews": 2080,
+  "correction_rows": 89,
+  "revised_codes": [
+    1099,
+    1179,
+    1228,
+    1353,
+    1369,
+    1428,
+    1464,
+    1560,
+    1583,
+    1597
+  ],
+  "resolved_pairs": 9,
+  "category_2B2S": "PASS seluruh kategori",
+  "new_key_checks": "PASS; derivasi per opsi, numerik, enumerasi kendala1597, BFS kerangka1464",
+  "old_workbook_unchanged": true,
+  "http": {
+    "status": 200,
+    "bytes": 649249,
+    "byte_identical": true,
+    "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b"
+  },
+  "roundtrip": {
+    "status": "PASS",
+    "sheets": [
+      "SOAL",
+      "REFERENSI",
+      "PETUNJUK",
+      "RINGKASAN",
+      "AUDIT",
+      "KOREKSI",
+      "SEMANTIK"
+    ],
+    "cells": 16748,
+    "comparison": "Seluruh nilai sel, tipe nilai, baris, kolom, dan nama sheet sama setelah baca ulang; bukan perbandingan style."
+  }
+}
