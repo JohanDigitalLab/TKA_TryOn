@@ -11,6 +11,7 @@ import PortalHeader from "@/components/portal-header";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 
 import { getSubjectSessionConflict, getSubjectSessionError } from "@/lib/student/subject-session";
+import { requireSafeCbtSession } from "@/lib/student/safe-cbt-session";
 
 const levelLabels = {
   sd: "SD / MI - Kelas 6",
@@ -125,6 +126,7 @@ function MissionsForm({ params }) {
       return;
     }
     if (!data?.attempt_id) throw new Error("Sesi latihan tidak tersedia.");
+    const safeSession = await requireSafeCbtSession(supabase, data);
     const grade =
       level === "smp" ? 9 : level === "sma" ? 12 : 6;
 
@@ -144,7 +146,7 @@ function MissionsForm({ params }) {
       activityType: "latihan",
 
       adaptiveExercise: true,
-      exerciseAttemptId: data.attempt_id,
+      exerciseAttemptId: safeSession.attempt_id,
 
       questionCount: Number(questionCount),
       duration: null,

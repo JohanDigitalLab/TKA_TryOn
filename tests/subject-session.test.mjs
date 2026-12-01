@@ -47,7 +47,9 @@ test('SQL retains unique indexes, serializes starts and guards same-type resume 
   for (const name of ['migration-start-tka-tryout.sql', 'migration-start-student-exercise.sql']) {
     const sql = await read(name);
     assert.match(sql, /private.subject_session_conflict\(u,g,subj\)/);
-    assert.match(sql, /AND NOT private.is_game_exam_attempt\(id\)/);
+    const executableSql = sql.replace(/--[^\n]*/g, '');
+    assert.match(executableSql, /AND NOT private.is_game_exam_attempt\(id\)/);
+    assert.match(executableSql, /IF private.is_game_exam_attempt\(a.id\) THEN RAISE EXCEPTION/);
     assert.match(sql, /learning:user:/);
     assert.doesNotMatch(sql, /Finish or resume/);
   }

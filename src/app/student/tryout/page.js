@@ -11,6 +11,7 @@ import PortalHeader from "@/components/portal-header";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 
 import { getSubjectSessionConflict, getSubjectSessionError } from "@/lib/student/subject-session";
+import { requireSafeCbtSession } from "@/lib/student/safe-cbt-session";
 
 const levelLabels = {
   sd: "SD / MI - Kelas 6",
@@ -122,7 +123,8 @@ function MissionsForm({ params }) {
         return;
       }
       if (!data?.attempt_id) throw new Error("Server tidak mengembalikan sesi tryout.");
-      router.push(`/student/challenge?attemptId=${encodeURIComponent(data.attempt_id)}`);
+      const safeSession = await requireSafeCbtSession(supabase, data);
+      router.push(`/student/challenge?attemptId=${encodeURIComponent(safeSession.attempt_id)}`);
       // Reset guard setelah navigasi agar tombol tidak tetap disabled
       // saat halaman dikembalikan lewat tombol back.
       startingRef.current = false;

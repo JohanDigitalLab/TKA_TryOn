@@ -126,6 +126,8 @@ test('subject start RPCs execute safely with the legacy unique subject index', {
         await db.query('UPDATE exam_attempts SET started_at=clock_timestamp() WHERE id=$1', [id]);
         for (const run of [start, exercise]) assert.equal((await run()).reason, 'GAME_SESSION_ACTIVE');
         assert.equal(await status(id), 'IN_PROGRESS');
+        const directResume = type === 'TRYOUT' ? 'resume_tka_tryout' : 'resume_student_exercise';
+        await assert.rejects(call(`SELECT public.${directResume}($1) result`, [id]), /game-specific/);
         await assert.rejects(call('SELECT public.resume_exam_attempt($1) result', [id]), /Use (BossFight|VirtualPet|MapAdventure)/);
         await finish();
       }

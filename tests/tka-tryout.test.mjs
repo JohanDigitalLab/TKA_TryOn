@@ -58,7 +58,9 @@ test('frontend starts server attempt with synchronous duplicate guard and recove
   assert.match(frontend, /if \(startingRef\.current\) return/);
   assert.match(frontend, /supabase\.rpc\("start_tka_tryout"/);
   assert.match(frontend, /p_tka_code: selectedConfiguration\.tka_code/);
-  assert.match(frontend, /challenge\?attemptId=\$\{encodeURIComponent\(data\.attempt_id\)\}/);
+  assert.match(frontend, /const safeSession = await requireSafeCbtSession\(supabase, data\)/);
+  assert.match(frontend, /challenge\?attemptId=\$\{encodeURIComponent\(safeSession\.attempt_id\)\}/);
+  assert.ok(frontend.indexOf('await requireSafeCbtSession(supabase, data)') < frontend.indexOf('router.push('));
   assert.match(frontend, /disabled=\{!isReady \|\| starting\}/);
   assert.doesNotMatch(frontend, /sessionStorage/);
 });

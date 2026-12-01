@@ -13,6 +13,7 @@ BEGIN
   SELECT * INTO a FROM public.exam_attempts
   WHERE id=p_attempt_id AND user_id=u AND tka_code IS NOT NULL AND attempt_type='TRYOUT' FOR UPDATE;
   IF NOT FOUND THEN RAISE EXCEPTION 'Tryout unavailable' USING ERRCODE='42501'; END IF;
+  IF private.is_game_exam_attempt(a.id) THEN RAISE EXCEPTION 'Use the game-specific RPC' USING ERRCODE='42501'; END IF;
   IF a.attempt_status<>'IN_PROGRESS' THEN RAISE EXCEPTION 'Tryout is not active'; END IF;
   SELECT coalesce(jsonb_agg(jsonb_build_object(
     'question_id',q.id,'question_version_id',v.id,'question_order',aq.question_order,
@@ -60,8 +61,7 @@ BEGIN
   SELECT id INTO aid FROM public.exam_attempts WHERE user_id=u AND tka_code=cfg.tka_code
     AND attempt_type='TRYOUT' AND attempt_status='IN_PROGRESS'
     AND clock_timestamp()<started_at+duration_minutes*interval '1 minute'
-    -- no need to check so throughly. just use attempt_type
-    -- AND NOT private.is_game_exam_attempt(id)
+    AND NOT private.is_game_exam_attempt(id)
     ORDER BY started_at DESC,id LIMIT 1 FOR UPDATE;
   IF aid IS NOT NULL THEN RETURN public.resume_tka_tryout(aid)||jsonb_build_object('resumed',true); END IF;
   -- Respect the installed entitlement policy; stage 9 intentionally removes subscription gates.

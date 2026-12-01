@@ -13,6 +13,7 @@ BEGIN
   SELECT * INTO a FROM public.exam_attempts
   WHERE id=p_attempt_id AND user_id=u AND attempt_type IN('EXERCISE','ASSIGNMENT') FOR UPDATE;
   IF NOT FOUND THEN RAISE EXCEPTION 'Practice session unavailable' USING ERRCODE='42501'; END IF;
+  IF private.is_game_exam_attempt(a.id) THEN RAISE EXCEPTION 'Use the game-specific RPC' USING ERRCODE='42501'; END IF;
   IF a.attempt_status<>'IN_PROGRESS' THEN RAISE EXCEPTION 'Practice session is not active'; END IF;
   SELECT coalesce(jsonb_agg(jsonb_build_object(
     'question_id',q.id,'question_version_id',v.id,'question_order',aq.question_order,
@@ -243,8 +244,7 @@ BEGIN
   PERFORM pg_advisory_xact_lock(hashtextextended('learning:user:'||u::text,0));
   SELECT id INTO aid FROM public.exam_attempts WHERE user_id=u AND grade=g AND subject_name=subj
     AND attempt_type='EXERCISE' AND attempt_status='IN_PROGRESS'
-    -- no need to check so throughly. just use attempt_type
-    -- AND NOT private.is_game_exam_attempt(id)
+    AND NOT private.is_game_exam_attempt(id)
     ORDER BY started_at DESC,id LIMIT 1 FOR UPDATE;
   IF aid IS NOT NULL THEN RETURN public.resume_student_exercise(aid)||jsonb_build_object('resumed',true); END IF;
   conflict:=private.subject_session_conflict(u,g,subj);

@@ -8,6 +8,7 @@ import { formatTime, getExamConfig, normalizeSubjects, normalizeGrade, normalize
 import { supabase } from "@/lib/supabase";
 import { QuestionNavigation, QuestionReviewList, RenderAnswer } from "@/components/student/question-review";
 import { getSubjectSessionConflict } from "@/lib/student/subject-session";
+import { requireSafeCbtSession } from "@/lib/student/safe-cbt-session";
 
 // =====================================================
 // HELPER
@@ -154,7 +155,7 @@ function ChallengeContent() {
           : currentConfig.exerciseAttemptId
             ? "resume_student_exercise"
             : "start_student_exercise";
-      const { data, error: rpcError } = await supabase.rpc(
+      const { data: candidate, error: rpcError } = await supabase.rpc(
         rpcName,
         assignmentId
           ? { p_assignment_id: assignmentId }
@@ -167,8 +168,9 @@ function ChallengeContent() {
       );
 
       if (rpcError) throw rpcError;
-      const conflict = getSubjectSessionConflict(data);
+      const conflict = getSubjectSessionConflict(candidate);
       if (conflict) throw new Error(conflict.message);
+      const data = await requireSafeCbtSession(supabase, candidate);
 
       if (
         !data?.attempt_id ||

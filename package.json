@@ -7,7 +7,7 @@
     "dev": "next dev",
     "prebuild": "npm run test:release",
     "build": "next build",
-    "test:release": "node --test tests/production-release.test.mjs tests/theme-switcher.test.mjs tests/tqbs-import.test.mjs",
+    "test:release": "node --test tests/production-release.test.mjs tests/theme-switcher.test.mjs tests/tqbs-import.test.mjs tests/safe-cbt-session.test.mjs tests/subject-session.test.mjs",
     "start": "next start",
     "lint": "eslint",
     "test": "node --test tests/**/*.test.mjs"
