@@ -46,6 +46,29 @@ test('filter catalog tidak berasal dari halaman aktif dan halaman usang dibatasi
   assert.match(source, /setSearch\(event.target.value\); setPage\(0\)/);
 });
 
+test('query daftar ringan tanpa mengurangi data editor dan detail metadata', () => {
+  const listSelect = source.match(/const QUESTION_LIST_SELECT = `([\s\S]*?)`;/)?.[1];
+  const detailSelect = source.match(/const QUESTION_SELECT = `([\s\S]*?)`;/)?.[1];
+  assert.ok(listSelect);
+  assert.ok(detailSelect);
+  assert.match(source, /\.select\(QUESTION_LIST_SELECT, \{ count: "exact" \}\)/);
+  assert.match(source, /\.select\(QUESTION_SELECT\)\.eq\("id", questionId\)/);
+  for (const field of ['question_code', 'theme', 'topic', 'question_text', 'version_number', 'version_status']) {
+    assert.ok(listSelect.includes(field), field);
+  }
+  for (const field of ['question_stimuli', 'question_options', 'question_category_items', 'explanation', 'clue', 'estimate_minutes']) {
+    assert.ok(!listSelect.includes(field), `daftar tidak memuat ${field}`);
+    assert.ok(detailSelect.includes(field), `detail mempertahankan ${field}`);
+  }
+});
+
+test('badge peran admin mempertahankan desain terbaru dan penanda dekoratif aksesibel', () => {
+  assert.match(source, /border-slate-600\/70 bg-slate-800\/70/);
+  assert.match(source, /bg-sky-400" aria-hidden="true"/);
+  assert.match(source, /<span>\{userRole\}<\/span>/);
+  assert.doesNotMatch(source, /^(?:<{7}|={7}|>{7})/m);
+});
+
 test('kondisi daftar dan scroll disimpan per tab tanpa menyimpan isi soal', () => {
   assert.match(source, /sessionStorage.getItem\(LIST_STATE_KEY\)/);
   assert.match(source, /sessionStorage.setItem\(LIST_STATE_KEY/);

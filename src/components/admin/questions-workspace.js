@@ -581,10 +581,10 @@ export default function QuestionsWorkspace({ questionId = null }) {
       const to = from + pageSize - 1;
 
       let query = supabase
-  .from("questions")
-  .select(QUESTION_LIST_SELECT, { count: "exact" })
-  .order("created_at", { ascending: false })
-  .range(from, to);
+        .from("questions")
+        .select(QUESTION_LIST_SELECT, { count: "exact" })
+        .order("created_at", { ascending: false })
+        .range(from, to);
 
       if (filterLevel !== "ALL") {
         query = query.eq("education_level_id", filterLevel);
