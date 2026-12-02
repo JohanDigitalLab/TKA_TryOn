@@ -20,7 +20,6 @@ import {
 import {
   buildAnswer,
   mapadventureReviewRecords,
-  questionSecondsLeft,
   safeMaterialUrl,
   STAGES,
   TOOLS,
@@ -302,39 +301,8 @@ function Quiz({ session, game }) {
   const visibleOptions = (q?.options || []).filter(
     (option) => !effects.eliminated?.includes(option.option_code),
   );
-  const [seconds, setSeconds] = useState(() => questionSecondsLeft(session));
-  const timeoutBusy = useRef(false);
-  const timeoutSent = useRef(null);
-  const timed =
-    session.stage !== "practice" && !!q && !!session.deadline_at && !feedback;
-  const { busy, run } = game;
-  useEffect(() => {
-    if (!timed) return;
-    const receivedAt = session.clock_received_at ?? performance.now();
-    const key = `${session.attempt_id}:${q.id}`;
-    const tick = () => {
-      const left = questionSecondsLeft(session, performance.now() - receivedAt);
-      setSeconds(left);
-      if (
-        left === 0 &&
-        !busy &&
-        !timeoutBusy.current &&
-        timeoutSent.current !== key
-      ) {
-        timeoutBusy.current = true;
-        timeoutSent.current = key;
-        void run("timeout", {
-          attempt_id: session.attempt_id,
-          question_id: q.id,
-        }).finally(() => {
-          timeoutBusy.current = false;
-        });
-      }
-    };
-    const interval = setInterval(tick, 200);
-    return () => clearInterval(interval);
-  }, [session, q, timed, busy, run]);
-  const expired = timed && seconds === 0;
+  // Seluruh tahap MapAdventure (practice, sidequest, gatekeeper) tidak memiliki timer.
+  const timed = false;
   async function answer() {
     try {
       const answer_payload = buildAnswer(q, draft, effects);
@@ -355,21 +323,6 @@ function Quiz({ session, game }) {
       closeOnBackdrop
       bodyClass="pt-1! px-5! pb-5! sm:pt-1! sm:px-7! sm:pb-7!"
     >
-        {timed && (
-          <div className="mb-4">
-            <div role="progressbar" aria-label="Sisa waktu soal"
-              aria-valuemin={0} aria-valuemax={Math.max(1, Number(q?.estimate_minutes || 2) * 60)}
-              aria-valuenow={Math.min(seconds ?? 0, Math.max(1, Number(q?.estimate_minutes || 2) * 60))}
-              aria-valuetext={`${seconds ?? 0} detik`}
-              className="h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
-              <div className="h-full rounded-full bg-indigo-500 transition-[width] duration-200 motion-reduce:transition-none"
-                style={{ width: `${Math.min(100, Math.max(0, (seconds ?? 0) / Math.max(1, Number(q?.estimate_minutes || 2) * 60) * 100))}%` }} />
-            </div>
-            <span role="timer" aria-label="Sisa waktu soal" className="mt-1 block text-right text-xs text-slate-500">
-              {Math.floor((seconds ?? 0) / 60)}:{String((seconds ?? 0) % 60).padStart(2, "0")}
-            </span>
-          </div>
-        )}
       {q && (
         <>
           {q.stimulus && (
@@ -395,7 +348,7 @@ function Quiz({ session, game }) {
           <h3 className="mb-5 whitespace-pre-wrap text-lg font-bold">
             {q.text}
           </h3>
-          <fieldset disabled={game.busy || expired || readOnly} className="space-y-3">
+          <fieldset disabled={game.busy || readOnly} className="space-y-3">
             <legend className="sr-only">Jawaban soal</legend>
             <BossFightChoices
               question={{
@@ -412,7 +365,7 @@ function Quiz({ session, game }) {
                 answerDraft.option_codes?.includes(option.option_code),
               )}
               categories={answerDraft.category_answers || {}}
-              disabled={game.busy || expired || readOnly}
+              disabled={game.busy || readOnly}
               onSelect={(i) => {
                 const code = visibleOptions[i].option_code;
                 setDraft((previous) => ({
@@ -474,7 +427,6 @@ function Quiz({ session, game }) {
                         aria-describedby={`map-tool-${tool.id}`}
                         disabled={
                           game.busy ||
-                          expired ||
                           (tool.timedOnly && !timed) ||
                           used ||
                           !(game.state.inventory[tool.id] > 0) ||
@@ -516,35 +468,17 @@ function Quiz({ session, game }) {
             {game.error || game.notice}
           </p>
         )}
-        {(feedback || expired) && (
+        {feedback && (
           <p
             role="status"
-            className={`rounded-xl p-3 text-sm font-bold ${feedback?.correct ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}`}
+            className={`rounded-xl p-3 text-sm font-bold ${feedback.correct ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}`}
           >
-            {feedback ? (
-              <>
-                {feedback.correct
-                  ? "Jawaban benar!"
-                  : feedback.is_timeout
-                    ? "Waktu habis. Jawaban dicatat salah."
-                    : "Jawaban salah. Tetap semangat!"}{" "}
-                Jawaban sudah dikunci.
-              </>
-            ) : (
-              <>
-                Waktu habis. Pilihan dikunci; menunggu konfirmasi server.{" "}
-                {!game.busy && (
-                  <button
-                    className="underline"
-                    onClick={() =>
-                      game.run("bootstrap", { attempt_id: session.attempt_id })
-                    }
-                  >
-                    Periksa status tersimpan
-                  </button>
-                )}
-              </>
-            )}
+            {feedback.correct
+              ? "Jawaban benar!"
+              : feedback.is_timeout
+                ? "Waktu habis. Jawaban dicatat salah."
+                : "Jawaban salah. Tetap semangat!"}{" "}
+            Jawaban sudah dikunci.
           </p>
         )}
         <nav
@@ -553,7 +487,7 @@ function Quiz({ session, game }) {
         >
           <button
             className={`${button} px-3! sm:px-5!`}
-            disabled={game.busy || !q || expired || readOnly}
+            disabled={game.busy || !q || readOnly}
             onClick={answer}
           >
             {game.busy ? (
@@ -742,7 +676,14 @@ function TopicTrail({ node, game }) {
   async function activate(stage) {
     if (stage === "material") return game.run("material", { nodeId: node.id });
     if (stage === "mysterychest") return game.openGachaChest(node.id);
-    const unfinished = game.state.sessions?.some((session) => session.nodeId === node.id && session.stage === stage);
+    const attemptId = node[`${stage}_attempt_id`];
+    const unfinished =
+      Boolean(attemptId) &&
+      game.state.sessions?.some(
+        (session) =>
+          session.attempt_id === attemptId ||
+          (session.nodeId === node.id && session.stage === stage),
+      );
     if (node[`${stage}_status`] === "COMPLETED" && !unfinished) {
       setReplayStage(stage);
       return;
@@ -758,7 +699,10 @@ function TopicTrail({ node, game }) {
             <button className="rounded-2xl border px-5 py-3 font-bold" disabled={game.busy}
               onClick={async () => {
                 const attemptId = node[`${replayStage}_attempt_id`];
-                if (!attemptId) return game.reportError("Hasil attempt saat ini belum tersedia. Muat ulang peta.");
+                if (!attemptId) {
+                  setReplayStage(null);
+                  return game.reportError("Hasil attempt terakhir belum tersedia.");
+                }
                 const saved = await game.run("bootstrap", { attempt_id: attemptId });
                 if (saved) setReplayStage(null);
               }}>Tidak, tampilkan hasil</button>

@@ -86,15 +86,14 @@ test("quiz navigates bounded cursor independently of answered count with immutab
   assert.doesNotMatch(quiz, /hasNext = session.answered|!feedback.*game.run\("next"/);
   assert.match(quiz, /const answerDraft = readOnly \? session.answer_payload \|\| \{\} : draft/);
   assert.match(quiz, /categories=\{answerDraft.category_answers \|\| \{\}\}/);
-  assert.match(quiz, /disabled=\{game.busy \|\| expired \|\| readOnly\}/);
-  assert.match(quiz, /const timed =[\s\S]{0,140}&& !feedback/);
+  assert.match(quiz, /disabled=\{game.busy \|\| readOnly\}/);
+  assert.match(quiz, /const timed = false/);
   assert.match(quiz, /const allHandled = session.total > 0 && session.answered === session.total/);
   assert.match(quiz, /\{hasNext \? \([\s\S]*?\)\s*:\s*\([\s\S]*?game\.run\("complete_node"/);
   assert.equal((quiz.match(/game.run\("complete_node"/g) || []).length, 1);
-  assert.match(quiz, /game.run\("bootstrap", \{ attempt_id: session.attempt_id \}\)/);
-  assert.match(quiz, /disabled=\{game.busy \|\| !q \|\| expired \|\| readOnly\}/);
-  assert.ok(quiz.indexOf('{!readOnly && <>') < quiz.indexOf('{visibleTools.length > 0'));
-  assert.ok(quiz.indexOf('{!readOnly && <>') < quiz.indexOf('onClick={answer}'));
+  assert.match(quiz, /disabled=\{game.busy \|\| !q \|\| readOnly\}/);
+  assert.ok(quiz.indexOf('{!readOnly && (') < quiz.indexOf('{visibleTools.length > 0'));
+  assert.ok(quiz.indexOf('{!readOnly && (') < quiz.indexOf('onClick={answer}'));
 });
 
 test("subject selection and stage starts no longer depend on global session conflicts", () => {

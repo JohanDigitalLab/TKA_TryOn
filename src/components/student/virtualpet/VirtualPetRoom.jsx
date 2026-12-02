@@ -1169,7 +1169,7 @@ export default function VirtualPetRoom() {
                 <div className="flex items-center gap-3 pr-9">
                   <BookOpen className="shrink-0 text-[var(--green)]" size={30} aria-hidden="true" />
                   <h2 id="quiz-title" className="min-w-0 text-xl font-bold">
-                    Belajar untuk sahabatmu
+                    Belajar dengan sahabatmu
                   </h2>
                 </div>
                 <p className="mt-3 text-sm leading-relaxed vp-muted">Mata pelajaran dipilih secara acak sesuai jenjangmu, tanpa timer. Hadiah diberikan jika minimal 80% benar. Sesi yang belum selesai akan dilanjutkan saat kamu memilih mode tersebut kembali.</p>

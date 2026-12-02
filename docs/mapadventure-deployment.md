@@ -1,5 +1,22 @@
 # MapAdventure: deployment dan kontrak integrasi
 
+## Penghapusan timer seluruh node dan algoritma Re-Attempt — 2026-11-30
+
+1. **Timer Jawaban (Tanpa Timer di Semua Tahap)**:
+   - Node **Practice** (`practice`), **SideQuest** (`sidequest`), dan **GateKeeper** (`gatekeeper`) kini seluruhnya **tidak memiliki timer**.
+   - `private.mapadventure_timer` tidak lagi membuat `deadline_at` maupun mengeksekusi kedaluwarsa per soal; `deadline_at` dan `remaining_seconds` pada proyeksi `session` selalu `NULL`.
+   - UI `Quiz` tidak lagi merender progress bar waktu maupun penghitung mundur.
+   - Tool **Freeze Time (`freezetime`)** tetap dipertahankan pada tabel inventori (`map_adventure_tools`), Tas Alat, serta hadiah Peti Misteri, namun **dinonaktifkan pemakaiannya di semua soal** (tombol disabled di UI dan request `use_tool` dengan `freezetime` ditolak server tanpa mengurangi stok).
+
+2. **Algoritma Re-Attempt (`Practice`, `SideQuest`, `GateKeeper`)**:
+   - Selama status node `!= LOCKED`, klik pada node `Practice`, `SideQuest`, atau `GateKeeper` mengikuti aturan berikut:
+     1. `status = UNLOCKED` dan `attempt_id` kosong (`NULL`): memulai attempt baru dan menyimpan `attempt_id` ke `map_adventure_topics.practice_attempt_id` / `sidequest_attempt_id` / `gatekeeper_attempt_id`.
+     2. `status = UNLOCKED` dan `attempt_id` terisi: memeriksa status `attempt_id`. Bila belum selesai (`IN_PROGRESS` / `result IS NULL`), sesi di-resume. Bila sudah selesai dan lulus (`passed = true`), status tahap diperbarui menjadi `COMPLETED`; bila attempt sebelumnya gagal (`passed = false`), dibuat attempt baru dan pointer diperbarui.
+     3. `status = COMPLETED` dan (`attempt_id` kosong atau `attempt_id` sudah selesai): menampilkan dialog konfirmasi mulai ulang (*"Kamu sudah melewati ini. Mau explore lagi?"*). Jika **Iya**, membuat attempt baru dan mengganti pointer `practice_attempt_id` / `sidequest_attempt_id` / `gatekeeper_attempt_id` dengan nilai baru. Jika **Tidak**, menampilkan hasil dari attempt terakhir.
+     4. `status = COMPLETED` dan `attempt_id` terisi serta belum selesai: langsung me-resume sesi tersebut tanpa dialog konfirmasi.
+     5. Setiap kali attempt selesai (`complete_node`), satu baris dicatat ke `public.map_adventure_logs` dengan `node_type` bernilai `'PRACTICE' | 'SIDEQUEST' | 'GATEKEEPER'` beserta `stars` percobaan.
+     6. Re-attempt atas `GATEKEEPER` (maupun tahap `COMPLETED` lainnya) **tidak menghasilkan peti baru** dan tidak memberi poin/XP ulang; hanya mengupdate `stars` (jika bintang meningkat).
+
 ## Penghapusan SecondChance dan Ganti soal — 2026-11-29
 
 Tool **SecondChance** dan **Ganti soal (skipreplace)** dihentikan. Kuis tidak lagi dapat membuka ulang jawaban yang sudah terkunci, dan tidak ada soal pengganti di luar urutan slot aktif. Tool yang tetap tersedia: **Clue, 50 : 50, Freeze Time**.

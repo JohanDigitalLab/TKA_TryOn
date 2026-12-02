@@ -50,10 +50,9 @@ export function openGachaChest(request, nodeId, chestTier) {
   return request("gacha", { nodeId, ...(chestTier === undefined ? {} : { chestTier }) });
 }
 
-// Use a monotonic local clock anchored to the server's remaining time. Device wall-clock
-// changes cannot add time. SQL still makes the authoritative expiry decision.
+// Practice, SideQuest, and GateKeeper are all untimed; returns null for every MapAdventure stage.
 export function questionSecondsLeft(session, elapsedMs = 0) {
-  if (session?.feedback || session?.stage === "practice" || !session?.deadline_at) return null;
+  if (session?.feedback || ["practice", "sidequest", "gatekeeper"].includes(session?.stage) || !session?.deadline_at) return null;
   const remaining = Number.isFinite(session.remaining_seconds) ? session.remaining_seconds :
     (Date.parse(session.deadline_at) - Date.parse(session.server_now)) / 1000;
   return Math.max(0, Math.ceil(remaining - Math.max(0, elapsedMs) / 1000));

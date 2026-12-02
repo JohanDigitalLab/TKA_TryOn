@@ -56,7 +56,8 @@ function safeError(error) {
     "Node locked or already completed": "Tahap terkunci atau sudah selesai. Muat ulang peta.",
     "Tool already used on question": "Alat ini sudah digunakan. Muat ulang sesi untuk melihat efeknya.",
     "Practice is untimed; freezetime unavailable": "Latihan tanpa batas waktu; Freeze Time tidak dikurangi.",
-    "Current question has not expired": "Waktu server belum habis. Muat ulang sesi untuk menyelaraskan timer.",
+    "All MapAdventure stages are untimed; freezetime unavailable": "Soal MapAdventure tanpa batas waktu; Freeze Time dinonaktifkan dan tidak dikurangi.",
+    "Current question has not expired": "Soal ini tidak memiliki batas waktu atau belum kedaluwarsa.",
   };
   return known[error?.message] || "MapAdventure belum dapat menjalankan perintah. Muat ulang data lalu coba lagi.";
 }

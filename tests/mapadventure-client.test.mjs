@@ -177,12 +177,12 @@ test('stage selection copy distinguishes sidequest priority and medium-only gate
   assert.equal(STAGES.find(s => s.id === 'sidequest').selection, '5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit.');
   assert.equal(STAGES.find(s => s.id === 'gatekeeper').selection, '5 soal hanya SEDANG. Tidak beralih ke MUDAH atau SUSAH/SULIT bila bank kurang.');
 });
-test('server-anchored countdown ignores device clock, clamps expiry and leaves practice untimed', () => {
+test('all MapAdventure stages (practice, sidequest, gatekeeper) are untimed and return null countdown', () => {
  const s={stage:'sidequest',deadline_at:'2026-01-01T00:02:00Z',server_now:'2026-01-01T00:00:00Z',remaining_seconds:120};
- assert.equal(questionSecondsLeft(s),120); assert.equal(questionSecondsLeft(s,30000),90);
- assert.equal(questionSecondsLeft(s,120000),0); assert.equal(questionSecondsLeft(s,999999),0);
- assert.equal(questionSecondsLeft({...s,stage:'practice'}),null);
- assert.equal(questionSecondsLeft({...s,remaining_seconds:undefined},60000),60);
+ for (const stage of ['practice','sidequest','gatekeeper']) {
+  assert.equal(questionSecondsLeft({...s,stage}),null);
+  assert.equal(questionSecondsLeft({...s,stage},30000),null);
+ }
 });
 test('lost timeout response reconciles advance and never times out next question on replay', async () => {
  const advanced={...active,session:{...active.session,question:{id:user}}};
@@ -257,12 +257,8 @@ test('UI integration contract: no demo bank/local progression, reading gate, act
   assert.doesNotMatch(map, /Math\.random|localStorage|setProgress|answer_keys/);
   for (const expected of ['state.subjects.map', 'state.wallet.points', 'state.status.stars', 'result.points', 'game.reward.tools', 'session.answered', 'effects.clue', 'effects.eliminated']) assert.ok(ui.includes(expected), expected);
   assert.doesNotMatch(ui, /secondchance|skipreplace|retried|retryFeedback/);
-  assert.match(ui, /session.stage !== "practice"/);
-  assert.match(ui, /role="timer"/);
-  assert.match(ui, /questionSecondsLeft\(session, performance.now\(\) - receivedAt\)/);
-  assert.match(ui, /timeoutBusy.current/);
-  assert.match(ui, /timeoutSent.current !== key/);
-  assert.match(ui, /void run\("timeout", \{\s*attempt_id: session\.attempt_id,\s*question_id: q\.id,?\s*\}\s*\)/);
+  assert.doesNotMatch(ui, /role="timer"|role="progressbar"/);
+  assert.match(ui, /const timed = false/);
   assert.match(ui, /tool.timedOnly && !timed/);
   assert.match(hook, /timeout: timeoutMapadventure/);
   assert.match(ui, /scrollHeight <= element.clientHeight/);

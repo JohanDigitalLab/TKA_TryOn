@@ -309,42 +309,29 @@ DROP TRIGGER IF EXISTS mapadventure_guard ON public.exam_attempt_answers;
 CREATE TRIGGER mapadventure_guard BEFORE INSERT OR UPDATE OR DELETE ON public.exam_attempt_answers FOR EACH ROW EXECUTE FUNCTION private.mapadventure_guard_exam();
 REVOKE TRUNCATE ON public.exam_attempts,public.exam_attempt_questions,public.exam_attempt_answers FROM PUBLIC,anon,authenticated;
 
--- Canonical per-question clock; caller timestamps are never accepted.
+-- All MapAdventure stages (practice, sidequest, gatekeeper) are untimed.
+-- Slot cursor and per-question effects stay authoritative in question_ledger without deadlines.
 CREATE OR REPLACE FUNCTION private.mapadventure_timer(p_attempt uuid) RETURNS void
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
-DECLARE s private.mapadventure_sessions%ROWTYPE; i integer; minutes numeric; entry jsonb; rec jsonb; deadline timestamptz; started timestamptz;
+DECLARE s private.mapadventure_sessions%ROWTYPE; i integer; entry jsonb; rec jsonb;
 BEGIN
  SELECT * INTO s FROM private.mapadventure_sessions WHERE attempt_id=p_attempt AND user_id=auth.uid() FOR UPDATE;
  IF NOT FOUND OR s.result IS NOT NULL THEN RETURN; END IF;
  i:=coalesce(s.question_index,least(jsonb_array_length(s.pool)-1,jsonb_array_length(s.records)-CASE WHEN s.feedback IS NULL THEN 0 ELSE 1 END));
  i:=greatest(0,i);
- entry:=coalesce(s.question_ledger->i::text,'{}');
- -- First access adopts legacy deadline/effects; deployment itself starts no clocks.
+ entry:=(coalesce(s.question_ledger->i::text,'{}')-'deadline_at'-'started_at');
  IF s.question_index IS NULL THEN
   entry:=entry||jsonb_build_object('effects',s.effects);
-  IF s.question_deadline_at IS NOT NULL THEN entry:=entry||jsonb_build_object('deadline_at',s.question_deadline_at,'started_at',s.question_deadline_at-greatest(1.0/60,coalesce((s.pool->i->>'estimate_minutes')::numeric,2))*interval '60 seconds'); END IF;
  END IF;
  SELECT value INTO rec FROM jsonb_array_elements(s.records) WHERE value->>'question_id'=s.pool->i->>'id';
- deadline:=(entry->>'deadline_at')::timestamptz;
- started:=(entry->>'started_at')::timestamptz;
  -- Old snapshots did not carry estimates. Resolve their frozen version once, safely.
  SELECT coalesce(jsonb_agg(CASE WHEN x ? 'estimate_minutes' THEN x ELSE
   x||jsonb_build_object('estimate_minutes',coalesce((SELECT v.estimate_minutes FROM public.question_versions v WHERE v.id=(x->>'version')::uuid),2)) END ORDER BY ord),'[]')
  INTO s.pool FROM jsonb_array_elements(s.pool) WITH ORDINALITY e(x,ord);
- IF rec IS NULL AND s.stage<>'practice' AND deadline IS NULL THEN
-  minutes:=greatest(1.0/60,coalesce((s.pool->i->>'estimate_minutes')::numeric,2));
-  started:=clock_timestamp(); deadline:=started+minutes*interval '60 seconds';
-  entry:=entry||jsonb_build_object('started_at',started,'deadline_at',deadline);
- END IF;
- -- Expire only the selected/read question, lazily and exactly once. Never the attempt.
- IF rec IS NULL AND deadline<=clock_timestamp() AND s.stage<>'practice' THEN
-  rec:=jsonb_build_object('question_id',s.pool->i->>'id','answer_payload','{}'::jsonb,'correct',false,'is_timeout',true);
-  UPDATE private.mapadventure_sessions SET records=records||jsonb_build_array(rec) WHERE attempt_id=p_attempt;
- END IF;
  UPDATE private.mapadventure_sessions SET pool=s.pool,question_index=i,
   question_ledger=jsonb_set(s.question_ledger,ARRAY[i::text],entry),
-  question_deadline_at=deadline,effects=coalesce(entry->'effects','{}'),
-  feedback=CASE WHEN rec IS NOT NULL THEN jsonb_build_object('question_id',rec->>'question_id','accepted',true,'retry',false,'correct',rec->'correct','is_timeout',rec->'is_timeout') ELSE NULL END
+  question_deadline_at=NULL,effects=coalesce(entry->'effects','{}'),
+  feedback=CASE WHEN rec IS NOT NULL THEN jsonb_build_object('question_id',rec->>'question_id','accepted',true,'retry',false,'correct',rec->'correct','is_timeout',coalesce(rec->'is_timeout','false'::jsonb)) ELSE NULL END
  WHERE attempt_id=p_attempt;
 END $$;
 
@@ -362,8 +349,8 @@ BEGIN
   active:=jsonb_build_object('attempt_id',s.attempt_id,'nodeId',s.node_id,'stage',s.stage,'index',idx,'total',jsonb_array_length(s.pool),
    'question',(q-'answer_keys'-'clue'-'explanation')||jsonb_build_object('has_clue',nullif(btrim(q->>'clue'),'') IS NOT NULL),'tools',s.tools,'effects',s.effects,'answered',jsonb_array_length(s.records),
    'answer_payload',(SELECT value->'answer_payload' FROM jsonb_array_elements(s.records) WHERE value->>'question_id'=q->>'id'),
-   'feedback',s.feedback,'deadline_at',s.question_deadline_at,'server_now',clock_timestamp(),
-   'remaining_seconds',CASE WHEN s.question_deadline_at IS NOT NULL THEN greatest(0,extract(epoch FROM s.question_deadline_at-clock_timestamp())) ELSE NULL END);
+   'feedback',s.feedback,'deadline_at',NULL,'server_now',clock_timestamp(),
+   'remaining_seconds',NULL);
  END IF;
  RETURN jsonb_build_object('settings',cfg,'education_level',lvl,'subject_code',sc,
   'subjects',(SELECT coalesce(jsonb_agg(jsonb_build_object('name',name,'subject_code',subject_code) ORDER BY name),'[]') FROM public.subjects WHERE lower(education_level_id)=lvl AND is_active),
@@ -387,7 +374,7 @@ CREATE OR REPLACE FUNCTION public.mapadventure(p_action text,p_payload jsonb DEF
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE u uuid:=auth.uid(); lvl text; sc text; cfg jsonb; n public.map_adventure_topics%ROWTYPE; s private.mapadventure_sessions%ROWTYPE;
  aid uuid; pointer uuid; v_pool jsonb; q jsonb; a jsonb; r jsonb; v_answers jsonb; v_submit jsonb; effect jsonb; tool text; stage text; idx integer; total integer; correct integer; stars integer; pts integer; xp integer;
- ok boolean; passed boolean; token uuid; tier text; draw double precision; amount integer; rewards jsonb; eliminated jsonb; price integer; timed_out boolean; nickname text;
+ ok boolean; passed boolean; token uuid; tier text; draw double precision; amount integer; rewards jsonb; eliminated jsonb; price integer; nickname text;
 BEGIN
  IF u IS NULL OR NOT EXISTS(SELECT 1 FROM public.profiles p JOIN auth.users au ON au.id=p.id WHERE p.id=u AND upper(btrim(p.account_type))='STUDENT' AND p.account_status='active'
  AND au.email_confirmed_at IS NOT NULL AND au.deleted_at IS NULL AND (au.banned_until IS NULL OR au.banned_until<=now())) THEN
@@ -523,23 +510,19 @@ BEGIN
     RETURN private.mapadventure_state(aid)||jsonb_build_object('answer',s.feedback);
    END IF;
   END IF;
-  timed_out:=s.stage<>'practice' AND s.question_deadline_at<=clock_timestamp();
-  IF p_action='timeout' AND NOT coalesce(timed_out,false) THEN RAISE EXCEPTION 'Current question has not expired' USING ERRCODE='22023'; END IF;
-  IF p_action IN('answer','timeout') OR (p_action='use_tool' AND timed_out AND s.feedback IS NULL) THEN
-   IF timed_out THEN a:='{}'; ok:=false;
-   ELSE a:=p_payload->'answer_payload'; ok:=private.virtualpet_grade(q,a); END IF;
+  IF p_action='timeout' THEN RAISE EXCEPTION 'Current question has not expired' USING ERRCODE='22023'; END IF;
+  IF p_action='answer' THEN
+   a:=p_payload->'answer_payload'; ok:=private.virtualpet_grade(q,a);
    IF EXISTS(SELECT 1 FROM jsonb_array_elements_text(coalesce(s.effects->'eliminated','[]')) e JOIN jsonb_array_elements_text(coalesce(a->'option_codes','[]')) c ON c=e) THEN RAISE EXCEPTION 'Eliminated option cannot be selected'; END IF;
-   effect:=jsonb_build_object('question_id',q->>'id','accepted',true,'retry',false,'correct',ok,'is_timeout',coalesce(timed_out,false));
-   UPDATE private.mapadventure_sessions SET records=records||jsonb_build_array(jsonb_build_object('question_id',q->>'id','answer_payload',a,'correct',ok,'is_timeout',coalesce(timed_out,false))),effects='{}',feedback=effect WHERE attempt_id=aid;
+   effect:=jsonb_build_object('question_id',q->>'id','accepted',true,'retry',false,'correct',ok,'is_timeout',false);
+   UPDATE private.mapadventure_sessions SET records=records||jsonb_build_array(jsonb_build_object('question_id',q->>'id','answer_payload',a,'correct',ok,'is_timeout',false)),effects='{}',feedback=effect WHERE attempt_id=aid;
    RETURN private.mapadventure_state(aid)||jsonb_build_object('answer',effect);
   ELSIF p_action='use_tool' THEN
-   tool:=p_payload->>'tool'; -- whitelist already enforced above; legacy inventory rows stay preserved.
+   tool:=p_payload->>'tool'; -- whitelist already enforced above; inventory rows stay preserved.
+   IF tool='freezetime' THEN RAISE EXCEPTION 'All MapAdventure stages are untimed; freezetime unavailable'; END IF;
    IF EXISTS(SELECT 1 FROM jsonb_array_elements(s.tools) x WHERE (x->>'question_id'=q->>'id' OR (x->>'question_index')::integer=idx) AND x->>'tool'=tool) THEN RAISE EXCEPTION 'Tool already used on question'; END IF;
-   IF tool='freezetime' AND s.stage='practice' THEN RAISE EXCEPTION 'Practice is untimed; freezetime unavailable'; END IF;
    effect:='{}';
-   IF tool='freezetime' THEN
-    UPDATE private.mapadventure_sessions SET question_ledger=jsonb_set(question_ledger,ARRAY[idx::text,'deadline_at'],to_jsonb(question_deadline_at+interval '30 seconds')),question_deadline_at=question_deadline_at+interval '30 seconds' WHERE attempt_id=aid;
-   ELSIF tool='clue' THEN
+   IF tool='clue' THEN
     IF nullif(btrim(q->>'clue'),'') IS NULL THEN RAISE EXCEPTION 'No clue available'; END IF;
     effect:=jsonb_build_object('clue',q->>'clue');
    ELSIF tool='fiftyfifty' THEN
@@ -550,7 +533,7 @@ BEGIN
    END IF;
    PERFORM 1 FROM public.map_adventure_tools WHERE user_id=u FOR UPDATE;
    IF (SELECT (to_jsonb(t)->>tool)::integer FROM public.map_adventure_tools t WHERE user_id=u)<=0 THEN RAISE EXCEPTION 'Tool inventory empty'; END IF;
-   UPDATE public.map_adventure_tools SET freezetime=freezetime-CASE WHEN tool='freezetime' THEN 1 ELSE 0 END,clue=clue-CASE WHEN tool='clue' THEN 1 ELSE 0 END,fiftyfifty=fiftyfifty-CASE WHEN tool='fiftyfifty' THEN 1 ELSE 0 END WHERE user_id=u;
+   UPDATE public.map_adventure_tools SET clue=clue-CASE WHEN tool='clue' THEN 1 ELSE 0 END,fiftyfifty=fiftyfifty-CASE WHEN tool='fiftyfifty' THEN 1 ELSE 0 END WHERE user_id=u;
    UPDATE private.mapadventure_sessions SET question_ledger=jsonb_set(question_ledger,ARRAY[idx::text,'effects'],effects||effect),tools=tools||jsonb_build_array(jsonb_build_object('tool',tool,'question_id',q->>'id','question_index',idx)),effects=effects||effect WHERE attempt_id=aid;
    RETURN private.mapadventure_state(aid);
   ELSE

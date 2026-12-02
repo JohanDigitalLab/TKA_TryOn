@@ -6,9 +6,11 @@ import { createMapadventureClient } from '../src/lib/student/mapadventure-client
 const ui = readFileSync(new URL('../src/components/student/mapadventure/MapAdventure.jsx', import.meta.url), 'utf8');
 const quiz = ui.slice(ui.indexOf('function Quiz('), ui.indexOf('function AdventureResult('));
 
-test('completed trail confirms replay while unfinished sessions resume directly', () => {
+test('completed trail confirms replay for empty or finished attempt_id while unfinished sessions resume directly', () => {
   const trail = ui.slice(ui.indexOf('function TopicTrail('), ui.indexOf('export default function MapAdventure('));
   assert.match(trail, /Kamu sudah melewati ini\. Mau explore lagi\?/);
+  assert.match(trail, /const attemptId = node\[`\$\{stage\}_attempt_id`\]/);
+  assert.match(trail, /Boolean\(attemptId\)/);
   assert.match(trail, /COMPLETED[\s\S]{0,40}!unfinished/);
   assert.match(trail, /game.run\("bootstrap", \{ attempt_id: attemptId \}\)/);
   assert.doesNotMatch(trail, /replay: (true|false)/);
@@ -20,21 +22,20 @@ test('modal header and bag balance stay outside the scrolling body', () => {
   assert.match(modal, /flex-col overflow-hidden/);
   assert.match(modal, /header className="flex shrink-0/);
   assert.ok(modal.indexOf('{headerBadge}') < modal.indexOf('overflow-y-auto'));
-  assert.match(ui, /title="Tas Alat"[\s\S]{0,24}headerBadge=/);
+  assert.match(ui, /title="Tas Alat"[\s\S]{0,48}headerBadge=/);
 });
 
-test('quiz has two-line attempt header without removing the question timer', () => {
+test('quiz has two-line attempt header without any question timer across all stages', () => {
   assert.match(quiz, /Soal \$\{session.index \+ 1\}\/\$\{session.total\}/);
-  assert.match(quiz, /role="progressbar"/);
+  assert.doesNotMatch(quiz, /role="progressbar"|role="timer"/);
+  assert.match(quiz, /const timed = false/);
   assert.match(ui, /hideHeader=\{reviewing\}/);
   assert.match(ui, /flex flex-col gap-3 sm:flex-row sm:justify-end/);
   assert.match(quiz, /subtitle=\{STAGES.find/);
-  assert.match(quiz, /role="timer" aria-label="Sisa waktu soal"/);
-  assert.match(quiz, /questionSecondsLeft\(session, performance.now\(\) - receivedAt\)/);
 });
 
 test('tool badges expose icon and stock only with keyboard accessible tooltip', () => {
-  assert.match(quiz, /tabIndex=\{0\}[\s\S]{0,24}aria-label=\{description\}/);
+  assert.match(quiz, /tabIndex=\{0\}[\s\S]{0,48}aria-label=\{description\}/);
   assert.match(quiz, /aria-describedby=\{`map-tool-\$\{tool\.id\}`\}/);
   assert.match(quiz, /role="tooltip"/);
   assert.match(quiz, /group-hover:block group-focus-within:block/);
@@ -42,13 +43,12 @@ test('tool badges expose icon and stock only with keyboard accessible tooltip', 
 });
 
 test('inline feedback precedes one-row controls with submit left and navigation right', () => {
-  const status = quiz.indexOf('{(feedback || expired)');
-  const nav = quiz.search(/<nav[\s\S]{0,40}aria-label="Navigasi soal"/);
+  const status = quiz.indexOf('{feedback && (');
+  const nav = quiz.search(/<nav[\s\S]{0,60}aria-label="Navigasi soal"/);
   assert.ok(status > 0 && nav > 0, 'feedback block and nav both found');
   assert.ok(status < nav, 'feedback rendered before the control row');
   assert.ok(status > quiz.indexOf('<BossFightChoices'));
   assert.match(quiz.slice(status, nav), /Jawaban sudah dikunci/);
-  assert.match(quiz.slice(status, nav), /menunggu konfirmasi server/);
   const row = quiz.slice(nav, quiz.indexOf('</nav>', nav));
   assert.match(row, /flex flex-nowrap items-center gap-2/);
   const submit = row.indexOf('onClick={answer}');
@@ -59,7 +59,7 @@ test('inline feedback precedes one-row controls with submit left and navigation 
   assert.match(row, /className="ml-auto flex flex-nowrap items-center gap-2"/);
   assert.match(row, /sm:hidden">Jawab/);
   assert.match(row, /hidden sm:inline">Kirim Jawaban/);
-  assert.match(row, /disabled=\{game\.busy \|\| !q \|\| expired \|\| readOnly\}/);
+  assert.match(row, /disabled=\{game\.busy \|\| !q \|\| readOnly\}/);
   assert.match(ui, /const message = game\.quizOpen \? "" : game\.error \|\| game\.notice/);
 });
 
