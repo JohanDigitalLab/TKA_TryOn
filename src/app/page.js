@@ -164,7 +164,7 @@ export default function HomeNewPage() {
             ✦ Belajar nggak harus boring
           </div>
           <h1 className="max-w-3xl text-5xl font-black leading-[.95] tracking-[-.06em] sm:text-7xl lg:text-8xl">
-            Ready to <span className="text-cyan-300">level up</span> your TKA?
+            Sudah <span className="text-cyan-300">siap</span> ikut TKA?
           </h1>
           <p className="theme-muted mt-7 max-w-xl text-base leading-7 sm:text-lg">
             Platform latihan dan simulasi TKA yang bikin kamu lebih siap, lebih
@@ -293,7 +293,7 @@ export default function HomeNewPage() {
           {[
             { title: "Boss Fight", tag: "MAIN CHARACTER ENERGY", emoji: "🐲", accent: "⚔️", label: "Kalahkan boss. Menangkan progres.", text: "Ubah soal jadi jurus andalan. Jawab tantangan, hadapi boss, dan buktikan skill-mu!", color: "bg-[#ffc4e6]", shape: "rounded-[3rem_1.5rem_4rem_1.5rem] md:-rotate-2", scene: "bg-[#bda6ff]", badge: "BOSS LEVEL", meter: "w-2/3", route: "/student/fightboss" },
             { title: "Sahabat Virtual", tag: "YOUR NEW STUDY BESTIE", emoji: "🐣", accent: "💖", label: "Rawat bestie. Upgrade diri.", text: "Teman kecil, motivasi besar. Belajar bareng binatang kesayangan dan temani dia tumbuh!", color: "bg-[#d9ff83]", shape: "rounded-[4rem_4rem_1.5rem_3rem] md:translate-y-6 md:rotate-2", scene: "bg-[#a9e7b7]", badge: "BESTIE MODE", meter: "w-4/5", route: "/student/virtualpet" },
-            { title: "Petualangan Peta", tag: "GO EXPLORE, GO GROW", emoji: "🏝️", accent: "🧭", label: "Buka peta. Temukan potensimu.", text: "Jelajahi pulau, tuntaskan misi. Tiap langkah adalah bukti pemahaman materi kamu!", color: "bg-[#a6eaff]", shape: "rounded-[1.5rem_4rem_2rem_4rem] md:-rotate-1", scene: "bg-[#76ccdf]", badge: "KOTAK MISTERI", meter: "w-1/2", route: "/student/mapadventure" },
+            { title: "Petualangan Peta", tag: "GO EXPLORE, GO GROW", emoji: "🏝️", accent: "🧭", label: "Buka peta. Buktikan kemampuanmu.", text: "Jelajahi pulau, tuntaskan misi. Tiap langkah adalah bukti pemahaman materi kamu!", color: "bg-[#a6eaff]", shape: "rounded-[1.5rem_4rem_2rem_4rem] md:-rotate-1", scene: "bg-[#76ccdf]", badge: "KOTAK MISTERI", meter: "w-1/2", route: "/student/mapadventure" },
           ].map((game) => (
             <button key={game.title} type="button" onClick={() => openGame(game.route)} aria-label={`Main ${game.title}`} className={`group relative flex flex-col border-2 border-[#17152e] p-6 text-left text-[#17152e] shadow-[6px_7px_0_#17152e] transition-transform duration-200 hover:-translate-y-2 focus-visible:outline-4 focus-visible:outline-offset-8 focus-visible:outline-violet-500 motion-reduce:transform-none ${game.color} ${game.shape}`}>
               <div className="flex items-center justify-between gap-2">
