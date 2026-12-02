@@ -1,3 +1,11 @@
+// Resolve live PvP labels without rewriting authoritative session/history snapshots.
+export function bossfightDisplayNames(settings, profileName, savedNames = {}) {
+  const pvp = settings.IS_PVP === '1';
+  const p1 = savedNames.P1_NAME ?? settings.P1_NAME;
+  const p2 = savedNames.P2_NAME ?? settings.P2_NAME;
+  return [pvp ? p1?.trim() || profileName : profileName, p2?.trim() || 'Player2'];
+}
+
 export function categoryOptions(items = []) {
   return [...new Set(items.flatMap(item => [item.category_label, ...(item.category_options || [])])
     .filter(Boolean).flatMap(label => label.split(/\s*[/|;]\s*/)).map(label => label.trim()).filter(Boolean))];

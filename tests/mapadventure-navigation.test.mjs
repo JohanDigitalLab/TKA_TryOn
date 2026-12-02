@@ -72,7 +72,7 @@ test("notifications outside quiz use a dismissible popup while quiz validation s
   assert.match(page, /element.showModal\(\)/);
   assert.match(page, /data-map-notification[\s\S]{0,60}aria-labelledby/);
   assert.match(page, /onCancel=\{\(event\) => \{\s*event\.preventDefault\(\);\s*game\.closeFeedback\(\);\s*\}\}/);
-  assert.match(page, /game.reportError\(error.message\)/);
+  assert.match(page, /game.reportError\("Draft belum terkonfirmasi/);
   assert.match(hook, /const closeFeedback = useCallback/);
   assert.match(hook, /const reportError = useCallback/);
 });
@@ -87,13 +87,14 @@ test("quiz navigates bounded cursor independently of answered count with immutab
   assert.match(quiz, /const answerDraft = readOnly \? session.answer_payload \|\| \{\} : draft/);
   assert.match(quiz, /categories=\{answerDraft.category_answers \|\| \{\}\}/);
   assert.match(quiz, /disabled=\{game.busy \|\| readOnly\}/);
-  assert.match(quiz, /const timed = false/);
-  assert.match(quiz, /const allHandled = session.total > 0 && session.answered === session.total/);
+  assert.match(quiz, /const timed = !!session.deadline_at/);
+  assert.doesNotMatch(quiz, /allHandled/);
   assert.match(quiz, /\{hasNext \? \([\s\S]*?\)\s*:\s*\([\s\S]*?game\.run\("complete_node"/);
   assert.equal((quiz.match(/game.run\("complete_node"/g) || []).length, 1);
-  assert.match(quiz, /disabled=\{game.busy \|\| !q \|\| readOnly\}/);
+  assert.match(quiz, /unsaved && !readOnly/);
   assert.ok(quiz.indexOf('{!readOnly && (') < quiz.indexOf('{visibleTools.length > 0'));
-  assert.ok(quiz.indexOf('{!readOnly && (') < quiz.indexOf('onClick={answer}'));
+  assert.doesNotMatch(quiz, /Kirim Jawaban|onClick=\{answer\}/);
+  assert.match(quiz, /game.run\("answer"/);
 });
 
 test("subject selection and stage starts no longer depend on global session conflicts", () => {

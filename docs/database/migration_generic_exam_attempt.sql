@@ -2,6 +2,8 @@
 -- Semua migration lain DILARANG mendefinisikan ulang submit_exam_attempt,
 -- save_exam_answer, dan resume_exam_attempt. Jika perlu perubahan (mis. filter
 -- tambahan), edit hanya di berkas ini, lalu jalankan ulang melalui Supabase SQL Editor.
+-- Pengecualian rollout additive: migration-submit-attempt-counters.sql memuat salinan
+-- submit identik (dijaga tes parity), bukan sumber kanonik baru. Lihat SUBMIT_COUNTERS.md.
 -- Ketiga fungsi TIDAK di-rename; filter sesi gamification ditambahkan inline di body asli.
 -- Dispatch memakai fungsi spesifik yang sudah publik:
 -- public.submit_exercise_attempt / public.save_exercise_answer /
@@ -21,6 +23,8 @@ DECLARE
   u uuid := auth.uid();
   kind text;
   v_flag boolean;
+  v_owner uuid;
+  v_result jsonb;
 BEGIN
   IF u IS NULL THEN RAISE EXCEPTION 'Authentication required' USING ERRCODE='42501'; END IF;
   IF to_regclass('private.mapadventure_sessions') IS NOT NULL THEN
@@ -38,7 +42,7 @@ BEGIN
       INTO v_flag USING p_attempt_id;
     IF v_flag THEN RAISE EXCEPTION 'Use BossFight endpoint' USING ERRCODE='42501'; END IF;
   END IF;
-  SELECT attempt_type INTO kind FROM public.exam_attempts WHERE id=p_attempt_id AND user_id=u FOR UPDATE;
+  SELECT attempt_type,user_id INTO kind,v_owner FROM public.exam_attempts WHERE id=p_attempt_id AND user_id=u FOR UPDATE;
   IF NOT FOUND THEN RAISE EXCEPTION 'Attempt unavailable' USING ERRCODE='42501'; END IF;
   -- Tag gamification adalah pagar terakhir: sesi privat yang hilang tidak boleh
   -- membuat attempt game bisa disubmit lewat jalur generik.

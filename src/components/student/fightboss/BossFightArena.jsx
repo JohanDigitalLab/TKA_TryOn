@@ -1,7 +1,7 @@
 "use client";
 import "./fightboss.css";
 import { supabase } from "@/lib/supabase";
-import { createBossfightClient, answerPayload } from "@/lib/student/bossfight-client";
+import { createBossfightClient, answerPayload, bossfightDisplayNames } from "@/lib/student/bossfight-client";
 import { BossFightChoices, BossFightReview } from "./BossFightQuestions";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import { useTheme } from "@/components/theme-provider";
@@ -363,6 +363,8 @@ export default function BossFightArena() {
     if (error) throw error;
     return data.session?.access_token;
   })(payload), []);
+  // Latest persisted names are presentation-only; session settings remain immutable.
+  const displayNamesRef = useRef({});
   const profileNameRef = useRef("Player 1");
   function applySettings(settings, playerName) {
     if (playerName?.trim()) profileNameRef.current = playerName.trim();
@@ -370,7 +372,7 @@ export default function BossFightArena() {
     setMatchMode(settings.IS_PVP === "1" ? "pvp" : "system");
     setBattleMode(!settings.FIGHT_MODE || settings.FIGHT_MODE === "Fight to Death" ? "death" : "limited");
     setMaxQuestions(Number(settings.MAX_QUESTIONS || 5));
-    setNames([settings.IS_PVP === "1" ? settings.P1_NAME?.trim() || profileNameRef.current : profileNameRef.current, settings.P2_NAME || "Player2"]);
+    setNames(bossfightDisplayNames(settings, profileNameRef.current, displayNamesRef.current));
   }
   async function run(operation) {
     retryRef.current = operation;
@@ -399,6 +401,7 @@ export default function BossFightArena() {
     const operation = async () => {
       const data = await request();
       if (!alive) return;
+      displayNamesRef.current = data.settings;
       applySettings(data.settings, data.player_name);
       setTip(data.settings.SHOW_TIPS === "1" ? data.tip : null);
     };
@@ -606,9 +609,13 @@ export default function BossFightArena() {
     if (busy || error) return;
     await run(async () => {
       const data = await request({action: "settings", settings: patch});
-      if (!session || serverResult) applySettings(data.settings, data.player_name);
+      const nameEdit = Object.hasOwn(patch, "P1_NAME") || Object.hasOwn(patch, "P2_NAME");
+      if (nameEdit) {
+        displayNamesRef.current = data.settings;
+        setNames(bossfightDisplayNames(session?.settings || data.settings, profileNameRef.current, displayNamesRef.current));
+      } else if (!session || serverResult) applySettings(data.settings, data.player_name);
       setSettingsOpen(false); setEditing(null);
-      setNotice("Pengaturan disimpan untuk sesi berikutnya; sesi aktif tidak direset.");
+      setNotice(nameEdit ? "Nama pemain disimpan dan diperbarui." : "Pengaturan disimpan untuk sesi berikutnya; sesi aktif tidak direset.");
     });
   }
   const powerButtons = [
@@ -629,7 +636,7 @@ export default function BossFightArena() {
           <DashboardBreadcrumb current="Boss Fight" />
           {busy && <div role="status" aria-live="polite" className="pointer-events-none fixed right-4 top-4 z-[110] flex max-w-[calc(100vw-2rem)] items-center gap-3 rounded-2xl border border-emerald-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 shadow-lg dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"><span aria-hidden="true" className="h-4 w-4 shrink-0 animate-spin rounded-full border-2 border-emerald-200 border-t-emerald-600 motion-reduce:animate-none" />Memuat BossFight…</div>}
           {error && <div role="alert" className="my-4 rounded-xl border border-rose-400 p-4">{error}<button className="ml-3 underline" disabled={busy} onClick={() => retryRef.current && run(retryRef.current)}>Coba lagi</button></div>}
-          {tip && <Popup title="Tips BossFight" onClose={() => { if (!busy) { if (hideTips) void run(async () => { await request({action: "settings", settings: {SHOW_TIPS: "0"}}); setTip(null); }); else setTip(null); } }}><div className="p-5"><p>{tip.message}</p><label className="mt-4 block"><input type="checkbox" checked={hideTips} onChange={e => setHideTips(e.target.checked)} /> Jangan tampilkan lagi</label></div></Popup>}
+          {tip && <Popup title="Tips" onClose={() => { if (!busy) { if (hideTips) void run(async () => { await request({action: "settings", settings: {SHOW_TIPS: "0"}}); setTip(null); }); else setTip(null); } }}><div className="p-5"><p>{tip.message}</p><label className="mt-4 block"><input type="checkbox" checked={hideTips} onChange={e => setHideTips(e.target.checked)} /> Jangan tampilkan lagi</label></div></Popup>}
           <header className="mb-8 flex items-center justify-between gap-3">
             <div className="flex items-center gap-3">
               <span className="rounded-2xl bg-emerald-500 p-2.5 text-white shadow-lg shadow-emerald-500/20">

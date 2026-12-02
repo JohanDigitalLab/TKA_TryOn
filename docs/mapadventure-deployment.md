@@ -1,5 +1,26 @@
 # MapAdventure: deployment dan kontrak integrasi
 
+## Kontrak aktif: draft editable dan deadline server — 2026-12-02
+
+Bagian ini menggantikan ketentuan historis **tanpa timer** dan **jawaban langsung final** di bawah.
+
+- Semua tahap kuis memiliki deadline per soal sejak kunjungan pertama, berdasarkan estimasi menit yang dibekukan pada pool (fallback dua menit, minimum satu detik). Deadline dan efek tersimpan di ledger privat; navigasi, reload, dan pergantian sesi tidak memperpanjangnya. Soal belum dikunjungi belum mulai waktunya.
+- Pilihan disimpan otomatis ke server sebagai draft dan boleh diganti/dikosongkan sebelum deadline. Tidak ada tombol Kirim Jawaban. Browser menahan navigasi internal ketika penyimpanan belum terkonfirmasi dan memberi peringatan sebelum reload.
+- Server mengunci seluruh slot yang telah kedaluwarsa pada akses sesi berikutnya. Draft lengkap tetap dinilai saat penyelesaian; kosong atau kategori parsial yang kedaluwarsa menjadi timeout terminal, salah, dan tidak menghambat penyelesaian.
+- Tidak ada correctness atau kunci jawaban pada respons draft/timeout/sesi aktif. Penilaian dan penulisan hasil ujian dilakukan hanya ketika seluruh soal lengkap atau terminal. Tombol Selesaikan sesi pada soal terakhir meminta validasi server; soal pertama yang belum lengkap dibuka dengan pemberitahuan.
+- Freeze Time kembali aktif: menambah deadline slot 30 detik, maksimal sekali per soal dan mendebit inventori secara transaksional. Tidak dapat membuka soal kedaluwarsa.
+- Respons penyimpanan yang hilang direkonsiliasi dengan sesi server, bukan mengirim ulang draft lama secara buta.
+
+### Deployment wajib (belum dijalankan terhadap database live)
+
+Terapkan ulang [migrasi MapAdventure lokal](database/migration-mapadventure.sql) melalui prosedur deployment yang berwenang setelah dependensi migrasi bersama/VirtualPet yang sudah ada. Deploy kode server dan UI yang sesuai dalam jendela rilis yang sama; klien lama mempunyai kontrak berbeda. Tidak perlu reset progres, hapus attempt, atau menjalankan reset destruktif untuk pembaruan ini. Ambil backup dan uji dahulu di staging.
+
+Pool/record/ledger sesi yang ada dipertahankan. Slot tanpa deadline memperoleh deadline saat pertama diakses setelah pembaruan; deadline ledger yang sudah ada tetap berlaku. Timeout historis tetap terkunci. Hasil attempt yang telah selesai tetap immutable. Estimasi pool lama yang belum tersimpan diisi dari versi soal saat upgrade akses (fallback dua menit).
+
+Verifikasi staging: ubah/hapus draft untuk ketiga tipe soal; reload dan kembali ke soal; lewatkan deadline dengan soal kosong/parsial/lengkap; pastikan finish mengarahkan soal belum lengkap dan menerima timeout kosong; cek review, reward idempoten, serta debit Freeze Time satu kali. Pengujian SQL otomatis memakai PostgreSQL disposable, bukan database produksi.
+
+## Catatan historis (bukan kontrak timer aktif)
+
 ## Penghapusan timer seluruh node dan algoritma Re-Attempt — 2026-11-30
 
 1. **Timer Jawaban (Tanpa Timer di Semua Tahap)**:

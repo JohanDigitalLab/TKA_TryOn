@@ -43,7 +43,7 @@ test('dashboard memakai RPC riwayat terbaru tanpa mengubah batas', async () => {
   const source = await read('src/app/student/page.js');
   assert.match(source, /supabase\.rpc\("get_student_history", \{ p_limit: 5 \}\)/);
   assert.match(source, /supabase\.rpc\("get_student_history", \{ p_limit: 0 \}\)/);
-  assert.match(source, /supabase\.rpc\(\s*"get_student_history",\s*\{\s*p_limit: nextShowAll \? 0 : 5,/);
+  assert.match(source, /supabase\.rpc\(\s*"get_student_history",\s*\{\s*p_limit: nextShowAll \? HISTORY_ALL_LIMIT : 5,/);
   // Dua panggilan awal (5 terakhir + semua untuk badge) ditambah toggle riwayat.
   assert.equal((source.match(/"get_student_history"/g) || []).length, 3);
   assert.doesNotMatch(source, /get_student_dashboard_history/);

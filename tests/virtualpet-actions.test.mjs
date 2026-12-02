@@ -55,7 +55,8 @@ test('bounded payloads reject unknown fields, token/score/reward and malformed a
   }
   assert.equal(validPayload('finish', { attempt_id: user, answers: answers.slice(0, 5) }), true);
   assert.equal(validPayload('finish', { attempt_id: user, answers: answers.slice(0, 3) }), true);
-  assert.equal(validPayload('finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { option_codes: [] } })) }), true);
+  assert.equal(validPayload('finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { option_codes: [] } })) }), false);
+  assert.equal(validPayload('finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { category_answers: {} } })) }), false);
   assert.equal(validPayload('finish', { attempt_id: user, answers: answers.map(a => ({ ...a, answer_payload: { category_answers: { 1: 'Benar', 2: 'Salah' } } })) }), true);
 });
 test('RPC errors and thrown auth failures are sanitized; question shortage remains actionable', async () => {

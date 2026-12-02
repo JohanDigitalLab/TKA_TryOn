@@ -1,3 +1,4 @@
+import TryoutAccessGuard from "@/components/student/tryout-access-guard";
 import BossFightArena from "@/components/student/fightboss/BossFightArena";
 import GameHeader from "@/components/student/game-header";
 
@@ -8,11 +9,13 @@ export const metadata = {
 
 export default function FightBossPage() {
   return (
-    <div className="flex min-h-dvh flex-col">
-      <GameHeader />
-      <div className="flex-1">
-        <BossFightArena />
+    <TryoutAccessGuard feature="GAMIFICATION">
+      <div className="flex min-h-dvh flex-col">
+        <GameHeader />
+        <div className="flex-1">
+          <BossFightArena />
+        </div>
       </div>
-    </div>
+    </TryoutAccessGuard>
   );
 }

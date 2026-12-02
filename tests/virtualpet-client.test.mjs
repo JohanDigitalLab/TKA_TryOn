@@ -98,20 +98,20 @@ const questions = [
   { id: 'multi', type: 'PGK_MA', options: [{ option_code: 'A' }, { option_code: 'B' }] },
   { id: 'category', type: 'PGK_KATEGORI', category_items: [{ item_number: 1, category_label: 'Benar / Salah' }, { item_number: 2, category_label: 'Ya/Tidak' }] },
 ];
-test('exact finish answer forms support all types, empty MA and per-item slash categories', () => {
-  const drafts = { single: { option_codes: ['B'] }, category: { category_answers: { 1: 'Benar', 2: 'Tidak' } } };
+test('exact finish answer forms support all types, complete MA and per-item slash categories', () => {
+  const drafts = { single: { option_codes: ['B'] }, multi: { option_codes: ['A'] }, category: { category_answers: { 1: 'Benar', 2: 'Tidak' } } };
   const result = buildAnswers({ questions }, drafts);
   assert.deepEqual(result, [
     { question_id: 'single', answer_payload: { option_codes: ['B'] } },
-    { question_id: 'multi', answer_payload: { option_codes: [] } },
+    { question_id: 'multi', answer_payload: { option_codes: ['A'] } },
     { question_id: 'category', answer_payload: { category_answers: { 1: 'Benar', 2: 'Tidak' } } },
   ]);
   assert.deepEqual(categoryLabels(questions[2].category_items[0]), ['Benar', 'Salah']);
-  assert.throws(() => buildAnswers({ questions }, {}), /pilihan tunggal/);
-  assert.throws(() => buildAnswers({ questions }, { single: drafts.single, category: { category_answers: { 1: 'Benar' } } }), /seluruh kategori/);
+  assert.throws(() => buildAnswers({ questions }, {}), /soal 1, 2, 3/);
+  assert.throws(() => buildAnswers({ questions }, { single: drafts.single, category: { category_answers: { 1: 'Benar' } } }), /soal 2, 3/);
   drafts.single.option_codes.push('A'); assert.deepEqual(result[0].answer_payload.option_codes, ['B']);
 });
-test('immediate grading supports exact single/multi sets and case-insensitive categories', () => {
+test('post-finish review grading supports exact single/multi sets and case-insensitive categories', () => {
   const single = { type: 'PG_TUNGGAL', answer_keys: { option_codes: ['B'] } };
   assert.equal(gradeVirtualpetAnswer(single, { option_codes: ['B'] }), true);
   assert.equal(gradeVirtualpetAnswer(single, { option_codes: ['A'] }), false);
@@ -153,9 +153,9 @@ test('UI source contract: server-only state/rewards, retry gate, ordered one-sho
   assert.match(quiz, /gradeVirtualpetAnswer/);
   assert.match(quiz, /disabled=\{frozen\}/);
   assert.match(quiz, /last \? <button/);
-  assert.match(quiz, /Kirim Jawaban/);
+  assert.doesNotMatch(quiz, /Kirim Jawaban|allConfirmed|setConfirmed|Jawaban benar!|Jawaban salah/);
   assert.doesNotMatch(quiz, /Konfirmasi Jawaban/);
-  assert.match(quiz, /className="sm:hidden">Jawab/);
+  assert.match(room, /onNotify=\{notify\}/);
   assert.match(quiz, /className="sm:hidden">Selesai/);
   assert.match(room, /aria-label="Reward yang didapat"/);
   assert.match(room, /pet.hydration === 0 \|\| pet.hunger === 0/);

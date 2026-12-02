@@ -27,8 +27,8 @@ test('modal header and bag balance stay outside the scrolling body', () => {
 
 test('quiz has two-line attempt header without any question timer across all stages', () => {
   assert.match(quiz, /Soal \$\{session.index \+ 1\}\/\$\{session.total\}/);
-  assert.doesNotMatch(quiz, /role="progressbar"|role="timer"/);
-  assert.match(quiz, /const timed = false/);
+  assert.match(quiz, /role="timer"/);
+  assert.match(quiz, /const timed = !!session.deadline_at/);
   assert.match(ui, /hideHeader=\{reviewing\}/);
   assert.match(ui, /flex flex-col gap-3 sm:flex-row sm:justify-end/);
   assert.match(quiz, /subtitle=\{STAGES.find/);
@@ -43,23 +43,20 @@ test('tool badges expose icon and stock only with keyboard accessible tooltip', 
 });
 
 test('inline feedback precedes one-row controls with submit left and navigation right', () => {
-  const status = quiz.indexOf('{feedback && (');
+  const status = quiz.indexOf('{readOnly && <p');
   const nav = quiz.search(/<nav[\s\S]{0,60}aria-label="Navigasi soal"/);
   assert.ok(status > 0 && nav > 0, 'feedback block and nav both found');
   assert.ok(status < nav, 'feedback rendered before the control row');
   assert.ok(status > quiz.indexOf('<BossFightChoices'));
-  assert.match(quiz.slice(status, nav), /Jawaban sudah dikunci/);
+  assert.match(quiz.slice(status, nav), /Jawaban tersimpan sudah dikunci/);
   const row = quiz.slice(nav, quiz.indexOf('</nav>', nav));
   assert.match(row, /flex flex-nowrap items-center gap-2/);
-  const submit = row.indexOf('onClick={answer}');
+  assert.doesNotMatch(row, /onClick=\{answer\}|Kirim Jawaban/);
   const previous = row.indexOf('aria-label="Sebelumnya"');
   const next = row.indexOf('aria-label="Sesudahnya"');
-  assert.ok(submit >= 0 && previous >= 0 && next >= 0);
-  assert.ok(submit < previous && previous < next, 'submit left, previous then next right');
+  assert.ok(previous >= 0 && next > previous);
   assert.match(row, /className="ml-auto flex flex-nowrap items-center gap-2"/);
-  assert.match(row, /sm:hidden">Jawab/);
-  assert.match(row, /hidden sm:inline">Kirim Jawaban/);
-  assert.match(row, /disabled=\{game\.busy \|\| !q \|\| readOnly\}/);
+  assert.match(row, /unsaved && !readOnly/);
   assert.match(ui, /const message = game\.quizOpen \? "" : game\.error \|\| game\.notice/);
 });
 
@@ -75,7 +72,7 @@ test('last question replaces Sesudahnya with a responsive finish control', () =>
   assert.match(quiz, /aria-label="Selesaikan sesi"/);
   assert.match(quiz, /sm:hidden">Selesaikan</);
   assert.match(quiz, /hidden sm:inline">Selesaikan sesi</);
-  assert.match(quiz, /disabled=\{game\.busy \|\| !q \|\| !allHandled\}/);
+  assert.match(quiz, /disabled=\{game\.busy \|\| \(unsaved && !readOnly\) \|\| !q\}/);
   assert.doesNotMatch(quiz, /Selesaikan sesi dan lihat hasil/);
 });
 

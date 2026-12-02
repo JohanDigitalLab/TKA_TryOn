@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { buildAnswers, gradeVirtualpetAnswer } from "@/lib/student/virtualpet-client";
+import { buildAnswers, missingVirtualpetAnswers, gradeVirtualpetAnswer } from "@/lib/student/virtualpet-client";
 import { BossFightChoices, BossFightReview } from "@/components/student/fightboss/BossFightQuestions";
 
 function mediaUrl(value) {
@@ -23,19 +23,17 @@ export function VirtualpetAnswerReview({ session, answers }) {
   return <BossFightReview records={records} pvp={false} title="Review Hasil Kuis" navigationId="virtualpet-review-navigation" />;
 }
 
-export default function VirtualpetQuiz({ session, busy, error, onFinish }) {
+export default function VirtualpetQuiz({ session, busy, error, onFinish, onNotify }) {
   const [drafts, setDrafts] = useState({});
-  const [confirmed, setConfirmed] = useState({});
+  const finishing = useRef(false);
   const [index, setIndex] = useState(0);
   const [validation, setValidation] = useState("");
   // Freeze the exact finish payload even on an ambiguous network failure.
   const [submitted, setSubmitted] = useState(null);
   const q = session.questions[index];
   const draft = drafts[q.id] || { option_codes: [], category_answers: {} };
-  const locked = Object.hasOwn(confirmed, q.id);
-  const frozen = busy || !!submitted || locked;
+  const frozen = busy || !!submitted;
   const last = index === session.questions.length - 1;
-  const allConfirmed = session.questions.every(question => Object.hasOwn(confirmed, question.id));
   const link = mediaUrl(q.stimulus?.file_url);
   function selectOption(code) {
     if (frozen) return;
@@ -43,23 +41,23 @@ export default function VirtualpetQuiz({ session, busy, error, onFinish }) {
     const option_codes = q.type === "PG_TUNGGAL" ? [code] : selected.includes(code) ? selected.filter(item => item !== code) : [...selected, code];
     setDrafts(previous => ({ ...previous, [q.id]: { option_codes } }));
   }
-  function confirm() {
-    if (frozen) return;
-    try {
-      const [answer] = buildAnswers({ questions: [q] }, drafts);
-      setConfirmed(previous => ({ ...previous, [q.id]: gradeVirtualpetAnswer(q, answer.answer_payload) }));
-      setValidation("");
-    } catch (failure) { setValidation(failure.message); }
-  }
   function navigate(next) { setIndex(next); setValidation(""); }
   async function finish() {
-    if (!last || !allConfirmed || busy) return;
+    if (!last || busy || finishing.current) return;
+    const missing = missingVirtualpetAnswers(session, drafts);
+    if (!submitted && missing.length) {
+      onNotify(`Lengkapi jawaban soal ${missing.map(i => i + 1).join(", ")} sebelum menyelesaikan kuis.`);
+      setIndex(missing[0]);
+      return;
+    }
+    finishing.current = true;
     try {
       const payload = submitted || { attempt_id: session.attempt_id, answers: buildAnswers(session, drafts) };
       setSubmitted(payload);
       setValidation("");
       await onFinish(payload);
     } catch (failure) { setValidation(failure.message); }
+    finally { finishing.current = false; }
   }
   return <div className="fixed inset-0 z-[60] flex items-end justify-center bg-black/50 p-0 backdrop-blur-sm sm:items-center sm:p-5">
     <section role="dialog" aria-modal="true" aria-labelledby="vp-question-title" className="vp-panel vp-modal m-0 w-full max-w-3xl rounded-t-3xl! rounded-b-none! p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:rounded-3xl! sm:p-7">
@@ -81,15 +79,13 @@ export default function VirtualpetQuiz({ session, busy, error, onFinish }) {
           onCategory={(number, value) => { if (!frozen) setDrafts(previous => ({ ...previous, [q.id]: { category_answers: { ...draft.category_answers, [number]: value } } })); }}
         />
       </fieldset>
-      {locked && <p role="status" className={`mt-4 rounded-xl p-3 text-sm font-bold ${confirmed[q.id] ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}`}>{confirmed[q.id] ? "Jawaban benar!" : "Jawaban salah."} Jawaban sudah dikunci.</p>}
       {(validation || error) && <p role="alert" className="mt-4 text-sm text-red-600">{validation || error}</p>}
       {submitted && <p className="mt-2 text-xs vp-muted">Jawaban dikunci untuk pengiriman ulang sesi yang sama. Hadiah hanya diputuskan server.</p>}
-      {last && !allConfirmed && <p className="mt-3 text-xs vp-muted">Konfirmasi seluruh jawaban sebelum menyelesaikan kuis.</p>}
+      <p className="mt-3 text-xs vp-muted">Jawaban dapat diubah sampai kuis dikirim. Penilaian dilakukan setelah kuis selesai.</p>
       <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-        <button className="vp-btn bg-[#73895d] text-white" disabled={frozen} onClick={confirm}><span className="sm:hidden">Jawab</span><span className="hidden sm:inline">Kirim Jawaban</span></button>
         <div className="ml-auto flex items-center gap-2">
           <button aria-label="Sebelumnya" className="vp-btn bg-[var(--soft)]" disabled={index === 0 || busy} onClick={() => navigate(index - 1)}><ArrowLeft size={18} className="sm:hidden" /><span className="hidden sm:inline">Sebelumnya</span></button>
-          {last ? <button className="vp-btn bg-[#73895d] text-white" disabled={busy || !allConfirmed} onClick={finish}>{busy ? "Mengirim…" : submitted ? "Kirim ulang" : <><span className="sm:hidden">Selesai</span><span className="hidden sm:inline">Selesaikan kuis</span></>}</button> : <button aria-label="Berikutnya" className="vp-btn bg-[var(--soft)]" disabled={busy} onClick={() => navigate(index + 1)}><span className="hidden sm:inline">Berikutnya</span><ArrowRight size={18} className="sm:hidden" /></button>}
+          {last ? <button className="vp-btn bg-[#73895d] text-white" disabled={busy} onClick={finish}>{busy ? "Mengirim…" : submitted ? "Kirim ulang" : <><span className="sm:hidden">Selesai</span><span className="hidden sm:inline">Selesaikan kuis</span></>}</button> : <button aria-label="Berikutnya" className="vp-btn bg-[var(--soft)]" disabled={busy} onClick={() => navigate(index + 1)}><span className="hidden sm:inline">Berikutnya</span><ArrowRight size={18} className="sm:hidden" /></button>}
         </div>
       </div>
     </section>

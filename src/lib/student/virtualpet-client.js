@@ -11,7 +11,27 @@ export function mapPet(state) {
 export function categoryLabels(item) {
   return [...new Set((item.category_label || "").split("/").map(label => label.trim()).filter(Boolean))];
 }
+export function isVirtualpetAnswerComplete(question, draft) {
+  if (question.type === "PGK_KATEGORI") {
+    const categories = draft?.category_answers;
+    return !!categories && typeof categories === "object" && !Array.isArray(categories)
+      && question.category_items.length > 0
+      && Object.keys(categories).length === question.category_items.length
+      && question.category_items.every(item => Object.hasOwn(categories, item.item_number)
+        && categoryLabels(item).includes(categories[item.item_number]));
+  }
+  const codes = draft?.option_codes;
+  return ["PG_TUNGGAL", "PGK_MA"].includes(question.type) && Array.isArray(codes)
+    && (question.type === "PG_TUNGGAL" ? codes.length === 1 : codes.length >= 1)
+    && new Set(codes).size === codes.length
+    && codes.every(code => question.options.some(option => option.option_code === code));
+}
+export function missingVirtualpetAnswers(session, drafts) {
+  return session.questions.flatMap((question, index) => isVirtualpetAnswerComplete(question, drafts[question.id]) ? [] : [index]);
+}
 export function buildAnswers(session, drafts) {
+  const missing = missingVirtualpetAnswers(session, drafts);
+  if (missing.length) throw new Error(`Lengkapi jawaban soal ${missing.map(index => index + 1).join(", ")} sebelum menyelesaikan kuis.`);
   return session.questions.map(q => {
     const draft = drafts[q.id];
     if (q.type === "PGK_KATEGORI") {
@@ -25,7 +45,7 @@ export function buildAnswers(session, drafts) {
   });
 }
 
-// Feedback lokal memakai snapshot kunci; nilai dan reward akhir tetap dihitung SQL.
+// Review setelah penyelesaian memakai snapshot kunci; nilai dan reward akhir dihitung SQL.
 export function gradeVirtualpetAnswer(question, answer) {
   const normalize = value => String(value ?? "").trim().toUpperCase();
   if (question.type === "PGK_KATEGORI") {

@@ -44,6 +44,8 @@ test('VirtualPet PostgreSQL integration: actual migrations, RPC, grading and gua
       ('fis-smp','Fisika','smp',true),
       ('old-sd','Mapel Nonaktif','sd',false);
   `);
+  // Account fields required by shared submit counter contract.
+  await db.exec("ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS is_subscribed boolean DEFAULT false; ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS tryout_counter integer DEFAULT 0; ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS gamification_counter integer DEFAULT 0;");
   await db.exec(await sql('migration-gamification-foundation.sql'));
   const stage1 = await sql('migration-stage-1.sql');
   await db.exec(stage1.slice(stage1.indexOf('CREATE OR REPLACE FUNCTION private.exam_answer_payload_is_valid'), stage1.indexOf('REVOKE ALL ON FUNCTION private.exam_answer_payload_is_valid')));
@@ -251,6 +253,14 @@ test('VirtualPet PostgreSQL integration: actual migrations, RPC, grading and gua
     await assert.rejects(finish(s), /session unavailable/); assert.equal((await rpc('bootstrap')).session, null);
     await user(uid);
     const valid = answers(s); const bad = structuredClone(valid); bad[1] = bad[0];
+    for (const type of new Set(s.questions.map(q => q.type))) {
+      const position = s.questions.findIndex(q => q.type === type);
+      const incomplete = structuredClone(valid);
+      incomplete[position].answer_payload = type === 'PGK_KATEGORI' ? { category_answers: {} } : { option_codes: [] };
+      await assert.rejects(rpc('finish', { attempt_id: s.attempt_id, answers: incomplete }), /Every question|Every category|Invalid option/);
+      assert.equal((await db.query('SELECT attempt_status FROM exam_attempts WHERE id=$1', [s.attempt_id])).rows[0].attempt_status, 'IN_PROGRESS');
+      assert.equal((await db.query('SELECT count(*)::int AS n FROM exam_attempt_answers WHERE attempt_id=$1', [s.attempt_id])).rows[0].n, 0);
+    }
     await assert.rejects(rpc('finish', { attempt_id: s.attempt_id, answers: bad }), /Duplicate/);
     await assert.rejects(rpc('finish', { attempt_id: s.attempt_id, answers: valid.slice(1) }), /Exactly one/);
     const category = s.questions.find(q => q.type === 'PGK_KATEGORI');

@@ -34,6 +34,8 @@ test('Common gamification RPCs: get_gamification_questions and submit_gamificati
     INSERT INTO subjects VALUES('mat-sd','Matematika','sd',true),('mat-smp','Matematika','smp',true);
   `);
 
+  // Account fields required by shared submit counter contract.
+  await db.exec("ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS is_subscribed boolean DEFAULT false; ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS tryout_counter integer DEFAULT 0; ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS gamification_counter integer DEFAULT 0;");
   await db.exec(await sql('migration-gamification-foundation.sql'));
   const stage1 = await sql('migration-stage-1.sql');
   await db.exec(stage1.slice(stage1.indexOf('CREATE OR REPLACE FUNCTION private.exam_answer_payload_is_valid'), stage1.indexOf('REVOKE ALL ON FUNCTION private.exam_answer_payload_is_valid')));

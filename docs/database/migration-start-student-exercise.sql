@@ -166,6 +166,11 @@ BEGIN
     RAISE EXCEPTION 'Sesi ujian sudah diproses oleh permintaan lain.';
   END IF;
 
+  -- Same transaction as grading; only the first successful submit reaches here.
+  UPDATE public.profiles
+  SET tryout_counter = COALESCE(tryout_counter, 0) + 1
+  WHERE id = v_attempt.user_id AND is_subscribed IS FALSE;
+
   RETURN jsonb_build_object(
     'attempt_id', v_attempt.id,
     'total_questions', v_total,

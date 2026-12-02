@@ -27,7 +27,7 @@ export function buildAnswer(question, draft = {}, effects = {}) {
     return { category_answers: Object.fromEntries(question.category_items.map(item => [item.item_number, categories[item.item_number]])) };
   }
   const codes = draft.option_codes || [];
-  if (question.type === "PG_TUNGGAL" && codes.length !== 1) throw new Error("Pilih satu jawaban.");
+  if (codes.length === 0 || (question.type === "PG_TUNGGAL" && codes.length !== 1)) throw new Error("Pilih satu jawaban.");
   if (new Set(codes).size !== codes.length || codes.some(code => !question.options.some(o => o.option_code === code) || effects.eliminated?.includes(code))) throw new Error("Pilihan tidak tersedia. Periksa kembali jawaban.");
   return { option_codes: [...codes] };
 }
@@ -50,9 +50,9 @@ export function openGachaChest(request, nodeId, chestTier) {
   return request("gacha", { nodeId, ...(chestTier === undefined ? {} : { chestTier }) });
 }
 
-// Practice, SideQuest, and GateKeeper are all untimed; returns null for every MapAdventure stage.
+// Display server time using monotonic elapsed time, never the browser wall clock.
 export function questionSecondsLeft(session, elapsedMs = 0) {
-  if (session?.feedback || ["practice", "sidequest", "gatekeeper"].includes(session?.stage) || !session?.deadline_at) return null;
+  if (session?.feedback || !session?.deadline_at) return null;
   const remaining = Number.isFinite(session.remaining_seconds) ? session.remaining_seconds :
     (Date.parse(session.deadline_at) - Date.parse(session.server_now)) / 1000;
   return Math.max(0, Math.ceil(remaining - Math.max(0, elapsedMs) / 1000));
@@ -112,12 +112,11 @@ export function createMapadventureClient({ getSession, actions, fetcher = fetch,
     if (busy) throw new Error("Perintah sebelumnya masih diproses.");
     busy = true;
     try {
-      // A lost answer response may already have advanced the index.
-      // Reconcile before replay; never turn a retry into a second final answer.
+      // Reconcile uncertain drafts; never overwrite newer server data with an old retry.
       if (pending) {
         const saved = pending;
         const state = await reconcile(saved);
-        if (!["answer", "timeout"].includes(saved.action) || answerAdvanced(state, saved)) {
+        if (saved.action === "answer" || !["answer", "timeout"].includes(saved.action) || answerAdvanced(state, saved)) {
           pending = null;
           return { ...state, notice: "Data tersimpan sudah dimuat ulang. Periksa hasil sebelum melanjutkan." };
         }
@@ -137,7 +136,7 @@ export function createMapadventureClient({ getSession, actions, fetcher = fetch,
           pending = attempt;
           try {
             const state = await reconcile(attempt);
-            if (!["answer", "timeout"].includes(action) || answerAdvanced(state, attempt)) {
+            if (action === "answer" || !["answer", "timeout"].includes(action) || answerAdvanced(state, attempt)) {
               pending = null;
               return { ...state, notice: "Koneksi terputus; data server dimuat ulang. Periksa jawaban, alat, dan saldo. Pembelian/pemakaian tidak diulang otomatis." };
             }

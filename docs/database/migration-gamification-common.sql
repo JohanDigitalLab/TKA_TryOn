@@ -771,6 +771,12 @@ BEGIN
     RAISE EXCEPTION 'Gamification attempt already submitted' USING ERRCODE = '22023';
   END IF;
 
+  -- Count the attempt owner, not the caller; no account-type exemption.
+  -- The locked IN_PROGRESS transition above makes retry/concurrent debit impossible.
+  UPDATE public.profiles
+  SET gamification_counter = COALESCE(gamification_counter, 0) + 1
+  WHERE id = v_attempt.user_id AND is_subscribed IS FALSE;
+
   -- 11. Respons
   RETURN jsonb_build_object(
     'attempt_id', p_attempt_id,

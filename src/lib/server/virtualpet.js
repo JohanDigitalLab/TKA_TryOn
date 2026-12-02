@@ -24,7 +24,8 @@ export function validPayload(action, payload) {
     if (!keys(p, ["option_codes", "category_answers"]) || !Object.keys(p).length) return false;
     if (p.option_codes !== undefined && (!Array.isArray(p.option_codes) || p.option_codes.length > 100 || !p.option_codes.every(code => text(code, 100)) || new Set(p.option_codes).size !== p.option_codes.length)) return false;
     if (p.category_answers !== undefined && (!object(p.category_answers) || Object.keys(p.category_answers).length > 100 || !Object.entries(p.category_answers).every(([key, value]) => /^\d{1,9}$/.test(key) && text(value, 200)))) return false;
-    return !(p.option_codes?.length && Object.keys(p.category_answers || {}).length);
+    return !!(p.option_codes?.length || Object.keys(p.category_answers || {}).length)
+      && !(p.option_codes?.length && Object.keys(p.category_answers || {}).length);
   });
 }
 

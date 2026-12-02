@@ -69,7 +69,7 @@ export function publicState(data) {
     options: (q.options || []).map(o => pick(o, ["option_code", "option_text"])),
     category_items: (q.category_items || []).map(c => pick(c, ["item_number", "item_text", "category_label"])) } : null;
   const ledger = tools => (tools || []).map(t => pick(t, ["tool", "question_id", "question_index"]));
-  const feedback = value => value ? pick(value, ["question_id", "accepted", "retry", "correct", "is_timeout"]) : null;
+  const feedback = value => value ? pick(value, ["question_id", "accepted", "is_timeout"]) : null;
   const answerPayload = value => ({
     ...(Array.isArray(value?.option_codes) ? { option_codes: value.option_codes.filter(code => typeof code === "string") } : {}),
     ...(object(value?.category_answers) ? { category_answers: Object.fromEntries(Object.entries(value.category_answers).filter(([key, val]) => /^\d+$/.test(key) && typeof val === "string")) } : {}),
@@ -96,6 +96,7 @@ export function publicState(data) {
   if (data.result) result.result = { ...pick(data.result, ["attempt_id", "nodeId", "stage", "passed", "correct", "total", "score", "stars", "best_stars", "points", "xp"]), tools: ledger(data.result.tools), review: review(data.result.review) };
   if (data.reward) result.reward = { ...pick(data.reward, ["tier", "points"]), tools: pick(data.reward.tools, TOOLS) };
   if (data.answer) result.answer = feedback(data.answer);
+  if (typeof data.notice === "string") result.notice = data.notice;
   if (data.resumed !== undefined) result.resumed = data.resumed;
   return result;
 }
@@ -146,9 +147,8 @@ export function createMapadventureActions({ getUser, cookies }) {
           ? state : { ok: false, error: "Hasil tidak cocok dengan topik ini." };
       }
       if (!session || session.nodeId !== nodeId || session.attempt_id !== attemptId) return { ok: false, error: "Sesi tidak cocok dengan topik ini." };
-      if (session.answered !== session.total || !(session.total > 0)) return { ok: false, error: "Tangani seluruh soal sebelum menyelesaikan sesi." };
       const completed = await call(identity, "complete_node", { attempt_id: attemptId });
-      if (completed.ok && completed.data.result?.nodeId !== nodeId) return { ok: false, error: "Hasil tidak cocok dengan topik ini." };
+      if (completed.ok && completed.data.result && completed.data.result.nodeId !== nodeId) return { ok: false, error: "Hasil tidak cocok dengan topik ini." };
       return completed;
     } catch { return { ok: false, error: safeError() }; }
   }

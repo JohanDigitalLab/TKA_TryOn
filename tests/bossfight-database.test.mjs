@@ -44,6 +44,8 @@ test('BossFight PostgreSQL integration: real RPC, helpers and persistence', { sk
     INSERT INTO question_options SELECT id,'A','wrong',1,false FROM question_versions;
     INSERT INTO question_options SELECT id,'B','correct',2,true FROM question_versions;
   `);
+  // Account fields required by shared submit counter contract.
+  await db.exec("ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS is_subscribed boolean DEFAULT false; ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS tryout_counter integer DEFAULT 0; ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS gamification_counter integer DEFAULT 0;");
   const stage1 = await readFile(new URL('../docs/database/migration-stage-1.sql', import.meta.url), 'utf8');
   await db.exec(stage1.slice(stage1.indexOf('CREATE OR REPLACE FUNCTION private.exam_answer_payload_is_valid'), stage1.indexOf('REVOKE ALL ON FUNCTION private.exam_answer_payload_is_valid')));
   await db.exec(await readFile(new URL('../docs/database/migration-category-answer-case-insensitive.sql', import.meta.url), 'utf8'));

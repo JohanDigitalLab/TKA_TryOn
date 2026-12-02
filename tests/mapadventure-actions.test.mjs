@@ -105,14 +105,21 @@ test('completed attempt replay returns its bound frozen result without another f
  assert.equal(f.calls.filter(call => call[0] === 'rpc').length, 1);
  assert.equal((await f.completeNode(user, other, undefined, undefined, other)).ok, false);
 });
-test('explicit completion rejects missing, different, and incomplete targeted attempts before finish', async () => {
+test('explicit completion rejects missing and different targeted attempts before finish', async () => {
   for (const session of [null, { attempt_id: user, nodeId: user, total: 3, answered: 3 },
-    { attempt_id: other, nodeId: other, total: 3, answered: 3 },
-    { attempt_id: other, nodeId: user, total: 3, answered: 2 }]) {
+    { attempt_id: other, nodeId: other, total: 3, answered: 3 }]) {
     const f = fixture({ rpc: async () => ({ data: { ...state, session } }) });
     assert.equal((await f.completeNode(user, user, undefined, undefined, other)).ok, false);
     assert.deepEqual(f.calls.filter(c => c[0] === 'rpc').map(c => c[2]), [{ p_action: 'bootstrap', p_payload: { attempt_id: other } }]);
   }
+});
+test('incomplete completion delegates validation and cursor notice to server', async () => {
+ const session = { attempt_id: other, nodeId: user, total: 3, answered: 1 };
+ const f = fixture({ rpc: async p => ({ data: { ...state, session, ...(p.p_action === 'complete_node' ? { notice: 'Lengkapi jawaban soal 2' } : {}) } }) });
+ const result = await f.completeNode(user, user, undefined, undefined, other);
+ assert.equal(result.ok, true);
+ assert.match(result.data.notice, /Lengkapi/);
+ assert.equal(f.calls.filter(c => c[0] === 'rpc').at(-1)[2].p_action, 'complete_node');
 });
 test('bootstrap and bidirectional navigation accept only explicit UUID selectors', () => {
   assert.equal(validPayload('bootstrap', {}), true);
@@ -162,7 +169,7 @@ test('feedback and final review projection whitelist authoritative fields withou
   const question={id:other,type:'PGK_KATEGORI',text:'Snapshot',answer_keys:{category_answers:{1:'Benar'},first_answer:'secret'},category_items:[{item_number:1,item_text:'Pernyataan',correct_category:'secret'}],clue:'secret',explanation:'Pembahasan',user_id:user};
   const feedback={question_id:other,correct:false,accepted:true,retry:false,is_timeout:true,first_answer:'secret'};
   const data=publicState({...state,session:{question,feedback},answer:feedback,result:{best_stars:3,review:[{question,correct:false,is_timeout:true,answer_payload:{category_answers:{1:'Salah'},first_answer:'secret'},first_answer:'secret'}]}});
-  assert.equal(data.answer.correct,false); assert.equal(data.session.feedback.question_id,other); assert.equal(data.session.question.answer_keys,undefined);
+  assert.equal(data.answer.correct,undefined); assert.equal(data.session.feedback.correct,undefined); assert.equal(data.session.feedback.question_id,other); assert.equal(data.session.question.answer_keys,undefined);
   assert.equal(data.result.best_stars,3); assert.deepEqual(data.result.review[0].question.answer_keys,{category_answers:{1:'Benar'}});
   assert.equal(data.result.review[0].question.explanation,'Pembahasan'); assert.equal(data.result.review[0].is_timeout,true);
   assert.doesNotMatch(JSON.stringify(data),/secret|first_answer|user_id|correct_category/);

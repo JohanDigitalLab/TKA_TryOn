@@ -25,7 +25,7 @@ test("guard portal memverifikasi login dan account_type lewat getHomeHref", asyn
   assert.match(guard, /const \[access, setAccess\] = useState\("checking"\)/);
   // Tidak ada setState sinkron di body effect.
   assert.match(guard, /await Promise\.resolve\(\);/);
-  assert.match(guard, /Memeriksa akses…/);
+  assert.match(guard, /<PageLoading overlay \/>/);
   assert.match(guard, /Mengalihkan…/);
 });
 

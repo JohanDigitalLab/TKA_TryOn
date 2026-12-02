@@ -1,6 +1,9 @@
 
 "use client";
 
+import PageLoading from "@/components/page-loading";
+import TryoutAccessGuard from "@/components/student/tryout-access-guard";
+
 import BrandLogo from "@/components/brand-logo";
 
 import { Suspense, useEffect, useRef, useState } from "react";
@@ -20,9 +23,11 @@ const levelLabels = {
 
 export default function MissionsPage() {
   return (
-    <Suspense fallback={<p className="p-8">Memuat konfigurasi latihan...</p>}>
+    <TryoutAccessGuard>
+    <Suspense fallback={<PageLoading />}>
       <MissionsConfiguration />
     </Suspense>
+    </TryoutAccessGuard>
   );
 }
 
@@ -33,6 +38,7 @@ function MissionsConfiguration() {
 
 function MissionsForm({ params }) {
   const router = useRouter();
+  const [loading, setLoading] = useState(true);
   const [profile, setProfile] = useState(null);
   const [signingOut, setSigningOut] = useState(false);
   const [level, setLevel] = useState("");
@@ -83,6 +89,8 @@ function MissionsForm({ params }) {
         setSubjects(catalog || []);
       } catch (error) {
         if (active) setMessage(error.message || "Gagal memuat mata pelajaran.");
+      } finally {
+        if (active) setLoading(false);
       }
     }
     void loadSubjects();
@@ -180,6 +188,8 @@ function MissionsForm({ params }) {
       setStarting(false);
     }
   }
+
+  if (loading) return <PageLoading />;
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-800">

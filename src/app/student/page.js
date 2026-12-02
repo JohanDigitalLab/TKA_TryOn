@@ -7,6 +7,7 @@ import { supabase } from "@/lib/supabase";
 import { getTimeGreeting } from "@/lib/student/greeting.mjs";
 import PortalHeader from "@/components/portal-header";
 import StudentActionTables from "@/components/student/action-tables";
+import { HISTORY_ALL_LIMIT, getHistoryPage, getHistoryTypeLabel } from "@/lib/student/history.mjs";
 
 function subscribeToClock(onChange) {
   const timer = window.setInterval(onChange, 30_000);
@@ -195,7 +196,7 @@ function sameCalendarDay(value, date) {
 function ActivityBadge({ attempts }) {
   const days = useMemo(() => getActivityDays(), []);
   return (
-    <section className="mb-10" aria-label="Badge aktivitas 10 hari terakhir">
+    <section id="activity-badge" className="mb-10" aria-label="Badge aktivitas 10 hari terakhir">
       <div className="mx-auto grid w-full grid-cols-5 gap-x-2 gap-y-5 sm:flex sm:items-start sm:justify-between sm:gap-x-3">
         {days.map((date) => {
           const active = attempts.some((attempt) => sameCalendarDay(attempt.started_at || attempt.created_at || attempt.submitted_at, date));
@@ -227,6 +228,9 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
   const [history, setHistory] = useState([]);
   const [activityAttempts, setActivityAttempts] = useState([]);
   const [showAllHistory, setShowAllHistory] = useState(false);
+  const [historyPage, setHistoryPage] = useState(1);
+  const historyPaging = getHistoryPage(history, historyPage);
+  const visibleHistory = showAllHistory ? historyPaging.rows : history;
   const [historyLoading, setHistoryLoading] = useState(false);
   const [historyError, setHistoryError] = useState("");
   const [loading, setLoading] = useState(true);
@@ -272,18 +276,9 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
           router.replace("/home");
           return;
         }
-        if (profileData?.is_subscribed !== true) {
-          // Akun yang belum berlangganan tetap berada di /student dan langsung
-          // melihat paket langganan, tanpa redirect berputar dan tanpa memanggil
-          // RPC dashboard yang menuntut langganan aktif.
-          setProfile(
-            profileData || {
-              full_name: userData.user.email?.split("@")[0] || "Siswa",
-            },
-          );
-          setUnsubscribed(true);
-          return;
-        }
+        // Langganan hanya menentukan penawaran paket, bukan visibilitas dashboard.
+        // Akses fitur dan kuota tetap diperiksa di halaman fitur masing-masing.
+        setUnsubscribed(profileData?.is_subscribed !== true);
 
         const [
           { data: attemptsData, error: attemptsError },
@@ -342,13 +337,14 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
       const { data, error: requestError } = await supabase.rpc(
         "get_student_history",
         {
-          p_limit: nextShowAll ? 0 : 5,
+          p_limit: nextShowAll ? HISTORY_ALL_LIMIT : 5,
         },
       );
       if (requestError) throw requestError;
       if (!Array.isArray(data))
         throw new Error("Respons riwayat server tidak valid.");
       setHistory(data);
+      setHistoryPage(1);
       setShowAllHistory(nextShowAll);
     } catch (err) {
       setHistoryError(err.message || "Riwayat belum berhasil dimuat.");
@@ -420,7 +416,7 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
           </div>
         </section>
 
-        {unsubscribed ? (
+        {unsubscribed && (
           <section id="langganan" className="mb-10 scroll-mt-28">
             <h2 className="text-2xl font-extrabold tracking-tight text-slate-950">
               Pilih paket berlangganan
@@ -431,8 +427,8 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
             </p>
             <SubscriptionPlans />
           </section>
-        ) : (
-        <>
+        )}
+
         <ActivityBadge attempts={activityAttempts} />
 
         {((profile?.is_managed !== true &&
@@ -544,19 +540,15 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
-                {history.length ? (
-                  history.map((attempt, index) => (
+                {visibleHistory.length ? (
+                  visibleHistory.map((attempt, index) => (
                     <tr key={attempt.attempt_id} className="text-slate-700">
-                      <td className="px-5 py-4">{index + 1}</td>
+                      <td className="px-5 py-4">{(showAllHistory ? historyPaging.offset : 0) + index + 1}</td>
                       <td className="whitespace-nowrap px-5 py-4">
                         {formatAttemptDate(attempt.started_at)}
                       </td>
                       <td className="px-5 py-4">
-                        {attempt.attempt_type === "TRYOUT"
-                          ? "Simulasi TKA"
-                          : attempt.attempt_type === "ASSIGNMENT"
-                            ? "Tugas Sekolah"
-                            : "Latihan Soal"}
+                        {getHistoryTypeLabel(attempt)}
                       </td>
                       <td className="px-5 py-4">
                         {attempt.subject_name || "-"}
@@ -587,10 +579,19 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
                 )}
               </tbody>
             </table>
+            {showAllHistory && (
+              <nav aria-label="Paginasi riwayat" className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 px-5 py-4">
+                <p aria-live="polite" aria-atomic="true" className="text-sm text-slate-500">
+                  Halaman {historyPaging.page} dari {historyPaging.totalPages} · {historyPaging.total} data · 10 baris per halaman (maksimal 500 data terbaru)
+                </p>
+                <div className="flex gap-2">
+                  <button type="button" aria-controls="history-table" disabled={historyLoading || historyPaging.page <= 1} onClick={() => setHistoryPage(historyPaging.page - 1)} className="rounded-lg border px-3 py-2 text-sm font-bold disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Sebelumnya</button>
+                  <button type="button" aria-controls="history-table" disabled={historyLoading || historyPaging.page >= historyPaging.totalPages} onClick={() => setHistoryPage(historyPaging.page + 1)} className="rounded-lg border px-3 py-2 text-sm font-bold disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Berikutnya</button>
+                </div>
+              </nav>
+            )}
           </div>
         </section>
-        </>
-        )}
       </div>
     </main>
   );

@@ -2,6 +2,15 @@
 
 Status: SQL pending, **tidak diterapkan ke database live**. Migrasi dan RPC sudah diuji pada PostgreSQL WASM disposable (PGlite), bukan database produksi. Tetap review dan uji pada salinan schema deployment sebelum produksi.
 
+## Pembaruan alur jawaban kuis (2026-12-02)
+
+- Tidak ada pengiriman atau penilaian per soal. Draft dapat diubah saat berpindah soal sampai pengiriman akhir; navigasi boleh melewati soal kosong.
+- Tombol selesai hanya ada di soal terakhir dan tetap aktif walaupun ada jawaban kosong. Klik memvalidasi seluruh soal, menampilkan nomor soal yang belum lengkap lewat toast bersama, dan kembali ke soal kosong pertama tanpa memanggil server.
+- Pilihan tunggal wajib satu kode opsi valid, multi-pilihan minimal satu kode valid tanpa duplikat, dan kategori wajib mengisi setiap pernyataan dengan label yang valid.
+- Penilaian/reward akhir tetap otoritatif di server. Setelah pengiriman akhir dimulai, payload dibekukan untuk retry identik bila respons jaringan ambigu; ini bukan penguncian per soal.
+- Validasi server action menolak payload jawaban kosong. Untuk menutup juga jalur RPC langsung, deploy ulang seluruh [migration-virtualpet.sql](database/migration-virtualpet.sql), lalu [migration_generic_exam_attempt.sql](database/migration_generic_exam_attempt.sql) sesuai urutan di bawah. Guard baru khusus cabang finish menolak multi-pilihan kosong; helper grader bersama MapAdventure tidak diubah. Migrasi **belum diterapkan ke database live** dan memerlukan persetujuan operator.
+- Verifikasi lokal: suite VirtualPet dan BossFight mencatat **43 lulus, 0 gagal, 0 dilewati**, termasuk integrasi PGlite disposable. Lint terarah dan pemeriksaan whitespace diff lulus. Tes handler kuis memakai harness state/ref tanpa browser; belum ada verifikasi interaksi browser end-to-end.
+
 ## Urutan
 
 1. Pastikan schema exam/profiles/auth existing beserta field akun, jenjang, dan deadline tersedia. Jalankan foundation [migration-gamification-foundation.sql](database/migration-gamification-foundation.sql), bukan membuat ulang tabel pet.

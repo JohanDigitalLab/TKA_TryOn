@@ -21,7 +21,10 @@ test("teks aplikasi memakai sapaan kamu/-mu tanpa mengubah kata seperti beranda"
   for (const path of paths) {
     const lines = (await read(path)).split(/\r?\n/);
     lines.forEach((line, index) => {
-      if (/\banda\b/i.test(line)) violations.push(`${path}:${index + 1}`);
+      // Pengecualian hanya untuk pesan batas trial yang diwajibkan persis oleh produk.
+      const requiredTrialCopy = path === "src/lib/student/tryout-access.mjs"
+        && line === 'export const TRYOUT_LIMIT_MESSAGE = "Anda sudah melebihi batasan mencoba fitur ini. Silahkan berlangganan untuk bisa menggunakan fitur ini lagi.";';
+      if (/\banda\b/i.test(line) && !requiredTrialCopy) violations.push(`${path}:${index + 1}`);
     });
   }
   assert.deepEqual(violations, [], "Sapaan formal masih ditemukan pada teks aplikasi");

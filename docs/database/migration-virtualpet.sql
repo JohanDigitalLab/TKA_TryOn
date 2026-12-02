@@ -411,6 +411,10 @@ BEGIN
     -- Enforce full category completeness against the frozen pool before delegating persistence/scoring.
     FOR q IN SELECT value FROM jsonb_array_elements(s.pool) LOOP
       SELECT value->'answer_payload' INTO a FROM jsonb_array_elements(p_payload->'answers') WHERE value->>'question_id'=q->>'id';
+      -- Finish requires a non-empty MA selection; keep the shared grader unchanged.
+      IF q->>'type'='PGK_MA' AND (a->'option_codes' IS NULL OR a->'option_codes'='[]'::jsonb) THEN
+        RAISE EXCEPTION 'Every question must be answered' USING ERRCODE='22023';
+      END IF;
       PERFORM private.virtualpet_grade(q,a);
     END LOOP;
     UPDATE private.virtualpet_sessions SET writing_results=true WHERE attempt_id=aid;

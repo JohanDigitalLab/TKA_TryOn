@@ -3,6 +3,9 @@
 
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import PageLoading from "@/components/page-loading";
+import TryoutAccessGuard from "@/components/student/tryout-access-guard";
+
 import BrandLogo from "@/components/brand-logo";
 import { formatTime, getExamConfig, normalizeSubjects, normalizeGrade, normalizeType, normalizePayload, hasAnswer, getTypeLabel, getCategoryOptions, getSimulationResults } from "@/lib/student/exam";
 import { supabase } from "@/lib/supabase";
@@ -762,18 +765,7 @@ function ChallengeContent() {
   // LOADING
   // =====================================================
 
-  if (loading) {
-    return (
-      <main className="min-h-screen grid place-items-center bg-slate-100 text-slate-600">
-        <div className="rounded-2xl bg-white p-8 text-center shadow-sm">
-          <div className="mx-auto mb-3 h-8 w-8 animate-spin rounded-full border-4 border-blue-100 border-t-blue-700" />
-          <p className="font-semibold">
-            Menyiapkan soal dari bank TKA TryOut…
-          </p>
-        </div>
-      </main>
-    );
-  }
+  if (loading) return <PageLoading />;
 
   // =====================================================
   // ERROR MEMULAI UJIAN
@@ -1501,14 +1493,10 @@ function ChallengeContent() {
 
 export default function ChallengePage() {
   return (
-    <Suspense
-      fallback={
-        <main className="grid min-h-screen place-items-center bg-slate-100 text-slate-600">
-          <p className="font-semibold">Menyiapkan sesi ujian…</p>
-        </main>
-      }
-    >
+    <TryoutAccessGuard>
+    <Suspense fallback={<PageLoading />}>
       <ChallengeContent />
     </Suspense>
+    </TryoutAccessGuard>
   );
 }

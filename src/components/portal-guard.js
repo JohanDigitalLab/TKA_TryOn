@@ -1,6 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
+import PageLoading from "@/components/page-loading";
+
+const PortalVerification = createContext(null);
+export const usePortalVerification = () => useContext(PortalVerification);
 import { supabase } from "@/lib/supabase";
 import {
   getHomeHref,
@@ -29,6 +33,7 @@ import {
  */
 export default function PortalGuard({ children, allowedTypes }) {
   const [access, setAccess] = useState("checking"); // checking | allowed | denied
+  const [verifiedUser, setVerifiedUser] = useState(null);
   // String stabil agar effect tidak berjalan ulang setiap render.
   const types = (Array.isArray(allowedTypes) ? allowedTypes : [])
     .map((type) => String(type || "").toUpperCase())
@@ -52,6 +57,7 @@ export default function PortalGuard({ children, allowedTypes }) {
           return;
         }
 
+        setVerifiedUser(data.user);
         if (!wanted) {
           setAccess("allowed");
           return;
@@ -99,18 +105,11 @@ export default function PortalGuard({ children, allowedTypes }) {
   }
 
   return (
-    <>
+    <PortalVerification.Provider value={{ status: access, user: verifiedUser }}>
       {children}
       {access === "checking" && (
-        <main
-          className="fixed inset-0 z-50 grid place-items-center bg-slate-50"
-          aria-busy="true"
-        >
-          <p role="status" className="font-semibold text-slate-600">
-            Memeriksa akses…
-          </p>
-        </main>
+        <PageLoading overlay />
       )}
-    </>
+    </PortalVerification.Provider>
   );
 }

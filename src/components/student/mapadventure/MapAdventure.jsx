@@ -18,7 +18,7 @@ import {
   X,
 } from "lucide-react";
 import {
-  buildAnswer,
+  questionSecondsLeft,
   mapadventureReviewRecords,
   safeMaterialUrl,
   STAGES,
@@ -286,43 +286,66 @@ function MaterialReader({ material, game }) {
   );
 }
 function Quiz({ session, game }) {
-  const [draft, setDraft] = useState({});
+  const [draft, setDraft] = useState(() => session.answer_payload || {});
+  const [seconds, setSeconds] = useState(() => questionSecondsLeft(session));
+  const [unsaved, setUnsaved] = useState(false);
+  const saving = useRef(false);
   const q = session.question;
   const feedback = session.feedback;
-  const readOnly = !!feedback;
+  const readOnly = !!feedback || seconds === 0;
   // SecondChance and Ganti soal are retired; every locked answer is final.
   const visibleTools = TOOLS.filter(
     (tool) => !(tool.id === "clue" && q?.has_clue === false),
   );
   const answerDraft = readOnly ? session.answer_payload || {} : draft;
   const hasNext = session.index < session.total - 1;
-  const allHandled = session.total > 0 && session.answered === session.total;
   const effects = session.effects || {};
   const visibleOptions = (q?.options || []).filter(
     (option) => !effects.eliminated?.includes(option.option_code),
   );
-  // Seluruh tahap MapAdventure (practice, sidequest, gatekeeper) tidak memiliki timer.
-  const timed = false;
-  async function answer() {
+  const timed = !!session.deadline_at;
+  const run = game.run;
+  useEffect(() => {
+    const tick = () => setSeconds(questionSecondsLeft(session, performance.now() - (session.clock_received_at ?? performance.now())));
+    const timer = setInterval(tick, 250);
+    return () => clearInterval(timer);
+  }, [session]);
+  useEffect(() => {
+    if (seconds !== 0 || feedback || game.busy) return;
+    const timer = setTimeout(() => { void run("timeout", { attempt_id: session.attempt_id, question_id: q.id }); }, 500);
+    return () => clearTimeout(timer);
+  }, [seconds, feedback, game.busy, run, session.attempt_id, q.id]);
+  useEffect(() => {
+    if (!unsaved) return;
+    const warn = (event) => { event.preventDefault(); event.returnValue = ""; };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [unsaved]);
+  async function changeDraft(value) {
+    if (saving.current || game.busy || readOnly) return;
+    saving.current = true;
+    setDraft(value);
+    setUnsaved(true);
     try {
-      const answer_payload = buildAnswer(q, draft, effects);
-      await game.run("answer", {
-        attempt_id: session.attempt_id,
-        question_id: q.id,
-        answer_payload,
-      });
-    } catch (error) {
-      game.reportError(error.message);
+      const saved = await game.run("answer", { attempt_id: session.attempt_id, question_id: q.id, answer_payload: value });
+      if (saved?.session?.question?.id === q.id) {
+        setDraft(saved.session.answer_payload || {});
+        setUnsaved(false);
+      } else if (!saved) game.reportError("Draft belum terkonfirmasi tersimpan. Coba simpan ulang sebelum meninggalkan soal.");
+    } finally {
+      saving.current = false;
     }
   }
   return (
     <Modal
       title={`${STAGES.find((s) => s.id === session.stage)?.name || "Sesi tersimpan"} · Soal ${session.index + 1}/${session.total}`}
       subtitle={STAGES.find((s) => s.id === session.stage)?.requirement}
-      onClose={game.closeQuiz}
+      onClose={game.busy || (unsaved && !readOnly) ? undefined : game.closeQuiz}
       closeOnBackdrop
       bodyClass="pt-1! px-5! pb-5! sm:pt-1! sm:px-7! sm:pb-7!"
     >
+      {timed && <p role="timer" className="mb-3 font-bold">Sisa waktu: {seconds ?? 0} detik</p>}
+      <p className="mb-3 text-sm">Jawaban disimpan otomatis dan dapat diubah sampai waktu habis. Penilaian dilakukan di akhir sesi.</p>
       {q && (
         <>
           {q.stimulus && (
@@ -368,29 +391,29 @@ function Quiz({ session, game }) {
               disabled={game.busy || readOnly}
               onSelect={(i) => {
                 const code = visibleOptions[i].option_code;
-                setDraft((previous) => ({
+                void changeDraft({
                   option_codes:
                     q.type === "PG_TUNGGAL"
                       ? [code]
-                      : previous.option_codes?.includes(code)
-                        ? previous.option_codes.filter(
+                      : draft.option_codes?.includes(code)
+                        ? draft.option_codes.filter(
                             (value) => value !== code,
                           )
                         : [
-                            ...(previous.option_codes || []).filter(
+                            ...(draft.option_codes || []).filter(
                               (value) => !effects.eliminated?.includes(value),
                             ),
                             code,
                           ],
-                }));
+                });
               }}
               onCategory={(number, value) => {
-                setDraft((previous) => ({
+                void changeDraft({
                   category_answers: {
-                    ...previous.category_answers,
+                    ...draft.category_answers,
                     [number]: value,
                   },
-                }));
+                });
               }}
             />
           </fieldset>
@@ -426,7 +449,7 @@ function Quiz({ session, game }) {
                         aria-label={description}
                         aria-describedby={`map-tool-${tool.id}`}
                         disabled={
-                          game.busy ||
+                          game.busy || readOnly ||
                           (tool.timedOnly && !timed) ||
                           used ||
                           !(game.state.inventory[tool.id] > 0) ||
@@ -468,42 +491,17 @@ function Quiz({ session, game }) {
             {game.error || game.notice}
           </p>
         )}
-        {feedback && (
-          <p
-            role="status"
-            className={`rounded-xl p-3 text-sm font-bold ${feedback.correct ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}`}
-          >
-            {feedback.correct
-              ? "Jawaban benar!"
-              : feedback.is_timeout
-                ? "Waktu habis. Jawaban dicatat salah."
-                : "Jawaban salah. Tetap semangat!"}{" "}
-            Jawaban sudah dikunci.
-          </p>
-        )}
+        {readOnly && <p role="status" className="rounded-xl bg-amber-100 p-3 text-sm">Waktu habis. Jawaban tersimpan sudah dikunci; hasil tersedia setelah sesi selesai.</p>}
+        {unsaved && !readOnly && <button className={button} disabled={game.busy} onClick={() => void changeDraft(draft)}>Coba simpan draft lagi</button>}
         <nav
           aria-label="Navigasi soal"
           className="flex flex-nowrap items-center gap-2"
         >
-          <button
-            className={`${button} px-3! sm:px-5!`}
-            disabled={game.busy || !q || readOnly}
-            onClick={answer}
-          >
-            {game.busy ? (
-              "Menyimpan…"
-            ) : (
-              <>
-                <span className="sm:hidden">Jawab</span>
-                <span className="hidden sm:inline">Kirim Jawaban</span>
-              </>
-            )}
-          </button>
           <div className="ml-auto flex flex-nowrap items-center gap-2">
             <button
               aria-label="Sebelumnya"
               className={`${button} px-3! sm:px-5!`}
-              disabled={game.busy || !q || session.index <= 0}
+              disabled={game.busy || (unsaved && !readOnly) || !q || session.index <= 0}
               onClick={() =>
                 game.run("previous", {
                   attempt_id: session.attempt_id,
@@ -518,7 +516,7 @@ function Quiz({ session, game }) {
               <button
                 aria-label="Sesudahnya"
                 className={`${button} px-3! sm:px-5!`}
-                disabled={game.busy || !q}
+                disabled={game.busy || (unsaved && !readOnly) || !q}
                 onClick={() =>
                   game.run("next", {
                     attempt_id: session.attempt_id,
@@ -533,7 +531,7 @@ function Quiz({ session, game }) {
               <button
                 aria-label="Selesaikan sesi"
                 className={`${button} px-3! sm:px-5!`}
-                disabled={game.busy || !q || !allHandled}
+                disabled={game.busy || (unsaved && !readOnly) || !q}
                 onClick={() =>
                   game.run("complete_node", {
                     nodeId: session.nodeId,

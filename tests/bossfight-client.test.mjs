@@ -1,7 +1,31 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {answerPayload, categoryOptions, createBossfightClient, normalizeQuestion} from '../src/lib/student/bossfight-client.js';
+import {answerPayload, bossfightDisplayNames, categoryOptions, createBossfightClient, normalizeQuestion} from '../src/lib/student/bossfight-client.js';
+
+ test('PvP saved names survive stale batch/finish snapshots without mutating history', async () => {
+  const settings = Object.freeze({IS_PVP:'1', P1_NAME:'Old P1', P2_NAME:'Old P2', SUBJECT:'Matematika'});
+  const history = Object.freeze({settings, records:Object.freeze([{player:0}])});
+  const before = JSON.stringify(history);
+  let persisted = {...settings};
+  const client = createBossfightClient(async () => 'token', async (_url, init) => {
+    const payload = init.body && JSON.parse(init.body);
+    if (payload?.action === 'settings') persisted = {...persisted, ...payload.settings};
+    return {ok:true, json:async () => ({data: {settings:{...persisted}}})};
+  });
+  let saved = (await client()).settings;
+  assert.deepEqual(bossfightDisplayNames(settings, 'Profile', saved), ['Old P1','Old P2']);
+  saved = (await client({action:'settings', settings:{P1_NAME:' New P1 '}})).settings;
+  assert.deepEqual(bossfightDisplayNames(settings, 'Profile', saved), ['New P1','Old P2']);
+  saved = (await client({action:'settings', settings:{P2_NAME:' New P2 '}})).settings;
+  for (const snapshot of [settings, {...settings}, {...settings}]) {
+    assert.deepEqual(bossfightDisplayNames(snapshot, 'Profile', saved), ['New P1','New P2']);
+  }
+  assert.deepEqual(bossfightDisplayNames((await client()).settings, 'Profile'), ['New P1','New P2']);
+  assert.equal(JSON.stringify(history), before);
+  assert.deepEqual(bossfightDisplayNames({...settings, IS_PVP:'0'}, 'Profile', saved), ['Profile','New P2']);
+  assert.deepEqual(bossfightDisplayNames(settings, 'Profile', {P1_NAME:'',P2_NAME:'  '}), ['Profile','Player2']);
+});
 
 test('all real question types preserve option codes and category values', () => {
   const q = {text:'Question',options:[{option_code:'C',option_text:'Three'},{option_code:'A',option_text:'One'}],answer_keys:{options:['A']}};
@@ -46,7 +70,15 @@ test('arena removes mock rewards and only displays finished server results', () 
   assert.match(questions, /Kembali ke navigasi soal/);
   assert.match(ui, /h-dvh max-w-3xl rounded-none/);
   assert.match(ui,/SHOW_TIPS: "0"/);
-  assert.match(ui, /settings.IS_PVP === "1" \? settings.P1_NAME\?\.trim\(\) \|\| profileNameRef.current : profileNameRef.current/);
+  assert.match(ui, /setNames\(bossfightDisplayNames\(settings, profileNameRef.current, displayNamesRef.current\)\)/);
+  const save = ui.slice(ui.indexOf('async function saveSettings(patch)'), ui.indexOf('const powerButtons'));
+  assert.ok(save.indexOf('await request(') < save.indexOf('displayNamesRef.current = data.settings'));
+  assert.match(save, /bossfightDisplayNames\(session\?\.settings \|\| data.settings/);
+  assert.doesNotMatch(save, /setSession|setRecords|sessionStorage/);
+  assert.match(ui, /label=\{names\[0\]\}/);
+  assert.match(ui, /label=\{pvp \? names\[1\] : bossName\}/);
+  assert.match(ui, /const activeName = names\[currentPlayer\]/);
+  assert.match(ui, /<BossFightReview records=\{records\} names=\{names\}/);
   assert.match(ui, /\{P1_NAME: name\}/);
   assert.match(ui, /applySettings\(next.settings, next.player_name\)/);
   assert.match(ui, /subject === "Acak" \? "BOSS LEVEL 10" : subject/);
