@@ -8,6 +8,9 @@
 -- Uses base public.tryout_participants directly, explicitly approved; no recipient rename.
 -- SQL Editor: prepend SET above to this WHOLE file in ONE execution (pooled sessions may change).
 -- See SCHOOL_TRYOUTS.md for backup, run order and rollback.
+
+-- since tables have been created in migration-create-assignments-tryouts.sql, 
+-- the source is now in_place; no fallback to fresh.
 SET school_tryouts.source = 'in_place';
 
 BEGIN;
