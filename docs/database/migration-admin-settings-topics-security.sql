@@ -70,7 +70,7 @@ REVOKE ALL ON FUNCTION private.escape_learning_material_html(text) FROM PUBLIC, 
 CREATE OR REPLACE FUNCTION private.learning_material_math_is_safe(p_value text)
 RETURNS boolean LANGUAGE plpgsql IMMUTABLE SET search_path = pg_catalog AS $$
 DECLARE
-  commands constant text := 'frac|dfrac|tfrac|sqrt|pm|mp|times|div|cdot|le|ge|leq|geq|ne|neq|approx|equiv|infty|pi|theta|alpha|beta|gamma|delta|Delta|sigma|Sigma|omega|Omega|lambda|mu|rho|phi|varphi|sin|cos|tan|log|ln|exp|lim|sum|prod|int|left|right|big|Big|langle|rangle|lvert|rvert|lceil|rceil|lfloor|rfloor|overline|underline|vec|hat|bar|text|mathrm|mathbf|mathit|mathbb|quad|qquad|begin|end|in|notin|subset|cup|cap|emptyset|forall|exists|rightarrow|Rightarrow|degree';
+  commands constant text := 'frac|dfrac|tfrac|sqrt|pm|mp|times|div|cdot|le|ge|leq|geq|ne|neq|approx|equiv|infty|pi|theta|alpha|beta|gamma|delta|Delta|sigma|Sigma|omega|Omega|lambda|mu|rho|phi|varphi|sin|cos|tan|log|ln|exp|lim|sum|prod|int|left|right|big|Big|langle|rangle|lvert|rvert|lceil|rceil|lfloor|rfloor|overline|underline|vec|hat|bar|text|textasciicircum|mathrm|mathbf|mathit|mathbb|quad|qquad|begin|end|in|notin|subset|cup|cap|emptyset|forall|exists|rightarrow|Rightarrow|degree';
 BEGIN
   RETURN coalesce(length(btrim(p_value)) > 0 AND length(p_value) <= 4096 AND octet_length(p_value) <= 8192
     AND p_value !~ '[<>[:cntrl:]]' AND p_value !~ U&'[\007F-\009F]'

@@ -4,12 +4,15 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
-  safeMaterialUrl, escapeMaterialHtml, sanitizeLearningMaterial,
+  safeMaterialUrl, escapeMaterialHtml, sanitizeLearningMaterial, MATH_COMMANDS,
   clipboardMaterialHtml, plainTextToMaterialHtml,
 } from '../src/lib/admin/learning-material.mjs';
 import * as legacy from '../src/lib/admin/master-fields.mjs';
 import { formulaHtml } from '../src/lib/admin/material-math.mjs';
-import { wordClipboard, expectedSources, run, nested, power } from './fixtures/word-math-clipboard.mjs';
+import { wordClipboard, expectedSources, run, nested, power, conditionalWordFraction, wordFractionSource, wordFraction, mixedWordClipboard, styledWordFraction, styledWordRun, reportedWordClipboard, reportedWordDiagnostic, reportedItalicClipboard, reportedItalicDiagnostic, literalWordNumerator, literalWordSource } from './fixtures/word-math-clipboard.mjs';
+import katex from 'katex';
+import { convertOfficeClipboardMath, prepareOfficeClipboardHtml } from '../src/lib/admin/office-math.mjs';
+import { macronWordClipboard, macronWordSource, rawMacronRun } from './fixtures/word-math-clipboard.mjs';
 
 // Tooling only, never an application dependency or a silently skipped test.
 // Supply absolute module paths on other machines, or use an existing npm cache.
@@ -67,6 +70,12 @@ test('exports and legacy reexport preserve the independent master-field helpers'
   assert.equal(sanitizeLearningMaterial(null), '');
   assert.equal(escapeMaterialHtml(null), '');
   assert.equal(safeMaterialUrl(null), '');
+});
+
+test('client and SQL math command vocabularies stay identical without executing database', () => {
+  const sqlCommands = read('migration-admin-settings-topics-security.sql').match(/commands constant text := '([^']+)'/)[1];
+  assert.equal(sqlCommands, MATH_COMMANDS);
+  assert.ok(sqlCommands.split('|').includes('textasciicircum'));
 });
 
 test('literal plain-text fallback preserves lines and never interprets entity text', () => {
@@ -150,18 +159,25 @@ test('PGlite: exact SQL URL/escaping/tokenizer parity and stored image roundtrip
   const clipboardDom = new JSDOM('');
   const originalDocument = Object.getOwnPropertyDescriptor(globalThis, 'document');
   Object.defineProperty(globalThis, 'document', { configurable: true, value: clipboardDom.window.document });
-  let convertedWord;
-  try { convertedWord = clipboardMaterialHtml(wordClipboard); }
+  let convertedWord, convertedMacron;
+  try {
+    convertedWord = clipboardMaterialHtml(wordClipboard);
+    convertedMacron = clipboardMaterialHtml(macronWordClipboard({ split: true }));
+  }
   finally {
     if (originalDocument) Object.defineProperty(globalThis, 'document', originalDocument); else delete globalThis.document;
     clipboardDom.window.close();
   }
+  await check(convertedMacron, convertedMacron);
+  const macronRow = (await db.query(`INSERT INTO subject_topics(subject_code,theme,topic,learning_material) VALUES ('MTK','Macron','Clipboard',$1) RETURNING id,learning_material`, [convertedMacron])).rows[0];
+  assert.equal(macronRow.learning_material, convertedMacron);
+  assert.equal((await db.query('UPDATE subject_topics SET learning_material=$1 WHERE id=$2 RETURNING learning_material', [sanitizeLearningMaterial(macronRow.learning_material), macronRow.id])).rows[0].learning_material, convertedMacron);
   await check(convertedWord, convertedWord);
   const wordRow = (await db.query(`INSERT INTO subject_topics(subject_code,theme,topic,learning_material) VALUES ('MTK','Word','Clipboard',$1) RETURNING id,learning_material`, [convertedWord])).rows[0];
   assert.equal(wordRow.learning_material, convertedWord);
   assert.equal((await db.query('UPDATE subject_topics SET learning_material=$1 WHERE id=$2 RETURNING learning_material', [convertedWord, wordRow.id])).rows[0].learning_material, convertedWord);
   const formula = (source, display = 'inline', extra = '') => `<span data-math="${source}" data-display="${display}"${extra}></span>`;
-  for (const source of [...expectedSources, '\\frac{1}{2}', 'x^{2}', '\\sqrt{x}', 'α + β = ½', 'x \u0026lt; y', 'x \u0026amp; y', 'x \u0026quot;y\u0026quot;', '😀'.repeat(1024)]) {
+  for (const source of [...expectedSources, macronWordSource, '\\bar{\\bar{x}}', '\\frac{1}{2}', 'x^{2}', '\\sqrt{x}', 'α + β = ½', 'x \u0026lt; y', 'x \u0026amp; y', 'x \u0026quot;y\u0026quot;', '😀'.repeat(1024)]) {
     const html = formula(source);
     await check(html, html);
     const row = (await db.query(`INSERT INTO subject_topics(subject_code,theme,topic,learning_material) VALUES ('MTK','Math','Roundtrip',$1) RETURNING id,learning_material`, [html])).rows[0];
@@ -248,6 +264,267 @@ test('browser clipboard: inert Word conversion, semantic formatting, entities an
     assert.match(safe, /Sebelum <span data-math=.*<\/span> sesudah x<sup>3<\/sup> H<sub>2<\/sub>O <img src="\/fixture.png" alt="diagram">/);
     assert.doesNotMatch(safe, /SourceURL|Version:|m:oMath|xmlns|<!--/);
     assert.equal(sanitizeLearningMaterial(safe), safe);
+  });
+  await t.test('Word 2004 OMML comments: formatting wrappers and inherited/default/alias namespaces preserve vertical fractions', () => {
+    const namespaces = ['http://schemas.microsoft.com/office/2004/12/omml',
+      'http://schemas.openxmlformats.org/officeDocument/2006/math', 'http://purl.oclc.org/ooxml/officeDocument/math'];
+    for (const namespace of namespaces) for (const inherited of ['html', 'body', 'wrapper', 'math']) {
+      for (const prefix of ['m', 'eq', '']) for (const wrapper of ['span', 'p', 'div']) {
+        const warnings = [];
+        const input = conditionalWordFraction({ namespace, inherited, prefix, wrapper });
+        assert.equal(clipboardMaterialHtml(input, '', { onWarning: m => warnings.push(m) }),
+          `<div><div><p>Sebelum ${formulaHtml(wordFractionSource)} sesudah.</p></div></div>`,
+          JSON.stringify({ namespace, inherited, prefix, wrapper }));
+        assert.deepEqual(warnings, []);
+      }
+    }
+  });
+  await t.test('exact user diagnostic reproduction: Office html40 DOM without m:t or w:t', () => {
+    for (const textLocation of ['run', 'span']) {
+      const input = reportedWordClipboard({ textLocation });
+      assert.doesNotMatch(input, /<(?:m|w):t[\s>]/i);
+      const direct = document.createElement('template');
+      direct.innerHTML = prepareOfficeClipboardHtml(reportedWordClipboard({ textLocation, conditional: false }));
+      assert.equal(direct.content.querySelector('span').namespaceURI, 'http://www.w3.org/1999/xhtml');
+      assert.equal(direct.content.querySelector('[xmlns]').getAttribute('xmlns'), 'http://www.w3.org/TR/REC-html40');
+      const holder = document.createElement('template');
+      holder.innerHTML = prepareOfficeClipboardHtml(input);
+      const warnings = [];
+      // Force reporting even after successful conversion, preserving the v1 wire format.
+      convertOfficeClipboardMath(holder.content, document, () => { throw Error('diagnostic probe'); }, m => warnings.push(m));
+      assert.equal(warnings.length, 1);
+      assert.equal(warnings[0].slice(warnings[0].indexOf('OMML-DIAG-v1')), reportedWordDiagnostic);
+    }
+  });
+  await t.test('second exact diagnostic: italic Word wrappers convert without copying attributes', () => {
+    for (const conditional of [true, false]) {
+      const holder = document.createElement('template');
+      holder.innerHTML = prepareOfficeClipboardHtml(reportedItalicClipboard({ conditional }));
+      const diagnostics = [];
+      convertOfficeClipboardMath(holder.content, document, () => { throw Error('diagnostic probe'); }, m => diagnostics.push(m));
+      assert.equal(diagnostics[0].slice(diagnostics[0].indexOf('OMML-DIAG-v1')), reportedItalicDiagnostic);
+      const warnings = [];
+      const safe = clipboardMaterialHtml(reportedItalicClipboard({ conditional }), '', { onWarning: m => warnings.push(m) });
+      assert.equal(safe, `<div><div><p>Sebelum ${formulaHtml('\\frac{a}{b}')} sesudah.</p></div></div>`);
+      assert.deepEqual(warnings, []);
+    }
+  });
+  await t.test('literal Word math escapes special characters and revalidates NFKC with actual strict renderer', () => {
+    const cases = [
+      [literalWordNumerator, literalWordSource],
+      ['{}_^&#%$', '\\frac{\\{\\}\\_\\text{\\textasciicircum}\\&\\#\\%\\$}{b}'],
+      ['｛ｘ｝＿＾％＆＃＄', '\\frac{\\{x\\}\\_\\text{\\textasciicircum}\\%\\&\\#\\$}{b}'],
+      ['𝛼+𝜋+𝟚+²', '\\frac{\\alpha +\\pi +2+^{2}}{b}'],
+      ['a_b^2', '\\frac{a\\_b\\text{\\textasciicircum}2}{b}'],
+    ];
+    for (const [numerator, source] of cases) for (const textLocation of ['run', 'span']) {
+      const warnings = [];
+      const safe = clipboardMaterialHtml(reportedWordClipboard({ numerator, textLocation }), '', { onWarning: m => warnings.push(m) });
+      const holder = document.createElement('template'); holder.innerHTML = safe;
+      assert.equal(holder.content.querySelector('[data-math]')?.dataset.math, source, numerator);
+      assert.deepEqual(warnings, []);
+      assert.equal(sanitizeLearningMaterial(safe), safe);
+      const rendered = document.createElement('div');
+      rendered.innerHTML = katex.renderToString(source, { strict: 'error', trust: false, throwOnError: true });
+      assert.equal(rendered.querySelector('mfrac').children.length, 2);
+      assert.equal(rendered.querySelectorAll('msup,msub,msubsup').length, numerator.includes('²') ? 1 : 0);
+    }
+  });
+  await t.test('macron diagnostic fraction preserves bars and subscripts, including split raw Word runs', () => {
+    for (const split of [false, true]) for (const conditional of [false, true]) {
+      const warnings = [];
+      const safe = clipboardMaterialHtml(macronWordClipboard({ split, conditional }), '', { onWarning: m => warnings.push(m) });
+      assert.deepEqual(warnings, []);
+      const holder = document.createElement('template'); holder.innerHTML = safe;
+      assert.equal(holder.content.querySelector('[data-math]')?.dataset.math, macronWordSource);
+      assert.equal(sanitizeLearningMaterial(safe), safe);
+      const rendered = document.createElement('div');
+      rendered.innerHTML = katex.renderToString(macronWordSource, { strict: 'error', trust: false, throwOnError: true });
+      assert.equal(rendered.querySelectorAll('mfrac').length, 1);
+      assert.equal(rendered.querySelectorAll('msub').length, 4);
+      assert.equal(rendered.querySelectorAll('mover').length, 2);
+    }
+  });
+  await t.test('macrons are semantic atoms after NFC/NFKC, never stripped or applied to whole preceding text', () => {
+    const cases = [
+      ['x\u0304', '\\bar{x}'], ['a\u0304', '\\bar{a}'], ['ā', '\\bar{a}'],
+      ['𝑥\u0304', '\\bar{x}'], ['𝛼\u0304', '\\bar{\\alpha }'],
+      ['ab\u0304', 'a\\bar{b}'], ['x\u0304\u0304', '\\bar{\\bar{x}}'],
+      [rawMacronRun('𝑥') + '<i><w:r><w:rPr/><w:t>\u0304</w:t></w:r></i>', '\\bar{x}'],
+      ['<m:r><m:t>a</m:t><m:t>\u0304</m:t></m:r>', '\\bar{a}'],
+    ];
+    for (const [input, expected] of cases) {
+      const warnings = [];
+      const safe = clipboardMaterialHtml(mixedWordClipboard(`<m:oMath><m:e>${input}</m:e></m:oMath>`), '', { onWarning: m => warnings.push(m) });
+      const holder = document.createElement('template'); holder.innerHTML = safe;
+      assert.equal(holder.content.querySelector('[data-math]')?.dataset.math, expected, input);
+      assert.deepEqual(warnings, []);
+      assert.doesNotThrow(() => katex.renderToString(expected, { strict: 'error', trust: false, throwOnError: true }));
+    }
+    // Accented atoms remain grouped when nested in scripts/fractions.
+    const nestedAccent = `<m:oMath><m:sSup><m:e>${run('x\u0304\u0304')}</m:e><m:sup>${run('2')}</m:sup></m:sSup></m:oMath>`;
+    assert.equal(clipboardMaterialHtml(nestedAccent), formulaHtml('{\\bar{\\bar{x}}}^{2}'));
+  });
+  await t.test('orphan macrons and marks across semantic boundaries fail closed; injection stays literal/rejected', () => {
+    for (const input of [
+      run('\u0304'), run(' \u0304'), run('+\u0304'), run('x \u0304'), run('x\u0301'),
+      `<m:f><m:num>${run('x')}</m:num><m:den>${run('\u0304')}</m:den></m:f>`,
+      `<m:sSub><m:e>${run('x')}</m:e><m:sub>${run('\u0304')}</m:sub></m:sSub>`,
+      `<m:sSub><m:e>${run('x')}</m:e><m:sub>${run('1')}</m:sub></m:sSub>${run('\u0304')}`,
+      `<m:f><m:num>${run('x')}</m:num><m:den>${run('y')}</m:den></m:f>${run('\u0304')}`,
+      rawMacronRun('x') + '<span xmlns="https://evil.test/ns">\u0304</span>',
+      rawMacronRun('x') + '<img src="https://evil.test/x" onerror="bad()">' + rawMacronRun('\u0304'),
+      run('x\u0304\\href{evil}{y}'), run('𝑥\u0304＼def｛x｝'),
+    ]) {
+      const warnings = [];
+      const safe = clipboardMaterialHtml(mixedWordClipboard(`<m:oMath>${input}</m:oMath>`), '', { onWarning: m => warnings.push(m) });
+      assert.doesNotMatch(safe, /data-math=|onerror=|<img|<script/, input);
+      assert.equal(warnings.length, 1, input);
+    }
+    for (const input of [run('\u0304'), run('+\u0304')]) {
+      const warnings = [];
+      clipboardMaterialHtml(`<m:oMath>${input}</m:oMath>`, '', { onWarning: m => warnings.push(m) });
+      assert.match(warnings[0], /U\+0304/);
+    }
+  });
+  await t.test('rejected character reports only original Unicode codepoint, never formula text or normalized TeX', () => {
+    for (const [numerator, point] of [
+      ['PRIVATE\\\\href{evil}{x}', 'U+005C'], ['PRIVATE＼href{x}', 'U+FF3C'],
+      ['PRIVATE😀', 'U+1F600'], ['PRIVATE\u0026lt;x', 'U+003C'], ['PRIVATE\u200b', 'U+200B'],
+      ['PRIVATE\u037a', 'U+037A'],
+    ]) {
+      const warnings = [];
+      const safe = clipboardMaterialHtml(reportedWordClipboard({ numerator }), '', { onWarning: m => warnings.push(m) });
+      assert.doesNotMatch(safe, /data-math=/);
+      assert.ok(warnings[0].includes(`karakter matematika belum didukung (${point})`), warnings[0]);
+      assert.doesNotMatch(warnings[0], /PRIVATE|href|evil|😀|＼/);
+    }
+  });
+  await t.test('passive inline Word allowlist stays namespace checked and context scoped', () => {
+    for (const tag of ['span', 'i', 'b', 'em', 'strong', 'u']) {
+      const valid = reportedItalicClipboard().replaceAll('<i ', `<${tag} onclick="window.pwned=1" data-secret="PRIVATE" `).replaceAll('</i>', `</${tag}>`);
+      assert.match(clipboardMaterialHtml(valid), /data-math=/, tag);
+      assert.doesNotMatch(clipboardMaterialHtml(valid), /onclick|PRIVATE|style|xmlns/);
+      for (const ns of ['https://evil.test/ns', '', 'http://www.w3.org/TR/REC-html40/', 'http://www.w3.org/2000/svg']) {
+        assert.doesNotMatch(clipboardMaterialHtml(valid.replace(`<${tag} onclick=`, `<${tag} xmlns="${ns}" onclick=`)), /data-math=/, `${tag} ${ns}`);
+      }
+      assert.doesNotMatch(clipboardMaterialHtml(`<m:oMath><${tag}>literal</${tag}></m:oMath>`), /data-math=/);
+      assert.doesNotMatch(clipboardMaterialHtml(`<math><mrow><${tag}>literal</${tag}></mrow></math>`), /data-math=/);
+    }
+  });
+  await t.test('reported Word html40 literal fraction converts in run/span and conditional/direct variants', () => {
+    for (const htmlNamespace of ['http://www.w3.org/TR/REC-html40', 'http://www.w3.org/1999/xhtml']) {
+      for (const textLocation of ['run', 'span']) for (const conditional of [true, false]) {
+        const warnings = [];
+        const safe = clipboardMaterialHtml(reportedWordClipboard({ htmlNamespace, textLocation, conditional }), '', { onWarning: m => warnings.push(m) });
+        assert.equal(safe, `<div><div><p>Sebelum ${formulaHtml('\\frac{a}{b}')} sesudah.</p></div></div>`, JSON.stringify({ htmlNamespace, textLocation, conditional, warnings }));
+        assert.deepEqual(warnings, []);
+        assert.equal(sanitizeLearningMaterial(safe), safe);
+      }
+    }
+  });
+  await t.test('reported literal tokens stay scoped; foreign namespaces and active elements never unwrap', () => {
+    const paste = input => clipboardMaterialHtml(input);
+    for (const textLocation of ['run', 'span']) {
+      for (const numerator of ['a×k', '𝑥+½', 'α−β']) {
+        assert.match(paste(reportedWordClipboard({ textLocation, numerator })), /data-math=/);
+      }
+      for (const numerator of ['\\href{evil}{x}', '＼href｛evil｝｛x｝', '\\def\\x{x}', '\\htmlClass{evil}{x}', '\\begin{matrix}x&y\\end{matrix}', '<x>', '<a>a</a>', '<img src="https://evil.test/x">', '<script>bad()</script>', '<svg><text>a</text></svg>', '<unknown>a</unknown>']) {
+        assert.doesNotMatch(paste(reportedWordClipboard({ textLocation, numerator })), /data-math=/, numerator);
+      }
+    }
+    for (const htmlNamespace of ['https://evil.test/ns', '', 'http://www.w3.org/TR/REC-html40/', 'http://www.w3.org/2000/svg']) {
+      assert.doesNotMatch(paste(reportedWordClipboard({ htmlNamespace })), /data-math=/, htmlNamespace);
+    }
+    for (const input of [
+      reportedWordClipboard().replaceAll('<span>', '<span xmlns="https://evil.test/ns">'),
+      reportedWordClipboard().replaceAll('<m:r>', '<m:r xmlns:m="https://evil.test/ns">'),
+      reportedWordClipboard().replace('<xml>', '<xml xmlns="https://evil.test/ns">'),
+      reportedWordClipboard().replaceAll('<span>', '<foreign:span xmlns:foreign="http://www.w3.org/1999/xhtml">').replaceAll('</span>', '</foreign:span>'),
+      '<m:oMath>literal</m:oMath>', '<m:oMath><span>literal</span></m:oMath>',
+      '<m:oMath><m:f>a<m:num>b</m:num><m:den>c</m:den></m:f></m:oMath>',
+      '<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><span>a</span></mrow></math>',
+    ]) assert.doesNotMatch(paste(input), /data-math=/, input);
+    // Test real DOM namespaceURI too, not just xmlns attributes parsed as HTML.
+    for (const namespace of ['https://evil.test/ns', 'http://www.w3.org/2000/svg']) {
+      const holder = document.createElement('template');
+      holder.innerHTML = '<m:oMath><m:f><m:num></m:num><m:den><m:r>b</m:r></m:den></m:f></m:oMath>';
+      const span = document.createElementNS(namespace, 'span'); span.textContent = 'a';
+      holder.content.querySelector('m\\:num').append(span);
+      const warnings = [];
+      convertOfficeClipboardMath(holder.content, document, formulaHtml, m => warnings.push(m));
+      assert.equal(holder.content.querySelector('[data-math]'), null);
+      assert.equal(warnings.length, 1);
+    }
+    const hostile = reportedWordClipboard().replaceAll('<span>', '<span onclick="window.pwned=1" style="background:url(https://evil.test/bg)" data-private="SECRET">');
+    const safe = paste(hostile);
+    assert.match(safe, /data-math=/);
+    assert.doesNotMatch(safe, /SECRET|style|onclick|xmlns|evil/);
+  });
+  await t.test('mixed Word HTML regression: styled num/den and Word runs retain actual fraction contents', () => {
+    // Before this fix mixedWordClipboard(styledWordFraction) produced exactly:
+    // <div><div><p>Sebelum [Rumus Word: ([elemen asing])/([elemen asing])] sesudah.</p></div></div>
+    const warnings = [];
+    const paste = html => clipboardMaterialHtml(html, '', { onWarning: m => warnings.push(m) });
+    assert.equal(paste(mixedWordClipboard(styledWordFraction)), `<div><div><p>Sebelum ${formulaHtml('\\frac{a}{b}')} sesudah.</p></div></div>`);
+    assert.equal(paste(mixedWordClipboard()), `<div><div><p>Sebelum ${formulaHtml(wordFractionSource)} sesudah.</p></div></div>`);
+    for (const namespace of ['http://schemas.openxmlformats.org/wordprocessingml/2006/main', 'http://purl.oclc.org/ooxml/wordprocessingml/main', 'http://schemas.microsoft.com/office/word/2003/wordml']) {
+      const alias = mixedWordClipboard().replaceAll('w:', 'wp:').replaceAll('xmlns:w=', 'xmlns:wp=').replace('http://schemas.openxmlformats.org/wordprocessingml/2006/main', namespace);
+      assert.match(paste(alias), /data-math=/);
+      assert.match(paste(alias), /a\\times k/);
+    }
+    assert.equal(paste(`<m:oMath><m:f><m:num><span style="font-family:Cambria">a</span></m:num><m:den>${styledWordRun('b')}</m:den></m:f></m:oMath>`), formulaHtml('\\frac{a}{b}'));
+    assert.deepEqual(warnings, []);
+  });
+  await t.test('mixed Word allowlist rejects foreign/active children, namespace spoofing and text markup', () => {
+    const warnings = [];
+    const paste = html => clipboardMaterialHtml(html, '', { onWarning: m => warnings.push(m) });
+    for (const tag of ['unknown', 'a', 'div', 'script', 'style', 'iframe', 'object', 'template', 'svg', 'img']) {
+      const value = styledWordFraction.replace(/<span[^>]*>/g, `<${tag}>`).replaceAll('</span>', `</${tag}>`);
+      assert.doesNotMatch(paste(mixedWordClipboard(value)), /data-math=/, tag);
+    }
+    for (const value of [
+      styledWordFraction.replaceAll('<span ', '<span xmlns="https://evil.test/ns" '),
+      styledWordFraction.replaceAll('<w:r ', '<w:r xmlns:w="https://evil.test/ns" '),
+      styledWordFraction.replaceAll('<w:t ', '<w:t xmlns:w="https://evil.test/ns" '),
+      styledWordFraction.replace('>a</w:t>', '><b>a</b></w:t>'),
+      styledWordFraction.replaceAll('<span ', '<evil:span ').replaceAll('</span>', '</evil:span>'),
+    ]) assert.doesNotMatch(paste(mixedWordClipboard(value)), /data-math=/);
+    const hostile = styledWordFraction.replaceAll('<span ', '<span onclick="window.pwned=1" style="background:url(https://evil.test/bg)" data-private="SECRET_ATTRIBUTE" ');
+    const safe = paste(mixedWordClipboard(hostile));
+    assert.match(safe, /data-math=/);
+    assert.doesNotMatch(safe, /evil|SECRET|onclick|style|xmlns/);
+    assert.ok(warnings.length >= 10);
+  });
+  await t.test('unsupported clipboard exposes a bounded copyable structure report without private values', () => {
+    const warnings = [];
+    const value = styledWordFraction.replaceAll('<span ', '<unknown data-secret="SECRET_ATTRIBUTE" style="background:url(https://private.test)" ').replaceAll('</span>', '</unknown>').replace('>a</w:t>', '>SECRET_FORMULA</w:t>');
+    const safe = clipboardMaterialHtml(mixedWordClipboard(value), '', { onWarning: m => warnings.push(m) });
+    assert.match(safe, /\[Rumus Word: \(\[elemen asing\]\)\/\(\[elemen asing\]\)\]/);
+    const report = warnings.join(' ');
+    assert.match(report, /OMML-DIAG-v1.*m:num\[omml\].*unknown\[undeclared;style\].*w:r\[word\].*w:t\[word\]/);
+    assert.doesNotMatch(report, /SECRET|private\.test|Cambria|00112233|xmlns|<|>/);
+    assert.ok(report.length < 6000);
+  });
+  await t.test('comment extraction respects nearest namespace declarations and never traverses active/unknown wrappers', () => {
+    const valid = conditionalWordFraction({ inherited: 'wrapper', prefix: 'eq' });
+    const warnings = [];
+    const paste = html => clipboardMaterialHtml(html, '', { onWarning: m => warnings.push(m) });
+    assert.match(paste(valid.replace('<html>', '<html xmlns:eq="https://evil.test/math">')), /data-math=/);
+    assert.doesNotMatch(paste(conditionalWordFraction({ inherited: 'body', prefix: 'eq' })
+      .replace('<span>', '<span xmlns:eq="https://evil.test/math">')), /data-math=/);
+    assert.match(paste(conditionalWordFraction({ namespace: 'https://evil.test/math' })), /namespace\/struktur tidak dikenali/);
+    for (const wrapper of ['script', 'style', 'iframe', 'object', 'template', 'svg', 'unknown']) {
+      assert.doesNotMatch(paste(conditionalWordFraction({ wrapper })), /data-math=/, wrapper);
+    }
+    const hostile = valid.replace('<span ', '<span onclick="window.pwned=1" style="background:url(https://evil.test/bg)" ')
+      .replace('</span></xml>', '</span><img src="https://evil.test/comment" onerror="window.pwned=1"><script>window.pwned=1</script></xml>');
+    const safe = paste(hostile);
+    assert.match(safe, /data-math=/);
+    assert.doesNotMatch(safe, /evil|onclick|style|script|xmlns/);
+    assert.doesNotMatch(paste(valid.replace('<xml>', '<xml><!ENTITY x SYSTEM "https://evil.test/entity">')), /data-math=/);
+    assert.equal(paste('<!--' + wordFraction + '-->'), '');
+    assert.ok(warnings.length > 0);
   });
   await t.test('namespace aliases/default/strict namespaces, indices, radical degree and grouping', () => {
     const wrap = value => `<m:oMath>${value}</m:oMath>`;

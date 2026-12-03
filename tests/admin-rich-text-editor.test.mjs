@@ -12,7 +12,7 @@ import * as math from '../src/lib/admin/material-math.mjs';
 
 import * as content from '../src/lib/material-content.mjs';
 
-import { wordClipboard, expectedSources } from './fixtures/word-math-clipboard.mjs';
+import { wordClipboard, expectedSources, conditionalWordFraction, wordFractionSource, mixedWordClipboard, styledWordFraction, reportedWordClipboard, reportedItalicClipboard, literalWordNumerator, literalWordSource } from './fixtures/word-math-clipboard.mjs';
 
 // Existing cached tooling only: never install a dependency or silently skip UI tests.
 async function jsdomTooling() {
@@ -236,6 +236,110 @@ test('mounted rich-text editor handlers (React + jsdom, no live services)', asyn
       await act(async () => f.textbox().dispatchEvent(event));
       assert.equal(f.textbox().textContent, 'RTF fallback');
       assert.match(document.querySelector('[role=alert]').textContent, /hanya menyediakan RTF/);
+    } finally { await f.unmount(); }
+  });
+  await t.test('legacy Word namespace wrapped comment pastes inline vertical fractions and survives save/reload/edit', async () => {
+    const f = await fixture('');
+    try {
+      await f.paste(conditionalWordFraction({ inherited: 'body', prefix: 'eq' }));
+      const assertFractions = () => {
+        const marker = f.textbox().querySelector('[data-math]');
+        assert.ok(marker);
+        assert.equal(marker.dataset.math, wordFractionSource);
+        assert.equal(marker.dataset.display, 'inline');
+        assert.equal(marker.querySelectorAll('.mfrac').length, 2);
+        assert.equal(marker.querySelectorAll('mfrac').length, 2, 'semantic numerator/denominator, not literal slashes');
+        assert.equal(marker.contentEditable, 'false');
+        assert.match(marker.parentElement.textContent, /^Sebelum .* sesudah\.$/);
+        assert.equal(f.textbox().querySelector('script,img,[onclick]'), null);
+        assert.equal(document.querySelector('[role=alert]'), null);
+      };
+      assertFractions();
+      const saved = f.changes.at(-1);
+      assert.doesNotMatch(saved, /katex|xmlns|<!--|Rumus Word/);
+      assert.equal(saved, material.sanitizeLearningMaterial(saved));
+      await f.replace(''); await f.replace(saved); assertFractions();
+      await f.click(f.textbox().querySelector('[data-math]'));
+      assert.equal(document.querySelector('textarea').value, wordFractionSource);
+      await f.click(f.button('Terapkan rumus'));
+      assert.equal(f.changes.at(-1), saved);
+      assertFractions();
+    } finally { await f.unmount(); }
+  });
+  await t.test('mixed Word styled runs render a,b,a×k,b×k and survive canonical save/reload', async () => {
+    const f = await fixture('');
+    const check = () => {
+      const marker = f.textbox().querySelector('[data-math]');
+      assert.equal(marker?.dataset.math, wordFractionSource);
+      assert.equal(marker.dataset.display, 'inline');
+      assert.deepEqual([...marker.querySelectorAll('mfrac')].map(n => [...n.children].map(c => c.textContent)), [['a', 'b'], ['a×k', 'b×k']]);
+      assert.equal(marker.querySelectorAll('.mfrac').length, 2);
+      assert.equal(document.querySelector('[role=alert]'), null);
+    };
+    try {
+      await f.paste(mixedWordClipboard()); check();
+      const saved = f.changes.at(-1);
+      assert.doesNotMatch(saved, /Rumus Word|katex|style|xmlns|w:r|<!--/);
+      assert.equal(material.sanitizeLearningMaterial(saved), saved);
+      await f.replace(''); await f.replace(saved); check();
+      await f.click(f.textbox().querySelector('[data-math]'));
+      assert.equal(document.querySelector('textarea').value, wordFractionSource);
+      await f.click(f.button('Terapkan rumus')); check();
+      assert.equal(f.changes.at(-1), saved);
+      await f.replace('');
+      await f.paste(mixedWordClipboard(styledWordFraction.replaceAll('<span ', '<unknown ').replaceAll('</span>', '</unknown>')));
+      assert.match(document.querySelector('[role=alert]').textContent, /salin laporan struktur.*OMML-DIAG-v1/);
+      assert.doesNotMatch(f.changes.at(-1), /OMML-DIAG/);
+    } finally { await f.unmount(); }
+  });
+  await t.test('exact reported Word structure: literal a/b render vertically and save/reload/edit without token loss', async () => {
+    const f = await fixture('');
+    const check = () => {
+      const marker = f.textbox().querySelector('[data-math]');
+      assert.equal(marker?.dataset.math, '\\frac{a}{b}');
+      assert.equal(marker.dataset.display, 'inline');
+      assert.equal(marker.querySelectorAll('.mfrac').length, 1);
+      assert.deepEqual([...marker.querySelector('mfrac').children].map(n => n.textContent), ['a', 'b']);
+      assert.equal(document.querySelector('[role=alert]'), null);
+    };
+    try {
+      for (const textLocation of ['run', 'span']) {
+        await f.replace('');
+        await f.paste(reportedWordClipboard({ textLocation })); check();
+        const saved = f.changes.at(-1);
+        assert.equal(material.sanitizeLearningMaterial(saved), saved);
+        assert.doesNotMatch(saved, /katex|xmlns|style|<!--|Rumus Word/);
+        await f.replace(''); await f.replace(saved); check();
+        await f.click(f.textbox().querySelector('[data-math]'));
+        assert.equal(document.querySelector('textarea').value, '\\frac{a}{b}');
+        await f.click(f.button('Terapkan rumus')); check();
+        assert.equal(f.changes.at(-1), saved);
+      }
+    } finally { await f.unmount(); }
+  });
+  await t.test('italic reported fraction and literal punctuation preserve semantic content through editor reload/edit', async () => {
+    const f = await fixture('');
+    try {
+      for (const [input, source, parts] of [
+        [reportedItalicClipboard(), '\\frac{a}{b}', ['a', 'b']],
+        [reportedItalicClipboard({ numerator: literalWordNumerator }), literalWordSource, ['{x}_^50%', 'b']],
+      ]) {
+        const check = () => {
+          const marker = f.textbox().querySelector('[data-math]');
+          assert.equal(marker?.dataset.math, source);
+          assert.deepEqual([...marker.querySelector('mfrac').children].map(n => n.textContent), parts);
+          assert.equal(marker.querySelectorAll('msup,msub,msubsup').length, 0);
+          assert.equal(document.querySelector('[role=alert]'), null);
+        };
+        await f.replace(''); await f.paste(input); check();
+        const saved = f.changes.at(-1);
+        assert.equal(material.sanitizeLearningMaterial(saved), saved);
+        await f.replace(''); await f.replace(saved); check();
+        await f.click(f.textbox().querySelector('[data-math]'));
+        assert.equal(document.querySelector('textarea').value, source);
+        await f.click(f.button('Terapkan rumus')); check();
+        assert.equal(f.changes.at(-1), saved);
+      }
     } finally { await f.unmount(); }
   });
   await t.test('actual material consumer sanitizes HTML and renders canonical/legacy math without interpreting plain prose', async () => {

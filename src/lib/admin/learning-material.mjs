@@ -25,7 +25,7 @@ export function escapeMaterialHtml(value) {
 }
 
 // A deliberately small TeX vocabulary: no macros, URLs, HTML, file IO or styling.
-export const MATH_COMMANDS = 'frac|dfrac|tfrac|sqrt|pm|mp|times|div|cdot|le|ge|leq|geq|ne|neq|approx|equiv|infty|pi|theta|alpha|beta|gamma|delta|Delta|sigma|Sigma|omega|Omega|lambda|mu|rho|phi|varphi|sin|cos|tan|log|ln|exp|lim|sum|prod|int|left|right|big|Big|langle|rangle|lvert|rvert|lceil|rceil|lfloor|rfloor|overline|underline|vec|hat|bar|text|mathrm|mathbf|mathit|mathbb|quad|qquad|begin|end|in|notin|subset|cup|cap|emptyset|forall|exists|rightarrow|Rightarrow|degree';
+export const MATH_COMMANDS = 'frac|dfrac|tfrac|sqrt|pm|mp|times|div|cdot|le|ge|leq|geq|ne|neq|approx|equiv|infty|pi|theta|alpha|beta|gamma|delta|Delta|sigma|Sigma|omega|Omega|lambda|mu|rho|phi|varphi|sin|cos|tan|log|ln|exp|lim|sum|prod|int|left|right|big|Big|langle|rangle|lvert|rvert|lceil|rceil|lfloor|rfloor|overline|underline|vec|hat|bar|text|textasciicircum|mathrm|mathbf|mathit|mathbb|quad|qquad|begin|end|in|notin|subset|cup|cap|emptyset|forall|exists|rightarrow|Rightarrow|degree';
 export function safeMathSource(value) {
   const s = String(value ?? '');
   if (!s.replaceAll(' ', '') || [...s].length > 4096 || new TextEncoder().encode(s).length > 8192 || /[<>\u0000-\u001f\u007f-\u009f]/.test(s)) return false;
