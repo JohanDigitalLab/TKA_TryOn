@@ -751,13 +751,9 @@ export default function SchoolPage() {
                 Buat Tugas Sekolah
               </Link>
 
-              <button
-                type="button"
-                className={buttonClass}
-                onClick={() => setSelected({ action: "schedule" })}
-              >
+              <Link className={buttonClass} href="/school/tryouts">
                 Jadwalkan Try Out
-              </button>
+              </Link>
             </div>
           </section>
 
