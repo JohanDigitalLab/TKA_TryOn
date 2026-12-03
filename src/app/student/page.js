@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { getTimeGreeting } from "@/lib/student/greeting.mjs";
+import { formatWhatsAppMessage } from "@/lib/student/whatsapp-message.mjs";
 import PortalHeader from "@/components/portal-header";
 import StudentActionTables from "@/components/student/action-tables";
 import { HISTORY_ALL_LIMIT, getHistoryPage, getHistoryTypeLabel } from "@/lib/student/history.mjs";
@@ -23,7 +24,7 @@ function subscribeToClock(onChange) {
 const getGreetingSnapshot = () => getTimeGreeting();
 const getServerGreetingSnapshot = () => "Selamat Datang";
 
-// Paket langganan; kini menyatu di dashboard siswa sebagai panel "Pilih paket berlangganan".
+// Paket langganan; kini menyatu di dashboard siswa sebagai panel "langganan".
 const plans = [
   {
     name: "Siswa Mandiri",
@@ -71,10 +72,22 @@ async function openActivationWhatsApp(plan) {
   ]);
 
   const number = normalizeWhatsAppNumber(numberData);
-  const message = String(messageData || "").trim();
 
   // Setting nomor WA belum tersedia; tidak melakukan apa-apa.
   if (!number) return;
+
+  const { data: userData, error: userError } = await supabase.auth.getUser();
+  if (userError || !userData?.user) return;
+  const { data: profileData, error: profileError } = await supabase
+    .from("profiles")
+    .select("*")
+    .eq("id", userData.user.id)
+    .maybeSingle();
+  if (profileError) return;
+  const message = formatWhatsAppMessage(messageData, {
+    ...profileData,
+    email: userData.user.email || "",
+  }).trim();
 
   const url = `https://wa.me/${number}${
     message ? `?text=${encodeURIComponent(message)}` : ""
@@ -418,13 +431,6 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
 
         {unsubscribed && (
           <section id="langganan" className="mb-10 scroll-mt-28">
-            <h2 className="text-2xl font-extrabold tracking-tight text-slate-950">
-              Pilih paket berlangganan
-            </h2>
-            <p className="mt-2 mb-5 text-sm text-slate-600">
-              Aktifkan paket untuk membuka seluruh simulasi, latihan, dan
-              monitoring hasil belajar.
-            </p>
             <SubscriptionPlans />
           </section>
         )}
@@ -434,7 +440,7 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
         {((profile?.is_managed !== true &&
             profile?.profile_completed !== true) ||
           (profile?.is_managed === true && managedActionsVisible !== false)) && (
-          <section id="action" className="mb-10 scroll-mt-28">
+          <section id="action" hidden className="mb-10 scroll-mt-28">
             {profile?.is_managed === true ? (
             <StudentActionTables onVisibilityChange={handleManagedActionsVisibility} />
           ) : (

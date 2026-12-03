@@ -1,9 +1,6 @@
 -- Pengaturan AUTO_CALC_COMPETENCY + RPC pembacanya.
--- Setelah submit_exam_attempt di halaman /student/challenge, frontend
--- membaca get_setting('AUTO_CALC_COMPETENCY'); bila TRUE, frontend memanggil
--- recalc_student_competency(p_user_uid, p_exam_attempt_uid) dan
--- recalc_school_competency(p_school_uid, p_exam_attempt_uid) (lihat
--- migration-recalc-competency.sql).
+-- RPC submit server membaca nilai SYSTEM tepat 1 dan menghitung siswa lalu sekolah.
+-- Client tidak memanggil ulang kalkulasi incremental. Lihat SUBMIT_COUNTERS.md.
 -- Jalankan di Supabase SQL Editor setelah migration-create-settings-table.sql
 -- dan migration-recalc-competency.sql.
 

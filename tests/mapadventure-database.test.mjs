@@ -37,6 +37,11 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
   const stage1 = await sql('migration-stage-1.sql');
   await db.exec(stage1.slice(stage1.indexOf('CREATE OR REPLACE FUNCTION private.exam_answer_payload_is_valid'), stage1.indexOf('REVOKE ALL ON FUNCTION private.exam_answer_payload_is_valid')));
   await db.exec(await sql('migration-category-answer-case-insensitive.sql'));
+  // Real settings reader; disable auto recalc in game-only fixtures.
+  await db.exec(await readFile(new URL('../docs/database/migration-create-settings-table.sql', import.meta.url), 'utf8'));
+  await db.exec(await readFile(new URL('../docs/database/migration-auto-calc-competency.sql', import.meta.url), 'utf8'));
+  await db.exec("UPDATE public.settings SET value='0'");
+
   await db.exec(await sql('migration-gamification-common.sql'));
   await db.exec(await sql('migration-virtualpet.sql'));
   await db.exec(await sql('migration-create-map-adventure-logs.sql'));

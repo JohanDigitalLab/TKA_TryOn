@@ -136,6 +136,7 @@ LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE
   u uuid := auth.uid();
   v_attempt public.exam_attempts%ROWTYPE;
+  v_school_id uuid;
   v_total integer;
   v_correct integer;
   v_score numeric(6,2);
@@ -192,6 +193,16 @@ BEGIN
   UPDATE public.profiles
   SET tryout_counter = COALESCE(tryout_counter, 0) + 1
   WHERE id = v_attempt.user_id AND is_subscribed IS FALSE;
+
+  -- Recalculate once after accounting, atomically with submission.
+  IF public.get_setting('AUTO_CALC_COMPETENCY', 'SYSTEM') = '1' THEN
+    PERFORM public.recalc_student_competency(v_attempt.user_id, v_attempt.id);
+    SELECT p.school_id INTO v_school_id
+    FROM public.profiles p WHERE p.id = v_attempt.user_id;
+    IF v_school_id IS NOT NULL THEN
+      PERFORM public.recalc_school_competency(v_school_id, v_attempt.id);
+    END IF;
+  END IF;
 
   RETURN jsonb_build_object(
     'attempt_id', v_attempt.id,
