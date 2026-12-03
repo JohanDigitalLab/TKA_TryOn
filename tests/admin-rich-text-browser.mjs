@@ -46,9 +46,12 @@ const entry = `
 import React, {useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import Editor from ${JSON.stringify(editorPath)};
-import {MaterialReader} from ${JSON.stringify(readerPath)};
+import MapAdventure,{MaterialReader,Quiz} from ${JSON.stringify(readerPath)};
+import TryoutAccessGuard from ${JSON.stringify(join(root,'src/components/student/tryout-access-guard.jsx'))};
+import {TestPortal} from '@/components/portal-guard';
 window.state = {changes:[],busy:[],parents:{click:0,mouse:0,escape:0},requests:[],pending:[],mode:'success',claims:[],closed:0};
 window.fetch = async (url,options) => {
+  if(url==='/api/mapadventure/session'){window.bridgeCalls.push(options.method);return {ok:true,status:200,json:async()=>({userId:window.authSession?.user.id})}}
   if(url!=='/api/admin/topic-material-image') throw Error('Unmocked fetch '+url);
   state.requests.push({url,headers:options.headers,size:options.body.size,type:options.body.type});
   if(state.mode==='pending') return new Promise(resolve=>state.pending.push(resolve));
@@ -56,8 +59,13 @@ window.fetch = async (url,options) => {
 };
 window.finishUpload = () => state.pending.shift()?.({ok:true,json:async()=>({url:'/fixture.png'})});
 function Fixture(){
-  const [value,setValue]=useState('<p>AB</p>'),[busy,setBusy]=useState(false),[disabled,setDisabled]=useState(false),[material,setMaterial]=useState(null);
-  window.showMaterial=(text,url='')=>setMaterial({text,url,nodeId:'fixture-node',readToken:'fixture-token'});
+  const [value,setValue]=useState('<p>AB</p>'),[busy,setBusy]=useState(false),[disabled,setDisabled]=useState(false),[material,setMaterial]=useState(null),[gameMode,setGameMode]=useState(false),[portal,setPortal]=useState({status:'allowed',user:{id:'student'}});
+  window.showGame=()=>setGameMode(true);window.rerenderPortal=()=>setPortal({status:'allowed',user:{id:window.authSession?.user.id||'student'}});
+  const [quiz,setQuiz]=useState(null);
+  window.showQuiz=value=>{setGameMode(false);setQuiz(value)};
+  if(quiz)return React.createElement(Quiz,{key:quiz.question.id,session:quiz,game:{busy:false,state:{inventory:{}},run:async(action,payload)=>{window.quizCalls.push([action,payload]);if(action==='answer'){if(window.quizOffline)return null;return {session:{...quiz,answer_payload:payload.answer_payload}}}return {session:quiz}},closeQuiz:()=>setQuiz(null)}});
+  if(gameMode)return React.createElement(TestPortal,{value:portal},React.createElement(TryoutAccessGuard,{feature:'GAMIFICATION'},React.createElement(MapAdventure)));
+  window.showMaterial=(text,url='',extra={})=>setMaterial({text,url,nodeId:'fixture-node',readToken:'fixture-token',...extra});
   window.hideMaterial=()=>setMaterial(null);
   window.replace=value=>setValue(value);window.disable=setDisabled;
   return React.createElement('section',{id:'ancestor',role:'dialog',style:{transform:'translateX(0)',overflow:'hidden',width:620,height:470,margin:'45px 60px'},
@@ -66,7 +74,7 @@ function Fixture(){
       onChange:html=>{state.changes.push(html);setValue(html)},onBusy:value=>{state.busy.push(value);setBusy(value)}})),
     React.createElement('button',{id:'save',disabled:busy||disabled},'Simpan'),
     React.createElement('button',{id:'close',disabled:busy||disabled},'Tutup'),
-    material && React.createElement(MaterialReader,{key:material.text+material.url,material,game:{busy:false,closeMaterial:()=>{state.closed++;setMaterial(null)},run:async(...args)=>{state.claims.push(args);return true}}}));
+    material && React.createElement(MaterialReader,{material,game:{busy:false,state:{nodes:material.fixtureNodes||[]},closeMaterial:()=>{state.closed++;setMaterial(null)},run:async(...args)=>{state.claims.push(args);if(window.holdClaim)await new Promise(resolve=>window.releaseClaim=resolve);return true}}}));
 }
 createRoot(document.getElementById('root')).render(React.createElement(React.StrictMode,null,React.createElement(Fixture)));
 window.caret=(start=1,end=start)=>{
@@ -86,14 +94,30 @@ const bundle = await build({ stdin: { contents: entry, resolveDir: root, loader:
   write: false, format: 'iife', platform: 'browser', define: { 'process.env.NODE_ENV': '"development"' },
   loader: { '.css': 'empty' },
   plugins: [{ name: 'actual-editor-with-mocked-session', setup(builder) {
-    builder.onResolve({ filter: /dashboard-breadcrumb|useMapAdventure$|BossFightQuestions$|IslandMap$|theme-provider$/ }, () => ({path:'unused',namespace:'unused'}));
-    builder.onLoad({filter:/.*/,namespace:'unused'},()=>({contents:'export default function Unused(){return null}; export const BossFightChoices=Unused,BossFightReview=Unused,IslandNavigation=Unused,TopicMap=Unused,useTheme=()=>({});'}));
+    builder.onResolve({filter:/^@\/app\/actions\/mapadventure$/},()=>({path:'actions',namespace:'actions'}));
+    builder.onLoad({filter:/.*/,namespace:'actions'},()=>({contents: `
+      const names=['bootstrapMapadventure','settingsMapadventure','materialMapadventure','readCompleteMapadventure','startMapadventure','answerMapadventure','timeoutMapadventure','nextMapadventure','previousMapadventure','useToolMapadventure','buyMapadventure','mapadventure_complete_node','mapadventure_complete_island','mapadventure_open_gatcha'];
+      window.gameCalls=[];window.bridgeCalls=[];
+      window.gameData={subject_code:'math',settings:{SHOW_TIPS:'0',SUBJECT:'Matematika'},subjects:[],islands:[{id:'island',theme:'Bilangan',status:'UNLOCKED'}],nodes:[{id:'node',theme_id:'island',topic:'Pecahan',material_status:'UNLOCKED',practice_status:'UNLOCKED'}],wallet:{points:100},status:{stars:0},inventory:{},session:null};
+      async function call(name,payload,userId){window.gameCalls.push([name,payload,userId]);await window.holdAction?.(name);return {ok:true,userId,data:structuredClone({...window.gameData,...(name==='materialMapadventure'?{material:{nodeId:'node',readToken:'proof',text:'<p>Materi panjang</p>'.repeat(100),url:''}}:{})})}}
+      `+['bootstrapMapadventure','settingsMapadventure','materialMapadventure','readCompleteMapadventure','startMapadventure','answerMapadventure','timeoutMapadventure','nextMapadventure','previousMapadventure','useToolMapadventure','buyMapadventure','mapadventure_complete_node','mapadventure_complete_island','mapadventure_open_gatcha'].map(name=>`export const ${name}=(p,id)=>call('${name}',p,id);`).join('\n')}));
+    builder.onResolve({filter:/^@\/components\/portal-guard$/},()=>({path:'portal',namespace:'portal'}));
+    builder.onLoad({filter:/.*/,namespace:'portal'},()=>({contents:"import React from 'react';const Context=React.createContext(null);export const TestPortal=Context.Provider;export const usePortalVerification=()=>React.useContext(Context);",resolveDir:root}));
+    builder.onResolve({filter:/^next\/link$/},()=>({path:'link',namespace:'link'}));
+    builder.onLoad({filter:/.*/,namespace:'link'},()=>({contents:"import React from 'react';export default function Link(p){return React.createElement('a',p)}",resolveDir:root}));
+    builder.onResolve({ filter: /dashboard-breadcrumb|theme-provider$/ }, () => ({path:'unused',namespace:'unused'}));
+    builder.onLoad({filter:/.*/,namespace:'unused'},()=>({contents:'export default function Unused(){return null}; export const BossFightChoices=Unused,BossFightReview=Unused,useTheme=()=>({theme:"light",toggleTheme(){}});'}));
     builder.onResolve({ filter: /^@\// }, args => {
       if (args.path === '@/lib/supabase') return { path: 'supabase', namespace: 'mock' };
       const path = join(root, 'src', args.path.slice(2));
       return { path: [path, path+'.js', path+'.jsx'].find(existsSync) || path };
     });
-    builder.onLoad({ filter: /.*/, namespace: 'mock' }, () => ({ contents: 'export const supabase={auth:{getSession:async()=>({data:{session:{access_token:"isolated-test-token"}}})}}' }));
+    builder.onLoad({ filter: /.*/, namespace: 'mock' }, () => ({ contents: `
+      window.authSession={access_token:'isolated-test-token',user:{id:'student'}};const listeners=new Set();
+      window.authEvent=(event,id='student')=>{window.authSession=id?{access_token:'rotated-'+Math.random(),user:{id}}:null;for(const callback of [...listeners])callback(event,window.authSession)};
+      const originalFetch=window.fetch;window.fetch=async(url,options)=>{if(url==='/api/mapadventure/session'){window.bridgeCalls.push(options.method);return {ok:true,status:200,json:async()=>({userId:window.authSession?.user.id})}}return originalFetch(url,options)};
+      export const supabase={auth:{getSession:async()=>({data:{session:window.authSession}}),getUser:async()=>({data:{user:window.authSession?.user}}),onAuthStateChange:callback=>{listeners.add(callback);queueMicrotask(()=>{if(listeners.has(callback))callback('INITIAL_SESSION',structuredClone(window.authSession))});return {data:{subscription:{unsubscribe:()=>listeners.delete(callback)}}}}},from:()=>({select:()=>({eq:()=>({single:async()=>({data:{account_type:'STUDENT',is_subscribed:true}})})})})};
+    ` }));
     builder.onLoad({ filter: /\.(js|jsx)$/ }, args => {
       if (!args.path.startsWith(join(root,'src'))) return;
       return { contents: transformSync(readFileSync(args.path,'utf8'), {
@@ -111,6 +135,9 @@ const server = createServer((req, res) => {
   else if (req.url === '/style.css') { res.setHeader('Content-Type', 'text/css'); res.end(css); }
   else if (/^\/fonts\/KaTeX_[A-Za-z0-9_-]+\.(woff2?|ttf)$/.test(req.url)) { res.end(readFileSync(join(root, 'node_modules/katex/dist', req.url.slice(1)))); }
   else if (req.url === '/fixture.png') { res.setHeader('Content-Type', 'image/png'); res.end(png); }
+  else if (req.url === '/delayed-image.svg') {
+    setTimeout(() => { res.setHeader('Content-Type', 'image/svg+xml'); res.end('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="1600"><rect width="200" height="1600" fill="blue"/></svg>'); }, 700);
+  }
   else if (req.url === '/') { res.setHeader('Content-Type', 'text/html'); res.end('<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head><body><div id="root"></div><script src="/bundle.js"></script></body></html>'); }
   else { res.writeHead(404); res.end(); }
 });
@@ -437,14 +464,14 @@ try {
     const text = Array.from({length:80},(_,i)=>'<p>Paragraf '+i+'</p>').join('\n');
     await show(text);
     assert.equal(await evaluate(`document.querySelector('.map-material-footer button').disabled`),true);
-    for (const [width,height,mobile] of [[1100,800,false],[390,844,true]]) {
+    for (const [width,height,mobile] of [[1100,800,false],[375,812,true]]) {
       await send('Emulation.setDeviceMetricsOverride',{width,height,mobile,deviceScaleFactor:1});
-      await evaluate(`document.body.style.cssText='overflow:scroll !important';document.documentElement.style.cssText='overflow-y:scroll !important';window.styles=[document.body.style.cssText,document.documentElement.style.cssText];document.querySelector('.map-material-scroll').scrollTop=100;document.querySelector('.map-material-toolbar button').focus();document.querySelector('.map-material-toolbar button').click()`);
+      await evaluate(`document.body.style.cssText='overflow:scroll !important';document.documentElement.style.cssText='overflow-y:scroll !important';window.styles=[document.body.style.cssText,document.documentElement.style.cssText];document.querySelector('.map-material-reader').scrollTop=100;document.querySelector('.map-material-toolbar button').focus({preventScroll:true});document.querySelector('.map-material-toolbar button').click()`);
       await wait(`!!document.querySelector('[data-material-fullscreen]')`);
-      const bounds=await evaluate(`(()=>{const p=document.querySelector('[data-material-fullscreen]'),r=p.getBoundingClientRect(),s=p.querySelector('.map-material-scroll'),b=p.querySelector('.map-material-toolbar button').getBoundingClientRect(),f=p.querySelector('.map-material-footer').getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,portal:p.parentElement.parentElement===document.body,scroll:s.scrollTop,inner:s.scrollHeight>s.clientHeight,button:b.top>=0&&b.bottom<=innerHeight,footer:f.bottom<=innerHeight,lock:getComputedStyle(document.body).overflow}})()`);
+      const bounds=await evaluate(`(()=>{const p=document.querySelector('[data-material-fullscreen]'),r=p.getBoundingClientRect(),s=p,b=p.querySelector('.map-material-toolbar button').getBoundingClientRect(),f=p.querySelector('.map-material-footer').getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,portal:p.parentElement.parentElement===document.body,scroll:s.scrollTop,inner:s.scrollHeight>s.clientHeight,button:b.top>=0&&b.bottom<=innerHeight,footer:f.bottom<=innerHeight,lock:getComputedStyle(document.body).overflow}})()`);
       assert.equal(bounds.x,0);assert.equal(bounds.y,0);assert.equal(bounds.width,width);assert.equal(bounds.height,height);
-      assert.equal(bounds.portal,true);assert.equal(bounds.scroll,100);assert.equal(bounds.inner,true);assert.equal(bounds.button,true);assert.equal(bounds.footer,true);assert.equal(bounds.lock,'hidden');
-      await key('Tab','Tab',8);assert.equal(await evaluate(`document.activeElement.className`),'map-material-scroll');
+      assert.equal(bounds.portal,true);assert.equal(bounds.scroll,100,JSON.stringify(bounds));assert.equal(bounds.inner,true);assert.equal(bounds.button,true);assert.equal(bounds.footer,true);assert.equal(bounds.lock,'hidden');
+      await key('Tab','Tab',8);assert.equal(await evaluate(`document.activeElement.classList.contains('map-material-reader')`),true);
       await key('Tab');assert.equal(await evaluate(`document.activeElement.textContent`),'Keluar layar penuh');
       await evaluate(`document.getElementById('save').focus()`);
       assert.equal(await evaluate(`document.activeElement.textContent`),'Keluar layar penuh');
@@ -453,17 +480,157 @@ try {
       assert.equal(await evaluate(`!!document.querySelector('[aria-label="⛺ Kemah Ilmu"]')`),true);
       assert.equal(await evaluate(`document.activeElement.textContent`),'Baca layar penuh');
       assert.deepEqual(await evaluate(`[document.body.style.cssText,document.documentElement.style.cssText]`),await evaluate('styles'));
-      assert.equal(await evaluate(`document.querySelector('.map-material-scroll').scrollTop`),100);
+      assert.equal(await evaluate(`document.querySelector('.map-material-reader').scrollTop`),100,'restored normal scroll');
     }
-    await evaluate(`document.querySelector('.map-material-scroll').scrollTop=100000;document.querySelector('.map-material-scroll').dispatchEvent(new Event('scroll',{bubbles:true}))`);
+    await evaluate(`document.querySelector('.map-material-reader').scrollTop=100000`);
     await wait(`!document.querySelector('.map-material-footer button').disabled`);
     await key('Escape');
     await wait(`!document.querySelector('.map-material-reader')`);
     assert.equal(await evaluate('state.closed'),2);
   });
+  await check('single actual scroll owner, outer padding 12px and auto-height content at 375px/desktop normal + fullscreen', async () => {
+    // Normal app dialogs have no transformed ancestor. The preceding fullscreen
+    // case deliberately keeps one to verify the body portal escape.
+    await evaluate(`document.getElementById('ancestor').style.transform='none'`);
+    for (const [width,height] of [[375,812],[1100,800]]) {
+      await send('Emulation.setDeviceMetricsOverride',{width,height,mobile:width===375,deviceScaleFactor:1});
+      await show('<p>Materi panjang dengan rumus <span data-math="x^2" data-display="inline"></span></p>'.repeat(90));
+      for (const full of [false,true]) {
+        if(full){await evaluate(`document.querySelector('.map-material-toolbar button').click()`);await wait(`!!document.querySelector('[data-material-fullscreen]')`)}
+        const layout=await evaluate(`(()=>{
+          const outer=document.querySelector('.map-material-dialog-body'),root=document.querySelector('.map-material-reader'),body=root.querySelector('.map-material-scroll');
+          const owners=[outer,root,body,...root.querySelectorAll('*')].filter(el=>['auto','scroll'].includes(getComputedStyle(el).overflowY)&&el.scrollHeight>el.clientHeight+1);
+          const s=getComputedStyle(body),r=root.getBoundingClientRect();
+          return {outerPadding:getComputedStyle(outer).paddingTop,outerOverflow:getComputedStyle(outer).overflowY,bodyPadding:s.paddingTop,bodyOverflow:s.overflowY,bodyMax:s.maxHeight,bodyScroll:body.scrollHeight>body.clientHeight+1,owners:owners.map(el=>el.className),width:r.width,viewport:innerWidth};
+        })()`);
+        assert.equal(layout.outerPadding,'12px');assert.equal(layout.outerOverflow,'visible');
+        assert.equal(layout.bodyPadding,'12px');assert.equal(layout.bodyOverflow,'visible');assert.equal(layout.bodyMax,'none');assert.equal(layout.bodyScroll,false);
+        assert.equal(layout.owners.length,1,JSON.stringify(layout));assert.ok(layout.owners[0].includes('map-material-reader'));assert.ok(layout.width<=layout.viewport);
+        assert.equal(await evaluate(`document.querySelector('.map-material-footer button').disabled`),true);
+        await evaluate(`document.querySelector('.map-material-reader').scrollTop=1e6`);
+        await wait(`!document.querySelector('.map-material-footer button').disabled`);
+        await evaluate(`document.querySelector('.map-material-reader').scrollTop=0`);
+        await wait(`document.querySelector('.map-material-footer button').disabled`);
+      }
+      await key('Escape');
+    }
+    await send('Emulation.setDeviceMetricsOverride',{width:1100,height:800,mobile:false,deviceScaleFactor:1});
+  });
+  await check('initial nonoverflow, real minimum clock, delayed image resize, completed revisits and per-node reset', async () => {
+    await show('<p>Pendek</p>');
+    await wait(`!document.querySelector('.map-material-footer button').disabled`);
+    await evaluate(`showMaterial('<p>Wajib menunggu</p>'.repeat(100),'',{nodeId:'timed',readToken:'timed-token',min_read_seconds:2})`);
+    await wait(`document.querySelector('.map-material-footer').textContent.includes('Waktu baca minimum')`);
+    await evaluate(`document.querySelector('.map-material-reader').scrollTop=1e6`);
+    await wait(`!document.querySelector('.map-material-footer').textContent.includes('Gulir')`);
+    assert.equal(await evaluate(`document.querySelector('.map-material-footer button').disabled`),true,'bottom must not fake required elapsed time');
+    await wait(`!document.querySelector('.map-material-footer button').disabled`);
+    assert.equal(await evaluate(`document.querySelector('.map-material-footer').textContent.includes('Waktu baca minimum')`),false);
+    await show('<p>Gambar menyusul</p><img src="/delayed-image.svg">');
+    await wait(`!document.querySelector('.map-material-footer button').disabled`);
+    await wait(`document.querySelector('.map-material-scroll img').complete&&document.querySelector('.map-material-scroll img').naturalHeight===1600`);
+    await wait(`document.querySelector('.map-material-footer button').disabled`);
+    await evaluate(`document.querySelector('.map-material-reader').scrollTop=1e6`);
+    await wait(`!document.querySelector('.map-material-footer button').disabled`);
+    const claims=await evaluate('state.claims.length');
+    for(const extra of [{status:'COMPLETED'},{node:{material_status:'COMPLETED'}},{fixtureNodes:[{id:'fixture-node',material_status:'COMPLETED'}]}]){
+      await evaluate(`hideMaterial()`);await pause(30);
+      await evaluate(`showMaterial(${JSON.stringify('<p>Ulang</p>'.repeat(100))},'/not-opened.pdf',${JSON.stringify({...extra,min_read_seconds:120})})`);
+      await wait(`!!document.querySelector('.map-material-footer button')&&!document.querySelector('.map-material-footer button').disabled`);
+      assert.equal(await evaluate(`document.querySelector('.map-material-footer').textContent.includes('Gulir')`),false);
+      assert.equal(await evaluate(`document.querySelector('.map-material-footer').textContent.includes('Waktu baca minimum')`),false);
+      await evaluate(`document.querySelector('.map-material-footer button').click()`);
+      await wait(`!document.querySelector('.map-material-reader')`);
+    }
+    assert.equal(await evaluate('state.claims.length'),claims);
+    await show('<p>Baru</p>'.repeat(100));
+    assert.equal(await evaluate(`document.querySelector('.map-material-footer button').disabled`),true);
+    await evaluate(`showMaterial('<p>Node lain</p>',${JSON.stringify(origin+'/reference')},{nodeId:'different',readToken:'different'})`);
+    await wait(`document.querySelector('.map-material-scroll').textContent.includes('Node lain')`);
+    assert.equal(await evaluate(`document.querySelector('.map-material-footer button').disabled`),true,'URL opened state must reset');
+    await show('<p>Permintaan lama</p>');
+    await wait(`!document.querySelector('.map-material-footer button').disabled`);
+    await evaluate(`window.holdClaim=true;document.querySelector('.map-material-footer button').click();document.querySelector('.map-material-footer button').click()`);
+    await wait(`!!window.releaseClaim`);
+    assert.equal(await evaluate('state.claims.length'),claims+1,'double clicks submit once');
+    await evaluate(`showMaterial('<p>Pengganti</p>','',{nodeId:'replacement',readToken:'replacement'})`);
+    await wait(`document.querySelector('.map-material-scroll').textContent.includes('Pengganti')`);
+    await evaluate(`releaseClaim();window.holdClaim=false`);await pause(100);
+    assert.equal(await evaluate(`document.querySelector('.map-material-scroll').textContent.includes('Pengganti')`),true,'old completion must not close new reader');
+    await evaluate('hideMaterial()');
+  });
+  await check('actual guard + hook + map: StrictMode bootstrap once; refocus/session rotation preserve popup, fullscreen, scroll and map viewport', async () => {
+    await evaluate('showGame()');
+    await wait(`!!document.querySelector('[aria-label="Peta topik pulau"] button')`);
+    assert.equal(await evaluate(`gameCalls.filter(c=>c[0]==='bootstrapMapadventure').length`),1);
+    await evaluate(`document.querySelector('[aria-label="Peta topik pulau"] button').click()`);
+    await wait(`!!document.querySelector('[aria-label^="Kemah Ilmu:"]')`);
+    await evaluate(`window.mapNode=document.querySelector('[aria-label="Peta petualangan topik"]');window.scrollTo(0,250);document.querySelector('[aria-label^="Kemah Ilmu:"]').click()`);
+    await wait(`!!document.querySelector('.map-material-scroll')`);
+    assert.equal(await evaluate(`document.querySelector('.map-material-footer').textContent.includes('Penyelesaian dan hadiah diverifikasi server.')`),false);
+    for(const full of [false,true]) {
+      if(full){await evaluate(`document.querySelector('.map-material-toolbar button').click()`);await wait(`!!document.querySelector('[data-material-fullscreen]')`)}
+      await evaluate(`document.querySelector('.map-material-reader').scrollTop=120;window.readerNode=document.querySelector('.map-material-reader');window.viewportBefore=[scrollX,scrollY,mapNode.getBoundingClientRect().top];window.callsBefore=[gameCalls.length,bridgeCalls.length]`);
+      assert.equal(await evaluate(`getComputedStyle(document.querySelector('.map-material-scroll')).paddingTop`),'12px');
+      await evaluate(`window.dispatchEvent(new Event('blur'));window.dispatchEvent(new Event('focus'));document.dispatchEvent(new Event('visibilitychange'));authEvent('SIGNED_IN');rerenderPortal();authEvent('TOKEN_REFRESHED');authEvent('INITIAL_SESSION')`);
+      await pause(150);
+      assert.deepEqual(await evaluate(`[gameCalls.length,bridgeCalls.length]`),await evaluate('callsBefore'));
+      assert.equal(await evaluate(`readerNode===document.querySelector('.map-material-reader')`),true);
+      assert.equal(await evaluate(`mapNode===document.querySelector('[aria-label="Peta petualangan topik"]')`),true);
+      assert.equal(await evaluate('readerNode.scrollTop'),120);
+      assert.deepEqual(await evaluate(`[scrollX,scrollY,mapNode.getBoundingClientRect().top]`),await evaluate('viewportBefore'));
+      assert.equal(await evaluate(`!!document.querySelector('[data-material-fullscreen]')`),full);
+    }
+    // Explicit gameplay still traverses the authenticated bridge and action.
+    await evaluate(`document.querySelector('.map-material-toolbar button').click()`);
+    await wait(`!document.querySelector('[data-material-fullscreen]')`);
+    await evaluate(`readerNode.scrollTop=100000;readerNode.dispatchEvent(new Event('scroll',{bubbles:true}))`);
+    await wait(`!document.querySelector('.map-material-footer button').disabled`);
+    await evaluate(`document.querySelector('.map-material-footer button').click()`);
+    await wait(`gameCalls.some(c=>c[0]==='readCompleteMapadventure')&&!document.querySelector('.map-material-reader')`);
+    assert.equal(await evaluate(`gameCalls.filter(c=>c[0]==='bootstrapMapadventure').length`),1);
+  });
+  await check('actual guard + hook: real account switch drops private UI, rejects old in-flight result and boots only new owner; logout clears bridge', async () => {
+    await evaluate(`window.releaseOld=null;window.holdAction=name=>name==='materialMapadventure'?new Promise(resolve=>window.releaseOld=resolve):null;document.querySelector('[aria-label^="Kemah Ilmu:"]').click()`);
+    await wait(`!!window.releaseOld`);
+    await evaluate(`authEvent('SIGNED_IN','other');releaseOld();window.holdAction=null`);
+    await wait(`gameCalls.filter(c=>c[0]==='bootstrapMapadventure'&&c[2]==='other').length===1`);
+    await pause(100);
+    assert.equal(await evaluate(`!!document.querySelector('.map-material-reader')`),false);
+    assert.equal(await evaluate(`document.querySelectorAll('[aria-label="Peta petualangan topik"]').length`),0);
+    assert.ok(await evaluate(`bridgeCalls.includes('DELETE')`));
+    await evaluate(`authEvent('SIGNED_OUT',null)`);await pause(100);
+    assert.equal(await evaluate(`document.querySelectorAll('.mapadventure-scope').length`),0);
+    assert.equal(await evaluate(`document.querySelectorAll('.map-material-reader').length`),0);
+  });
+  await check('actual Quiz choices, no duplicate instruction/retry button, network recovery and accessible sidequest bar', async () => {
+    await evaluate(`window.quizCalls=[];window.quizOffline=false;window.quizFixture=(type,stage='practice',id=type)=>({attempt_id:'attempt',nodeId:'node',stage,index:0,total:1,tools:[],effects:{},feedback:null,answer_payload:{},deadline_at:new Date(Date.now()+100000).toISOString(),server_now:new Date().toISOString(),remaining_seconds:100,total_seconds:100,clock_received_at:performance.now(),question:{id,type,text:'Soal browser',instruction:'Pilih satu jawaban yang paling tepat',has_clue:false,options:[{option_code:'A',option_text:'Pilihan A'},{option_code:'B',option_text:'Pilihan B'}],category_items:[{item_number:1,item_text:'Pernyataan aktual',category_label:'Benar / Salah'}]}})`);
+    for(const type of ['PG_TUNGGAL','PGK_MA','PGK_KATEGORI']) {
+      await evaluate(`showQuiz(quizFixture('${type}'))`); await pause(70);
+      assert.equal(await evaluate(`/Pilih satu jawaban|Jawaban disimpan otomatis|Coba simpan draft lagi|Dipilih:|Terisi:/.test(document.body.textContent)`),false);
+      assert.equal(await evaluate(`!!document.querySelector('[role=progressbar]')`),false);
+    }
+    await evaluate(`showQuiz(quizFixture('PG_TUNGGAL','practice','recovery'));quizOffline=true`);await pause(70);
+    await click('[aria-pressed]');await wait(`document.body.textContent.includes('belum tersimpan')`);
+    await click('[aria-label="Selesaikan sesi"]');
+    assert.equal(await evaluate(`quizCalls.filter(c=>c[0]==='complete_node').length`),0);
+    await evaluate(`quizOffline=false`);await click('[aria-label="Selesaikan sesi"]');
+    await wait(`quizCalls.some(c=>c[0]==='complete_node')`);
+    await evaluate(`showQuiz(quizFixture('PG_TUNGGAL','sidequest','timer'))`);await pause(70);
+    assert.equal(await evaluate(`document.querySelector('[role=progressbar]').getAttribute('aria-valuenow')`),'100');
+    await evaluate(`showQuiz({...quizFixture('PG_TUNGGAL','sidequest','timer'),clock_received_at:performance.now()-50000})`);await pause(70);
+    assert.equal(await evaluate(`document.querySelector('[role=progressbar]').firstChild.style.width`),'50%');
+    await evaluate(`window.dispatchEvent(new Event('focus'))`);
+    assert.equal(await evaluate(`document.querySelector('[role=progressbar]').firstChild.style.width`),'50%');
+    await evaluate(`showQuiz({...quizFixture('PG_TUNGGAL','sidequest','timer'),clock_received_at:performance.now()-110000})`);await pause(350);
+    assert.equal(await evaluate(`document.querySelector('[role=progressbar]').firstChild.style.width`),'0%');
+    assert.equal(await evaluate(`quizCalls.filter(c=>c[0]==='timeout').length`),1);
+    await evaluate(`window.dispatchEvent(new Event('focus'))`);await pause(300);
+    assert.equal(await evaluate(`quizCalls.filter(c=>c[0]==='timeout').length`),1);
+  });
   assert.deepEqual(errors, [], 'Uncaught browser exceptions');
   assert.deepEqual(blocked, [], 'No external request should be needed');
-  assert.ok(requests.every(path => ['/', '/bundle.js', '/style.css', '/fixture.png', '/fixture.pdf'].includes(path) || /^\/fonts\/KaTeX_/.test(path)), 'No real API requests');
+  assert.ok(requests.every(path => ['/', '/bundle.js', '/style.css', '/fixture.png', '/fixture.pdf', '/delayed-image.svg'].includes(path) || /^\/fonts\/KaTeX_/.test(path)), 'No real API requests');
   console.log(JSON.stringify({ scope: 'isolated actual React editor + current application Tailwind CSS; mocked supabase/fetch; NOT authenticated app', results, errors, blocked, requests }, null, 2));
   if (results.some(result => result.status === 'FAIL')) process.exitCode = 1;
 } finally {

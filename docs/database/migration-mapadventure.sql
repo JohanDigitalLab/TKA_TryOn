@@ -114,6 +114,8 @@ ALTER TABLE private.mapadventure_sessions ADD COLUMN IF NOT EXISTS question_dead
 ALTER TABLE private.mapadventure_sessions ADD COLUMN IF NOT EXISTS question_index integer;
 ALTER TABLE private.mapadventure_sessions ADD COLUMN IF NOT EXISTS question_ledger jsonb NOT NULL DEFAULT '{}';
 ALTER TABLE private.mapadventure_sessions ADD COLUMN IF NOT EXISTS feedback jsonb;
+-- Original active-session timing evidence retained when adopting untimed stages.
+ALTER TABLE private.mapadventure_sessions ADD COLUMN IF NOT EXISTS timing_before_untimed jsonb;
 -- SecondChance/Ganti soal removed on a fresh-install contract: retired storage is dropped, not preserved.
 ALTER TABLE private.mapadventure_sessions DROP COLUMN IF EXISTS seen_ids;
 ALTER TABLE public.map_adventure_tools DROP COLUMN IF EXISTS skipreplace;
@@ -341,10 +343,20 @@ BEGIN
  SELECT * INTO s FROM private.mapadventure_sessions WHERE attempt_id=p_attempt AND user_id=auth.uid() FOR UPDATE;
  IF NOT FOUND OR s.result IS NOT NULL THEN RETURN; END IF;
  i:=greatest(0,coalesce(s.question_index,0));
+ IF s.stage<>'sidequest' THEN
+  UPDATE private.mapadventure_sessions SET
+   timing_before_untimed=coalesce(timing_before_untimed,jsonb_build_object('records',s.records,'ledger',s.question_ledger,'feedback',s.feedback,'deadline_at',s.question_deadline_at)),
+   records=(SELECT coalesce(jsonb_agg((value-'locked'-'is_timeout')||jsonb_build_object('is_timeout',false)),'[]') FROM jsonb_array_elements(s.records)),
+   question_index=i,question_deadline_at=NULL,feedback=NULL,
+   question_ledger=jsonb_set(s.question_ledger,ARRAY[i::text],coalesce(s.question_ledger->i::text,'{}')),
+   effects=coalesce(s.question_ledger->i::text->'effects','{}')
+  WHERE attempt_id=p_attempt;
+  RETURN;
+ END IF;
  SELECT coalesce(jsonb_agg(CASE WHEN x ? 'estimate_minutes' THEN x ELSE x||jsonb_build_object('estimate_minutes',coalesce((SELECT v.estimate_minutes FROM public.question_versions v WHERE v.id=(x->>'version')::uuid),2)) END ORDER BY ord),'[]') INTO s.pool FROM jsonb_array_elements(s.pool) WITH ORDINALITY e(x,ord);
  entry:=coalesce(s.question_ledger->i::text,'{}');
  IF NOT entry ? 'deadline_at' THEN
-  entry:=entry||jsonb_build_object('deadline_at',clock_timestamp()+make_interval(secs=>greatest(1,coalesce((s.pool->i->>'estimate_minutes')::numeric,2)*60)::double precision));
+  entry:=entry||jsonb_build_object('started_at',clock_timestamp(),'total_seconds',greatest(1,coalesce((s.pool->i->>'estimate_minutes')::numeric,2)*60),'deadline_at',clock_timestamp()+make_interval(secs=>greatest(1,coalesce((s.pool->i->>'estimate_minutes')::numeric,2)*60)::double precision));
   s.question_ledger:=jsonb_set(s.question_ledger,ARRAY[i::text],entry);
  END IF;
  FOR slot IN SELECT key,value FROM jsonb_each(s.question_ledger) LOOP
@@ -376,7 +388,8 @@ BEGIN
    'question',(q-'answer_keys'-'clue'-'explanation')||jsonb_build_object('has_clue',nullif(btrim(q->>'clue'),'') IS NOT NULL),'tools',s.tools,'effects',s.effects,'answered',jsonb_array_length(s.records),
    'answer_payload',(SELECT value->'answer_payload' FROM jsonb_array_elements(s.records) WHERE value->>'question_id'=q->>'id'),
    'feedback',s.feedback,'deadline_at',s.question_deadline_at,'server_now',clock_timestamp(),
-   'remaining_seconds',greatest(0,extract(epoch FROM s.question_deadline_at-clock_timestamp())));
+   'remaining_seconds',CASE WHEN s.stage='sidequest' THEN greatest(0,extract(epoch FROM s.question_deadline_at-clock_timestamp())) ELSE NULL END,
+   'total_seconds',CASE WHEN s.stage='sidequest' THEN coalesce((s.question_ledger->idx::text->>'total_seconds')::numeric,greatest(1,coalesce((q->>'estimate_minutes')::numeric,2)*60)+CASE WHEN EXISTS(SELECT 1 FROM jsonb_array_elements(s.tools) t WHERE t->>'tool'='freezetime' AND t->>'question_id'=q->>'id') THEN 30 ELSE 0 END) ELSE NULL END);
  END IF;
  RETURN jsonb_build_object('settings',cfg,'education_level',lvl,'subject_code',sc,
   'subjects',(SELECT coalesce(jsonb_agg(jsonb_build_object('name',name,'subject_code',subject_code) ORDER BY name),'[]') FROM public.subjects WHERE lower(education_level_id)=lvl AND is_active),
@@ -549,7 +562,8 @@ BEGIN
    IF EXISTS(SELECT 1 FROM jsonb_array_elements(s.tools) x WHERE (x->>'question_id'=q->>'id' OR (x->>'question_index')::integer=idx) AND x->>'tool'=tool) THEN RAISE EXCEPTION 'Tool already used on question'; END IF;
    effect:='{}';
    IF tool='freezetime' THEN
-    UPDATE private.mapadventure_sessions SET question_ledger=jsonb_set(question_ledger,ARRAY[idx::text,'deadline_at'],to_jsonb(question_deadline_at+interval '30 seconds')) WHERE attempt_id=aid;
+    IF s.stage<>'sidequest' THEN RAISE EXCEPTION 'Only sidequest is timed; freezetime unavailable' USING ERRCODE='22023'; END IF;
+    UPDATE private.mapadventure_sessions SET question_ledger=jsonb_set(jsonb_set(question_ledger,ARRAY[idx::text,'deadline_at'],to_jsonb(question_deadline_at+interval '30 seconds')),ARRAY[idx::text,'total_seconds'],to_jsonb(coalesce((question_ledger->idx::text->>'total_seconds')::numeric,greatest(1,coalesce((q->>'estimate_minutes')::numeric,2)*60))+30)) WHERE attempt_id=aid;
    ELSIF tool='clue' THEN
     IF nullif(btrim(q->>'clue'),'') IS NULL THEN RAISE EXCEPTION 'No clue available'; END IF;
     effect:=jsonb_build_object('clue',q->>'clue');

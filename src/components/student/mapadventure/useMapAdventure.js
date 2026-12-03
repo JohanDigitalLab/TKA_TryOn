@@ -29,6 +29,11 @@ export default function useMapAdventure() {
   const [tips, setTips] = useState(null);
   const [hideTips, setHideTips] = useState(false);
   const [material, setMaterial] = useState(null);
+  const materialGeneration = useRef(0);
+  const closeMaterial = useCallback(() => {
+    materialGeneration.current += 1;
+    setMaterial(null);
+  }, []);
   const [result, setResult] = useState(null);
   const [reward, setReward] = useState(null);
   const lock = useRef(false);
@@ -40,24 +45,31 @@ export default function useMapAdventure() {
   const invalidate = useCallback(() => {
     generation.current += 1;
     owner.current = null;
+    try { if (viewKey.current) sessionStorage.removeItem(viewKey.current); } catch { /* Optional navigation memory. */ }
     viewKey.current = null;
     setViewSelection(null); setQuizOpen(false);
     client.current = null;
     tipsSeen.current = false;
     setState(null); setTips(null); setMaterial(null); setResult(null); setReward(null); setNotice(""); setHideTips(false);
     setError("Sesi atau akun berubah. Muat ulang data akun saat ini.");
+    // Revoke the HttpOnly bridge too; never send a token from an auth callback.
+    void fetch("/api/mapadventure/session", { method: "DELETE", credentials: "same-origin", cache: "no-store", keepalive: true }).catch(() => {});
   }, []);
   const run = useCallback((action, payload = {}, context = {}) => {
     if (lock.current) return Promise.resolve(null);
     lock.current = true;
     setBusy(true); setError(""); setNotice("");
     const version = generation.current;
+    const materialVersion = materialGeneration.current;
     if (!client.current) client.current = createMapadventureClient({
       getSession: async () => {
         const response = await supabase.auth.getSession();
+        if (!mounted.current || version !== generation.current) {
+          throw Object.assign(new Error("Sesi akun sudah berubah."), { code: "ACCOUNT_CHANGED" });
+        }
         if (!owner.current) owner.current = response.data?.session?.user?.id ?? null;
         return response;
-      }, actions, onIdentityChange: invalidate,
+      }, actions, onIdentityChange: () => { if (mounted.current && version === generation.current) invalidate(); },
     });
     const request = client.current;
     return new Promise(resolve => startTransition(async () => {
@@ -87,7 +99,8 @@ export default function useMapAdventure() {
           tipsSeen.current = true;
           if (action !== "start" && data.settings.SHOW_TIPS === "1" && data.tip?.message) setTips(data.tip);
         }
-        if (data.material) setMaterial(data.material);
+        if (data.material && materialVersion === materialGeneration.current &&
+          (action !== "material" || data.material.nodeId === payload.nodeId)) setMaterial(data.material);
         if (data.result) setResult(data.result);
         if (data.reward) setReward(data.reward);
         resolve(data);
@@ -109,6 +122,8 @@ export default function useMapAdventure() {
     const { data } = supabase.auth.onAuthStateChange((event, session) => {
       if (event === "SIGNED_OUT" || (owner.current && owner.current !== session?.user?.id)) invalidate();
     });
+    // StrictMode replays setup/cleanup synchronously; cancelling this deferred
+    // initial request deduplicates bootstrap without a module/global user cache.
     return () => { mounted.current = false; generation.current += 1; clearTimeout(timer); data.subscription.unsubscribe(); };
   }, [run, invalidate]);
   async function updateTips(checked) {
@@ -123,7 +138,7 @@ export default function useMapAdventure() {
   const reportError = useCallback(message => { setNotice(""); setError(message); }, []);
   return { state, busy, error, notice, tips, hideTips, updateTips, run, closeFeedback, reportError,
     selection, setSelection, quizOpen, closeQuiz,
-    material, closeMaterial: () => setMaterial(null), result, closeResult: () => setResult(null),
+    material, closeMaterial, result, closeResult: () => setResult(null),
     reward, closeReward: () => setReward(null), closeTips: () => setTips(null),
     openGachaChest: (nodeId, tier) => openGachaChest(run, nodeId, tier) };
 }

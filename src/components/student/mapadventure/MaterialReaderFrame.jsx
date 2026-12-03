@@ -5,8 +5,9 @@ import { createPortal } from "react-dom";
 import { lockEditorScroll } from "@/lib/admin/rich-text-editor-dom.mjs";
 
 /** One portal host: moving between parents never remounts the reader or PDF. */
-export default function MaterialReaderFrame({ children, footer, contentRef, onScroll }) {
+export default function MaterialReaderFrame({ children, footer, contentRef, onReadChange }) {
   const mount = useRef(null), panel = useRef(null), toggle = useRef(null);
+  const body = useRef(null), sentinel = useRef(null), footerNode = useRef(null);
   const restore = useRef(false), savedScroll = useRef(0);
   const [host, setHost] = useState(null);
   const [fullscreen, setFullscreen] = useState(false);
@@ -42,14 +43,14 @@ export default function MaterialReaderFrame({ children, footer, contentRef, onSc
         savedScroll.current = scrollNode.scrollTop;
         setFullscreen(false);
       } else if (event.key === "Tab") {
-        const nodes = [...panel.current.querySelectorAll('button:not(:disabled),a[href],iframe,[tabindex="0"]')]
+        const nodes = [panel.current, ...panel.current.querySelectorAll('button:not(:disabled),a[href],iframe,[tabindex="0"]')]
           .filter(node => node.getClientRects().length && !node.closest('[hidden],[inert]'));
-        const first = nodes[0] || panel.current, last = nodes.at(-1) || panel.current;
-        const active = document.activeElement;
-        if (!panel.current.contains(active) || event.shiftKey && active === first || !event.shiftKey && active === last) {
-          event.preventDefault();
-          (event.shiftKey ? last : first).focus();
-        }
+        const index = nodes.indexOf(document.activeElement);
+        const next = index < 0 ? (event.shiftKey ? nodes.at(-1) : nodes[0]) :
+          nodes[(index + (event.shiftKey ? -1 : 1) + nodes.length) % nodes.length];
+        // Native focus scrolling can jump a sticky toolbar back to its flow position.
+        event.preventDefault();
+        (next || panel.current).focus({ preventScroll: true });
       }
     };
     const focus = event => {
@@ -67,10 +68,41 @@ export default function MaterialReaderFrame({ children, footer, contentRef, onSc
       toggleNode?.focus({ preventScroll: true });
     };
   }, [fullscreen, host, contentRef]);
-  return <div ref={mount}>{host && createPortal(
-    <section ref={panel} className={`map-material-reader${fullscreen ? " map-material-fullscreen" : ""}`}
+  useLayoutEffect(() => {
+    if (!host) return;
+    const root = panel.current, end = sentinel.current, contents = body.current;
+    let active = true;
+    const check = () => {
+      if (!active || !root.clientHeight) return;
+      const bounds = root.getBoundingClientRect();
+      const bottom = end.getBoundingClientRect().bottom;
+      const visibleBottom = bounds.bottom - footerNode.current.getBoundingClientRect().height;
+      // Do not latch: a late image/formula can move an initially visible end away.
+      onReadChange(root.scrollHeight <= root.clientHeight + 2 ||
+        (bottom <= visibleBottom + 4 && bottom >= bounds.top));
+    };
+    const observer = new IntersectionObserver(check, { root, threshold: [0, 1] });
+    observer.observe(end);
+    const resize = new ResizeObserver(check);
+    [root, contents, footerNode.current].forEach(node => resize.observe(node));
+    root.addEventListener("scroll", check, { passive: true });
+    contents.addEventListener("load", check, true);
+    window.addEventListener("resize", check);
+    const frame = requestAnimationFrame(check);
+    check();
+    return () => {
+      active = false;
+      cancelAnimationFrame(frame);
+      observer.disconnect(); resize.disconnect();
+      root.removeEventListener("scroll", check);
+      contents.removeEventListener("load", check, true);
+      window.removeEventListener("resize", check);
+    };
+  }, [host, fullscreen, onReadChange]);
+  return <div ref={mount} className="map-material-mount">{host && createPortal(
+    <section ref={node => { panel.current = node; contentRef.current = node; }} className={`map-material-reader${fullscreen ? " map-material-fullscreen" : ""}`}
       data-material-fullscreen={fullscreen || undefined} role={fullscreen ? "dialog" : undefined}
-      aria-modal={fullscreen ? "true" : undefined} aria-label="Pembaca materi Kemah Ilmu" tabIndex={-1}>
+      aria-modal={fullscreen ? "true" : undefined} aria-label="Pembaca materi Kemah Ilmu" tabIndex={0}>
       <header className="map-material-toolbar">
         <span>Materi pembelajaran</span>
         <button ref={toggle} type="button" aria-pressed={fullscreen}
@@ -81,8 +113,8 @@ export default function MaterialReaderFrame({ children, footer, contentRef, onSc
           {fullscreen ? "Keluar layar penuh" : "Baca layar penuh"}
         </button>
       </header>
-      <div ref={contentRef} className="map-material-scroll" tabIndex={0} role="region"
-        aria-label="Isi materi pembelajaran" onScroll={onScroll}>{children}</div>
-      <footer className="map-material-footer">{footer}</footer>
+      <div ref={body} className="map-material-scroll" role="region"
+        aria-label="Isi materi pembelajaran">{children}<div ref={sentinel} data-material-end aria-hidden="true" /></div>
+      <footer ref={footerNode} className="map-material-footer">{footer}</footer>
     </section>, host)}</div>;
 }

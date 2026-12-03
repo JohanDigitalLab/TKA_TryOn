@@ -51,7 +51,7 @@ test("child map branches after practice and keeps distinct icons for locked node
 test("compact header matches BossFight structure and removes redundant map labels", () => {
   const page = read("src/components/student/mapadventure/MapAdventure.jsx");
   const islands = read("src/components/student/mapadventure/IslandMap.jsx");
-  assert.match(page, /<DashboardBreadcrumb current="Map Adventure"/);
+  assert.match(page, /<DashboardBreadcrumb current="Petualangan Peta"/);
   assert.match(page, /max-w-4xl/);
   assert.match(page, /mb-8 flex items-center justify-between gap-3/);
   assert.match(page, /state && settingsOpen[\s\S]{0,80}<Modal\s+title="Pengaturan"/);
@@ -72,7 +72,7 @@ test("notifications outside quiz use a dismissible popup while quiz validation s
   assert.match(page, /element.showModal\(\)/);
   assert.match(page, /data-map-notification[\s\S]{0,60}aria-labelledby/);
   assert.match(page, /onCancel=\{\(event\) => \{\s*event\.preventDefault\(\);\s*game\.closeFeedback\(\);\s*\}\}/);
-  assert.match(page, /game.reportError\("Draft belum terkonfirmasi/);
+  assert.match(page, /saveStatus && <p role="status"/);
   assert.match(hook, /const closeFeedback = useCallback/);
   assert.match(hook, /const reportError = useCallback/);
 });
@@ -82,19 +82,20 @@ test("quiz navigates bounded cursor independently of answered count with immutab
   const quiz = page.slice(page.indexOf('function Quiz('), page.indexOf('function AdventureResult('));
   assert.match(quiz, /const hasNext = session.index < session.total - 1/);
   assert.match(quiz, /session.index <= 0/);
-  for (const action of ['previous', 'next']) assert.match(quiz, new RegExp(`game\\.run\\("${action}", \\{\\s*attempt_id: session\\.attempt_id,\\s*question_id: q\\.id,\\s*\\}\\s*\\)`));
+  for (const action of ['previous', 'next']) assert.match(quiz, new RegExp(`navigate\\("${action}", \\{\\s*attempt_id: session\\.attempt_id,\\s*question_id: q\\.id,\\s*\\}\\s*\\)`));
   assert.doesNotMatch(quiz, /hasNext = session.answered|!feedback.*game.run\("next"/);
   assert.match(quiz, /const answerDraft = readOnly \? session.answer_payload \|\| \{\} : draft/);
   assert.match(quiz, /categories=\{answerDraft.category_answers \|\| \{\}\}/);
-  assert.match(quiz, /disabled=\{game.busy \|\| readOnly\}/);
-  assert.match(quiz, /const timed = !!session.deadline_at/);
+  assert.match(quiz, /disabled=\{readOnly \|\| navigating\}/);
+  assert.match(quiz, /useQuizClock\(session, game.run, game.busy\)/);
   assert.doesNotMatch(quiz, /allHandled/);
-  assert.match(quiz, /\{hasNext \? \([\s\S]*?\)\s*:\s*\([\s\S]*?game\.run\("complete_node"/);
-  assert.equal((quiz.match(/game.run\("complete_node"/g) || []).length, 1);
-  assert.match(quiz, /unsaved && !readOnly/);
+  assert.match(quiz, /\{hasNext \? \([\s\S]*?\)\s*:\s*\([\s\S]*?navigate\("complete_node"/);
+  assert.equal((quiz.match(/navigate\("complete_node"/g) || []).length, 1);
+  assert.match(quiz, /game.busy \|\| unsaved/);
   assert.ok(quiz.indexOf('{!readOnly && (') < quiz.indexOf('{visibleTools.length > 0'));
   assert.doesNotMatch(quiz, /Kirim Jawaban|onClick=\{answer\}/);
-  assert.match(quiz, /game.run\("answer"/);
+  const persistence = read("src/components/student/mapadventure/useQuizPersistence.js");
+  assert.match(persistence, /request\("answer"/);
 });
 
 test("subject selection and stage starts no longer depend on global session conflicts", () => {

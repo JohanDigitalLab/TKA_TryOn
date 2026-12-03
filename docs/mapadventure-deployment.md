@@ -1,5 +1,7 @@
 # MapAdventure: deployment dan kontrak integrasi
 
+> **Kontrak terbaru 2026-12-04:** lihat [aturan tahap dan upgrade aman](MAPADVENTURE_STAGE_TIMING.md). Hanya Misi Sampingan bertimer. Untuk pembaruan ini gunakan migrasi additive khusus, **bukan reset historis**. Bagian timer/reset lama di bawah tidak menjadi instruksi upgrade terbaru.
+
 ## Kontrak aktif: draft editable dan deadline server — 2026-12-02
 
 Bagian ini menggantikan ketentuan historis **tanpa timer** dan **jawaban langsung final** di bawah.

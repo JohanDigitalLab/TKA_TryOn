@@ -19,6 +19,7 @@ export const ADMIN_MENU = [
   { icon: "⌂", label: "Sekolah", href: "/admin/master/schools" },
   { icon: "◈", label: "Tipe Sekolah", href: "/admin/master/school-types" },
   { icon: "≡", label: "Jenjang Pendidikan", href: "/admin/master/education-levels" },
+  { icon: "⚙", label: "Settings", href: "/admin/master/settings" },
   { icon: "♙", label: "Manajemen Admin", section: "MANAJEMEN" },
   { icon: "⚙", label: "Pengaturan" },
 ];

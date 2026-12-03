@@ -106,7 +106,8 @@ function hookFixture() {
   const actionNames = ["bootstrapMapadventure", "settingsMapadventure", "materialMapadventure", "readCompleteMapadventure", "startMapadventure", "answerMapadventure", "timeoutMapadventure", "nextMapadventure", "previousMapadventure", "useToolMapadventure", "buyMapadventure", "mapadventure_complete_node", "mapadventure_complete_island", "mapadventure_open_gatcha"];
   const dependencies = {
     useState, useRef, useCallback: fn => fn, useEffect: effect => { if (first) effects.push(effect); }, startTransition: fn => { void fn(); },
-    setTimeout: () => 1, clearTimeout: () => {}, sessionStorage: { getItem: key => memory.get(key), setItem: (key, value) => memory.set(key, value) },
+    setTimeout: () => 1, clearTimeout: () => {}, sessionStorage: { getItem: key => memory.get(key), setItem: (key, value) => memory.set(key, value), removeItem: key => memory.delete(key) },
+    fetch: async () => ({ ok: true }),
     supabase: { auth: { getSession: async () => ({ data: { session: { user: { id: user } } } }), onAuthStateChange: fn => { authChange = fn; return { data: { subscription: { unsubscribe() {} } } }; } } },
     openGachaChest,
     createMapadventureClient: options => { invalidateClient = options.onIdentityChange; return async (action, payload, context) => { calls.push([action, payload, context]); await options.getSession(); return requestImpl(action, payload, context); }; },

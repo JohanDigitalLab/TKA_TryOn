@@ -5,6 +5,9 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import AdminSidebar from "@/components/admin/admin-sidebar";
+import MasterRichTextEditor from "@/components/admin/master-rich-text-editor";
+import TopicIconInput from "@/components/admin/topic-icon-input";
+import { buildMasterPayload } from "@/lib/admin/master-fields.mjs";
 
 const PAGE_SIZE = 25;
 
@@ -52,6 +55,7 @@ export default function MasterDataWorkspace({
   const [total, setTotal] = useState(0);
   const [offset, setOffset] = useState(0);
   const [search, setSearch] = useState("");
+  const [sort, setSort] = useState({ column: null, direction: "asc" });
   const [debouncedSearch, setDebouncedSearch] = useState("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -59,6 +63,7 @@ export default function MasterDataWorkspace({
   const [modal, setModal] = useState(null); // { mode, row }
   const [values, setValues] = useState({});
   const [saving, setSaving] = useState(false);
+  const [uploading, setUploading] = useState(false);
   const [formError, setFormError] = useState("");
   const [pendingDelete, setPendingDelete] = useState(null);
   const [deleting, setDeleting] = useState(false);
@@ -82,17 +87,21 @@ export default function MasterDataWorkspace({
 
   useEffect(() => {
     let active = true;
+    const controller = new AbortController();
 
     async function load() {
       setLoading(true);
       try {
         await Promise.resolve();
+        if (!active) return;
         const { data, error: rpcError } = await supabase.rpc("admin_master_list", {
           p_table: table,
           p_search: debouncedSearch || null,
           p_limit: PAGE_SIZE,
           p_offset: offset,
-        });
+          p_sort_column: sort.column,
+          p_sort_direction: sort.direction,
+        }).abortSignal(controller.signal);
         if (!active) return;
         if (rpcError) {
           if (rpcError.code === "PGRST202")
@@ -118,8 +127,17 @@ export default function MasterDataWorkspace({
     void load();
     return () => {
       active = false;
+      controller.abort();
     };
-  }, [table, debouncedSearch, offset, reloadToken]);
+  }, [table, debouncedSearch, offset, reloadToken, sort.column, sort.direction]);
+
+  function toggleSort(column) {
+    setSort((previous) => ({
+      column,
+      direction: previous.column === column && previous.direction === "asc" ? "desc" : "asc",
+    }));
+    setOffset(0);
+  }
 
   function openCreate() {
     setValues(emptyValues(fields, null));
@@ -146,26 +164,14 @@ export default function MasterDataWorkspace({
 
   async function submit(event) {
     event.preventDefault();
-    if (saving) return;
+    if (saving || uploading) return;
 
-    const payload = {};
-    for (const field of fields) {
-      if (field.pkText && modal.mode === "edit") continue; // id tidak diubah
-      let value = values[field.name];
-      if (field.type === "boolean") {
-        payload[field.name] = Boolean(value);
-        continue;
-      }
-      if (typeof value === "string") value = value.trim();
-      if (field.required && (value === "" || value === null || value === undefined)) {
-        setFormError(`${field.label} wajib diisi.`);
-        return;
-      }
-      if (field.type === "number") {
-        payload[field.name] = value === "" ? null : Number(value);
-        continue;
-      }
-      payload[field.name] = value === "" ? null : value;
+    let payload;
+    try {
+      payload = buildMasterPayload(fields, values, modal.mode === "edit");
+    } catch (err) {
+      setFormError(err.message);
+      return;
     }
 
     setSaving(true);
@@ -281,11 +287,29 @@ export default function MasterDataWorkspace({
               <thead className="bg-slate-50 text-left text-xs font-bold uppercase tracking-wide text-slate-500">
                 <tr>
                   {columns.map((column) => (
-                    <th key={column.key} className="px-4 py-3">
-                      {column.label}
+                    <th
+                      key={column.key}
+                      scope="col"
+                      aria-sort={column.sortable === false ? undefined : sort.column === column.key
+                        ? sort.direction === "asc" ? "ascending" : "descending" : "none"}
+                      className="px-4 py-3"
+                    >
+                      {column.sortable === false ? column.label : (
+                        <button
+                          type="button"
+                          onClick={() => toggleSort(column.key)}
+                          aria-label={`Urutkan ${column.label} ${sort.column === column.key && sort.direction === "asc" ? "menurun" : "menaik"}`}
+                          className="inline-flex min-h-9 items-center gap-2 rounded px-1 text-left font-inherit uppercase hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                        >
+                          {column.label}
+                          <span aria-hidden="true" className={sort.column === column.key ? "text-blue-700" : "text-slate-400"}>
+                            {sort.column === column.key ? sort.direction === "asc" ? "↑" : "↓" : "↕"}
+                          </span>
+                        </button>
+                      )}
                     </th>
                   ))}
-                  <th className="px-4 py-3 text-right">Aksi</th>
+                  <th scope="col" className="px-4 py-3 text-right">Aksi</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
@@ -398,14 +422,14 @@ export default function MasterDataWorkspace({
           aria-modal="true"
           aria-labelledby="master-modal-title"
           onMouseDown={(event) => {
-            if (event.target === event.currentTarget && !saving) setModal(null);
+            if (event.target === event.currentTarget && !saving && !uploading) setModal(null);
           }}
         >
           <section className="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl sm:p-8">
             <button
               type="button"
               onClick={() => setModal(null)}
-              disabled={saving}
+              disabled={saving || uploading}
               aria-label="Tutup formulir"
               className="absolute right-4 top-4 text-2xl leading-none text-slate-400 hover:text-slate-700 disabled:opacity-50"
             >
@@ -451,7 +475,19 @@ export default function MasterDataWorkspace({
                     <label key={field.name} className={labelClass} htmlFor={`master-${field.name}`}>
                       {field.label}
                       {field.required && <span className="ml-1 text-rose-600">*</span>}
-                      {field.type === "select" ? (
+                      {field.type === "richtext" ? (
+                        <MasterRichTextEditor id={`master-${field.name}`} value={values[field.name] ?? ""} onBusy={setUploading} disabled={saving}
+                          onChange={(value) => setValues((previous) => ({ ...previous, [field.name]: value }))} />
+                      ) : field.type === "image" ? (
+                        <TopicIconInput id={`master-${field.name}`} value={values[field.name] ?? ""} onBusy={setUploading}
+                          onChange={(value) => setValues((previous) => ({ ...previous, [field.name]: value }))} />
+                      ) : field.type === "settingValue" && values.type === "BOOL" ? (
+                        <select id={`master-${field.name}`} name={field.name} value={values[field.name] ?? ""}
+                          onChange={updateField(field.name)} className={inputClass}>
+                          <option value="">— pilih —</option>
+                          <option value="0">0 — Tidak</option><option value="1">1 — Ya</option>
+                        </select>
+                      ) : field.type === "select" ? (
                         <select
                           id={`master-${field.name}`}
                           name={field.name}
@@ -499,17 +535,17 @@ export default function MasterDataWorkspace({
                   <button
                     type="button"
                     onClick={() => setModal(null)}
-                    disabled={saving}
+                    disabled={saving || uploading}
                     className={`${buttonClass} border border-slate-300 bg-white text-slate-700 hover:bg-slate-50`}
                   >
                     Batal
                   </button>
                   <button
                     type="submit"
-                    disabled={saving}
+                    disabled={saving || uploading}
                     className={`${buttonClass} bg-blue-700 text-white hover:bg-blue-800`}
                   >
-                    {saving ? "Menyimpan…" : "Simpan"}
+                    {saving ? "Menyimpan…" : uploading ? "Mengunggah…" : "Simpan"}
                   </button>
                 </div>
               </fieldset>
