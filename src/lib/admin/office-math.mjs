@@ -1,7 +1,15 @@
 // Clipboard-only conversion. All input DOM belongs to an inert detached template.
 // Never insert comment HTML, copy XML attributes, resolve URLs, or parse a DTD.
-const OMML = new Set(['http://schemas.openxmlformats.org/officeDocument/2006/math', 'http://purl.oclc.org/ooxml/officeDocument/math']);
+const OMML = new Set(['http://schemas.openxmlformats.org/officeDocument/2006/math',
+  'http://purl.oclc.org/ooxml/officeDocument/math', 'http://schemas.microsoft.com/office/2004/12/omml']);
+// Only these passive Word layout wrappers may be searched inside a comment.
+// Their content/attributes are never promoted; only converted math roots escape.
+const COMMENT_WRAPPERS = new Set(['xml', 'div', 'p', 'span']);
 const MATHML = 'http://www.w3.org/1998/Math/MathML';
+const WORD = new Set(['http://schemas.openxmlformats.org/wordprocessingml/2006/main',
+  'http://purl.oclc.org/ooxml/wordprocessingml/main', 'http://schemas.microsoft.com/office/word/2003/wordml']);
+const HTML = 'http://www.w3.org/1999/xhtml';
+const PASSIVE_HTML_NAMESPACES = new Set([null, HTML, 'http://www.w3.org/TR/REC-html40']);
 export const OFFICE_CLIPBOARD_LIMIT = 1024 * 1024;
 const MAX_NODES = 2048, MAX_DEPTH = 48, MAX_TEXT = 65536;
 const symbols = { '−': '-', '×': '\\times ', '÷': '\\div ', '·': '\\cdot ', '±': '\\pm ', '∓': '\\mp ', '≤': '\\le ', '≥': '\\ge ', '≠': '\\ne ', '≈': '\\approx ', '∞': '\\infty ', 'π': '\\pi ', 'θ': '\\theta ', 'α': '\\alpha ', 'β': '\\beta ', 'γ': '\\gamma ', 'δ': '\\delta ', 'Δ': '\\Delta ', 'σ': '\\sigma ', 'Σ': '\\Sigma ', 'ω': '\\omega ', 'Ω': '\\Omega ', 'λ': '\\lambda ', 'μ': '\\mu ', 'ρ': '\\rho ', 'φ': '\\phi ', '∈': '\\in ', '∉': '\\notin ', '∅': '\\emptyset ', '→': '\\rightarrow ', '⇒': '\\Rightarrow ', '°': '\\degree ', '½': '\\frac{1}{2}', '⅓': '\\frac{1}{3}', '¼': '\\frac{1}{4}', '²': '^{2}', '³': '^{3}', '⁰': '^{0}', '¹': '^{1}' };
@@ -17,8 +25,8 @@ export function prepareOfficeClipboardHtml(html) {
   }
   return source.replace(/<([A-Za-z_][\w:.-]*)(\s+(?:[^<>"']|"[^"]*"|'[^']*')*?)?\s*\/>/g,
     (whole, tag, attrs = '') => /^(?:area|base|br|col|embed|hr|img|input|link|meta|param|source|track|wbr)$/i.test(tag) ? whole : `<${tag}${attrs}></${tag}>`)
-    // Keep namespace declarations which an HTML template discards on the html tag.
-    .replace(/<(\/?)html(?=[\s>])/gi, '<$1div');
+    // HTML templates discard html/body tags, including inherited xmlns aliases.
+    .replace(/<(\/?)(?:html|body)(?=[\s>])/gi, '<$1div');
 }
 
 function declaredNamespace(node, prefix) {
@@ -38,6 +46,41 @@ function kind(node) {
   if (uri === MATHML || uri === null && !prefix && node.namespaceURI === MATHML) return `l:${name}`;
   return '';
 }
+// HTML parsing does not resolve XML prefixes, so consult the nearest declaration.
+function wordKind(node) {
+  const parts = node.localName.toLowerCase().split(':');
+  const prefix = parts.length === 2 ? parts[0] : '', name = parts.at(-1);
+  const uri = declaredNamespace(node, prefix);
+  return WORD.has(uri) || uri === null && prefix === 'w' ? name : '';
+}
+function passiveHtml(node, officeEnvelope = false) {
+  // The inert HTML parser keeps namespaceURI=XHTML even when Word's default
+  // xmlns is html40. Require BOTH the real DOM namespace and nearest declaration.
+  // No prefixed aliases, arbitrary XML namespaces, SVG or active elements unwrap.
+  return [null, HTML].includes(node.namespaceURI) && !node.localName.includes(':') &&
+    (PASSIVE_HTML_NAMESPACES.has(declaredNamespace(node, '')) ||
+      officeEnvelope && OMML.has(declaredNamespace(node, '')));
+}
+// Formatting is presentation-only: unwrap this narrow vocabulary, discard attrs.
+// Do not include sup/sub (semantic), anchors, bidi controls, or block elements.
+const INLINE_WRAPPERS = new Set(['span', 'i', 'b', 'em', 'strong', 'u']);
+function passiveInline(node) {
+  return INLINE_WRAPPERS.has(node.localName) && passiveHtml(node);
+}
+// Copyable support report: structure only, no text, attribute values, URLs or XML.
+// Unknown names are restricted to a short tag-name vocabulary, never raw markup.
+function diagnostic(root) {
+  let remaining = 64;
+  const walk = (node, depth) => {
+    if (node.nodeType !== 1 || remaining-- <= 0) return '';
+    const name = /^[a-z][a-z0-9:.-]{0,39}$/i.test(node.localName) ? node.localName : 'unknown';
+    const uri = declaredNamespace(node, node.localName.includes(':') ? node.localName.split(':')[0] : '');
+    const ns = OMML.has(uri) ? 'omml' : WORD.has(uri) ? 'word' : uri === MATHML ? 'mathml' : uri === null ? 'undeclared' : uri === HTML ? 'html' : 'other';
+    const flags = [node.hasAttribute('style') ? 'style' : '', Array.from(node.attributes).some(a => /^on/i.test(a.name)) ? 'event' : ''].filter(Boolean).join(',');
+    return `${name}[${ns}${flags ? ';' + flags : ''}]${depth >= 12 ? '(…)' : '(' + children(node).map(n => walk(n, depth + 1)).filter(Boolean).join(' ') + ')'}`;
+  };
+  return `OMML-DIAG-v1 ${walk(root, 0)}${remaining < 0 ? ' …' : ''}`;
+}
 const rootKind = node => /^(?:o:omath(?:para)?|l:math)$/.test(kind(node));
 const children = node => Array.from(node.children || []);
 function bounded(root) {
@@ -51,37 +94,90 @@ function bounded(root) {
   }
   return true;
 }
+// Fixed renderer-compatible escapes, NOT a TeX parser. In particular raw ^/_
+// remain visible characters; only OMML/MathML structure creates scripts/groups.
+const LITERAL_MATH = { '{': '\\{', '}': '\\}', '_': '\\_', '^': '\\text{\\textasciicircum}',
+  '&': '\\&', '#': '\\#', '%': '\\%', '$': '\\$' };
 function token(value) {
-  let result = '';
-  for (const c of value.normalize('NFC')) {
-    if (symbols[c]) result += symbols[c];
-    else if (/\s/u.test(c)) result += ' ';
-    else if (c === '<' || c === '>') throw Error('relasi belum didukung');
-    else if ('\\{}_^&#%$'.includes(c)) throw Error('karakter matematika belum didukung');
-    else if (/\p{L}|\p{N}/u.test(c)) result += c.normalize('NFKC');
-    else if (/[+\-=.,:;!?()[\]|/]/.test(c)) result += c;
-    else throw Error('simbol belum didukung');
+  const atoms = [];
+  let accentable = false;
+  const push = (source, base = false) => { atoms.push(source); accentable = base; };
+  for (const original of value.normalize('NFC')) {
+    const reject = () => { throw Error(`karakter matematika belum didukung (U+${original.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')})`); };
+    // Keep explicit Unicode fractions/superscripts before compatibility folding.
+    if (symbols[original]) { push(symbols[original], /^\p{L}$/u.test(original)); continue; }
+    // Decompose canonical macrons AFTER compatibility folding (ā and styled x).
+    // Other accents stay unsupported; no combining character is ever stripped.
+    const folded = original.normalize('NFKC');
+    const decomposed = folded.normalize('NFD');
+    for (const c of decomposed.includes('\u0304') ? decomposed : folded) {
+      if (c === '\u0304') {
+        if (!accentable) reject();
+        atoms[atoms.length - 1] = `\\bar{${atoms.at(-1)}}`;
+      } else if (symbols[c]) push(symbols[c], /^\p{L}$/u.test(c));
+      else if (LITERAL_MATH[c]) push(LITERAL_MATH[c]);
+      else if (/\p{C}/u.test(c)) reject();
+      else if (/\s/u.test(c)) push(' ');
+      else if (/^[\p{L}\p{N}]$/u.test(c)) push(c, true);
+      else if (/^[+\-=.,:;!?()[\]|/]$/.test(c)) push(c);
+      else reject();
+    }
   }
-  return result;
+  return atoms.join('');
 }
 function convert(root) {
-  function visit(node) {
+  const office = kind(root).startsWith('o:');
+  function visit(node, rawText = false) {
     if (node.nodeType === 3) {
+      if (rawText) return token(node.data);
       if (node.data.trim()) throw Error('teks di luar math run');
       return '';
     }
     if (node.nodeType !== 1) return '';
     const type = kind(node), name = type.slice(2), elements = children(node);
-    // Standard Word run formatting is not formula content.
-    if (/^(?:w:)?rpr$/.test(node.localName.toLowerCase()) && !type) {
-      const uri = declaredNamespace(node, node.localName.includes(':') ? 'w' : '');
-      if (uri === null || ['http://schemas.openxmlformats.org/wordprocessingml/2006/main', 'http://purl.oclc.org/ooxml/wordprocessingml/main'].includes(uri)) return '';
+    const word = office && !type && wordKind(node);
+    // Only Word run properties are ignored, not arbitrary foreign *Pr elements.
+    if (word === 'rpr') return '';
+    const join = (text = false) => {
+      // Coalesce only validated transparent runs/wrappers before tokenization.
+      // A semantic node flushes the buffer: marks can never reach backward into
+      // a fraction/script, or cross from its base into a different argument.
+      let literal = '', result = '';
+      const flush = () => { result += token(literal); literal = ''; };
+      const append = (child, raw) => {
+        if (child.nodeType === 3) {
+          if (raw) literal += child.data;
+          else if (child.data.trim()) throw Error('teks di luar math run');
+          return;
+        }
+        if (child.nodeType !== 1) return;
+        const type = kind(child), name = type.slice(2);
+        const word = office && !type && wordKind(child);
+        if (word === 'rpr' || type.startsWith('o:') && (name.endsWith('pr') || name === 'ctrlpr')) return;
+        if (type === 'o:t' || word === 't') {
+          if (children(child).length) throw Error('math run berisi markup');
+          literal += child.textContent; return;
+        }
+        if (type === 'o:r' || word === 'r' || office && !type && passiveInline(child)) {
+          for (const part of child.childNodes) append(part, type === 'o:r' || word === 'r' || raw);
+          return;
+        }
+        flush(); result += visit(child, raw);
+      };
+      for (const child of node.childNodes) append(child, text);
+      flush(); return result;
+    };
+    if (office && !type && passiveInline(node)) return join(rawText);
+    if (word === 'r') return join(true);
+    if (word === 't') {
+      if (elements.length) throw Error('Word text run berisi markup');
+      return token(node.textContent);
     }
-    const join = () => Array.from(node.childNodes, visit).join('');
     const exact = names => {
+      if (Array.from(node.childNodes).some(child => child.nodeType === 3 && child.data.trim())) throw Error('teks di luar math run');
       const actual = elements.filter(child => !/^o:.*pr$/.test(kind(child)));
       if (actual.length !== names.length || names.some((n, i) => kind(actual[i]) !== n)) throw Error('struktur rumus tidak lengkap');
-      return actual.map(visit);
+      return actual.map(child => visit(child));
     };
     if (type.startsWith('o:')) {
       if (name.endsWith('pr') || ['ctrlpr', 'argpr'].includes(name)) return '';
@@ -89,7 +185,10 @@ function convert(root) {
         if (elements.length) throw Error('math run berisi markup');
         return token(node.textContent);
       }
-      if (['omath', 'omathpara', 'r', 'e', 'num', 'den', 'sup', 'sub', 'deg'].includes(name)) return join();
+      if (['omath', 'omathpara'].includes(name)) return join();
+      // Word clipboard can omit m:t entirely. Literal tokens are allowed only
+      // in runs/arguments; passive wrappers inherit, never create, that permission.
+      if (['r', 'e', 'num', 'den', 'sup', 'sub', 'deg'].includes(name)) return join(true);
       if (name === 'f') { const [n, d] = exact(['o:num', 'o:den']); if (!n || !d) throw Error('pecahan kosong'); return `\\frac{${n}}{${d}}`; }
       if (['ssup', 'ssub', 'ssubsup'].includes(name)) {
         const parts = exact(name === 'ssubsup' ? ['o:e', 'o:sub', 'o:sup'] : ['o:e', name === 'ssup' ? 'o:sup' : 'o:sub']);
@@ -116,7 +215,7 @@ function convert(root) {
         };
         const args = elements.filter(n => kind(n) !== 'o:dpr');
         if (!args.length || args.some(n => kind(n) !== 'o:e')) throw Error('grup tidak lengkap');
-        return delimiter(property('begchr', '('), 'left') + args.map(visit).join(token(property('sepchr', '|'))) + delimiter(property('endchr', ')'), 'right');
+        return delimiter(property('begchr', '('), 'left') + args.map(child => visit(child)).join(token(property('sepchr', '|'))) + delimiter(property('endchr', ')'), 'right');
       }
       throw Error(`OfficeMath ${name} belum didukung`);
     }
@@ -132,7 +231,7 @@ function convert(root) {
       }
       const arity = size => {
         if (elements.length !== size) throw Error('struktur MathML tidak lengkap');
-        return elements.map(visit);
+        return elements.map(child => visit(child));
       };
       if (name === 'mfrac') { const [n, d] = arity(2); if (!n || !d) throw Error('pecahan kosong'); return `\\frac{${n}}{${d}}`; }
       if (['msup', 'msub', 'msubsup'].includes(name)) {
@@ -188,9 +287,9 @@ export function convertOfficeClipboardMath(root, doc, formulaHtml, warn) {
       node.replaceWith(holder.content);
       converted++;
     } catch (error) {
-      const text = readable(node);
+      const text = readable(node), report = diagnostic(node);
       node.replaceWith(doc.createTextNode(`[Rumus Word: ${text}]`));
-      warn(`Sebagian rumus Word menjadi teks berstruktur: ${error.message}. Periksa dan edit melalui Rumus.`);
+      warn(`Sebagian rumus Word menjadi teks berstruktur: ${error.message}. Periksa dan edit melalui Rumus. Untuk bantuan, salin laporan struktur berikut (tanpa isi teks/nilai atribut; tidak dikirim otomatis): ${report}`);
     }
   };
   const walk = parent => {
@@ -217,13 +316,13 @@ export function convertOfficeClipboardMath(root, doc, formulaHtml, warn) {
         const collect = current => {
           for (const child of children(current)) {
             if (rootKind(child)) maths.push(child);
-            else if (child.localName === 'xml') collect(child);
+            else if (COMMENT_WRAPPERS.has(child.localName) && passiveHtml(child, true)) collect(child);
           }
         };
         collect(wrapper);
         if (!maths.length) {
           node.replaceWith(doc.createTextNode('[Rumus Word dalam komentar: namespace/struktur tidak dikenali]'));
-          warn('Rumus di komentar Office tidak memiliki namespace/struktur yang didukung.');
+          warn(`Rumus di komentar Office tidak memiliki namespace/struktur yang didukung. Salin laporan struktur ini untuk bantuan (tanpa isi teks/nilai atribut): ${diagnostic(wrapper)}`);
           continue;
         }
         const output = doc.createDocumentFragment();

@@ -13,7 +13,9 @@ import { createServer } from 'node:http';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 
-import { wordClipboard, expectedSources } from './fixtures/word-math-clipboard.mjs';
+import { wordClipboard, expectedSources, conditionalWordFraction, wordFractionSource, mixedWordClipboard, styledWordFraction, reportedWordClipboard, reportedItalicClipboard, literalWordNumerator, literalWordSource } from './fixtures/word-math-clipboard.mjs';
+
+import { macronWordClipboard, macronWordSource, rawMacronRun } from './fixtures/word-math-clipboard.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const require = createRequire(import.meta.url);
@@ -380,6 +382,151 @@ try {
     await evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Terapkan rumus').click()`);
     assert.equal(await evaluate('state.changes.at(-1)'), saved);
     return layout;
+  });
+  await check('legacy Word conditional comment: inherited alias namespace renders two inline vertical fractions', async () => {
+    await reset('');
+    await evaluate(`paste(${JSON.stringify(conditionalWordFraction({ inherited: 'body', prefix: 'eq' }))})`);
+    await wait(`document.querySelectorAll('#material .mfrac').length===2`);
+    assert.equal(await evaluate(`document.querySelector('#material [data-math]').dataset.math`), wordFractionSource);
+    assert.equal(await evaluate(`document.querySelector('#material [data-math]').dataset.display`), 'inline');
+    const layout = await evaluate(`Array.from(document.querySelectorAll('#material .mfrac')).map(f=>{const glyphs=Array.from(f.querySelectorAll('.mathnormal')).map(n=>({text:n.textContent,top:n.getBoundingClientRect().top}));return {line:parseFloat(getComputedStyle(f.querySelector('.frac-line')).borderBottomWidth),numerator:glyphs.find(n=>n.text==='a')?.top,denominator:glyphs.find(n=>n.text==='b')?.top}})`);
+    for (const fraction of layout) {
+      assert.ok(fraction.line > 0, 'visible fraction bar');
+      assert.ok(fraction.numerator < fraction.denominator, 'numerator above denominator');
+    }
+    const saved = await evaluate('state.changes.at(-1)');
+    assert.doesNotMatch(saved, /Rumus Word|xmlns|<!--|katex/);
+    await reset(''); await evaluate(`replace(${JSON.stringify(saved)})`);
+    await wait(`document.querySelectorAll('#material .mfrac').length===2`);
+    await evaluate(`document.querySelector('#material [data-math]').click()`);
+    await wait(`!!document.querySelector('textarea')`);
+    assert.equal(await evaluate(`document.querySelector('textarea').value`), wordFractionSource);
+    await evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Terapkan rumus').click()`);
+    assert.equal(await evaluate('state.changes.at(-1)'), saved);
+    return layout;
+  });
+  await check('mixed Word HTML num/den: exact contents, vertical bars, canonical save/reload and safe diagnostic', async () => {
+    await reset(''); await evaluate(`paste(${JSON.stringify(mixedWordClipboard())})`);
+    await wait(`document.querySelectorAll('#material .mfrac').length===2`);
+    const inspect = () => evaluate(`(()=>{const m=document.querySelector('#material [data-math]');return {source:m.dataset.math,display:m.dataset.display,parts:Array.from(m.querySelectorAll('mfrac')).map(f=>Array.from(f.children).map(c=>c.textContent)),layout:Array.from(m.querySelectorAll('.mfrac')).map(f=>{const glyphs=Array.from(f.querySelectorAll('.mathnormal'));return {line:parseFloat(getComputedStyle(f.querySelector('.frac-line')).borderBottomWidth),a:glyphs.find(n=>n.textContent==='a').getBoundingClientRect().top,b:glyphs.find(n=>n.textContent==='b').getBoundingClientRect().top}})}})()`);
+    const before = await inspect();
+    assert.equal(before.source, wordFractionSource); assert.equal(before.display, 'inline');
+    assert.deepEqual(before.parts, [['a', 'b'], ['a×k', 'b×k']]);
+    for (const f of before.layout) { assert.ok(f.line > 0); assert.ok(f.a < f.b); }
+    const saved = await evaluate('state.changes.at(-1)');
+    assert.doesNotMatch(saved, /Rumus Word|katex|xmlns|style|w:r|<!--/);
+    await reset(''); await evaluate(`replace(${JSON.stringify(saved)})`);
+    await wait(`document.querySelectorAll('#material .mfrac').length===2`);
+    const reloaded = await inspect();
+    assert.deepEqual(reloaded.parts, before.parts); assert.equal(reloaded.source, before.source);
+    for (const f of reloaded.layout) { assert.ok(f.line > 0); assert.ok(f.a < f.b); }
+    await evaluate(`document.querySelector('#material [data-math]').click()`);
+    await wait(`!!document.querySelector('textarea')`);
+    assert.equal(await evaluate(`document.querySelector('textarea').value`), wordFractionSource);
+    await evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Terapkan rumus').click()`);
+    assert.equal(await evaluate('state.changes.at(-1)'), saved);
+    await reset(''); await evaluate(`paste(${JSON.stringify(mixedWordClipboard(styledWordFraction.replaceAll('<span ', '<unknown data-private="SECRET_ATTRIBUTE" ').replaceAll('</span>', '</unknown>')))})`);
+    const warning = await evaluate(`document.querySelector('[role=alert]').textContent`);
+    assert.match(warning, /OMML-DIAG-v1.*unknown\[undeclared;style\]/);
+    assert.doesNotMatch(warning, /SECRET_ATTRIBUTE|Cambria|00112233/);
+    assert.doesNotMatch(await evaluate('state.changes.at(-1)'), /OMML-DIAG/);
+    return {before,reloaded};
+  });
+  await check('exact reported Word html40 structure without text elements: a/b vertical content before/after canonical reload', async () => {
+    const details = [];
+    for (const textLocation of ['run', 'span']) {
+      await reset(''); await evaluate(`paste(${JSON.stringify(reportedWordClipboard({ textLocation }))})`);
+      await wait(`document.querySelectorAll('#material .mfrac').length===1`);
+      const inspect = () => evaluate(`(()=>{const m=document.querySelector('#material [data-math]'),f=m.querySelector('.mfrac'),glyphs=Array.from(f.querySelectorAll('.mathnormal'));return {source:m.dataset.math,parts:Array.from(m.querySelector('mfrac').children).map(n=>n.textContent),line:parseFloat(getComputedStyle(f.querySelector('.frac-line')).borderBottomWidth),a:glyphs.find(n=>n.textContent==='a').getBoundingClientRect().top,b:glyphs.find(n=>n.textContent==='b').getBoundingClientRect().top,warning:document.querySelector('[role=alert]')?.textContent||null}})()`);
+      const before = await inspect();
+      const saved = await evaluate('state.changes.at(-1)');
+      assert.doesNotMatch(saved, /katex|xmlns|style|<!--|Rumus Word/);
+      await reset(''); await evaluate(`replace(${JSON.stringify(saved)})`);
+      await wait(`!!document.querySelector('#material .mfrac')`);
+      const reloaded = await inspect();
+      for (const state of [before, reloaded]) {
+        assert.equal(state.source, '\\frac{a}{b}'); assert.deepEqual(state.parts, ['a', 'b']);
+        assert.ok(state.line > 0); assert.ok(state.a < state.b); assert.equal(state.warning, null);
+      }
+      await evaluate(`document.querySelector('#material [data-math]').click()`);
+      await wait(`!!document.querySelector('textarea')`);
+      assert.equal(await evaluate(`document.querySelector('textarea').value`), '\\frac{a}{b}');
+      await evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Terapkan rumus').click()`);
+      assert.equal(await evaluate('state.changes.at(-1)'), saved);
+      details.push({ textLocation, before, reloaded });
+    }
+    return details;
+  });
+  await check('reported italic and escaped literal characters: actual vertical fraction, save/reload/edit and private codepoint warning', async () => {
+    const details = [];
+    for (const [input, source, parts] of [
+      [reportedItalicClipboard(), '\\frac{a}{b}', ['a', 'b']],
+      [reportedItalicClipboard({ numerator: literalWordNumerator }), literalWordSource, ['{x}_^50%', 'b']],
+    ]) {
+      await reset(''); await evaluate(`paste(${JSON.stringify(input)})`);
+      await wait(`!!document.querySelector('#material .mfrac')`);
+      const inspect = () => evaluate(`(()=>{const m=document.querySelector('#material [data-math]'),f=m.querySelector('.mfrac'),rows=f.querySelector('.vlist').children;return {source:m.dataset.math,parts:Array.from(m.querySelector('mfrac').children).map(n=>n.textContent),scripts:m.querySelectorAll('msup,msub,msubsup').length,line:parseFloat(getComputedStyle(f.querySelector('.frac-line')).borderBottomWidth),denominator:rows[0].getBoundingClientRect().top,numerator:rows[2].getBoundingClientRect().top,warning:document.querySelector('[role=alert]')?.textContent||null}})()`);
+      const before = await inspect(), saved = await evaluate('state.changes.at(-1)');
+      assert.doesNotMatch(saved, /katex|xmlns|style|<!--|Rumus Word/);
+      await reset(''); await evaluate(`replace(${JSON.stringify(saved)})`);
+      await wait(`!!document.querySelector('#material .mfrac')`);
+      const reloaded = await inspect();
+      for (const state of [before, reloaded]) {
+        assert.equal(state.source, source); assert.deepEqual(state.parts, parts);
+        assert.equal(state.scripts, 0); assert.ok(state.line > 0);
+        assert.ok(state.numerator < state.denominator); assert.equal(state.warning, null);
+      }
+      await evaluate(`document.querySelector('#material [data-math]').click()`);
+      await wait(`!!document.querySelector('textarea')`);
+      assert.equal(await evaluate(`document.querySelector('textarea').value`), source);
+      await evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Terapkan rumus').click()`);
+      assert.equal(await evaluate('state.changes.at(-1)'), saved);
+      details.push({before,reloaded});
+    }
+    await reset(''); await evaluate(`paste(${JSON.stringify(reportedWordClipboard({ numerator: 'PRIVATE😀' }))})`);
+    const warning = await evaluate(`document.querySelector('[role=alert]').textContent`);
+    assert.ok(warning.includes('karakter matematika belum didukung (U+1F600)'));
+    assert.doesNotMatch(warning, /PRIVATE|😀/);
+    return details;
+  });
+  await check('macron Word fraction: visible accents, fraction and lowered subscripts survive save/reload/edit', async () => {
+    const details = [];
+    for (const split of [false, true]) {
+      await reset(''); await evaluate(`paste(${JSON.stringify(macronWordClipboard({ split }))})`);
+      await wait(`document.querySelectorAll('#material .accent-body').length===2`);
+      const inspect = () => evaluate(`(()=>{const m=document.querySelector('#material [data-math]'),f=m.querySelector('.mfrac');return {source:m.dataset.math,accents:Array.from(m.querySelectorAll('.accent-body > .mord')).map(n=>{const r=n.getBoundingClientRect();return {width:r.width,height:r.height}}),bases:Array.from(m.querySelectorAll('mover')).map(n=>n.firstElementChild.textContent),subscripts:Array.from(m.querySelectorAll('msub')).map(n=>n.lastElementChild.textContent),scriptPositions:Array.from(m.querySelectorAll('.msupsub')).map(n=>({script:n.querySelector('.mord').getBoundingClientRect().top,base:(n.previousElementSibling.querySelector('.mathnormal')||n.previousElementSibling).getBoundingClientRect().top})),line:parseFloat(getComputedStyle(f.querySelector('.frac-line')).borderBottomWidth),rows:Array.from(f.querySelector('.vlist').children).map(n=>n.getBoundingClientRect().top),warning:document.querySelector('[role=alert]')?.textContent||null}})()`);
+      const before = await inspect(), saved = await evaluate('state.changes.at(-1)');
+      assert.doesNotMatch(saved, /katex|xmlns|style|<!--|Rumus Word/);
+      await reset(''); await evaluate(`replace(${JSON.stringify(saved)})`);
+      await wait(`document.querySelectorAll('#material .accent-body').length===2`);
+      const reloaded = await inspect();
+      for (const state of [before, reloaded]) {
+        assert.equal(state.source, macronWordSource);
+        assert.deepEqual(state.bases, ['x', 'a']); assert.deepEqual(state.subscripts, ['1', '2', '1', '2']);
+        assert.ok(state.accents.every(a=>a.width>0 && a.height>0));
+        assert.equal(state.scriptPositions.length,4);
+        assert.ok(state.scriptPositions.every(p=>p.script>p.base));
+        assert.ok(state.line>0); assert.ok(state.rows[2]<state.rows[0]); assert.equal(state.warning,null);
+      }
+      assert.deepEqual(before, reloaded);
+      await evaluate(`document.querySelector('#material [data-math]').click()`);
+      await wait(`!!document.querySelector('textarea')`);
+      assert.equal(await evaluate(`document.querySelector('textarea').value`), macronWordSource);
+      await evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Terapkan rumus').click()`);
+      assert.equal(await evaluate('state.changes.at(-1)'), saved);
+      details.push({split,before,reloaded});
+    }
+    return details;
+  });
+  await check('macron clipboard security: orphan and cross-structure marks, TeX and markup injection fail closed', async () => {
+    for (const content of [rawMacronRun('\u0304'), rawMacronRun('x \u0304'), rawMacronRun('x\u0304\\href{evil}{y}'), rawMacronRun('𝑥\u0304＼def｛x｝'),
+      `<m:sSub><m:e>${rawMacronRun('x')}</m:e><m:sub>${rawMacronRun('1')}</m:sub></m:sSub>${rawMacronRun('\u0304')}`,
+      `${rawMacronRun('x')}<img src="https://evil.test/macron" onerror="window.pwned=1">${rawMacronRun('\u0304')}`]) {
+      await reset(''); await evaluate(`paste(${JSON.stringify(mixedWordClipboard(`<m:oMath>${content}</m:oMath>`))})`);
+      assert.equal(await evaluate(`!!document.querySelector('#material [data-math],#material img')`),false);
+      assert.ok(await evaluate(`!!document.querySelector('[role=alert]')`));
+      assert.equal(await evaluate('window.pwned===undefined'),true);
+    }
   });
   await check('narrow viewport fullscreen stays within viewport and remains editable', async () => {
     await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: false });
