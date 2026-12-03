@@ -1,0 +1,48 @@
+.workspace { line-height: 1.6; min-width: 0; max-width: 100%; }
+/* Fieldset defaults to min-inline-size: min-content, expanding past the scroll viewport.
+   Scope the shrink chain to the editor, not assignment lists or student screens. */
+.workspace [aria-label="Editor tugas"],
+.workspace [aria-label="Editor tugas"] :is(form, fieldset, section),
+.workspace [aria-label="Editor tugas"] .grid > * { min-width: 0; max-width: 100%; }
+/* Match /school's student list without changing editor or modal tables. */
+.workspace .assignmentList { line-height: 1.5; }
+.workspace .assignmentList th { background: transparent; color: inherit; font-size: inherit; }
+.workspace .assignmentList td { border-bottom: 0; vertical-align: middle; overflow-wrap: normal; }
+.workspace .assignmentList tbody tr:hover { background: transparent; }
+.workspace .assignmentList [role="region"] { border-radius: 1rem; }
+.workspace button { background-image: none; min-height: 44px; cursor: pointer; transition: background-color .15s, box-shadow .15s; }
+.workspace button:disabled { cursor: not-allowed; }
+.workspace :is(button, input, select, textarea, [tabindex]):focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.workspace :is(input, select, textarea):disabled { background: #f1f5f9; color: #475569; opacity: 1; cursor: not-allowed; }
+.workspace table { min-width: 40rem; }
+/* Explicit col widths consume exactly 100%; no auto column can absorb surplus.
+   Keep layout independent of utility order and number padding above global cells. */
+.workspace [role="region"]:has(> .selectedQuestions) { container-type: inline-size; width: 100%; box-sizing: border-box; }
+.selectedQuestions { font-variant-numeric: tabular-nums; table-layout: fixed; width: 100%; box-sizing: border-box; border-spacing: 0; }
+.selectedQuestions :is(th, td, input, select, button) { box-sizing: border-box; }
+.selectedQuestions :is(th, td) { overflow-wrap: anywhere; }
+.selectedQuestions button { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.selectedQuestions .numberColumn { width: 3ch; min-width: 0; max-width: 3ch; }
+.selectedQuestions > :is(thead, tbody) > tr > :is(th, td):first-child:not([colspan]) {
+  box-sizing: border-box;
+  width: 3ch;
+  min-width: 0;
+  max-width: 3ch;
+  padding-inline: 0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+.workspace th { background: #f8fafc; color: #475569; font-size: .75rem; font-weight: 700; }
+.workspace td { border-bottom: 1px solid #e2e8f0; vertical-align: top; overflow-wrap: anywhere; }
+.workspace tbody tr:last-child td { border-bottom: 0; }
+.workspace tbody tr:hover { background: #f8fafc; }
+.workspace [role="region"] { border-radius: .75rem; }
+.workspace input[type="radio"] { accent-color: #4338ca; width: 1.125rem; height: 1.125rem; flex-shrink: 0; }
+.workspace label:has(input[type="radio"]:checked) { border-color: #4f46e5; background: #eef2ff; box-shadow: 0 0 0 1px #4f46e5; }
+.workspace dialog { overscroll-behavior: contain; }
+.footer { display: flex; flex-direction: column; gap: .75rem; border-top: 1px solid #e2e8f0; padding-top: 1.5rem; margin-top: 1.5rem; }
+.footer button { width: 100%; }
+@media (min-width: 640px) { .footer { flex-direction: row-reverse; justify-content: flex-start; } .footer button { width: auto; } }
+@media (max-width: 639px) { .workspace dialog { padding: 1rem; } }
+@media (prefers-reduced-motion: reduce) { .workspace button { transition: none; } }

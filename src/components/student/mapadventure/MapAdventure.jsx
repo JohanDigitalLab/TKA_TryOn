@@ -1,6 +1,10 @@
 "use client";
 
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
+import LearningMaterial from "@/components/learning-material";
+import { hasMaterialContent } from "@/lib/material-content.mjs";
+import MaterialReaderFrame from "./MaterialReaderFrame";
+import { materialCompleted, materialWaitSeconds } from "@/lib/student/material-reader.mjs";
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -18,7 +22,6 @@ import {
   X,
 } from "lucide-react";
 import {
-  questionSecondsLeft,
   mapadventureReviewRecords,
   safeMaterialUrl,
   STAGES,
@@ -31,6 +34,8 @@ import {
 import { IslandNavigation, TopicMap } from "./IslandMap";
 import useMapAdventure from "./useMapAdventure";
 import { useTheme } from "@/components/theme-provider";
+import useQuizPersistence from "./useQuizPersistence";
+import useQuizClock from "./useQuizClock";
 import "./mapadventure.css";
 
 const button =
@@ -69,7 +74,7 @@ function Modal({
     box.current?.focus();
     const handle = (event) => {
       // Dialog notifikasi native berada di top layer dan mengelola fokusnya sendiri.
-      if (document.querySelector("dialog[open][data-map-notification]")) return;
+      if (document.querySelector("dialog[open][data-map-notification], [data-material-fullscreen]")) return;
       if (event.key === "Escape") onClose?.();
       if (event.key === "Tab") {
         const nodes = box.current?.querySelectorAll(
@@ -203,38 +208,62 @@ function Feedback({ game }) {
     </dialog>
   );
 }
-function MaterialReader({ material, game }) {
+export function MaterialReader({ material, game }) {
+  return <MaterialReaderSession key={`${material.nodeId}:${material.readToken}`} material={material} game={game} />;
+}
+function MaterialReaderSession({ material, game }) {
   const content = useRef(null);
+  const active = useRef(false), submitting = useRef(false);
+  const [saving, setSaving] = useState(false);
+  const completed = materialCompleted(material, game.state?.nodes);
+  const [deadline] = useState(() => performance.now() + materialWaitSeconds(material) * 1000);
+  const [seconds, setSeconds] = useState(() => Math.ceil(materialWaitSeconds(material)));
   const [eligible, setEligible] = useState(false);
   const [opened, setOpened] = useState(false);
   const url = safeMaterialUrl(material.url);
+  const hasText = hasMaterialContent(material.text);
   useEffect(() => {
-    const element = content.current;
-    if (element && element.scrollHeight <= element.clientHeight + 4)
-      setEligible(true);
+    active.current = true;
+    return () => { active.current = false; };
   }, []);
+  useEffect(() => {
+    if (completed || seconds === 0) return;
+    const tick = () => setSeconds(Math.max(0, Math.ceil((deadline - performance.now()) / 1000)));
+    const timer = setInterval(tick, 250);
+    document.addEventListener("visibilitychange", tick);
+    return () => { clearInterval(timer); document.removeEventListener("visibilitychange", tick); };
+  }, [completed, deadline, seconds]);
+  const disabled = saving || (completed ? false : game.busy || !eligible || seconds > 0 || (!!url && !opened) || (!hasText && !url));
   async function claim() {
-    const saved = await game.run("read_complete", {
-      nodeId: material.nodeId,
-      readToken: material.readToken,
-    });
-    if (saved) game.closeMaterial();
+    if (disabled || submitting.current) return;
+    // Revisits explicitly close: no mutation and no second reward request.
+    if (completed) { game.closeMaterial(); return; }
+    submitting.current = true;
+    setSaving(true);
+    try {
+      const saved = await game.run("read_complete", {
+        nodeId: material.nodeId,
+        readToken: material.readToken,
+      });
+      if (active.current && saved) game.closeMaterial();
+    } finally {
+      submitting.current = false;
+      if (active.current) setSaving(false);
+    }
   }
   return (
-    <Modal title="⛺ Kemah Ilmu" onClose={game.closeMaterial}>
-      <div
-        ref={content}
-        onScroll={(event) => {
-          const e = event.currentTarget;
-          if (e.scrollTop + e.clientHeight >= e.scrollHeight - 8)
-            setEligible(true);
-        }}
-        className="mb-4 max-h-64 overflow-auto whitespace-pre-wrap rounded-2xl bg-slate-50 p-5 leading-relaxed dark:bg-slate-800"
-      >
-        {material.text ||
-          "Materi teks belum tersedia. Buka sumber materi di bawah bila tersedia."}
-      </div>
-      {url?.pdf && (
+    <Modal title="⛺ Kemah Ilmu" bodyClass="map-material-dialog-body" onClose={game.closeMaterial}>
+      <MaterialReaderFrame contentRef={content} onReadChange={setEligible} footer={<>
+        {!completed && !eligible && <p className="mb-3 text-sm">Gulir teks sampai bagian akhir untuk melanjutkan.</p>}
+        {!completed && seconds > 0 && <p className="mb-3 text-sm" role="status">Waktu baca minimum: tunggu {seconds} detik lagi.</p>}
+        {!completed && url && !opened && <p className="mb-3 text-sm">Buka sumber materi untuk melanjutkan.</p>}
+        <button className={button} disabled={disabled} onClick={claim}>
+          {saving ? "Menyimpan…" : "Selesai membaca"}
+        </button>
+      </>}>
+      <LearningMaterial value={hasText ? material.text :
+        "Materi teks belum tersedia. Buka sumber materi di bawah bila tersedia."} />
+      {!hasText && url?.pdf && (
         <iframe
           title="PDF materi pembelajaran"
           src={url.href}
@@ -260,39 +289,16 @@ function MaterialReader({ material, game }) {
           Tautan materi tidak aman atau tidak valid dan tidak ditampilkan.
         </p>
       )}
-      {!eligible && (
-        <p className="mb-3 text-sm">
-          Gulir teks sampai bagian akhir untuk melanjutkan.
-        </p>
-      )}
-
-      <button
-        className={`${button} mt-4`}
-        disabled={
-          game.busy ||
-          !eligible ||
-          (!!url && !opened) ||
-          (!material.text && !url)
-        }
-        onClick={claim}
-      >
-        {game.busy ? "Menyimpan…" : "Selesai membaca"}
-      </button>
-      <p className="mt-3 text-xs text-slate-500">
-        Penyelesaian dan hadiah diverifikasi server. Materi yang sudah selesai
-        tidak memberi hadiah ulang.
-      </p>
+      </MaterialReaderFrame>
     </Modal>
   );
 }
-function Quiz({ session, game }) {
-  const [draft, setDraft] = useState(() => session.answer_payload || {});
-  const [seconds, setSeconds] = useState(() => questionSecondsLeft(session));
-  const [unsaved, setUnsaved] = useState(false);
-  const saving = useRef(false);
+export function Quiz({ session, game }) {
+  const { seconds, timed, totalSeconds, percent } = useQuizClock(session, game.run, game.busy);
   const q = session.question;
   const feedback = session.feedback;
-  const readOnly = !!feedback || seconds === 0;
+  const readOnly = !!feedback || (timed && seconds === 0);
+  const { draft, unsaved, navigating, status: saveStatus, changeDraft, navigate } = useQuizPersistence({ session, run: game.run, readOnly });
   // SecondChance and Ganti soal are retired; every locked answer is final.
   const visibleTools = TOOLS.filter(
     (tool) => !(tool.id === "clue" && q?.has_clue === false),
@@ -303,49 +309,20 @@ function Quiz({ session, game }) {
   const visibleOptions = (q?.options || []).filter(
     (option) => !effects.eliminated?.includes(option.option_code),
   );
-  const timed = !!session.deadline_at;
-  const run = game.run;
-  useEffect(() => {
-    const tick = () => setSeconds(questionSecondsLeft(session, performance.now() - (session.clock_received_at ?? performance.now())));
-    const timer = setInterval(tick, 250);
-    return () => clearInterval(timer);
-  }, [session]);
-  useEffect(() => {
-    if (seconds !== 0 || feedback || game.busy) return;
-    const timer = setTimeout(() => { void run("timeout", { attempt_id: session.attempt_id, question_id: q.id }); }, 500);
-    return () => clearTimeout(timer);
-  }, [seconds, feedback, game.busy, run, session.attempt_id, q.id]);
-  useEffect(() => {
-    if (!unsaved) return;
-    const warn = (event) => { event.preventDefault(); event.returnValue = ""; };
-    window.addEventListener("beforeunload", warn);
-    return () => window.removeEventListener("beforeunload", warn);
-  }, [unsaved]);
-  async function changeDraft(value) {
-    if (saving.current || game.busy || readOnly) return;
-    saving.current = true;
-    setDraft(value);
-    setUnsaved(true);
-    try {
-      const saved = await game.run("answer", { attempt_id: session.attempt_id, question_id: q.id, answer_payload: value });
-      if (saved?.session?.question?.id === q.id) {
-        setDraft(saved.session.answer_payload || {});
-        setUnsaved(false);
-      } else if (!saved) game.reportError("Draft belum terkonfirmasi tersimpan. Coba simpan ulang sebelum meninggalkan soal.");
-    } finally {
-      saving.current = false;
-    }
-  }
   return (
     <Modal
       title={`${STAGES.find((s) => s.id === session.stage)?.name || "Sesi tersimpan"} · Soal ${session.index + 1}/${session.total}`}
       subtitle={STAGES.find((s) => s.id === session.stage)?.requirement}
-      onClose={game.busy || (unsaved && !readOnly) ? undefined : game.closeQuiz}
+      onClose={game.busy || unsaved ? undefined : game.closeQuiz}
       closeOnBackdrop
       bodyClass="pt-1! px-5! pb-5! sm:pt-1! sm:px-7! sm:pb-7!"
     >
-      {timed && <p role="timer" className="mb-3 font-bold">Sisa waktu: {seconds ?? 0} detik</p>}
-      <p className="mb-3 text-sm">Jawaban disimpan otomatis dan dapat diubah sampai waktu habis. Penilaian dilakukan di akhir sesi.</p>
+      {timed && <div className="mb-3">
+        <p role="timer" className="mb-2 font-bold">Sisa waktu: {seconds ?? 0} detik</p>
+        <div role="progressbar" aria-label="Sisa waktu Misi Sampingan" aria-valuemin={0} aria-valuemax={totalSeconds} aria-valuenow={Math.min(totalSeconds, seconds ?? 0)} aria-valuetext={`${seconds ?? 0} dari ${totalSeconds} detik tersisa`} className="h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
+          <div style={{ width: `${percent}%` }} className="h-full bg-indigo-600" />
+        </div>
+      </div>}
       {q && (
         <>
           {q.stimulus && (
@@ -365,15 +342,13 @@ function Quiz({ session, game }) {
               )}
             </aside>
           )}
-          <p className="mb-2 whitespace-pre-wrap text-sm text-slate-500">
-            {q.instruction}
-          </p>
           <h3 className="mb-5 whitespace-pre-wrap text-lg font-bold">
             {q.text}
           </h3>
-          <fieldset disabled={game.busy || readOnly} className="space-y-3">
+          <fieldset disabled={readOnly || navigating} className="space-y-3">
             <legend className="sr-only">Jawaban soal</legend>
             <BossFightChoices
+              showInstructions={false}
               question={{
                 ...q,
                 optionDetails: visibleOptions,
@@ -388,7 +363,7 @@ function Quiz({ session, game }) {
                 answerDraft.option_codes?.includes(option.option_code),
               )}
               categories={answerDraft.category_answers || {}}
-              disabled={game.busy || readOnly}
+              disabled={readOnly || navigating}
               onSelect={(i) => {
                 const code = visibleOptions[i].option_code;
                 void changeDraft({
@@ -449,7 +424,7 @@ function Quiz({ session, game }) {
                         aria-label={description}
                         aria-describedby={`map-tool-${tool.id}`}
                         disabled={
-                          game.busy || readOnly ||
+                          game.busy || unsaved || readOnly ||
                           (tool.timedOnly && !timed) ||
                           used ||
                           !(game.state.inventory[tool.id] > 0) ||
@@ -492,7 +467,7 @@ function Quiz({ session, game }) {
           </p>
         )}
         {readOnly && <p role="status" className="rounded-xl bg-amber-100 p-3 text-sm">Waktu habis. Jawaban tersimpan sudah dikunci; hasil tersedia setelah sesi selesai.</p>}
-        {unsaved && !readOnly && <button className={button} disabled={game.busy} onClick={() => void changeDraft(draft)}>Coba simpan draft lagi</button>}
+        {saveStatus && <p role="status" className="text-sm text-amber-700">{saveStatus}</p>}
         <nav
           aria-label="Navigasi soal"
           className="flex flex-nowrap items-center gap-2"
@@ -501,9 +476,9 @@ function Quiz({ session, game }) {
             <button
               aria-label="Sebelumnya"
               className={`${button} px-3! sm:px-5!`}
-              disabled={game.busy || (unsaved && !readOnly) || !q || session.index <= 0}
+              disabled={game.busy || !q || session.index <= 0}
               onClick={() =>
-                game.run("previous", {
+                navigate("previous", {
                   attempt_id: session.attempt_id,
                   question_id: q.id,
                 })
@@ -516,9 +491,9 @@ function Quiz({ session, game }) {
               <button
                 aria-label="Sesudahnya"
                 className={`${button} px-3! sm:px-5!`}
-                disabled={game.busy || (unsaved && !readOnly) || !q}
+                disabled={game.busy || !q}
                 onClick={() =>
-                  game.run("next", {
+                  navigate("next", {
                     attempt_id: session.attempt_id,
                     question_id: q.id,
                   })
@@ -531,9 +506,9 @@ function Quiz({ session, game }) {
               <button
                 aria-label="Selesaikan sesi"
                 className={`${button} px-3! sm:px-5!`}
-                disabled={game.busy || (unsaved && !readOnly) || !q}
+                disabled={game.busy || !q}
                 onClick={() =>
-                  game.run("complete_node", {
+                  navigate("complete_node", {
                     nodeId: session.nodeId,
                     attempt_id: session.attempt_id,
                   })
@@ -845,7 +820,7 @@ export default function MapAdventure() {
           className="pointer-events-none absolute inset-x-0 top-0 h-[650px] bg-[radial-gradient(ellipse_at_top,rgba(99,102,241,0.09),transparent_65%)]"
         />
         <div className="relative mx-auto max-w-4xl">
-          <DashboardBreadcrumb current="Map Adventure" />
+          <DashboardBreadcrumb current="Petualangan Peta" />
           <header className="mb-8 flex items-center justify-between gap-3">
             <div className="flex items-center gap-3">
               <span className="rounded-2xl bg-indigo-500 p-2.5 text-white shadow-lg shadow-indigo-500/20">
@@ -853,7 +828,7 @@ export default function MapAdventure() {
               </span>
               <div>
                 <h1 className="text-xl font-black tracking-tight sm:text-2xl">
-                  Map Adventure
+                  Petualangan Peta
                 </h1>
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-indigo-600 dark:text-indigo-400">
                   Jelajah. Belajar. Bertumbuh.

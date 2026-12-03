@@ -37,6 +37,11 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
   const stage1 = await sql('migration-stage-1.sql');
   await db.exec(stage1.slice(stage1.indexOf('CREATE OR REPLACE FUNCTION private.exam_answer_payload_is_valid'), stage1.indexOf('REVOKE ALL ON FUNCTION private.exam_answer_payload_is_valid')));
   await db.exec(await sql('migration-category-answer-case-insensitive.sql'));
+  // Real settings reader; disable auto recalc in game-only fixtures.
+  await db.exec(await readFile(new URL('../docs/database/migration-create-settings-table.sql', import.meta.url), 'utf8'));
+  await db.exec(await readFile(new URL('../docs/database/migration-auto-calc-competency.sql', import.meta.url), 'utf8'));
+  await db.exec("UPDATE public.settings SET value='0'");
+
   await db.exec(await sql('migration-gamification-common.sql'));
   await db.exec(await sql('migration-virtualpet.sql'));
   await db.exec(await sql('migration-create-map-adventure-logs.sql'));
@@ -46,7 +51,9 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     ON public.exam_attempts(user_id,grade,subject_name)
     WHERE attempt_status='IN_PROGRESS'`);
   const migration = await sql('migration-mapadventure.sql');
+  const timingMigration = await sql('migration-mapadventure-stage-timing.sql');
   await db.exec(migration); await db.exec(migration);
+  await db.exec(timingMigration); await db.exec(timingMigration);
   await db.exec(await sql('migration_generic_exam_attempt.sql'));
   await t.test('legacy subject uniqueness excludes only MapAdventure and survives migration rerun', async () => {
     const index = (await db.query(`SELECT pg_get_indexdef('public.uq_exam_attempts_active_user_grade_subject'::regclass) ddl`)).rows[0].ddl;
@@ -191,7 +198,8 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
   await t.test('editable drafts, persistent deadlines, incomplete finish redirect and terminal empty expiry', async () => {
     await db.exec('BEGIN');
     try {
-      let s=await start(nodeId,'practice');
+      await db.query("UPDATE map_adventure_topics SET sidequest_status='UNLOCKED' WHERE id=$1",[nodeId]);
+      let s=await start(nodeId,'sidequest');
       const deadline=s.deadline_at;
       assert.ok(deadline); assert.ok(s.remaining_seconds>0);
       const payload={attempt_id:s.attempt_id,question_id:s.question.id};
@@ -210,9 +218,9 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
       await expire(s); s=await resume(s); assert.ok(s.feedback); assert.equal(s.remaining_seconds,0);
       r=await rpc('answer',{attempt_id:s.attempt_id,question_id:s.question.id,answer_payload:good(s.question)});
       assert.deepEqual(r.session.answer_payload,empty);
-      s=await navigate(s,'next'); await expire(s); s=await resume(s);
-      r=await complete(s); assert.equal(r.result.total,3); assert.equal(r.result.correct,1);
-      assert.equal(r.result.review.filter(x=>x.is_timeout).length,2);
+      while(s.index<s.total-1) { s=await navigate(s,'next'); await expire(s); s=await resume(s); }
+      r=await complete(s); assert.equal(r.result.total,5); assert.equal(r.result.correct,1);
+      assert.equal(r.result.review.filter(x=>x.is_timeout).length,4);
       assert.deepEqual((await complete(s)).result,r.result);
     } finally { await db.exec('ROLLBACK'); }
   });
@@ -229,17 +237,18 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
         assert.equal(checks[0].valid,true); assert.equal(checks[0].complete,false);
         assert.equal((await rows('SELECT private.mapadventure_draft_valid($1,$2) valid',[sample,{correct:true}]))[0].valid,false);
       }
-      let s=await start(nodeId,'practice');
+      await db.query("UPDATE map_adventure_topics SET sidequest_status='UNLOCKED' WHERE id=$1",[nodeId]);
+      let s=await start(nodeId,'sidequest');
       await rpc('answer',{attempt_id:s.attempt_id,question_id:s.question.id,answer_payload:good(s.question)});
       await expire(s); s=await resume(s);
       const record=(await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0].records[0];
       assert.equal(record.locked,true); assert.equal(record.is_timeout,false); assert.equal(record.correct,undefined);
       assert.equal(s.feedback.correct,undefined);
-      const done=await finish(s); assert.equal(done.result.correct,3);
+      const done=await finish(s); assert.equal(done.result.correct,5);
     } finally { await db.exec('ROLLBACK'); }
   });
   await t.test('safe resume/ownership, answer validation, failed stored attempts and retry', async () => {
-    let s = await start(nodeId,'practice'); assert.equal(s.total,3); assert.ok(s.deadline_at);
+    let s = await start(nodeId,'practice'); assert.equal(s.total,3); assert.equal(s.deadline_at,null);
     assert.equal(s.question.answer_keys,undefined); assert.equal(s.question.clue,undefined);
     const resumed=await start(nodeId,'practice'); assert.deepEqual({...resumed,server_now:null,remaining_seconds:null},{...s,server_now:null,remaining_seconds:null});
     await user(other); await rpc('bootstrap'); await assert.rejects(complete(s),/Session unavailable/); await user(uid);
@@ -331,7 +340,8 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     await db.exec('BEGIN'); isolated = true;
     let b = await rpc('bootstrap'); const id = b.nodes[1].id; await read(id);
     await db.exec(`UPDATE map_adventure_tools SET clue=2 WHERE user_id='${uid}'`);
-    let s = await start(id, 'practice'); const first = s.question.id;
+    await finish(await start(id,'practice'));
+    let s = await start(id, 'sidequest'); const first = s.question.id;
     let r = await rpc('answer', { attempt_id: s.attempt_id, question_id: first, answer_payload: wrong(s.question) });
     assert.equal(r.answer.accepted, true); assert.equal(r.answer.correct, undefined);
     assert.equal(r.session.feedback, null); assert.equal(r.session.answered, 1);
@@ -414,6 +424,7 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
       INSERT INTO user_settings(user_id,"group",name,value) VALUES
       ('${other}','MAPADVENTURE','SHOW_TIPS1','0'),('${uid}','MAPADVENTURE','SHOW_TIPS1','0'),('${other}','VIRTUALPET','SHOW_TIPS1','1');`);
     await db.exec(migration); await db.exec(migration);
+    await db.exec(timingMigration); await db.exec(timingMigration);
     assert.equal((await rows(`SELECT value FROM user_settings WHERE user_id=$1 AND "group"='MAPADVENTURE' AND name='SHOW_TIPS'`,[other]))[0].value,'0');
     assert.equal((await rpc('bootstrap')).settings.SHOW_TIPS,'1');
     assert.equal(Number((await rows(`SELECT count(*) n FROM user_settings WHERE "group"='MAPADVENTURE' AND name='SHOW_TIPS1'`))[0].n),0);
@@ -473,18 +484,23 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     assert.deepEqual(Object.keys((await rpc('bootstrap')).inventory).sort(),['clue','fiftyfifty','freezetime']);
     for (const stage of ['practice','sidequest','gatekeeper']) {
       let s=await start(nodeId,stage);
-      assert.ok(s.deadline_at);
-      assert.ok(s.remaining_seconds > 0);
+      assert.equal(!!s.deadline_at,stage==='sidequest');
+      assert.equal(s.remaining_seconds > 0,stage==='sidequest');
       assert.equal((await rows('SELECT deadline_at FROM exam_attempts WHERE id=$1',[s.attempt_id]))[0].deadline_at,null);
-      assert.ok((await rows('SELECT question_deadline_at FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0].question_deadline_at);
       await assert.rejects(rpc('timeout',{attempt_id:s.attempt_id,question_id:s.question.id}),/not expired/);
       await assert.rejects(rpc('timeout',{attempt_id:s.attempt_id}),/Missing session/);
       await assert.rejects(rpc('timeout',{attempt_id:s.attempt_id,question_id:s.question.id,timestamp:0}),/Unknown payload/);
       await assert.rejects(answer(s,{is_timeout:true}),/Invalid draft/);
-      const frozen = await use(s,'freezetime');
-      assert.equal(Date.parse(frozen.session.deadline_at)-Date.parse(s.deadline_at),30000);
-      await assert.rejects(use(frozen.session,'freezetime'),/already used/);
-      s = frozen.session;
+      if(stage==='sidequest') {
+        const frozen = await use(s,'freezetime');
+        assert.equal(Date.parse(frozen.session.deadline_at)-Date.parse(s.deadline_at),30000);
+        await assert.rejects(use(frozen.session,'freezetime'),/already used/);
+        s = frozen.session;
+      } else {
+        await assert.rejects(use(s,'freezetime'),/Only sidequest/);
+        await expire(s); s=await resume(s);
+        assert.equal(s.feedback,null); assert.equal(s.deadline_at,null);
+      }
       await assert.rejects(use(s,'secondchance'),/Invalid tool/);
       await assert.rejects(use(s,'skipreplace'),/Invalid tool/);
       const r=await finish(s);
@@ -492,7 +508,35 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     }
     await db.exec('ROLLBACK'); isolated=false;
   });
-  await t.test('legacy pre-untimed session strips stale deadlines on resume without expiring unanswered questions, and snapshots estimate_minutes across bank edits',async()=>{
+  await t.test('manual timing upgrade preserves completed history and other games; resumed practice/guardian adopt untimed with audit evidence',async()=>{
+    await db.exec('BEGIN'); isolated=true;
+    const history=await rows('SELECT * FROM private.mapadventure_sessions WHERE result IS NOT NULL ORDER BY attempt_id');
+    const otherGames=await rows("SELECT * FROM exam_attempts WHERE gamification_app IS DISTINCT FROM 'MAPADVENTURE' ORDER BY id");
+    for(const stage of ['practice','gatekeeper']) {
+      let s=await start(nodeId,stage);
+      const partial=s.question.type==='PGK_KATEGORI'?{category_answers:{1:'Benar'}}:{option_codes:[]};
+      const records=[{question_id:s.question.id,answer_payload:partial,locked:true,is_timeout:true}];
+      await db.query("UPDATE private.mapadventure_sessions SET records=$2,question_ledger=jsonb_build_object('0',jsonb_build_object('deadline_at',clock_timestamp()-interval '1 hour')),question_deadline_at=clock_timestamp()-interval '1 hour',feedback=jsonb_build_object('is_timeout',true),timing_before_untimed=NULL WHERE attempt_id=$1",[s.attempt_id,JSON.stringify(records)]);
+      const before=(await rows('SELECT * FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0];
+      // Flush this test transaction's deferred FK events before deployment DDL.
+      await db.exec('SET CONSTRAINTS ALL IMMEDIATE');
+      // Upgrade performs no data rewrite; adoption is explicit on resume.
+      await db.exec(timingMigration.replace(/^BEGIN;$/m,'').replace(/^COMMIT;$/m,''));
+      await db.exec('SET CONSTRAINTS ALL DEFERRED');
+      assert.deepEqual((await rows('SELECT * FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0],before);
+      s=await resume(s); assert.equal(s.deadline_at,null); assert.equal(s.remaining_seconds,null); assert.equal(s.feedback,null);
+      const audit=(await rows('SELECT timing_before_untimed FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0].timing_before_untimed;
+      assert.deepEqual(audit.records,records); assert.deepEqual(s.answer_payload,partial);
+      await assert.rejects(rpc('timeout',{attempt_id:s.attempt_id,question_id:s.question.id}),/not expired/);
+      const r=await rpc('answer',{attempt_id:s.attempt_id,question_id:s.question.id,answer_payload:good(s.question)});
+      assert.deepEqual(r.session.answer_payload,good(s.question)); assert.equal(r.answer.correct,undefined);
+      await resume(s); assert.deepEqual((await rows('SELECT timing_before_untimed FROM private.mapadventure_sessions WHERE attempt_id=$1',[s.attempt_id]))[0].timing_before_untimed,audit);
+    }
+    assert.deepEqual(await rows('SELECT * FROM private.mapadventure_sessions WHERE result IS NOT NULL ORDER BY attempt_id'),history);
+    assert.deepEqual(await rows("SELECT * FROM exam_attempts WHERE gamification_app IS DISTINCT FROM 'MAPADVENTURE' ORDER BY id"),otherGames);
+    await db.exec('ROLLBACK'); isolated=false;
+  });
+  await t.test('legacy sidequest retains stale original deadlines and snapshots estimate_minutes across bank edits',async()=>{
     await db.exec('BEGIN'); isolated=true;
     await db.query("UPDATE map_adventure_topics SET sidequest_status='UNLOCKED',gatekeeper_status='UNLOCKED',sidequest_attempt_id=NULL,gatekeeper_attempt_id=NULL WHERE id=$1",[nodeId]);
     await db.exec('UPDATE question_versions SET estimate_minutes=6');
@@ -581,7 +625,7 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
   });
   await t.test('persisted current-question feedback leaves unseen clock stopped, navigation is bound, review uses frozen keys and records',async()=>{
     await db.exec('BEGIN'); isolated=true;
-    const s=await start(nodeId,'gatekeeper');
+    const s=await start(nodeId,'sidequest');
     const raw=await rpc('answer',{attempt_id:s.attempt_id,question_id:s.question.id,answer_payload:good(s.question)});
     assert.equal(raw.answer.correct,undefined); assert.equal(raw.session.feedback,null); assert.equal(raw.session.question.id,s.question.id); assert.equal(raw.session.deadline_at,s.deadline_at);
     const resumed=await resume(s); assert.equal(resumed.feedback,null); assert.equal(resumed.deadline_at,s.deadline_at);
@@ -799,20 +843,14 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     assert.equal((await rows('SELECT count(*) n FROM map_adventure_logs WHERE exam_attempt_id=$1',[aid]))[0].n,0);
     await db.query("UPDATE private.mapadventure_sessions SET question_ledger=(SELECT jsonb_object_agg(key,value||jsonb_build_object('deadline_at',clock_timestamp()-interval '1 hour')) FROM jsonb_each(question_ledger)) WHERE attempt_id=$1",[aid]);
     await resume(r.session);
-    const records=(await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].records;
     for(let i=0;i<3;i++) {
       const before=await resume(r.session);
-      for(const action of ['answer','timeout','use_tool']) {
-        const payload={attempt_id:aid,question_id:before.question.id};
-        if(action==='answer') payload.answer_payload=wrong(before.question);
-        if(action==='use_tool') payload.tool='clue';
-        const replay=await rpc(action,payload);
-        assert.equal(replay.session.attempt_id,aid); assert.deepEqual(replay.answer,before.feedback);
-        assert.deepEqual(replay.session.answer_payload,before.answer_payload);
-      }
+      assert.equal(before.feedback,null); assert.equal(before.deadline_at,null);
+      await assert.rejects(rpc('timeout',{attempt_id:aid,question_id:before.question.id}),/not expired/);
+      const edited=await rpc('answer',{attempt_id:aid,question_id:before.question.id,answer_payload:good(before.question)});
+      assert.deepEqual(edited.session.answer_payload,good(before.question));
       r={session:await navigate(before,'next')};
     }
-    assert.deepEqual((await rows('SELECT records FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].records,records);
     assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[aid]))[0].n),0);
     const final=await complete(r.session); assert.equal(final.result.correct,3); assert.equal(final.result.review.length,3);
     assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[aid]))[0].n),3);
@@ -823,8 +861,8 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
   await t.test('visited slot effects persist across back/forward/reload; all slots remain untimed and other sessions stay untouched',async()=>{
     await db.exec('BEGIN'); isolated=true;
     await db.query('UPDATE map_adventure_tools SET clue=5,freezetime=5 WHERE user_id=$1',[uid]);
-    let s=await start(nodeId,'gatekeeper'); const aid=s.attempt_id; const first=s.question.id;
-    const unrelated=await start(nodeId,'sidequest');
+    let s=await start(nodeId,'sidequest'); const aid=s.attempt_id; const first=s.question.id;
+    const unrelated=await start(nodeId,'gatekeeper');
     const otherBefore=(await rows('SELECT * FROM private.mapadventure_sessions WHERE attempt_id=$1',[unrelated.attempt_id]))[0];
     s=(await use(s,'clue')).session;
     const locked=await rpc('answer',{attempt_id:aid,question_id:s.question.id,answer_payload:wrong(s.question)});

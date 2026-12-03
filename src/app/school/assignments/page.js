@@ -1,0 +1,730 @@
+"use client";
+
+import styles from "@/components/school/assignment-workspace.module.css";
+
+import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import PortalHeader from "@/components/portal-header";
+import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
+import { supabase } from "@/lib/supabase";
+import { Field, Panel, rpc } from "@/components/school/portal";
+import AssignmentStudentDialog from "@/components/school/assignment-student-dialog";
+import {
+  RandomTable,
+  QuestionsTable,
+} from "@/components/school/assignment-tables";
+import AssignmentRowDialog from "@/components/school/assignment-row-dialog";
+import { assignmentEditor, canEditAssignment } from "@/lib/school/assignment-editor.mjs";
+
+const actionClass =
+  "min-h-11 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 enabled:hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed disabled:opacity-40";
+const primaryClass = "min-h-11 rounded-lg bg-blue-700 px-4 py-2 text-sm font-semibold text-white enabled:hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed disabled:opacity-40";
+const destructiveClass =
+  "rounded-lg border border-red-700 bg-red-600 px-3 py-2 text-sm font-semibold text-white enabled:hover:bg-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 disabled:opacity-40";
+const initialForm = {
+  title: "",
+  subject: "",
+  question_count: 10,
+  due_at: "",
+  type: "RANDOM",
+};
+
+export default function AssignmentsPage() {
+  const router = useRouter();
+  const [data, setData] = useState(null);
+  const [assignmentSearch, setAssignmentSearch] = useState("");
+  const allAssignments = (data?.assignments || []).filter(
+    (a) => a.status !== "ARCHIVED" && a.effective_status !== "ARCHIVED",
+  );
+  const keyword = assignmentSearch.trim().toLowerCase();
+  const visibleAssignments = allAssignments.filter((a) =>
+    [a.title, a.subject_name, a.subject, a.effective_status || a.status]
+      .join(" ").toLowerCase().includes(keyword),
+  );
+  const [form, setForm] = useState(initialForm);
+  const [config, setConfig] = useState([]);
+  const [questions, setQuestions] = useState([]);
+  const [addingRow, setAddingRow] = useState(false);
+  const [findingStudents, setFindingStudents] = useState(false);
+  const [view, setView] = useState(null);
+  const [creating, setCreating] = useState(false);
+  const [editing, setEditing] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [notice, setNotice] = useState("");
+  const [archive, setArchive] = useState(null);
+  const [now, setNow] = useState(null);
+  const drafts = useRef({});
+  const lock = useRef(false);
+  const generation = useRef(0);
+  const selected = data?.assignments.find((a) => a.assignment_id === view?.id);
+  const editorRef = useRef(null);
+  const showForm = creating || view?.mode === "detail";
+  const readOnly = !creating && !canEditAssignment(selected, data || {}, now);
+  useEffect(() => {
+    if (!showForm) return;
+    editorRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    editorRef.current?.focus({ preventScroll: true });
+  }, [showForm, view]);
+
+  async function load(id = null, subject = "", query = "") {
+    const token = ++generation.current;
+    const result = await rpc("school_assignments_workspace", {
+      p_assignment_id: id,
+      p_subject: subject || null,
+      p_search: query,
+    });
+    if (token !== generation.current) return null;
+    setData(result);
+    return result;
+  }
+  useEffect(() => {
+    let active = true;
+    const requests = generation;
+    const token = ++requests.current;
+    rpc("school_assignments_workspace", {})
+      .then((result) => {
+        if (active && token === generation.current) setData(result);
+      })
+      .catch((e) => {
+        if (active && token === generation.current) setError(e.message);
+      });
+    return () => {
+      active = false;
+      requests.current++;
+    };
+  }, []);
+  useEffect(() => {
+    const refresh = () => setNow(Date.now());
+    refresh();
+    const timer = setInterval(refresh, 1000);
+    return () => clearInterval(timer);
+  }, []);
+  async function perform(fn, message = "") {
+    if (lock.current) return;
+    lock.current = true;
+    setBusy(true);
+    setError("");
+    setNotice("");
+    try {
+      await fn();
+      setNotice(message);
+    } catch (e) {
+      setError(
+        e.code === "PGRST202"
+          ? "Layanan tugas belum tersedia. Administrator perlu menerapkan migrasi tugas sekolah."
+          : e.message || "Operasi gagal.",
+      );
+    } finally {
+      lock.current = false;
+      setBusy(false);
+    }
+  }
+  async function open(a, mode) {
+    setAddingRow(false);
+    setFindingStudents(false);
+    await perform(async () => {
+      const result = await load(a.assignment_id, a.subject);
+      if (!result) return;
+      const currentTime = Date.now();
+      setNow(currentTime);
+      const editor = assignmentEditor(result, a.assignment_id, currentTime);
+      if (process.env.NODE_ENV !== "production") {
+        const loaded = editor.data.assignments.find(row => row.assignment_id === a.assignment_id);
+        console.debug("[assignments] open", {
+          mode,
+          status: loaded?.status,
+          effectiveStatus: loaded?.effective_status,
+          editable: Boolean(editor.editing),
+          sharedFormWillOpen: mode === "detail",
+        });
+      }
+      setData(editor.data);
+      setView({ id: a.assignment_id, mode });
+      setCreating(false);
+      setEditing(null);
+      if (mode === "detail") {
+        setEditing(editor.editing);
+        setForm(editor.form);
+        setConfig(editor.config);
+        setQuestions(editor.questions);
+        drafts.current = {};
+      }
+    });
+  }
+  function update(name, value) {
+    if (name === "type" || name === "subject") setAddingRow(false);
+    setForm((old) => ({ ...old, [name]: value }));
+  }
+  async function changeSubject(value) {
+    if (lock.current) return;
+    drafts.current[form.subject] = { config, questions };
+    const draft = drafts.current[value] || { config: [], questions: [] };
+    update("subject", value);
+    setConfig(draft.config);
+    setQuestions(draft.questions);
+    await perform(async () => {
+      const result = await load(editing?.id || null, value);
+      if (result && editing) {
+        const currentTime = Date.now();
+        setNow(currentTime);
+        const editor = assignmentEditor(result, editing.id, currentTime);
+        setData(editor.data);
+        if (!editor.editing) setEditing(null);
+      }
+    });
+  }
+  async function mutate(action, userId = null) {
+    if (
+      action !== "ARCHIVE" &&
+      (!editable ||
+        (action === "ADD" &&
+          data.students.some((s) => s.id === userId && s.assigned)))
+    )
+      return;
+    await perform(async () => {
+      await rpc("school_assignments_mutate", {
+        p_assignment_id: action === "ARCHIVE" ? archive.assignment_id : view.id,
+        p_action: action,
+        p_user_id: userId,
+        p_confirm: action === "ARCHIVE",
+      });
+      await load(action === "ARCHIVE" ? null : view.id);
+      if (action === "ARCHIVE") {
+        setArchive(null);
+        setView(null);
+      }
+    }, "Perubahan tersimpan.");
+  }
+  function cancelEditor() {
+    if (readOnly) { setView(null); return; }
+    setAddingRow(false);
+    perform(async () => {
+      await load();
+      setCreating(false);
+      setEditing(null);
+      setView(null);
+      setForm(initialForm);
+      setConfig([]);
+      setQuestions([]);
+      drafts.current = {};
+    });
+  }
+  const total =
+    form.type === "RANDOM"
+      ? config.reduce((n, row) => n + Number(row.no_of_questions || 0), 0)
+      : questions.length;
+  const addRowAction = !readOnly ? <button type="button" className={primaryClass} disabled={busy || !form.subject || total >= Number(form.question_count)} onClick={() => setAddingRow(true)}>Tambah Baris</button> : null;
+  const editable =
+    selected && ["DRAFT", "ACTIVE"].includes(selected.effective_status);
+  return (
+    <main className={`${styles.workspace} min-h-screen bg-slate-50 text-slate-800`}>
+      <PortalHeader
+        displayName="Sekolah"
+        onSignOut={async () => {
+          await supabase.auth.signOut();
+          router.replace("/");
+        }}
+      />
+      <div className="mx-auto min-w-0 w-full max-w-7xl space-y-6 px-5 py-8 lg:px-8">
+        <DashboardBreadcrumb current="Tugas Sekolah" />
+        <section id="greeting">
+          <h1 className="text-3xl font-extrabold text-slate-950">
+            Tugas Sekolah
+          </h1>
+          <p className="mt-2 text-slate-600">
+            Buat dan bagikan tugas sekolah untuk siswa.
+          </p>
+        </section>
+        {error && (
+          <p role="alert" className="rounded-lg bg-red-50 p-4 text-red-800">
+            {error}
+          </p>
+        )}
+        {notice && (
+          <p
+            role="status"
+            className="rounded-lg bg-green-50 p-4 text-green-800"
+          >
+            {notice}
+          </p>
+        )}
+        {!data && !error && <p role="status">Memuat tugas…</p>}
+        {data && (
+          <>
+            <section aria-labelledby="assignment-list-title" className={styles.assignmentList}>
+              <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+                <h2 id="assignment-list-title" className="sr-only">Daftar Tugas</h2>
+                <button
+                  type="button"
+                  className={primaryClass}
+                  disabled={busy}
+                  onClick={() => {
+                    setAddingRow(false);
+                    setCreating(true);
+                    setEditing(null);
+                    setView(null);
+                    setForm(initialForm);
+                    drafts.current = {};
+                    setConfig([]);
+                    setQuestions([]);
+                    setData((old) => ({ ...old, topics: [], questions: [] }));
+                    setNotice("");
+                  }}
+                >
+                  Buat Tugas Baru
+                </button>
+                <div className="ml-auto flex w-full min-w-0 items-center sm:w-auto">
+                  <label className="sr-only" htmlFor="assignment-search">Cari tugas</label>
+                  <input id="assignment-search" type="search" value={assignmentSearch}
+                    onChange={(event) => setAssignmentSearch(event.target.value)}
+                    placeholder="Cari judul, mapel, atau status..."
+                    className="min-h-11 w-full min-w-0 sm:w-72 rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
+                </div>
+              </div>
+              <div role="region" aria-label="Daftar tugas" tabIndex={0} className="min-w-0 max-w-full overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <table className="min-w-full text-left text-sm">
+                  <caption className="sr-only">Daftar tugas sekolah</caption>
+                  <thead className="border-y border-slate-200 bg-slate-50 text-slate-500">
+                    <tr>
+                      {[
+                        "#",
+                        "Judul Tugas",
+                        "Mata Pelajaran",
+                        "Jumlah Pertanyaan",
+                        "Batas Waktu",
+                        "Status",
+                        "Aksi",
+                      ].map((h) => (
+                        <th scope="col" className={h === "Aksi" ? "px-4 py-3 text-right" : "px-4 py-3"} key={h}>
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {visibleAssignments.map((a, i) => (
+                      <tr key={a.assignment_id}>
+                        <td className="px-4 py-3">{i + 1}</td>
+                        <td className="px-4 py-3">{a.title}</td>
+                        <td className="px-4 py-3">{a.subject_name || a.subject}</td>
+                        <td className="px-4 py-3">{a.question_count}</td>
+                        <td className="px-4 py-3">
+                          {a.due_at.replace("T", " ")} WIB
+                        </td>
+                        <td className="px-4 py-3"><span className={`inline-flex rounded-full border px-3 py-1 text-xs font-bold ${a.effective_status === "ACTIVE" ? "border-emerald-200 bg-emerald-50 text-emerald-800" : a.effective_status === "DRAFT" ? "border-blue-200 bg-blue-50 text-blue-800" : a.effective_status === "EXPIRED" ? "border-amber-200 bg-amber-50 text-amber-900" : "border-slate-200 bg-slate-100 text-slate-700"}`}>{a.effective_status}</span></td>
+                        <td className="px-4 py-3"><div className="flex flex-col sm:flex-row items-end justify-end gap-2 [&_button]:w-full sm:[&_button]:w-auto">
+                          <button
+                            disabled={busy}
+                            type="button"
+                            className="whitespace-nowrap rounded-lg border border-blue-200 px-3 py-2 font-bold text-blue-700 hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-40"
+                            onClick={() => open(a, "detail")}
+                          >
+                            Detail
+                          </button>
+                          <button
+                            disabled={busy}
+                            type="button"
+                            className="whitespace-nowrap rounded-lg border border-blue-200 px-3 py-2 font-bold text-blue-700 hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-40"
+                            onClick={() => open(a, "recipients")}
+                          >
+                            Penugasan
+                          </button>
+                          <button
+                            disabled={busy || a.effective_status !== "EXPIRED"}
+                            type="button"
+                            className="whitespace-nowrap rounded-lg border border-blue-200 px-3 py-2 font-bold text-blue-700 hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-40"
+                            onClick={() => setArchive(a)}
+                          >
+                            Arsipkan
+                          </button></div>
+                        </td>
+                      </tr>
+                    ))}
+                    {!visibleAssignments.length && (
+                      <tr>
+                        <td colSpan={7} className="px-4 py-8 text-center text-slate-500">
+                          {allAssignments.length
+                            ? "Tidak ada tugas yang cocok dengan pencarian."
+                            : "Belum ada tugas. Klik Buat Tugas Baru untuk mulai menyusun pertanyaan."}
+                        </td>
+                      </tr>
+                    )}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+            {showForm && (
+              <Panel title={creating ? "Buat Tugas Baru" : readOnly ? "Detail Tugas — Hanya Baca" : "Edit Detail DRAFT"} actions={<button type="button" className={actionClass} disabled={busy} onClick={cancelEditor}>Tutup</button>}>
+                <div ref={editorRef} tabIndex={-1} aria-label="Editor tugas" className="min-w-0 max-w-full scroll-mt-6 outline-none">
+                {readOnly && (
+                  <p role="status" className="mb-4 rounded-lg bg-amber-50 p-4 text-amber-900">
+                    Tugas hanya dapat dilihat (status: {selected?.effective_status || "tidak diketahui"}).
+                    Hanya tugas DRAFT sebelum batas waktu dan tanpa penerima yang dapat diedit.
+                    Tugas aktif, kedaluwarsa, atau yang sudah memiliki penerima tidak dapat diubah.
+                  </p>
+                )}
+                <form
+                  onSubmit={(event) => {
+                    event.preventDefault();
+                    if (readOnly) return;
+                    perform(
+                      async () => {
+                        if (editing && !canEditAssignment(selected, data, Date.now()))
+                          throw new Error("Tugas bukan DRAFT atau telah melewati batas waktu. Muat ulang Detail.");
+                        if (!total || total > Number(form.question_count))
+                          throw new Error(
+                            "Total detail harus 1 sampai jumlah pertanyaan tugas.",
+                          );
+                        await rpc(
+                          editing
+                            ? "school_assignments_update"
+                            : "school_assignments_create",
+                          {
+                            ...(editing
+                              ? {
+                                  p_assignment_id: editing.id,
+                                  p_expected_updated_at: editing.updated_at,
+                                }
+                              : {}),
+                            p_payload: {
+                              ...form,
+                              question_count: Number(form.question_count),
+                              config: form.type === "RANDOM" ? config : [],
+                              questions:
+                                form.type === "SET"
+                                  ? questions.map((q) => ({
+                                      id: q.id,
+                                      question_version_id:
+                                        q.question_version_id,
+                                    }))
+                                  : [],
+                            },
+                          },
+                        );
+                        await load(editing?.id || null);
+                        setAddingRow(false);
+                        setCreating(false);
+                        setEditing(null);
+                        setView(null);
+                      },
+                      editing
+                        ? "Perubahan tugas tersimpan."
+                        : "Tugas berhasil dibuat.",
+                    );
+                  }}
+                >
+                  <fieldset disabled={busy || readOnly} className="min-w-0 max-w-full space-y-6">
+                    <legend className="mb-4 text-base font-bold">Informasi tugas</legend>
+                    <Field
+                      label="Judul Tugas"
+                      name="title"
+                      required
+                      minLength={3}
+                      maxLength={255}
+                      value={form.title}
+                      onChange={(e) => update("title", e.target.value)}
+                    />
+                    <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+                      <Field
+                        label="Mata Pelajaran"
+                        name="subject"
+                        required
+                        options={data.subjects.map((s) => ({
+                          value: s.code,
+                          label: s.name,
+                        }))}
+                        value={form.subject}
+                        onChange={(e) => changeSubject(e.target.value)}
+                      />
+                      <Field
+                        label="Jumlah Pertanyaan"
+                        name="question_count"
+                        type="number"
+                        min={1}
+                        max={100}
+                        required
+                        value={form.question_count}
+                        onChange={(e) =>
+                          update("question_count", e.target.value)
+                        }
+                      />
+                      <Field
+                        label="Batas Waktu (WIB)"
+                        name="due_at"
+                        type="datetime-local"
+                        step="any"
+                        required
+                        value={form.due_at}
+                        onChange={(e) => update("due_at", e.target.value)}
+                      />
+                    </div>
+                    <fieldset className="space-y-3 border-t border-slate-200 pt-6">
+                      <legend className="sr-only">Jenis Soal</legend>
+                      <h3 className="font-bold">Pengaturan pertanyaan</h3>
+                      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                        {[
+                          [
+                            "RANDOM",
+                            "Pertanyaan random sesuai tema dan topik yang dipilih",
+                          ],
+                          ["SET", "Daftar pertanyaan spesifik yang dipilih"],
+                        ].map(([type, label]) => (
+                          <label
+                            key={type}
+                            className="flex h-full items-center gap-3 rounded-lg border border-slate-300 p-4"
+                          >
+                            <input
+                              type="radio"
+                              name="type"
+                              value={type}
+                              checked={form.type === type}
+                              onChange={() => update("type", type)}
+                            />{" "}
+                            <span>{label}</span>
+                          </label>
+                        ))}
+                      </div>
+                    </fieldset>
+                    <p role="status" className="rounded-lg bg-slate-100 p-3 text-sm text-slate-700">
+                      Total detail: {total} / {form.question_count} (total tidak
+                      boleh melebihi batas).
+                    </p>
+                    {total > Number(form.question_count) && (
+                      <p role="alert">
+                        Total detail melebihi batas. Kurangi baris atau soal
+                        terpilih.
+                      </p>
+                    )}
+                    {form.type === "RANDOM" ? (
+                      <section className="space-y-3">
+                        <RandomTable
+                          rows={config}
+                          topics={data.topics}
+                          limit={form.question_count}
+                          onChange={readOnly ? undefined : setConfig}
+                          captionAction={addRowAction}
+                        />
+                      </section>
+                    ) : (
+                      <section className="space-y-3">
+                        <QuestionsTable
+                          caption="Soal SET Terpilih"
+                          captionAction={addRowAction}
+                          rows={questions}
+                          actionLabel="Hapus"
+                          onAction={readOnly ? undefined : (q) =>
+                            setQuestions((old) =>
+                              old.filter((x) => x.id !== q.id),
+                            )
+                          }
+                        />
+                      </section>
+                    )}
+                    {!readOnly && <div className={styles.footer}>
+                    <button
+                      type="submit"
+                      className={primaryClass}
+                      disabled={
+                        total < 1 || total > Number(form.question_count)
+                      }
+                    >
+                      Simpan Tugas
+                    </button>{" "}
+                    <button
+                      type="button"
+                      className={actionClass}
+                      onClick={cancelEditor}
+                    >
+                      Batal
+                    </button>
+                    </div>}
+                  </fieldset>
+                </form>
+                </div>
+              </Panel>
+            )}
+            {selected && view.mode === "recipients" && (
+              <Panel
+                title={`Penugasan: ${selected.title}`}
+                titleAction={
+                  <button
+                    type="button"
+                    className={primaryClass}
+                    disabled={busy || !editable}
+                    onClick={() => {
+                      if (!editable) return;
+                      setError("");
+                      setFindingStudents(true);
+                    }}
+                  >
+                    Cari Siswa
+                  </button>
+                }
+                actions={<button type="button" className={actionClass} disabled={busy} onClick={() => setView(null)}>Tutup</button>}
+              >
+                {(
+                  <>
+                    {!editable && (
+                      <p>
+                        Tugas telah kedaluwarsa atau diarsipkan. Penerima hanya
+                        dapat dilihat.
+                      </p>
+                    )}
+                    {busy && (
+                      <p role="status">Memuat atau menyimpan penerima…</p>
+                    )}
+                    <div role="region" aria-label="Penerima tugas" tabIndex={0} className="min-w-0 max-w-full overflow-x-auto">
+                      <table
+                        className="w-full text-left text-sm"
+                        aria-busy={busy}
+                      >
+                        <caption className="sr-only">
+                          Siswa penerima penugasan
+                        </caption>
+                        <thead>
+                          <tr>
+                            {[
+                              "#",
+                              "Nama Siswa",
+                              "NISN",
+                              "Status pengerjaan",
+                              ...(editable ? ["Aksi"] : []),
+                            ].map((label) => (
+                              <th
+                                scope="col"
+                                className="border-b p-3"
+                                key={label}
+                              >
+                                {label === "Aksi" ? <span className="sr-only">Aksi</span> : label}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {data.students
+                            .filter((s) => s.assigned)
+                            .map((s, index) => (
+                              <tr key={s.id}>
+                                <td className="p-3">{index + 1}</td>
+                                <td className="p-3">{s.full_name}</td>
+                                <td className="p-3">{s.nisn || "—"}</td>
+                                <td className="p-3">
+                                  {s.progress || "Belum Dikerjakan"}
+                                </td>
+                                {editable && (
+                                  <td className="p-3 text-right">
+                                    <button
+                                      type="button"
+                                      className={destructiveClass}
+                                      disabled={busy}
+                                      onClick={() => {
+                                        if (busy || lock.current || !editable) return;
+                                        if (window.confirm(`Hapus ${s.full_name} dari penerima penugasan?`))
+                                          return mutate("REMOVE", s.id);
+                                      }}
+                                      aria-label={`Hapus ${s.full_name}`}
+                                    >
+                                      Hapus
+                                    </button>
+                                  </td>
+                                )}
+                              </tr>
+                            ))}
+                          {!data.students.some((s) => s.assigned) && (
+                            <tr>
+                              <td colSpan={editable ? 5 : 4} className="p-5">
+                                Belum ada siswa penerima. Gunakan Cari Siswa untuk menambahkan penerima.
+                              </td>
+                            </tr>
+                          )}
+                        </tbody>
+                      </table>
+                    </div>
+                  </>
+                )}
+              </Panel>
+            )}
+          </>
+        )}
+        {selected &&
+          view.mode === "recipients" &&
+          !creating &&
+          !editing &&
+          editable &&
+          findingStudents && (
+            <AssignmentStudentDialog
+              key={view.id}
+              students={data.students}
+              busy={busy}
+              error={error}
+              onAdd={(id) => mutate("ADD", id)}
+              onClose={() => setFindingStudents(false)}
+            />
+          )}
+        {data && showForm && !readOnly && addingRow && (
+          <AssignmentRowDialog
+            type={form.type}
+            subject={form.subject}
+            topics={data.topics}
+            remaining={Math.max(0, Number(form.question_count) - total)}
+            selected={questions}
+            onClose={() => setAddingRow(false)}
+            onRandom={(row) =>
+              setConfig((old) =>
+                old.reduce((n, r) => n + Number(r.no_of_questions || 0), 0) +
+                  row.no_of_questions <=
+                Number(form.question_count)
+                  ? [...old, row]
+                  : old,
+              )
+            }
+            onQuestion={(q) =>
+              setQuestions((old) =>
+                old.some((x) => x.id === q.id)
+                  ? old
+                  : old.length < Number(form.question_count)
+                    ? [...old, q]
+                    : old,
+              )
+            }
+          />
+        )}
+        {archive && (
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="archive-title"
+            className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-5"
+          >
+            <div className="min-w-0 w-full max-w-lg break-words space-y-4 rounded-xl bg-white p-6">
+              <h2 id="archive-title" className="text-xl font-bold">
+                Arsipkan tugas?
+              </h2>
+              <p>
+                {archive.title} akan hilang dari daftar. Pengarsipan permanen
+                dan tidak dapat dibatalkan.
+              </p>
+              <div className="flex flex-col items-end justify-end gap-2 sm:flex-row">
+              <button
+                disabled={busy}
+                className={destructiveClass}
+                onClick={() => mutate("ARCHIVE")}
+              >
+                Ya, Arsipkan Permanen
+              </button>{" "}
+              <button
+                disabled={busy}
+                className={actionClass}
+                onClick={() => setArchive(null)}
+              >
+                Batal
+              </button>
+              </div>
+            </div>
+          </section>
+        )}
+      </div>
+    </main>
+  );
+}

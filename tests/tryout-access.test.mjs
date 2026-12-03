@@ -47,7 +47,7 @@ test("ketiga route dibungkus sebelum Suspense; loading/error tidak mount childre
   }
   const guard = await readFile(new URL("../src/components/student/tryout-access-guard.jsx", import.meta.url), "utf8");
   assert.match(guard, /useState\(\{ status: "loading"/);
-  assert.match(guard, /if \(access.status === "allowed"\) return children;/);
+  assert.match(guard, /if \(access.status === "allowed"\) return <Fragment key=\{access.userId \?\? portalUserId\}>\{children\}<\/Fragment>;/);
   assert.match(guard, /getHomeHref\(access.profile\)/);
   assert.match(guard, /fixed inset-0.*bg-slate-950\/60/);
   assert.match(guard, /version === generation/);

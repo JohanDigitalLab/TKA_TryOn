@@ -6,7 +6,12 @@ import { QuestionNavigation, QuestionReviewList, RenderAnswer } from "@/componen
 import { getTypeLabel } from "@/lib/student/exam";
 import { categoryOptions } from "@/lib/student/bossfight-client";
 
-export function BossFightChoices({ question, selection, categories, selected, disabled, onSelect, onCategory }) {
+export function BossFightChoices({ question, selection, categories, selected, disabled, onSelect, onCategory, showInstructions = true }) {
+  return <>
+    <ChoiceInputs question={question} selection={selection} categories={categories} selected={selected} disabled={disabled} onSelect={onSelect} onCategory={onCategory} showInstructions={showInstructions} />
+  </>;
+}
+function ChoiceInputs({ question, selection, categories, selected, disabled, onSelect, onCategory, showInstructions }) {
   if (question.type === "PGK_KATEGORI") return <div className="space-y-4">
     {question.category_items.map(item => <fieldset key={item.item_number} disabled={disabled} className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">
       <legend className="sr-only">Pernyataan {item.item_number}</legend>
@@ -19,7 +24,7 @@ export function BossFightChoices({ question, selection, categories, selected, di
         </label>;
       })}</div>
     </fieldset>)}
-    <p className="text-xs text-slate-500">Terisi: {Object.keys(categories).length} dari {question.category_items.length} pernyataan</p>
+    {showInstructions && <p className="text-xs text-slate-500">Terisi: {Object.keys(categories).length} dari {question.category_items.length} pernyataan</p>}
   </div>;
   const multiple = question.type === "PGK_MA";
   return <div className="space-y-3">{question.options.map((option, index) => {
@@ -29,7 +34,7 @@ export function BossFightChoices({ question, selection, categories, selected, di
       {multiple ? <><span aria-hidden="true" className={`flex h-6 w-6 shrink-0 items-center justify-center rounded border text-sm font-bold ${active ? "border-blue-700 bg-blue-700 text-white" : "border-slate-300 bg-white dark:bg-slate-800"}`}>{active ? "✓" : ""}</span><span className="text-sm font-bold">{code}.</span></> : <span aria-hidden="true" className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-bold ${active ? "bg-blue-700 text-white" : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"}`}>{code}</span>}
       <span className={`min-w-0 whitespace-pre-wrap text-sm leading-6 ${multiple ? "" : "pt-1"}`}>{option}</span>
     </button>;
-  })}{multiple && <p className="text-xs text-slate-500">Dipilih: {selection.length} jawaban</p>}</div>;
+  })}{showInstructions && multiple && <p className="text-xs text-slate-500">Dipilih: {selection.length} jawaban</p>}</div>;
 }
 
 export function BossFightReview({ records, names, pvp, title = "Review Hasil Pertarungan", navigationId = "bossfight-review-navigation" }) {

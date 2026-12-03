@@ -51,7 +51,7 @@ BEGIN
           ) subjects
         ), '-') AS subject_name,
         s.start_at AT TIME ZONE 'Asia/Jakarta' AS event_at
-      FROM public.scheduled_tryouts s
+      FROM public.tryouts s
       WHERE s.deadline_at > (now() AT TIME ZONE 'Asia/Jakarta')
         AND EXISTS (
           SELECT 1 FROM public.scheduled_tryout_users u

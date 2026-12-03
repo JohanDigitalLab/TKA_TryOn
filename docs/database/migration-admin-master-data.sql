@@ -1,6 +1,7 @@
 -- Master Data admin: daftar / simpan / hapus untuk tabel referensi platform.
 -- Tabel yang didukung: profiles, subjects, subject_topics, schools,
--- school_types, education_levels.
+-- school_types, education_levels, settings.
+-- Prasyarat tambahan: migration-admin-settings-topics-security.sql.
 -- Otorisasi: private.is_super_admin() (sama seperti modul Bank Soal).
 -- Nama tabel/kolom divalidasi terhadap whitelist server-side; identifier SQL
 -- dinamis hanya dari whitelist, nilai lewat parameter $1/$2.
@@ -11,11 +12,18 @@ BEGIN;
 -- 1. DAFTAR + PENCARIAN
 -- =====================================================
 
+-- RESTRICT (default), never CASCADE: external dependencies abort this transaction
+-- instead of being silently deleted. Old 1–4 argument calls use the defaults below.
+-- Drop the exact legacy signature to prevent PostgREST overload ambiguity.
+DROP FUNCTION IF EXISTS public.admin_master_list(text, text, integer, integer);
+
 CREATE OR REPLACE FUNCTION public.admin_master_list(
   p_table text,
   p_search text DEFAULT NULL,
   p_limit integer DEFAULT 200,
-  p_offset integer DEFAULT 0
+  p_offset integer DEFAULT 0,
+  p_sort_column text DEFAULT NULL,
+  p_sort_direction text DEFAULT 'asc'
 )
 RETURNS jsonb
 LANGUAGE plpgsql
@@ -30,6 +38,9 @@ DECLARE
   v_from text;
   v_order text;
   v_search text;
+  v_sort_allowed text[];
+  v_sort_column text := p_sort_column;
+  v_sort_direction text := lower(coalesce(p_sort_direction, 'asc'));
   v_where text := '';
   v_pattern text := nullif(btrim(coalesce(p_search, '')), '');
   v_like text;
@@ -57,23 +68,28 @@ BEGIN
     WHEN 'subjects' THEN
       v_select := 'x.id, x.subject_code, x.name, x.education_level_id, x.is_active, x.created_at';
       v_from := 'public.subjects x';
-      v_order := 'education_level_id, name';
+      v_order := 'education_level_id NULLS LAST, name NULLS LAST, id';
       v_search := 'x.subject_code, x.name, x.education_level_id';
     WHEN 'subject_topics' THEN
-      v_select := 'x.id, x.subject_code, x.theme, x.topic, x.syllabus';
+      v_select := 'x.id, x.subject_code, x.theme, x.topic, x.syllabus, x.icon, x.learning_material, x.learning_material_url';
       v_from := 'public.subject_topics x';
-      v_order := 'subject_code, theme, topic';
+      v_order := 'subject_code NULLS LAST, theme NULLS LAST, topic NULLS LAST, id';
       v_search := 'x.subject_code, x.theme, x.topic';
+    WHEN 'settings' THEN
+      v_select := 'x.id, x."group", x.name, x.value, x.type, x.options, x.description';
+      v_from := 'public.settings x';
+      v_order := '"group", name, id';
+      v_search := 'x."group", x.name, x.description';
     WHEN 'schools' THEN
       v_select := 'x.id, x.name, x.npsn, x.school_type_id, x.address, x.city, x.province, '
         || 'x.status, x.created_by, x.created_at';
       v_from := 'public.schools x';
-      v_order := 'name';
+      v_order := 'name NULLS LAST, id';
       v_search := 'x.name, x.npsn, x.city, x.province';
     WHEN 'school_types' THEN
       v_select := 'x.id, x.name, x.education_level_id';
       v_from := 'public.school_types x';
-      v_order := 'name';
+      v_order := 'name NULLS LAST, id';
       v_search := 'x.id, x.name, x.education_level_id';
     WHEN 'education_levels' THEN
       v_select := 'x.id, x.name, x.grade, x.created_at';
@@ -83,6 +99,29 @@ BEGIN
     ELSE
       RAISE EXCEPTION 'Tabel master data tidak dikenal.' USING ERRCODE = '22023';
   END CASE;
+
+  -- Only projected fields are sortable. Never interpolate a client expression.
+  -- FK columns currently display raw codes/IDs; no label mapping is applied by UI.
+  v_sort_allowed := CASE v_table
+    WHEN 'profiles' THEN ARRAY['id', 'full_name', 'nickname', 'education_level', 'account_type',
+      'account_status', 'nisn', 'wa_number', 'school_id', 'is_managed', 'is_subscribed',
+      'is_verified', 'profile_completed', 'created_at', 'email']
+    WHEN 'subjects' THEN ARRAY['id', 'subject_code', 'name', 'education_level_id', 'is_active', 'created_at']
+    WHEN 'subject_topics' THEN ARRAY['id', 'subject_code', 'theme', 'topic', 'syllabus']
+    WHEN 'settings' THEN ARRAY['id', 'group', 'name', 'value', 'type', 'options', 'description']
+    WHEN 'schools' THEN ARRAY['id', 'name', 'npsn', 'school_type_id', 'address', 'city', 'province', 'status', 'created_by', 'created_at']
+    WHEN 'school_types' THEN ARRAY['id', 'name', 'education_level_id']
+    WHEN 'education_levels' THEN ARRAY['id', 'name', 'grade', 'created_at']
+  END;
+  IF v_sort_direction NOT IN ('asc', 'desc') THEN
+    RAISE EXCEPTION 'Arah sorting tidak valid.' USING ERRCODE = '22023';
+  END IF;
+  IF v_sort_column IS NOT NULL THEN
+    IF NOT (v_sort_column = ANY(v_sort_allowed)) THEN
+      RAISE EXCEPTION 'Kolom sorting tidak diizinkan untuk tabel %.', v_table USING ERRCODE = '22023';
+    END IF;
+    v_order := format('%I %s NULLS LAST, id ASC', v_sort_column, v_sort_direction);
+  END IF;
 
   IF v_pattern IS NOT NULL THEN
     -- Kembangkan daftar kolom menjadi rangkaian OR ILIKE.
@@ -97,8 +136,8 @@ BEGIN
 
   EXECUTE format(
     'SELECT COALESCE(jsonb_agg(row_to_json(q)::jsonb ORDER BY %s), ''[]''::jsonb) '
-    || 'FROM (SELECT %s FROM %s%s LIMIT $2 OFFSET $3) q',
-    v_order, v_select, v_from, v_where
+    || 'FROM (SELECT * FROM (SELECT %s FROM %s%s) filtered ORDER BY %s LIMIT $2 OFFSET $3) q',
+    v_order, v_select, v_from, v_where, v_order
   ) INTO v_rows
   USING v_like, v_limit, v_offset;
 
@@ -147,7 +186,8 @@ BEGIN
     WHEN 'profiles' THEN ARRAY['full_name', 'nickname', 'education_level', 'account_type',
       'account_status', 'nisn', 'wa_number', 'school_id', 'is_managed', 'is_subscribed', 'is_verified']
     WHEN 'subjects' THEN ARRAY['subject_code', 'name', 'education_level_id', 'is_active']
-    WHEN 'subject_topics' THEN ARRAY['subject_code', 'theme', 'topic', 'syllabus']
+    WHEN 'subject_topics' THEN ARRAY['subject_code', 'theme', 'topic', 'syllabus', 'icon', 'learning_material', 'learning_material_url']
+    WHEN 'settings' THEN ARRAY['group', 'name', 'value', 'type', 'options', 'description']
     WHEN 'schools' THEN ARRAY['name', 'npsn', 'school_type_id', 'address', 'city', 'province', 'status']
     WHEN 'school_types' THEN ARRAY['name', 'education_level_id']
     WHEN 'education_levels' THEN ARRAY['name', 'grade']
@@ -172,6 +212,9 @@ BEGIN
   -- (hanya untuk insert tabel ber-PK teks) sehingga tidak perlu diizinkan.
   FOR v_key IN SELECT jsonb_object_keys(p_data) LOOP
     IF v_key = 'id' THEN
+      IF v_table = 'settings' THEN
+        RAISE EXCEPTION 'UUID settings dibuat otomatis dan tidak dapat diubah.' USING ERRCODE = '22023';
+      END IF;
       CONTINUE;
     END IF;
     IF NOT (v_key = ANY (v_allowed)) THEN
@@ -194,6 +237,18 @@ BEGIN
       FROM pg_attribute a
       WHERE a.attrelid = ('public.' || v_table)::regclass
         AND a.attname = v_key AND a.attnum > 0;
+      IF v_table = 'settings' AND jsonb_typeof(p_data -> v_key) IS DISTINCT FROM 'string' THEN
+        RAISE EXCEPTION 'Kolom settings % harus berupa teks.', v_key USING ERRCODE = '22023';
+      END IF;
+      -- Explicit varchar casts truncate silently; reject overflow before casting.
+      IF v_table IN ('settings', 'subject_topics') AND EXISTS (
+        SELECT 1 FROM pg_attribute a
+        WHERE a.attrelid = ('public.' || v_table)::regclass AND a.attname = v_key
+          AND a.atttypid = 'varchar'::regtype AND a.atttypmod > 4
+          AND char_length(p_data ->> v_key) > a.atttypmod - 4
+      ) THEN
+        RAISE EXCEPTION 'Nilai kolom % terlalu panjang.', v_key USING ERRCODE = '22001';
+      END IF;
       v_cols := v_cols || ARRAY[v_key];
       v_vals := v_vals || ARRAY[format('($1->>%L)::%s', v_key, v_cast)];
     END IF;
@@ -255,7 +310,7 @@ BEGIN
   IF NOT COALESCE(private.is_super_admin(), false) THEN
     RAISE EXCEPTION 'Hanya super admin yang dapat menghapus master data.' USING ERRCODE = '42501';
   END IF;
-  IF v_table NOT IN ('profiles', 'subjects', 'subject_topics', 'schools', 'school_types', 'education_levels') THEN
+  IF v_table NOT IN ('profiles', 'subjects', 'subject_topics', 'schools', 'school_types', 'education_levels', 'settings') THEN
     RAISE EXCEPTION 'Tabel master data tidak dikenal.' USING ERRCODE = '22023';
   END IF;
   IF v_id IS NULL THEN
@@ -271,7 +326,7 @@ BEGIN
   END IF;
 
   EXECUTE format('DELETE FROM public.%I WHERE id = $1::%s', v_table,
-    CASE WHEN v_pk_is_text THEN 'text' ELSE 'uuid' END);
+    CASE WHEN v_pk_is_text THEN 'text' ELSE 'uuid' END) USING v_id;
   GET DIAGNOSTICS v_affected = ROW_COUNT;
   IF v_affected = 0 THEN
     RAISE EXCEPTION 'Data tidak ditemukan.' USING ERRCODE = '22023';
@@ -281,8 +336,8 @@ BEGIN
 END;
 $$;
 
-COMMENT ON FUNCTION public.admin_master_list(text, text, integer, integer) IS
-  'Daftar master data (whitelist tabel) untuk super admin dengan pencarian ILIKE.';
+COMMENT ON FUNCTION public.admin_master_list(text, text, integer, integer, text, text) IS
+  'Daftar master super admin: filter ILIKE, sorting bertipe/whitelist NULLS LAST + PK, lalu pagination.';
 COMMENT ON FUNCTION public.admin_master_save(text, text, jsonb) IS
   'Tambah/ubah baris master data; kolom divalidasi whitelist server-side.';
 COMMENT ON FUNCTION public.admin_master_delete(text, text) IS

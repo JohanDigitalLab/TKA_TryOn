@@ -17,10 +17,13 @@ export default function AdminMasterTopicsPage() {
         { key: "syllabus", label: "Silabus" },
       ]}
       fields={[
-        { name: "subject_code", label: "Kode mapel", required: true, maxLength: 40, placeholder: "MTK-smp" },
-        { name: "theme", label: "Tema", required: true, maxLength: 150 },
-        { name: "topic", label: "Topik", required: true, maxLength: 150 },
-        { name: "syllabus", label: "Silabus", type: "textarea", hint: "Opsional, catatan acuan silabus." },
+        { name: "subject_code", label: "Kode mapel", required: true, maxLength: 20, placeholder: "MTK-smp" },
+        { name: "theme", label: "Tema", required: true, maxLength: 255 },
+        { name: "topic", label: "Topik", required: true, maxLength: 255 },
+        { name: "syllabus", label: "Silabus", maxLength: 255, hint: "Opsional, catatan acuan silabus." },
+        { name: "icon", label: "Ikon", type: "image", emptyString: true },
+        { name: "learning_material", label: "Materi pembelajaran", type: "richtext", emptyString: true, preserveWhitespace: true },
+        { name: "learning_material_url", label: "URL materi pembelajaran", emptyString: true },
       ]}
     />
   );

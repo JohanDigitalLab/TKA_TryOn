@@ -42,21 +42,25 @@ export default function PortalGuard({ children, allowedTypes }) {
 
   useEffect(() => {
     let active = true;
+    let generation = 0;
+    let identity = null;
     const wanted = types ? types.split(",") : null;
 
     async function checkAccess() {
+      const version = ++generation;
       try {
         // await lebih dulu agar tidak ada setState sinkron di body effect.
         await Promise.resolve();
         const { data, error } = await supabase.auth.getUser();
-        if (!active) return;
+        if (!active || version !== generation) return;
 
-        if (error || !data?.user) {
+        if (error || !data?.user || (identity && identity !== data.user.id)) {
           setAccess("denied");
           window.location.replace("/");
           return;
         }
 
+        identity = data.user.id;
         setVerifiedUser(data.user);
         if (!wanted) {
           setAccess("allowed");
@@ -68,7 +72,7 @@ export default function PortalGuard({ children, allowedTypes }) {
           .select(HOME_HREF_PROFILE_COLUMNS)
           .eq("id", data.user.id)
           .maybeSingle();
-        if (!active) return;
+        if (!active || version !== generation) return;
 
         const accountType = String(
           profileError ? "" : profile?.account_type || "",
@@ -82,15 +86,30 @@ export default function PortalGuard({ children, allowedTypes }) {
         setAccess("denied");
         window.location.replace(getHomeHref(profile));
       } catch {
-        if (!active) return;
+        if (!active || version !== generation) return;
         setAccess("denied");
         window.location.replace("/");
       }
     }
 
     void checkAccess();
+    const { data: listener } = supabase.auth.onAuthStateChange((event, session) => {
+      if (!active) return;
+      const nextIdentity = session?.user?.id ?? null;
+      // Refocus and token rotation do not change the owner of the portal.
+      if (event !== "SIGNED_OUT" && !identity) { identity = nextIdentity; return; }
+      if (event !== "SIGNED_OUT" && nextIdentity === identity) return;
+      ++generation;
+      identity = null;
+      setVerifiedUser(null);
+      setAccess("denied");
+      // A real identity boundary must discard every portal child, not just a game.
+      window.location.replace("/");
+    });
     return () => {
       active = false;
+      ++generation;
+      listener.subscription.unsubscribe();
     };
   }, [types]);
 

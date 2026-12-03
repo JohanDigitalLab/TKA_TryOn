@@ -58,6 +58,7 @@ function safeError(error) {
     "Practice is untimed; freezetime unavailable": "Latihan tanpa batas waktu; Freeze Time tidak dikurangi.",
     "All MapAdventure stages are untimed; freezetime unavailable": "Soal MapAdventure tanpa batas waktu; Freeze Time dinonaktifkan dan tidak dikurangi.",
     "Current question has not expired": "Soal ini tidak memiliki batas waktu atau belum kedaluwarsa.",
+    "Only sidequest is timed; freezetime unavailable": "Hanya Misi Sampingan yang bertimer; stok Freeze Time tidak dikurangi.",
   };
   return known[error?.message] || "MapAdventure belum dapat menjalankan perintah. Muat ulang data lalu coba lagi.";
 }
@@ -88,11 +89,16 @@ export function publicState(data) {
     status: pick(data.status, ["points", "stars"]), wallet: pick(data.wallet, ["points"]), inventory: pick(data.inventory, TOOLS), profile_xp: data.profile_xp,
     tip: data.tip ? pick(data.tip, ["id", "message"]) : null,
     sessions: (data.sessions || []).map(s => pick(s, ["attempt_id", "nodeId", "stage", "subject_code", "theme_id", "index", "total", "answered"])),
-    session: data.session ? { ...pick(data.session, ["attempt_id", "nodeId", "stage", "index", "total", "answered", "deadline_at", "server_now", "remaining_seconds"]),
+    session: data.session ? { ...pick(data.session, ["attempt_id", "nodeId", "stage", "index", "total", "answered", "deadline_at", "server_now", "remaining_seconds", "total_seconds"]),
       answer_payload: data.session.answer_payload ? answerPayload(data.session.answer_payload) : null,
       question: question(data.session.question), feedback: feedback(data.session.feedback), tools: ledger(data.session.tools), effects: pick(data.session.effects, ["clue", "eliminated"]) } : null,
   };
-  if (data.material) result.material = pick(data.material, ["nodeId", "text", "url", "readToken"]);
+  if (data.material) result.material = {
+    ...pick(data.material, ["nodeId", "text", "url", "readToken", "min_read_seconds", "remaining_read_seconds", "read_started_at", "read_available_at", "server_now"]),
+    material_status: data.nodes?.find(node => node.id === data.material.nodeId)?.material_status ??
+      data.material.material_status ?? data.material.node?.material_status ?? data.material.node?.status ??
+      data.material.progress?.material?.status ?? data.material.status,
+  };
   if (data.result) result.result = { ...pick(data.result, ["attempt_id", "nodeId", "stage", "passed", "correct", "total", "score", "stars", "best_stars", "points", "xp"]), tools: ledger(data.result.tools), review: review(data.result.review) };
   if (data.reward) result.reward = { ...pick(data.reward, ["tier", "points"]), tools: pick(data.reward.tools, TOOLS) };
   if (data.answer) result.answer = feedback(data.answer);
@@ -153,6 +159,19 @@ export function createMapadventureActions({ getUser, cookies }) {
     } catch { return { ok: false, error: safeError() }; }
   }
   return { execute, completeNode };
+}
+
+// Logout/account boundaries can clear the bridge without possessing an access token.
+export function createMapadventureSessionRevoke({ cookies, production = false }) {
+  return async function DELETE(request) {
+    const headers = { "Cache-Control": "no-store", Vary: "Origin" };
+    if (request.headers.get("origin") !== new URL(request.url).origin ||
+      (request.headers.has("sec-fetch-site") && request.headers.get("sec-fetch-site") !== "same-origin")) {
+      return Response.json({ error: "Origin tidak diizinkan." }, { status: 403, headers });
+    }
+    (await cookies()).set(SESSION_COOKIE, "", { httpOnly: true, secure: production, sameSite: "strict", path: "/", maxAge: 0 });
+    return new Response(null, { status: 204, headers });
+  };
 }
 
 // Small isolated bridge intentionally mirrors VirtualPet, with its own cookie and no feature changes.

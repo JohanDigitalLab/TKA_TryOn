@@ -48,6 +48,8 @@ BEGIN
   -- membuat attempt game bisa disubmit lewat jalur generik.
   IF kind='GAMIFICATION' THEN RAISE EXCEPTION 'Use the game-specific RPC' USING ERRCODE='42501'; END IF;
   IF kind='EXERCISE' OR kind='ASSIGNMENT' THEN RETURN public.submit_exercise_attempt(p_attempt_id); END IF;
+  -- All counters belong to delegated submit RPCs, never to this dispatcher.
+  -- The attempt lock and downstream IN_PROGRESS guard serialize retries.
   RETURN public.submit_tka_attempt(p_attempt_id);
 END $$;
 

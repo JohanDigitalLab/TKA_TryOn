@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { getHomeHref } from "@/lib/dashboard/home-href.mjs";
@@ -12,37 +12,60 @@ import { usePortalVerification } from "@/components/portal-guard";
 export default function TryoutAccessGuard({ children, feature = "TRYOUT" }) {
   const portal = usePortalVerification();
   const portalStatus = portal?.status;
-  const portalUser = portal?.user;
+  // Identity, not the lifetime of a Supabase user/session object, owns this tree.
+  const portalUserId = portal?.user?.id;
   const [access, setAccess] = useState({ status: "loading", profile: null });
   useEffect(() => {
     if (portalStatus && portalStatus !== "allowed") return;
     let active = true;
     let generation = 0;
-    async function verify(verifiedUser = null) {
+    let identity = portalUserId ?? null;
+    async function verify(verifiedUser = null, background = false) {
       const version = ++generation;
-      setAccess({ status: "loading", profile: null });
+      if (!background) setAccess({ status: "loading", profile: null });
       try {
         const result = await loadTryoutAccess(supabase, verifiedUser, feature);
-        if (active && version === generation) setAccess(result);
+        if (active && version === generation) setAccess({ ...result, userId: identity });
       } catch {
         if (active && version === generation) setAccess({ status: "error", profile: null });
       }
     }
-    void verify(portalUser);
-    const { data: listener } = supabase.auth.onAuthStateChange((event) => {
-      // Initial verification above already covers subscription initialization.
-      if (event === "INITIAL_SESSION") return;
-      // Defer Supabase queries out of the auth callback to avoid auth-lock deadlocks.
+    // Without a portal, resolve identity as part of the initial verification too.
+    async function initialize() {
+      const version = generation;
+      try {
+        if (!identity) {
+          const { data, error } = await supabase.auth.getUser();
+          if (!active || version !== generation) return;
+          if (error || !data?.user) throw new Error("Sesi tidak tersedia.");
+          identity = data.user.id;
+        }
+        if (active && version === generation) void verify({ id: identity });
+      } catch {
+        if (active && version === generation) setAccess({ status: "error", profile: null });
+      }
+    }
+    void initialize();
+    const { data: listener } = supabase.auth.onAuthStateChange((event, session) => {
+      const nextIdentity = session?.user?.id ?? null;
+      if (event !== "SIGNED_OUT" && nextIdentity === identity &&
+        ["INITIAL_SESSION", "SIGNED_IN", "TOKEN_REFRESHED"].includes(event)) return;
+      // Auth callbacks must not await Supabase queries (auth-lock deadlock).
+      const changed = event === "SIGNED_OUT" || nextIdentity !== identity;
+      identity = nextIdentity;
       ++generation;
-      setAccess({ status: "loading", profile: null });
-      queueMicrotask(() => { if (active) void verify(); });
+      if (changed) setAccess({ status: "loading", profile: null });
+      if (event === "SIGNED_OUT" || !nextIdentity) return;
+      const version = generation;
+      queueMicrotask(() => { if (active && version === generation) void verify(null, !changed); });
     });
     return () => { active = false; ++generation; listener.subscription.unsubscribe(); };
-  }, [portalStatus, portalUser, feature]);
+  }, [portalStatus, portalUserId, feature]);
 
   // Portal owns the only loader during authentication; never mount the quiz here.
   if (portalStatus && portalStatus !== "allowed") return null;
-  if (access.status === "allowed") return children;
+  // Even batched loading -> allowed updates must replace a previous account's tree.
+  if (access.status === "allowed") return <Fragment key={access.userId ?? portalUserId}>{children}</Fragment>;
   if (access.status === "loading") return <PageLoading />;
   if (access.status !== "blocked") return (
     <main className="min-h-screen bg-slate-100 grid place-items-center p-6">

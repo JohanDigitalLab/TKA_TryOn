@@ -52,7 +52,7 @@ export function openGachaChest(request, nodeId, chestTier) {
 
 // Display server time using monotonic elapsed time, never the browser wall clock.
 export function questionSecondsLeft(session, elapsedMs = 0) {
-  if (session?.feedback || !session?.deadline_at) return null;
+  if (session?.stage !== "sidequest" || session?.feedback || !session?.deadline_at) return null;
   const remaining = Number.isFinite(session.remaining_seconds) ? session.remaining_seconds :
     (Date.parse(session.deadline_at) - Date.parse(session.server_now)) / 1000;
   return Math.max(0, Math.ceil(remaining - Math.max(0, elapsedMs) / 1000));

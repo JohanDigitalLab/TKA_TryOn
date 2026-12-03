@@ -115,17 +115,8 @@ test("setting AUTO_CALC_COMPETENCY dibaca lewat RPC get_setting", async () => {
   assert.match(sql, /^BEGIN;[\s\S]*^COMMIT;/m);
 });
 
-test("challenge page memicu recalc kompetensi setelah submit sesuai setting", async () => {
+test("challenge tidak mengulang recalc incremental yang sudah dilakukan server", async () => {
   const page = await read("src/app/student/challenge/page.js");
-  assert.match(page, /async function recalcCompetency|const recalcCompetency = useCallback\(async/);
-  assert.match(page, /supabase\.rpc\("get_setting",\s*\{\s*p_name: "AUTO_CALC_COMPETENCY",?\s*\}\)/);
-  assert.match(page, /!== "TRUE"\) return;/);
-  assert.match(page, /supabase\.rpc\("recalc_student_competency",\s*\{\s*p_user_uid: userId,\s*p_exam_attempt_uid: id,/);
-  assert.match(page, /supabase\.rpc\("recalc_school_competency",\s*\{\s*p_school_uid: profileData\.school_id,\s*p_exam_attempt_uid: id,/);
-  // Recalc dipanggil setelah submit sukses dan hasil disimpan.
-  assert.match(
-    page,
-    /saveSessionResult\(data, reviewData\);\s*\n\s*await recalcCompetency\(attemptId\);/
-  );
-  assert.match(page, /\[attemptId, finished, loadReview, recalcCompetency, saveSessionResult\]/);
+  assert.doesNotMatch(page, /recalcCompetency|recalc_student_competency|recalc_school_competency/);
+  assert.match(page, /\[attemptId, finished, loadReview, saveSessionResult\]/);
 });
