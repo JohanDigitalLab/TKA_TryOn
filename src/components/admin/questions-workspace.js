@@ -1583,12 +1583,24 @@ export default function QuestionsWorkspace({ questionId = null }) {
               </button>
             </div>
           </div>
-          <div className="space-y-1 border-t border-slate-100 bg-slate-50/70 px-6 py-3 text-xs leading-relaxed text-slate-500">
-            <p>Detail / Telaah dibuka pada satu tab terpisah yang digunakan kembali untuk soal berikutnya.</p>
-            <p>Tambah Soal Baru menggunakan Import Center. Pencarian berlaku pada halaman yang sedang ditampilkan.</p>
-            <p id="question-archive-help">Arsipkan memerlukan izin khusus dan alasan. Soal terkait attempt, jawaban, atau assignment akan ditolak. Isi serta riwayat tidak dihapus.</p>
-            {archiveMessage && <p role="status" className="font-semibold text-emerald-700">{archiveMessage}</p>}
-          </div>
+
+<div className="space-y-1 border-t border-slate-200 bg-slate-50 px-6 py-3 text-xs leading-relaxed text-slate-600 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300">
+  <p>
+    Detail / Telaah dibuka pada satu tab terpisah yang digunakan kembali untuk soal berikutnya.
+  </p>
+  <p>
+    Tambah Soal Baru menggunakan Import Center. Pencarian berlaku pada halaman yang sedang ditampilkan.
+  </p>
+  <p id="question-archive-help" className="text-slate-500 dark:text-slate-400">
+    Arsipkan memerlukan izin khusus dan alasan. Soal terkait attempt, jawaban, atau assignment akan ditolak. Isi serta riwayat tidak dihapus.
+  </p>
+  {archiveMessage && (
+    <p role="status" className="font-semibold text-emerald-700 dark:text-emerald-400">
+      {archiveMessage}
+    </p>
+  )}
+</div>
+
         </section>
 
         </>)}
