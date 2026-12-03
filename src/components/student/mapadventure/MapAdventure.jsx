@@ -1,6 +1,9 @@
 "use client";
 
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
+import LearningMaterial from "@/components/learning-material";
+import { hasMaterialContent } from "@/lib/material-content.mjs";
+import MaterialReaderFrame from "./MaterialReaderFrame";
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -69,7 +72,7 @@ function Modal({
     box.current?.focus();
     const handle = (event) => {
       // Dialog notifikasi native berada di top layer dan mengelola fokusnya sendiri.
-      if (document.querySelector("dialog[open][data-map-notification]")) return;
+      if (document.querySelector("dialog[open][data-map-notification], [data-material-fullscreen]")) return;
       if (event.key === "Escape") onClose?.();
       if (event.key === "Tab") {
         const nodes = box.current?.querySelectorAll(
@@ -203,15 +206,29 @@ function Feedback({ game }) {
     </dialog>
   );
 }
-function MaterialReader({ material, game }) {
+export function MaterialReader({ material, game }) {
   const content = useRef(null);
   const [eligible, setEligible] = useState(false);
   const [opened, setOpened] = useState(false);
   const url = safeMaterialUrl(material.url);
+  const hasText = hasMaterialContent(material.text);
   useEffect(() => {
-    const element = content.current;
-    if (element && element.scrollHeight <= element.clientHeight + 4)
-      setEligible(true);
+    // The portal mounts after this component. Observe layout, including image loads.
+    const timer = requestAnimationFrame(() => {
+      const element = content.current;
+      if (!element) return;
+      const check = () => {
+        if (element.scrollHeight <= element.clientHeight + 4) setEligible(true);
+      };
+      check();
+      const observer = new ResizeObserver(check);
+      observer.observe(element);
+      if (element.firstElementChild) observer.observe(element.firstElementChild);
+      element.addEventListener("load", check, true);
+      cleanup = () => { observer.disconnect(); element.removeEventListener("load", check, true); };
+    });
+    let cleanup;
+    return () => { cancelAnimationFrame(timer); cleanup?.(); };
   }, []);
   async function claim() {
     const saved = await game.run("read_complete", {
@@ -222,19 +239,21 @@ function MaterialReader({ material, game }) {
   }
   return (
     <Modal title="⛺ Kemah Ilmu" onClose={game.closeMaterial}>
-      <div
-        ref={content}
-        onScroll={(event) => {
-          const e = event.currentTarget;
-          if (e.scrollTop + e.clientHeight >= e.scrollHeight - 8)
-            setEligible(true);
-        }}
-        className="mb-4 max-h-64 overflow-auto whitespace-pre-wrap rounded-2xl bg-slate-50 p-5 leading-relaxed dark:bg-slate-800"
-      >
-        {material.text ||
-          "Materi teks belum tersedia. Buka sumber materi di bawah bila tersedia."}
-      </div>
-      {url?.pdf && (
+      <MaterialReaderFrame contentRef={content} onScroll={(event) => {
+        const e = event.currentTarget;
+        if (e.scrollTop + e.clientHeight >= e.scrollHeight - 8) setEligible(true);
+      }} footer={<>
+        {!eligible && <p className="mb-3 text-sm">Gulir teks sampai bagian akhir untuk melanjutkan.</p>}
+        <button className={button} disabled={game.busy || !eligible || (!!url && !opened) || (!hasText && !url)} onClick={claim}>
+          {game.busy ? "Menyimpan…" : "Selesai membaca"}
+        </button>
+        <p className="mt-3 text-xs text-slate-500">
+          Penyelesaian dan hadiah diverifikasi server. Materi yang sudah selesai tidak memberi hadiah ulang.
+        </p>
+      </>}>
+      <LearningMaterial value={hasText ? material.text :
+        "Materi teks belum tersedia. Buka sumber materi di bawah bila tersedia."} />
+      {!hasText && url?.pdf && (
         <iframe
           title="PDF materi pembelajaran"
           src={url.href}
@@ -260,28 +279,7 @@ function MaterialReader({ material, game }) {
           Tautan materi tidak aman atau tidak valid dan tidak ditampilkan.
         </p>
       )}
-      {!eligible && (
-        <p className="mb-3 text-sm">
-          Gulir teks sampai bagian akhir untuk melanjutkan.
-        </p>
-      )}
-
-      <button
-        className={`${button} mt-4`}
-        disabled={
-          game.busy ||
-          !eligible ||
-          (!!url && !opened) ||
-          (!material.text && !url)
-        }
-        onClick={claim}
-      >
-        {game.busy ? "Menyimpan…" : "Selesai membaca"}
-      </button>
-      <p className="mt-3 text-xs text-slate-500">
-        Penyelesaian dan hadiah diverifikasi server. Materi yang sudah selesai
-        tidak memberi hadiah ulang.
-      </p>
+      </MaterialReaderFrame>
     </Modal>
   );
 }
