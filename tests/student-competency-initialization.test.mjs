@@ -4,6 +4,23 @@ import { readFile } from "node:fs/promises";
 
 const read = path => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 const sql = await read("docs/database/migration-initialize-student-competency.sql");
+const initializer = sql.slice(sql.indexOf("CREATE OR REPLACE FUNCTION private.initialize_student_competency"));
+
+test("jenjang NULL/kosong/spasi dilewati sebelum pemilihan mapel dan generator", () => {
+  assert.match(initializer, /v_level text := NULLIF\(lower\(btrim\(NEW\.education_level\)\), ''\)/);
+  assert.match(initializer, /IF v_level IS NULL THEN\s+RETURN NEW;\s+END IF;\s+FOR v_subject IN/);
+  assert.ok(initializer.indexOf("IF v_level IS NULL") < initializer.indexOf("PERFORM private.generate_student_competency"));
+});
+
+test("mapel dipilih melalui relasi kode tepat dan metadata jenjang ternormalisasi", () => {
+  assert.match(initializer, /JOIN public\.subjects s ON s\.subject_code = t\.subject_code/);
+  assert.match(initializer, /AND lower\(btrim\(s\.education_level_id\)\) = v_level/);
+  assert.match(initializer, /SELECT DISTINCT btrim\(t\.subject_code\)[\s\S]*ORDER BY 1/);
+  const selection = initializer.slice(initializer.indexOf("FOR v_subject IN"), initializer.indexOf("  LOOP"));
+  assert.doesNotMatch(selection, /ILIKE|\bLIKE\b|substring|strpos|\bright\s*\(|\bleft\s*\(|\bOR\b/i);
+  assert.equal((initializer.match(/CREATE TRIGGER/g) || []).length, 1);
+  assert.doesNotMatch(initializer, /\bUPDATE\b|\bis_active\b/);
+});
 
 test("kedua jalur membuat profil di database, bukan memanggil generator dari browser", async () => {
   for (const path of ["src/app/register/page.js", "src/components/register-modal.js"]) {

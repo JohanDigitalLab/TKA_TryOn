@@ -7,6 +7,7 @@ import PortalHeader from "@/components/portal-header";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import ResultsTrendChart from "@/components/student/results-trend-chart";
 import { supabase } from "@/lib/supabase";
+import { calculateSummaryScore } from "@/lib/student/results-summary.mjs";
 
 // =====================================================
 // KONSTANTA TAMPILAN
@@ -144,23 +145,7 @@ function buildSubjectSections({ subjects = [], attempts = [], competency = [] })
         tryout,
         exam,
         themes: grouped,
-        summaryScore: (() => {
-          const competencyScores = section.competency
-            .map((row) => {
-              const explicitScore = Number(row.score ?? row.average_score ?? row.percentage);
-              if (Number.isFinite(explicitScore) && explicitScore > 0) return explicitScore;
-
-              const answered = Number(row.no_of_questions || 0);
-              const correct = Number(row.correct_answers ?? row.correct_anwers ?? 0);
-              return answered > 0 && correct > 0 ? (correct / answered) * 100 : 0;
-            })
-            .filter((score) => Number.isFinite(score) && score > 0);
-          const attemptScores = section.attempts
-            .map((attempt) => Number(attempt.score))
-            .filter((score) => Number.isFinite(score) && score > 0);
-          const scores = competencyScores.length ? competencyScores : attemptScores;
-          return scores.length ? scores.reduce((sum, score) => sum + score, 0) / scores.length : null;
-        })(),
+        summaryScore: calculateSummaryScore({ competency: section.competency }),
         hasData: ordered.length > 0 || section.competency.length > 0,
       };
     });

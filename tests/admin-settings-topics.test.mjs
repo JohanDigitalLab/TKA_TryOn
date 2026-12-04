@@ -44,7 +44,13 @@ test("settings last in Master Data; topics extras editor-only; real toolbar and 
   const columns=page.slice(page.indexOf('columns={'),page.indexOf('fields={'));
   for(const name of ['icon','learning_material','learning_material_url']) { assert.doesNotMatch(columns,new RegExp(`"${name}"`)); assert.ok(page.includes(`name: "${name}"`)); }
   assert.doesNotMatch(page,/name: "syllabus"[^\n]*textarea/);
-  const editor=read('src/components/admin/master-rich-text-editor.js');
+  const adapter=read('src/components/admin/master-rich-text-editor.js');
+  assert.match(adapter,/import RichTextEditor from "@\/components\/rich-text-editor"/);
+  assert.match(adapter,/<RichTextEditor \{\.\.\.props\}/);
+  assert.match(adapter,/uploadImage=\{uploadTopicMaterialImage\}/);
+  assert.match(adapter,/supabase.auth.getSession\(\)/);
+  assert.doesNotMatch(adapter,/contentEditable/);
+  const editor=read('src/components/rich-text-editor.js');
   assert.match(editor,/contentEditable/); assert.match(editor,/role="toolbar"/); assert.match(editor,/sanitizeLearningMaterial\(value\)/); assert.match(editor,/clipboardData.getData\("text\/plain"\)/);
   const api=read('src/app/api/admin/topic-icon/route.js');
   assert.match(api,/export const POST = createTopicImageUploadHandler\(\{ requireSuperAdmin, directory: "topic-icons" \}\)/);

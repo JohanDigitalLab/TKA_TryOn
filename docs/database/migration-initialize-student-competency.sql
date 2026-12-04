@@ -93,14 +93,21 @@ GRANT EXECUTE ON FUNCTION public.generate_student_competency(uuid, text) TO auth
 
 CREATE OR REPLACE FUNCTION private.initialize_student_competency()
 RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = pg_catalog AS $$
-DECLARE v_subject text;
+DECLARE
+  v_subject text;
+  v_level text := NULLIF(lower(btrim(NEW.education_level)), '');
 BEGIN
   IF upper(btrim(COALESCE(NEW.account_type, ''))) IS DISTINCT FROM 'STUDENT' THEN
     RETURN NEW;
   END IF;
+  IF v_level IS NULL THEN
+    RETURN NEW;
+  END IF;
   FOR v_subject IN
     SELECT DISTINCT btrim(t.subject_code) FROM public.subject_topics t
+    JOIN public.subjects s ON s.subject_code = t.subject_code
     WHERE NULLIF(btrim(t.subject_code), '') IS NOT NULL
+      AND lower(btrim(s.education_level_id)) = v_level
     ORDER BY 1
   LOOP
     PERFORM private.generate_student_competency(NEW.id, v_subject);

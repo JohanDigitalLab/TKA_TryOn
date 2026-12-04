@@ -107,7 +107,7 @@ AS $$
   SELECT CASE
     WHEN p_score >= 80 THEN 'KUAT'
     WHEN p_score >= 60 THEN 'CUKUP'
-    WHEN p_score > 0 THEN 'KURANG'
+    WHEN p_score >= 0 THEN 'KURANG'
     ELSE 'NA'
   END;
 $$;

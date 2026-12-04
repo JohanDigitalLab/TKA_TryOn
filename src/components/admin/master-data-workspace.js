@@ -1,21 +1,15 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
-import AdminSidebar from "@/components/admin/admin-sidebar";
+import AdminWorkspace, { AdminTableCard, inputClass, labelClass, buttonClass, tableClass, tableHeadClass } from "@/components/admin/admin-workspace";
 import MasterRichTextEditor from "@/components/admin/master-rich-text-editor";
 import TopicIconInput from "@/components/admin/topic-icon-input";
 import { buildMasterPayload } from "@/lib/admin/master-fields.mjs";
 
 const PAGE_SIZE = 25;
 
-const inputClass =
-  "mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-950 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 disabled:bg-slate-100 disabled:text-slate-500";
-const labelClass = "block text-sm font-semibold text-slate-800";
-const buttonClass =
-  "inline-flex min-h-10 items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-bold transition disabled:opacity-60";
 
 function renderCell(row, column) {
   const value = row[column.key];
@@ -224,24 +218,8 @@ export default function MasterDataWorkspace({
   const heading = useMemo(() => title, [title]);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-800 lg:flex">
-      <AdminSidebar active={`Master: ${heading}`} />
-
-      <main className="min-w-0 flex-1">
-        <header className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white px-5 py-4 md:px-8">
-          <div>
-            <p className="text-xs text-slate-400">ADMINISTRATION / MASTER DATA / {heading.toUpperCase()}</p>
-            <h2 className="mt-1 text-xl font-bold">{heading}</h2>
-          </div>
-          <Link
-            href="/admin"
-            className={`${buttonClass} border border-slate-300 bg-white text-slate-700 hover:bg-slate-50`}
-          >
-            ← Dashboard
-          </Link>
-        </header>
-
-        <div className="mx-auto max-w-7xl space-y-5 p-5 md:p-8">
+    <>
+      <AdminWorkspace active={`Master: ${heading}`} title={heading} breadcrumb={`ADMINISTRATION / MASTER DATA / ${heading.toUpperCase()}`}>
           <p className="text-sm text-slate-600">{description}</p>
 
           {error && (
@@ -282,9 +260,9 @@ export default function MasterDataWorkspace({
             </button>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
-            <table className="min-w-full divide-y divide-slate-200 text-sm">
-              <thead className="bg-slate-50 text-left text-xs font-bold uppercase tracking-wide text-slate-500">
+          <AdminTableCard>
+            <table className={tableClass}>
+              <thead className={tableHeadClass}>
                 <tr>
                   {columns.map((column) => (
                     <th
@@ -377,7 +355,7 @@ export default function MasterDataWorkspace({
                 )}
               </tbody>
             </table>
-          </div>
+          </AdminTableCard>
 
           <nav
             aria-label={`Paging ${heading}`}
@@ -412,8 +390,7 @@ export default function MasterDataWorkspace({
               </button>
             </div>
           </nav>
-        </div>
-      </main>
+      </AdminWorkspace>
 
       {modal && (
         <div
@@ -553,6 +530,6 @@ export default function MasterDataWorkspace({
           </section>
         </div>
       )}
-    </div>
+    </>
   );
 }
