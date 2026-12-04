@@ -3,6 +3,7 @@ import { prepareWyogapBank, WYOGAP_BANK_CONTRACT, WYOGAP_PUBLISH_PERMISSIONS } f
 import { prepareWyogapDraft, WYOGAP_DRAFT_CONTRACT } from "../import/wyogap-draft.js";
 import { parseWyogapFull, WYOGAP_CONTRACT, WYOGAP_LIMITS } from "../import/wyogap-full.js";
 import { ApiError, accessResponse, jsonResponse, readBoundedBody, safeErrorResponse } from "./http.mjs";
+import { summarizeWyogapIssues } from "../import/wyogap-issues.js";
 
 export const WYOGAP_SETUP_MESSAGE = "Kontrak staging workbook V1 belum tersedia/cocok. Administrator perlu menelaah dan menerapkan proposal SQL wyogap-staging-v1.proposal.sql, memverifikasi permission/RLS serta menguji capability. Tidak ada data disimpan atau soal diaktifkan.";
 export function createWyogapPost({ requireAdminPermission }) {
@@ -34,7 +35,7 @@ export function createWyogapPost({ requireAdminPermission }) {
           if (mapping.length > 1000 || rights.length > 16000) throw new Error("Metadata terlalu besar.");
           prepared = prepareWyogapBank(result, JSON.parse(mapping), mode, JSON.parse(rights));
         } catch (e) { throw new ApiError(422, e.message); }
-        if (prepared.issues.length) return jsonResponse({ success: false, message: "Validasi gagal; tidak ada data disimpan.", data: { issues: prepared.issues } }, 422);
+        if (prepared.issues.length) return jsonResponse({ success: false, message: "Lengkapi metadata atau perbaiki sumber sesuai ringkasan; tidak ada data disimpan.", data: { issues: prepared.issues, issueGroups: summarizeWyogapIssues(prepared.issues) } }, 422);
         const capability = await access.supabase.rpc("wyogap_bank_capability_v2");
         if (capability.error || capability.data?.contract !== WYOGAP_BANK_CONTRACT || !capability.data?.modes?.includes(mode)) throw new ApiError(409, "Kontrak Bank Wyogap V2 belum tersedia/cocok; belum ada data disimpan.");
         const payload = { ...prepared, confirmation: `IMPORT BANK ${mode}`, source, archive: result, originalBase64: Buffer.from(bytes).toString("base64") };
@@ -54,7 +55,7 @@ export function createWyogapPost({ requireAdminPermission }) {
         if (mappingHeader.length > 1000) throw new ApiError(400, "Mapping terlalu besar.");
         let draft;
         try { draft = prepareWyogapDraft(result, JSON.parse(mappingHeader)); } catch (e) { throw new ApiError(422, e.message); }
-        if (draft.issues.length) return jsonResponse({ success: false, message: "Mapping/validasi DRAFT gagal; tidak ada data disimpan.", data: { issues: draft.issues } }, 422);
+        if (draft.issues.length) return jsonResponse({ success: false, message: "Mapping/validasi DRAFT gagal; tidak ada data disimpan.", data: { issues: draft.issues, issueGroups: summarizeWyogapIssues(draft.issues) } }, 422);
         const capability = await access.supabase.rpc("wyogap_draft_capability");
         if (capability.error || capability.data?.contract !== WYOGAP_DRAFT_CONTRACT || capability.data?.activation !== false) throw new ApiError(409, "Kontrak Bank Soal DRAFT V1 belum tersedia/cocok. Migration harus ditelaah dan diterapkan terpisah; belum ada data disimpan.");
         const payload = { ...draft, source, archive: result, originalBase64: Buffer.from(bytes).toString("base64") };

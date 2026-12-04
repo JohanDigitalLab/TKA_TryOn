@@ -18,10 +18,24 @@ if(!/^http:\/\/127\.0\.0\.1:\d+$/.test(base)||new URL(base).port==='3100'||!outp
  const files=fs.readdirSync(path.join(__dirname,'../storage/wyogap-original')).filter(n=>n.endsWith('.xlsx'));
  for(const [index,name] of files.entries()){await page.locator('input[type=file]').first().setInputFiles(path.join(__dirname,'../storage/wyogap-original',name));const section=page.getByRole('region',{name:'Workbook asli Wyogap'});await section.waitFor();assert.equal(await section.locator(':scope > details').count(),name.includes('smp')?6:7);const button=section.getByRole('button',{name:'Impor ke Bank Soal DRAFT + arsip private',exact:true});assert.equal(await button.isEnabled(),false);
  const maps=[['sd','BI-SD','6'],['sd','MAT-SD','6'],['smp','BI-SMP','9'],['smp','MAT-SMP','9']];const [level,subject,grade]=maps[index];
- await section.getByLabel('Mapping jenjang',{exact:true}).selectOption(level);await section.getByLabel('Mapping mata pelajaran',{exact:true}).selectOption(subject);await section.getByLabel('Mapping kelas',{exact:true}).selectOption(grade);
+ await section.getByText(new RegExp(`${index===3?720:520} soal perlu pelengkapan metadata; 0 kelompok`)).waitFor();
+ assert.equal(await section.locator('pre').count(),0);
+ assert.equal(await section.getByText(/Metadata akademik wajib perlu dilengkapi; bukan kerusakan soal/).count(),1);
+ await section.getByLabel('Mapping mata pelajaran',{exact:true}).selectOption(subject);
+ assert.equal(await section.getByLabel('Mapping jenjang',{exact:true}).inputValue(),level);
+ assert.equal(await section.getByLabel('Mapping kelas',{exact:true}).inputValue(),grade);
+ assert.equal(await section.getByLabel('Mapping kelas',{exact:true}).isDisabled(),true);
  await section.getByText(/Validasi lokal lolos/).waitFor();await section.getByRole('checkbox').check();assert.equal(await button.isEnabled(),true);
- await section.getByLabel('Mapping kelas',{exact:true}).selectOption('12');assert.equal(await button.isEnabled(),false);assert.equal(await section.getByRole('checkbox').isChecked(),false);
- await section.getByLabel('Mapping kelas',{exact:true}).selectOption(grade);await section.getByRole('checkbox').check();
+ await section.getByLabel('Mapping mata pelajaran',{exact:true}).selectOption('');assert.equal(await button.isEnabled(),false);assert.equal(await section.getByRole('checkbox').isChecked(),false);
+ assert.equal(await section.getByLabel('Mapping jenjang',{exact:true}).inputValue(),'');
+ assert.equal(await section.getByLabel('Mapping kelas',{exact:true}).inputValue(),'');
+ await section.getByLabel('Mapping jenjang',{exact:true}).selectOption('sma');
+ assert.equal(await section.getByLabel('Mapping mata pelajaran',{exact:true}).locator('option[value="MAT-SMP"]').count(),0);
+ await section.getByLabel('Mapping jenjang',{exact:true}).selectOption('');
+ await section.getByLabel('Mapping mata pelajaran',{exact:true}).selectOption(subject);await section.getByRole('checkbox').check();
+ const sourceDetails=section.locator(':scope > details').first();await sourceDetails.locator('summary').first().click();
+ const raw=sourceDetails.locator('details').first();await raw.locator('summary').click();await raw.locator('pre').waitFor({state:'attached'});assert.equal(await raw.locator('pre').count(),1);await sourceDetails.locator('summary').first().click();await section.locator('pre').waitFor({state:'detached'});assert.equal(await section.locator('pre').count(),0);
+ assert.equal(await section.evaluate(el=>el.scrollWidth<=el.clientWidth),true,JSON.stringify(await section.evaluate(el=>({width:el.clientWidth,scroll:el.scrollWidth,overflow:[...el.querySelectorAll('*')].filter(c=>c.getBoundingClientRect().right>el.getBoundingClientRect().right).slice(0,12).map(c=>({tag:c.tagName,text:c.textContent.slice(0,90),width:c.getBoundingClientRect().width}))}))));
  if(name===files[0]){const response=page.waitForResponse(r=>r.url().includes('/api/import/wyogap?action=import-bank'));await button.click();assert.equal((await response).status(),409);await section.getByRole('alert').filter({hasText:/Kontrak Bank Wyogap V2/}).waitFor();}
  await section.getByLabel('Mode publikasi Wyogap',{exact:true}).selectOption('PUBLISH_ALL');
  const publish=section.getByRole('button',{name:'Impor dan terbitkan SEMUA soal + arsip private',exact:true});assert.equal(await publish.isEnabled(),false);
