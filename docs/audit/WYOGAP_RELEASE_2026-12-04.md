@@ -27,4 +27,15 @@ Deployment menggunakan snapshot bersih dari commit terpilih, tanpa folder lokal,
 
 Parser membatasi XLSX 10 MiB, tetapi batas request Vercel Functions sekitar 4,5 MB tetap berlaku lebih awal. Arsip JSON hasil parsing juga dapat mencapai batas timeout/payload backend. Belum ada klaim upload besar atau concurrency terverifikasi live; semua pengujian mutasi/concurrency hanya offline. Verifikasi Production dibatasi halaman publik dan penolakan endpoint impor tanpa autentikasi, tanpa workbook.
 
-SHA commit, URL deployment, status dan bukti HTTP final dicatat setelah deployment selesai.
+## Hasil final
+
+- Commit aplikasi terdeploy: `c9929fe3175c492ce40ff8fea626629c691dd79c`.
+- Remote: JohanDigitalLab/TKA_TryOn, branch `integrate/audit-reconstruction-20261204`; push normal berhasil dan SHA remote dikonfirmasi sama. Main tidak diubah.
+- Vercel project: tka-tryon, target **Production**, status **Ready**; deployment ID `dpl_3gJoZmdaYPfR5mDnQ19CUtza3zt6`.
+- Deployment unik: https://tka-tryon-dfl31yn4w-johan-digital-lab.vercel.app
+- Alias Production: https://tka-tryon-champion.vercel.app
+- Snapshot berasal dari commit tersebut, 157 berkas sumber/config/aset, nol workbook. Vercel mengunduh 156 berkas setelah ignore; tidak ada environment lokal, backup atau data workbook diunggah. Build Production Turbopack berhasil.
+- Verifikasi HTTP 2026-12-04 UTC: halaman utama, login, dan admin/import semuanya 200; endpoint Wyogap action preview dan import-bank tanpa autentikasi sama-sama 401 dengan pesan sesi tidak ditemukan. Request impor ber-body kosong, tanpa workbook/data soal.
+- Pemeriksaan read-only database setelah deployment: questions tetap **674**, fingerprint **79 tabel publik identik**, dua tabel privat tetap kosong, RLS/ACL dan penolakan capability tanpa actor kembali lulus.
+- Bukti rinci disimpan lokal tanpa identitas pengguna pada hasil HTTP dan hasil verifikasi database; tidak diunggah ke Vercel.
+- Commit lanjutan catatan hasil ini hanya dokumentasi; tidak mengubah sumber aplikasi yang terdeploy. Tiga laporan cleanup/dependency Production tetap lokal untracked secara sengaja. Semua artefak lokal, env, backup, stash/worktree dan server 3100 dipertahankan.
