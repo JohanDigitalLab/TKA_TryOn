@@ -8,7 +8,9 @@ import Link from "next/link";
 import { getTimeGreeting } from "@/lib/student/greeting.mjs";
 import { buttonClass, Panel } from "@/components/school/portal";
 import SchoolOverview from "@/components/school/overview";
-import { assertSchoolMembership, schoolRpc } from "@/lib/school/rpc-contract.mjs";
+import { watchPortalAccess } from "@/lib/dashboard/portal-access.mjs";
+import { loadSchoolDashboard } from "@/lib/school/dashboard.mjs";
+import SchoolNavigation from "@/components/school/navigation";
 
 export default function SchoolPage() {
   const router = useRouter();
@@ -27,70 +29,24 @@ export default function SchoolPage() {
   const pageSize = 10;
 
   useEffect(() => {
-    let mounted = true;
-
-    async function loadDashboard() {
-      try {
-        const { data: userData, error: userError } =
-          await supabase.auth.getUser();
-        if (userError) throw userError;
-        if (!userData.user) {
-          router.replace("/");
-          return;
-        }
-
-        const { data: profileData, error: profileError } = await supabase
-          .from("profiles")
-          .select("full_name, account_type, school_id")
-          .eq("id", userData.user.id)
-          .maybeSingle();
-        if (profileError) throw profileError;
-        if (!mounted) return;
-
-        setUser(userData.user);
-        setProfile(profileData);
-        const trustedContext = await schoolRpc(supabase, "school_portal_context");
-        if (!mounted) return;
-        setContext(trustedContext);
-        // Managed profiles are legacy read-only, never the class authority.
-        if (profileData?.account_type !== "SCHOOL" || !profileData.school_id) return;
-        assertSchoolMembership(trustedContext, profileData.school_id);
-        const data = await schoolRpc(supabase, "get_school_students");
-        if (data.school.id !== profileData.school_id) throw new Error("SCHOOL_SCOPE_MISMATCH: Sekolah respons tidak cocok dengan pemetaan akun. Hubungi platform.");
-        if (mounted) { setSchool(data.school); setStudents(data.students); }
-        const topicData = await schoolRpc(supabase, "get_school_subject_topics");
-
-        const subjectIds = [
-          ...new Set(
-            topicData.map((item) => item.subject_code).filter(Boolean),
-          ),
-        ];
-        const filteredTopics = topicData.filter((item) =>
-          subjectIds.includes(item.subject_code),
-        );
-        if (mounted) {
-          setSchool(data.school);
-          setStudents(data.students);
-          setTopics(
-            filteredTopics.map((item) => ({
-              ...item,
-              subjectLabel: item.subject_label || item.subject_code,
-            })),
-          );
-          setActiveSubject((current) => current || subjectIds[0] || "");
-        }
-      } catch (err) {
-        if (mounted)
-          setError(err.message || "Dashboard sekolah belum berhasil dimuat.");
-      } finally {
-        if (mounted) setLoading(false);
+    return watchPortalAccess(supabase, state => {
+      if (state.status === "checking") {
+        setLoading(true); setError(""); setUser(null); setProfile(null);
+        setContext(null); setSchool(null); setStudents([]); setTopics([]);
+        setActiveSubject(""); setStudentPage(1);
+      } else if (state.status === "allowed" && state.href) {
+        const data = state.href;
+        setUser(data.user); setProfile(data.profile); setContext(data.context);
+        setSchool(data.school); setStudents(data.students);
+        setTopics(data.topics.map(item => ({ ...item, subjectLabel: item.subject_label || item.subject_code })));
+        setActiveSubject(data.topics[0]?.subject_code || ""); setLoading(false);
+      } else if (state.status === "denied") {
+        router.replace("/");
+      } else if (state.status === "error") {
+        setError("Dashboard sekolah belum berhasil dimuat. Verifikasi email, status akun dan membership, lalu masuk kembali.");
+        setLoading(false);
       }
-    }
-
-    void loadDashboard();
-    return () => {
-      mounted = false;
-    };
+    }, loadSchoolDashboard);
   }, [router]);
 
   async function handleSignOut() {
@@ -146,6 +102,7 @@ export default function SchoolPage() {
       />
 
       <div className="mx-auto max-w-7xl px-5 py-8 lg:px-8">
+        <SchoolNavigation />
         {error && (
           <div
             role="alert"

@@ -5,74 +5,12 @@ import Link from "next/link";
 import { startTransition, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import BrandLogo from "@/components/brand-logo";
 import { supabase } from "@/lib/supabase";
+import { currentVersion, getQuestionText, createEditorData, normalizeEditorPayload, validateEditor } from "@/lib/admin/question-editor.mjs";
+import { listQuery, fetchQuestionDetail } from "@/lib/admin/question-query.mjs";
+import { metadataFailure, saveMetadataRevision } from "@/lib/admin/question-metadata.mjs";
 
 const PAGE_SIZE_OPTIONS = [25, 50, 100];
 const LIST_STATE_KEY = "tka-question-list-state";
-
-const QUESTION_SELECT = `
-  id,
-  question_code,
-  education_level_id,
-  grade,
-  school_type,
-  subject_code,
-  subject_name,
-  subject_category,
-  curriculum_reference,
-  element,
-  material,
-  sub_material,
-  competency,
-  indicator,
-  cognitive_level,
-  difficulty,
-  question_structure,
-  group_order,
-  question_type,
-  question_status,
-  source_type,
-  source_reference,
-  usage_rights,
-  created_at,
-  question_versions!inner (
-    id,
-    version_number,
-    instruction,
-    question_text,
-    explanation,
-    version_status,
-    is_current,
-    created_at,
-    question_stimuli (
-      id,
-      stimulus_code,
-      stimulus_type,
-      title,
-      content_text,
-      file_url,
-      media_description,
-      source_reference,
-      usage_rights,
-      stimulus_status
-    ),
-    question_options (
-      id,
-      option_code,
-      option_text,
-      option_order,
-      is_correct,
-      explanation
-    ),
-    question_category_items (
-      id,
-      item_number,
-      item_text,
-      category_label,
-      correct_category,
-      explanation
-    )
-  )
-`;
 
 const PERMISSIONS = {
   view: "bank_soal.view",
@@ -122,100 +60,6 @@ function statusStyle(status) {
     return "bg-danger-tint text-danger-ink";
 
   return "bg-surface-raised text-ink-secondary";
-}
-
-function currentVersion(question) {
-  const versions = [...(question?.question_versions || [])];
-
-  // The admin workspace reviews the latest revision, not just the published one.
-  return versions.sort((a, b) => b.version_number - a.version_number)[0] || null;
-}
-
-function getQuestionText(question) {
-  return currentVersion(question)?.question_text || "";
-}
-
-function createEditorData(question, version) {
-  const stimulus = version?.question_stimuli || null;
-
-  return {
-    instruction: version?.instruction || "",
-    question_text: version?.question_text || "",
-    explanation: version?.explanation || "",
-
-    stimulus: {
-      enabled: !!stimulus,
-      stimulus_type: stimulus?.stimulus_type || "TEKS",
-      title: stimulus?.title || "",
-      content_text: stimulus?.content_text || "",
-      file_url: stimulus?.file_url || "",
-      media_description: stimulus?.media_description || "",
-      source_reference: stimulus?.source_reference || "",
-      usage_rights: stimulus?.usage_rights || "ORISINAL",
-    },
-
-    options: (version?.question_options || [])
-      .slice()
-      .sort((a, b) => a.option_order - b.option_order)
-      .map((option) => ({
-        option_code: option.option_code || "",
-        option_text: option.option_text || "",
-        is_correct: !!option.is_correct,
-        explanation: option.explanation || "",
-      })),
-
-    category_items: (version?.question_category_items || [])
-      .slice()
-      .sort((a, b) => a.item_number - b.item_number)
-      .map((item) => ({
-        item_text: item.item_text || "",
-        category_label: item.category_label || "BENAR / SALAH",
-        correct_category: item.correct_category || "BENAR",
-        explanation: item.explanation || "",
-      })),
-  };
-}
-
-function normalizeEditorPayload(form, questionType) {
-  return {
-    instruction: form.instruction.trim(),
-    question_text: form.question_text.trim(),
-    explanation: form.explanation.trim(),
-
-    stimulus: form.stimulus.enabled
-      ? {
-          enabled: true,
-          stimulus_type: form.stimulus.stimulus_type,
-          title: form.stimulus.title.trim(),
-          content_text: form.stimulus.content_text.trim(),
-          file_url: form.stimulus.file_url.trim(),
-          media_description: form.stimulus.media_description.trim(),
-          source_reference: form.stimulus.source_reference.trim(),
-          usage_rights: form.stimulus.usage_rights,
-        }
-      : null,
-
-    options:
-      questionType === "PGK_KATEGORI"
-        ? []
-        : form.options.map((option, index) => ({
-            option_code:
-              option.option_code.trim() || String.fromCharCode(65 + index),
-            option_text: option.option_text.trim(),
-            is_correct: !!option.is_correct,
-            explanation: option.explanation.trim(),
-          })),
-
-    category_items:
-      questionType === "PGK_KATEGORI"
-        ? form.category_items.map((item) => ({
-            item_text: item.item_text.trim(),
-            category_label: item.category_label.trim() || "BENAR / SALAH",
-            correct_category: item.correct_category,
-            explanation: item.explanation.trim(),
-          }))
-        : [],
-  };
 }
 
 export default function QuestionsWorkspace({ questionId = null }) {
@@ -303,6 +147,9 @@ export default function QuestionsWorkspace({ questionId = null }) {
   const [workflowNotes, setWorkflowNotes] = useState("");
   const [workflowBusy, setWorkflowBusy] = useState(false);
   const [workflowMessage, setWorkflowMessage] = useState("");
+  const editorBaseVersion = useRef(null);
+  const editorInFlight = useRef(false);
+  const archiveLoad = useRef(null);
   const archiveDialog = useRef(null);
   const archiveInFlight = useRef(false);
   const [archiveTarget, setArchiveTarget] = useState(null);
@@ -412,6 +259,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
     } = supabase.auth.onAuthStateChange((_event, newSession) => {
       if (!alive) return;
 
+      archiveLoad.current?.abort();
       setAuthReady(false);
       setSession(newSession);
       setSelectedQuestion(null);
@@ -443,6 +291,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
     });
 
     return () => {
+      archiveLoad.current?.abort();
       alive = false;
       subscription.unsubscribe();
     };
@@ -511,30 +360,14 @@ export default function QuestionsWorkspace({ questionId = null }) {
 
     try {
       if (detailOnly) {
-        if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(questionId)) {
-          setSelectedQuestion(null);
-          setError("ID soal tidak valid.");
-          return;
-        }
-        let detailQuery = supabase.from("questions")
-          .select(QUESTION_SELECT).eq("id", questionId);
-        if (signal) detailQuery = detailQuery.abortSignal(signal);
-        const { data, error: detailError } = await detailQuery.maybeSingle();
+        const data = await fetchQuestionDetail(supabase, questionId, signal);
         if (signal?.aborted) return;
-        if (detailError) throw detailError;
         setSelectedQuestion(data || null);
         if (!data) setError("Soal tidak ditemukan atau tidak dapat diakses.");
         else if (!currentVersion(data)) setError("Versi soal belum tersedia.");
         return;
       }
-      const from = page * pageSize;
-      const to = from + pageSize - 1;
-
-      let query = supabase
-        .from("questions")
-        .select(QUESTION_SELECT, { count: "exact" })
-        .order("created_at", { ascending: false })
-        .range(from, to);
+      let query = listQuery(supabase, page, pageSize);
 
       if (filterLevel !== "ALL") {
         query = query.eq("education_level_id", filterLevel);
@@ -571,20 +404,12 @@ export default function QuestionsWorkspace({ questionId = null }) {
         requestAnimationFrame(() => window.scrollTo({ top: scrollY, behavior: "instant" }));
       }
 
-      setSelectedQuestion((previous) => {
-        if (!previous) return null;
-
-        return (
-          (data || []).find((item) => item.id === previous.id) || null
-        );
-      });
+      // List rows are summaries, never hydrate the editor from them.
+      setSelectedQuestion(null);
     } catch (err) {
       if (!signal?.aborted) {
         if (detailOnly) setSelectedQuestion(null);
-        setError(
-          err.message ||
-            "Bank soal belum berhasil dimuat. Periksa akses database dan relasi tabel."
-        );
+        setError(metadataFailure(err));
       }
     } finally {
       if (!signal?.aborted) setLoading(false);
@@ -656,8 +481,6 @@ export default function QuestionsWorkspace({ questionId = null }) {
     if (!keyword) return questions;
 
     return questions.filter((question) => {
-      const version = currentVersion(question);
-
       const searchable = [
         question.question_code,
         question.subject_name,
@@ -665,7 +488,8 @@ export default function QuestionsWorkspace({ questionId = null }) {
         question.material,
         question.sub_material,
         question.indicator,
-        version?.question_text,
+        question.theme,
+        question.topic,
       ]
         .filter(Boolean)
         .join(" ")
@@ -692,6 +516,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
       return;
     }
 
+    editorBaseVersion.current = selectedVersion.id;
     setEditorForm(
       createEditorData(selectedQuestion, selectedVersion)
     );
@@ -789,78 +614,22 @@ export default function QuestionsWorkspace({ questionId = null }) {
     }));
   }
 
-  function validateEditor() {
-    if (!editorForm.question_text.trim()) {
-      return "Teks pertanyaan wajib diisi.";
-    }
-
-    if (selectedQuestion.question_type === "PG_TUNGGAL") {
-      if (editorForm.options.length < 2) {
-        return "Pilihan Ganda harus memiliki minimal dua opsi.";
-      }
-
-      const correct = editorForm.options.filter(
-        (option) => option.is_correct
-      ).length;
-
-      if (correct !== 1) {
-        return "Pilihan Ganda harus memiliki tepat satu kunci jawaban.";
-      }
-    }
-
-    if (selectedQuestion.question_type === "PGK_MA") {
-      if (editorForm.options.length < 2) {
-        return "PG Kompleks harus memiliki minimal dua opsi.";
-      }
-
-      const correct = editorForm.options.filter(
-        (option) => option.is_correct
-      ).length;
-
-      if (correct < 1) {
-        return "PG Kompleks harus memiliki minimal satu kunci jawaban.";
-      }
-    }
-
-    if (selectedQuestion.question_type === "PGK_KATEGORI") {
-      if (editorForm.category_items.length < 2) {
-        return "PG Kategori harus memiliki minimal dua pernyataan.";
-      }
-
-      if (
-        editorForm.category_items.some(
-          (item) => !item.item_text.trim()
-        )
-      ) {
-        return "Semua pernyataan kategori wajib diisi.";
-      }
-    }
-
-    if (
-      selectedQuestion.question_type !== "PGK_KATEGORI" &&
-      editorForm.options.some((option) => !option.option_text.trim())
-    ) {
-      return "Semua teks pilihan jawaban wajib diisi.";
-    }
-
-    return "";
-  }
-
   async function saveEditor() {
-    if (!selectedQuestion || !editorForm) return;
+    if (!selectedQuestion || !editorForm || editorInFlight.current) return;
 
     if (!can(PERMISSIONS.edit)) {
       setEditorError("Akun ini tidak memiliki permission bank_soal.edit.");
       return;
     }
 
-    const validationError = validateEditor();
+    const validationError = validateEditor(editorForm, selectedQuestion.question_type);
 
     if (validationError) {
       setEditorError(validationError);
       return;
     }
 
+    editorInFlight.current = true;
     setEditorSaving(true);
     setEditorError("");
     setEditorSuccess("");
@@ -871,15 +640,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
         selectedQuestion.question_type
       );
 
-      const { error: saveError } = await supabase.rpc(
-        "save_question_revision",
-        {
-          p_question_id: selectedQuestion.id,
-          p_payload: payload,
-        }
-      );
-
-      if (saveError) throw saveError;
+      await saveMetadataRevision(supabase, selectedQuestion.id, editorBaseVersion.current, payload);
 
       setEditorSuccess(
         "Revisi soal berhasil disimpan dan menunggu telaah."
@@ -891,16 +652,30 @@ export default function QuestionsWorkspace({ questionId = null }) {
       await loadQuestions();
     } catch (err) {
       setEditorError(
-        err.message || "Gagal menyimpan revisi soal."
+        metadataFailure(err)
       );
     } finally {
+      editorInFlight.current = false;
       setEditorSaving(false);
     }
   }
 
-  function openArchive(question) {
+  async function openArchive(question) {
     if (!can(PERMISSIONS.archive) || question.question_status === "ARCHIVED" || archiveInFlight.current) return;
-    setArchiveTarget(question);
+    archiveLoad.current?.abort();
+    const controller = new AbortController();
+    archiveLoad.current = controller;
+    setArchiveBusy(true);
+    try {
+      const detail = await fetchQuestionDetail(supabase, question.id, controller.signal);
+      if (controller.signal.aborted) return;
+      setArchiveTarget(detail);
+    } catch (err) {
+      if (!controller.signal.aborted) setError(metadataFailure(err));
+      return;
+    } finally {
+      setArchiveBusy(false);
+    }
     setArchiveReason("");
     setArchiveError("");
     setArchiveMessage("");
@@ -1232,9 +1007,9 @@ export default function QuestionsWorkspace({ questionId = null }) {
             <input
               type="text"
               value={search}
-              onChange={(event) => { setSearch(event.target.value); setPage(0); }}
+              onChange={(event) => { setSearch(event.target.value); }}
               aria-label="Cari soal pada halaman ini"
-              placeholder="Cari di halaman ini: kode, isi, materi..."
+              placeholder="Cari metadata halaman ini: kode, tema, materi..."
               className="w-full rounded-lg border border-line-strong px-4 py-3 text-sm outline-none focus:border-accent"
             />
 
@@ -1577,7 +1352,11 @@ export default function QuestionsWorkspace({ questionId = null }) {
             <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
               {[
                 ["Materi", selectedQuestion.material],
-                ["Topik", selectedQuestion.sub_material],
+                ["Submateri", selectedQuestion.sub_material],
+                ["Tema", selectedQuestion.theme],
+                ["Topik", selectedQuestion.topic],
+                ["Petunjuk", selectedVersion.clue],
+                ["Estimasi waktu", selectedVersion.estimate_minutes == null ? "—" : `${selectedVersion.estimate_minutes} menit`],
                 ["Status", selectedQuestion.question_status],
               ].map(([label, value]) => (
                 <div
@@ -1860,6 +1639,21 @@ export default function QuestionsWorkspace({ questionId = null }) {
                   </div>
                 )}
 
+                <p className="mt-4 text-sm text-warning-ink">Tema/topik adalah metadata induk dan berubah saat revisi disimpan, sebelum telaah. Petunjuk dan estimasi mengikuti versi baru. Penyimpanan memerlukan kontrak metadata backend yang telah diverifikasi.</p>
+                <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                  {[["theme", "Tema"], ["topic", "Topik"], ["clue", "Petunjuk"]].map(([field, label]) => (
+                    <label key={field} className="text-sm font-semibold text-ink-body">{label}
+                      <textarea rows={field === "clue" ? 3 : 1} value={editorForm[field]} disabled={editorSaving}
+                        onChange={(event) => updateEditorField(field, event.target.value)}
+                        className="mt-2 w-full rounded-lg border border-line-strong bg-surface p-3 font-normal" />
+                    </label>
+                  ))}
+                  <label className="text-sm font-semibold text-ink-body">Estimasi waktu (menit)
+                    <input type="number" min="1" max="180" step="1" required value={editorForm.estimate_minutes} disabled={editorSaving}
+                      onChange={(event) => updateEditorField("estimate_minutes", event.target.value)}
+                      className="mt-2 w-full rounded-lg border border-line-strong bg-surface p-3 font-normal" />
+                  </label>
+                </div>
                 {/* INSTRUKSI */}
 
                 <label className="mt-5 block text-sm font-semibold text-ink-body">

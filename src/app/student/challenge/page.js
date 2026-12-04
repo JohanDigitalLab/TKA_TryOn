@@ -6,9 +6,10 @@ import { useRouter, useSearchParams } from "next/navigation";
 import BrandLogo from "@/components/brand-logo";
 import { formatTime, getExamConfig, normalizeSubjects, normalizeGrade, normalizeType, normalizePayload, hasAnswer, getTypeLabel, getCategoryOptions, getSimulationResults } from "@/lib/student/exam";
 import { supabase } from "@/lib/supabase";
-import { studentAttemptRequest, studentAttemptQuestions, attemptRemainingSeconds } from "@/lib/student/rpc-contract.mjs";
+import { studentAttemptRequest, studentAttemptQuestions, studentAnswerPayload, attemptRemainingSeconds } from "@/lib/student/rpc-contract.mjs";
 import { schoolRpc } from "@/lib/school/rpc-contract.mjs";
 import { requireAdvanced } from "@/lib/school/advanced.mjs";
+import { getSubjectSessionConflict, getSubjectSessionError } from "@/lib/student/subject-session.mjs";
 
 // =====================================================
 // HELPER
@@ -29,6 +30,7 @@ function ChallengeContent() {
   const [saving, setSaving] = useState(false);
   const [saveStatus, setSaveStatus] = useState("idle");
   const [error, setError] = useState("");
+  const [sessionConflict, setSessionConflict] = useState(null);
 
   const [questions, setQuestions] = useState([]);
   const [attemptId, setAttemptId] = useState(null);
@@ -64,6 +66,7 @@ function ChallengeContent() {
   const finishingRef = useRef(false);
   const answersRef = useRef({});
   const pendingSavesRef = useRef(new Map());
+  const failedSavesRef = useRef(new Set());
   const confirmDialogRef = useRef(null);
 
   useEffect(() => {
@@ -96,6 +99,7 @@ function ChallengeContent() {
     startedRef.current = true;
     setLoading(true);
     setError("");
+    setSessionConflict(null);
 
     try {
       const { data: sessionData, error: sessionError } =
@@ -144,6 +148,11 @@ function ChallengeContent() {
       const { data, error: rpcError } = await supabase.rpc(request.name, request.args);
 
       if (rpcError) throw rpcError;
+      const conflict = getSubjectSessionConflict(data);
+      if (conflict) {
+        setSessionConflict(conflict);
+        throw new Error(conflict.message);
+      }
 
       if (
         !data?.attempt_id ||
@@ -189,7 +198,7 @@ function ChallengeContent() {
       if (data.answers && typeof data.answers === "object") {
         Object.entries(data.answers).forEach(([questionId, payload]) => {
           if (initialAnswers[questionId]) {
-            initialAnswers[questionId] = normalizePayload(payload);
+            initialAnswers[questionId] = normalizePayload(studentAnswerPayload(payload));
           }
         });
       }
@@ -206,7 +215,7 @@ function ChallengeContent() {
       }
     } catch (err) {
       startedRef.current = false;
-      setError(err?.message?.includes("LEARNING_PACKAGE_EXPIRED") ? "Batas waktu paket sudah berakhir. Sesi yang sudah dimulai tetap dapat dilanjutkan dari riwayat." : err?.message || "Ujian gagal dimulai.");
+      setError(err?.message?.includes("LEARNING_PACKAGE_EXPIRED") ? "Batas waktu paket sudah berakhir. Sesi yang sudah dimulai tetap dapat dilanjutkan dari riwayat." : getSubjectSessionError(err, "Ujian gagal dimulai."));
     } finally {
       setLoading(false);
     }
@@ -248,9 +257,11 @@ function ChallengeContent() {
           );
 
           if (saveError) throw saveError;
-          setSaveStatus("saved");
+          failedSavesRef.current.delete(questionId);
+          setSaveStatus(failedSavesRef.current.size ? "error" : "saved");
         })
         .catch((err) => {
+          failedSavesRef.current.add(questionId);
           setSaveStatus("error");
           setError(
             `Jawaban belum berhasil disimpan: ${
@@ -442,6 +453,7 @@ function ChallengeContent() {
       // Pastikan semua jawaban yang sedang dikirim selesai
       // sebelum database menerima perintah submit.
       await Promise.all([...pendingSavesRef.current.values()]);
+      if (failedSavesRef.current.size) throw new Error("Ada jawaban yang belum tersimpan. Pilih kembali jawaban pada soal yang gagal untuk menyimpan ulang sebelum submit; jangan muat ulang halaman.");
 
       const { data, error: submitError } = await supabase.rpc(
         "submit_exam_attempt",
@@ -501,6 +513,7 @@ function ChallengeContent() {
     setIsFinishing(false);
     answersRef.current = {};
     pendingSavesRef.current.clear();
+    failedSavesRef.current.clear();
 
     setLoading(true);
     setSaving(false);
@@ -725,6 +738,7 @@ function ChallengeContent() {
 
           <p className="mt-3 rounded-lg bg-danger-soft p-4 text-sm leading-6 text-danger-ink">
             {error}
+            {sessionConflict?.href && <a className="mt-3 block font-bold underline" href={sessionConflict.href}>Buka sesi agenda asal</a>}
           </p>
 
           <p className="mt-3 text-sm text-ink-muted">

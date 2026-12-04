@@ -130,12 +130,12 @@ test("NULL exercise time is untimed, while real zero/negative time expires", () 
 
 test("frontend uses adapters, preserves cache before rejection, and has no obsolete start/history calls", async () => {
   const [dashboard, results, challenge, missions, adapter] = await Promise.all([
-    read("src/app/student/page.js"), read("src/app/student/results/page.js"),
+    read("src/lib/student/dashboard.mjs"), read("src/app/student/results/page.js"),
     read("src/app/student/challenge/page.js"), read("src/app/student/missions/page.js"),
     read("src/lib/student/rpc-contract.mjs"),
   ]);
   assert.doesNotMatch(dashboard + results + challenge, /["'](?:get_student_dashboard_history|get_student_exam_history|start_learning_attempt|x+start_\w+)["']/);
-  assert.match(dashboard, /normalizeStudentHistory\(historyData\)/);
+  assert.match(dashboard, /normalizeStudentHistory\(data\)/);
   assert.match(results, /studentResultSessions\(history\)/);
   assert.match(challenge, /studentAttemptRequest\(\{ assignmentId, scheduledId, resumeAttemptId, config: currentConfig \}\)/);
   assert.ok(challenge.indexOf("studentAttemptRequest({") < challenge.indexOf('sessionStorage.setItem("tryon-exam-config"'));

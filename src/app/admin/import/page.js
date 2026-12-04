@@ -4,8 +4,11 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import BrandLogo from "@/components/brand-logo";
-import { readSpreadsheet, parseSheet, readCsvRows } from "@/lib/import/spreadsheet";
-import { validateWorkbook } from "@/lib/import/tqbs";
+import { readSpreadsheet, readCsvRows } from "@/lib/import/spreadsheet";
+import { parseTqbsWorkbook, tqbsWorkbookMatrices } from "@/lib/import/tqbs-workbook";
+import TqbsPreview from "@/components/admin/tqbs-preview";
+import WyogapPreview from "@/components/admin/wyogap-preview";
+import { readWyogapWorkbook, isWyogapWorkbook, analyzeWyogapWorkbook } from "@/lib/import/wyogap-full";
 import { supabase } from "@/lib/supabase";
 import { isV81Workbook, parseV81Workbook } from "@/lib/import/v81";
 
@@ -23,15 +26,6 @@ const ACCEPTED_SPREADSHEETS = [
   "xlsx", "xls", "csv",
 ];
 
-const REQUIRED_SHEETS = [
-  "PETUNJUK",
-  "MATA_PELAJARAN",
-  "STIMULUS",
-  "SOAL",
-  "RESPON_KUNCI",
-];
-
-const OPERATIONAL_SHEETS = REQUIRED_SHEETS.slice(1);
 const PAGE_SIZE = 10;
 
 const clean = (value) => String(value ?? "").trim();
@@ -157,6 +151,7 @@ export default function ImportCenterPage() {
 
   const [documentResult, setDocumentResult] = useState(null);
   const [workbookResult, setWorkbookResult] = useState(null);
+  const [wyogapResult, setWyogapResult] = useState(null);
   const [questions, setQuestions] = useState([]);
   const [duplicateMode, setDuplicateMode] = useState("skip");
   const [databasePreview, setDatabasePreview] = useState(null);
@@ -262,6 +257,7 @@ export default function ImportCenterPage() {
     setFileInfo(null);
     setDocumentResult(null);
     setWorkbookResult(null);
+    setWyogapResult(null);
     setDatabasePreview(null);
     setDuplicateMode("skip");
     setSavedBatch(null);
@@ -340,6 +336,13 @@ export default function ImportCenterPage() {
     }
     const buffer = await selectedFile.arrayBuffer();
 
+    // XLSX preflight happens before any XML decompression, including legacy detection.
+    const fullWorkbook = extension === "xlsx" ? readWyogapWorkbook(buffer) : null;
+    if (fullWorkbook && isWyogapWorkbook(fullWorkbook)) {
+      setWyogapResult(analyzeWyogapWorkbook(fullWorkbook, selectedFile.name));
+      setNotice("Workbook asli terbaca lengkap. Semua sheet dan kolom dipertahankan; periksa pemetaan staging sebelum mengimpor.");
+      return;
+    }
     const workbook = readSpreadsheet(buffer);
 
     if (extension === "csv") {
@@ -369,55 +372,8 @@ export default function ImportCenterPage() {
       return;
     }
 
-    const parsed = {};
-
-    REQUIRED_SHEETS.forEach((name) => {
-      parsed[name] = parseSheet(workbook, name);
-    });
-
-    const missing = REQUIRED_SHEETS.filter(
-      (name) => !parsed[name].exists
-    );
-
-    if (missing.length) {
-      throw new Error(
-        `Sheet wajib tidak ditemukan: ${missing.join(", ")}. Untuk workbook non-TQBS, gunakan proses konversi dokumen.`
-      );
-    }
-
-    const issues = validateWorkbook(parsed);
-
-    const counts = {
-      ERROR: issues.filter((item) => item.severity === "ERROR").length,
-      WARNING: issues.filter((item) => item.severity === "WARNING").length,
-    };
-
-    const invalidQuestionRows = new Set(
-      issues
-        .filter((item) =>
-          item.severity === "ERROR" && item.sheet === "SOAL"
-        )
-        .map((item) => item.row)
-    );
-
-    counts.VALID = Math.max(
-      0,
-      parsed.SOAL.rows.length - invalidQuestionRows.size
-    );
-
-    const totalRows = OPERATIONAL_SHEETS.reduce(
-      (sum, name) => sum + parsed[name].rows.length,
-      0
-    );
-
-    setWorkbookResult({
-      fileName: selectedFile.name,
-      parsed,
-      issues,
-      counts,
-      totalRows,
-      questionCount: parsed.SOAL.rows.length,
-    });
+    const result = parseTqbsWorkbook(workbook, selectedFile.name);
+    setWorkbookResult({ ...result, sourceMatrices: tqbsWorkbookMatrices(workbook) });
 
     setNotice(
       "Workbook TQBS berhasil dibaca dan divalidasi. Periksa hasilnya sebelum melanjutkan."
@@ -1354,6 +1310,8 @@ export default function ImportCenterPage() {
           </section>
         )}
 
+        {wyogapResult && <WyogapPreview key={`${wyogapResult.fileName}-${session?.user?.id}`} result={wyogapResult} file={file} token={session?.access_token} />}
+
         {/* HASIL WORKBOOK TQBS */}
 
         {workbookResult && (
@@ -1390,6 +1348,10 @@ export default function ImportCenterPage() {
                 </div>
               ))}
             </div>
+
+            {workbookResult.format === "TQBS_STANDARD" && (
+              <TqbsPreview key={`${workbookResult.fileName}-${session?.user?.id}`} result={workbookResult} token={session?.access_token} />
+            )}
 
             {workbookResult.format === "TRYON_V8_1" && (
               <div className="space-y-4 text-sm text-ink-body">

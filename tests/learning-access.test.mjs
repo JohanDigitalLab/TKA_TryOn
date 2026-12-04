@@ -50,7 +50,7 @@ test("soal aktif tidak membocorkan kunci dan latihan untimed tidak menjadi timer
 
 test("akses tanpa kuota trial mempertahankan harga dan tautan registrasi sesuai produk", async () => {
   const [status, subscription, landing, migration] = await Promise.all([
-    read("src/components/learning-access.js"), read("src/app/subscription/page.js"),
+    read("src/components/learning-access.js"), read("src/components/student/subscription-plans.js"),
     read("src/app/page.js"), read("docs/database/migration-stage-9-unrestricted-learning.sql"),
   ]);
   assert.match(status, /tanpa batas percobaan/);

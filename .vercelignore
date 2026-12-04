@@ -1,0 +1,12 @@
+.git
+.local
+.env*
+.vercel
+node_modules
+.next
+storage
+tests
+scripts
+docs
+coverage
+*.log

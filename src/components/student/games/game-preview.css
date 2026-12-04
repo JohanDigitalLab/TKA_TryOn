@@ -1,0 +1,12 @@
+/* All game colors derive from the owner's centralized light/dark tokens. */
+.game-preview { --game-floor: var(--surface-raised); --game-hero: var(--accent-ink); --game-boss: var(--secondary-ink); color: var(--ink); }
+.game-scene { min-height: 18rem; border: 1px solid var(--line); border-radius: 1.5rem; padding: 1.5rem; overflow: hidden; background: radial-gradient(ellipse at top, var(--accent-soft), var(--surface)); }
+.game-arena { display: flex; align-items: end; justify-content: space-around; border-bottom: 1rem solid var(--game-floor); }
+.game-fighter { width: min(36%, 12rem); height: 16rem; color: var(--game-hero); }
+.game-fighter-boss { color: var(--game-boss); transform: scaleX(-1); }
+.game-islands { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-around; gap: 2rem; }
+.game-island { display: grid; place-items: center; width: 8rem; height: 8rem; border-radius: 45%; border: .5rem solid var(--accent-line); background: var(--success-soft); color: var(--success-ink); box-shadow: 0 1rem 0 var(--game-floor); }
+.game-island:nth-child(2) { transform: translateY(1.5rem); }
+.game-pet-room { text-align: center; background: radial-gradient(ellipse at bottom, var(--secondary-soft), var(--surface)); }
+.game-pet { width: 13rem; height: 13rem; margin: auto; color: var(--secondary-ink); }
+.game-caption { color: var(--ink-muted); text-align: center; margin-top: 1.5rem; }

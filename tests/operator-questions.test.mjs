@@ -19,7 +19,7 @@ test('Bank Soal memuat izin moderasi dan publikasi serta mengirim versi eksplisi
  assert.match(ui,/Object.values\(PERMISSIONS\)/);
  assert.match(ui,/p_version_id: version.id/);
  assert.match(ui,/review_question_version/);
- assert.match(ui,/b.version_number - a.version_number/);
+ assert.match(await read('src/lib/admin/question-editor.mjs'),/b.version_number - a.version_number/);
 });
 
 test('workflow server mewajibkan izin, versi terbaru, telaah dan persetujuan terpisah',async()=>{

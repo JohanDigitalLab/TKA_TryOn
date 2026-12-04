@@ -1,0 +1,81 @@
+[
+  {
+    "ref": "b86823f",
+    "path": "src/app/admin/master/education-levels/page.js",
+    "blob": "1036b26f72a6019e3e7976c1090de90d077dfb0f",
+    "destination": "src/app/admin/master/education-levels/page.js"
+  },
+  {
+    "ref": "b86823f",
+    "path": "src/app/admin/master/school-types/page.js",
+    "blob": "15420e461ff7d1eb1a9be502e831e243d5c2086c",
+    "destination": "src/app/admin/master/school-types/page.js"
+  },
+  {
+    "ref": "b86823f",
+    "path": "src/app/admin/master/schools/page.js",
+    "blob": "b15fed05c525697c6adfa4ac4697e1f2bd3313b4",
+    "destination": "src/app/admin/master/schools/page.js"
+  },
+  {
+    "ref": "b86823f",
+    "path": "src/app/admin/master/subjects/page.js",
+    "blob": "d5e7fe2a376fcad415f3eaa00effadd2d1b32fff",
+    "destination": "src/app/admin/master/subjects/page.js"
+  },
+  {
+    "ref": "b86823f",
+    "path": "src/app/admin/master/topics/page.js",
+    "blob": "1a7c9ae2f83ccf93304632e1e82719b764902ef3",
+    "destination": "src/app/admin/master/topics/page.js"
+  },
+  {
+    "ref": "b86823f",
+    "path": "src/app/admin/master/users/page.js",
+    "blob": "9adf62f03dbef8d536d38dfebcfa536e0845bd1d",
+    "destination": "src/app/admin/master/users/page.js"
+  },
+  {
+    "ref": "9edb3e2",
+    "path": "src/lib/admin/platform-settings.mjs",
+    "blob": "0975b42fee4fdba60cf6d89bbaa3634d5eb91d37",
+    "destination": "src/lib/admin/platform-settings.mjs"
+  },
+  {
+    "ref": "9edb3e2",
+    "path": "docs/database/migration-admin-platform-settings.sql",
+    "blob": "dabe38279aa55b59b0ae9f071d4501632f7890fd",
+    "destination": "docs/database/contracts/admin-platform-settings.owner.reference.sql"
+  },
+  {
+    "ref": "b86823f",
+    "path": "docs/database/migration-admin-master-data.sql",
+    "blob": "8806fc65a95f94473c7293f6cf07b9ea81be8081",
+    "destination": "docs/database/contracts/admin-master-data.baseline.UNSAFE.reference.sql"
+  },
+  {
+    "ref": "b86823f",
+    "path": "src/components/admin/admin-sidebar.js",
+    "blob": "3e0082a4b69ff27106cd214cbb40c65a7b48727c",
+    "destination": null
+  },
+  {
+    "ref": "b86823f",
+    "path": "src/components/admin/master-data-workspace.js",
+    "blob": "2ba785cfc96fe1b80f0e2dd1eefe8d8b21d68cb8",
+    "destination": null
+  },
+  {
+    "ref": "9edb3e2",
+    "path": "src/app/admin/settings/page.js",
+    "blob": "b322bb57ee9553ffd895e780fec76552f1f82f71",
+    "destination": null
+  },
+  {
+    "ref": "9edb3e2254587f4539508ee0186264d5a027231a",
+    "path": "tests/platform-settings.test.mjs",
+    "blob": "4cf26274cb5186e2006a3b38eaea16f11533255b",
+    "destination": "tests/admin-settings-sql.test.mjs",
+    "adaptation": "First two owner tests; required local in-memory engine, reference SQL path; historical navigation regex omitted"
+  }
+]

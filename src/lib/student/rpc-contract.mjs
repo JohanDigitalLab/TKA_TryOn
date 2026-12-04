@@ -146,6 +146,15 @@ export function studentStartConfig({ subjects, subjectCode, attemptType, questio
   return config;
 }
 
+// Nested answer payloads must also be projected, never passed through from RPC.
+export function studentAnswerPayload(payload) {
+  if (!record(payload)) return undefined;
+  const result = {};
+  if (Array.isArray(payload.option_codes)) result.option_codes = payload.option_codes.filter(value => typeof value === "string");
+  if (record(payload.category_answers)) result.category_answers = Object.fromEntries(Object.entries(payload.category_answers).filter(([key, value]) => /^\d+$/.test(key) && typeof value === "string"));
+  return result;
+}
+
 // Allowlist only active-question fields. Keys/explanations belong exclusively to post-submit review.
 export function studentAttemptQuestions(data) {
   if (!record(data) || !data.attempt_id || !Array.isArray(data.questions) || !data.questions.length) {
@@ -156,11 +165,12 @@ export function studentAttemptQuestions(data) {
     subject: data.subject_name || data.subject, type: item.question_type,
     question: item.question_text, instruction: item.instruction,
     stimulus: item.stimulus?.content_text || item.stimulus?.title || "",
-    answer_payload: item.answer_payload,
+    answer_payload: studentAnswerPayload(item.answer_payload),
     options: (item.options || []).map((option) => ({ code: option.option_code, text: option.option_text })),
     category_items: (item.category_items || []).map((category) => ({
       item_number: category.item_number, item_text: category.item_text,
-      category_label: category.category_label, category_options: category.category_options,
+      category_label: category.category_label,
+      category_options: Array.isArray(category.category_options) ? category.category_options.filter(value => typeof value === "string") : undefined,
     })),
   }));
 }

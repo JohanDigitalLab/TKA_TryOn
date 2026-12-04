@@ -66,8 +66,8 @@ export default function SchoolPage() {
 
   if (loading) {
     return (
-      <main className="grid min-h-screen place-items-center bg-slate-50">
-        <p className="font-semibold text-slate-600">
+      <main className="grid min-h-screen place-items-center bg-background">
+        <p className="font-semibold text-ink-secondary">
           Memuat dashboard sekolah…
         </p>
       </main>
@@ -78,7 +78,7 @@ export default function SchoolPage() {
     profile?.full_name || user?.email?.split("@")[0] || "Sekolah";
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-background text-ink-body">
       <PortalHeader
         displayName={displayName}
         signingOut={signingOut}
@@ -90,7 +90,7 @@ export default function SchoolPage() {
           <div
             role="alert"
             aria-live="assertive"
-            className="mb-6 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800"
+            className="mb-6 rounded-xl border border-warning-line bg-warning-soft p-4 text-sm text-warning-ink"
           >
             {error}
           </div>
@@ -208,7 +208,7 @@ function SchoolDashboard({ userId, profile }) {
       {error && (
         <p
           role="alert"
-          className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-amber-800"
+          className="rounded-xl border border-warning-line bg-warning-soft p-4 text-warning-ink"
         >
           {error}
         </p>
@@ -216,12 +216,12 @@ function SchoolDashboard({ userId, profile }) {
       {school && (
         <>
           <section id="greeting" className="mb-10 scroll-mt-28">
-            <h2 className="text-2xl font-extrabold tracking-tight text-slate-950 sm:text-3xl">
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
               {greeting}, {profile?.full_name || "Sekolah"} 👋
             </h2>
             <p
               id="quote"
-              className="mt-2 text-sm leading-6 text-slate-600 sm:text-base"
+              className="mt-2 text-sm leading-6 text-ink-secondary sm:text-base"
             >
               {school.name} - {school.city || "-"} - {school.province || "-"}
             </p>
@@ -252,14 +252,14 @@ function SchoolDashboard({ userId, profile }) {
             <div className="mb-5 flex flex-wrap items-center gap-3">
               <h2
                 id="label-riwayat"
-                className="text-2xl font-extrabold tracking-tight text-slate-950"
+                className="text-2xl font-extrabold tracking-tight text-ink"
               >
                 Daftar Siswa
               </h2>
             </div>
-            <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <div className="overflow-x-auto rounded-2xl border border-line bg-surface shadow-sm">
               <table id="student-list" className="min-w-full text-left text-sm">
-                <thead className="border-y border-slate-200 bg-slate-50 text-slate-500">
+                <thead className="border-y border-line bg-background text-ink-muted">
                   <tr>
                     <th scope="col" className="px-4 py-3">
                       #
@@ -275,7 +275,7 @@ function SchoolDashboard({ userId, profile }) {
                     </th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-100">
+                <tbody className="divide-y divide-line-subtle">
                   {visibleStudents.length ? (
                     visibleStudents.map((student, index) => (
                       <tr key={student.id}>
@@ -293,7 +293,7 @@ function SchoolDashboard({ userId, profile }) {
                                 <button
                                   key={action}
                                   type="button"
-                                  className="whitespace-nowrap rounded-lg border border-blue-200 px-3 py-2 font-bold text-blue-700 hover:bg-blue-50"
+                                  className="whitespace-nowrap rounded-lg border border-accent-line px-3 py-2 font-bold text-accent-ink hover:bg-accent-soft"
                                   onClick={() =>
                                     setSelected({ student, action })
                                   }
@@ -310,7 +310,7 @@ function SchoolDashboard({ userId, profile }) {
                     <tr>
                       <td
                         colSpan="4"
-                        className="px-4 py-8 text-center text-slate-500"
+                        className="px-4 py-8 text-center text-ink-muted"
                       >
                         Belum ada siswa yang dikelola sekolah.
                       </td>
@@ -325,7 +325,7 @@ function SchoolDashboard({ userId, profile }) {
                   type="button"
                   disabled={studentPage === 1}
                   onClick={() => setStudentPage((page) => page - 1)}
-                  className="rounded-lg border border-slate-300 px-3 py-2 font-bold disabled:opacity-40"
+                  className="rounded-lg border border-line-strong px-3 py-2 font-bold disabled:opacity-40"
                 >
                   Sebelumnya
                 </button>
@@ -336,7 +336,7 @@ function SchoolDashboard({ userId, profile }) {
                   type="button"
                   disabled={studentPage === totalStudentPages}
                   onClick={() => setStudentPage((page) => page + 1)}
-                  className="rounded-lg border border-slate-300 px-3 py-2 font-bold disabled:opacity-40"
+                  className="rounded-lg border border-line-strong px-3 py-2 font-bold disabled:opacity-40"
                 >
                   Berikutnya
                 </button>
@@ -345,16 +345,16 @@ function SchoolDashboard({ userId, profile }) {
           </section>
 
           <section id="competency" className="mb-10 scroll-mt-28">
-            <h2 className="mb-5 text-2xl font-extrabold tracking-tight text-slate-950">
+            <h2 className="mb-5 text-2xl font-extrabold tracking-tight text-ink">
               Kompetensi
             </h2>
-            <div id="subject-list" className="grid w-full grid-cols-1 gap-2 border-b border-slate-200 pb-3 sm:grid-cols-2">
+            <div id="subject-list" className="grid w-full grid-cols-1 gap-2 border-b border-line pb-3 sm:grid-cols-2">
               {subjectIds.map((subjectId) => (
                 <button
                   key={subjectId}
                   type="button"
                   onClick={() => setActiveSubject(subjectId)}
-                  className={`w-full rounded-lg px-4 py-2 text-sm font-bold ${activeSubject === subjectId ? "bg-blue-700 text-white" : "bg-white text-blue-700 ring-1 ring-blue-200"}`}
+                  className={`w-full rounded-lg px-4 py-2 text-sm font-bold ${activeSubject === subjectId ? "bg-primary text-on-primary" : "bg-surface text-accent-ink ring-1 ring-accent-line"}`}
                 >
                   {subjectGroups[subjectId].label}
                 </button>
@@ -365,8 +365,8 @@ function SchoolDashboard({ userId, profile }) {
                   {Object.entries(subjectGroups[activeSubject].themes).map(
                     ([theme, topicList]) => (
                       <div key={theme}>
-                        <h4 className="font-bold text-slate-900">{theme}</h4>
-                        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600">
+                        <h4 className="font-bold text-ink">{theme}</h4>
+                        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-secondary">
                           {topicList.map((topic) => (
                             <li key={topic}>{topic}</li>
                           ))}
@@ -376,7 +376,7 @@ function SchoolDashboard({ userId, profile }) {
                   )}
                 </div>
             ) : (
-              <p className="rounded-xl border border-slate-200 bg-white p-5 text-sm text-slate-500">
+              <p className="rounded-xl border border-line bg-surface p-5 text-sm text-ink-muted">
                 Belum ada data kompetensi untuk jenjang ini.
               </p>
             )}
@@ -384,12 +384,12 @@ function SchoolDashboard({ userId, profile }) {
         </>
       )}
       {selected && (
-        <div className="fixed inset-0 z-50 grid place-items-center bg-slate-950/50 p-5">
+        <div className="fixed inset-0 z-50 grid place-items-center bg-inverse-deep/50 p-5">
           <section
             role="dialog"
             aria-modal="true"
             aria-labelledby="school-dialog-title"
-            className="w-full max-w-lg space-y-4 rounded-2xl bg-white p-6"
+            className="w-full max-w-lg space-y-4 rounded-2xl bg-surface p-6"
           >
             <h2 id="school-dialog-title" className="text-xl font-bold">
               {selected.action === "schedule"
@@ -412,7 +412,7 @@ function SchoolDashboard({ userId, profile }) {
                 </div>
               </dl>
             ) : (
-              <p className="text-sm text-slate-600">
+              <p className="text-sm text-ink-secondary">
                 {selected.action === "schedule"
                   ? "Form penjadwalan try out belum tersedia."
                   : selected.action === "Review"

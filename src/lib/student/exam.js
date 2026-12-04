@@ -89,7 +89,13 @@ export function getCategoryOptions(items = []) {
   items.forEach((item) => {
     // Active TKA/agenda responses supply canonical slash-separated labels;
     // older responses may supply only the derived options array.
-    if (typeof item.category_label === "string" && item.category_label.includes("/")) {
+    if (typeof item.category_label === "string" && item.category_label.startsWith("[")) {
+      // Lossless labels from the manual DRAFT importer (labels may contain '/').
+      try {
+        const labels = JSON.parse(item.category_label);
+        if (Array.isArray(labels)) values.push(...labels);
+      } catch { /* Invalid labels never become executable content. */ }
+    } else if (typeof item.category_label === "string" && item.category_label.includes("/")) {
       values.push(...item.category_label.split(/\s*\/\s*/));
     } else if (Array.isArray(item.category_options) && item.category_options.length) {
       values.push(...item.category_options);

@@ -49,7 +49,7 @@ test("jenjang hanya diminta bila belum dipilih dan tetap divalidasi", () => {
 
 test("tombol paket berbeda tujuan dan formulir menampilkan konteks tetap", async () => {
   const read = path => readFile(new URL(path, import.meta.url), "utf8");
-  const subscription = await read("../src/app/subscription/page.js");
+  const subscription = await read("../src/components/student/subscription-plans.js");
   assert.ok(subscription.includes('href: "/register?method=independent"'));
   assert.ok(subscription.includes('href: "/school/register"'));
   assert.ok(subscription.includes('href="/register?method=school"'));

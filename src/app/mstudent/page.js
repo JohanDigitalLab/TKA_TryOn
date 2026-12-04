@@ -1,8 +1,6 @@
-"use client";
+import StudentDashboard from "@/components/student/dashboard";
 
-import StudentPage from "../student/page";
-import StudentActionTables from "@/components/student/action-tables";
-
+// Shared surface keeps the original URL, query and invitation intact.
 export default function MStudentPage() {
-  return <StudentPage actionContent={<StudentActionTables />} />;
+  return <StudentDashboard />;
 }

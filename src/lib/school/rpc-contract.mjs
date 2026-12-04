@@ -68,7 +68,7 @@ export async function schoolRpc(client, operation, params = {}, scope = {}) {
   const contract = Object.hasOwn(schoolContracts, operation) && schoolContracts[operation];
   if (!contract) fail("SCHOOL_RPC_UNSUPPORTED", "Operasi belum direkonsiliasi. Hubungi pengelola; tidak ada fallback ke RPC lama atau provisioning Auth.");
   if (!object(params) || Object.keys(params).some(k => !contract.args.includes(k)) || contract.args.some(k => !Object.hasOwn(params, k))) fail("SCHOOL_ARGS_INVALID", "Argumen sekolah tidak sesuai kontrak.");
-  if (Object.hasOwn(params, "p_school_id") && params.p_school_id !== null && !uuid(params.p_school_id)) fail("SCHOOL_ARGS_INVALID", "ID sekolah tidak valid.");
+  if (Object.hasOwn(params, "p_school_id") && !(operation === "school_communications" && params.p_school_id === null) && !uuid(params.p_school_id)) fail("SCHOOL_ARGS_INVALID", "ID sekolah tidak valid.");
   if (operation === "school_admin_mutate" && (!actions.includes(params.p_action) || !object(params.p_data))) fail("SCHOOL_ARGS_INVALID", "Aksi manajemen tidak didukung.");
   if (operation === "school_invite_request" && (typeof params.p_code !== "string" || params.p_code.length !== 64 || typeof params.p_confirm !== "boolean")) fail("SCHOOL_ARGS_INVALID", "Kode atau konfirmasi undangan tidak valid.");
   const { data, error } = await client.rpc(contract.name, params);

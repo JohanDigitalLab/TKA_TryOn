@@ -94,7 +94,8 @@ test("active-question mapping strips keys and explanations, retaining instructio
   }] };
   const [question] = studentAttemptQuestions(data);
   assert.equal(question.instruction, "Choose");
-  assert.equal(question.answer_payload, payload);
+  assert.deepEqual(question.answer_payload, payload);
+  assert.notEqual(question.answer_payload, payload);
   assert.equal(question.number, 2);
   assert.deepEqual(question.options, [{ code: "A", text: "One" }]);
   assert.doesNotMatch(JSON.stringify(question), /SECRET|is_correct|correct_category|correct_answer|explanation/);

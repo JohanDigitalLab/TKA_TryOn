@@ -4,6 +4,8 @@ import { readFile } from 'node:fs/promises';
 
 const read = path => readFile(new URL(`../${path}`, import.meta.url), 'utf8');
 const ui = await read('src/components/admin/questions-workspace.js');
+const query = await read('src/lib/admin/question-query.mjs');
+const metadata = await read('src/lib/admin/question-metadata.mjs');
 const route = await read('src/components/admin/question-detail-page.js');
 const detailEntry = await read('src/app/admin/questions/detail/page.js');
 const listSource = await read('src/app/admin/questions/page.js');
@@ -29,13 +31,13 @@ test('rute langsung membaca ID URL di Suspense dan mereset workspace untuk ID ba
 
 test('detail dibatasi izin dan mengambil satu soal berdasarkan ID dengan pembatalan request', () => {
   assert.match(ui, /if \(!authReady \|\| !session \|\| !isAdmin \|\| !can\(PERMISSIONS.view\)\) return/);
-  const detail = ui.slice(ui.indexOf('if (detailOnly) {'), ui.indexOf('const from = page * pageSize'));
-  assert.match(detail, /ID soal tidak valid/);
-  assert.match(detail, /\.eq\("id", questionId\)/);
-  assert.match(detail, /\.maybeSingle\(\)/);
-  assert.match(detail, /abortSignal\(signal\)/);
-  assert.match(detail, /if \(signal\?\.aborted\) return/);
-  assert.match(detail, /Soal tidak ditemukan atau tidak dapat diakses/);
+  assert.match(ui, /fetchQuestionDetail\(supabase, questionId, signal\)/);
+  assert.match(query, /ID soal tidak valid/);
+  assert.match(query, /\.eq\('id', id\)/);
+  assert.match(query, /\.maybeSingle\(\)/);
+  assert.match(query, /abortSignal\(signal\)/);
+  assert.match(query, /if \(signal\?\.aborted\) return/);
+  assert.match(query, /Soal tidak ditemukan atau tidak dapat diakses/);
   assert.match(ui, /granted.includes\(PERMISSIONS.view\)/);
   assert.match(ui, /if \(!can\(PERMISSIONS.edit\)\)/);
   assert.match(ui, /if \(!can\(required\)\) return/);
@@ -49,6 +51,6 @@ test('detail fokus mempertahankan metadata, editor revisi dan seluruh workflow l
   assert.match(ui, /Informasi pendukung telaah/);
   assert.match(ui, /target="tka-question-list"/);
   assert.match(ui, /Kembali ke Bank Soal/);
-  for (const marker of ['save_question_revision', 'review_question_version', 'p_version_id: version.id', 'selectedStimulus', 'selectedOptions', 'selectedCategoryItems', 'showAnswerKey', 'Simpan Revisi']) assert.ok(ui.includes(marker), marker);
+  for (const marker of ['save_question_revision', 'review_question_version', 'p_version_id: version.id', 'selectedStimulus', 'selectedOptions', 'selectedCategoryItems', 'showAnswerKey', 'Simpan Revisi']) assert.ok((ui + metadata).includes(marker), marker);
   assert.equal((ui.match(/await loadQuestions\(\)/g) || []).length, 3);
 });

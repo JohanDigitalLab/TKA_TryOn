@@ -24,7 +24,7 @@ function AttemptReview() {
           throw new Error("ID sesi simulasi tidak valid.");
         }
         const { data: userData, error: authError } = await supabase.auth.getUser();
-        if (authError || !userData?.user) throw new Error("Silakan masuk terlebih dahulu untuk melihat review milik Anda.");
+        if (authError || !userData?.user) throw new Error("Silakan masuk terlebih dahulu untuk melihat pembahasan milikmu.");
         const { data, error: requestError } = await supabase.rpc("get_exam_attempt_review", { p_attempt_id: attemptId });
         if (requestError) throw requestError;
         if (!Array.isArray(data?.questions)) throw new Error("Respons review server tidak valid.");

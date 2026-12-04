@@ -1,9 +1,9 @@
 
 "use client";
 
-import BrandLogo from "@/components/brand-logo";
+import { useAdminAccess } from "@/components/admin/admin-access";
 
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 
@@ -11,19 +11,6 @@ import { supabase } from "@/lib/supabase";
 // MENU ADMIN
 // ======================================================
 
-const menu = [
-  { icon: "◫", label: "Dashboard" },
-  { icon: "▤", label: "Bank Soal", section: "KONTEN AKADEMIK" },
-  { icon: "⇧", label: "Import Center" },
-  { icon: "✦", label: "AI Question Factory" },
-  { icon: "✓", label: "Moderasi Guru" },
-  { icon: "▥", label: "Paket Simulasi", section: "UJIAN & EVALUASI" },
-  { icon: "▣", label: "Hasil Ujian" },
-  { icon: "♙", label: "Pengguna & Sekolah", section: "MANAJEMEN" },
-  { icon: "♙", label: "Manajemen Admin" },
-  { icon: "▤", label: "Langganan" },
-  { icon: "⚙", label: "Pengaturan" },
-];
 
 const stats = [
   {
@@ -111,6 +98,7 @@ const permissionGroups = [
 
 export default function AdminDashboard() {
   const router = useRouter();
+  const access = useAdminAccess();
   // ====================================================
   // STATE
   // ====================================================
@@ -134,6 +122,7 @@ export default function AdminDashboard() {
   // ====================================================
 
   const loadCandidates = useCallback(async () => {
+    if (!access.superadmin) return;
     setLoadingCandidates(true);
     setError("");
 
@@ -150,9 +139,16 @@ export default function AdminDashboard() {
 
     setCandidates(data || []);
     setLoadingCandidates(false);
-  }, []);
+  }, [access.superadmin]);
+
+  useEffect(() => {
+    const open = () => { if (window.location.hash === "#operators" && access.superadmin) { setActiveMenu("Manajemen Admin"); void loadCandidates(); } };
+    const timer = setTimeout(open, 0); window.addEventListener("hashchange", open);
+    return () => { clearTimeout(timer); window.removeEventListener("hashchange", open); };
+  }, [access.superadmin, loadCandidates]);
 
   function selectMenu(label) {
+    if (label === "Pengaturan") { router.push("/admin/settings"); return; }
     if (label === "Langganan") { router.push("/admin/subscriptions"); return; }
     if (label === "Pengguna & Sekolah") { router.push("/admin/schools"); return; }
     setActiveMenu(label);
@@ -811,94 +807,7 @@ export default function AdminDashboard() {
     <div className="min-h-screen bg-surface-muted text-ink-body lg:flex">
       {/* SIDEBAR */}
 
-      <aside className="hidden w-64 shrink-0 bg-inverse-deep text-on-inverse lg:block lg:min-h-screen">
-        <div className="border-b border-white/10 px-6 py-6">
-          <div className="flex items-center gap-3">
-            <BrandLogo className="h-12 w-14" />
 
-            <div>
-              <h1 className="text-lg font-bold tracking-wide">
-                TKA TryOn
-              </h1>
-
-              <p className="text-xs text-ink-muted">
-                SKILL ON • CONFIDENCE ON
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div className="px-4 py-5">
-          <div className="mb-5 rounded-xl border border-white/10 bg-surface/5 p-3">
-            <p className="text-xs text-ink-muted">
-              AREA KERJA
-            </p>
-
-            <p className="mt-1 font-semibold">
-              Super Admin
-            </p>
-
-            <p className="text-xs text-ink-muted">
-              TKA TryOn Platform
-            </p>
-          </div>
-
-          <nav className="space-y-1">
-            {menu.map((item) => (
-              <div key={item.label}>
-                {item.section && (
-                  <p className="mb-2 mt-5 px-3 text-[10px] font-bold tracking-widest text-ink-muted">
-                    {item.section}
-                  </p>
-                )}
-
-                <button
-                  onClick={() => {
-                    if (item.label === "Bank Soal") {
-                      router.push("/admin/questions");
-                      return;
-                    }
-
-                    if (item.label === "Import Center") {
-                      router.push("/admin/import");
-                      return;
-                    }
-
-                    selectMenu(item.label);
-                  }}
-                  className={`flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm transition ${
-                    activeMenu === item.label
-                      ? "bg-primary font-semibold text-on-primary"
-                      : "text-inverse-muted hover:bg-surface/10 hover:text-on-inverse"
-                  }`}
-                >
-                  <span className="w-5 text-center text-lg">
-                    {item.icon}
-                  </span>
-
-                  {item.label}
-
-                  {item.label === "Moderasi Guru" && (
-                    <span className="ml-auto rounded-full bg-warning/20 px-2 py-0.5 text-[10px] text-warning-ink">
-                      Review
-                    </span>
-                  )}
-                </button>
-              </div>
-            ))}
-          </nav>
-        </div>
-
-        <div className="border-t border-white/10 px-6 py-5">
-          <p className="text-xs text-ink-muted">
-            TKA TryOn Administration
-          </p>
-
-          <p className="mt-1 text-xs text-ink-muted">
-            Platform v1.0
-          </p>
-        </div>
-      </aside>
 
       {/* MAIN CONTENT */}
 
@@ -927,37 +836,12 @@ export default function AdminDashboard() {
           </div>
         </header>
 
-        <nav aria-label="Navigasi admin layar kecil" className="flex flex-wrap gap-2 border-b border-line bg-surface px-5 py-3 lg:hidden">
-          <button
-            type="button"
-            onClick={() => selectMenu("Dashboard")}
-            aria-pressed={activeMenu === "Dashboard"}
-            className="min-h-11 rounded-lg border border-line px-3 py-2 text-sm font-semibold text-ink-body hover:bg-accent-soft"
-          >
-            Dashboard
-          </button>
-          <button type="button" onClick={() => router.push("/admin/schools")} className="min-h-11 rounded-lg border border-line px-3 py-2 text-sm font-semibold text-ink-body hover:bg-accent-soft">Review sekolah</button>
-          <button type="button" onClick={() => router.push("/school")} className="min-h-11 rounded-lg border border-line px-3 py-2 text-sm font-semibold text-ink-body hover:bg-accent-soft">Portal sekolah</button>
-          <button type="button" onClick={() => router.push("/admin/questions")} className="min-h-11 rounded-lg border border-line px-3 py-2 text-sm font-semibold text-ink-body hover:bg-accent-soft">
-            Bank Soal
-          </button>
-          <button type="button" onClick={() => router.push("/admin/import")} className="min-h-11 rounded-lg border border-line px-3 py-2 text-sm font-semibold text-ink-body hover:bg-accent-soft">
-            Import Center
-          </button>
-          <button
-            type="button"
-            onClick={() => selectMenu("Manajemen Admin")}
-            aria-pressed={activeMenu === "Manajemen Admin"}
-            className="min-h-11 rounded-lg border border-line px-3 py-2 text-sm font-semibold text-ink-body hover:bg-accent-soft"
-          >
-            Manajemen Admin
-          </button>
-        </nav>
+
 
         <div className="mx-auto max-w-7xl space-y-7 p-5 md:p-8">
           {activeMenu === "Dashboard" ? (
             renderDashboard()
-          ) : activeMenu === "Manajemen Admin" ? (
+          ) : activeMenu === "Manajemen Admin" && access.superadmin ? (
             renderAdminManagement()
           ) : (
             <section className="rounded-2xl border border-line bg-surface p-6 shadow-sm">

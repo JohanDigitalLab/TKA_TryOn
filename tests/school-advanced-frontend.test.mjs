@@ -158,5 +158,6 @@ test('UI regression: gating, double submit, school race isolation, revision, rea
   assert.match(challenge, /key=\{params.toString\(\)\}/);
   for (const source of [ui, teacher]) assert.doesNotMatch(source, /supabase\.from\(|xstart_|xget_teacher|Math.random\(/);
   for (const path of ['src/components/school/overview.js', 'src/app/school/manage/page.js', 'src/app/school/page.js']) assert.ok(read(path).includes('/school/agenda'));
-  assert.ok(read('src/app/student/page.js').includes('/student/agenda'));
+  assert.ok(read('src/components/student/dashboard.js').includes('/student/agenda'));
+  assert.ok(read('src/app/student/page.js').includes('<StudentDashboard'));
 });

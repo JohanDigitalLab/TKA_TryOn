@@ -3,6 +3,9 @@
 
 import { useEffect, useState } from "react";
 import BrandLogo from "@/components/brand-logo";
+import PortalGuard from "@/components/portal-guard";
+import { AdminAccessProvider } from "@/components/admin/admin-access";
+import AdminSidebar from "@/components/admin/admin-sidebar";
 import { supabase } from "@/lib/supabase";
 
 export default function AdminLayout({ children }) {
@@ -191,5 +194,6 @@ export default function AdminLayout({ children }) {
   // SELURUH HALAMAN ADMIN
   // ====================================================
 
-  return children;
+  // Preserve inline login and per-page owner permissions; no ADMIN type gate.
+  return <PortalGuard><AdminAccessProvider><AdminSidebar />{children}</AdminAccessProvider></PortalGuard>;
 }

@@ -1,0 +1,2941 @@
+{
+  "generatedAt": "2026-12-04T13:20:59.489Z",
+  "scope": "All local refs, no fetch; literal wyogap branch absent. Four tracked archived originals, commit dd377cb. No claim about unavailable remote branches.",
+  "candidates": [
+    {
+      "ref": "refs/heads/feat/original-workbook-import",
+      "files": [
+        "storage/wyogap-original/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-sd-matematika-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-smp-matematika-hots-720-20261130.xlsx"
+      ]
+    },
+    {
+      "ref": "refs/heads/integrate/audit-reconstruction-20261204",
+      "files": [
+        "storage/wyogap-original/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-sd-matematika-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-smp-matematika-hots-720-20261130.xlsx"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feat/original-workbook-import",
+      "files": [
+        "storage/wyogap-original/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-sd-matematika-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+        "storage/wyogap-original/bank-soal-smp-matematika-hots-720-20261130.xlsx"
+      ]
+    }
+  ],
+  "workbooks": [
+    {
+      "path": "storage/wyogap-original/bank-soal-sd-bahasa-indonesia-520-20261130.xlsx",
+      "sha256": "0be132526bcb7c9f13ba38dc378d034218ad08c2f3aa46bfeb4d94248a286724",
+      "byteLength": 1226709,
+      "matchesHead": true,
+      "counts": {
+        "question": 520,
+        "version": 520,
+        "option": 1664,
+        "category": 416
+      },
+      "issues": [],
+      "sheets": [
+        {
+          "name": "SOAL",
+          "rows": 520,
+          "columns": 20,
+          "cells": 10420,
+          "formulas": 0,
+          "role": "relational staging + archive",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "identity.question_code",
+              "example": "AI-20261130-SD-1601"
+            },
+            {
+              "column": 2,
+              "header": "theme",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.theme",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "topic",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.topic",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "difficulty",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.difficulty",
+              "example": "MUDAH"
+            },
+            {
+              "column": 5,
+              "header": "question_type",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_type",
+              "example": "PG_TUNGGAL"
+            },
+            {
+              "column": 6,
+              "header": "stimulus",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.stimulus",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "pilihan_jawaban",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_options + staged option/category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "pilihan_kategori",
+              "nonempty": 104,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_categories + staged category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "kunci_jawaban",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_answer_key + staged answers",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 10,
+              "header": "clue",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.clue",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 11,
+              "header": "estimate_minutes",
+              "nonempty": 520,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "metadata.estimate_minutes",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 12,
+              "header": "question_status",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.question_status (never activate)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 13,
+              "header": "source_type",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_type",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 14,
+              "header": "source_reference",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_reference",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 15,
+              "header": "usage_right",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.usage_right (unverified)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 16,
+              "header": "pertanyaan",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_text",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 17,
+              "header": "pembahasan",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.explanation",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 18,
+              "header": "kelas",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "academic.source_class",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 19,
+              "header": "referensi_url",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.reference_urls (not fetched)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 20,
+              "header": "media_url",
+              "nonempty": 0,
+              "types": [],
+              "formulas": 0,
+              "target": "content.media_url (not fetched)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "PETUNJUK",
+          "rows": 5,
+          "columns": 2,
+          "cells": 12,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "bagian",
+              "nonempty": 5,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "keterangan",
+              "nonempty": 5,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "REFERENSI",
+          "rows": 6,
+          "columns": 9,
+          "cells": 63,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "url",
+              "nonempty": 6,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "status",
+              "nonempty": 3,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "error",
+              "nonempty": 3,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "title",
+              "nonempty": 1,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "fetched_at",
+              "nonempty": 1,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "arsip_teks",
+              "nonempty": 3,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "sha256_arsip",
+              "nonempty": 1,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "cuplikan",
+              "nonempty": 3,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "pemanfaatan",
+              "nonempty": 6,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "RINGKASAN",
+          "rows": 39,
+          "columns": 7,
+          "cells": 280,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "theme",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "topic",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "difficulty",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "MUDAH"
+            },
+            {
+              "column": 4,
+              "header": "total",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "PG_TUNGGAL",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "PGK_MA",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "PGK_KATEGORI",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "AUDIT",
+          "rows": 520,
+          "columns": 8,
+          "cells": 4168,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "AI-20261130-SD-1601"
+            },
+            {
+              "column": 2,
+              "header": "source_file",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "source_item_number",
+              "nonempty": 520,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "source_sha256",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "verified_answers",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "reasoning",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "option_reviews",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "audit_asal",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "SEMANTIK",
+          "rows": 12,
+          "columns": 5,
+          "cells": 65,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "a",
+              "nonempty": 12,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "b",
+              "nonempty": 12,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "score",
+              "nonempty": 12,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "decision",
+              "nonempty": 12,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "reason",
+              "nonempty": 12,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "REVISI",
+          "rows": 4,
+          "columns": 4,
+          "cells": 20,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "code",
+              "nonempty": 4,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "reason",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "before",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "after",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "storage/wyogap-original/bank-soal-sd-matematika-520-20261130.xlsx",
+      "sha256": "2d62c99c91b2da1aaa7dc4c689c16c147561d4ae595df500268d54b0ffa7d05b",
+      "byteLength": 649249,
+      "matchesHead": true,
+      "counts": {
+        "question": 520,
+        "version": 520,
+        "option": 1664,
+        "category": 416
+      },
+      "issues": [],
+      "sheets": [
+        {
+          "name": "SOAL",
+          "rows": 520,
+          "columns": 22,
+          "cells": 11462,
+          "formulas": 0,
+          "role": "relational staging + archive",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "identity.question_code",
+              "example": "AI-20261130-SD-1081"
+            },
+            {
+              "column": 2,
+              "header": "theme",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.theme",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "topic",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.topic",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "difficulty",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.difficulty",
+              "example": "MUDAH"
+            },
+            {
+              "column": 5,
+              "header": "question_type",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_type",
+              "example": "PG_TUNGGAL"
+            },
+            {
+              "column": 6,
+              "header": "stimulus",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.stimulus",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "pilihan_jawaban",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_options + staged option/category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "pilihan_kategori",
+              "nonempty": 104,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_categories + staged category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "kunci_jawaban",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_answer_key + staged answers",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 10,
+              "header": "clue",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.clue",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 11,
+              "header": "estimate_minutes",
+              "nonempty": 520,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "metadata.estimate_minutes",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 12,
+              "header": "question_status",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.question_status (never activate)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 13,
+              "header": "source_type",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_type",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 14,
+              "header": "source_reference",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_reference",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 15,
+              "header": "usage_right",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.usage_right (unverified)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 16,
+              "header": "pertanyaan",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_text",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 17,
+              "header": "pembahasan",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.explanation",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 18,
+              "header": "referensi_url",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.reference_urls (not fetched)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 19,
+              "header": "media_url",
+              "nonempty": 0,
+              "types": [],
+              "formulas": 0,
+              "target": "content.media_url (not fetched)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 20,
+              "header": "kelas",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "academic.source_class",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 21,
+              "header": "strategy",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.strategy",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 22,
+              "header": "check",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.check",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "REFERENSI",
+          "rows": 7,
+          "columns": 10,
+          "cells": 80,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "id",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "url",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "status",
+              "nonempty": 7,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "title",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "fetched_at",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "cuplikan",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "catatan_baca",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "pemanfaatan",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "html_lokal",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 10,
+              "header": "text_lokal",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "PETUNJUK",
+          "rows": 9,
+          "columns": 2,
+          "cells": 20,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "bagian",
+              "nonempty": 9,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "keterangan",
+              "nonempty": 9,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "RINGKASAN",
+          "rows": 39,
+          "columns": 7,
+          "cells": 280,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "theme",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "topic",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "difficulty",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "MUDAH"
+            },
+            {
+              "column": 4,
+              "header": "total",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "PG_TUNGGAL",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "PGK_MA",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "PGK_KATEGORI",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "AUDIT",
+          "rows": 520,
+          "columns": 8,
+          "cells": 4168,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "AI-20261130-SD-1081"
+            },
+            {
+              "column": 2,
+              "header": "source_file",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "source_item_number",
+              "nonempty": 520,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "status",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "reasoning",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "option_reviews",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "corrections",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "source_sha256",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "KOREKSI",
+          "rows": 89,
+          "columns": 6,
+          "cells": 513,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 89,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "AI-20261130-SD-1274"
+            },
+            {
+              "column": 2,
+              "header": "field",
+              "nonempty": 89,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "before",
+              "nonempty": 89,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "after",
+              "nonempty": 89,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "reason",
+              "nonempty": 89,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "stage",
+              "nonempty": 62,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "SEMANTIK",
+          "rows": 32,
+          "columns": 6,
+          "cells": 198,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "jenis",
+              "nonempty": 32,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "a",
+              "nonempty": 32,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "b",
+              "nonempty": 32,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "decision",
+              "nonempty": 32,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "reason",
+              "nonempty": 32,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "action",
+              "nonempty": 32,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "storage/wyogap-original/bank-soal-smp-bahasa-indonesia-hots-520-20261130.xlsx",
+      "sha256": "157f6a393b6e4a4e475a8627e72f1155eb1f4f99d6aefefe93b572794f94bfe5",
+      "byteLength": 1824732,
+      "matchesHead": true,
+      "counts": {
+        "question": 520,
+        "version": 520,
+        "option": 1664,
+        "category": 416
+      },
+      "issues": [],
+      "sheets": [
+        {
+          "name": "SOAL",
+          "rows": 520,
+          "columns": 25,
+          "cells": 13025,
+          "formulas": 0,
+          "role": "relational staging + archive",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "identity.question_code",
+              "example": "AI-20261130-SMP-1961"
+            },
+            {
+              "column": 2,
+              "header": "theme",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.theme",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "topic",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.topic",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "difficulty",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.difficulty",
+              "example": "MUDAH"
+            },
+            {
+              "column": 5,
+              "header": "question_type",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_type",
+              "example": "PG_TUNGGAL"
+            },
+            {
+              "column": 6,
+              "header": "stimulus",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.stimulus",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "pilihan_jawaban",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_options + staged option/category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "pilihan_kategori",
+              "nonempty": 104,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_categories + staged category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "kunci_jawaban",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_answer_key + staged answers",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 10,
+              "header": "clue",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.clue",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 11,
+              "header": "estimate_minutes",
+              "nonempty": 520,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "metadata.estimate_minutes",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 12,
+              "header": "question_status",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.question_status (never activate)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 13,
+              "header": "source_type",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_type",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 14,
+              "header": "source_reference",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_reference",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 15,
+              "header": "usage_right",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.usage_right (unverified)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 16,
+              "header": "pertanyaan",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_text",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 17,
+              "header": "pembahasan",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.explanation",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 18,
+              "header": "kelas",
+              "nonempty": 520,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "academic.source_class",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 19,
+              "header": "jenjang",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "academic.source_level",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 20,
+              "header": "referensi_url",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.reference_urls (not fetched)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 21,
+              "header": "media_url",
+              "nonempty": 0,
+              "types": [],
+              "formulas": 0,
+              "target": "content.media_url (not fetched)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 22,
+              "header": "cognitive_level",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.cognitive_level",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 23,
+              "header": "bukti_hots",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.hots_evidence",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 24,
+              "header": "telaah_hots",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.hots_review",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 25,
+              "header": "ulasan_opsi",
+              "nonempty": 520,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.option_review_raw",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "PETUNJUK",
+          "rows": 7,
+          "columns": 2,
+          "cells": 16,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "nomor",
+              "nonempty": 7,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "catatan",
+              "nonempty": 7,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "REFERENSI",
+          "rows": 4,
+          "columns": 10,
+          "cells": 50,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "url",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "http_status",
+              "nonempty": 4,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "berhasil",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "dibaca",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "waktu",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "body_artifact",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "body_sha256",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "scope",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "outcome",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 10,
+              "header": "contoh_ditelaah",
+              "nonempty": 4,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "RINGKASAN",
+          "rows": 39,
+          "columns": 7,
+          "cells": 280,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "theme",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "topic",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "difficulty",
+              "nonempty": 39,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "MUDAH"
+            },
+            {
+              "column": 4,
+              "header": "total",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "PG_TUNGGAL",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "PGK_MA",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "PGK_KATEGORI",
+              "nonempty": 39,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "AUDIT_HOTS",
+          "rows": 2080,
+          "columns": 9,
+          "cells": 18729,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "AI-20261130-SMP-1961"
+            },
+            {
+              "column": 2,
+              "header": "cognitive_level",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "telaah_hots",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "opsi",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "teks",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "putusan",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "bukti",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "ulasan_penyusun",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "review_lengkap",
+              "nonempty": 2080,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "VALIDASI",
+          "rows": 11,
+          "columns": 2,
+          "cells": 24,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "pemeriksaan",
+              "nonempty": 11,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "hasil",
+              "nonempty": 11,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "storage/wyogap-original/bank-soal-smp-matematika-hots-720-20261130.xlsx",
+      "sha256": "8d69e0814887bac5f61f1660a392b9b917724557670a6c56183503329b9eaa4e",
+      "byteLength": 1306799,
+      "matchesHead": true,
+      "counts": {
+        "question": 720,
+        "version": 720,
+        "option": 2304,
+        "category": 576
+      },
+      "issues": [],
+      "sheets": [
+        {
+          "name": "SOAL",
+          "rows": 720,
+          "columns": 26,
+          "cells": 18746,
+          "formulas": 0,
+          "role": "relational staging + archive",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "identity.question_code",
+              "example": "AI-20261130-SMP-1241"
+            },
+            {
+              "column": 2,
+              "header": "education_level_id",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "academic.education_level_id",
+              "example": "smp"
+            },
+            {
+              "column": 3,
+              "header": "grade",
+              "nonempty": 720,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "academic.grade",
+              "example": 9
+            },
+            {
+              "column": 4,
+              "header": "school_type",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "academic.school_type",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "subject_name",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "academic.subject_name",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "theme",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.theme",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "topic",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.topic",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "difficulty",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.difficulty",
+              "example": "MUDAH"
+            },
+            {
+              "column": 9,
+              "header": "question_type",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_type",
+              "example": "PG_TUNGGAL"
+            },
+            {
+              "column": 10,
+              "header": "stimulus",
+              "nonempty": 0,
+              "types": [],
+              "formulas": 0,
+              "target": "content.stimulus",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 11,
+              "header": "pertanyaan",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.question_text",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 12,
+              "header": "pilihan_jawaban",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_options + staged option/category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 13,
+              "header": "pilihan_kategori",
+              "nonempty": 144,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_categories + staged category rows",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 14,
+              "header": "kunci_jawaban",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "responses.raw_answer_key + staged answers",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 15,
+              "header": "pembahasan",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "content.explanation",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 16,
+              "header": "clue",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.clue",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 17,
+              "header": "estimate_minutes",
+              "nonempty": 720,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "metadata.estimate_minutes",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 18,
+              "header": "question_status",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.question_status (never activate)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 19,
+              "header": "source_type",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_type",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 20,
+              "header": "source_reference",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "provenance.source_reference",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 21,
+              "header": "usage_right",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "source_only.usage_right (unverified)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 22,
+              "header": "kelas",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "academic.source_class",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 23,
+              "header": "level_kognitif",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.source_cognitive_level",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 24,
+              "header": "alasan_hots",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.hots_reason",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 25,
+              "header": "signature",
+              "nonempty": 720,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "metadata.source_signature",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 26,
+              "header": "media_url",
+              "nonempty": 0,
+              "types": [],
+              "formulas": 0,
+              "target": "content.media_url (not fetched)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "PETUNJUK",
+          "rows": 9,
+          "columns": 2,
+          "cells": 20,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "bagian",
+              "nonempty": 9,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "keterangan",
+              "nonempty": 9,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "REFERENSI",
+          "rows": 22,
+          "columns": 10,
+          "cells": 230,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "batch",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "url",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "url_akhir",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "status",
+              "nonempty": 22,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "berhasil",
+              "nonempty": 22,
+              "types": [
+                "boolean"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "waktu_akses",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "sha256",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "judul",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "cuplikan",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 10,
+              "header": "metode",
+              "nonempty": 22,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "RINGKASAN",
+          "rows": 54,
+          "columns": 7,
+          "cells": 385,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "tema",
+              "nonempty": 54,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "topik",
+              "nonempty": 54,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "difficulty",
+              "nonempty": 54,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "Mudah"
+            },
+            {
+              "column": 4,
+              "header": "total",
+              "nonempty": 54,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 5,
+              "header": "PG",
+              "nonempty": 54,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "PGK",
+              "nonempty": 54,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "Kategori",
+              "nonempty": 54,
+              "types": [
+                "number"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "AUDIT_HOTS",
+          "rows": 2880,
+          "columns": 17,
+          "cells": 48977,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "question_code",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "AI-20261130-SMP-1241"
+            },
+            {
+              "column": 2,
+              "header": "batch",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "topik",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 4,
+              "header": "difficulty",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "Mudah"
+            },
+            {
+              "column": 5,
+              "header": "jenis",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 6,
+              "header": "level",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 7,
+              "header": "hots",
+              "nonempty": 2880,
+              "types": [
+                "boolean"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 8,
+              "header": "alasan_hots",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 9,
+              "header": "opsi",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 10,
+              "header": "teks_opsi",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 11,
+              "header": "putusan",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 12,
+              "header": "alasan_opsi",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 13,
+              "header": "kunci",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 14,
+              "header": "pembahasan",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 15,
+              "header": "source_sha256",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 16,
+              "header": "audit_asal",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 17,
+              "header": "cakupan",
+              "nonempty": 2880,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        },
+        {
+          "name": "VALIDASI",
+          "rows": 16,
+          "columns": 3,
+          "cells": 51,
+          "formulas": 0,
+          "role": "archive/report",
+          "mapping": [
+            {
+              "column": 1,
+              "header": "pemeriksaan",
+              "nonempty": 16,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 2,
+              "header": "hasil",
+              "nonempty": 16,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            },
+            {
+              "column": 3,
+              "header": "bukti",
+              "nonempty": 16,
+              "types": [
+                "string"
+              ],
+              "formulas": 0,
+              "target": "archive/report (not question DB)",
+              "example": "omitted (content/answers/provenance may be sensitive)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

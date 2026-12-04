@@ -6,7 +6,10 @@ const crypto = require('node:crypto');
 const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const { definitions } = require('./build-school-advanced-deployment.cjs');
-const read = p => fs.readFileSync(path.join(root, p), 'utf8');
+// Match the deployment generator's canonical SQL line endings on Windows.
+// Snapshot bytes below remain untouched and must pass the pinned SHA-256.
+const normalizeSqlSource = source => source.replaceAll('\r\n', '\n');
+const read = p => normalizeSqlSource(fs.readFileSync(path.join(root, p), 'utf8'));
 const qi = s => '"' + s.replaceAll('"', '""') + '"';
 const relation = t => qi(t.schema_name || 'public') + '.' + qi(t.table_name);
 const signature = f => f.signature.startsWith(f.schema_name + '.') ? f.signature : f.schema_name + '.' + f.signature;
@@ -122,4 +125,4 @@ if (require.main === module) validate().then(r => console.log(JSON.stringify(r,n
   console.error(JSON.stringify({ ...e.validationReport, failure: { message:e.message, code:e.code, detail:e.detail, where:e.where, position:e.position } },null,2));
   process.exitCode=1;
 });
-module.exports = { validate, baseline };
+module.exports = { validate, baseline, normalizeSqlSource };
