@@ -4,6 +4,7 @@
 import Link from "next/link";
 import { startTransition, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import BrandLogo from "@/components/brand-logo";
+import { useAdminToast } from "@/components/admin/admin-toast";
 import { supabase } from "@/lib/supabase";
 
 const PAGE_SIZE_OPTIONS = [25, 50, 100];
@@ -237,8 +238,11 @@ export default function QuestionsWorkspace({ questionId = null }) {
   const [questions, setQuestions] = useState([]);
   const [selectedQuestion, setSelectedQuestion] = useState(null);
 
+  const toast = useAdminToast();
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState("");
+  const setError = useCallback((msg) => {
+    if (msg) toast.error(msg);
+  }, [toast]);
 
   const [search, setSearch] = useState("");
   const [filterLevel, setFilterLevel] = useState("ALL");
@@ -298,18 +302,30 @@ export default function QuestionsWorkspace({ questionId = null }) {
   const [editorOpen, setEditorOpen] = useState(false);
   const [editorForm, setEditorForm] = useState(null);
   const [editorSaving, setEditorSaving] = useState(false);
-  const [editorError, setEditorError] = useState("");
-  const [editorSuccess, setEditorSuccess] = useState("");
+  const setEditorError = useCallback((msg) => {
+    if (msg) toast.error(msg);
+  }, [toast]);
+  const setEditorSuccess = useCallback((msg) => {
+    if (msg) toast.success(msg);
+  }, [toast]);
   const [workflowNotes, setWorkflowNotes] = useState("");
   const [workflowBusy, setWorkflowBusy] = useState(false);
-  const [workflowMessage, setWorkflowMessage] = useState("");
+  const setWorkflowMessage = useCallback((msg) => {
+    if (!msg) return;
+    if (/gagal|minimal/i.test(msg)) toast.error(msg);
+    else toast.success(msg);
+  }, [toast]);
   const archiveDialog = useRef(null);
   const archiveInFlight = useRef(false);
   const [archiveTarget, setArchiveTarget] = useState(null);
   const [archiveReason, setArchiveReason] = useState("");
   const [archiveBusy, setArchiveBusy] = useState(false);
-  const [archiveError, setArchiveError] = useState("");
-  const [archiveMessage, setArchiveMessage] = useState("");
+  const setArchiveError = useCallback((msg) => {
+    if (msg) toast.error(msg);
+  }, [toast]);
+  const setArchiveMessage = useCallback((msg) => {
+    if (msg) toast.success(msg);
+  }, [toast]);
 
   const can = useCallback(
     (permission) => isAdmin && permissions.includes(permission),
@@ -1138,7 +1154,6 @@ export default function QuestionsWorkspace({ questionId = null }) {
             <button onClick={() => loadQuestions()} disabled={loading} className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold disabled:opacity-50">Muat Ulang Detail</button>
             <div role="status" aria-live="polite">
               {loading && <p className="text-sm text-slate-500">Memuat detail soal...</p>}
-              {error && <p className="rounded-xl bg-red-50 p-4 text-sm text-red-700">{error}</p>}
             </div>
           </header>
         )}
@@ -1196,14 +1211,6 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </p>
           </div>
         </header>
-
-        {/* NOTIFIKASI ERROR */}
-
-        {error && (
-          <div className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
-            {error}
-          </div>
-        )}
 
         {/* PENCARIAN DAN FILTER */}
 
@@ -1510,7 +1517,6 @@ export default function QuestionsWorkspace({ questionId = null }) {
             <p>Detail / Telaah dibuka pada satu tab terpisah yang digunakan kembali untuk soal berikutnya.</p>
             <p>Tambah Soal Baru menggunakan Import Center. Pencarian berlaku pada halaman yang sedang ditampilkan.</p>
             <p id="question-archive-help">Arsipkan memerlukan izin khusus dan alasan. Soal terkait attempt, jawaban, atau assignment akan ditolak. Isi serta riwayat tidak dihapus.</p>
-            {archiveMessage && <p role="status" className="font-semibold text-emerald-700">{archiveMessage}</p>}
           </div>
         </section>
 
@@ -1531,7 +1537,6 @@ export default function QuestionsWorkspace({ questionId = null }) {
                 onChange={(event) => setArchiveReason(event.target.value)} disabled={archiveBusy}
                 className="mt-2 w-full rounded-lg border border-slate-300 p-3 font-normal" />
             </label>
-            {archiveError && <p role="alert" className="mt-3 text-sm text-red-700">{archiveError}</p>}
             <div className="mt-5 flex justify-end gap-3">
               <button type="button" disabled={archiveBusy} onClick={() => archiveDialog.current?.close()}
                 className="rounded-lg border px-4 py-2 disabled:opacity-50">Batal</button>
@@ -1817,7 +1822,6 @@ export default function QuestionsWorkspace({ questionId = null }) {
                     </button>
                   ))}
               </div>
-              {workflowMessage && <p role="status" className="mt-3 text-sm text-slate-700">{workflowMessage}</p>}
             </div>
 
             {/* EDITOR */}
@@ -1847,18 +1851,6 @@ export default function QuestionsWorkspace({ questionId = null }) {
                     Tutup Editor
                   </button>
                 </div>
-
-                {editorError && (
-                  <div className="mt-4 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-700">
-                    {editorError}
-                  </div>
-                )}
-
-                {editorSuccess && (
-                  <div className="mt-4 rounded-lg border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-700">
-                    {editorSuccess}
-                  </div>
-                )}
 
                 {/* INSTRUKSI */}
 

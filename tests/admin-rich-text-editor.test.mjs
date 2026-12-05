@@ -11,6 +11,7 @@ import * as operations from '../src/lib/admin/rich-text-editor-dom.mjs';
 import * as math from '../src/lib/admin/material-math.mjs';
 
 import * as content from '../src/lib/material-content.mjs';
+import * as bankUi from '../src/lib/admin/question-bank-ui.mjs';
 
 import { wordClipboard, expectedSources, conditionalWordFraction, wordFractionSource, mixedWordClipboard, styledWordFraction, reportedWordClipboard, reportedItalicClipboard, literalWordNumerator, literalWordSource } from './fixtures/word-math-clipboard.mjs';
 
@@ -40,7 +41,7 @@ const { act, createElement: h, useState, StrictMode } = React;
 const require = createRequire(import.meta.url);
 const { transformSync } = require('next/dist/build/swc');
 let session = async () => ({ data: { session: { access_token: 'test-token' } } });
-const source = readFileSync(new URL('../src/components/admin/master-rich-text-editor.js', import.meta.url), 'utf8');
+const source = readFileSync(new URL('../src/components/rich-text-editor.js', import.meta.url), 'utf8');
 const compiled = transformSync(source, { filename: 'master-rich-text-editor.js',
   jsc: { parser: { syntax: 'ecmascript', jsx: true }, transform: { react: { runtime: 'automatic' } }, target: 'es2022' },
   module: { type: 'commonjs' } });
@@ -55,7 +56,39 @@ new Function('require', 'module', 'exports', compiled.code)(name => {
   if (name === '@/lib/material-content.mjs') return content;
   return require(name);
 }, compiledModule, compiledModule.exports);
-const Editor = compiledModule.exports.default;
+const CommonEditor = compiledModule.exports.default;
+
+test('bank dirty uses actual DOM/editor canonicalization for entities, legacy math and empty HTML',()=>{
+  const page=readFileSync(new URL('../src/app/admin/bank/questions/page.js',import.meta.url),'utf8');
+  const functionSource=page.slice(page.indexOf('function canonicalHtml('),page.indexOf("import { supabase }"));
+  const canonical=new Function('document','sanitizeLearningMaterial','hydrateMaterialMath','hydrateLegacyMath','serializeMaterialEditor',`${functionSource}; return canonicalHtml;`)(document,material.sanitizeLearningMaterial,math.hydrateMaterialMath,math.hydrateLegacyMath,math.serializeMaterialEditor);
+  for (const value of ['A & B','<p><br></p>','<b>Teks</b>', '<span data-math="x^2" data-display="inline"></span>']) {
+    const normalized=canonical(value);
+    assert.equal(canonical(normalized),normalized);
+    const form={question_type:'PG_TUNGGAL',question_text:value,options:[]};
+    assert.equal(bankUi.bankFormSnapshot(form,canonical),bankUi.bankFormSnapshot({...form,question_text:normalized},canonical));
+    assert.notEqual(bankUi.bankFormSnapshot(form,canonical),bankUi.bankFormSnapshot({...form,question_text:value+' changed'},canonical));
+  }
+});
+const adapterSource = readFileSync(new URL('../src/components/admin/master-rich-text-editor.js', import.meta.url), 'utf8');
+const adapterCode = transformSync(adapterSource, { filename: 'master-rich-text-editor.js',
+  jsc: { parser: { syntax: 'ecmascript', jsx: true }, transform: { react: { runtime: 'automatic' } }, target: 'es2022' },
+  module: { type: 'commonjs' } });
+const adapterModule = { exports: {} };
+new Function('require', 'module', 'exports', adapterCode.code)(name => {
+  if (name === '@/components/rich-text-editor') return { __esModule: true, default: CommonEditor };
+  if (name === '@/lib/supabase') return { supabase: { auth: { getSession: () => session() } } };
+  return require(name);
+}, adapterModule, adapterModule.exports);
+const Editor = adapterModule.exports.default;
+const modalSource = readFileSync(new URL('../src/components/admin/question-bank-modal.js', import.meta.url), 'utf8');
+const modalCode = transformSync(modalSource, { filename: 'question-bank-modal.js',
+  jsc: { parser: { syntax: 'ecmascript', jsx: true }, transform: { react: { runtime: 'automatic' } }, target: 'es2022' },
+  module: { type: 'commonjs' } });
+const modalModule = { exports: {} };
+new Function('require', 'module', 'exports', modalCode.code)(name =>
+  name.endsWith('/question-bank-ui.mjs') ? bankUi : require(name), modalModule, modalModule.exports);
+const BankModal = modalModule.exports.default;
 const nativeFetch = globalThis.fetch;
 const tick = () => new Promise(resolve => setTimeout(resolve, 0));
 const deferred = () => { let resolve; const promise = new Promise(done => { resolve = done; }); return { promise, resolve }; };
@@ -114,6 +147,86 @@ test('mounted rich-text editor handlers (React + jsdom, no live services)', asyn
     for (const [name, descriptor] of previousGlobals) {
       if (descriptor) Object.defineProperty(globalThis, name, descriptor); else delete globalThis[name];
     }
+  });
+  await t.test('common editor supports independent fields, automatic IDs and no admin transport', async () => {
+    const container = document.createElement('div'); document.body.append(container);
+    const root = createRoot(container);
+    try {
+      await act(async () => root.render(h('div', null,
+        h(CommonEditor, { label: 'Deskripsi', value: '<p>Satu</p>', onChange() {} }),
+        h(CommonEditor, { label: 'Catatan', value: '<p>Dua</p>', onChange() {} }))));
+      const boxes = [...container.querySelectorAll('[role=textbox]')];
+      assert.equal(boxes.length, 2);
+      assert.notEqual(boxes[0].id, boxes[1].id);
+      assert.deepEqual(boxes.map(box => box.getAttribute('aria-label')), ['Deskripsi', 'Catatan']);
+      assert.equal(container.querySelector('input[type=file]'), null);
+      assert.doesNotMatch(source, /supabase|\/api\/admin\//);
+      for (const box of boxes) assert.ok(document.getElementById(box.getAttribute('aria-describedby')));
+    } finally { await act(async () => root.unmount()); container.remove(); }
+  });
+  await t.test('compact is opt-in, rerenders without remount and master forwards it', async () => {
+    const container = document.createElement('div'); document.body.append(container);
+    const root = createRoot(container);
+    try {
+      for (const Component of [CommonEditor, Editor]) {
+        await act(async () => root.render(h(Component, { value: '<p>AB</p>', onChange() {} })));
+        const box = container.querySelector('[role=textbox]');
+        assert.ok(box.classList.contains('min-h-48'));
+        assert.ok(box.classList.contains('p-3'));
+        assert.ok(container.querySelector('[role=toolbar]').classList.contains('p-2'));
+        await act(async () => root.render(h(Component, { compact: true, value: '<p>AB</p>', onChange() {} })));
+        assert.equal(container.querySelector('[role=textbox]'), box);
+        assert.ok(box.classList.contains('min-h-20'));
+        assert.ok(box.classList.contains('p-2'));
+        assert.ok(container.querySelector('[role=toolbar]').classList.contains('p-1'));
+        assert.ok([...container.querySelectorAll('button')].some(node => node.textContent === 'Rumus'));
+        assert.equal(!!container.querySelector('input[type=file]'), Component === Editor);
+        await act(async () => root.render(h(Component, { compact: false, value: '<p>AB</p>', onChange() {} })));
+        assert.ok(box.classList.contains('min-h-48'));
+      }
+    } finally { await act(async () => root.unmount()); container.remove(); }
+  });
+  await t.test('actual bank modal + compact editor: formula/fullscreen Escape priority, focus, scroll and cleanup', async () => {
+    const container = document.createElement('div'); document.body.append(container);
+    const trigger = document.createElement('button'); document.body.append(trigger); trigger.focus();
+    const root = createRoot(container);
+    const bodyStyle = document.body.getAttribute('style'), htmlStyle = document.documentElement.getAttribute('style');
+    let closed = 0;
+    const button = label => [...document.querySelectorAll('button')].find(node => node.textContent === label);
+    const click = async label => act(async () => button(label).click());
+    const escape = async () => act(async () => document.activeElement.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true })));
+    try {
+      await act(async () => root.render(h(StrictMode, null, h(BankModal, { onClose: () => closed++ },
+        h(Editor, { compact: true, value: '<p>AB</p>', onChange() {} })))));
+      assert.equal(document.body.style.overflow, 'hidden', 'StrictMode replay keeps the modal scroll lock');
+      const bank = document.querySelector('[aria-labelledby=bank-review-title]');
+      const box = bank.querySelector('[role=textbox]');
+      await click('Layar penuh');
+      assert.equal(bank.contains(box), false);
+      assert.equal(document.activeElement, box);
+      assert.ok(box.classList.contains('flex-1'));
+      assert.ok(box.classList.contains('p-3'));
+      assert.equal(document.body.style.overflow, 'hidden');
+      await click('Rumus');
+      assert.equal(document.activeElement.getAttribute('aria-label'), 'Sumber LaTeX');
+      await escape();
+      assert.equal(document.querySelector('[aria-label="Rumus matematika"]'), null);
+      assert.equal(closed, 0);
+      assert.equal(document.activeElement, button('Rumus'));
+      await escape();
+      assert.equal(closed, 0);
+      assert.equal(bank.contains(box), true);
+      assert.equal(document.activeElement, button('Layar penuh'));
+      assert.equal(document.body.style.overflow, 'hidden');
+      await click('Rumus'); await escape(); assert.equal(closed, 0);
+      await escape(); assert.equal(closed, 1);
+      await click('Layar penuh');
+      await act(async () => root.render(null));
+      assert.equal(document.querySelector('[data-rich-text-host]'), null);
+      assert.equal(document.activeElement, trigger);
+      assert.equal(document.body.getAttribute('style'), bodyStyle);
+      assert.equal(document.documentElement.getAttribute('style'), htmlStyle);
+    } finally { await act(async () => root.unmount()); container.remove(); trigger.remove(); }
   });
   await t.test('stable body portal escapes clipped ancestry; Escape, trap, focus and exact scroll restoration', async () => {
     const f = await fixture('<p>AB</p>', true);

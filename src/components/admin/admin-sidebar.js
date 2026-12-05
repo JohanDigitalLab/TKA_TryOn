@@ -7,10 +7,8 @@ import BrandLogo from "@/components/brand-logo";
 // item.href  -> navigasi rute; item.section -> judul grup; sisanya view internal.
 export const ADMIN_MENU = [
   { icon: "◫", label: "Dashboard" },
-  { icon: "▤", label: "Bank Soal", section: "KONTEN AKADEMIK", href: "/admin/questions" },
-  { icon: "⇧", label: "Import Center", href: "/admin/import" },
-  { icon: "✦", label: "AI Question Factory" },
-  { icon: "✓", label: "Moderasi Guru" },
+  { icon: "▤", label: "Bank Soal", section: "KONTEN AKADEMIK", href: "/admin/bank/questions" },
+  { icon: "⇪", label: "Import Bank Soal", href: "/admin/bank/import" },
   { icon: "▥", label: "Paket Simulasi", section: "UJIAN & EVALUASI" },
   { icon: "▣", label: "Hasil Ujian" },
   { icon: "☰", label: "Pengguna", section: "MASTER DATA", href: "/admin/master/users" },

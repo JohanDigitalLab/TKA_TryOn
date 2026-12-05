@@ -8,6 +8,7 @@ import { getTimeGreeting } from "@/lib/student/greeting.mjs";
 import { formatWhatsAppMessage } from "@/lib/student/whatsapp-message.mjs";
 import PortalHeader from "@/components/portal-header";
 import StudentActionTables from "@/components/student/action-tables";
+import DeepeningTopics from "@/components/student/deepening-topics";
 import { HISTORY_ALL_LIMIT, getHistoryPage, getHistoryTypeLabel } from "@/lib/student/history.mjs";
 
 function subscribeToClock(onChange) {
@@ -499,6 +500,8 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
           </div>
         </section>
 
+        <DeepeningTopics />
+
         <section id="riwayat" className="mb-10 scroll-mt-28">
           <div className="mb-5 flex flex-wrap items-center gap-3">
             <h2
@@ -549,20 +552,20 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
                 {visibleHistory.length ? (
                   visibleHistory.map((attempt, index) => (
                     <tr key={attempt.attempt_id} className="text-slate-700">
-                      <td className="px-5 py-4">{(showAllHistory ? historyPaging.offset : 0) + index + 1}</td>
-                      <td className="whitespace-nowrap px-5 py-4">
+                      <td className="px-5 py-3">{(showAllHistory ? historyPaging.offset : 0) + index + 1}</td>
+                      <td className="whitespace-nowrap px-5 py-3">
                         {formatAttemptDate(attempt.started_at)}
                       </td>
-                      <td className="px-5 py-4">
+                      <td className="px-5 py-3">
                         {getHistoryTypeLabel(attempt)}
                       </td>
-                      <td className="px-5 py-4">
+                      <td className="px-5 py-3">
                         {attempt.subject_name || "-"}
                       </td>
-                      <td className="px-5 py-4 font-bold">
+                      <td className="px-5 py-3 font-bold">
                         {attempt.score ?? "-"}
                       </td>
-                      <td className="px-5 py-4 text-right">
+                      <td className="px-5 py-3 text-right">
                         <Link
                           href={`/student/review/${encodeURIComponent(attempt.attempt_id)}`}
                           aria-label={`Review ${attempt.subject_name || "simulasi"}`}

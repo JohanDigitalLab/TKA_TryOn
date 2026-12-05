@@ -38,10 +38,10 @@ BEGIN
       CONTINUE;
     END IF;
 
-    -- Disabled: Do not return a game attempt ID to the generic CBT route, even with legacy tags.
-    -- IF a.attempt_type='GAMIFICATION' THEN
-    --   RETURN jsonb_build_object('status','SUBJECT_SESSION_ACTIVE','reason','GAME_SESSION_ACTIVE');
-    -- END IF;
+    -- Game sessions (GAMIFICATION) do not block generic CBT/exercise sessions.
+    IF a.attempt_type='GAMIFICATION' THEN
+      CONTINUE;
+    END IF;
 
     IF conflict IS NULL THEN
       conflict:=jsonb_build_object('status','SUBJECT_SESSION_ACTIVE','reason','EXISTING_SESSION',

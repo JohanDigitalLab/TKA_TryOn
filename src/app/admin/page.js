@@ -2,6 +2,7 @@
 "use client";
 
 import AdminSidebar from "@/components/admin/admin-sidebar";
+import { useAdminToast } from "@/components/admin/admin-toast";
 
 import { useCallback, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -93,6 +94,7 @@ const permissionGroups = [
 
 export default function AdminDashboard() {
   const router = useRouter();
+  const toast = useAdminToast();
   // ====================================================
   // STATE
   // ====================================================
@@ -108,23 +110,19 @@ export default function AdminDashboard() {
   const [loadingCandidates, setLoadingCandidates] = useState(false);
   const [saving, setSaving] = useState(false);
 
-  const [error, setError] = useState("");
-  const [success, setSuccess] = useState("");
-
   // ====================================================
   // MEMUAT DAFTAR AKUN
   // ====================================================
 
   const loadCandidates = useCallback(async () => {
     setLoadingCandidates(true);
-    setError("");
 
     const { data, error: rpcError } = await supabase.rpc(
       "admin_operator_list_candidates"
     );
 
     if (rpcError) {
-      setError(rpcError.message);
+      toast.error(rpcError.message);
       setCandidates([]);
       setLoadingCandidates(false);
       return;
@@ -132,7 +130,7 @@ export default function AdminDashboard() {
 
     setCandidates(data || []);
     setLoadingCandidates(false);
-  }, []);
+  }, [toast]);
 
   function selectMenu(label) {
     setActiveMenu(label);
@@ -165,8 +163,6 @@ export default function AdminDashboard() {
   function selectOperator(user) {
     setSelectedUser(user);
     setSelectedPermissions(user.permissions || []);
-    setError("");
-    setSuccess("");
   }
 
   // ====================================================
@@ -187,13 +183,11 @@ export default function AdminDashboard() {
 
   async function saveOperator() {
     if (!selectedUser) {
-      setError("Pilih akun terlebih dahulu.");
+      toast.error("Pilih akun terlebih dahulu.");
       return;
     }
 
     setSaving(true);
-    setError("");
-    setSuccess("");
 
     const { data, error: rpcError } = await supabase.rpc(
       "admin_operator_set_access",
@@ -205,7 +199,7 @@ export default function AdminDashboard() {
     );
 
     if (rpcError) {
-      setError(rpcError.message);
+      toast.error(rpcError.message);
       setSaving(false);
       return;
     }
@@ -226,7 +220,7 @@ export default function AdminDashboard() {
 
     setSelectedPermissions(savedPermissions);
 
-    setSuccess("Pengaturan Admin Operator berhasil disimpan.");
+    toast.success("Pengaturan Admin Operator berhasil disimpan.");
 
     await loadCandidates();
 
@@ -244,8 +238,6 @@ export default function AdminDashboard() {
 
     if (!confirmed) return;
 
-    setError("");
-    setSuccess("");
     setSaving(true);
 
     const { error: rpcError } = await supabase.rpc(
@@ -258,7 +250,7 @@ export default function AdminDashboard() {
     );
 
     if (rpcError) {
-      setError(rpcError.message);
+      toast.error(rpcError.message);
       setSaving(false);
       return;
     }
@@ -274,7 +266,7 @@ export default function AdminDashboard() {
       setSelectedPermissions([]);
     }
 
-    setSuccess("Admin Operator berhasil dinonaktifkan.");
+    toast.success("Admin Operator berhasil dinonaktifkan.");
 
     await loadCandidates();
 
@@ -497,18 +489,6 @@ export default function AdminDashboard() {
             Operator, dan atur kewenangan berdasarkan kebutuhan pekerjaan.
           </p>
         </section>
-
-        {error && (
-          <div className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
-            <strong>Terjadi kesalahan:</strong> {error}
-          </div>
-        )}
-
-        {success && (
-          <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-700">
-            {success}
-          </div>
-        )}
 
         <section className="grid gap-5 xl:grid-cols-5">
           {/* DAFTAR AKUN */}
