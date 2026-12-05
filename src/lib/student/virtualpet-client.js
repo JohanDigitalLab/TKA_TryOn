@@ -56,6 +56,67 @@ export function gradeVirtualpetAnswer(question, answer) {
   return selected.length === expected.length && selected.every((code, i) => code === expected[i]);
 }
 
+// Kontrak jawaban lokal (KUIZ/HOTS/PENYELAMATAN): draft disimpan di sessionStorage
+// per attempt (ketahanan refresh, bukan penyimpanan lintas akun karena sessionStorage
+// lenyap saat tab ditutup dan invalidasi akun menghapus view key; attempt_id milik user).
+const DRAFT_PREFIX = "virtualpet-drafts:";
+export function draftKey(attemptId) { return `${DRAFT_PREFIX}${attemptId}`; }
+export function loadDrafts(attemptId) {
+  if (!attemptId) return null;
+  try {
+    const parsed = JSON.parse(sessionStorage.getItem(draftKey(attemptId)) || "null");
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return null;
+    const validDraft = value => value !== null && typeof value === "object" && !Array.isArray(value) &&
+      (Array.isArray(value.option_codes) || (value.category_answers !== null && typeof value.category_answers === "object"));
+    const answers = parsed.answers && typeof parsed.answers === "object" && !Array.isArray(parsed.answers)
+      ? Object.fromEntries(Object.entries(parsed.answers).filter(([, value]) => validDraft(value)))
+      : {};
+    const cursor = Number.isInteger(parsed.cursor) && parsed.cursor >= 0 ? parsed.cursor : null;
+    return { answers, cursor };
+  } catch { return null; }
+}
+export function saveDrafts(attemptId, value) {
+  if (!attemptId) return;
+  try { sessionStorage.setItem(draftKey(attemptId), JSON.stringify(value)); } catch { /* Ketahanan refresh bersifat opsional. */ }
+}
+export function clearDrafts(attemptId) {
+  if (!attemptId) return;
+  try { sessionStorage.removeItem(draftKey(attemptId)); } catch { /* Abaikan storage tidak tersedia. */ }
+}
+// Penggabungan resume: slot yang sudah terekam server (locked/timeout) selalu memakai
+// record server; slot terbuka memprioritaskan draft lokal terbaru. Draft untuk soal di
+// luar pool beku dibuang (identik kontrak MapAdventure; VirtualPet kanonis belum punya
+// kolom per-slot, sehingga loop ini future-proof tanpa mengubah perilaku lama).
+export function mergeAnswers(session, saved = {}) {
+  const merged = {};
+  for (const item of session?.questions || []) {
+    const server = item.answer_payload && Object.keys(item.answer_payload).length ? item.answer_payload : null;
+    const local = saved?.answers?.[item.id];
+    const hasLocal = !!local && Object.keys(local).length > 0;
+    if (item.locked === true || item.is_timeout === true) {
+      if (server) merged[item.id] = server;
+    } else if (hasLocal) merged[item.id] = local;
+    else if (server) merged[item.id] = server;
+  }
+  return merged;
+}
+
+// Adapt finalized server review records only; never infer correctness or regrade in the browser.
+export function virtualpetReviewRecords(review = []) {
+  return review.map((record, questionIndex) => {
+    const q = record.question;
+    const options = q.options || [];
+    const answer = record.answer_payload || {};
+    const indices = (answer.option_codes || []).map(code => options.findIndex(option => option.option_code === code)).filter(index => index >= 0);
+    return {
+      questionIndex, correct: record.correct === true,
+      selected: record.is_timeout ? null : q.type === "PGK_KATEGORI" ? answer.category_answers || {} : q.type === "PGK_MA" ? indices : indices[0] ?? null,
+      question: { ...q, question: q.text, optionDetails: options, options: options.map(option => option.option_text),
+        ...(q.answer_keys ? { answer_keys: { options: q.answer_keys.option_codes, categories: q.answer_keys.category_answers } } : {}) },
+    };
+  });
+}
+
 export function createVirtualpetClient({ getSession, actions, fetcher = fetch, onIdentityChange = () => {} }) {
   let busy = false;
   let owner = null;

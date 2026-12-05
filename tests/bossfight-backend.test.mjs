@@ -22,14 +22,17 @@ test('GET bootstrap uses verified identity and no-store', async () => {
   assert.deepEqual(h.calls, [['bossfight', { p_action: 'bootstrap', p_payload: {} }]]);
 });
 test('all supported actions use a single user-scoped RPC', async () => {
-  for (const action of ['settings', 'start', 'batch', 'finish']) {
+  for (const action of ['settings', 'start', 'batch', 'finish', 'refill']) {
     const h = setup(); const body = { action, attempt_id: '11111111-1111-1111-1111-111111111111' };
     assert.equal((await h.POST(req(body))).status, 200); assert.deepEqual(h.calls[0], ['bossfight', { p_action: action, p_payload: body }]);
   }
 });
 test('reject malformed payload/action/UUID and bounded request body', async () => {
-  for (const body of [null, [], { action: 'delete' }, { action: 'finish', attempt_id: 'bad' }]) assert.equal((await setup().POST(req(body))).status, 400);
-  assert.equal((await setup().POST(req({ action: 'start', padding: 'x'.repeat(65536) }))).status, 413);
+  for (const body of [null, [], { action: 'delete' }, { action: 'finish', attempt_id: 'bad' },
+    { action: 'refill', attempt_id: '11111111-1111-1111-1111-111111111111', records: [] }]) assert.equal((await setup().POST(req(body))).status, 400);
+  // Batas naik ke 256 KiB: satu batch submit akhir membawa seluruh jawaban lokal.
+  assert.equal((await setup().POST(req({ action: 'start', padding: 'x'.repeat(200000) }))).status, 200);
+  assert.equal((await setup().POST(req({ action: 'start', padding: 'x'.repeat(262144) }))).status, 413);
   const r = new Request('http://localhost', { method: 'POST', headers: { authorization: 'token', 'content-type': 'application/json' }, body: '{' });
   assert.equal((await setup().POST(r)).status, 400);
 });

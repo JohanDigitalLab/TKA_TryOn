@@ -62,7 +62,8 @@ test("compact header matches BossFight structure and removes redundant map label
   assert.ok(page.indexOf('aria-label="Saldo dan bintang"') > page.indexOf('<IslandNavigation'));
   assert.doesNotMatch(page, /Muat ulang data|XP profil|progres tersimpan otomatis| global/);
   assert.doesNotMatch(islands, /PULAU \{island.order_number\}|<Lock/);
-  assert.match(islands, /before:mx-auto after:mx-auto/);
+  assert.match(islands, /first:ml-auto last:mr-auto/);
+  assert.doesNotMatch(islands, /before:mx-auto after:mx-auto/);
 });
 
 test("notifications outside quiz use a dismissible popup while quiz validation stays inline", () => {
@@ -80,22 +81,27 @@ test("notifications outside quiz use a dismissible popup while quiz validation s
 test("quiz navigates bounded cursor independently of answered count with immutable current review", () => {
   const page = read("src/components/student/mapadventure/MapAdventure.jsx");
   const quiz = page.slice(page.indexOf('function Quiz('), page.indexOf('function AdventureResult('));
-  assert.match(quiz, /const hasNext = session.index < session.total - 1/);
-  assert.match(quiz, /session.index <= 0/);
-  for (const action of ['previous', 'next']) assert.match(quiz, new RegExp(`navigate\\("${action}", \\{\\s*attempt_id: session\\.attempt_id,\\s*question_id: q\\.id,\\s*\\}\\s*\\)`));
+  assert.match(quiz, /const hasNext = view.index < view.total - 1/);
+  assert.match(quiz, /view.index <= 0/);
+  for (const action of ['previous', 'next']) assert.match(quiz, new RegExp(`navigate\\("${action}", \\{\\s*attempt_id: view\\.attempt_id,\\s*question_id: q\\.id,\\s*\\}\\s*\\)`));
   assert.doesNotMatch(quiz, /hasNext = session.answered|!feedback.*game.run\("next"/);
-  assert.match(quiz, /const answerDraft = readOnly \? session.answer_payload \|\| \{\} : draft/);
+  assert.match(quiz, /const answerDraft = readOnly \? view.answer_payload \|\| \{\} : draft/);
   assert.match(quiz, /categories=\{answerDraft.category_answers \|\| \{\}\}/);
-  assert.match(quiz, /disabled=\{readOnly \|\| navigating\}/);
-  assert.match(quiz, /useQuizClock\(session, game.run, game.busy\)/);
+  assert.match(quiz, /disabled=\{readOnly \|\| navigating \|\| persistence\.toolPending\}/);
+  assert.match(quiz, /useQuizPersistence\(\{[\s\S]{0,240}run: game\.run,[\s\S]{0,240}onToolUse: game\.setLocalTools,\s*\}\)/);
+  assert.doesNotMatch(quiz, /useQuizClock/);
   assert.doesNotMatch(quiz, /allHandled/);
   assert.match(quiz, /\{hasNext \? \([\s\S]*?\)\s*:\s*\([\s\S]*?navigate\("complete_node"/);
   assert.equal((quiz.match(/navigate\("complete_node"/g) || []).length, 1);
   assert.match(quiz, /game.busy \|\| unsaved/);
   assert.ok(quiz.indexOf('{!readOnly && (') < quiz.indexOf('{visibleTools.length > 0'));
   assert.doesNotMatch(quiz, /Kirim Jawaban|onClick=\{answer\}/);
+  // Kontrak jawaban lokal: clock dan submit ditangani persistence hook; legacy per-jawaban
+  // hanya dipakai sebagai fallback tanpa proyeksi questions.
   const persistence = read("src/components/student/mapadventure/useQuizPersistence.js");
-  assert.match(persistence, /request\("answer"/);
+  assert.match(persistence, /dispatch\("answer"/);
+  assert.match(persistence, /run\("submit", \{/);
+  assert.match(persistence, /useQuizClock\(view, request, busy\)/);
 });
 
 test("subject selection and stage starts no longer depend on global session conflicts", () => {
@@ -118,4 +124,18 @@ test("topic map renders connected nodes using authoritative material and gatekee
   assert.match(source, /topic\.gatekeeper_status === "COMPLETED"/);
   assert.match(source, /onSelect\(topic\.id\)/);
   assert.match(source, /topic\.gatekeeper_stars/);
+});
+
+test("review kembali ke hasil di atas, Kemah Ilmu tanpa gate buka sumber, loader node, syarat lulus, dan guard untimed", () => {
+  const page = read("src/components/student/mapadventure/MapAdventure.jsx");
+  const persistence = read("src/components/student/mapadventure/useQuizPersistence.js");
+
+  const reviewStart = page.indexOf("{reviewing ? (");
+  const bossReviewAt = page.indexOf("<BossFightReview", reviewStart);
+  const backLinkAt = page.indexOf("Kembali ke hasil", reviewStart);
+  assert.ok(reviewStart > -1 && backLinkAt > reviewStart && backLinkAt < bossReviewAt);
+
+  assert.doesNotMatch(page, /Buka sumber materi untuk melanjutkan/);
+  assert.match(page, /Sedang memuat data…/);
+  assert.match(persistence, /const readOnly = timedStage[\s\S]*?: false;/);
 });

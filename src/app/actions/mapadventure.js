@@ -19,6 +19,9 @@ export async function buyMapadventure(payload, expectedUserId) { return service.
 export async function mapadventure_complete_node(userId, nodeId, score, usedTools, attemptId) {
   return service.completeNode(userId, nodeId, score, usedTools, attemptId);
 }
+export async function mapadventure_submit_node(userId, nodeId, answers, timeouts, tools, attemptId) {
+  return service.submitNode(userId, nodeId, attemptId, answers, timeouts, tools);
+}
 export async function mapadventure_complete_island(userId, theme_id) {
   return service.execute("complete_island", { islandId: theme_id }, userId);
 }

@@ -94,7 +94,7 @@ test('arena removes mock rewards and only displays finished server results', () 
   assert.match(ui, /playerPose === "ko" \? \{ rotate: -90/);
   assert.match(ui, /bossPose === "ko" \? \{ rotate: 90/);
   assert.match(ui, /rounded-none px-4 py-6/);
-  assert.match(ui, /: setSelected\(index\)/);
+  assert.match(ui, /setSelected\(idx\)/);
   assert.match(ui, /answer\(question.type === "PG_TUNGGAL" \? selected/);
   assert.match(ui, />Kirim Jawaban<\/button>/);
   const reset = ui.slice(ui.indexOf('function resetToReady()'), ui.indexOf('async function restart()'));
@@ -107,9 +107,9 @@ test('arena removes mock rewards and only displays finished server results', () 
   assert.match(ui, /Belum tepat! Boss membalas dengan double smash\./);
   assert.match(ui, /Waktu habis! Boss melakukan double smash\./);
   assert.match(ui,/setTimeout\(resolve, 2200\)/);
-  assert.match(ui,/setQuestionOpen\(!next.terminal\)/);
+  assert.match(ui,/setQuestionOpen\(!\(next\.terminal \|\| battle\.terminal\)\)/);
   assert.match(ui,/Number\(settings.MAX_QUESTIONS \|\| 5\)/);
   const answer = ui.slice(ui.indexOf('const answer = async'), ui.indexOf('useEffect(() => {', ui.indexOf('const answer = async')));
   assert.ok(answer.indexOf('setQuestionOpen(false)') < answer.indexOf('setImpact('));
-  assert.ok(answer.indexOf('setTimeout(resolve, 2200)') < answer.indexOf('await acceptSession(next)'));
+  assert.ok(answer.indexOf('setTimeout(resolve, 2200)') < answer.indexOf('await finalize('));
 });

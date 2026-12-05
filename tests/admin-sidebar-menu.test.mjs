@@ -55,3 +55,56 @@ test('halaman bank dan import hanya mengaktifkan menu masing-masing melalui side
   }
   assert.equal(vm.runInNewContext(expression, { active: 'Master: Settings', item: { label: 'Settings' } }), true);
 });
+
+test('mode responsive menampilkan aside bersama dan tidak lagi memuat nav layar kecil lama', () => {
+  const adminPage = read('app/admin/page.js');
+  assert.doesNotMatch(adminPage, /Navigasi admin layar kecil/);
+  assert.doesNotMatch(adminPage, /Portal sekolah/);
+  assert.match(sidebar, /aria-controls="admin-navigation-aside"/);
+  assert.match(sidebar, /aria-expanded=\{mobileOpen\}/);
+  assert.match(sidebar, /<aside[\s\S]*?id="admin-navigation-aside"/);
+  assert.match(sidebar, /aria-label="Tutup menu navigasi admin"/);
+  assert.match(sidebar, /event\.key === "Escape"/);
+  assert.match(sidebar, /router\.push\("\/admin"\)/);
+  assert.match(adminPage, /sessionStorage\.getItem\("tka-admin-active-menu"\)/);
+});
+
+test('header avatar dropdown, hapus Area Kerja, gate Manajemen untuk super_admin, dan penyesuaian Manajemen Admin', () => {
+  const workspace = read('components/admin/admin-workspace.js');
+  const adminPage = read('app/admin/page.js');
+  const avatarMenu = read('components/admin/admin-avatar-menu.js');
+
+  assert.match(workspace, /<AdminAvatarMenu \/>/);
+  assert.match(adminPage, /<AdminAvatarMenu \/>/);
+  assert.match(avatarMenu, /useTheme/);
+  assert.match(avatarMenu, /Mode Terang/);
+  assert.match(avatarMenu, /Mode Gelap/);
+  assert.match(avatarMenu, /supabase\.auth\.signOut\(\)/);
+  assert.match(avatarMenu, /\{displayName\}/);
+
+  assert.doesNotMatch(sidebar, /AREA KERJA/);
+  assert.match(sidebar, /from\("user_global_roles"\)/);
+  assert.match(sidebar, /eq\("role", "super_admin"\)/);
+
+  const fnBody = sidebar.match(/export function getVisibleAdminMenu\(isSuperAdmin\) \{[\s\S]*?\n\}/)[0];
+  const getVisibleAdminMenu = vm.runInNewContext(`(${fnBody.replace('export ', '')})`, { ADMIN_MENU: menu });
+  const operatorLabels = getVisibleAdminMenu(false).map((item) => item.label);
+  const superAdminLabels = getVisibleAdminMenu(true).map((item) => item.label);
+  assert.equal(operatorLabels.includes('Manajemen Admin'), false);
+  assert.equal(operatorLabels.includes('Pengaturan'), false);
+  assert.equal(superAdminLabels.includes('Manajemen Admin'), true);
+  assert.equal(superAdminLabels.includes('Pengaturan'), true);
+
+  assert.match(adminPage, /Akun Admin/);
+  assert.doesNotMatch(adminPage, /Akun Terdaftar/);
+  assert.match(adminPage, /p_search: "ADMIN"/);
+  for (const removed of [
+    'Onboarding Sekolah',
+    'Manajemen Profil Akademik',
+    'Melihat Bank Soal',
+    'bank_soal.view',
+    'Untuk alur impor sampai terbit',
+  ]) {
+    assert.equal(adminPage.includes(removed), false, removed);
+  }
+});

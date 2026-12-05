@@ -26,9 +26,9 @@ test('modal header and bag balance stay outside the scrolling body', () => {
 });
 
 test('quiz has two-line attempt header without any question timer across all stages', () => {
-  assert.match(quiz, /Soal \$\{session.index \+ 1\}\/\$\{session.total\}/);
+  assert.match(quiz, /Soal \$\{view.index \+ 1\}\/\$\{view.total\}/);
   assert.match(quiz, /role="timer"/);
-  assert.match(quiz, /useQuizClock\(session, game.run, game.busy\)/);
+  assert.match(quiz, /useQuizPersistence\(\{[\s\S]{0,240}run: game\.run,[\s\S]{0,240}onToolUse: game\.setLocalTools,\s*\}\)/);
   assert.match(ui, /hideHeader=\{reviewing\}/);
   assert.match(ui, /flex flex-col gap-3 sm:flex-row sm:justify-end/);
   assert.match(quiz, /subtitle=\{STAGES.find/);
@@ -39,7 +39,9 @@ test('tool badges expose icon and stock only with keyboard accessible tooltip', 
   assert.match(quiz, /aria-describedby=\{`map-tool-\$\{tool\.id\}`\}/);
   assert.match(quiz, /role="tooltip"/);
   assert.match(quiz, /group-hover:block group-focus-within:block/);
-  assert.match(quiz, /aria-hidden="true">\s*\{tool\.symbol\} \{game\.state\.inventory\[tool\.id\] \|\| 0\}/);
+  // Badge menampilkan stok EFEKTIF local session (server belum dikurangi sebelum submit).
+  assert.match(quiz, /const stock = persistence\.inventory\[tool\.id\] \|\| 0;/);
+  assert.match(quiz, /aria-hidden="true">\s*\{tool\.symbol\} \{stock\}/);
 });
 
 test('inline feedback precedes one-row controls with submit left and navigation right', () => {

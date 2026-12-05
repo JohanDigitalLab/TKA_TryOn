@@ -9,7 +9,7 @@ import { formatWhatsAppMessage } from "@/lib/student/whatsapp-message.mjs";
 import PortalHeader from "@/components/portal-header";
 import StudentActionTables from "@/components/student/action-tables";
 import DeepeningTopics from "@/components/student/deepening-topics";
-import { HISTORY_ALL_LIMIT, getHistoryPage, getHistoryTypeLabel } from "@/lib/student/history.mjs";
+import { HISTORY_ALL_LIMIT, filterCompletedHistoryRows, getHistoryPage, getHistoryTypeLabel } from "@/lib/student/history.mjs";
 
 function subscribeToClock(onChange) {
   const timer = window.setInterval(onChange, 30_000);
@@ -313,7 +313,15 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
           },
         );
         setActiveAttempts(Array.isArray(attemptsData) ? attemptsData : []);
-        setHistory(Array.isArray(historyData) ? historyData : []);
+        const isCompletedAttempt = (item) => {
+          const status = String(item?.attempt_status ?? item?.status ?? "").trim().toUpperCase();
+          return !status || status === "SUBMITTED" || status === "EXPIRED";
+        };
+        setHistory(
+          Array.isArray(historyData)
+            ? (historyData.every(isCompletedAttempt) ? historyData : historyData.filter(isCompletedAttempt))
+            : [],
+        );
         setActivityAttempts(Array.isArray(activityData) ? activityData : []);
       } catch (err) {
         if (mounted)
@@ -357,7 +365,7 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
       if (requestError) throw requestError;
       if (!Array.isArray(data))
         throw new Error("Respons riwayat server tidak valid.");
-      setHistory(data);
+      setHistory(filterCompletedHistoryRows(data));
       setHistoryPage(1);
       setShowAllHistory(nextShowAll);
     } catch (err) {

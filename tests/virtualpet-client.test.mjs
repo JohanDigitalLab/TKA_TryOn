@@ -147,10 +147,16 @@ test('UI source contract: server-only state/rewards, retry gate, ordered one-sho
   assert.match(quiz, /<BossFightChoices/);
   assert.match(quiz, /<BossFightReview/);
   assert.match(quiz, /title="Review Hasil Kuis"/);
-  assert.match(quiz, /categories: question.answer_keys.category_answers/);
+  // Review memakai records otoritatif server; kunci tidak pernah dihitung/dibaca di klien aktif.
+  assert.match(quiz, /virtualpetReviewRecords\(records/);
+  assert.doesNotMatch(quiz, /gradeVirtualpetAnswer|answer_keys\.category_answers/);
   assert.match(quiz, /submitted \|\| \{ attempt_id: session.attempt_id/);
   assert.doesNotMatch(quiz, /setInterval|remaining_seconds|score\s*[:=]/);
-  assert.match(quiz, /gradeVirtualpetAnswer/);
+  // Kontrak jawaban lokal: draft per attempt, submit batch tunggal, cleanup terkonfirmasi.
+  assert.match(quiz, /saveDrafts\(session\.attempt_id/);
+  assert.match(quiz, /clearDrafts\(session\.attempt_id\)/);
+  assert.match(quiz, /loadDrafts\(session\.attempt_id\)/);
+  assert.match(quiz, /mergeAnswers\(session, cached\)/);
   assert.match(quiz, /disabled=\{frozen\}/);
   assert.match(quiz, /last \? <button/);
   assert.doesNotMatch(quiz, /Kirim Jawaban|allConfirmed|setConfirmed|Jawaban benar!|Jawaban salah/);
@@ -177,6 +183,8 @@ test('UI source contract: server-only state/rewards, retry gate, ordered one-sho
   assert.match(room, /reviewOpen && <button type="button" onClick=\{\(\) => setReviewOpen\(false\)\}/);
   assert.match(room, /flex flex-col gap-2 sm:flex-row sm:justify-end/);
   assert.match(room, /reviewOpen \? <button type="button" className="vp-btn w-full bg-\[var\(--soft\)\] sm:w-auto"/);
-  assert.match(hook, /reviewSession/);
+  assert.match(hook, /Array\.isArray\(data\.review\)/);
+  // Draft lokal ikut dibersihkan saat akun/sesi invalid; tidak pernah di-replay otomatis.
+  assert.match(hook, /clearDrafts\(latest\.current\.session\.attempt_id\)/);
   assert.match(quiz, /Tanpa batas waktu/); assert.match(room, /result.correct/); assert.match(room, /result.rewards/);
 });

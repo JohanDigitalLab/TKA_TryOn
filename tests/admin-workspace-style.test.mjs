@@ -18,7 +18,10 @@ test('master/users and bank share shell, table card and style tokens without sid
   assert.doesNotMatch(shell, /\[&_button\]/);
   assert.ok(shell.indexOf('<AdminSidebar') < shell.indexOf('<main'));
   for (const style of ['max-w-7xl', 'min-w-0 flex-1', 'overflow-x-auto', 'rounded-2xl border border-slate-200 bg-white shadow-sm', 'focus-visible:outline-blue-600', 'disabled:opacity-60']) assert.ok(shell.includes(style), style);
-  assert.match(read('components/admin/admin-sidebar.js'), /hidden w-64 shrink-0 bg-slate-950 text-white lg:block/);
+  const sidebar = read('components/admin/admin-sidebar.js');
+  assert.match(sidebar, /shrink-0 bg-slate-950 text-white lg:static lg:z-auto lg:block lg:min-h-screen lg:w-64/);
+  assert.match(sidebar, /fixed inset-y-0 left-0 z-50 block w-72/);
+  assert.match(sidebar, /: "hidden w-64"/);
 });
 
 test('bank responsive controls and full width answers retain bottom key/delete; modal does not resize toolbar', () => {

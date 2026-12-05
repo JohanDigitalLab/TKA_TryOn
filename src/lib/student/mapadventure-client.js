@@ -5,10 +5,10 @@ export const TOOLS = [
 ];
 export const STAGES = [
   { id: "material", name: "Kemah Ilmu", symbol: "⛺" },
-  { id: "practice", name: "Latihan", symbol: "🏋️", requirement: "Lulus: 3/3 benar (100%)." },
-  { id: "sidequest", name: "Misi Sampingan", symbol: "⚔️", requirement: "Lulus: 5/5 benar (100%).", selection: "5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit." },
+  { id: "practice", name: "Latihan", symbol: "🏋️", requirement: "Syarat lulus: 100% jawaban benar" },
+  { id: "sidequest", name: "Misi Sampingan", symbol: "⚔️", requirement: "Syarat lulus: 100% jawaban benar", selection: "5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit." },
   { id: "mysterychest", name: "Peti Misteri", symbol: "🎁" },
-  { id: "gatekeeper", name: "Pos Penjaga", symbol: "🏰", requirement: "Lulus: minimal 4/5 benar (80%).", selection: "5 soal hanya SEDANG. Tidak beralih ke MUDAH atau SUSAH/SULIT bila bank kurang." },
+  { id: "gatekeeper", name: "Pos Penjaga", symbol: "🏰", requirement: "Syarat lulus: 80% jawaban benar", selection: "5 soal hanya SEDANG. Tidak beralih ke MUDAH atau SUSAH/SULIT bila bank kurang." },
 ];
 export function safeMaterialUrl(value) {
   try {
@@ -20,11 +20,19 @@ export function safeMaterialUrl(value) {
 export function categoryLabels(item) {
   return [...new Set((item.category_label || "").split("/").map(s => s.trim()).filter(Boolean))];
 }
+// Pernyataan PGK_KATEGORI yang dieliminasi 50:50 dihitung benar oleh server (auto-benar)
+// sehingga siswa tidak wajib mengisinya; helper ini dipakai validasi lokal dan proyeksi UI.
+export function eliminatedStatements(question, effects = {}) {
+  return question?.type === "PGK_KATEGORI" && Array.isArray(effects.eliminated) ? effects.eliminated : [];
+}
 export function buildAnswer(question, draft = {}, effects = {}) {
   if (question.type === "PGK_KATEGORI") {
     const categories = draft.category_answers || {};
-    if (!question.category_items.every(item => categoryLabels(item).includes(categories[item.item_number]))) throw new Error("Lengkapi seluruh kategori jawaban.");
-    return { category_answers: Object.fromEntries(question.category_items.map(item => [item.item_number, categories[item.item_number]])) };
+    const eliminated = eliminatedStatements(question, effects);
+    if (!question.category_items.every(item => eliminated.includes(String(item.item_number)) || categoryLabels(item).includes(categories[item.item_number]))) throw new Error("Lengkapi seluruh kategori jawaban.");
+    return { category_answers: Object.fromEntries(question.category_items
+      .filter(item => !eliminated.includes(String(item.item_number)))
+      .map(item => [item.item_number, categories[item.item_number]])) };
   }
   const codes = draft.option_codes || [];
   if (codes.length === 0 || (question.type === "PG_TUNGGAL" && codes.length !== 1)) throw new Error("Pilih satu jawaban.");
@@ -48,6 +56,107 @@ export function mapadventureReviewRecords(review = []) {
 }
 export function openGachaChest(request, nodeId, chestTier) {
   return request("gacha", { nodeId, ...(chestTier === undefined ? {} : { chestTier }) });
+}
+
+// Kontrak jawaban lokal (Latihan/Misi Sampingan/Pos Penjaga): draft disimpan di
+// sessionStorage per attempt (ketahanan refresh, bukan penyimpanan lintas akun karena
+// sessionStorage dibersihkan saat tab ditutup dan invalidasi akun menghapus view key).
+const DRAFT_PREFIX = "mapadventure-drafts:";
+export function draftKey(attemptId) { return `${DRAFT_PREFIX}${attemptId}`; }
+// Pemakaian tool lokal: whitelist ketat; efek hanya membawa field yang aman direkonstruksi
+// (clue/eliminated/frozen). Stok server tidak pernah terpotong sebelum submit, sehingga
+// crash = draft hilang = stok utuh kembali.
+const LOCAL_TOOLS = ["clue", "fiftyfifty", "freezetime"];
+export function sanitizeToolUsage(value) {
+  return Array.isArray(value)
+    ? value.filter(item => item && typeof item === "object" && !Array.isArray(item) &&
+      typeof item.question_id === "string" && LOCAL_TOOLS.includes(item.tool))
+      .map(item => ({ question_id: item.question_id, tool: item.tool }))
+    : [];
+}
+export function sanitizeToolEffects(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+  const out = {};
+  for (const [questionId, effect] of Object.entries(value)) {
+    if (!effect || typeof effect !== "object" || Array.isArray(effect)) continue;
+    const clean = {};
+    if (Array.isArray(effect.eliminated)) clean.eliminated = effect.eliminated.filter(code => typeof code === "string");
+    if (typeof effect.clue === "string" && effect.clue.length <= 2000) clean.clue = effect.clue;
+    if (effect.frozen === true) clean.frozen = true;
+    if (Object.keys(clean).length) out[questionId] = clean;
+  }
+  return out;
+}
+export function loadDrafts(attemptId) {
+  if (!attemptId) return null;
+  try {
+    const parsed = JSON.parse(sessionStorage.getItem(draftKey(attemptId)) || "null");
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return null;
+    const validDraft = value => value !== null && typeof value === "object" && !Array.isArray(value) &&
+      (Array.isArray(value.option_codes) || (value.category_answers !== null && typeof value.category_answers === "object"));
+    const answers = parsed.answers && typeof parsed.answers === "object" && !Array.isArray(parsed.answers)
+      ? Object.fromEntries(Object.entries(parsed.answers).filter(([, value]) => validDraft(value)))
+      : {};
+    const timeouts = Array.isArray(parsed.timeouts) ? parsed.timeouts.filter(id => typeof id === "string") : [];
+    const started = parsed.started && typeof parsed.started === "object" && !Array.isArray(parsed.started)
+      ? Object.fromEntries(Object.entries(parsed.started).filter(([key, value]) => typeof key === "string" && Number.isFinite(value)))
+      : {};
+    const cursor = Number.isInteger(parsed.cursor) && parsed.cursor >= 0 ? parsed.cursor : null;
+    const tools = sanitizeToolUsage(parsed.tools);
+    const effects = sanitizeToolEffects(parsed.effects);
+    return { answers, timeouts, started, cursor, tools, effects };
+  } catch { return null; }
+}
+export function saveDrafts(attemptId, value) {
+  if (!attemptId) return;
+  try { sessionStorage.setItem(draftKey(attemptId), JSON.stringify(value)); } catch { /* Ketahanan refresh bersifat opsional. */ }
+}
+export function clearDrafts(attemptId) {
+  if (!attemptId) return;
+  try { sessionStorage.removeItem(draftKey(attemptId)); } catch { /* Abaikan storage tidak tersedia. */ }
+}
+// Penggabungan resume: slot terkunci/timeout selalu memakai record server; slot terbuka
+// memprioritaskan draft lokal terbaru di atas jawaban server lama (alur legacy per-jawaban).
+export function mergeAnswers(session, saved = {}) {
+  const merged = {};
+  for (const item of session?.questions || []) {
+    const server = item.answer_payload && Object.keys(item.answer_payload).length ? item.answer_payload : null;
+    const local = saved?.answers?.[item.id];
+    const hasLocal = !!local && Object.keys(local).length > 0;
+    if (item.locked === true || item.is_timeout === true) {
+      if (server) merged[item.id] = server;
+    } else if (hasLocal) merged[item.id] = local;
+    else if (server) merged[item.id] = server;
+  }
+  return merged;
+}
+
+export function computeLocalToolEffect(toolId, question, stage) {
+  if (!question) return null;
+  if (toolId === "freezetime") {
+    return stage === "sidequest" ? { frozen: true } : null;
+  }
+  if (toolId === "clue") {
+    return typeof question.clue === "string" && question.clue.trim() ? { clue: question.clue } : null;
+  }
+  if (toolId === "fiftyfifty") {
+    if (question.type === "PGK_KATEGORI") {
+      const items = question.category_items || [];
+      if (items.length < 2) return { eliminated: [] };
+      const k = Math.min(Math.max(1, Math.floor(items.length / 2)), items.length - 1);
+      return { eliminated: items.slice(0, k).map(item => String(item.item_number)) };
+    }
+    if (!question.answer_keys || !Array.isArray(question.answer_keys.option_codes)) return null;
+    const options = question.options || [];
+    const keys = new Set(question.answer_keys.option_codes);
+    const wrong = options.filter(option => !keys.has(option.option_code));
+    if (options.length <= 1 || wrong.length <= 0) return { eliminated: [] };
+    const k = question.type === "PG_TUNGGAL"
+      ? Math.min(Math.max(1, Math.floor((options.length - 1) / 2)), wrong.length)
+      : Math.min(Math.floor(options.length / 2), wrong.length);
+    return { eliminated: wrong.slice(0, Math.max(0, k)).map(option => option.option_code) };
+  }
+  return null;
 }
 
 // Display server time using monotonic elapsed time, never the browser wall clock.
@@ -132,7 +241,7 @@ export function createMapadventureClient({ getSession, actions, fetcher = fetch,
         if (error.code === "ACCOUNT_CHANGED" || error.rejected) { pending = null; throw error; }
         // A lost start may have reconciled a stale completed node. Never replay
         // that click automatically into a new attempt; inspect server state first.
-        if (["start", "answer", "timeout", "next", "previous", "complete_node", "use_tool", "buy"].includes(action)) {
+        if (["start", "answer", "timeout", "next", "previous", "submit", "complete_node", "use_tool", "buy"].includes(action)) {
           pending = attempt;
           try {
             const state = await reconcile(attempt);

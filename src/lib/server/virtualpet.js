@@ -4,6 +4,14 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const object = value => value !== null && typeof value === "object" && !Array.isArray(value) && Object.getPrototypeOf(value) === Object.prototype;
 const keys = (value, allowed) => object(value) && Object.keys(value).every(key => allowed.includes(key));
 const text = (value, max) => typeof value === "string" && value.trim().length > 0 && value.length <= max;
+const pick = (value, fields) => Object.fromEntries(fields.filter(key => value?.[key] !== undefined).map(key => [key, value[key]]));
+// Bounded answer payload; never carries correctness, keys, or audit fields.
+function answerPayload(value) {
+  return {
+    ...(Array.isArray(value?.option_codes) ? { option_codes: value.option_codes.filter(code => typeof code === "string") } : {}),
+    ...(object(value?.category_answers) ? { category_answers: Object.fromEntries(Object.entries(value.category_answers).filter(([key, val]) => /^\d+$/.test(key) && typeof val === "string")) } : {}),
+  };
+}
 
 export function validPayload(action, payload) {
   if (!object(payload)) return false;
@@ -50,17 +58,33 @@ function safeError(error) {
 // Never return raw pet rows (ownership/audit columns are not UI data).
 export function publicState(data) {
   const p = data.pet;
+  // Active session projection: whitelist question fields (never frozen keys/clue/explanation).
+  const question = q => q ? { ...pick(q, ["id", "version", "type", "text", "instruction", "difficulty", "estimate_minutes", "subject", "subject_code", "education_level", "theme", "topic"]),
+    stimulus: q.stimulus ? pick(q.stimulus, ["title", "content_text", "file_url", "media_description"]) : null,
+    options: (q.options || []).map(o => pick(o, ["option_code", "option_text"])),
+    category_items: (q.category_items || []).map(c => pick(c, ["item_number", "item_text", "category_label"])),
+    ...(q.answer_payload !== undefined ? { answer_payload: answerPayload(q.answer_payload) } : {}),
+    ...(pick(q, ["locked", "is_timeout"])) } : null;
+  const session = data.session ? { ...pick(data.session, ["attempt_id", "pet_id", "scenario", "subject", "total", "deadline_at", "remaining_seconds", "resumed"]),
+    ...(Array.isArray(data.session.questions) ? { questions: data.session.questions.slice(0, 15).map(question) } : {}) } : null;
+  // Only a finalized result may publish frozen keys; active question projection stays private.
+  const review = records => (records || []).map(record => ({
+    ...pick(record, ["correct", "is_timeout"]), answer_payload: answerPayload(record.answer_payload),
+    question: { ...question({ ...record.question, answer_payload: undefined }), ...pick(record.question, ["explanation"]),
+      ...(record.question?.answer_keys ? { answer_keys: answerPayload(record.question.answer_keys) } : {}) },
+  }));
   const result = {
     pet: p ? Object.fromEntries(["id", "pet_type", "pet_name", "xp", "level", "hunger", "hydration", "happiness", "status"].map(key => [key, p[key]])) : null,
     inventory: Object.fromEntries(ITEMS.map(key => [key, data.inventory?.[key] ?? 0])),
     settings: { SHOW_TIPS: data.settings?.SHOW_TIPS },
     tip: data.tip ? { id: data.tip.id, message: data.tip.message } : null,
     profile_xp: data.profile_xp,
-    session: data.session,
+    session,
   };
   for (const key of ["attempt_id", "scenario", "score", "correct", "total", "passed", "rewards", "snacks", "resumed"]) {
     if (data[key] !== undefined) result[key] = data[key];
   }
+  if (Array.isArray(data.review)) result.review = review(data.review);
   return result;
 }
 

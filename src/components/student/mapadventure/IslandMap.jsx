@@ -33,17 +33,19 @@ export function IslandNavigation({ islands, nodes, selectedId, onSelect, busy })
   }, [selectedId, islands, updateArrows]);
 
   function scroll(direction) {
-    list.current?.scrollBy({ left: direction * list.current.clientWidth, behavior: "smooth" });
+    const element = list.current;
+    if (!element) return;
+    element.scrollBy({ left: direction * (element.clientWidth + 12), behavior: "smooth" });
   }
 
   return <nav aria-label="Daftar pulau" className="flex min-w-0 items-center gap-2">
     <button type="button" aria-label="Geser daftar pulau ke kiri" disabled={!arrows.left} onClick={() => scroll(-1)} className="shrink-0 rounded-full border bg-white p-2 shadow-sm disabled:opacity-30 dark:bg-slate-900"><ChevronLeft size={20} /></button>
-    <div ref={list} onScroll={updateArrows} className="relative flex min-w-0 flex-1 snap-x snap-mandatory gap-3 overflow-x-auto py-2 before:mx-auto after:mx-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+    <div ref={list} onScroll={updateArrows} className="relative flex min-w-0 flex-1 snap-x snap-mandatory gap-3 overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       {islands.map((island, index) => {
         const topics = nodes.filter(node => node.theme_id === island.id);
         const done = topics.filter(node => node.gatekeeper_status === "COMPLETED").length;
         const locked = island.status === "LOCKED";
-        return <button key={island.id} type="button" aria-current={selectedId === island.id ? "true" : undefined} disabled={busy || locked} onClick={() => onSelect(island.id)} className={`flex w-full shrink-0 snap-center items-center gap-3 rounded-2xl border-2 p-3 text-left transition sm:w-72 ${selectedId === island.id ? "border-indigo-400 bg-white shadow-md dark:bg-slate-800" : "border-slate-200 bg-white/60 dark:border-slate-700 dark:bg-slate-900"} ${locked ? "opacity-50" : "hover:border-indigo-300"}`}>
+        return <button key={island.id} type="button" aria-current={selectedId === island.id ? "true" : undefined} disabled={busy || locked} onClick={() => onSelect(island.id)} className={`flex w-full shrink-0 snap-center items-center gap-3 rounded-2xl border-2 p-3 text-left transition first:ml-auto last:mr-auto sm:w-72 ${selectedId === island.id ? "border-indigo-400 bg-white shadow-md dark:bg-slate-800" : "border-slate-200 bg-white/60 dark:border-slate-700 dark:bg-slate-900"} ${locked ? "opacity-50" : "hover:border-indigo-300"}`}>
           <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-400 to-violet-600 text-xl text-white ${locked ? "grayscale" : ""}`}>{["🏝️", "🌋", "🌲", "🏔️"][index % 4]}</span>
           <span className="min-w-0"><span className="block break-words text-sm font-extrabold">{island.theme}</span><span className="mt-1 block text-xs text-slate-500">{locked ? "Selesaikan pulau sebelumnya" : `${done}/${topics.length} topik selesai`}</span></span>
         </button>;

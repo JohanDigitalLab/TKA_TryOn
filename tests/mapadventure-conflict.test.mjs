@@ -15,6 +15,7 @@ const savedState = () => ({
 });
 const selected = (stage = "sidequest", node = nodeId) => ({ ...savedState(), session: {
   attempt_id: user, nodeId: node, stage, question: { id: otherNode }, index: 2, answered: 1, total: 5,
+  questions: [{ id: otherNode, question_type: "PG_TUNGGAL" }],
   tools: [], effects: {}, remaining_seconds: 50, deadline_at: "2026-11-25T04:00:00Z",
 } });
 

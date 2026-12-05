@@ -1,6 +1,17 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  buildAnswer,
+  clearDrafts,
+  computeLocalToolEffect,
+  loadDrafts,
+  mergeAnswers,
+  sanitizeToolEffects,
+  sanitizeToolUsage,
+  saveDrafts,
+} from "@/lib/student/mapadventure-client";
+import useQuizClock from "./useQuizClock";
 
 // Only exact payload confirmation can release navigation. A reconciliation response
 // containing an older server draft is not acknowledgement of the latest local edit.
@@ -12,7 +23,41 @@ export function sameAnswer(left, right) {
   return normalize(left) === normalize(right);
 }
 
-export default function useQuizPersistence({ session, run, readOnly }) {
+function slotSeconds(item, effects = {}) {
+  const explicit = Number(item?.total_seconds);
+  const estimate = Number(item?.estimate_minutes);
+  const base = Number.isFinite(explicit) && explicit > 0
+    ? explicit
+    : Math.max(1, (Number.isFinite(estimate) && estimate > 0 ? estimate : 2) * 60);
+  return base + (effects?.frozen && !item?.effects?.frozen ? 30 : 0);
+}
+
+// Latihan/Misi Sampingan/Pos Penjaga: dengan proyeksi session.questions dari server
+// (migrasi manual migration-mapadventure-local-answers.sql), jawaban, navigasi, timeout,
+// dan PEMAKAIAN TOOL disimpan di state lokal + sessionStorage. Hanya "Selesaikan sesi"
+// yang mengirim satu batch (action submit) berisi jawaban + timeouts + daftar pemakaian
+// tool; stok/ledger tool baru dikurangi server saat finalisasi submit (crash = stok utuh).
+// Tanpa proyeksi (server lama), perilaku lama per-jawaban + RPC use_tool tetap dipakai.
+export default function useQuizPersistence({ session, run, busy = false, inventory = {}, onToolUse }) {
+  const local = Array.isArray(session.questions) && session.questions.length > 0;
+  const timedStage = session.stage === "sidequest";
+  const cached = useMemo(() => (local ? loadDrafts(session.attempt_id) : null), [local, session.attempt_id]);
+  const [cursor, setCursor] = useState(() => {
+    if (!local) return session.index || 0;
+    const last = session.questions.length - 1;
+    const remembered = cached?.cursor;
+    const base = Number.isInteger(remembered) && remembered >= 0 && remembered <= last ? remembered : session.index || 0;
+    return Math.min(Math.max(0, base), last);
+  });
+  const [answers, setAnswers] = useState(() => (local ? mergeAnswers(session, cached) : {}));
+  // Node tanpa timer (practice/gatekeeper) tidak pernah timeout: draft timeout lama dibuang.
+  const [timeouts, setTimeouts] = useState(() => (local && timedStage
+    ? (cached?.timeouts || []).filter(id => (session.questions || []).some(item => item.id === id && !item.locked && !item.is_timeout))
+    : []));
+  const [started, setStarted] = useState(() => (local ? { ...(cached?.started || {}) } : {}));
+  const [toolUses, setToolUses] = useState(() => (local ? sanitizeToolUsage(cached?.tools) : []));
+  const [toolEffects, setToolEffects] = useState(() => (local ? sanitizeToolEffects(cached?.effects) : {}));
+  const [toolPending, setToolPending] = useState(false);
   const [draft, setDraft] = useState(() => session.answer_payload || {});
   const [status, setStatus] = useState("");
   const [unsaved, setUnsaved] = useState(false);
@@ -20,15 +65,135 @@ export default function useQuizPersistence({ session, run, readOnly }) {
   const navigationLock = useRef(false);
   const pending = useRef(null), flight = useRef(null), active = useRef(false);
   const retry = useRef(null), failures = useRef(0);
-  const latest = useRef({ session, run, readOnly });
-  useEffect(() => { latest.current = { session, run, readOnly }; }, [session, run, readOnly]);
+  const slot = local ? session.questions[Math.min(cursor, session.questions.length - 1)] || null : session.question;
+  const slotLocked = local && timedStage && !!slot && (slot.locked === true || slot.is_timeout === true || timeouts.includes(slot.id));
+  const feedback = local ? (slotLocked ? { question_id: slot.id, accepted: true, is_timeout: slot.is_timeout === true || timeouts.includes(slot.id) } : null) : session.feedback;
+  // Efek slot = proyeksi server (ledger lama/freezetime) digabung efek tool lokal terbaru.
+  function slotEffects(questionId) {
+    if (!questionId) return {};
+    const server = local ? (session.questions.find(item => item.id === questionId)?.effects || {}) : (session.effects || {});
+    return { ...server, ...(toolEffects[questionId] || {}) };
+  }
+  // Deadline slot: otoritas server bila ada; untuk slot yang baru dikunjungi lokal,
+  // jam sisi klien dimulai saat kunjungan pertama (kontrak jawaban lokal).
+  const currentSlotEffects = slot ? slotEffects(slot.id) : {};
+  const slotDeadline = local && timedStage && slot && !slotLocked
+    ? (slot.deadline_at
+      ? Date.parse(slot.deadline_at) + (currentSlotEffects.frozen && !slot.effects?.frozen ? 30_000 : 0)
+      : started[slot.id]
+        ? started[slot.id] + slotSeconds(slot, currentSlotEffects) * 1000
+        : null)
+    : null;
+  const view = local ? {
+    ...session,
+    index: cursor,
+    question: slot,
+    feedback,
+    answer_payload: answers[slot?.id] || {},
+    effects: currentSlotEffects,
+    deadline_at: slotDeadline ? new Date(slotDeadline).toISOString() : null,
+    remaining_seconds: slotDeadline ? Math.max(0, (slotDeadline - Date.now()) / 1000) : null,
+    total_seconds: slot ? slotSeconds(slot, currentSlotEffects) : null,
+    clock_received_at: performance.now(),
+  } : session;
+  // Ledger pemakaian untuk UI: bukti server (sesi lama) + pemakaian lokal sesi ini.
+  const toolLedger = local
+    ? [...(session.tools || []), ...toolUses.map(use => ({ tool: use.tool, question_id: use.question_id, question_index: (session.questions || []).findIndex(item => item.id === use.question_id) }))]
+    : session.tools || [];
+  // Tas peralatan lokal: stok server dikurangi pemakaian yang belum disubmit.
+  const localInventory = useMemo(() => Object.fromEntries(Object.keys(inventory).map(key => [
+    key, Math.max(0, (Number(inventory[key]) || 0) - toolUses.filter(use => use.tool === key).length),
+  ])), [inventory, toolUses]);
+  const latest = useRef({ session, run, local, view, answers, timeouts, started, cursor, tools: toolUses, effects: toolEffects, readOnly: false });
+  useEffect(() => { latest.current = { session, run, local, view, answers, timeouts, started, cursor, tools: toolUses, effects: toolEffects, readOnly }; });
+  // Sinkronkan pemakaian lokal ke halaman (tas peralatan menampilkan stok efektif).
+  useEffect(() => {
+    if (!local || !onToolUse) return;
+    onToolUse({ attempt_id: session.attempt_id, uses: toolUses });
+  }, [local, onToolUse, session.attempt_id, toolUses]);
+  function persist(overrides = {}) {
+    const current = latest.current;
+    const next = {
+      answers: current.answers, timeouts: current.timeouts,
+      started: current.started, cursor: current.cursor,
+      tools: current.tools, effects: current.effects, ...overrides,
+    };
+    saveDrafts(current.session.attempt_id, next);
+    return next;
+  }
+  function markTimedOut(questionId) {
+    // Node tanpa timer: pertanyaan TIDAK PERNAH timeout dan jawaban TIDAK PERNAH dikunci.
+    if (!local || !timedStage || !questionId) return;
+    const item = (session.questions || []).find(entry => entry.id === questionId);
+    if (!item || item.locked === true || item.is_timeout === true) return;
+    setTimeouts(current => {
+      if (current.includes(questionId)) return current;
+      const next = [...current, questionId];
+      persist({ timeouts: next });
+      return next;
+    });
+  }
+  function request(action, payload = {}) {
+    // Jawaban tidak pernah dikirim per-aksi pada mode lokal; timeout pun dicatat lokal.
+    if (local && action === "timeout") { markTimedOut(payload.question_id); return Promise.resolve(view); }
+    return run(action, payload);
+  }
+  const clock = useQuizClock(view, request, busy);
+  const readOnly = timedStage
+    ? (local ? (!!feedback || (clock.timed && clock.seconds === 0)) : (!!session.feedback || (clock.timed && clock.seconds === 0)))
+    : false;
+  // Jam slot sidequest dimulai pada kunjungan pertama slot yang belum punya deadline server.
+  useEffect(() => {
+    if (!local || !timedStage || !slot || slotLocked || slot.deadline_at || started[slot.id]) return;
+    const next = { ...started, [slot.id]: Date.now() };
+    setStarted(next);
+    persist({ started: next });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [local, session.stage, session.attempt_id, slot, slotLocked, started]);
+  // Pemakaian tool lokal: RPC use_tool kini proyeksi read-only (kecuali deadline
+  // freezetime yang tetap otoritatif server); stok dikurangi server hanya saat submit.
+  const applyTool = useCallback(async function consumeTool(toolId, questionId) {
+    const current = latest.current;
+    if (!current.local || !questionId || navigationLock.current) return null;
+    if (current.tools.some(use => use.question_id === questionId && use.tool === toolId)) return null;
+    const item = (current.session.questions || []).find(entry => entry.id === questionId);
+    if (!item || item.locked === true || item.is_timeout === true) return null;
+    const localEffect = computeLocalToolEffect(toolId, item, current.session.stage);
+    if (localEffect) {
+      const nextTools = [...current.tools, { question_id: questionId, tool: toolId }];
+      const nextEffects = { ...current.effects, [questionId]: { ...(current.effects[questionId] || {}), ...localEffect } };
+      setToolUses(nextTools);
+      setToolEffects(nextEffects);
+      persist({ tools: nextTools, effects: nextEffects });
+      return { tool_effect: { tool: toolId, question_id: questionId, ...localEffect } };
+    }
+    setToolPending(true);
+    try {
+      const saved = await current.run("use_tool", { attempt_id: current.session.attempt_id, question_id: questionId, tool: toolId });
+      if (!saved) return null; // Gagal/rejected: tidak ada pemakaian maupun efek yang dicatat.
+      const effect = saved.tool_effect || {};
+      const clean = {};
+      if (Array.isArray(effect.eliminated) && effect.eliminated.length) clean.eliminated = effect.eliminated;
+      if (typeof effect.clue === "string" && effect.clue) clean.clue = effect.clue;
+      if (effect.frozen === true) clean.frozen = true;
+      const nextTools = [...current.tools, { question_id: questionId, tool: toolId }];
+      const nextEffects = { ...current.effects, [questionId]: { ...(current.effects[questionId] || {}), ...clean } };
+      setToolUses(nextTools);
+      setToolEffects(nextEffects);
+      persist({ tools: nextTools, effects: nextEffects });
+      return saved;
+    } finally {
+      if (latest.current === current || active.current) setToolPending(false);
+    }
+  }, []);
   const flush = useCallback(async function savePending() {
+    if (latest.current.local) return true;
     clearTimeout(retry.current);
     if (flight.current) return flight.current;
     if (!pending.current) return true;
     if (latest.current.readOnly) {
-      const { session: current, run: request } = latest.current;
-      const saved = await request("bootstrap", { attempt_id: current.attempt_id });
+      const { session: current, run: dispatch } = latest.current;
+      const saved = await dispatch("bootstrap", { attempt_id: current.attempt_id });
       if (!active.current) return false;
       if (saved?.session?.attempt_id === current.attempt_id && saved.session.question?.id === current.question.id && saved.session.feedback) {
         pending.current = null; setUnsaved(false);
@@ -38,11 +203,11 @@ export default function useQuizPersistence({ session, run, readOnly }) {
       return false;
     }
     const work = async () => {
-      while (active.current && pending.current && !latest.current.readOnly) {
+      while (active.current && pending.current && !latest.current.readOnly && !latest.current.local) {
         const value = pending.current;
-        const { session: current, run: request } = latest.current;
+        const { session: current, run: dispatch } = latest.current;
         let saved = null;
-        try { saved = await request("answer", { attempt_id: current.attempt_id, question_id: current.question.id, answer_payload: value }); } catch { /* Retain draft and retry below. */ }
+        try { saved = await dispatch("answer", { attempt_id: current.attempt_id, question_id: current.question.id, answer_payload: value }); } catch { /* Retain draft and retry below. */ }
         if (!active.current) return false;
         if (saved?.session?.attempt_id === current.attempt_id && saved.session.question?.id === current.question.id && sameAnswer(saved.session.answer_payload, value)) {
           failures.current = 0;
@@ -61,8 +226,8 @@ export default function useQuizPersistence({ session, run, readOnly }) {
   }, []);
   useEffect(() => {
     active.current = true;
-    const recover = () => { if (pending.current) void flush(); };
-    const warn = event => { if (pending.current) { event.preventDefault(); event.returnValue = ""; } };
+    const recover = () => { if (pending.current && !latest.current.local) void flush(); };
+    const warn = event => { if (pending.current && !latest.current.local) { event.preventDefault(); event.returnValue = ""; } };
     window.addEventListener("beforeunload", warn);
     window.addEventListener("online", recover);
     window.addEventListener("focus", recover);
@@ -73,8 +238,30 @@ export default function useQuizPersistence({ session, run, readOnly }) {
       window.removeEventListener("focus", recover);
     };
   }, [flush]);
+  // Sinkronisasi jawaban server (resume/submit-gagal) tanpa menimpa draft lokal terbaru.
+  useEffect(() => {
+    if (!local) return;
+    setAnswers(current => {
+      const next = mergeAnswers(session, { answers: current });
+      return JSON.stringify(next) === JSON.stringify(current) ? current : next;
+    });
+    setTimeouts(current => {
+      if (!timedStage) return current.length ? [] : current;
+      const next = current.filter(id => (session.questions || []).some(item => item.id === id && !item.locked && !item.is_timeout));
+      return next.length === current.length ? current : next;
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [local, session.questions]);
   function changeDraft(value) {
     if (latest.current.readOnly || navigationLock.current) return;
+    if (latest.current.local) {
+      const id = latest.current.view.question?.id;
+      if (!id) return;
+      const next = { ...latest.current.answers, [id]: value };
+      setAnswers(next);
+      persist({ answers: next });
+      return;
+    }
     // The transient "Menyimpan jawaban…" notice is intentionally not shown; only
     // failures (and the expired-time reconciliation) surface status text.
     pending.current = value; setDraft(value); setUnsaved(true);
@@ -82,6 +269,66 @@ export default function useQuizPersistence({ session, run, readOnly }) {
   }
   async function navigate(action, payload) {
     if (navigationLock.current) return null;
+    if (latest.current.local) {
+      const { session: current, view: shown, answers: stored, timeouts: expired, tools: used } = latest.current;
+      const questions = current.questions || [];
+      if (action === "next" || action === "previous") {
+        const target = Math.min(Math.max(0, shown.index + (action === "next" ? 1 : -1)), questions.length - 1);
+        setCursor(target);
+        persist({ cursor: target });
+        return shown;
+      }
+      if (action === "complete_node") {
+        // Validasi lokal penuh sebelum satu-satunya kiriman batch ke server.
+        for (let index = 0; index < questions.length; index++) {
+          const item = questions[index];
+          if (item.locked === true || item.is_timeout === true || expired.includes(item.id)) continue;
+          try { buildAnswer(item, stored[item.id] || {}, slotEffects(item.id)); }
+          catch {
+            setCursor(index);
+            setStatus(`Lengkapi jawaban soal ${index + 1} sebelum menyelesaikan sesi.`);
+            return null;
+          }
+        }
+        setStatus("");
+        navigationLock.current = true; setNavigating(true);
+        try {
+          const batch = questions
+            .filter(item => Object.keys(stored[item.id] || {}).length > 0)
+            .map(item => ({ question_id: item.id, answer_payload: buildAnswer(item, stored[item.id], slotEffects(item.id)) }));
+          const timeoutIds = questions
+            .filter(item => expired.includes(item.id) && item.locked !== true && item.is_timeout !== true)
+            .map(item => item.id);
+          // Pemakaian tool lokal ikut disubmit; server memvalidasi lalu mengurangi stok.
+          const toolList = used
+            .filter(use => questions.some(item => item.id === use.question_id))
+            .map(({ question_id, tool }) => ({ question_id, tool }));
+          const saved = await latest.current.run("submit", {
+            attempt_id: current.attempt_id,
+            nodeId: current.nodeId,
+            ...(batch.length ? { answers: batch } : {}),
+            ...(timeoutIds.length ? { timeouts: timeoutIds } : {}),
+            ...(toolList.length ? { tools: toolList } : {}),
+          });
+          if (saved?.result) {
+            // Finalisasi server terkonfirmasi: hasil ditampilkan oleh useMapAdventure.
+            clearDrafts(current.attempt_id);
+            setStatus("");
+          } else if (saved) {
+            // Status belum pasti (rekonsiliasi) atau penolakan validasi server: draft lokal
+            // tetap disimpan agar dapat dikirim ulang setelah koneksi/pelengkapan.
+            setStatus(saved.notice || "Pengiriman belum dikonfirmasi server. Jawaban tersimpan di perangkat; coba lagi.");
+          } else {
+            setStatus("Pengiriman gagal. Jawaban tersimpan di perangkat; periksa koneksi lalu coba lagi.");
+          }
+          return saved;
+        } finally {
+          navigationLock.current = false;
+          if (active.current) setNavigating(false);
+        }
+      }
+      return null;
+    }
     navigationLock.current = true; setNavigating(true);
     try {
       if (await flush()) return await latest.current.run(action, payload);
@@ -91,5 +338,13 @@ export default function useQuizPersistence({ session, run, readOnly }) {
       if (active.current) setNavigating(false);
     }
   }
-  return { draft, status, unsaved, navigating, changeDraft, navigate };
+  return {
+    session: view, local, draft: local ? (answers[slot?.id] || {}) : draft,
+    answers, timeouts, unsaved: local ? false : unsaved, navigating, status,
+    readOnly, seconds: clock.seconds, timed: clock.timed, totalSeconds: clock.totalSeconds, percent: clock.percent,
+    changeDraft, navigate, markTimedOut,
+    // Kontrak tool lokal (mode questions): ledger gabungan untuk UI, stok efektif, applyTool.
+    tools: toolLedger, inventory: local ? localInventory : inventory, applyTool, toolPending,
+    slotEffects,
+  };
 }

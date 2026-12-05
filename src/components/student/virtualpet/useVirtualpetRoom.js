@@ -3,7 +3,7 @@
 import { startTransition, useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { bootstrapVirtualpet, settingsVirtualpet, adoptVirtualpet, feedVirtualpet, startVirtualpet, finishVirtualpet } from "@/app/actions/virtualpet";
-import { createVirtualpetClient, mapPet } from "@/lib/student/virtualpet-client";
+import { clearDrafts, createVirtualpetClient, mapPet } from "@/lib/student/virtualpet-client";
 
 export default function useVirtualpetRoom() {
   const [state, setState] = useState(null);
@@ -21,6 +21,8 @@ export default function useVirtualpetRoom() {
   const owner = useRef(null);
   const invalidate = useCallback(() => {
     generation.current += 1;
+    // Account/session boundary: never leave another attempt's local drafts behind.
+    if (latest.current?.session?.attempt_id) clearDrafts(latest.current.session.attempt_id);
     latest.current = null;
     tipsSeen.current = false;
     client.current = null;
@@ -49,7 +51,6 @@ export default function useVirtualpetRoom() {
     return new Promise(resolve => {
       startTransition(async () => {
         try {
-          const reviewSession = action === "finish" ? latest.current?.session : null;
           const data = await client.current(action, payload);
           if (!mounted.current || generation.current !== version) return resolve(null);
           const nextData = action === "settings" && latest.current?.session && !data.session
@@ -62,7 +63,9 @@ export default function useVirtualpetRoom() {
             tipsSeen.current = true;
             if (data.settings.SHOW_TIPS === "1" && data.tip?.message) setTips(data.tip);
           }
-          if (action === "finish") setResult({ ...data, review: reviewSession ? { session: reviewSession, answers: payload.answers } : null });
+          // Review hanya dari records otoritatif server (migrasi lokal-answers). Tanpa
+          // migrasi, tombol review tidak ditampilkan: kunci tidak pernah dikirim ke klien.
+          if (action === "finish") setResult({ ...data, review: Array.isArray(data.review) && data.review.length ? { records: data.review } : null });
           resolve(data);
         } catch (failure) {
           if (mounted.current) setError(failure.code === "ACCOUNT_CHANGED" ? "Akun berubah. Tekan Coba lagi untuk memuat data akun saat ini." : "" + failure.message);

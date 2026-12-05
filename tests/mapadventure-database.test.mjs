@@ -993,6 +993,142 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     }
     await db.exec('ROLLBACK'); isolated=false;
   });
+  await t.test('local-answers upgrade projects frozen questions, merges batch submit with server authority, and is repeatable',async()=>{
+    await db.exec('BEGIN'); isolated=true;
+    const upgrade=async()=>{
+      const local=await sql('migration-mapadventure-local-answers.sql');
+      await db.exec(local.replace(/^BEGIN;$/m,'').replace(/^COMMIT;$/m,''));
+    };
+    await upgrade(); await upgrade();
+    await db.query('UPDATE map_adventure_tools SET clue=5 WHERE user_id=$1',[uid]);
+    let s=await start(nodeId,'practice'); const aid=s.attempt_id;
+    // Proyeksi questions: seluruh slot beku menyertakan answer_keys, clue, dan explanation.
+    assert.equal(s.questions.length,3);
+    assert.deepEqual(s.questions.map(q=>q.id),JSON.parse(JSON.stringify((await rows('SELECT pool FROM private.mapadventure_sessions WHERE attempt_id=$1',[aid]))[0].pool)).map(q=>q.id));
+    for(const q of s.questions) { assert.ok(q.answer_keys && typeof q.answer_keys==='object'); assert.notEqual(q.explanation,undefined); assert.equal(q.locked,false); assert.equal(typeof q.has_clue,'boolean'); }
+    assert.equal((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[aid]))[0].n,0,'tanpa jawaban tidak ada baris exam');
+    // Submit batch sekali: seluruh jawaban dinilai server, result final dan idempoten.
+    let r=await rpc('submit',{attempt_id:aid,answers:s.questions.map(q=>({question_id:q.id,answer_payload:good(q)}))});
+    assert.equal(r.result.correct,3); assert.equal(r.result.passed,true); assert.equal(r.result.attempt_id,aid);
+    assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[aid]))[0].n),3);
+    assert.deepEqual((await rpc('submit',{attempt_id:aid})).result,r.result);
+    // Draft untuk soal di luar pool ditolak; submit pada sesi selesai mengembalikan hasil beku.
+    const second=await start(nodeId,'gatekeeper');
+    await assert.rejects(rpc('submit',{attempt_id:second.attempt_id,answers:[{question_id:uid,answer_payload:{option_codes:['A']}}]}),/Unknown question in payload/);
+    await assert.rejects(rpc('submit',{attempt_id:second.attempt_id,answers:[{question_id:second.questions[0].id,answer_payload:{option_codes:['Z']}}]}),/Invalid draft/);
+    await rpc('submit',{attempt_id:second.attempt_id,answers:second.questions.map(q=>({question_id:q.id,answer_payload:good(q)}))});
+    // Node TANPA timer tidak pernah timeout/lock: timeouts ditolak pada practice/gatekeeper,
+    // dan kondisi records palsu dari state lama dibersihkan saat bootstrap/resume.
+    const untimed=await start(nodeId,'practice');
+    await assert.rejects(rpc('submit',{attempt_id:untimed.attempt_id,timeouts:[untimed.questions[0].id]}),/Only sidequest questions can time out/);
+    await db.query("UPDATE private.mapadventure_sessions SET records=jsonb_build_array(jsonb_build_object('question_id',$1::text,'answer_payload','{}'::jsonb,'locked',true,'is_timeout',true)),question_ledger=jsonb_build_object('0',jsonb_build_object('deadline_at',clock_timestamp()-interval '1 hour','total_seconds',1)),question_deadline_at=clock_timestamp()-interval '1 hour',feedback=jsonb_build_object('question_id',$1::text,'accepted',true,'is_timeout',true) WHERE attempt_id=$2::uuid",[untimed.questions[0].id,untimed.attempt_id]);
+    const healed=await resume(untimed);
+    assert.equal(healed.feedback,null); assert.equal(healed.deadline_at,null);
+    assert.equal(healed.questions[0].locked,false); assert.equal(healed.questions[0].is_timeout,false);
+    assert.equal((await rows('SELECT question_ledger FROM private.mapadventure_sessions WHERE attempt_id=$1',[untimed.attempt_id]))[0].question_ledger['0'].deadline_at,undefined);
+    r=await rpc('submit',{attempt_id:untimed.attempt_id,answers:untimed.questions.map(q=>({question_id:q.id,answer_payload:good(q)}))});
+    assert.equal(r.result.passed,true); assert.ok(r.result.review.every(x=>!x.is_timeout),'slot latihan tidak pernah dinilai timeout');
+    // Tool lokal: use_tool read-only (stok tidak berkurang, efek tidak dipersist),
+    // submit memuat pemakaian dan server baru mengurangi stok SEKALI (idempoten).
+    s=await start(nodeId,'sidequest'); const sid=s.attempt_id;
+    const clue=await rpc('use_tool',{attempt_id:sid,question_id:s.questions[1].id,tool:'clue'});
+    assert.equal(clue.tool_effect.clue,'Frozen clue','efek clue diproyeksikan ke klien');
+    assert.equal(clue.inventory.clue,5,'stok tidak dikurangi saat pemakaian');
+    assert.equal(clue.session.questions[1].effects.clue,undefined,'efek clue tidak dipersist ke ledger sesi');
+    assert.equal(clue.session.tools.length,0,'ledger tools sesi tetap kosong selama sesi');
+    await assert.rejects(rpc('use_tool',{attempt_id:sid,question_id:uid,tool:'clue'}),/current frozen/);
+    await expire(s);
+    const timed=await resume({attempt_id:sid,question_id:s.questions[0].id,question:s.questions[0]});
+    assert.ok(timed.feedback); assert.equal(timed.questions[0].locked,true); assert.equal(timed.questions[0].is_timeout,true);
+    r=await rpc('submit',{attempt_id:sid,
+      answers:[{question_id:s.questions[0].id,answer_payload:good(s.questions[0])}]
+        .concat(s.questions.slice(1,3).map(q=>({question_id:q.id,answer_payload:good(q)})))
+        .concat([{question_id:s.questions[4].id,answer_payload:good(s.questions[4])}]),
+      timeouts:[s.questions[3].id],
+      tools:[{question_id:s.questions[1].id,tool:'clue'}]});
+    assert.equal(r.result.total,5); assert.equal(r.result.correct,3); assert.equal(r.result.passed,false);
+    assert.equal(r.result.review[0].is_timeout,true,'draft klien tidak boleh membatalkan timeout server');
+    assert.equal(r.result.review[3].is_timeout,true);
+    assert.equal(r.inventory.clue,4,'stok clue berkurang tepat sekali saat finalisasi submit');
+    assert.deepEqual(r.result.tools,[{tool:'clue',question_id:s.questions[1].id,question_index:1}]);
+    assert.deepEqual((await rpc('submit',{attempt_id:sid})).result,r.result);
+    assert.equal((await rpc('bootstrap')).inventory.clue,4,'replay submit tidak mengurangi stok dua kali');
+    // Deklarasi tool ilegal ditolak sebelum finalisasi: soal asing, freezetime di stage untimed,
+    // duplikat tool per soal, tipe tool asing.
+    const forged=await start(nodeId,'sidequest');
+    await assert.rejects(rpc('submit',{attempt_id:forged.attempt_id,tools:[{question_id:uid,tool:'clue'}]}),/Unknown question in payload/);
+    const untimedTool=await start(nodeId,'practice');
+    await assert.rejects(rpc('submit',{attempt_id:untimedTool.attempt_id,tools:[{question_id:untimedTool.questions[0].id,tool:'freezetime'}]}),/Invalid tool usage/);
+    await assert.rejects(rpc('submit',{attempt_id:forged.attempt_id,tools:[{question_id:forged.questions[0].id,tool:'clue'},{question_id:forged.questions[0].id,tool:'clue'}]}),/Tool already used/);
+    await assert.rejects(rpc('submit',{attempt_id:forged.attempt_id,tools:[{question_id:forged.questions[0].id,tool:'secondchance'}]}),/Invalid tool usage/);
+    await assert.rejects(rpc('submit',{attempt_id:forged.attempt_id,tools:'clue'}),/Invalid tool usage/);
+    // Aksi legacy tetap dilayani pada sesi baru.
+    const legacy=await start(nodeId,'practice');
+    await rpc('answer',{attempt_id:legacy.attempt_id,question_id:legacy.questions[0].id,answer_payload:good(legacy.questions[0])});
+    await rpc('next',{attempt_id:legacy.attempt_id,question_id:legacy.questions[0].id});
+    assert.match((await rpc('complete_node',{attempt_id:legacy.attempt_id})).notice,/Lengkapi/);
+    await db.exec('ROLLBACK'); isolated=false;
+  });
+  await t.test('50:50 is server-authoritative, deterministic per type, and consumed only at submit',async()=>{
+    await db.exec('BEGIN'); isolated=true;
+    const upgrade=await sql('migration-mapadventure-local-answers.sql');
+    await db.exec(upgrade.replace(/^BEGIN;$/m,'').replace(/^COMMIT;$/m,''));
+    await db.query('UPDATE map_adventure_tools SET fiftyfifty=5,clue=5,freezetime=5 WHERE user_id=$1',[uid]);
+    // PGK_MA seragam dengan 4 opsi dan kunci tunggal B (dibekukan saat start).
+    await db.exec("UPDATE questions SET question_type='PGK_MA' WHERE theme='A' AND topic='A1';");
+    await db.exec("DELETE FROM question_options WHERE question_version_id IN (SELECT v.id FROM question_versions v JOIN questions q ON q.id=v.question_id WHERE q.theme='A' AND q.topic='A1');");
+    await db.exec("INSERT INTO question_options SELECT v.id,x.code,x.code,x.ord,x.code='B' FROM question_versions v JOIN questions q ON q.id=v.question_id CROSS JOIN (VALUES('A',1),('B',2),('C',3),('D',4)) x(code,ord) WHERE q.theme='A' AND q.topic='A1';");
+    const s=await start(nodeId,'practice'); const aid=s.attempt_id;
+    const pgkma=s.questions[0]; assert.equal(pgkma.type,'PGK_MA');
+    const first=await rpc('use_tool',{attempt_id:aid,question_id:pgkma.id,tool:'fiftyfifty'});
+    const second=await rpc('use_tool',{attempt_id:aid,question_id:pgkma.id,tool:'fiftyfifty'});
+    assert.deepEqual(first.tool_effect.eliminated,second.tool_effect.eliminated,'eliminasi deterministik antar panggilan');
+    // Cap PGK_MA = floor(4/2)=2 dari total opsi: maksimal 50% TOTAL, kunci tidak pernah hilang.
+    assert.equal(first.tool_effect.eliminated.length,2,'maksimal 50% total opsi tereliminasi');
+    assert.ok(!first.tool_effect.eliminated.includes('B'),'pilihan benar tidak pernah tereliminasi');
+    assert.ok(first.tool_effect.eliminated.every(code=>['A','C','D'].includes(code)));
+    assert.equal(first.inventory.fiftyfifty,5,'stok fiftyfifty utuh selama sesi');
+    assert.equal(first.session.tools.length,0,'pemakaian belum tercatat di server');
+    // Kasus pilihan salah < 50% total (keys A,B,C => salah hanya D): SEMUA salah tereliminasi.
+    await db.query("UPDATE private.mapadventure_sessions SET pool=(SELECT jsonb_agg(jsonb_set(x,'{answer_keys,option_codes}','[\"A\",\"B\",\"C\"]') ORDER BY ord) FROM jsonb_array_elements(pool) WITH ORDINALITY e(x,ord)) WHERE attempt_id=$1",[aid]);
+    const almost=await rpc('use_tool',{attempt_id:aid,question_id:pgkma.id,tool:'fiftyfifty'});
+    assert.deepEqual(almost.tool_effect.eliminated,['D'],'satu-satunya pilihan salah (<50% total) ikut tereliminasi semua');
+    await db.query("UPDATE private.mapadventure_sessions SET pool=(SELECT jsonb_agg(jsonb_set(x,'{answer_keys,option_codes}','[\"B\"]') ORDER BY ord) FROM jsonb_array_elements(pool) WITH ORDINALITY e(x,ord)) WHERE attempt_id=$1",[aid]);
+    // Jawaban opsi tereliminasi ditolak server saat submit; jawaban valid + deklarasi tool lulus.
+    await assert.rejects(rpc('submit',{attempt_id:aid,
+      answers:s.questions.map(q=>({question_id:q.id,answer_payload:{option_codes:[first.tool_effect.eliminated[0]]}})),
+      tools:[{question_id:pgkma.id,tool:'fiftyfifty'}]}),/Eliminated option cannot be selected/);
+    const r=await rpc('submit',{attempt_id:aid,
+      answers:s.questions.map(q=>({question_id:q.id,answer_payload:{option_codes:['B']}})),
+      tools:[{question_id:pgkma.id,tool:'fiftyfifty'}]});
+    assert.equal(r.result.correct,3); assert.equal(r.result.passed,true);
+    assert.equal(r.inventory.fiftyfifty,4,'stok berkurang tepat sekali saat finalisasi');
+    assert.equal(r.result.stars,2,'pemakaian tool menurunkan bintang ke 2');
+    assert.deepEqual((await rpc('bootstrap')).inventory.fiftyfifty,4,'replay/read-only tidak mengurangi ulang');
+    // PGK_KATEGORI: pernyataan tereliminasi dihitung BENAR tanpa input siswa.
+    await db.exec("UPDATE questions SET question_type='PGK_KATEGORI' WHERE theme='A' AND topic='A1';");
+    await db.exec("DELETE FROM question_options WHERE question_version_id IN (SELECT v.id FROM question_versions v JOIN questions q ON q.id=v.question_id WHERE q.theme='A' AND q.topic='A1');");
+    await db.exec("DELETE FROM question_category_items WHERE question_version_id IN (SELECT v.id FROM question_versions v JOIN questions q ON q.id=v.question_id WHERE q.theme='A' AND q.topic='A1');");
+    await db.exec("INSERT INTO question_category_items SELECT v.id,x.i,'Statement','Benar / Salah',x.answer FROM question_versions v JOIN questions q ON q.id=v.question_id CROSS JOIN (VALUES(1,'Benar'),(2,'Salah')) x(i,answer) WHERE q.theme='A' AND q.topic='A1';");
+    const kategori=await start(nodeId,'gatekeeper'); const kid=kategori.attempt_id;
+    assert.equal(kategori.questions.length,5);
+    const statements=await rpc('use_tool',{attempt_id:kid,question_id:kategori.questions[0].id,tool:'fiftyfifty'});
+    assert.equal(statements.tool_effect.kind,'statements');
+    assert.equal(statements.tool_effect.eliminated.length,1,'floor(2/2)=1 pernyataan dari 2 tereliminasi');
+    const kept=String(kategori.questions[0].category_items.find(c=>!statements.tool_effect.eliminated.includes(String(c.item_number))).item_number);
+    // Hanya pernyataan tersisa dijawab pada slot ber-tool (dengan nilai kunci); slot lain penuh.
+    const full={category_answers:{1:'Benar',2:'Salah'}};
+    const done=await rpc('submit',{attempt_id:kid,answers:kategori.questions.map(q=>({question_id:q.id,
+      answer_payload:q.id===kategori.questions[0].id?{category_answers:{[kept]:kept==='1'?'Benar':'Salah'}}:full})),
+      tools:[{question_id:kategori.questions[0].id,tool:'fiftyfifty'}]});
+    assert.equal(done.inventory.fiftyfifty,3,'stok fiftyfifty berkurang sekali lagi (5→4 submit PGK_MA, 4→3 submit kategori)');
+    assert.equal(done.result.total,5); assert.equal(done.result.correct,5,'pernyataan tereliminasi otomatis benar');
+    assert.equal(done.result.passed,true);
+    // Baris exam tetap lengkap (server mengisi kunci pernyataan tereliminasi, tanpa bocor ke result).
+    const examRow=(await rows('SELECT answer_payload FROM exam_attempt_answers WHERE attempt_id=$1 AND question_id=$2',[kid,kategori.questions[0].id]))[0].answer_payload;
+    assert.equal(Object.keys(examRow.category_answers).length,2);
+    await db.exec('ROLLBACK'); isolated=false;
+  });
   await t.test('balance conflict, incompatible wallet redeploy and insufficient purchase fail closed',async()=>{
     await db.exec('BEGIN');
     await db.exec(`UPDATE user_wallet SET points=0 WHERE user_id='${uid}'; UPDATE map_adventure_status SET points=0 WHERE user_id='${uid}'`);
