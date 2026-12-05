@@ -103,7 +103,7 @@ BEGIN
     public.get_competency_level(
       CASE WHEN stats.answered > 0
         THEN stats.correct::numeric * 100 / stats.answered
-        ELSE 0
+        ELSE NULL
       END
     )
   FROM (
@@ -210,7 +210,7 @@ BEGIN
   END IF;
 
   -- Hitung ulang penuh (idempoten) dari student_competency siswa sekolah ini:
-  -- total siswa, siswa berskor > 0, rata-rata skor valid, lalu level kompetensi.
+  -- total siswa, siswa berskor non-NULL (termasuk 0), rata-rata skor valid, lalu level kompetensi.
   INSERT INTO public.school_competency (
     school_id, subject_name, theme, topic, no_of_students,
     no_of_valid_scores, average_score, competency_level
@@ -223,15 +223,15 @@ BEGIN
     stats.students,
     stats.valid_scores,
     stats.average_score,
-    public.get_competency_level(COALESCE(stats.average_score, 0))
+    public.get_competency_level(stats.average_score)
   FROM (
     SELECT
       sc.subject AS subject,
       sc.theme,
       sc.topic,
       count(DISTINCT sc.user_id)::integer AS students,
-      count(DISTINCT sc.user_id) FILTER (WHERE sc.score > 0)::integer AS valid_scores,
-      avg(sc.score) FILTER (WHERE sc.score > 0) AS average_score
+      count(DISTINCT sc.user_id) FILTER (WHERE sc.score IS NOT NULL)::integer AS valid_scores,
+      avg(sc.score) FILTER (WHERE sc.score IS NOT NULL) AS average_score
     FROM public.student_competency sc
     JOIN public.profiles p ON p.id = sc.user_id AND p.school_id = p_school_uid
     GROUP BY sc.subject, sc.theme, sc.topic

@@ -13,14 +13,19 @@ function canonicalHtml(value) {
   hydrateMaterialMath(node, true); hydrateLegacyMath(node, true);
   return serializeMaterialEditor(node).trim();
 }
+import * as XLSX from 'xlsx';
 import { supabase } from '@/lib/supabase';
+import { useAdminToast } from '@/components/admin/admin-toast';
 import MasterRichTextEditor from '@/components/admin/master-rich-text-editor';
 import LearningMaterial from '@/components/learning-material';
 import { BANK_PAGE_SIZE, BANK_STATUSES, BANK_STATUS_LABELS, BANK_TYPES, FILTER_FIELDS, latestVersion, normalizeBankPayload, wordCount } from '@/lib/admin/question-bank.mjs';
+import { buildBankExportWorkbook } from '@/lib/admin/question-import.mjs';
 
 const labels = {education_level_id:'Jenjang',grade:'Kelas',subject_code:'Mata pelajaran',theme:'Tema',topic:'Topik',difficulty:'Kesulitan'};
 const typeLabels = {PG_TUNGGAL:'Pilihan Ganda Tunggal',PGK_MA:'Pilihan Ganda Kompleks',PGK_KATEGORI:'Pilihan Ganda Kategori'};
 export default function QuestionBankPage() {
+  const toast = useAdminToast();
+  const setMessage = (msg) => { if (msg) toast.success(msg); };
   const [filters,setFilters] = useState({});
   const [search,setSearch] = useState('');
   const [active,setActive] = useState(null);
@@ -31,17 +36,15 @@ export default function QuestionBankPage() {
   const [metadata,setMetadata] = useState(EMPTY_METADATA);
   const subjects = metadata.subjects;
   const [metadataReady,setMetadataReady] = useState(false);
-  const [capped,setCapped] = useState(false);
   const uploadLock = useRef({});
   const baseline = useRef('');
   useEffect(() => {
     let live = true;
-    loadBankMetadata(api).then(data => { if(live) { setMetadata(data); setMetadataReady(true); } }).catch(error => { if(live) setMessage(error.message); });
+    loadBankMetadata(api).then(data => { if(live) { setMetadata(data); setMetadataReady(true); } }).catch(error => { if(live) toast.error(error.message); });
     return () => { live = false; };
-  }, []);
+  }, [toast]);
   const [busy,setBusy] = useState(false);
   const [uploads,setUploads] = useState({});
-  const [message,setMessage] = useState('');
   const lock = useRef(false);
   const panel = useRef(null);
   const uploading = Object.values(uploads).some(Boolean);
@@ -55,12 +58,13 @@ export default function QuestionBankPage() {
   }
   async function load(criteria,start=0) {
     const result = await api({action:'search',...criteria,offset:start});
-    setRows(result.rows); setTotal(result.total); setCapped(result.capped); setOffset(start); setActive(criteria);
+    setRows(result.rows); setTotal(result.total); setOffset(start); setActive(criteria);
+    if (result.capped) toast.warning('Hasil dibatasi 500 soal. Persempit filter untuk menemukan soal lainnya.');
   }
   async function run(action) {
     if (lock.current || Object.values(uploadLock.current).some(Boolean)) return;
-    lock.current=true; setBusy(true); setMessage('');
-    try { await action(); } catch(error) { setMessage(error.message); }
+    lock.current=true; setBusy(true);
+    try { await action(); } catch(error) { toast.error(error.message); }
     finally { lock.current=false; setBusy(false); }
   }
   function confirmLeave() {
@@ -103,7 +107,7 @@ export default function QuestionBankPage() {
       categories:(v.question_category_items?.[0]?.category_label || 'BENAR / SALAH').split(/\s*\/\s*/),clue:v.clue || '',estimate_minutes:v.estimate_minutes ?? 2};
     baseline.current = bankFormSnapshot(nextForm,canonicalHtml);
     setForm(nextForm);
-    setMessage(''); setTimeout(()=>panel.current?.scrollIntoView({behavior:'smooth',block:'start'}),0);
+    setTimeout(()=>panel.current?.scrollIntoView({behavior:'smooth',block:'start'}),0);
   }
   const change=(key,value)=>setForm(prev=>({...prev,[key]:value}));
   const index=form?rows.findIndex(q=>q.id===form.id):-1;
@@ -126,7 +130,37 @@ export default function QuestionBankPage() {
   async function save() {
     const payload=normalizeBankPayload(form);
     await api({action:'save',id:form.id,version_id:form.version_id,expected_status:form.expected_status,payload});
-    setForm(null); await load(active,offset); setMessage('Revisi baru berhasil disimpan; histori tetap tersedia.');
+    setForm(null); await load(active,offset); toast.success('Revisi baru berhasil disimpan; histori tetap tersedia.');
+  }
+  async function exportXlsx() {
+    const criteria = active || { search, filters };
+    const allRows = [];
+    let currentOffset = 0;
+    let isCapped = false;
+    while (true) {
+      const result = await api({ action: 'search', ...criteria, offset: currentOffset });
+      const batch = result.rows || [];
+      allRows.push(...batch);
+      isCapped = Boolean(result.capped);
+      currentOffset += batch.length;
+      if (batch.length === 0 || currentOffset >= (result.total || 0)) break;
+    }
+    if (!allRows.length) {
+      toast.warning('Tidak ada soal yang cocok untuk diexport.');
+      return;
+    }
+    let templateBuffer = null;
+    try {
+      const resp = await fetch('/templates/template-exim-bank-soal.xlsx', { cache: 'no-store' });
+      if (resp.ok) templateBuffer = await resp.arrayBuffer();
+    } catch {
+      templateBuffer = null;
+    }
+    const wb = buildBankExportWorkbook(allRows, templateBuffer);
+    const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
+    const fileName = `export-bank-soal-${stamp}.xlsx`;
+    XLSX.writeFile(wb, fileName);
+    toast.success(`Berhasil mengexport ${allRows.length} soal ke ${fileName}.${isCapped ? ' (Dibatasi maksimal 500 soal; persempit filter jika perlu.)' : ''}`);
   }
   async function archive(q) {
     if (!window.confirm(`Arsipkan soal ${q.question_code}? Konten dan histori tidak dihapus.`)) return;
@@ -144,17 +178,17 @@ export default function QuestionBankPage() {
       {FILTER_FIELDS.map(key=>select(key,filters,setFilters))}
       <label className={labelClass}>Jenis Soal<select className={inputClass} value={filters.question_type || ''} disabled={disabled} onChange={e=>setFilters(prev=>({...prev,question_type:e.target.value}))}><option value="">Semua Jenis Soal</option>{BANK_TYPES.map(value=><option key={value} value={value}>{typeLabels[value]}</option>)}</select></label>
       <label className={labelClass}>Status<select className={inputClass} value={filters.question_status || ''} disabled={disabled} onChange={e=>setFilters(prev=>({...prev,question_status:e.target.value}))}><option value="">Semua Status</option>{BANK_STATUSES.map(value=><option key={value} value={value}>{BANK_STATUS_LABELS[value]}</option>)}</select></label>
-      <button className={`${primaryButtonClass} self-end`} disabled={disabled}>Cari</button>
+      <div className="flex flex-wrap gap-2 self-end">
+        <button type="submit" className={primaryButtonClass} disabled={disabled}>Cari</button>
+        <button type="button" className={secondaryButtonClass} disabled={disabled} onClick={()=>run(exportXlsx)}>Export XLSX</button>
+      </div>
     </form>
-    {message && <p role="status" className="p-3 bg-amber-50 border rounded">{message}</p>}
     <AdminTableCard><table className={tableClass}><thead className={tableHeadClass}><tr>{['#','Kode soal','Jenjang / kelas','Mapel','Tema / topik','Pertanyaan','Jenis soal','Kesulitan','Status','Aksi'].map(v=><th scope="col" className="px-4 py-3" key={v}>{v}</th>)}</tr></thead><tbody className="divide-y divide-slate-100">
       {rows.map((q,i)=><tr key={q.id} className="align-top text-slate-700 hover:bg-slate-50 [&>td]:px-4 [&>td]:py-3"><td>{offset+i+1}</td><td className="font-semibold whitespace-nowrap">{q.question_code}</td><td>{q.education_level_id}<br/><span className="text-xs text-slate-500">Kelas {q.grade}</span></td><td>{q.subject_name}</td><td>{q.theme || '-'}<br/><span className="text-xs text-slate-500">{q.topic || '-'}</span></td><td className="min-w-64 max-w-lg break-words"><LearningMaterial value={latestVersion(q)?.question_text || ''}/></td><td>{typeLabels[q.question_type] || q.question_type}</td><td>{q.difficulty}</td><td><span className="inline-flex rounded-lg border border-slate-200 bg-slate-50 px-2 py-1 text-xs font-semibold">{q.question_status}</span></td><td><div className="flex flex-wrap justify-end gap-2"><button disabled={disabled} className={`rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-60`} onClick={()=>run(()=>review(q))}>Review</button><button disabled={disabled} className={`rounded-lg border border-rose-300 bg-white px-3 py-1.5 text-xs font-bold text-rose-700 hover:bg-rose-50 disabled:opacity-60`} onClick={()=>run(()=>archive(q))}>Arsipkan</button></div></td></tr>)}
       {!rows.length && <tr><td colSpan={10} className="p-8 text-center">{busy?'Memuat…':active?'Tidak ada soal yang cocok.':'Belum ada pencarian. Isi filter lalu klik Cari.'}</td></tr>}
     </tbody></table></AdminTableCard>
     {active && <nav aria-label="Paging Bank Soal" className="flex flex-wrap justify-between gap-3 items-center text-sm"><button className={secondaryButtonClass} disabled={disabled || offset===0} onClick={()=>run(()=>paginate(Math.max(0,offset-BANK_PAGE_SIZE)))}>Halaman sebelumnya</button><span className="text-slate-600">{total} hasil · halaman {offset/BANK_PAGE_SIZE+1}</span><button className={secondaryButtonClass} disabled={disabled || offset+BANK_PAGE_SIZE>=total} onClick={()=>run(()=>paginate(offset+BANK_PAGE_SIZE))}>Halaman berikutnya</button></nav>}
-    {capped && <p role="status">Hasil dibatasi 500 soal. Persempit filter untuk menemukan soal lainnya.</p>}
     {form && <QuestionBankModal onClose={closeReview}><div className="flex justify-between gap-4"><h2 id="bank-review-title" className="font-bold text-xl">Review {form.question_code}</h2><button aria-label="Tutup review" disabled={disabled} onClick={closeReview}>Tutup</button></div>
-      {message && <p role="alert">{message}</p>}
       <nav aria-label="Navigasi review soal" className="flex flex-wrap items-center gap-3">
         <span aria-live="polite" className="text-sm font-semibold text-slate-600"># {index<0?0:offset+index+1} / {Math.min(total,500)}</span>
         <button className={secondaryButtonClass} disabled={disabled || index<0 || offset+index<=0} onClick={()=>run(()=>navigate('first'))}>Pertama</button>

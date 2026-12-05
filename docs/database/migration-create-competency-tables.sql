@@ -161,7 +161,7 @@ BEGIN
     public.get_competency_level(
       CASE WHEN COALESCE(stats.answered, 0) > 0
         THEN stats.correct::numeric * 100 / stats.answered
-        ELSE 0
+        ELSE NULL
       END
     )
   FROM (
@@ -243,13 +243,13 @@ BEGIN
     COALESCE(stats.students, 0),
     COALESCE(stats.valid_scores, 0),
     stats.average_score,
-    public.get_competency_level(COALESCE(stats.average_score, 0))
+    public.get_competency_level(stats.average_score)
   FROM public.subject_topics qt
   LEFT JOIN LATERAL (
     SELECT
       count(*)::integer AS students,
-      count(*) FILTER (WHERE s.score > 0)::integer AS valid_scores,
-      avg(s.score) FILTER (WHERE s.score > 0) AS average_score
+      count(*) FILTER (WHERE s.score IS NOT NULL)::integer AS valid_scores,
+      avg(s.score) FILTER (WHERE s.score IS NOT NULL) AS average_score
     FROM (
       SELECT
         ea.user_id,

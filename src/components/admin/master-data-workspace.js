@@ -4,8 +4,12 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import AdminWorkspace, { AdminTableCard, inputClass, labelClass, buttonClass, tableClass, tableHeadClass } from "@/components/admin/admin-workspace";
+import * as adminToastModule from "@/components/admin/admin-toast";
+
+const FALLBACK_TOAST = { error: () => {}, warning: () => {}, success: () => {}, info: () => {} };
 import MasterRichTextEditor from "@/components/admin/master-rich-text-editor";
 import TopicIconInput from "@/components/admin/topic-icon-input";
+import ProfileSchoolSelect from "@/components/admin/profile-school-select";
 import { buildMasterPayload } from "@/lib/admin/master-fields.mjs";
 
 const PAGE_SIZE = 25;
@@ -51,14 +55,16 @@ export default function MasterDataWorkspace({
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState({ column: null, direction: "asc" });
   const [debouncedSearch, setDebouncedSearch] = useState("");
+  const toast = (adminToastModule.useAdminToast ? adminToastModule.useAdminToast() : null) || FALLBACK_TOAST;
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
-  const [notice, setNotice] = useState("");
   const [modal, setModal] = useState(null); // { mode, row }
   const [values, setValues] = useState({});
   const [saving, setSaving] = useState(false);
+  const [schoolReady, setSchoolReady] = useState(false);
+  const changeSchool = useCallback((school_id) => {
+    setValues((previous) => ({ ...previous, school_id }));
+  }, []);
   const [uploading, setUploading] = useState(false);
-  const [formError, setFormError] = useState("");
   const [pendingDelete, setPendingDelete] = useState(null);
   const [deleting, setDeleting] = useState(false);
   const [reloadToken, setReloadToken] = useState(0);
@@ -106,10 +112,9 @@ export default function MasterDataWorkspace({
         }
         setRows(Array.isArray(data?.rows) ? data.rows : []);
         setTotal(Number(data?.total ?? 0));
-        setError("");
       } catch (err) {
         if (active) {
-          setError(err.message || "Data master gagal dimuat.");
+          toast.error(err.message || "Data master gagal dimuat.");
           setRows([]);
           setTotal(0);
         }
@@ -123,7 +128,7 @@ export default function MasterDataWorkspace({
       active = false;
       controller.abort();
     };
-  }, [table, debouncedSearch, offset, reloadToken, sort.column, sort.direction]);
+  }, [table, debouncedSearch, offset, reloadToken, sort.column, sort.direction, toast]);
 
   function toggleSort(column) {
     setSort((previous) => ({
@@ -134,21 +139,21 @@ export default function MasterDataWorkspace({
   }
 
   function openCreate() {
+    setSchoolReady(false);
     setValues(emptyValues(fields, null));
-    setFormError("");
     setModal({ mode: "create" });
   }
 
   function openEdit(row) {
+    setSchoolReady(false);
     setValues(emptyValues(fields, row));
-    setFormError("");
     setModal({ mode: "edit", row });
   }
 
   function updateField(name) {
     return (event) => {
       const input = event.target;
-      setFormError("");
+      if (table === "profiles" && name === "education_level") setSchoolReady(false);
       setValues((previous) => ({
         ...previous,
         [name]: input.type === "checkbox" ? input.checked : input.value,
@@ -158,19 +163,17 @@ export default function MasterDataWorkspace({
 
   async function submit(event) {
     event.preventDefault();
-    if (saving || uploading) return;
+    if (saving || uploading || (table === "profiles" && !schoolReady)) return;
 
     let payload;
     try {
       payload = buildMasterPayload(fields, values, modal.mode === "edit");
     } catch (err) {
-      setFormError(err.message);
+      toast.error(err.message);
       return;
     }
 
     setSaving(true);
-    setError("");
-    setNotice("");
     try {
       const { error: rpcError } = await supabase.rpc("admin_master_save", {
         p_table: table,
@@ -179,12 +182,12 @@ export default function MasterDataWorkspace({
       });
       if (rpcError) throw rpcError;
       setModal(null);
-      setNotice(
+      toast.success(
         modal.mode === "edit" ? "Data berhasil diperbarui." : "Data berhasil ditambahkan.",
       );
       setReloadToken((token) => token + 1);
     } catch (err) {
-      setFormError(err.message || "Gagal menyimpan data.");
+      toast.error(err.message || "Gagal menyimpan data.");
     } finally {
       setSaving(false);
     }
@@ -193,18 +196,17 @@ export default function MasterDataWorkspace({
   async function confirmDelete(row) {
     if (deleting) return;
     setDeleting(true);
-    setError("");
     try {
       const { error: rpcError } = await supabase.rpc("admin_master_delete", {
         p_table: table,
         p_id: String(row.id),
       });
       if (rpcError) throw rpcError;
-      setNotice("Data berhasil dihapus.");
+      toast.success("Data berhasil dihapus.");
       setPendingDelete(null);
       setReloadToken((token) => token + 1);
     } catch (err) {
-      setError(err.message || "Gagal menghapus data.");
+      toast.error(err.message || "Gagal menghapus data.");
     } finally {
       setDeleting(false);
     }
@@ -221,17 +223,6 @@ export default function MasterDataWorkspace({
     <>
       <AdminWorkspace active={`Master: ${heading}`} title={heading} breadcrumb={`ADMINISTRATION / MASTER DATA / ${heading.toUpperCase()}`}>
           <p className="text-sm text-slate-600">{description}</p>
-
-          {error && (
-            <div role="alert" className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">
-              {error}
-            </div>
-          )}
-          {notice && !error && (
-            <div role="status" className="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-800">
-              {notice}
-            </div>
-          )}
 
           <div className="flex flex-wrap items-center gap-3">
             <label className="flex-1 min-w-56 text-sm font-semibold text-slate-700" htmlFor="master-search">
@@ -419,12 +410,6 @@ export default function MasterDataWorkspace({
               Tabel <code className="rounded bg-slate-100 px-1">{table}</code>. Kolom bertanda * wajib diisi.
             </p>
 
-            {formError && (
-              <div role="alert" className="mt-4 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800">
-                {formError}
-              </div>
-            )}
-
             <form onSubmit={submit} aria-busy={saving} className="mt-5 space-y-4">
               <fieldset disabled={saving} className="space-y-4">
                 {modal.mode === "edit" && (
@@ -434,6 +419,10 @@ export default function MasterDataWorkspace({
                 )}
                 {fields.map((field) => {
                   if (field.pkText && modal.mode === "edit") return null;
+                  if (field.type === "school") return (
+                    <ProfileSchoolSelect key={field.name} level={values.education_level} value={values.school_id ?? ""}
+                      onChange={changeSchool} onReady={setSchoolReady} />
+                  );
                   if (field.type === "boolean") {
                     return (
                       <label key={field.name} className="flex items-center gap-2 text-sm font-semibold text-slate-800">
@@ -519,7 +508,7 @@ export default function MasterDataWorkspace({
                   </button>
                   <button
                     type="submit"
-                    disabled={saving || uploading}
+                    disabled={saving || uploading || (table === "profiles" && !schoolReady)}
                     className={`${buttonClass} bg-blue-700 text-white hover:bg-blue-800`}
                   >
                     {saving ? "Menyimpan…" : uploading ? "Mengunggah…" : "Simpan"}

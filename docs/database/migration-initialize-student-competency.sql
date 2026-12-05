@@ -34,7 +34,7 @@ BEGIN
     public.get_competency_level(
       CASE WHEN COALESCE(stats.answered, 0) > 0
         THEN stats.correct::numeric * 100 / stats.answered
-        ELSE 0
+        ELSE NULL
       END
     )
   FROM (

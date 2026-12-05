@@ -366,7 +366,7 @@ function ResultsContent() {
                 ) : (
                   <p className="mt-2 text-2xl font-black text-blue-700">{section.summaryScore.toFixed(2)}</p>
                 )}
-                <p className="mt-1 text-xs text-slate-500">Nilai kompetensi rata-rata</p>
+                <p className="mt-1 text-xs text-slate-500">Nilai kompetensi rata-rata (0-100)</p>
               </article>
             ))}
             </div>

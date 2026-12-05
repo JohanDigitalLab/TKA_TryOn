@@ -2,8 +2,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import BrandLogo from "@/components/brand-logo";
+import { useAdminToast } from "@/components/admin/admin-toast";
 import { readSpreadsheet, parseSheet, readCsvRows } from "@/lib/import/spreadsheet";
 import { validateWorkbook } from "@/lib/import/tqbs";
 import { supabase } from "@/lib/supabase";
@@ -151,9 +152,14 @@ export default function ImportCenterPage() {
   const [loading, setLoading] = useState(false);
   const [structuring, setStructuring] = useState(false);
   const [savingDraft, setSavingDraft] = useState(false);
+  const toast = useAdminToast();
   const [savedBatch, setSavedBatch] = useState(null);
-  const [error, setError] = useState("");
-  const [notice, setNotice] = useState("");
+  const setError = useCallback((msg) => {
+    if (msg) toast.error(msg);
+  }, [toast]);
+  const setNotice = useCallback((msg) => {
+    if (msg) toast.success(msg);
+  }, [toast]);
 
   const [documentResult, setDocumentResult] = useState(null);
   const [workbookResult, setWorkbookResult] = useState(null);
@@ -1241,18 +1247,6 @@ export default function ImportCenterPage() {
               AI mengekstrak pertanyaan, pilihan jawaban, stimulus, pembahasan, dan metadata. Kunci yang tidak meyakinkan harus ditandai untuk verifikasi manusia.
             </p>
           </section>
-        )}
-
-        {error && (
-          <div className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">
-            {error}
-          </div>
-        )}
-
-        {notice && (
-          <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-800">
-            {notice}
-          </div>
         )}
 
         {/* HASIL EKSTRAKSI DOKUMEN */}

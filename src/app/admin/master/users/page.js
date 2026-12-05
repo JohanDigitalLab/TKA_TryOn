@@ -52,7 +52,7 @@ export default function AdminMasterUsersPage() {
           options: LEVELS,
           hint: "Hanya sd/smp/sma. Kosong berarti belum ditentukan.",
         },
-        { name: "school_id", label: "School ID", placeholder: "uuid sekolah", hint: "Kosongkan bila akun tidak tertaut sekolah." },
+        { name: "school_id", label: "Sekolah", type: "school" },
         { name: "is_managed", label: "Dikelola sekolah", type: "boolean" },
         { name: "is_subscribed", label: "Berlangganan", type: "boolean" },
         { name: "is_verified", label: "Terverifikasi", type: "boolean" },
