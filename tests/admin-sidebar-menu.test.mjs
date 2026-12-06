@@ -108,3 +108,18 @@ test('header avatar dropdown, hapus Area Kerja, gate Manajemen untuk super_admin
     assert.equal(adminPage.includes(removed), false, removed);
   }
 });
+
+test('header tanpa tombol Dashboard, breadcrumb DASHBOARD + elipsis layar kecil, dan deskripsi import bank soal', () => {
+  const workspace = read('components/admin/admin-workspace.js');
+  const adminPage = read('app/admin/page.js');
+  const importPage = read('app/admin/bank/import/page.js');
+  const masterPage = read('components/admin/master-data-workspace.js');
+
+  assert.doesNotMatch(workspace, /← Dashboard/);
+  assert.match(workspace, /export function AdminBreadcrumb/);
+  assert.match(workspace, /parts\[0\]\} \/ \.\.\. \/ \$\{parts\[parts\.length - 1\]\}/);
+  assert.match(adminPage, /DASHBOARD \//);
+  assert.match(importPage, /DASHBOARD \/ KONTEN AKADEMIK \/ IMPORT BANK SOAL/);
+  assert.match(masterPage, /DASHBOARD \/ MASTER DATA \//);
+  assert.match(importPage, /Import bank soal dari daftar di XLSX file\. Untuk format XLSX file yang bisa diterima, gunakan tombol Export di halaman Bank Soal\./);
+});

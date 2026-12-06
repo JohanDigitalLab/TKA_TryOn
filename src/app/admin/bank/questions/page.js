@@ -171,7 +171,7 @@ export default function QuestionBankPage() {
     if (form?.id===q.id) setForm(null);
     await load(active,offset); setMessage('Soal berhasil diarsipkan.');
   }
-  return <AdminWorkspace active="Bank Soal" title="Bank Soal" breadcrumb="ADMINISTRATION / KONTEN AKADEMIK / BANK SOAL" contentClassName="!mx-0 !max-w-none">
+  return <AdminWorkspace active="Bank Soal" title="Bank Soal" breadcrumb="DASHBOARD / KONTEN AKADEMIK / BANK SOAL" contentClassName="!mx-0 !max-w-none">
     <p className="text-sm text-slate-600">Kelola dan review bank soal. Data ditampilkan setelah pencarian.</p>
     <form className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm grid sm:grid-cols-2 xl:grid-cols-4 gap-4 items-start" onSubmit={e=>{e.preventDefault(); if(disabled || !confirmLeave()) return; run(async()=>{await load({search,filters});setForm(null);});}}>
       <label className={`${labelClass} col-span-full`}>Pencarian Bebas<input type="search" className={inputClass} value={search} onChange={e=>setSearch(e.target.value)} placeholder="Kode, pertanyaan, mapel, tema, topik"/></label>

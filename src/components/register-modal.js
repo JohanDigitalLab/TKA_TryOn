@@ -188,7 +188,7 @@ export default function RegisterModal({ level, onClose }) {
           {error && (
             <p
               role="alert"
-              className="rounded-2xl bg-red-400/15 p-4 text-sm text-red-200"
+              className={`rounded-2xl bg-red-400/15 p-4 text-sm ${light ? "text-slate-800" : "text-red-200"}`}
             >
               {error}
             </p>
@@ -196,7 +196,7 @@ export default function RegisterModal({ level, onClose }) {
           {notice && (
             <p
               role="status"
-              className="rounded-2xl bg-emerald-400/15 p-4 text-sm text-emerald-200"
+              className={`rounded-2xl bg-emerald-400/15 p-4 text-sm ${light ? "text-slate-800" : "text-emerald-200"}`}
             >
               {notice}
             </p>

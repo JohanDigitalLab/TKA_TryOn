@@ -406,7 +406,7 @@ export default function HomeNewPage() {
             {error && (
               <p
                 role="alert"
-                className="mt-4 rounded-xl bg-red-400/15 p-3 text-sm text-red-200"
+                className={`mt-4 rounded-xl bg-red-400/15 p-3 text-sm ${theme === "light" ? "text-slate-800" : "text-red-200"}`}
               >
                 {error}
               </p>

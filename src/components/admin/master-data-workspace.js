@@ -221,7 +221,7 @@ export default function MasterDataWorkspace({
 
   return (
     <>
-      <AdminWorkspace active={`Master: ${heading}`} title={heading} breadcrumb={`ADMINISTRATION / MASTER DATA / ${heading.toUpperCase()}`}>
+      <AdminWorkspace active={`Master: ${heading}`} title={heading} breadcrumb={`DASHBOARD / MASTER DATA / ${heading.toUpperCase()}`}>
           <p className="text-sm text-slate-600">{description}</p>
 
           <div className="flex flex-wrap items-center gap-3">

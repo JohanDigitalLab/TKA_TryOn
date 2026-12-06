@@ -3,6 +3,7 @@
 
 import AdminSidebar from "@/components/admin/admin-sidebar";
 import AdminAvatarMenu from "@/components/admin/admin-avatar-menu";
+import { AdminBreadcrumb } from "@/components/admin/admin-workspace";
 import { useAdminToast } from "@/components/admin/admin-toast";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -808,10 +809,8 @@ export default function AdminDashboard() {
 
       <main className="min-w-0 flex-1">
         <header className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white px-5 py-4 md:px-8">
-          <div>
-            <p className="text-xs text-slate-400">
-              ADMINISTRATION / {activeMenu.toUpperCase()}
-            </p>
+          <div className="min-w-0 flex-1">
+            <AdminBreadcrumb breadcrumb={`DASHBOARD / ${activeMenu.toUpperCase()}`} />
 
             <h2 className="mt-1 text-xl font-bold">
               {activeMenu === "Manajemen Admin"
@@ -821,10 +820,6 @@ export default function AdminDashboard() {
           </div>
 
           <div className="flex items-center gap-3">
-            <span className="rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700">
-              ● Platform Workspace
-            </span>
-
             <AdminAvatarMenu />
           </div>
         </header>

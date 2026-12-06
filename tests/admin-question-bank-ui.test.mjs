@@ -71,7 +71,7 @@ test('kontrak UI: satu sidebar, modal lifecycle, urutan editor, guards synchrono
  assert.equal((workspace.match(/<AdminSidebar /g)||[]).length,1);
  const layout=readFileSync(new URL('../src/app/admin/layout.js',import.meta.url),'utf8');
  assert.doesNotMatch(layout,/AdminSidebar/);
- assert.match(page,/ADMINISTRATION \/ KONTEN AKADEMIK \/ BANK SOAL/);
+ assert.match(page,/DASHBOARD \/ KONTEN AKADEMIK \/ BANK SOAL/);
  assert.match(page,/subject_code:'Mata pelajaran'/);
  assert.doesNotMatch(page,/field\('subject_name'|readOnly|Kode mapel/);
  assert.match(page,/FILTER_FIELDS.map\(key=>select\(key,form,setForm,true\)\)/);
