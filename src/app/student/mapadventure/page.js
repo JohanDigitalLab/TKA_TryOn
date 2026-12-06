@@ -2,7 +2,7 @@ import TryoutAccessGuard from "@/components/student/tryout-access-guard";
 import MapAdventure from "@/components/student/mapadventure/MapAdventure";
 import GameHeader from "@/components/student/game-header";
 
-export const metadata = { title: "Petualangan Peta Materi | TKA TryOn", description: "Jelajahi peta materi, latihan, dan tantangan belajar." };
+export const metadata = { title: "Petualangan Peta | TKA TryOn", description: "Jelajahi peta materi, latihan, dan tantangan belajar." };
 
 export default function MapAdventurePage() {
   return (

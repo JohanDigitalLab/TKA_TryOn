@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
@@ -125,11 +126,15 @@ export function SubscriptionPlans() {
 const services = [
   {
     code: "mapadventure",
-    title: "Petualangan Peta Materi",
+    title: "Petualangan Peta",
     description: "Jelajahi pulau materi, latihan, dan tantangan dengan peralatan belajar.",
     status: "MULAI PETUALANGAN",
     href: "/student/mapadventure",
-    buttonClass: "bg-indigo-600 text-white hover:bg-indigo-700 focus-visible:ring-indigo-200",
+    theme: "game",
+    cardClass: "bg-gradient-to-br from-[#2563eb] via-[#3b4cca] to-[#5b21b6] text-white shadow-lg shadow-indigo-900/20",
+    buttonClass: "bg-gradient-to-b from-[#f59e0b] via-[#d97706] to-[#b45309] text-white border border-[#fbbf24]/70 shadow-[0_4px_12px_rgba(0,0,0,0.3),inset_0_1px_0_rgba(255,255,255,0.45)] hover:brightness-105 focus-visible:ring-amber-300",
+    image: "/gamification-mapadventure.png",
+    imageClass: "right-1 bottom-9 h-36 sm:h-40",
   },
   {
     code: "virtualpet",
@@ -137,7 +142,11 @@ const services = [
     description: "Adopsi dan rawat sahabat belajarmu.",
     status: "KUNJUNGI PELIHARAAN",
     href: "/student/virtualpet",
-    buttonClass: "bg-lime-700 text-white hover:bg-lime-800 focus-visible:ring-lime-200",
+    theme: "game",
+    cardClass: "bg-gradient-to-br from-[#1d8a78] via-[#1b8d63] to-[#15803d] text-white shadow-lg shadow-emerald-950/20",
+    buttonClass: "bg-gradient-to-b from-[#fde047] via-[#facc15] to-[#eab308] text-[#1e293b] border border-[#fef08a]/80 shadow-[0_4px_12px_rgba(0,0,0,0.25),inset_0_1px_0_rgba(255,255,255,0.65)] hover:brightness-105 focus-visible:ring-yellow-200",
+    image: "/gamification-virtualpet.png",
+    imageClass: "right-1 bottom-9 h-32 sm:h-36",
   },
   {
     code: "fightboss",
@@ -145,7 +154,11 @@ const services = [
     description: "Belajar sambil bertarung melawan boss atau bermain bersama teman.",
     status: "MULAI BERTARUNG",
     href: "/student/fightboss",
-    buttonClass: "bg-emerald-600 text-white hover:bg-emerald-700 focus-visible:ring-emerald-200",
+    theme: "game",
+    cardClass: "bg-gradient-to-br from-[#f97316] via-[#dc2626] to-[#581c87] text-white shadow-lg shadow-rose-950/25",
+    buttonClass: "bg-gradient-to-r from-[#fde047] from-20% via-[#b91c1c] via-55% to-[#7f1d1d] border border-[#fde047]/50 shadow-[0_4px_12px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.4)] hover:brightness-105 focus-visible:ring-orange-300",
+    image: "/gamification-bossfight.png",
+    imageClass: "right-1 bottom-9 h-32 sm:h-36",
   },
   {
     code: "tryout",
@@ -486,7 +499,81 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
             </h2>
           </div>
           <div className="grid gap-5 md:grid-cols-3">
-            {services.map((service) => (
+            {services.map((service) =>
+              service.theme === "game" ? (
+                <article
+                  key={service.code}
+                  className={`relative flex min-h-[210px] flex-col overflow-hidden rounded-2xl p-6 transition duration-300 hover:-translate-y-1.5 hover:shadow-xl ${service.cardClass}`}
+                >
+                  {/* Dekorasi latar sesuai tema masing-masing game */}
+                  {service.code === "mapadventure" && (
+                    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+                      <svg viewBox="0 0 360 220" className="h-full w-full opacity-15" fill="currentColor">
+                        <path d="M30 45q30-15 65-5t45 30q-10 35-45 45t-55-20q-25-20-10-50Zm145-10q45-10 85 15t30 55q-35 20-75 5t-55-40q-5-25 15-35Z" />
+                      </svg>
+                      <span className="absolute right-24 top-3 text-sm text-amber-300">✦</span>
+                      <span className="absolute right-4 top-8 text-xs text-amber-200">✦</span>
+                      <span className="absolute bottom-14 left-3 text-xs text-amber-300">✦</span>
+                    </div>
+                  )}
+                  {service.code === "virtualpet" && (
+                    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+                      <span className="absolute -left-6 -top-6 h-24 w-24 rounded-full bg-white/10" />
+                      <span className="absolute left-28 top-6 h-12 w-12 rounded-full bg-white/10" />
+                      <span className="absolute right-28 top-12 h-8 w-8 rounded-full bg-white/10" />
+                      <span className="absolute right-32 top-14 text-sm text-rose-400 drop-shadow">❤️</span>
+                      <span className="absolute right-4 top-10 text-sm opacity-35">🐾</span>
+                      <svg viewBox="0 0 360 44" preserveAspectRatio="none" className="absolute inset-x-0 bottom-10 h-11 w-full text-emerald-950/20" fill="currentColor">
+                        <path d="M0 44V28l18-12 14 14 22-18 16 18 20-14 18 16 24-18 18 18 22-16 18 16 24-18 20 18 22-14 18 16 24-18 20 18 22-16 20 16v14Z" />
+                      </svg>
+                    </div>
+                  )}
+                  {service.code === "fightboss" && (
+                    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+                      <span className="absolute -right-8 -top-8 h-36 w-36 rounded-full bg-orange-400/20 blur-xl" />
+                      <span className="absolute left-1/2 top-3 -translate-x-4 text-xl drop-shadow">⚔️</span>
+                      <span className="absolute right-32 top-7 text-xs text-amber-300">✦</span>
+                      <svg viewBox="0 0 120 80" className="absolute bottom-0 left-0 h-16 w-24 text-orange-400/35" fill="currentColor">
+                        <path d="M0 80V45q16 12 22-8 14 22 28 8-6 18 14 35H0Z" />
+                      </svg>
+                    </div>
+                  )}
+                  <Image
+                    src={service.image}
+                    alt=""
+                    width={160}
+                    height={160}
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute w-auto select-none object-contain drop-shadow-[0_8px_14px_rgba(15,23,42,0.38)] ${service.imageClass}`}
+                  />
+                  <h4 className="relative z-10 text-xl font-extrabold tracking-tight text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)]">
+                    {service.title}
+                  </h4>
+                  <p className="relative z-10 mt-2.5 flex-1 pr-24 text-sm leading-6 text-white/95 drop-shadow-[0_1px_2px_rgba(0,0,0,0.22)] sm:pr-28">
+                    {service.description}
+                  </p>
+                  <div className="relative z-10 mt-5">
+                    {service.code === "mapadventure" && (
+                      <span aria-hidden="true" className="pointer-events-none absolute -bottom-2 -left-2 z-20 grid size-8 place-items-center rounded-full bg-gradient-to-b from-amber-300 to-amber-500 text-xs shadow-md ring-2 ring-amber-100/80">
+                        🏅
+                      </span>
+                    )}
+                    <Link
+                      href={service.href}
+                      className={`relative flex min-h-11 items-center justify-center rounded-xl px-4 py-2.5 text-sm font-extrabold tracking-wide transition focus-visible:outline-none focus-visible:ring-4 ${service.buttonClass}`}
+                    >
+                      {service.code === "fightboss" ? (
+                        <span className="inline-flex items-center gap-1.5 drop-shadow-[0_1px_1px_rgba(0,0,0,0.35)]">
+                          <span className="text-[#1e293b]">MULAI</span>
+                          <span className="text-white">BERTARUNG →</span>
+                        </span>
+                      ) : (
+                        `${service.status} →`
+                      )}
+                    </Link>
+                  </div>
+                </article>
+              ) : (
                 <article
                   key={service.code}
                   className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-blue-300 hover:-translate-y-2 hover:rotate-1"
@@ -504,7 +591,8 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
                     {service.status} →
                   </Link>
                 </article>
-            ))}
+              ),
+            )}
           </div>
         </section>
 
