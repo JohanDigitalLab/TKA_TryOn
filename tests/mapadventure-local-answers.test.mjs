@@ -155,6 +155,27 @@ test('buildAnswer skips PGK_KATEGORI statements eliminated by 50:50 (server coun
   assert.equal(client.eliminatedStatements(kategori, { eliminated: ['3'] }).length, 1);
   assert.deepEqual(client.eliminatedStatements({ type: 'PG_TUNGGAL' }, { eliminated: ['A'] }), []);
 });
+test('computeLocalToolEffect fiftyfifty: PG_TUNGGAL (50% total opsi), PGK_MA (max 50% / semua salah jika <50%), dan PGK_KATEGORI (50% pernyataan)', () => {
+  const opts4 = ['A', 'B', 'C', 'D'].map(option_code => ({ option_code, option_text: option_code }));
+  const pg4 = { type: 'PG_TUNGGAL', options: opts4, answer_keys: { option_codes: ['B'] } };
+  assert.deepEqual(client.computeLocalToolEffect('fiftyfifty', pg4, 'practice'), { eliminated: ['A', 'C'] });
+
+  const opts5 = ['A', 'B', 'C', 'D', 'E'].map(option_code => ({ option_code, option_text: option_code }));
+  const pg5 = { type: 'PG_TUNGGAL', options: opts5, answer_keys: { option_codes: ['B'] } };
+  assert.deepEqual(client.computeLocalToolEffect('fiftyfifty', pg5, 'practice'), { eliminated: ['A', 'C'] });
+
+  const ma1Wrong = { type: 'PGK_MA', options: opts4, answer_keys: { option_codes: ['A', 'B', 'C'] } };
+  assert.deepEqual(client.computeLocalToolEffect('fiftyfifty', ma1Wrong, 'practice'), { eliminated: ['D'] });
+
+  const ma3Wrong = { type: 'PGK_MA', options: opts4, answer_keys: { option_codes: ['B'] } };
+  assert.deepEqual(client.computeLocalToolEffect('fiftyfifty', ma3Wrong, 'practice'), { eliminated: ['A', 'C'] });
+
+  const kat4 = {
+    type: 'PGK_KATEGORI',
+    category_items: [{ item_number: 1 }, { item_number: 2 }, { item_number: 3 }, { item_number: 4 }],
+  };
+  assert.deepEqual(client.computeLocalToolEffect('fiftyfifty', kat4, 'practice'), { eliminated: ['1', '2'] });
+});
 test('mergeAnswers keeps server authority for locked slots and local priority for open slots', () => {
   const session = { questions: [
     { id: 'locked', locked: true, answer_payload: { option_codes: ['X'] } },

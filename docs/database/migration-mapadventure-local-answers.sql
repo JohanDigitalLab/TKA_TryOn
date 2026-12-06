@@ -48,9 +48,9 @@
 --       dikurangi sampai finalisasi submit (marker ledger tetap dihitung sebagai pemakaian).
 --  4. Aturan 50:50 per tipe soal (deterministik, server-otoritatif; konvensi pembulatan
 --     didokumentasikan di ../MAPADVENTURE_LOCAL_ANSWERS.md):
---     - PG_TUNGGAL: greatest(1, floor((total-1)/2)) pilihan SALAH dibuang — konvensi
---       existing dipertahankan (integer division (total-1)/2 = floor, minimum 1), dibatasi
---       jumlah pilihan salah; kunci tidak pernah tersentuh.
+--     - PG_TUNGGAL: least(floor(total/2), jumlah salah) pilihan SALAH dibuang — 50% dari
+--       total pilihan (mis. 4 opsi -> 2 salah dibuang; 5 opsi -> 2 salah dibuang); kunci
+--       tidak pernah tersentuh.
 --     - PGK_MA: least(floor(total/2), jumlah salah) — maksimal 50% TOTAL opsi; bila jumlah
 --       pilihan salah < 50% total, SEMUA pilihan salah tereliminasi; tidak pernah
 --       mengeliminasi pilihan benar.
@@ -67,9 +67,10 @@
 BEGIN;
 SET LOCAL lock_timeout='10s';
 SET LOCAL statement_timeout='120s';
+ALTER TABLE private.mapadventure_sessions ADD COLUMN IF NOT EXISTS timing_before_untimed jsonb;
 
--- Deterministic pseudo-shuffle: stable across calls/replays dan identik antara proyeksi
--- use_tool (klien) dan komputasi ulang otoritatif saat submit.
+-- Urutan eliminasi deterministik berbasis urutan pool (WITH ORDINALITY), sehingga identik
+-- 100% antara computeLocalToolEffect di klien, proyeksi use_tool, dan validasi submit server.
 CREATE OR REPLACE FUNCTION private.mapadventure_eliminated(p_attempt uuid,p_qid text) RETURNS jsonb
 LANGUAGE plpgsql STABLE SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE q jsonb; n integer; wrong integer; k integer; out jsonb;
@@ -80,21 +81,20 @@ BEGIN
   n:=jsonb_array_length(coalesce(q->'category_items','[]'::jsonb));
   IF n<2 THEN RETURN jsonb_build_object('eliminated','[]'::jsonb,'kind','statements'); END IF;
   k:=least(greatest(1,floor(n/2.0)::integer),n-1);
-  SELECT coalesce(jsonb_agg(sel),'[]') INTO out FROM (
-   SELECT c->>'item_number' sel FROM jsonb_array_elements(q->'category_items') c
-   ORDER BY md5(p_attempt::text||'#'||p_qid||'#'||(c->>'item_number')) LIMIT k) x;
+  SELECT coalesce(jsonb_agg(sel ORDER BY ord),'[]') INTO out FROM (
+   SELECT c.val->>'item_number' sel, c.ord FROM jsonb_array_elements(q->'category_items') WITH ORDINALITY c(val,ord)
+   ORDER BY c.ord LIMIT k) x;
   RETURN jsonb_build_object('eliminated',out,'kind','statements');
  END IF;
  n:=jsonb_array_length(coalesce(q->'options','[]'::jsonb));
  SELECT count(*) INTO wrong FROM jsonb_array_elements(q->'options') o WHERE NOT (q->'answer_keys'->'option_codes' ? (o->>'option_code'));
  IF n<=1 OR wrong<=0 THEN RETURN jsonb_build_object('eliminated','[]'::jsonb,'kind','options'); END IF;
- IF q->>'type'='PG_TUNGGAL' THEN k:=least(greatest(1,floor((n-1)/2.0)::integer),wrong);
- ELSE k:=least(floor(n/2.0)::integer,wrong); END IF;
+ k:=least(floor(n/2.0)::integer,wrong);
  IF k<=0 THEN RETURN jsonb_build_object('eliminated','[]'::jsonb,'kind','options'); END IF;
- SELECT coalesce(jsonb_agg(sel),'[]') INTO out FROM (
-  SELECT o->>'option_code' sel FROM jsonb_array_elements(q->'options') o
-  WHERE NOT (q->'answer_keys'->'option_codes' ? (o->>'option_code'))
-  ORDER BY md5(p_attempt::text||'#'||p_qid||'#'||(o->>'option_code')) LIMIT k) x;
+ SELECT coalesce(jsonb_agg(sel ORDER BY ord),'[]') INTO out FROM (
+  SELECT o.val->>'option_code' sel, o.ord FROM jsonb_array_elements(q->'options') WITH ORDINALITY o(val,ord)
+  WHERE NOT (q->'answer_keys'->'option_codes' ? (o.val->>'option_code'))
+  ORDER BY o.ord LIMIT k) x;
  RETURN jsonb_build_object('eliminated',out,'kind','options');
 END $$;
 

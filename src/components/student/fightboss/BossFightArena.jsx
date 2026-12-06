@@ -358,6 +358,13 @@ export default function BossFightArena() {
   const [notice, setNotice] = useState(
     "Pilih jawaban yang tepat untuk menyerang!",
   );
+  const [toast, setToast] = useState("");
+  const toastTimerRef = useRef(null);
+  function showToast(message) {
+    setToast(message);
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = setTimeout(() => setToast(""), 3500);
+  }
   const lockRef = useRef(false);
   const mutedRef = useRef(false);
   const audioRef = useRef(null);
@@ -483,7 +490,7 @@ export default function BossFightArena() {
     for (let position = usedCount; position < ledger.length; position++) {
       const record = ledger[position];
       out.push({ question_id: record.question_id, answer_payload: record.payload,
-        is_timeout: record.is_timeout, heal: record.heal });
+        is_timeout: record.is_timeout === true, heal: record.heal === true });
       const step = stepBossfightBattle(battle, { ok: record.correct === true, heal: record.heal === true,
         actor: pvpMode ? position % 2 : 0, lastInPool: position === poolLength - 1, limited });
       if (step.terminal) break;
@@ -516,6 +523,8 @@ export default function BossFightArena() {
     setResultKind(finished.hp.includes(0) ? "ko" : "points");
     setGameStatus(finished.result.winner === 0 ? "draw" : finished.result.victory ? "victory" : "defeat");
     setQuestionOpen(false);
+    setSelected(null); setSelection([]); setCategories({}); setEliminated({ options: [], statements: [] });
+    setLocked(false); lockRef.current = false;
     setLedger([]);
     clearBossfightDraft(attemptId);
     return finished;
@@ -547,7 +556,9 @@ export default function BossFightArena() {
       // bukan saat mount — supaya memuat halaman tidak pernah diam-diam membuat
       // attempt baru di server.
       if (alive && findBossfightDraft(userIdRef.current)) {
-        setNotice("Jawaban tersimpan di perangkat ini ditemukan. Tekan GO untuk melanjutkan.");
+        const resumeMsg = "Jawaban tersimpan di perangkat ini ditemukan. Tekan GO untuk melanjutkan.";
+        setNotice(resumeMsg);
+        showToast(resumeMsg);
       }
     };
     retryRef.current = operation;
@@ -585,17 +596,19 @@ export default function BossFightArena() {
     setEditing(index);
   }
   const question = pool[0] || {options: [], category_items: []};
+  const eliminatedOptions = eliminated?.options || [];
+  const eliminatedStatements = eliminated?.statements || [];
   const visibleQuestion = question.type === "PGK_KATEGORI"
     ? {
         ...question,
         category_items: (question.category_items || []).filter(
-          (item) => !eliminated.statements.includes(String(item.item_number)),
+          (item) => !eliminatedStatements.includes(String(item.item_number)),
         ),
       }
-    : eliminated.options.length > 0
+    : eliminatedOptions.length > 0
       ? (() => {
           const keptDetails = (question.optionDetails || []).filter(
-            (opt) => !eliminated.options.includes(opt.option_code),
+            (opt) => !eliminatedOptions.includes(opt.option_code),
           );
           return {
             ...question,
@@ -664,6 +677,7 @@ export default function BossFightArena() {
   useEffect(
     () => () => {
       if (pendingRef.current) clearTimeout(pendingRef.current);
+      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
       if (audioRef.current) void audioRef.current.close().catch(() => {});
     },
     [],
@@ -677,18 +691,18 @@ export default function BossFightArena() {
     lockRef.current = true; setLocked(true); setSelected(choice);
     const raw = session.questions[Math.max(0, ledger.length - used)];
     const resolvedChoice =
-      choice !== null && raw?.type === "PGK_KATEGORI" && eliminated.statements.length > 0
+      choice !== null && raw?.type === "PGK_KATEGORI" && eliminatedStatements.length > 0
         ? {
             ...choice,
             ...Object.fromEntries(
-              eliminated.statements
+              eliminatedStatements
                 .map((num) => [num, raw.answer_keys?.categories?.[num]])
                 .filter(([, val]) => typeof val === "string" && val),
             ),
           }
         : choice;
     const payload = resolvedChoice === null ? {} : answerPayload(raw, resolvedChoice);
-    const healUsed = healRef.current;
+    const healUsed = healRef.current === true;
     let accepted = null;
     let feedbackApplied = false;
     const operation = async () => {
@@ -700,7 +714,7 @@ export default function BossFightArena() {
       const record = {
         question_id: raw.id, payload, is_timeout: choice === null, heal: healUsed,
         correct: choice !== null && gradeBossfightAnswer(raw, payload) === true,
-        selected: choice, player: currentPlayer, question,
+        selected: resolvedChoice, player: currentPlayer, question,
       };
       // Retry setelah kegagalan finalize tidak boleh menduplikasi record terakhir.
       const current = ledgerRef.current.length > ledger.length ? ledgerRef.current : ledger;
@@ -796,7 +810,8 @@ export default function BossFightArena() {
     );
     if (power === "fifty") {
       const raw = session?.questions?.[Math.max(0, ledger.length - used)];
-      const nextEliminated = computeBossfightFiftyFifty(raw);
+      const { eliminatedOptions: opts = [], eliminatedStatements: stmts = [] } = computeBossfightFiftyFifty(raw);
+      const nextEliminated = { options: opts, statements: stmts };
       setEliminated(nextEliminated);
       if (raw?.type === "PG_TUNGGAL" && selected !== null) {
         const code = raw.options?.[selected]?.option_code;
@@ -812,19 +827,25 @@ export default function BossFightArena() {
           return next;
         });
       }
-      setNotice("50:50 aktif! Sebagian pilihan telah dieliminasi.");
+      const msg = "50:50 aktif! Sebagian pilihan telah dieliminasi.";
+      setNotice(msg);
+      showToast(msg);
     } else if (power === "heal") {
       healRef.current = true;
-      setNotice("Heal disiapkan untuk jawaban berikutnya (disimpan lokal; dikonfirmasi server saat submit akhir).");
+      const msg = "Heal disiapkan untuk jawaban berikutnya (disimpan lokal; dikonfirmasi server saat submit akhir).";
+      setNotice(msg);
+      showToast(msg);
     } else {
       setTimer((previous) => previous + 15);
       setTimerMax((previous) => previous + 15);
-      setNotice("Freeze Time! Tambahan 15 detik untuk soal ini.");
+      const msg = "Freeze Time! Tambahan 15 detik untuk soal ini.";
+      setNotice(msg);
+      showToast(msg);
     }
     playSound("power");
   }
   function resetToReady() {
-    if (busy || lockRef.current) return;
+    if (busy) return;
     if (session?.attempt_id) clearBossfightDraft(session.attempt_id);
     setQuestionOpen(false); setResting(false); setSettingsOpen(false); setEditing(null);
     setSession(null); setServerResult(null); setResultClosed(false); setReview(false); setResultKind(null);
@@ -856,11 +877,11 @@ export default function BossFightArena() {
         try { return JSON.parse(sessionStorage.getItem('bossfight-review-' + next.attempt_id) || '[]'); } catch { return []; }
       })();
       setLedger(useLedger || []);
-      healRef.current = useLedger && draft.pending_heal === true && useLedger.length === draft.records.length;
+      healRef.current = Boolean(useLedger && draft.pending_heal === true && useLedger.length === draft.records.length);
       setRecords(cached); setReview(false); setServerResult(null); setGameStatus("playing");
       setInventories([{...EMPTY_POWERS}, {...EMPTY_POWERS}]);
       setLocked(false); lockRef.current = false;
-      setTimer(TURN_SECONDS); setTimerMax(TURN_SECONDS); setSelection([]); setCategories({});
+      setTimer(TURN_SECONDS); setTimerMax(TURN_SECONDS); setSelected(null); setSelection([]); setCategories({}); setEliminated({ options: [], statements: [] });
       const battle = await acceptSession(next, useLedger || []);
       setQuestionOpen(!(next.terminal || battle.terminal));
     });
@@ -875,9 +896,12 @@ export default function BossFightArena() {
         setNames(bossfightDisplayNames(session?.settings || data.settings, profileNameRef.current, displayNamesRef.current));
       } else if (!session || serverResult) applySettings(data.settings, data.player_name);
       setSettingsOpen(false); setEditing(null);
-      setNotice(nameEdit ? "Nama pemain disimpan dan diperbarui." : "Pengaturan disimpan untuk sesi berikutnya; sesi aktif tidak direset.");
+      const savedMsg = nameEdit ? "Nama pemain disimpan dan diperbarui." : "Pengaturan disimpan untuk sesi berikutnya; sesi aktif tidak direset.";
+      setNotice(savedMsg);
+      showToast(savedMsg);
     });
   }
+  const visibleToast = busy ? (session ? "Memproses BossFight…" : "Memuat BossFight…") : toast;
   const powerButtons = [
     { id: "fifty", icon: Sparkles, label: "50:50", detail: "Eliminasi 50% opsi" },
     { id: "heal", icon: Heart, label: "Heal", detail: "+20 HP" },
@@ -894,7 +918,6 @@ export default function BossFightArena() {
         />
         <div className="relative mx-auto max-w-4xl">
           <DashboardBreadcrumb current="Boss Fight" />
-          {busy && <div role="status" aria-live="polite" className="pointer-events-none fixed right-4 top-4 z-[110] flex max-w-[calc(100vw-2rem)] items-center gap-3 rounded-2xl border border-emerald-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 shadow-lg dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"><span aria-hidden="true" className="h-4 w-4 shrink-0 animate-spin rounded-full border-2 border-emerald-200 border-t-emerald-600 motion-reduce:animate-none" />Memuat BossFight…</div>}
           {error && <div role="alert" className="my-4 rounded-xl border border-rose-400 p-4">{error}<button className="ml-3 underline" disabled={busy} onClick={() => retryRef.current && run(retryRef.current)}>Coba lagi</button></div>}
           {tip && <Popup title="Tips" onClose={() => { if (!busy) { if (hideTips) void run(async () => { await request({action: "settings", settings: {SHOW_TIPS: "0"}}); setTip(null); }); else setTip(null); } }}><div className="p-5"><p>{tip.message}</p><label className="mt-4 block"><input type="checkbox" checked={hideTips} onChange={e => setHideTips(e.target.checked)} /> Jangan tampilkan lagi</label></div></Popup>}
           <header className="mb-8 flex items-center justify-between gap-3">
@@ -1598,6 +1621,34 @@ export default function BossFightArena() {
             </motion.div>
           )}
         </AnimatePresence>
+        <div
+          role="status"
+          aria-live="polite"
+          className="pointer-events-none fixed inset-x-0 bottom-4 z-[110] flex justify-center px-4 sm:bottom-6"
+        >
+          <AnimatePresence mode="wait">
+            {visibleToast && (
+              <motion.div
+                key={visibleToast}
+                initial={{ y: reduceMotion ? 0 : 16, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                exit={{ y: reduceMotion ? 0 : 8, opacity: 0 }}
+                transition={{ duration: 0.18 }}
+                className="flex max-w-[calc(100vw-2rem)] items-center gap-3 rounded-2xl border border-emerald-200 bg-white/95 px-4 py-3 text-sm font-semibold text-slate-700 shadow-xl backdrop-blur-sm dark:border-slate-700 dark:bg-slate-900/95 dark:text-slate-100 sm:max-w-lg sm:px-5"
+              >
+                {busy ? (
+                  <span
+                    aria-hidden="true"
+                    className="h-4 w-4 shrink-0 animate-spin rounded-full border-2 border-emerald-200 border-t-emerald-600 motion-reduce:animate-none"
+                  />
+                ) : (
+                  <Sparkles size={17} aria-hidden="true" className="shrink-0 text-emerald-500" />
+                )}
+                <span>{visibleToast}</span>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
       </main>
     </div>
   );

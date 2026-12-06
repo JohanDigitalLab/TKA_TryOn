@@ -99,7 +99,7 @@ test('draft helpers round-trip per attempt, sanitize corrupt storage, and scope 
     client.clearBossfightDraft('attempt-a');
     assert.equal(memory.has('bossfight-review-attempt-a'), false, 'cache review lama ikut dibersihkan');
     // Bentuk records untuk server: payload beku, tanpa snapshot soal/kunci.
-    const wire = client.bossfightServerRecords([{ ...records[0], question: pgQuestion('q1') }]);
+    const wire = client.bossfightServerRecords([{ ...records[0], heal: null, is_timeout: undefined, question: pgQuestion('q1') }]);
     assert.deepEqual(wire, [{ question_id: 'q1', answer_payload: { option_codes: ['B'] }, is_timeout: false, heal: false }]);
     assert.doesNotMatch(JSON.stringify(wire), /answer_keys|option_text/);
   } finally {
@@ -129,22 +129,32 @@ test('arena answers locally with the frozen keys and submits once at the end', (
   assert.doesNotMatch(ui, /legacyFallback|setLegacyFallback/);
   assert.match(ui, /if \(!next\.terminal && !hasLocalKeys\(next\.questions, useLedger \|\| \[\]\)\)/);
   assert.match(ui, /migration-bossfight-local-answers\.sql/);
-  // Submit akhir: batch records beku dipecah ≤100, lalu finish; replay aman.
+  // Submit akhir: batch records beku dipecah ≤100, lalu finish; replay aman,
+  // dan finalize melepas lockRef/locked agar tombol "Main Lagi" (resetToReady) bisa diklik.
   assert.match(ui, /action: "batch", attempt_id: attemptId, records: records\.slice\(offset, offset \+ 100\)/);
   assert.match(ui, /action: "finish", attempt_id: attemptId, records: \[\]/);
   assert.match(ui, /clearBossfightDraft\(attemptId\)/, 'draft dibersihkan saat finish terkonfirmasi');
+  const finalizeBody = ui.slice(ui.indexOf('async function finalize('), ui.indexOf('async function acceptSession('));
+  assert.match(finalizeBody, /setLocked\(false\);\s*lockRef\.current = false;/);
   // Gate mode: hanya sesi berkunci yang diizinkan; tanpa fallback legacy.
   assert.match(ui, /hasLocalKeys/);
   assert.match(ui, /action: "refill"/);
-  // Resume lokal: start (bukan bootstrap) memuat sesi + ledger, tanpa mengirim jawaban.
+  // Resume lokal: start (bukan bootstrap) memuat sesi + ledger, tanpa mengirim jawaban;
+  // healRef selalu boolean (tidak pernah null saat useLedger kosong) agar RPC batch tidak gagal 22023.
   assert.match(ui, /loadBossfightDraft\(next\.attempt_id\)/);
   assert.match(ui, /reconcileLedger\(next, draft\.records\)/);
+  assert.match(ui, /healRef\.current = Boolean\(useLedger && draft\.pending_heal === true && useLedger\.length === draft\.records\.length\)/);
+  assert.match(ui, /const healUsed = healRef\.current === true/);
+  assert.match(ui, /is_timeout: record\.is_timeout === true, heal: record\.heal === true/);
   // Timer battle tetap berjalan dan memicu jawaban timeout lokal.
   assert.match(ui, /if \(timer <= 0\) \{\s*answer\(null\);/);
   assert.match(ui, /is_timeout: choice === null/);
-  // Tombol 50:50 aktif secara lokal tanpa id === "fifty" disabled guard.
+  // Tombol 50:50 aktif secara lokal tanpa id === "fifty" disabled guard,
+  // dan hasil { eliminatedOptions, eliminatedStatements } dipetakan ke { options, statements }.
   assert.doesNotMatch(ui, /id === "fifty"|Tidak tersedia tanpa kunci jawaban/);
   assert.match(ui, /computeBossfightFiftyFifty\(raw\)/);
+  assert.match(ui, /const \{ eliminatedOptions: opts = \[\], eliminatedStatements: stmts = \[\] \} = computeBossfightFiftyFifty\(raw\)/);
+  assert.match(ui, /const nextEliminated = \{ options: opts, statements: stmts \}/);
   // Tidak ada request jawaban di jalur mount; mount hanya bootstrap + notifikasi draft.
   const mount = ui.slice(ui.indexOf('useEffect(() => {', ui.indexOf('const reviewFromRecord')), ui.indexOf('const used = session'));
   assert.match(mount, /clearStaleBossfightDrafts\(userIdRef\.current\)/);
@@ -152,15 +162,24 @@ test('arena answers locally with the frozen keys and submits once at the end', (
   assert.doesNotMatch(mount, /action: "batch"/);
 });
 
-test('computeBossfightFiftyFifty: PG_TUNGGAL, PGK_MA (<50% salah -> semua salah), dan PGK_KATEGORI (50% pernyataan)', () => {
-  const pg = {
+test('computeBossfightFiftyFifty: PG_TUNGGAL (4 & 5 opsi -> 2 salah), PGK_MA (<50% salah -> semua salah), dan PGK_KATEGORI (50% pernyataan)', () => {
+  const pg4 = {
+    type: 'PG_TUNGGAL',
+    options: [{ option_code: 'A' }, { option_code: 'B' }, { option_code: 'C' }, { option_code: 'D' }],
+    answer_keys: { options: ['B'] },
+  };
+  const pg4Res = client.computeBossfightFiftyFifty(pg4);
+  assert.equal(pg4Res.eliminatedOptions.length, 2); // floor(4 total / 2) = 2
+  assert.equal(pg4Res.eliminatedOptions.includes('B'), false);
+
+  const pg5 = {
     type: 'PG_TUNGGAL',
     options: [{ option_code: 'A' }, { option_code: 'B' }, { option_code: 'C' }, { option_code: 'D' }, { option_code: 'E' }],
     answer_keys: { options: ['B'] },
   };
-  const pgRes = client.computeBossfightFiftyFifty(pg);
-  assert.equal(pgRes.eliminatedOptions.length, 2); // floor(4 wrong / 2) = 2
-  assert.equal(pgRes.eliminatedOptions.includes('B'), false);
+  const pg5Res = client.computeBossfightFiftyFifty(pg5);
+  assert.equal(pg5Res.eliminatedOptions.length, 2); // floor(5 total / 2) = 2
+  assert.equal(pg5Res.eliminatedOptions.includes('B'), false);
 
   const pgkMaFewWrong = {
     type: 'PGK_MA',

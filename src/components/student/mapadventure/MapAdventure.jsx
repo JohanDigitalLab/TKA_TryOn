@@ -110,7 +110,7 @@ function Modal({
         if (closeOnBackdrop && event.target === event.currentTarget)
           onClose?.();
       }}
-      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/70 backdrop-blur-sm sm:items-center sm:p-5"
+      className="fixed inset-0 z-50 m-0! flex items-end justify-center bg-slate-950/70 backdrop-blur-sm sm:items-center sm:p-5"
     >
       <section
         ref={box}
@@ -118,7 +118,7 @@ function Modal({
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="flex max-h-[92dvh] w-full max-w-3xl flex-col overflow-hidden rounded-t-3xl bg-white text-slate-800 shadow-2xl dark:bg-slate-900 dark:text-slate-100 sm:rounded-3xl"
+        className="m-0 flex max-h-[92dvh] w-full max-w-3xl flex-col overflow-hidden rounded-t-3xl rounded-b-none bg-white text-slate-800 shadow-2xl dark:bg-slate-900 dark:text-slate-100 sm:rounded-3xl"
       >
         {!hideHeader && <header className="flex shrink-0 items-center justify-between gap-3 border-b border-slate-100 p-5 dark:border-slate-800 sm:px-7">
           <div className="min-w-0 flex-1">
@@ -898,20 +898,6 @@ export default function MapAdventure() {
               </section>
             ) : (
               <>
-                {state.session &&
-                  game.quizOpen &&
-                  !game.tips &&
-                  !game.material &&
-                  !game.result &&
-                  !game.reward &&
-                  !settingsOpen &&
-                  !bag && (
-                    <Quiz
-                      key={`${state.session.attempt_id}:${state.session.question?.id || "finish"}`}
-                      session={state.session}
-                      game={game}
-                    />
-                  )}
                 <IslandNavigation
                   islands={state.islands}
                   nodes={state.nodes}
@@ -1017,6 +1003,20 @@ export default function MapAdventure() {
               </>
             )}
           </div>
+          {state?.session &&
+            game.quizOpen &&
+            !game.tips &&
+            !game.material &&
+            !game.result &&
+            !game.reward &&
+            !settingsOpen &&
+            !bag && (
+              <Quiz
+                key={`${state.session.attempt_id}:${state.session.question?.id || "finish"}`}
+                session={state.session}
+                game={game}
+              />
+            )}
           {state && settingsOpen && (
             <Modal title="Pengaturan" onClose={() => setSettingsOpen(false)}>
               <label className="block text-sm font-bold">

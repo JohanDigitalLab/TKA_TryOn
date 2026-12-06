@@ -30,11 +30,11 @@ Dokumen ini adalah kontrak terbaru untuk node kuis **Latihan (practice)**, **Mis
 
 ## Aturan 50:50 per tipe soal (server-otoritatif, deterministik)
 
-Pemilihan yang dieliminasi dihitung **server** (klien tidak pernah melihat kunci) dengan urutan stabil `md5(attempt_id || '#' || question_id || '#' || kode)` atas kandidat pilihan salah — identik antara proyeksi `use_tool` dan komputasi ulang saat submit (helper `private.mapadventure_eliminated`). Konvensi pembulatan:
+Pemilihan yang dieliminasi bersifat deterministik mengikuti urutan pool soal — identik 100% antara `computeLocalToolEffect` di klien, proyeksi `use_tool`, dan komputasi ulang saat `submit` (helper `private.mapadventure_eliminated`). Konvensi pembulatan:
 
 | Tipe | Jumlah tereliminasi | Catatan |
 |---|---|---|
-| PG_TUNGGAL | `min(max(1, floor((total-1)/2)), jumlah salah)` | Konvensi existing dipertahankan: `(total-1)/2` integer-division = **floor**, minimum 1 (4 opsi → 1; 5 opsi → 2). Kunci tidak pernah tersentuh. |
+| PG_TUNGGAL | `min(floor(total/2), jumlah salah)` | **50% dari TOTAL opsi** pilihan salah dibuang (4 opsi → 2 salah; 5 opsi → 2 salah). Kunci tidak pernah tersentuh. |
 | PGK_MA | `min(floor(total/2), jumlah salah)` | **Maksimal 50% TOTAL opsi** (bukan 50% dari yang salah). Bila jumlah pilihan salah < 50% total, SEMUA pilihan salah tereliminasi. Pilihan benar tidak pernah tereliminasi. |
 | PGK_KATEGORI | `min(max(1, floor(total pernyataan/2)), total-1)` | Eliminasi 50% Pernyataan (statements). Pernyataan tereliminasi **dianggap DIJAWAB BENAR** saat penilaian (auto-benar); siswa hanya wajib menjawab sisanya; UI menyembunyikan pernyataan tereliminasi. |
 

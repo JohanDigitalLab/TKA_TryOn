@@ -152,6 +152,28 @@ export default function useQuizPersistence({ session, run, busy = false, invento
   }, [local, session.stage, session.attempt_id, slot, slotLocked, started]);
   // Pemakaian tool lokal: RPC use_tool kini proyeksi read-only (kecuali deadline
   // freezetime yang tetap otoritatif server); stok dikurangi server hanya saat submit.
+  function scrubEliminatedDraft(item, currentAnswers, questionId, eliminated) {
+    if (!Array.isArray(eliminated) || !eliminated.length) return currentAnswers;
+    const existing = currentAnswers[questionId];
+    if (!existing || typeof existing !== "object") return currentAnswers;
+    if (item?.type === "PGK_KATEGORI" && existing.category_answers) {
+      const kept = Object.fromEntries(
+        Object.entries(existing.category_answers).filter(([key]) => !eliminated.includes(String(key))),
+      );
+      const next = { ...currentAnswers };
+      if (Object.keys(kept).length) next[questionId] = { category_answers: kept };
+      else delete next[questionId];
+      return next;
+    }
+    if (Array.isArray(existing.option_codes)) {
+      const kept = existing.option_codes.filter(code => !eliminated.includes(code));
+      const next = { ...currentAnswers };
+      if (kept.length) next[questionId] = { option_codes: kept };
+      else delete next[questionId];
+      return next;
+    }
+    return currentAnswers;
+  }
   const applyTool = useCallback(async function consumeTool(toolId, questionId) {
     const current = latest.current;
     if (!current.local || !questionId || navigationLock.current) return null;
@@ -162,9 +184,15 @@ export default function useQuizPersistence({ session, run, busy = false, invento
     if (localEffect) {
       const nextTools = [...current.tools, { question_id: questionId, tool: toolId }];
       const nextEffects = { ...current.effects, [questionId]: { ...(current.effects[questionId] || {}), ...localEffect } };
+      const nextAnswers = scrubEliminatedDraft(item, current.answers, questionId, localEffect.eliminated);
       setToolUses(nextTools);
       setToolEffects(nextEffects);
-      persist({ tools: nextTools, effects: nextEffects });
+      if (nextAnswers !== current.answers) {
+        setAnswers(nextAnswers);
+        persist({ answers: nextAnswers, tools: nextTools, effects: nextEffects });
+      } else {
+        persist({ tools: nextTools, effects: nextEffects });
+      }
       return { tool_effect: { tool: toolId, question_id: questionId, ...localEffect } };
     }
     setToolPending(true);
@@ -178,9 +206,15 @@ export default function useQuizPersistence({ session, run, busy = false, invento
       if (effect.frozen === true) clean.frozen = true;
       const nextTools = [...current.tools, { question_id: questionId, tool: toolId }];
       const nextEffects = { ...current.effects, [questionId]: { ...(current.effects[questionId] || {}), ...clean } };
+      const nextAnswers = scrubEliminatedDraft(item, current.answers, questionId, clean.eliminated);
       setToolUses(nextTools);
       setToolEffects(nextEffects);
-      persist({ tools: nextTools, effects: nextEffects });
+      if (nextAnswers !== current.answers) {
+        setAnswers(nextAnswers);
+        persist({ answers: nextAnswers, tools: nextTools, effects: nextEffects });
+      } else {
+        persist({ tools: nextTools, effects: nextEffects });
+      }
       return saved;
     } finally {
       if (latest.current === current || active.current) setToolPending(false);

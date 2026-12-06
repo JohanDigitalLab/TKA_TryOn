@@ -36,6 +36,9 @@ export function createBossfightHandlers({ getBearerToken, getUser }) {
       }
       const { data, error } = await identity.supabase.rpc("bossfight", { p_action: action, p_payload: payload });
       if (error) {
+        if (process.env.NODE_ENV === "development") {
+          console.error("[BossFight RPC failed]", { action, code: error.code, message: error.message });
+        }
         const status = error.code === "42501" ? 403 : ["22023", "22P02"].includes(error.code) ? 400 : error.code === "P0001" ? 409 : 500;
         return reply({ error: status === 500 ? "Backend BossFight belum tersedia." : status === 403 ? "Sesi tidak dapat diakses." : status === 409 ? "Konflik sesi, urutan, atau soal tidak tersedia." : "Data BossFight tidak valid." }, status);
       }
