@@ -267,7 +267,9 @@ function SchoolProfileContent() {
   );
   // Urutkan tipe sekolah menurut grade jenjang (defensif terhadap RPC lama).
   const schoolTypes = useMemo(() => {
-    const list = Array.isArray(data?.school_types) ? data.school_types : [];
+    const list = (Array.isArray(data?.school_types) ? data.school_types : []).filter(
+      (type) => String(type?.education_level_id || "").trim().toLowerCase() !== "sma",
+    );
     const gradeOf = (type) => {
       const value = Number(type?.grade);
       return Number.isFinite(value) ? value : Number.MAX_SAFE_INTEGER;

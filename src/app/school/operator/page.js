@@ -238,7 +238,7 @@ export default function SchoolOperatorPage() {
       { label: "Nomor WhatsApp", done: form.wa_number.trim().length > 0 },
       {
         label: "Jenjang pendidikan",
-        done: ["sd", "smp", "sma"].includes(String(form.education_level || "").toLowerCase()),
+        done: ["sd", "smp"].includes(String(form.education_level || "").toLowerCase()),
       },
     ],
     [form]
