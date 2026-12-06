@@ -48,7 +48,8 @@ import {
   X,
   Zap,
 } from "lucide-react";
-export const SUBJECTS = ["Acak", "Matematika", "Bahasa Indonesia"];
+export const SUBJECTS = ["Matematika", "Bahasa Indonesia"];
+export const DIFFICULTIES = ["MUDAH", "SEDANG", "SULIT"];
 
 const TURN_SECONDS = 30;
 const MAX_HP = 100;
@@ -319,6 +320,8 @@ export default function BossFightArena() {
   const [healing, setHealing] = useState(null);
   const [subject, setSubject] = useState("Matematika");
   const [draftSubject, setDraftSubject] = useState("Matematika");
+  const [difficulty, setDifficulty] = useState("MUDAH");
+  const [draftDifficulty, setDraftDifficulty] = useState("MUDAH");
   const [matchMode, setMatchMode] = useState("system");
   const [draftMatchMode, setDraftMatchMode] = useState("system");
   const [names, setNames] = useState(["Player 1", "Player2"]);
@@ -385,7 +388,9 @@ export default function BossFightArena() {
   const profileNameRef = useRef("Player 1");
   function applySettings(settings, playerName) {
     if (playerName?.trim()) profileNameRef.current = playerName.trim();
-    setSubject(settings.SUBJECT || "Matematika");
+    setSubject(SUBJECTS.includes(settings.SUBJECT) ? settings.SUBJECT : "Matematika");
+    const nextDiff = String(settings.DIFFICULTY || "").toUpperCase();
+    setDifficulty(DIFFICULTIES.includes(nextDiff) ? nextDiff : "MUDAH");
     setMatchMode(settings.IS_PVP === "1" ? "pvp" : "system");
     setBattleMode(!settings.FIGHT_MODE || settings.FIGHT_MODE === "Fight to Death" ? "death" : "limited");
     setMaxQuestions(Number(settings.MAX_QUESTIONS || 5));
@@ -919,7 +924,7 @@ export default function BossFightArena() {
             >
               <span className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-slate-500 sm:text-base">
                 <span className="rounded-md bg-amber-100 px-2.5 py-1 text-xs font-black text-amber-700 sm:text-sm dark:bg-amber-500/10 dark:text-amber-400">
-                  {pvp ? "PLAYER VS PLAYER" : subject === "Acak" ? "BOSS LEVEL 10" : subject}
+                  {pvp ? "PLAYER VS PLAYER" : subject}
                 </span>
 
               </span>
@@ -944,6 +949,7 @@ export default function BossFightArena() {
                     setDraftMode(battleMode);
                     setDraftLimit(String(maxQuestions));
                     setDraftSubject(subject);
+                    setDraftDifficulty(difficulty);
                     setSettingsOpen(true);
                   }}
                   aria-label="Pengaturan pertarungan"
@@ -1169,6 +1175,20 @@ export default function BossFightArena() {
                     </select>
                   </label>
                   <label className="mt-4 block text-sm font-bold">
+                    Level Kesulitan
+                    <select
+                      value={draftDifficulty}
+                      onChange={(event) => setDraftDifficulty(event.target.value)}
+                      className="mt-2 w-full rounded-xl border border-slate-300 bg-white p-3 dark:border-slate-700 dark:bg-slate-950"
+                    >
+                      {DIFFICULTIES.map((item) => (
+                        <option key={item} value={item}>
+                          {item}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="mt-4 block text-sm font-bold">
                     Mode pertarungan
                     <select
                       value={draftMode}
@@ -1206,7 +1226,7 @@ export default function BossFightArena() {
                           Number(draftLimit) < 1 ||
                           Number(draftLimit) > 100)
                       }
-                      onClick={() => saveSettings({SUBJECT: draftSubject, IS_PVP: draftMatchMode === "pvp" ? "1" : "0", FIGHT_MODE: draftMode === "death" ? "Fight to Death" : "Maksimal jumlah soal", MAX_QUESTIONS: draftLimit})}
+                      onClick={() => saveSettings({SUBJECT: draftSubject, DIFFICULTY: draftDifficulty, IS_PVP: draftMatchMode === "pvp" ? "1" : "0", FIGHT_MODE: draftMode === "death" ? "Fight to Death" : "Maksimal jumlah soal", MAX_QUESTIONS: draftLimit})}
                       className="rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
                     >
                       Simpan untuk sesi berikutnya

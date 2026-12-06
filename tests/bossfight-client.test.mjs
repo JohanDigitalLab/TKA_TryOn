@@ -81,7 +81,10 @@ test('arena removes mock rewards and only displays finished server results', () 
   assert.match(ui, /<BossFightReview records=\{records\} names=\{names\}/);
   assert.match(ui, /\{P1_NAME: name\}/);
   assert.match(ui, /applySettings\(next.settings, next.player_name\)/);
-  assert.match(ui, /subject === "Acak" \? "BOSS LEVEL 10" : subject/);
+  assert.doesNotMatch(ui, /"Acak"/);
+  assert.match(ui, /DIFFICULTIES = \["MUDAH", "SEDANG", "SULIT"\]/);
+  assert.match(ui, /Level Kesulitan/);
+  assert.match(ui, /DIFFICULTY: draftDifficulty/);
   assert.equal((ui.match(/onClick=\{resetToReady\}/g) || []).length, 1);
   assert.equal((ui.match(/setResultClosed\(true\)/g) || []).length, 1);
   assert.equal((ui.match(/onClick=\{\(\) => setReview\(false\)\}/g) || []).length, 2);

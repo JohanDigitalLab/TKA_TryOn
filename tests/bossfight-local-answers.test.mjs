@@ -264,6 +264,15 @@ test('BossFight local-answers migration: refill, batch finish, idempotent replay
   const rpc = async (action, payload = {}) => (await db.query('SELECT public.bossfight($1,$2::jsonb) AS data', [action, JSON.stringify(payload)])).rows[0].data;
   const count = async table => Number((await db.query(`SELECT count(*) AS n FROM ${table}`)).rows[0].n);
 
+  // Default dan validasi DIFFICULTY di user_settings (group=BOSSFIGHT, name=DIFFICULTY).
+  const boot = await rpc('bootstrap');
+  assert.equal(boot.settings.DIFFICULTY, 'MUDAH');
+  await assert.rejects(rpc('settings', { settings: { DIFFICULTY: 'EXTREME' } }), /Invalid setting value/);
+  await rpc('settings', { settings: { DIFFICULTY: 'SULIT' } });
+  const savedDiff = (await db.query(`SELECT value FROM user_settings WHERE "group"='BOSSFIGHT' AND name='DIFFICULTY'`)).rows;
+  assert.equal(savedDiff[0]?.value, 'SULIT');
+  await rpc('settings', { settings: { DIFFICULTY: 'MUDAH' } });
+
   // Sesi berkunci penuh + proyeksi 'answered' untuk rekonsiliasi draft lokal.
   await rpc('settings', { settings: { FIGHT_MODE: 'Maksimal jumlah soal', MAX_QUESTIONS: '3' } });
   let s = await rpc('start');

@@ -53,6 +53,33 @@ BEGIN
    'player_name',(SELECT coalesce(nullif(btrim(nickname),''),nullif(btrim(full_name),''),'Player 1') FROM public.profiles WHERE id=auth.uid()));
 END $$;
 
+CREATE OR REPLACE FUNCTION private.bossfight_settings(p_patch jsonb DEFAULT '{}') RETURNS jsonb
+LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
+DECLARE u uuid:=auth.uid(); k text; val text; d jsonb:='{"SHOW_TIPS":"1","SUBJECT":"Matematika","DIFFICULTY":"MUDAH","IS_PVP":"0","FIGHT_MODE":"Maksimal jumlah soal","MAX_QUESTIONS":"5","P1_NAME":"","P2_NAME":"Player2"}';
+BEGIN
+ IF u IS NULL THEN RAISE EXCEPTION 'Authentication required' USING ERRCODE='42501'; END IF;
+ IF jsonb_typeof(p_patch) IS DISTINCT FROM 'object' THEN RAISE EXCEPTION 'Invalid settings' USING ERRCODE='22023'; END IF;
+ PERFORM pg_advisory_xact_lock(hashtextextended('bossfight:settings:'||u::text,0));
+ FOR k IN SELECT jsonb_object_keys(p_patch) LOOP
+  IF NOT(d ? k) OR jsonb_typeof(p_patch->k)<>'string' THEN RAISE EXCEPTION 'Invalid setting' USING ERRCODE='22023'; END IF;
+ END LOOP;
+ FOR k,val IN SELECT key,value FROM jsonb_each_text(d) LOOP
+  SELECT value INTO val FROM public.user_settings WHERE user_id=u AND "group"='BOSSFIGHT' AND name=k ORDER BY id LIMIT 1;
+  val:=coalesce(p_patch->>k,val,d->>k);
+  IF k='DIFFICULTY' THEN val:=upper(btrim(val)); END IF;
+  IF length(val)>255 OR (btrim(val)='' AND k<>'P1_NAME') OR (k IN('SHOW_TIPS','IS_PVP') AND val NOT IN('0','1'))
+   OR (k='DIFFICULTY' AND val NOT IN('MUDAH','SEDANG','SULIT'))
+   OR (k='MAX_QUESTIONS' AND (val !~ '^[0-9]{1,3}$'))
+   OR (k='FIGHT_MODE' AND val NOT IN('Maksimal jumlah soal','Fight to Death')) THEN
+   RAISE EXCEPTION 'Invalid setting value' USING ERRCODE='22023'; END IF;
+  IF k='MAX_QUESTIONS' AND val::integer NOT BETWEEN 1 AND 100 THEN RAISE EXCEPTION 'Invalid question limit' USING ERRCODE='22023'; END IF;
+  UPDATE public.user_settings SET value=val WHERE user_id=u AND "group"='BOSSFIGHT' AND name=k;
+  IF NOT FOUND THEN INSERT INTO public.user_settings(user_id,"group",name,value) VALUES(u,'BOSSFIGHT',k,val); END IF;
+  d:=jsonb_set(d,ARRAY[k],to_jsonb(val));
+ END LOOP;
+ RETURN d;
+END $$;
+
 CREATE OR REPLACE FUNCTION public.bossfight(p_action text,p_payload jsonb DEFAULT '{}') RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
 DECLARE
@@ -83,7 +110,7 @@ BEGIN
   END IF;
   INSERT INTO public.exam_attempts(user_id,education_level,grade,subject_name,duration_minutes,total_questions,attempt_type,gamification_app,started_at,deadline_at)
    VALUES(u,upper(lvl),CASE lvl WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 ELSE 12 END,subj,60,0,'GAMIFICATION','BOSSFIGHT',clock_timestamp(),NULL) RETURNING id INTO aid;
-  pool:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,NULL,false))->'questions');
+  pool:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,cfg->>'DIFFICULTY',false))->'questions');
   -- PvP terbatas wajib mendapat kuota penuh agar kedua pemain punya giliran sama.
   IF cfg->>'FIGHT_MODE'='Maksimal jumlah soal' AND cfg->>'IS_PVP'='1' AND jsonb_array_length(pool)<batch_limit THEN
     RAISE EXCEPTION 'Not enough published questions for PvP' USING ERRCODE='P0001'; END IF;
@@ -105,7 +132,7 @@ BEGIN
   IF jsonb_array_length(s.pool) >= 200 THEN RAISE EXCEPTION 'Question pool limit reached' USING ERRCODE='22023'; END IF;
   SELECT death_additional INTO batch_limit FROM private.bossfight_config WHERE singleton;
   BEGIN
-   extra:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,NULL,true))->'questions');
+   extra:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,s.settings->>'DIFFICULTY',true))->'questions');
   EXCEPTION WHEN SQLSTATE 'P0001' THEN
    extra:='[]'::jsonb;
   END;
@@ -149,7 +176,7 @@ BEGIN
  IF NOT s.terminal AND jsonb_array_length(s.records)=jsonb_array_length(s.pool) THEN
   SELECT death_additional INTO batch_limit FROM private.bossfight_config WHERE singleton;
   BEGIN
-   extra:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,NULL,true))->'questions');
+   extra:=private.bossfight_format_pool((public.get_gamification_questions(aid,batch_limit,NULL,NULL,s.settings->>'DIFFICULTY',true))->'questions');
   EXCEPTION WHEN SQLSTATE 'P0001' THEN
    extra:='[]'::jsonb;
   END;
