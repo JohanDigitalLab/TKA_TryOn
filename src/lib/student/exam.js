@@ -86,14 +86,23 @@ export function getTypeLabel(type) {
 export function getCategoryOptions(items = []) {
   const values = [];
 
+  const pushSplit = (raw) => {
+    String(raw ?? "")
+      .split(/\s*[/|;]\s*/)
+      .map((part) => part.trim())
+      .filter(Boolean)
+      .forEach((part) => values.push(part));
+  };
+
   items.forEach((item) => {
-    if (item.category_label) values.push(item.category_label);
-    if (item.category_options && Array.isArray(item.category_options)) {
-      values.push(...item.category_options);
+    if (Array.isArray(item?.category_options) && item.category_options.length > 0) {
+      item.category_options.forEach(pushSplit);
+    } else if (item?.category_label) {
+      pushSplit(item.category_label);
     }
   });
 
-  return [...new Set(values.filter(Boolean))];
+  return [...new Set(values)];
 }
 
 export function getSimulationResults() {

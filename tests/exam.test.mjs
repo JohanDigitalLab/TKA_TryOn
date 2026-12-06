@@ -19,6 +19,8 @@ test("payload dan deteksi jawaban ketiga tipe soal", () => {
   assert.equal(hasAnswer({ category_answers: { 1: "BENAR" } }, "PGK_KATEGORI"), true);
   assert.equal(hasAnswer(null, "PGK_KATEGORI"), false);
   assert.deepEqual(getCategoryOptions([{ category_label: "BENAR", category_options: ["BENAR", "SALAH"] }]), ["BENAR", "SALAH"]);
+  assert.deepEqual(getCategoryOptions([{ category_label: "Sesuai / Tidak Sesuai" }]), ["Sesuai", "Tidak Sesuai"]);
+  assert.deepEqual(getCategoryOptions([{ category_label: "Setuju | Ragu-ragu | Tidak Setuju" }]), ["Setuju", "Ragu-ragu", "Tidak Setuju"]);
 });
 
 test("akses storage tidak tersedia tidak menggagalkan prerender", () => {

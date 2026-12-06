@@ -51,9 +51,13 @@ export function normalizeBankPayload(input) {
   if (p.question_type === 'PGK_KATEGORI') {
     const labels = (p.categories || []).map(v=>String(v).trim());
     if (labels.length<2 || labels.length>4 || labels.some(v=>!v || v.includes('/')) || new Set(labels).size!==labels.length) throw new Error('Isi 2–4 kategori unik tanpa karakter /.');
-    if (p.category_items.length<1 || p.category_items.length>4 || p.category_items.some(v=>!String(v.item_text || '').trim() || !labels.includes(v.correct_category))) throw new Error('Isi 1–4 pernyataan beserta kunci kategori.');
+    p.category_items = p.category_items.map((v, idx) => {
+      const raw = String(v.correct_category || '').trim();
+      const matched = labels.find(l => l.toUpperCase() === raw.toUpperCase()) || '';
+      return {...v, item_number: idx + 1, correct_category: matched, category_label: labels.join(' / ')};
+    });
+    if (p.category_items.length<1 || p.category_items.length>4 || p.category_items.some(v=>!String(v.item_text || '').trim() || !v.correct_category)) throw new Error('Isi 1–4 pernyataan beserta kunci kategori.');
     p.categories = labels;
-    p.category_items = p.category_items.map(v=>({...v, category_label: labels.join(' / ')}));
   } else {
     const correct = p.options.filter(o=>o.is_correct).length;
     if (p.options.length<2 || p.options.length>4 || p.options.some(o=>!o.option_text)) throw new Error('Isi 2–4 jawaban.');

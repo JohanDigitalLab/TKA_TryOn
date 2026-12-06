@@ -99,12 +99,13 @@ export default function QuestionBankPage() {
   }
   function open(q,catalog=subjects) {
     const v=latestVersion(q), s=v.question_stimuli;
+    const categories = (v.question_category_items?.[0]?.category_label || 'BENAR / SALAH').split(/\s*\/\s*/).map(item=>item.trim()).filter(Boolean);
+    const category_items = (v.question_category_items || []).map(item=>{const raw=String(item.correct_category || '').trim(); const matched=categories.find(c=>c.toUpperCase()===raw.toUpperCase()); return {...item,correct_category:matched ?? raw};});
     const nextForm = {...q,...v,id:q.id,version_id:v.id,expected_status:q.question_status,question_status:v.version_status==='SUPERSEDED'?q.question_status:v.version_status,
       stimulus:s?{...s,enabled:true}:{enabled:false,stimulus_type:'TEKS',title:'',content_text:'',file_url:'',media_description:'',source_reference:'',usage_rights:'ORISINAL'},
       difficulty:q.difficulty==='SUSAH'?'SULIT':q.difficulty,
       subject_name:catalog.find(subject=>subject.subject_code===q.subject_code && subject.education_level_id===q.education_level_id)?.subject_name || '',
-      options:v.question_options || [],category_items:v.question_category_items || [],
-      categories:(v.question_category_items?.[0]?.category_label || 'BENAR / SALAH').split(/\s*\/\s*/),clue:v.clue || '',estimate_minutes:v.estimate_minutes ?? 2};
+      options:v.question_options || [],category_items,categories,clue:v.clue || '',estimate_minutes:v.estimate_minutes ?? 2};
     baseline.current = bankFormSnapshot(nextForm,canonicalHtml);
     setForm(nextForm);
     setTimeout(()=>panel.current?.scrollIntoView({behavior:'smooth',block:'start'}),0);

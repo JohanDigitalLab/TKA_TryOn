@@ -1216,6 +1216,19 @@ function ChallengeContent() {
                 const number = String(item.item_number);
                 const selectedCategory =
                   currentPayload.category_answers[number] || "";
+                const itemOptions = getCategoryOptions([item]);
+                const optionsToRender =
+                  itemOptions.length > 0
+                    ? itemOptions
+                    : categoryOptions.length > 0
+                      ? categoryOptions
+                      : ["BENAR", "SALAH"];
+                const gridColsClass =
+                  optionsToRender.length === 3
+                    ? "grid-cols-1 sm:grid-cols-3"
+                    : optionsToRender.length >= 4
+                      ? "grid-cols-2 sm:grid-cols-4"
+                      : "grid-cols-2";
 
                 return (
                   <div
@@ -1226,18 +1239,28 @@ function ChallengeContent() {
                       {item.item_number}. {item.item_text}
                     </p>
 
-                    <div className="mt-4 grid grid-cols-2 gap-3">
-                      {["BENAR", "SALAH"].map((category) => {
-                        const active = selectedCategory === category;
+                    <div className={`mt-4 grid gap-3 ${gridColsClass}`}>
+                      {optionsToRender.map((category) => {
+                        const normalizedCategory = category.trim().toUpperCase();
+                        const active =
+                          selectedCategory.trim().toUpperCase() ===
+                          normalizedCategory;
+                        const isNegative = [
+                          "SALAH",
+                          "TIDAK",
+                          "TIDAK SESUAI",
+                          "TIDAK SETUJU",
+                          "FALSE",
+                        ].includes(normalizedCategory);
 
                         return (
                           <label
                             key={category}
                             className={`flex cursor-pointer items-center justify-center gap-3 rounded-lg border px-4 py-3 transition ${
                               active
-                                ? category === "BENAR"
-                                  ? "border-green-600 bg-green-50 text-green-800"
-                                  : "border-red-500 bg-red-50 text-red-800"
+                                ? isNegative
+                                  ? "border-red-500 bg-red-50 text-red-800"
+                                  : "border-green-600 bg-green-50 text-green-800"
                                 : "border-slate-200 bg-white text-slate-600 hover:border-slate-400"
                             }`}
                           >
@@ -1251,9 +1274,9 @@ function ChallengeContent() {
                                 chooseCategory(number, category)
                               }
                               className={`h-4 w-4 ${
-                                category === "BENAR"
-                                  ? "accent-green-600"
-                                  : "accent-red-600"
+                                isNegative
+                                  ? "accent-red-600"
+                                  : "accent-green-600"
                               }`}
                             />
 
