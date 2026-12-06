@@ -215,7 +215,7 @@ function SubjectSection({ section, index }) {
                         className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-t border-slate-200 px-4 py-3 first:border-t-0 sm:flex sm:flex-wrap sm:items-center sm:justify-between"
                       >
                         <div className="min-w-0">
-                          <p className="break-words font-semibold text-slate-900 sm:truncate">{topic.topic}</p>
+                          <p className="break-words whitespace-normal font-semibold text-slate-900">{topic.topic}</p>
                           <p className="mt-1 text-xs text-slate-500">
                             Dikerjakan <strong className="text-slate-700">{answered}</strong> · Benar{" "}
                             <strong className="text-slate-700">{correct}</strong>
