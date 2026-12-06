@@ -41,13 +41,6 @@ const paths = [
     color: "from-violet-400 to-fuchsia-500",
     level: "smp",
   },
-  {
-    tag: "KELAS 12",
-    title: "SMA / MA / SMK",
-    text: "Bikin persiapanmu lebih terarah dan anti panik.",
-    color: "from-orange-300 to-pink-500",
-    level: "sma",
-  },
 ];
 
 // Section "Pilih jenjangmu" sedang disembunyikan dari halaman utama.

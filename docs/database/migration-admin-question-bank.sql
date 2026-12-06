@@ -10,7 +10,7 @@ ALTER TABLE public.admin_question_bank_audit ENABLE ROW LEVEL SECURITY;
 REVOKE ALL ON public.admin_question_bank_audit FROM PUBLIC,anon,authenticated;
 CREATE OR REPLACE FUNCTION public.admin_question_bank(p_action text,p_payload jsonb)
 RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog SET lock_timeout='5s' AS $$
-DECLARE locked_question public.questions%ROWTYPE; subject public.subjects%ROWTYPE; latest uuid; result jsonb; p jsonb; rev_payload jsonb; typ text; target text; saved_version_id uuid; rows jsonb; total bigint; offst integer;
+DECLARE locked_question public.questions%ROWTYPE; subject public.subjects%ROWTYPE; latest uuid; current_version_status text; next_stimulus_id uuid; create_new_version boolean; result jsonb; p jsonb; rev_payload jsonb; typ text; target text; saved_version_id uuid; rows jsonb; total bigint; offst integer;
  meta_limit integer; meta_key text; meta_rows jsonb; meta_page jsonb := '{}'::jsonb;
 BEGIN
  IF NOT EXISTS(SELECT 1 FROM public.profiles pr JOIN auth.users u ON u.id=pr.id WHERE pr.id=auth.uid() AND pr.account_type='ADMIN' AND pr.account_status='active' AND u.email_confirmed_at IS NOT NULL AND u.deleted_at IS NULL AND (u.banned_until IS NULL OR u.banned_until<=now()))
@@ -45,12 +45,14 @@ BEGIN
   offst:=greatest(0,coalesce((p_payload->>'offset')::integer,0));
   WITH candidates AS MATERIALIZED (
    SELECT bank_question.id,bank_question.question_code,bank_version.id version_id
-   FROM public.questions bank_question JOIN LATERAL(SELECT bv.id,bv.question_text FROM public.question_versions bv WHERE bv.question_id=bank_question.id ORDER BY bv.version_number DESC LIMIT 1) bank_version ON true
+   FROM public.questions bank_question
+   JOIN LATERAL(SELECT bv.id,bv.question_text FROM public.question_versions bv WHERE bv.question_id=bank_question.id ORDER BY bv.version_number DESC LIMIT 1) bank_version ON true
+   LEFT JOIN public.question_import_batches import_batch ON bank_question.import_batch_id IS NOT NULL AND import_batch.id=bank_question.import_batch_id
    WHERE bank_question.question_status<>'ARCHIVED'
    AND (typ IS NULL OR CASE WHEN bank_question.question_type='PG_KOMPLEKS' THEN 'PGK_MA' ELSE bank_question.question_type END=typ)
    AND (target IS NULL OR bank_question.question_status=target)
    AND NOT EXISTS(SELECT 1 FROM jsonb_each_text(coalesce(p_payload->'filters','{}')) f WHERE f.key IN('education_level_id','grade','subject_code','theme','topic','difficulty') AND f.value<>'' AND CASE WHEN f.key='difficulty' THEN replace(to_jsonb(bank_question)->>f.key,'SUSAH','SULIT') ELSE to_jsonb(bank_question)->>f.key END IS DISTINCT FROM CASE WHEN f.key='difficulty' THEN replace(f.value,'SUSAH','SULIT') ELSE f.value END)
-   AND (coalesce(p_payload->>'search','')='' OR strpos(lower(concat_ws(' ',bank_question.question_code,bank_question.subject_code,bank_question.subject_name,bank_question.theme,bank_question.topic,bank_version.question_text)),lower(p_payload->>'search'))>0)
+   AND (coalesce(p_payload->>'search','')='' OR strpos(lower(concat_ws(' ',bank_question.question_code,import_batch.batch_code,bank_question.subject_code,bank_question.subject_name,bank_question.theme,bank_question.topic,bank_version.question_text)),lower(p_payload->>'search'))>0)
    ORDER BY bank_question.question_code,bank_question.id LIMIT 501
   ), capped AS MATERIALIZED (SELECT * FROM candidates ORDER BY question_code,id LIMIT 500), page AS (
    SELECT * FROM capped ORDER BY question_code,id LIMIT 25 OFFSET offst
@@ -67,7 +69,7 @@ BEGIN
  END IF;
  SELECT * INTO locked_question FROM public.questions WHERE id=(p_payload->>'id')::uuid FOR UPDATE;
  IF NOT FOUND OR locked_question.question_status='ARCHIVED' THEN RAISE EXCEPTION 'Soal tidak tersedia.'; END IF;
- SELECT id INTO latest FROM public.question_versions WHERE question_id=locked_question.id ORDER BY version_number DESC LIMIT 1;
+ SELECT id,version_status INTO latest,current_version_status FROM public.question_versions WHERE question_id=locked_question.id ORDER BY version_number DESC LIMIT 1;
  IF latest IS DISTINCT FROM (p_payload->>'version_id')::uuid OR locked_question.question_status IS DISTINCT FROM p_payload->>'expected_status' THEN RAISE EXCEPTION 'Soal berubah. Cari ulang sebelum menyimpan.' USING ERRCODE='40001'; END IF;
  IF p_action='archive' THEN
   RETURN public.archive_question(locked_question.id,locked_question.question_status,latest,p_payload->>'reason');
@@ -118,35 +120,59 @@ BEGIN
  ) THEN RAISE EXCEPTION 'Jenis soal historis/terbit tidak dapat diganti; buat soal baru untuk jenis berbeda.'; END IF;
  -- Keep original metadata in an append-only owner-controlled audit; never rewrite old versions.
  UPDATE public.questions SET question_type=typ WHERE id=locked_question.id;
- -- Legacy save_question_revision only accepts BENAR/SALAH for PGK_KATEGORI; pass placeholder then store validated custom categories.
- rev_payload:=CASE WHEN typ='PGK_KATEGORI' THEN jsonb_set(p,'{category_items}',coalesce((
-  SELECT jsonb_agg(jsonb_build_object('item_number',ord::integer,'item_text',c->>'item_text','category_label','BENAR / SALAH','correct_category','BENAR','explanation',coalesce(c->>'explanation','')) ORDER BY ord)
-  FROM jsonb_array_elements(p->'category_items') WITH ORDINALITY t(c,ord)
- ),'[]'::jsonb)) ELSE p END;
- result:=public.save_question_revision(locked_question.id,rev_payload); saved_version_id:=(result->>'version_id')::uuid;
- IF saved_version_id IS NULL THEN RAISE EXCEPTION 'RPC revisi tidak menghasilkan versi.'; END IF;
- IF typ='PGK_KATEGORI' THEN
-  UPDATE public.question_category_items qci
-  SET item_text=c->>'item_text',category_label=c->>'category_label',correct_category=c->>'correct_category',explanation=nullif(btrim(coalesce(c->>'explanation','')),'')
-  FROM jsonb_array_elements(p->'category_items') WITH ORDINALITY t(c,ord)
-  WHERE qci.question_version_id=saved_version_id AND qci.item_number=ord::integer;
- END IF;
- UPDATE public.question_versions SET clue=p->>'clue',estimate_minutes=(p->>'estimate_minutes')::numeric WHERE id=saved_version_id;
- UPDATE public.questions SET subject_code=subject.subject_code,subject_name=subject.name,education_level_id=p->>'education_level_id',grade=(p->>'grade')::integer,theme=p->>'theme',topic=p->>'topic',difficulty=p->>'difficulty' WHERE id=locked_question.id;
- -- Existing workflow enforces review, approval and publication instead of bypassing it.
- IF target IN('APPROVED','PUBLISHED') THEN
-  PERFORM public.review_question_version(locked_question.id,saved_version_id,'REVIEW','Review inline bank soal ADMIN.');
-  PERFORM public.review_question_version(locked_question.id,saved_version_id,'APPROVE','Disetujui melalui review bank soal ADMIN.');
-  IF target='PUBLISHED' THEN PERFORM public.review_question_version(locked_question.id,saved_version_id,'PUBLISH','Diterbitkan melalui review bank soal ADMIN.'); END IF;
- ELSIF target='NEEDS_REVISION' THEN
-  PERFORM public.review_question_version(locked_question.id,saved_version_id,'REQUEST_REVISION','Memerlukan revisi melalui bank soal ADMIN.');
+ create_new_version:=(current_version_status='PUBLISHED') OR (target IS DISTINCT FROM current_version_status);
+ IF create_new_version THEN
+  -- Legacy save_question_revision only accepts BENAR/SALAH for PGK_KATEGORI; pass placeholder then store validated custom categories.
+  rev_payload:=CASE WHEN typ='PGK_KATEGORI' THEN jsonb_set(p,'{category_items}',coalesce((
+   SELECT jsonb_agg(jsonb_build_object('item_number',ord::integer,'item_text',c->>'item_text','category_label','BENAR / SALAH','correct_category','BENAR','explanation',coalesce(c->>'explanation','')) ORDER BY ord)
+   FROM jsonb_array_elements(p->'category_items') WITH ORDINALITY t(c,ord)
+  ),'[]'::jsonb)) ELSE p END;
+  result:=public.save_question_revision(locked_question.id,rev_payload); saved_version_id:=(result->>'version_id')::uuid;
+  IF saved_version_id IS NULL THEN RAISE EXCEPTION 'RPC revisi tidak menghasilkan versi.'; END IF;
+  IF typ='PGK_KATEGORI' THEN
+   UPDATE public.question_category_items qci
+   SET item_text=c->>'item_text',category_label=c->>'category_label',correct_category=c->>'correct_category',explanation=nullif(btrim(coalesce(c->>'explanation','')),'')
+   FROM jsonb_array_elements(p->'category_items') WITH ORDINALITY t(c,ord)
+   WHERE qci.question_version_id=saved_version_id AND qci.item_number=ord::integer;
+  END IF;
+  UPDATE public.question_versions SET clue=p->>'clue',estimate_minutes=(p->>'estimate_minutes')::numeric WHERE id=saved_version_id;
+  -- Existing workflow enforces review, approval and publication instead of bypassing it.
+  IF target IN('APPROVED','PUBLISHED') THEN
+   PERFORM public.review_question_version(locked_question.id,saved_version_id,'REVIEW','Review inline bank soal ADMIN.');
+   PERFORM public.review_question_version(locked_question.id,saved_version_id,'APPROVE','Disetujui melalui review bank soal ADMIN.');
+   IF target='PUBLISHED' THEN PERFORM public.review_question_version(locked_question.id,saved_version_id,'PUBLISH','Diterbitkan melalui review bank soal ADMIN.'); END IF;
+  ELSIF target='NEEDS_REVISION' THEN
+   PERFORM public.review_question_version(locked_question.id,saved_version_id,'REQUEST_REVISION','Memerlukan revisi melalui bank soal ADMIN.');
+  ELSE
+   UPDATE public.question_versions SET version_status=target WHERE id=saved_version_id;
+  END IF;
  ELSE
-  UPDATE public.question_versions SET version_status=target WHERE id=saved_version_id;
+  saved_version_id:=latest;
+  IF jsonb_typeof(p->'stimulus')='object' THEN
+   INSERT INTO public.question_stimuli(stimulus_code,stimulus_type,title,content_text,file_url,media_description,source_reference,usage_rights)
+   VALUES('STIM-'||gen_random_uuid()::text,coalesce(nullif(p->'stimulus'->>'stimulus_type',''),'TEKS'),p->'stimulus'->>'title',p->'stimulus'->>'content_text',p->'stimulus'->>'file_url',p->'stimulus'->>'media_description',coalesce(p->'stimulus'->>'source_reference',''),coalesce(nullif(p->'stimulus'->>'usage_rights',''),'ORISINAL'))
+   RETURNING id INTO next_stimulus_id;
+  ELSE
+   next_stimulus_id:=NULL;
+  END IF;
+  UPDATE public.question_versions SET stimulus_id=next_stimulus_id,question_text=p->>'question_text',explanation=coalesce(p->>'explanation',''),clue=p->>'clue',estimate_minutes=(p->>'estimate_minutes')::numeric WHERE id=saved_version_id;
+  DELETE FROM public.question_options WHERE question_version_id=saved_version_id;
+  DELETE FROM public.question_category_items WHERE question_version_id=saved_version_id;
+  IF typ='PGK_KATEGORI' THEN
+   INSERT INTO public.question_category_items(question_version_id,item_number,item_text,category_label,correct_category,explanation)
+   SELECT saved_version_id,ord::integer,c->>'item_text',c->>'category_label',c->>'correct_category',nullif(btrim(coalesce(c->>'explanation','')),'')
+   FROM jsonb_array_elements(p->'category_items') WITH ORDINALITY t(c,ord);
+  ELSE
+   INSERT INTO public.question_options(question_version_id,option_code,option_text,option_order,is_correct,explanation)
+   SELECT saved_version_id,coalesce(nullif(o->>'option_code',''),chr(64+ord::integer)),o->>'option_text',ord::integer,coalesce((o->>'is_correct')::boolean,false),nullif(btrim(coalesce(o->>'explanation','')),'')
+   FROM jsonb_array_elements(p->'options') WITH ORDINALITY t(o,ord);
+  END IF;
  END IF;
+ UPDATE public.questions SET subject_code=subject.subject_code,subject_name=subject.name,education_level_id=p->>'education_level_id',grade=(p->>'grade')::integer,theme=p->>'theme',topic=p->>'topic',difficulty=p->>'difficulty' WHERE id=locked_question.id;
  -- Do not hide an already published current version while a replacement is pending.
  IF locked_question.question_status<>'PUBLISHED' OR target='PUBLISHED' THEN UPDATE public.questions SET question_status=target WHERE id=locked_question.id; END IF;
  INSERT INTO public.admin_question_bank_audit(question_id,version_id,actor_id,before_metadata,after_metadata) VALUES(locked_question.id,saved_version_id,auth.uid(),to_jsonb(locked_question),p- 'options'- 'category_items'- 'stimulus');
- RETURN jsonb_build_object('success',true,'version_id',saved_version_id);
+ RETURN jsonb_build_object('success',true,'version_id',saved_version_id,'new_version',create_new_version);
 END $$;
 REVOKE ALL ON FUNCTION public.admin_question_bank(text,jsonb) FROM PUBLIC,anon;
 GRANT EXECUTE ON FUNCTION public.admin_question_bank(text,jsonb) TO authenticated;

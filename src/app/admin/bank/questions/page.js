@@ -45,9 +45,15 @@ export default function QuestionBankPage() {
   }, [toast]);
   const [busy,setBusy] = useState(false);
   const [uploads,setUploads] = useState({});
+  const [saveToast,setSaveToast] = useState(null);
   const lock = useRef(false);
   const panel = useRef(null);
   const uploading = Object.values(uploads).some(Boolean);
+  useEffect(() => {
+    if (!saveToast) return undefined;
+    const timer = window.setTimeout(() => setSaveToast(null), saveToast.type === 'error' ? 7000 : 5000);
+    return () => window.clearTimeout(timer);
+  }, [saveToast]);
   async function api(body) {
     const {data,error} = await supabase.auth.getSession();
     if (error || !data.session) throw new Error('Silakan masuk kembali.');
@@ -60,6 +66,7 @@ export default function QuestionBankPage() {
     const result = await api({action:'search',...criteria,offset:start});
     setRows(result.rows); setTotal(result.total); setOffset(start); setActive(criteria);
     if (result.capped) toast.warning('Hasil dibatasi 500 soal. Persempit filter untuk menemukan soal lainnya.');
+    return result;
   }
   async function run(action) {
     if (lock.current || Object.values(uploadLock.current).some(Boolean)) return;
@@ -97,7 +104,7 @@ export default function QuestionBankPage() {
     open(question);
     setRows(result.rows); setTotal(result.total); setCapped(result.capped); setOffset(start);
   }
-  function open(q,catalog=subjects) {
+  function open(q,catalog=subjects,scroll=true) {
     const v=latestVersion(q), s=v.question_stimuli;
     const categories = (v.question_category_items?.[0]?.category_label || 'BENAR / SALAH').split(/\s*\/\s*/).map(item=>item.trim()).filter(Boolean);
     const category_items = (v.question_category_items || []).map(item=>{const raw=String(item.correct_category || '').trim(); const matched=categories.find(c=>c.toUpperCase()===raw.toUpperCase()); return {...item,correct_category:matched ?? raw};});
@@ -108,7 +115,7 @@ export default function QuestionBankPage() {
       options:v.question_options || [],category_items,categories,clue:v.clue || '',estimate_minutes:v.estimate_minutes ?? 2};
     baseline.current = bankFormSnapshot(nextForm,canonicalHtml);
     setForm(nextForm);
-    setTimeout(()=>panel.current?.scrollIntoView({behavior:'smooth',block:'start'}),0);
+    if (scroll) setTimeout(()=>panel.current?.scrollIntoView({behavior:'smooth',block:'start'}),0);
   }
   const change=(key,value)=>setForm(prev=>({...prev,[key]:value}));
   const index=form?rows.findIndex(q=>q.id===form.id):-1;
@@ -128,10 +135,46 @@ export default function QuestionBankPage() {
     </select><small className="block text-amber-800">{!metadataReady ? 'Metadata belum tersedia. Periksa pesan kesalahan atau muat ulang halaman.' : cascadeHint(metadata,values,key)}</small></label>;
   }
   function editor(key,label,value,onChange,compact=false) { return <div className="min-w-0 w-full"><p className="font-semibold mb-1">{label}</p><MasterRichTextEditor key={`${form.id}-${key}`} label={label} value={value || ''} onChange={onChange} compact={compact} disabled={busy} onBusy={value=>{uploadLock.current={...uploadLock.current,[key]:value};setUploads(prev=>({...prev,[key]:value}));}}/></div>; }
+  function reviewNav(ariaLabel='Navigasi review soal') {
+    return (
+      <nav aria-label={ariaLabel} className="flex flex-wrap items-center gap-2 sm:gap-3">
+        <span aria-live="polite" className="text-sm font-semibold text-slate-600"># {index<0?0:offset+index+1} / {Math.min(total,500)}</span>
+        <button aria-label="Pertama" className={secondaryButtonClass} disabled={disabled || index<0 || offset+index<=0} onClick={()=>run(()=>navigate('first'))}><span className="sm:hidden" aria-hidden="true">&lt;&lt;</span><span className="hidden sm:inline">Pertama</span></button>
+        <button aria-label="Sebelum" className={secondaryButtonClass} disabled={disabled || index<0 || offset+index<=0} onClick={()=>run(()=>navigate(-1))}><span className="sm:hidden" aria-hidden="true">&lt;</span><span className="hidden sm:inline">Sebelum</span></button>
+        <button aria-label="Setelah" className={secondaryButtonClass} disabled={disabled || index<0 || offset+index>=Math.min(total,500)-1} onClick={()=>run(()=>navigate(1))}><span className="sm:hidden" aria-hidden="true">&gt;</span><span className="hidden sm:inline">Setelah</span></button>
+        <button aria-label="Terakhir" className={secondaryButtonClass} disabled={disabled || index<0 || offset+index>=Math.min(total,500)-1} onClick={()=>run(()=>navigate('last'))}><span className="sm:hidden" aria-hidden="true">&gt;&gt;</span><span className="hidden sm:inline">Terakhir</span></button>
+      </nav>
+    );
+  }
   async function save() {
-    const payload=normalizeBankPayload(form);
-    await api({action:'save',id:form.id,version_id:form.version_id,expected_status:form.expected_status,payload});
-    setForm(null); await load(active,offset); toast.success('Revisi baru berhasil disimpan; histori tetap tersedia.');
+    setSaveToast(null);
+    if (form.version_status === 'PUBLISHED' && form.question_status === 'PUBLISHED') {
+      const confirmed = window.confirm(
+        'Karena status adalah PUBLISHED, setiap perubahan akan disimpan sebagai versi baru.\n\n' +
+        'Apabila akan melakukan banyak perubahan data, lakukan langkah berikut:\n' +
+        '1. Ubah status menjadi DRAFT atau NEED_REVISION.\n' +
+        '2. Lakukan perubahan. Perubahan tidak disimpan sebagai version baru.\n' +
+        '3. Setelah perubahan divalidasi, ubah status menjadi PUBLISHED lagi.\n\n' +
+        'Konfirmasi akan menyimpan data sebagai versi baru?'
+      );
+      if (!confirmed) return;
+    }
+    try {
+      const payload=normalizeBankPayload(form);
+      const saved=await api({action:'save',id:form.id,version_id:form.version_id,expected_status:form.expected_status,payload});
+      const refreshed=await load(active,offset);
+      const updatedRow=(refreshed?.rows || []).find(row=>row.id===form.id);
+      if (updatedRow) {
+        open(updatedRow,subjects,false);
+      } else {
+        const nextForm={...form,version_id:saved?.version_id || form.version_id,expected_status:payload.question_status,question_status:payload.question_status};
+        baseline.current=bankFormSnapshot(nextForm,canonicalHtml);
+        setForm(nextForm);
+      }
+      setSaveToast({type:'success',text:saved?.new_version===false?'Perubahan berhasil disimpan pada versi saat ini.':'Revisi baru berhasil disimpan; histori tetap tersedia.'});
+    } catch (error) {
+      setSaveToast({type:'error',text:error.message || 'Gagal menyimpan perubahan.'});
+    }
   }
   async function exportXlsx() {
     const criteria = active || { search, filters };
@@ -175,7 +218,7 @@ export default function QuestionBankPage() {
   return <AdminWorkspace active="Bank Soal" title="Bank Soal" breadcrumb="DASHBOARD / KONTEN AKADEMIK / BANK SOAL" contentClassName="!mx-0 !max-w-none">
     <p className="text-sm text-slate-600">Kelola dan review bank soal. Data ditampilkan setelah pencarian.</p>
     <form className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm grid sm:grid-cols-2 xl:grid-cols-4 gap-4 items-start" onSubmit={e=>{e.preventDefault(); if(disabled || !confirmLeave()) return; run(async()=>{await load({search,filters});setForm(null);});}}>
-      <label className={`${labelClass} col-span-full`}>Pencarian Bebas<input type="search" className={inputClass} value={search} onChange={e=>setSearch(e.target.value)} placeholder="Kode, pertanyaan, mapel, tema, topik"/></label>
+      <label className={`${labelClass} col-span-full`}>Pencarian Bebas<input type="search" className={inputClass} value={search} onChange={e=>setSearch(e.target.value)} placeholder="Kode soal, kode batch, pertanyaan, mapel, tema, topik"/></label>
       {FILTER_FIELDS.map(key=>select(key,filters,setFilters))}
       <label className={labelClass}>Jenis Soal<select className={inputClass} value={filters.question_type || ''} disabled={disabled} onChange={e=>setFilters(prev=>({...prev,question_type:e.target.value}))}><option value="">Semua Jenis Soal</option>{BANK_TYPES.map(value=><option key={value} value={value}>{typeLabels[value]}</option>)}</select></label>
       <label className={labelClass}>Status<select className={inputClass} value={filters.question_status || ''} disabled={disabled} onChange={e=>setFilters(prev=>({...prev,question_status:e.target.value}))}><option value="">Semua Status</option>{BANK_STATUSES.map(value=><option key={value} value={value}>{BANK_STATUS_LABELS[value]}</option>)}</select></label>
@@ -190,13 +233,7 @@ export default function QuestionBankPage() {
     </tbody></table></AdminTableCard>
     {active && <nav aria-label="Paging Bank Soal" className="flex flex-wrap justify-between gap-3 items-center text-sm"><button className={secondaryButtonClass} disabled={disabled || offset===0} onClick={()=>run(()=>paginate(Math.max(0,offset-BANK_PAGE_SIZE)))}>Halaman sebelumnya</button><span className="text-slate-600">{total} hasil · halaman {offset/BANK_PAGE_SIZE+1}</span><button className={secondaryButtonClass} disabled={disabled || offset+BANK_PAGE_SIZE>=total} onClick={()=>run(()=>paginate(offset+BANK_PAGE_SIZE))}>Halaman berikutnya</button></nav>}
     {form && <QuestionBankModal onClose={closeReview}><div className="flex justify-between gap-4"><h2 id="bank-review-title" className="font-bold text-xl">Review {form.question_code}</h2><button aria-label="Tutup review" disabled={disabled} onClick={closeReview}>Tutup</button></div>
-      <nav aria-label="Navigasi review soal" className="flex flex-wrap items-center gap-3">
-        <span aria-live="polite" className="text-sm font-semibold text-slate-600"># {index<0?0:offset+index+1} / {Math.min(total,500)}</span>
-        <button className={secondaryButtonClass} disabled={disabled || index<0 || offset+index<=0} onClick={()=>run(()=>navigate('first'))}>Pertama</button>
-        <button className={secondaryButtonClass} disabled={disabled || index<0 || offset+index<=0} onClick={()=>run(()=>navigate(-1))}>Sebelum</button>
-        <button className={secondaryButtonClass} disabled={disabled || index<0 || offset+index>=Math.min(total,500)-1} onClick={()=>run(()=>navigate(1))}>Sesudah</button>
-        <button className={secondaryButtonClass} disabled={disabled || index<0 || offset+index>=Math.min(total,500)-1} onClick={()=>run(()=>navigate('last'))}>Terakhir</button>
-      </nav>
+      {reviewNav('Navigasi review soal')}
       <fieldset disabled={disabled} className="grid md:grid-cols-3 gap-3">{FILTER_FIELDS.map(key=>select(key,form,setForm,true))}</fieldset>
       <label className="block"><input type="checkbox" checked={form.stimulus.enabled} disabled={disabled} onChange={e=>change('stimulus',{...form.stimulus,enabled:e.target.checked})}/> Gunakan stimulus</label>
       {form.stimulus.enabled && editor('stimulus','Stimulus',form.stimulus.content_text,value=>change('stimulus',{...form.stimulus,content_text:value}))}
@@ -224,7 +261,34 @@ export default function QuestionBankPage() {
       {editor('explanation','Pembahasan',form.explanation,value=>change('explanation',value))}
       <fieldset disabled={disabled} className="grid md:grid-cols-3 gap-3"><label className="md:col-span-3">Petunjuk ({wordCount(form.clue)}/100 kata)<textarea className={inputClass} value={form.clue} onChange={e=>change('clue',e.target.value)}/></label>{field('estimate_minutes','Estimasi pengerjaan (menit)',{type:'number',min:0.01,max:1440,step:0.01})}<label>Status revisi<select className={inputClass} value={form.question_status} onChange={e=>change('question_status',e.target.value)}>{BANK_STATUSES.map(v=><option key={v}>{v}</option>)}</select></label></fieldset>
       <p className="text-sm">Revisi baru mempertahankan histori. Status APPROVED/PUBLISHED tetap memerlukan izin review, moderasi, dan publikasi. Versi terbit lama tetap aktif selama penggantinya belum diterbitkan.</p>
-      <div className="flex flex-wrap justify-end gap-3 border-t border-slate-200 pt-5"><button disabled={disabled} className={primaryButtonClass} onClick={()=>run(save)}>Simpan</button><button className={secondaryButtonClass} disabled={disabled} onClick={closeReview}>Batal</button></div>
+      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-5">
+        {reviewNav('Navigasi review soal bawah')}
+        <div className="ml-auto flex flex-wrap justify-end gap-3">
+          <button disabled={disabled} className={primaryButtonClass} onClick={()=>run(save)}>Simpan</button>
+          <button className={secondaryButtonClass} disabled={disabled} onClick={closeReview}>Batal</button>
+        </div>
+      </div>
     </QuestionBankModal>}
+    {saveToast && (
+      <div
+        role={saveToast.type==='error'?'alert':'status'}
+        aria-live={saveToast.type==='error'?'assertive':'polite'}
+        className={`fixed bottom-4 left-1/2 z-[110] flex w-[calc(100%-2rem)] max-w-md -translate-x-1/2 items-start justify-between gap-3 rounded-xl border px-4 py-3 text-sm shadow-lg ${
+          saveToast.type==='error'
+            ? 'border-red-300 bg-red-50 text-red-800'
+            : 'border-emerald-300 bg-emerald-50 text-emerald-800'
+        }`}
+      >
+        <p className="min-w-0 flex-1 font-medium">{saveToast.text}</p>
+        <button
+          type="button"
+          aria-label="Tutup notifikasi"
+          onClick={()=>setSaveToast(null)}
+          className="shrink-0 rounded-md px-1.5 py-0.5 text-base font-bold leading-none opacity-70 hover:opacity-100"
+        >
+          ×
+        </button>
+      </div>
+    )}
   </AdminWorkspace>;
 }

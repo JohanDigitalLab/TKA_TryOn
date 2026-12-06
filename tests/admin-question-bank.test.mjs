@@ -29,11 +29,11 @@ test('kategori unik, maksimal empat dan kunci harus anggota kategori',()=>{
 });
 test('backend menerapkan ADMIN, concurrency, workflow dan soft archive',()=>{
  const sql=readFileSync(new URL('../docs/database/migration-admin-question-bank.sql',import.meta.url),'utf8');
- for(const marker of ["pr.account_type='ADMIN'","bank_question.question_status<>'ARCHIVED'",'FOR UPDATE',"ERRCODE='40001'",'public.save_question_revision','public.archive_question','public.review_question_version','REVOKE ALL ON FUNCTION','before_metadata']) assert.ok(sql.includes(marker),marker);
+ for(const marker of ["pr.account_type='ADMIN'","bank_question.question_status<>'ARCHIVED'",'FOR UPDATE',"ERRCODE='40001'",'public.save_question_revision','public.archive_question','public.review_question_version','REVOKE ALL ON FUNCTION','before_metadata','public.question_import_batches','import_batch.batch_code']) assert.ok(sql.includes(marker),marker);
  // SQL aliases must not shadow the PL/pgSQL q row or v UUID variables.
  assert.doesNotMatch(sql,/FROM public\.questions q\b|\) v ON true/);
  assert.match(sql,/question_id=bank_question\.id/);
- assert.doesNotMatch(sql,/DELETE FROM|TRUNCATE TABLE|DROP TABLE/i);
+ assert.doesNotMatch(sql,/DELETE FROM\s+public\.(?:questions|question_versions|question_stimuli|admin_question_bank_audit)|TRUNCATE TABLE|DROP TABLE/i);
  const page=readFileSync(new URL('../src/app/admin/bank/questions/page.js',import.meta.url),'utf8');
  assert.match(page,/loadBankMetadata/);
  assert.match(page,/MasterRichTextEditor/);
