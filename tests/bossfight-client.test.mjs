@@ -115,4 +115,6 @@ test('arena removes mock rewards and only displays finished server results', () 
   const answer = ui.slice(ui.indexOf('const answer = async'), ui.indexOf('useEffect(() => {', ui.indexOf('const answer = async')));
   assert.ok(answer.indexOf('setQuestionOpen(false)') < answer.indexOf('setImpact('));
   assert.ok(answer.indexOf('setTimeout(resolve, 2200)') < answer.indexOf('await finalize('));
+  assert.doesNotMatch(ui, /fixed right-4 top-4/);
+  assert.match(ui, /fixed inset-x-0 bottom-4 z-\[110\] flex justify-center/);
 });

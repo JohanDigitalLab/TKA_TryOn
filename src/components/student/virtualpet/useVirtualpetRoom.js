@@ -7,7 +7,7 @@ import { clearDrafts, createVirtualpetClient, mapPet } from "@/lib/student/virtu
 
 export default function useVirtualpetRoom() {
   const [state, setState] = useState(null);
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState(true);
   const [error, setError] = useState("");
   const [tips, setTips] = useState(null);
   const [hideTips, setHideTips] = useState(false);

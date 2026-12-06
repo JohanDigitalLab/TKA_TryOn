@@ -62,11 +62,14 @@ test('inline feedback precedes one-row controls with submit left and navigation 
   assert.match(ui, /const message = game\.quizOpen \? "" : game\.error \|\| game\.notice/);
 });
 
-test('quiz body uses twenty pixel mobile and twenty eight pixel desktop padding', () => {
+test('quiz body uses twenty pixel mobile and twenty eight pixel desktop padding and modal sits flush at mobile bottom', () => {
   const modal = ui.slice(ui.indexOf('function Modal('), ui.indexOf('function Feedback('));
   assert.match(quiz, /bodyClass="pt-1! px-5! pb-5! sm:pt-1! sm:px-7! sm:pb-7!"/);
   assert.match(modal, /bodyClass = ""/);
   assert.match(modal, /\$\{bodyClass\}/);
+  assert.match(modal, /fixed inset-0 z-50 m-0! flex items-end justify-center/);
+  const spaceYBlock = ui.slice(ui.indexOf('<div className="space-y-5">'), ui.indexOf('{state?.session &&'));
+  assert.doesNotMatch(spaceYBlock, /<Quiz\b/, 'Quiz modal must not be a child of .space-y-5 (which adds margin-block-end in Tailwind v4)');
 });
 
 test('last question replaces Sesudahnya with a responsive finish control', () => {

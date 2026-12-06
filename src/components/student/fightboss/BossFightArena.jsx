@@ -358,6 +358,13 @@ export default function BossFightArena() {
   const [notice, setNotice] = useState(
     "Pilih jawaban yang tepat untuk menyerang!",
   );
+  const [toast, setToast] = useState("");
+  const toastTimerRef = useRef(null);
+  function showToast(message) {
+    setToast(message);
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = setTimeout(() => setToast(""), 3500);
+  }
   const lockRef = useRef(false);
   const mutedRef = useRef(false);
   const audioRef = useRef(null);
@@ -549,7 +556,9 @@ export default function BossFightArena() {
       // bukan saat mount — supaya memuat halaman tidak pernah diam-diam membuat
       // attempt baru di server.
       if (alive && findBossfightDraft(userIdRef.current)) {
-        setNotice("Jawaban tersimpan di perangkat ini ditemukan. Tekan GO untuk melanjutkan.");
+        const resumeMsg = "Jawaban tersimpan di perangkat ini ditemukan. Tekan GO untuk melanjutkan.";
+        setNotice(resumeMsg);
+        showToast(resumeMsg);
       }
     };
     retryRef.current = operation;
@@ -668,6 +677,7 @@ export default function BossFightArena() {
   useEffect(
     () => () => {
       if (pendingRef.current) clearTimeout(pendingRef.current);
+      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
       if (audioRef.current) void audioRef.current.close().catch(() => {});
     },
     [],
@@ -817,14 +827,20 @@ export default function BossFightArena() {
           return next;
         });
       }
-      setNotice("50:50 aktif! Sebagian pilihan telah dieliminasi.");
+      const msg = "50:50 aktif! Sebagian pilihan telah dieliminasi.";
+      setNotice(msg);
+      showToast(msg);
     } else if (power === "heal") {
       healRef.current = true;
-      setNotice("Heal disiapkan untuk jawaban berikutnya (disimpan lokal; dikonfirmasi server saat submit akhir).");
+      const msg = "Heal disiapkan untuk jawaban berikutnya (disimpan lokal; dikonfirmasi server saat submit akhir).";
+      setNotice(msg);
+      showToast(msg);
     } else {
       setTimer((previous) => previous + 15);
       setTimerMax((previous) => previous + 15);
-      setNotice("Freeze Time! Tambahan 15 detik untuk soal ini.");
+      const msg = "Freeze Time! Tambahan 15 detik untuk soal ini.";
+      setNotice(msg);
+      showToast(msg);
     }
     playSound("power");
   }
@@ -880,9 +896,12 @@ export default function BossFightArena() {
         setNames(bossfightDisplayNames(session?.settings || data.settings, profileNameRef.current, displayNamesRef.current));
       } else if (!session || serverResult) applySettings(data.settings, data.player_name);
       setSettingsOpen(false); setEditing(null);
-      setNotice(nameEdit ? "Nama pemain disimpan dan diperbarui." : "Pengaturan disimpan untuk sesi berikutnya; sesi aktif tidak direset.");
+      const savedMsg = nameEdit ? "Nama pemain disimpan dan diperbarui." : "Pengaturan disimpan untuk sesi berikutnya; sesi aktif tidak direset.";
+      setNotice(savedMsg);
+      showToast(savedMsg);
     });
   }
+  const visibleToast = busy ? (session ? "Memproses BossFight…" : "Memuat BossFight…") : toast;
   const powerButtons = [
     { id: "fifty", icon: Sparkles, label: "50:50", detail: "Eliminasi 50% opsi" },
     { id: "heal", icon: Heart, label: "Heal", detail: "+20 HP" },
@@ -899,7 +918,6 @@ export default function BossFightArena() {
         />
         <div className="relative mx-auto max-w-4xl">
           <DashboardBreadcrumb current="Boss Fight" />
-          {busy && <div role="status" aria-live="polite" className="pointer-events-none fixed right-4 top-4 z-[110] flex max-w-[calc(100vw-2rem)] items-center gap-3 rounded-2xl border border-emerald-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 shadow-lg dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"><span aria-hidden="true" className="h-4 w-4 shrink-0 animate-spin rounded-full border-2 border-emerald-200 border-t-emerald-600 motion-reduce:animate-none" />Memuat BossFight…</div>}
           {error && <div role="alert" className="my-4 rounded-xl border border-rose-400 p-4">{error}<button className="ml-3 underline" disabled={busy} onClick={() => retryRef.current && run(retryRef.current)}>Coba lagi</button></div>}
           {tip && <Popup title="Tips" onClose={() => { if (!busy) { if (hideTips) void run(async () => { await request({action: "settings", settings: {SHOW_TIPS: "0"}}); setTip(null); }); else setTip(null); } }}><div className="p-5"><p>{tip.message}</p><label className="mt-4 block"><input type="checkbox" checked={hideTips} onChange={e => setHideTips(e.target.checked)} /> Jangan tampilkan lagi</label></div></Popup>}
           <header className="mb-8 flex items-center justify-between gap-3">
@@ -1603,6 +1621,34 @@ export default function BossFightArena() {
             </motion.div>
           )}
         </AnimatePresence>
+        <div
+          role="status"
+          aria-live="polite"
+          className="pointer-events-none fixed inset-x-0 bottom-4 z-[110] flex justify-center px-4 sm:bottom-6"
+        >
+          <AnimatePresence mode="wait">
+            {visibleToast && (
+              <motion.div
+                key={visibleToast}
+                initial={{ y: reduceMotion ? 0 : 16, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                exit={{ y: reduceMotion ? 0 : 8, opacity: 0 }}
+                transition={{ duration: 0.18 }}
+                className="flex max-w-[calc(100vw-2rem)] items-center gap-3 rounded-2xl border border-emerald-200 bg-white/95 px-4 py-3 text-sm font-semibold text-slate-700 shadow-xl backdrop-blur-sm dark:border-slate-700 dark:bg-slate-900/95 dark:text-slate-100 sm:max-w-lg sm:px-5"
+              >
+                {busy ? (
+                  <span
+                    aria-hidden="true"
+                    className="h-4 w-4 shrink-0 animate-spin rounded-full border-2 border-emerald-200 border-t-emerald-600 motion-reduce:animate-none"
+                  />
+                ) : (
+                  <Sparkles size={17} aria-hidden="true" className="shrink-0 text-emerald-500" />
+                )}
+                <span>{visibleToast}</span>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
       </main>
     </div>
   );

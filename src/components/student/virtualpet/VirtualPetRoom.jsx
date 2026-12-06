@@ -385,6 +385,7 @@ function Meter({ label, value, color, icon }) {
       </div>
       <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-black/5 dark:bg-white/10">
         <motion.div
+          initial={false}
           className="h-full rounded-full"
           style={{ background: value < 15 ? "#d78391" : color }}
           animate={{ width: `${value}%` }}
@@ -416,8 +417,8 @@ export default function VirtualPetRoom() {
   const lastStatus = useRef(null);
   const reduced = useReducedMotion();
   const fainted = !!pet && (pet.hydration === 0 || pet.hunger === 0);
-  const status = pet?.status || "normal";
-  const statusMessage = LABEL[status];
+  const status = pet?.status ?? null;
+  const statusMessage = status ? LABEL[status] : "";
   const level = pet?.level ?? 0;
   const xp = pet ? pet.xp % 10 : 0;
   const totalItems = pet
@@ -567,14 +568,17 @@ export default function VirtualPetRoom() {
                 <div className="flex min-w-0 items-center gap-2 text-sm font-semibold">
                   <Home size={16} className="shrink-0 text-[var(--green)]" />{" "}
                   <span className="truncate">Ruang nyaman</span>{" "}
-                  <span className="hidden shrink-0 rounded-md bg-[var(--soft)] px-2 py-1 text-[9px] font-medium vp-muted sm:inline">
-                    RUMAH LEVEL {level}
-                  </span>
+                  {pet && (
+                    <span className="hidden shrink-0 rounded-md bg-[var(--soft)] px-2 py-1 text-[9px] font-medium vp-muted sm:inline">
+                      RUMAH LEVEL {level}
+                    </span>
+                  )}
                 </div>
                 <div className="flex shrink-0 gap-2">
                   <button
                     className="vp-icon relative !h-9 !w-9 !rounded-lg"
                     onClick={openBag}
+                    disabled={busy || !loaded || !!tips || !!session}
                     aria-label="Buka tas perbekalan"
                   >
                     <Backpack size={15} />
@@ -649,17 +653,19 @@ export default function VirtualPetRoom() {
                 >
                   🧶
                 </div>
-                <div className="absolute left-1/2 top-5 z-10 w-max max-w-[86%] -translate-x-1/2 rounded-2xl rounded-bl-sm bg-white/90 px-3.5 py-2 text-center text-[11px] font-medium leading-snug text-[#748064] shadow-sm md:top-7 md:px-4 md:py-2.5 md:text-xs">
-                  {status === "happy"
-                    ? "Bersamamu, belajar jadi seru!"
-                    : status === "sick"
-                      ? "Aku butuh vitamin dan istirahat…"
-                      : status === "fainted"
-                        ? "Bantu aku bangun lagi, ya…"
-                        : status === "hungry_thirsty"
-                          ? "Boleh minta makan dan minum?"
-                          : "Senang kamu ada di sini ♡"}
-                </div>
+                {pet && (
+                  <div className="absolute left-1/2 top-5 z-10 w-max max-w-[86%] -translate-x-1/2 rounded-2xl rounded-bl-sm bg-white/90 px-3.5 py-2 text-center text-[11px] font-medium leading-snug text-[#748064] shadow-sm md:top-7 md:px-4 md:py-2.5 md:text-xs">
+                    {status === "happy"
+                      ? "Bersamamu, belajar jadi seru!"
+                      : status === "sick"
+                        ? "Aku butuh vitamin dan istirahat…"
+                        : status === "fainted"
+                          ? "Bantu aku bangun lagi, ya…"
+                          : status === "hungry_thirsty"
+                            ? "Boleh minta makan dan minum?"
+                            : "Senang kamu ada di sini ♡"}
+                  </div>
+                )}
                 {pet && (
                   <div
                     className="absolute right-3 top-3 z-10 flex flex-col items-end gap-1.5 md:hidden"
@@ -679,16 +685,14 @@ export default function VirtualPetRoom() {
                     </span>
                   </div>
                 )}
-                <FloorBag count={totalItems} onOpen={openBag} />
+                {pet && <FloorBag count={totalItems} onOpen={openBag} />}
                 <div className="relative z-10 mb-8 h-[225px] w-[265px] max-w-[85%] sm:mb-9 sm:h-[260px] sm:w-[310px] md:max-w-[78%]">
-                  {pet ? (
+                  {pet && (
                     <div className="h-full w-full origin-bottom transition-transform duration-500" style={{ transform: `scale(${0.8 + Math.min(level, 10) * 0.02})` }}>
                       <PetIllustration species={pet.species} status={status} />
                     </div>
-                  ) : (
-                    <PetIllustration species="capybara" status="normal" />
                   )}
-                  {status === "happy" &&
+                  {pet && status === "happy" &&
                     [0, 1, 2].map((i) => (
                       <motion.div
                         key={i}
@@ -764,86 +768,123 @@ export default function VirtualPetRoom() {
                 </div>
               </div>
               <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-5 sm:py-4">
-                <span className="flex items-center gap-2 text-xs vp-muted">
-                  <span className="h-2 w-2 shrink-0 rounded-full bg-[#9db47d]" />
-                  {`${pet?.name || "Sahabatmu"} ${fainted ? " pingsan! Perlu penyelamatan." : status === "happy" ? " merasa disayang. Terus pertahankan!" : " menantikan perhatian kecil darimu."}`}
-                </span>
-                {fainted ? <button className="vp-btn bg-rose-100 text-rose-800" disabled={busy} onClick={() => setRescueOpen(true)}>Misi Penyelamatan</button> : <span className="hidden text-[10px] vp-muted sm:block">Diperbarui otomatis</span>}
+                {pet ? (
+                  <>
+                    <span className="flex items-center gap-2 text-xs vp-muted">
+                      <span className="h-2 w-2 shrink-0 rounded-full bg-[#9db47d]" />
+                      {`${pet.name} ${fainted ? " pingsan! Perlu penyelamatan." : status === "happy" ? " merasa disayang. Terus pertahankan!" : " menantikan perhatian kecil darimu."}`}
+                    </span>
+                    {fainted ? <button className="vp-btn bg-rose-100 text-rose-800" disabled={busy} onClick={() => setRescueOpen(true)}>Misi Penyelamatan</button> : <span className="hidden text-[10px] vp-muted sm:block">Diperbarui otomatis</span>}
+                  </>
+                ) : (
+                  <div className="h-4 w-48 animate-pulse rounded-full bg-[var(--soft)] motion-reduce:animate-none" aria-hidden="true" />
+                )}
               </div>
             </section>
             <aside className="flex flex-col gap-4">
-              <section className="vp-panel p-5">
-                <div className="mb-4 flex items-center gap-3">
-                  <div className="h-14 w-14 shrink-0 rounded-2xl bg-[#f1eadc] p-1">
-                    {" "}
-                    <PetIllustration
-                      species={pet?.species || "capybara"}
-                      status="normal"
-                      small
-                    />
-                  </div>
-                  <div className="min-w-0">
-                    <h2 className="truncate text-xl font-bold">
-                      {pet?.name || "Sahabat baru"}
-                      <span className="ml-2 text-xs text-[#a4b58d]">✦</span>
-                    </h2>
-                    <p className="mt-1 truncate text-[11px] vp-muted">
-                      {SPECIES.find((s) => s.id === pet?.species)?.name ||
-                        "Pilih sahabatmu"}{" "}
-                      · Sahabat belajarmu
+              {pet ? (
+                <>
+                  <section className="vp-panel p-5">
+                    <div className="mb-4 flex items-center gap-3">
+                      <div className="h-14 w-14 shrink-0 rounded-2xl bg-[#f1eadc] p-1">
+                        {" "}
+                        <PetIllustration
+                          species={pet.species}
+                          status={status}
+                          small
+                        />
+                      </div>
+                      <div className="min-w-0">
+                        <h2 className="truncate text-xl font-bold">
+                          {pet.name}
+                          <span className="ml-2 text-xs text-[#a4b58d]">✦</span>
+                        </h2>
+                        <p className="mt-1 truncate text-[11px] vp-muted">
+                          {SPECIES.find((s) => s.id === pet.species)?.name} · Sahabat belajarmu
+                        </p>
+                      </div>
+                    </div>
+                    <div className="mb-5 flex items-center justify-between gap-2">
+                      <span className="flex shrink-0 items-center gap-1 rounded-lg bg-[#f8f0d7] px-2.5 py-1.5 text-[11px] font-bold text-[#9b8345]">
+                        <Star size={12} fill="currentColor" /> Level {level}
+                      </span>
+                      <span className="rounded-2xl bg-[var(--soft)] px-2.5 py-1.5 text-[10px] font-semibold text-[var(--green)]">
+                        {status === "happy" ? "♡" : "◌"} {statusMessage}
+                      </span>
+                    </div>
+                    <div className="mb-2 flex justify-between text-[10px]">
+                      <span className="font-semibold">Tumbuh bersama</span>
+                      <span className="vp-muted">{xp} / 10 XP</span>
+                    </div>
+                    <div className="h-2 overflow-hidden rounded-full bg-[var(--soft)]">
+                      <motion.div
+                        initial={false}
+                        className="h-full rounded-full bg-[#a6b881]"
+                        animate={{ width: `${xp * 10}%` }}
+                      />
+                    </div>
+                    <p className="mt-2 text-[10px] vp-muted">
+                      Hadiah kuis menambah XP profil dan pet.
                     </p>
-                  </div>
-                </div>
-                <div className="mb-5 flex items-center justify-between gap-2">
-                  <span className="flex shrink-0 items-center gap-1 rounded-lg bg-[#f8f0d7] px-2.5 py-1.5 text-[11px] font-bold text-[#9b8345]">
-                    <Star size={12} fill="currentColor" /> Level {level}
-                  </span>
-                  <span className="rounded-2xl bg-[var(--soft)] px-2.5 py-1.5 text-[10px] font-semibold text-[var(--green)]">
-                    {status === "happy" ? "♡" : "◌"} {statusMessage}
-                  </span>
-                </div>
-                <div className="mb-2 flex justify-between text-[10px]">
-                  <span className="font-semibold">Tumbuh bersama</span>
-                  <span className="vp-muted">{xp} / 10 XP</span>
-                </div>
-                <div className="h-2 overflow-hidden rounded-full bg-[var(--soft)]">
-                  <motion.div
-                    className="h-full rounded-full bg-[#a6b881]"
-                    animate={{ width: `${xp * 10}%` }}
-                  />
-                </div>
-                <p className="mt-2 text-[10px] vp-muted">
-                  Hadiah kuis menambah XP profil dan pet.
-                </p>
-              </section>
-              <section className="vp-panel hidden flex-1 p-4 md:block">
-                <h3 className="mb-4 px-1 text-xs font-bold">
-                  Kebutuhan sahabatmu
-                </h3>
-                <div className="space-y-3">
-                  <Meter
-                    label="Minum"
-                    value={pet?.hydration ?? 0}
-                    color="#8eb9ce"
-                    icon={<Droplets size={16} className="text-[#79a9c0]" />}
-                  />
-                  <Meter
-                    label="Makan"
-                    value={pet?.hunger ?? 0}
-                    color="#dbb37e"
-                    icon={<Utensils size={16} className="text-[#c99b65]" />}
-                  />
-                  <Meter
-                    label="Bahagia"
-                    value={pet?.happiness ?? 0}
-                    color="#d89aab"
-                    icon={<Heart size={16} className="text-[#cc8c9e]" />}
-                  />
-                </div>
-              </section>
+                  </section>
+                  <section className="vp-panel hidden flex-1 p-4 md:block">
+                    <h3 className="mb-4 px-1 text-xs font-bold">
+                      Kebutuhan sahabatmu
+                    </h3>
+                    <div className="space-y-3">
+                      <Meter
+                        label="Minum"
+                        value={pet.hydration}
+                        color="#8eb9ce"
+                        icon={<Droplets size={16} className="text-[#79a9c0]" />}
+                      />
+                      <Meter
+                        label="Makan"
+                        value={pet.hunger}
+                        color="#dbb37e"
+                        icon={<Utensils size={16} className="text-[#c99b65]" />}
+                      />
+                      <Meter
+                        label="Bahagia"
+                        value={pet.happiness}
+                        color="#d89aab"
+                        icon={<Heart size={16} className="text-[#cc8c9e]" />}
+                      />
+                    </div>
+                  </section>
+                </>
+              ) : (
+                <>
+                  <section className="vp-panel p-5" aria-hidden="true">
+                    <div className="mb-4 flex items-center gap-3">
+                      <div className="h-14 w-14 shrink-0 animate-pulse rounded-2xl bg-[var(--soft)] motion-reduce:animate-none" />
+                      <div className="min-w-0 flex-1 space-y-2">
+                        <div className="h-5 w-28 animate-pulse rounded-lg bg-[var(--soft)] motion-reduce:animate-none" />
+                        <div className="h-3.5 w-36 animate-pulse rounded-lg bg-[var(--soft)] motion-reduce:animate-none" />
+                      </div>
+                    </div>
+                    <div className="mb-5 flex items-center justify-between gap-2">
+                      <div className="h-7 w-20 animate-pulse rounded-lg bg-[var(--soft)] motion-reduce:animate-none" />
+                      <div className="h-7 w-28 animate-pulse rounded-2xl bg-[var(--soft)] motion-reduce:animate-none" />
+                    </div>
+                    <div className="h-2 w-full animate-pulse rounded-full bg-[var(--soft)] motion-reduce:animate-none" />
+                  </section>
+                  <section className="vp-panel hidden flex-1 p-4 md:block" aria-hidden="true">
+                    <div className="mb-4 h-4 w-32 animate-pulse rounded bg-[var(--soft)] motion-reduce:animate-none" />
+                    <div className="space-y-3">
+                      {[0, 1, 2].map((idx) => (
+                        <div key={idx} className="vp-meter space-y-3">
+                          <div className="h-4 w-24 animate-pulse rounded bg-black/5 motion-reduce:animate-none dark:bg-white/10" />
+                          <div className="h-2.5 w-full animate-pulse rounded-full bg-black/5 motion-reduce:animate-none dark:bg-white/10" />
+                        </div>
+                      ))}
+                    </div>
+                  </section>
+                </>
+              )}
             </aside>
           </div>
-          {fainted && rescueOpen && !session && !tips && !result && <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/40 p-4"><section role="dialog" aria-modal="true" aria-labelledby="vp-rescue-title" className="vp-panel w-full max-w-md p-6">
+          {fainted && rescueOpen && !session && !tips && !result && <div className="fixed inset-0 z-[60] flex items-end justify-center bg-black/40 p-0 sm:items-center sm:p-4"><section role="dialog" aria-modal="true" aria-labelledby="vp-rescue-title" className="vp-panel w-full max-w-md rounded-b-none! p-6 sm:rounded-b-[22px]!">
             <h3 id="vp-rescue-title" className="text-xl font-bold">Misi Penyelamatan</h3>
             <p className="my-3 text-sm vp-muted">10 soal tanpa batas waktu. Minimal 8/10 benar (80%): kenyang dan hidrasi +50, maksimal 100; XP profil dan pet masing-masing +2.</p>
             {error && <p role="alert" className="my-3 text-sm text-rose-600">{error}</p>}
@@ -866,9 +907,10 @@ export default function VirtualPetRoom() {
             <div className="flex w-full gap-2 sm:w-auto">
               <button
                 className="vp-btn flex-1 border border-[#cdd8bd] bg-[var(--panel)] text-xs text-[#5c7044] sm:flex-none"
+                disabled={busy || !loaded || !!tips || !!session}
                 onClick={openBag}
               >
-                <Backpack size={15} /> Buka tas ({totalItems})
+                <Backpack size={15} /> {pet ? `Buka tas (${totalItems})` : "Buka tas"}
               </button>
               <button
                 className="vp-btn flex-1 bg-[#73895d] text-xs text-white sm:flex-none"
@@ -881,9 +923,9 @@ export default function VirtualPetRoom() {
           </section>
 
         </main>
-        {tips && <div className="fixed inset-0 z-[65] flex items-center justify-center bg-black/40 p-4 backdrop-blur-sm"><section role="dialog" aria-modal="true" aria-labelledby="vp-tip-title" className="vp-panel w-full max-w-md p-6"><h2 id="vp-tip-title" className="font-bold">Tips sahabat virtual</h2><p className="my-4 whitespace-pre-wrap">{tips.message}</p><label className="flex items-center gap-2 text-sm"><input type="checkbox" disabled={busy} checked={hideTips} onChange={event => updateTips(event.target.checked)} />Jangan tampilkan lagi</label><button disabled={busy} className="vp-btn mt-4 bg-[#73895d] text-white" onClick={dismissTips}>Lanjutkan</button></section></div>}
+        {tips && <div className="fixed inset-0 z-[65] flex items-end justify-center bg-black/40 p-0 backdrop-blur-sm sm:items-center sm:p-4"><section role="dialog" aria-modal="true" aria-labelledby="vp-tip-title" className="vp-panel w-full max-w-md rounded-b-none! p-6 sm:rounded-b-[22px]!"><h2 id="vp-tip-title" className="font-bold">Tips sahabat virtual</h2><p className="my-4 whitespace-pre-wrap">{tips.message}</p><label className="flex items-center gap-2 text-sm"><input type="checkbox" disabled={busy} checked={hideTips} onChange={event => updateTips(event.target.checked)} />Jangan tampilkan lagi</label><button disabled={busy} className="vp-btn mt-4 bg-[#73895d] text-white" onClick={dismissTips}>Lanjutkan</button></section></div>}
         {session && !tips && <VirtualpetQuiz key={session.attempt_id} session={session} busy={busy} error={error} onNotify={notify} onFinish={payload => run("finish", payload)} />}
-        {result && !tips && <div className={`fixed inset-0 z-[60] flex items-center justify-center bg-black/40 ${reviewOpen ? "p-0 sm:p-4" : "p-4"}`}><section role="dialog" aria-modal="true" aria-labelledby={reviewOpen ? undefined : "vp-result-title"} aria-label={reviewOpen ? "Review Hasil Kuis" : undefined} className={`vp-panel w-full overflow-y-auto overscroll-contain ${reviewOpen ? "h-dvh max-h-dvh max-w-3xl rounded-none! px-4 py-6 sm:h-auto sm:max-h-[90dvh] sm:rounded-3xl!" : "vp-modal max-w-lg p-6"}`}>
+        {result && !tips && <div className={`fixed inset-0 z-[60] flex justify-center bg-black/40 ${reviewOpen ? "items-center p-0 sm:p-4" : "items-end p-0 sm:items-center sm:p-4"}`}><section role="dialog" aria-modal="true" aria-labelledby={reviewOpen ? undefined : "vp-result-title"} aria-label={reviewOpen ? "Review Hasil Kuis" : undefined} className={`vp-panel w-full overflow-y-auto overscroll-contain ${reviewOpen ? "h-dvh max-h-dvh max-w-3xl rounded-none! px-4 py-6 sm:h-auto sm:max-h-[90dvh] sm:rounded-3xl!" : "vp-modal max-w-lg rounded-b-none! p-6 sm:rounded-b-[22px]!"}`}>
           {!reviewOpen && <h2 id="vp-result-title" className="text-xl font-bold">{result.passed ? "Misi berhasil!" : "Terus semangat belajar!"}</h2>}
           {reviewOpen && <button type="button" onClick={() => setReviewOpen(false)} className="mb-5 flex items-center gap-2 text-sm font-bold text-emerald-600"><ArrowLeft size={16} aria-hidden="true" />Kembali ke hasil</button>}
           {reviewOpen && result.review ? <div className="mt-4"><VirtualpetAnswerReview records={result.review.records} /></div> : <>
@@ -921,7 +963,7 @@ export default function VirtualPetRoom() {
                 aria-modal="true"
                 aria-labelledby="bag-title"
                 onClick={(e) => e.stopPropagation()}
-                className="vp-panel vp-modal relative w-full max-w-[660px] rounded-b-none p-5 sm:rounded-b-[22px] sm:p-6"
+                className="vp-panel vp-modal relative w-full max-w-[660px] rounded-b-none! p-5 sm:rounded-b-[22px]! sm:p-6"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div>
@@ -1058,7 +1100,7 @@ export default function VirtualPetRoom() {
                 role="dialog"
                 aria-modal="true"
                 aria-labelledby="adopt-title"
-                className="vp-panel vp-modal relative w-full max-w-[660px] rounded-b-none p-5 sm:rounded-b-[22px] sm:p-6 md:p-8"
+                className="vp-panel vp-modal relative w-full max-w-[660px] rounded-b-none! p-5 sm:rounded-b-[22px]! sm:p-6 md:p-8"
               >
                 {pet && (
                   <button
@@ -1157,7 +1199,7 @@ export default function VirtualPetRoom() {
                 role="dialog"
                 aria-modal="true"
                 aria-labelledby="quiz-title"
-                className="vp-panel relative w-full max-w-md rounded-b-none p-6 sm:rounded-b-[22px] sm:p-7"
+                className="vp-panel relative w-full max-w-md rounded-b-none! p-6 sm:rounded-b-[22px]! sm:p-7"
               >
                 <button
                   className="vp-icon absolute right-4 top-4"

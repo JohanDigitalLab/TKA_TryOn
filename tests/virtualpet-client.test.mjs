@@ -186,5 +186,14 @@ test('UI source contract: server-only state/rewards, retry gate, ordered one-sho
   assert.match(hook, /Array\.isArray\(data\.review\)/);
   // Draft lokal ikut dibersihkan saat akun/sesi invalid; tidak pernah di-replay otomatis.
   assert.match(hook, /clearDrafts\(latest\.current\.session\.attempt_id\)/);
+  // Initial load tidak boleh merender status/ilustrasi pet generik sebelum data aktual dimuat.
+  assert.match(hook, /const \[busy, setBusy\] = useState\(true\)/);
+  assert.match(room, /const status = pet\?\.status \?\? null/);
+  assert.doesNotMatch(room, /species="capybara"\s+status="normal"/);
+  assert.doesNotMatch(room, /Sahabat baru/);
+  // Semua pop-up mobile memakai rounded-b-none! agar mengalahkan unlayered .vp-panel { border-radius: 22px }.
+  assert.doesNotMatch(room, /rounded-b-none(?!\!)/);
+  assert.equal((room.match(/rounded-b-none!/g) || []).length, 6);
+  assert.match(quiz, /rounded-b-none!/);
   assert.match(quiz, /Tanpa batas waktu/); assert.match(room, /result.correct/); assert.match(room, /result.rewards/);
 });
