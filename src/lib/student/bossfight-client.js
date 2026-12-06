@@ -173,12 +173,12 @@ export function clearStaleBossfightDrafts(userId) {
 // Bentuk records untuk RPC batch/finish (payload beku saat jawaban diberikan).
 export function bossfightServerRecords(records = []) {
   return records.map(r => ({ question_id: r.question_id, answer_payload: r.payload,
-    is_timeout: r.is_timeout, heal: r.heal }));
+    is_timeout: r.is_timeout === true, heal: r.heal === true }));
 }
 export function answerPayload(q, selection) {
   if (q.type === 'PGK_KATEGORI') return { category_answers: { ...selection } };
   const indexes = Array.isArray(selection) ? selection : [selection];
-  return { option_codes: indexes.map(i => q.options[i].option_code).sort() };
+  return { option_codes: [...new Set(indexes.map(i => q.options[i].option_code))].sort() };
 }
 export function createBossfightClient(getToken, fetcher = fetch) {
   return async function request(payload) {

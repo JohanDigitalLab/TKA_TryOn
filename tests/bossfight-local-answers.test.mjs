@@ -99,7 +99,7 @@ test('draft helpers round-trip per attempt, sanitize corrupt storage, and scope 
     client.clearBossfightDraft('attempt-a');
     assert.equal(memory.has('bossfight-review-attempt-a'), false, 'cache review lama ikut dibersihkan');
     // Bentuk records untuk server: payload beku, tanpa snapshot soal/kunci.
-    const wire = client.bossfightServerRecords([{ ...records[0], question: pgQuestion('q1') }]);
+    const wire = client.bossfightServerRecords([{ ...records[0], heal: null, is_timeout: undefined, question: pgQuestion('q1') }]);
     assert.deepEqual(wire, [{ question_id: 'q1', answer_payload: { option_codes: ['B'] }, is_timeout: false, heal: false }]);
     assert.doesNotMatch(JSON.stringify(wire), /answer_keys|option_text/);
   } finally {
@@ -136,9 +136,13 @@ test('arena answers locally with the frozen keys and submits once at the end', (
   // Gate mode: hanya sesi berkunci yang diizinkan; tanpa fallback legacy.
   assert.match(ui, /hasLocalKeys/);
   assert.match(ui, /action: "refill"/);
-  // Resume lokal: start (bukan bootstrap) memuat sesi + ledger, tanpa mengirim jawaban.
+  // Resume lokal: start (bukan bootstrap) memuat sesi + ledger, tanpa mengirim jawaban;
+  // healRef selalu boolean (tidak pernah null saat useLedger kosong) agar RPC batch tidak gagal 22023.
   assert.match(ui, /loadBossfightDraft\(next\.attempt_id\)/);
   assert.match(ui, /reconcileLedger\(next, draft\.records\)/);
+  assert.match(ui, /healRef\.current = Boolean\(useLedger && draft\.pending_heal === true && useLedger\.length === draft\.records\.length\)/);
+  assert.match(ui, /const healUsed = healRef\.current === true/);
+  assert.match(ui, /is_timeout: record\.is_timeout === true, heal: record\.heal === true/);
   // Timer battle tetap berjalan dan memicu jawaban timeout lokal.
   assert.match(ui, /if \(timer <= 0\) \{\s*answer\(null\);/);
   assert.match(ui, /is_timeout: choice === null/);

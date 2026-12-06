@@ -483,7 +483,7 @@ export default function BossFightArena() {
     for (let position = usedCount; position < ledger.length; position++) {
       const record = ledger[position];
       out.push({ question_id: record.question_id, answer_payload: record.payload,
-        is_timeout: record.is_timeout, heal: record.heal });
+        is_timeout: record.is_timeout === true, heal: record.heal === true });
       const step = stepBossfightBattle(battle, { ok: record.correct === true, heal: record.heal === true,
         actor: pvpMode ? position % 2 : 0, lastInPool: position === poolLength - 1, limited });
       if (step.terminal) break;
@@ -690,7 +690,7 @@ export default function BossFightArena() {
           }
         : choice;
     const payload = resolvedChoice === null ? {} : answerPayload(raw, resolvedChoice);
-    const healUsed = healRef.current;
+    const healUsed = healRef.current === true;
     let accepted = null;
     let feedbackApplied = false;
     const operation = async () => {
@@ -859,7 +859,7 @@ export default function BossFightArena() {
         try { return JSON.parse(sessionStorage.getItem('bossfight-review-' + next.attempt_id) || '[]'); } catch { return []; }
       })();
       setLedger(useLedger || []);
-      healRef.current = useLedger && draft.pending_heal === true && useLedger.length === draft.records.length;
+      healRef.current = Boolean(useLedger && draft.pending_heal === true && useLedger.length === draft.records.length);
       setRecords(cached); setReview(false); setServerResult(null); setGameStatus("playing");
       setInventories([{...EMPTY_POWERS}, {...EMPTY_POWERS}]);
       setLocked(false); lockRef.current = false;
