@@ -10,11 +10,11 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 
-const stats = [
+const defaultStats = [
   {
     label: "Total Bank Soal",
     value: "—",
-    note: "Menunggu koneksi database",
+    note: "Memuat data database",
     icon: "▤",
   },
   {
@@ -91,6 +91,52 @@ export default function AdminDashboard() {
 
   const [loadingCandidates, setLoadingCandidates] = useState(false);
   const [saving, setSaving] = useState(false);
+  const [stats, setStats] = useState(defaultStats);
+  const [statsConnected, setStatsConnected] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    async function loadStats() {
+      try {
+        const { data: rpcData, error: rpcError } = await supabase.rpc("admin_question_bank", {
+          p_action: "stats",
+          p_payload: {},
+        });
+        if (!active) return;
+        if (!rpcError && rpcData && typeof rpcData === "object") {
+          const fmtVal = (n) => (n == null ? "—" : Number(n).toLocaleString("id-ID"));
+          setStats([
+            { label: "Total Bank Soal", value: fmtVal(rpcData.total_questions), note: "Total soal aktif di bank", icon: "▤" },
+            { label: "Menunggu Telaah", value: fmtVal(rpcData.pending_review), note: "Antrean moderasi", icon: "◷" },
+            { label: "Soal Disetujui", value: fmtVal(rpcData.approved), note: "Disetujui & terbit di bank aktif", icon: "✓" },
+            { label: "Batch Impor", value: fmtVal(rpcData.import_batches), note: "Riwayat unggahan", icon: "⇧" },
+          ]);
+          setStatsConnected(true);
+          return;
+        }
+        const [totalRes, pendingRes, approvedRes, batchRes] = await Promise.all([
+          supabase.from("questions").select("id", { count: "exact", head: true }).neq("question_status", "ARCHIVED"),
+          supabase.from("questions").select("id", { count: "exact", head: true }).eq("question_status", "PENDING_REVIEW"),
+          supabase.from("questions").select("id", { count: "exact", head: true }).in("question_status", ["APPROVED", "PUBLISHED"]),
+          supabase.from("question_import_batches").select("id", { count: "exact", head: true }),
+        ]);
+        if (!active) return;
+        const fmt = (res) => (res.error || res.count == null ? "—" : Number(res.count).toLocaleString("id-ID"));
+        const anyOk = [totalRes, pendingRes, approvedRes, batchRes].some((r) => !r.error && r.count != null);
+        setStats([
+          { label: "Total Bank Soal", value: fmt(totalRes), note: anyOk ? "Total soal aktif di bank" : "Menunggu koneksi database", icon: "▤" },
+          { label: "Menunggu Telaah", value: fmt(pendingRes), note: "Antrean moderasi", icon: "◷" },
+          { label: "Soal Disetujui", value: fmt(approvedRes), note: "Disetujui & terbit di bank aktif", icon: "✓" },
+          { label: "Batch Impor", value: fmt(batchRes), note: "Riwayat unggahan", icon: "⇧" },
+        ]);
+        setStatsConnected(anyOk);
+      } catch {
+        if (active) setStatsConnected(false);
+      }
+    }
+    void loadStats();
+    return () => { active = false; };
+  }, []);
 
   // ====================================================
   // MEMUAT DAFTAR AKUN
@@ -332,7 +378,7 @@ export default function AdminDashboard() {
             </div>
 
             <span className="text-xs text-slate-400">
-              Data statistik belum terhubung
+              {statsConnected ? "Terhubung ke database" : "Memuat statistik database…"}
             </span>
           </div>
         </section>
@@ -382,7 +428,7 @@ export default function AdminDashboard() {
             <div className="mt-6 flex flex-wrap gap-3">
               <button
                 onClick={() => {
-                  router.push("/admin/import");
+                  router.push("/admin/bank/import");
                 }}
                 className="rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-blue-800 hover:bg-blue-50"
               >
@@ -390,8 +436,9 @@ export default function AdminDashboard() {
               </button>
 
               <button
-                onClick={() => setActiveMenu("AI Question Factory")}
-                className="rounded-lg border border-white/30 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10"
+                type="button"
+                disabled
+                className="cursor-not-allowed rounded-lg border border-white/25 px-4 py-2.5 text-sm font-semibold text-white/60 opacity-60"
               >
                 AI Question Factory
               </button>
@@ -407,9 +454,9 @@ export default function AdminDashboard() {
               {[
                 ["Database Foundation", "Selesai", "bg-emerald-500"],
                 ["Question Bank Engine", "Selesai", "bg-emerald-500"],
-                ["Import Center", "Dalam pengembangan", "bg-amber-500"],
+                ["Import Center", "Selesai", "bg-emerald-500"],
                 ["Moderasi Guru", "Direncanakan", "bg-slate-300"],
-                ["Simulasi Terintegrasi", "Direncanakan", "bg-slate-300"],
+                ["Simulasi Terintegrasi", "Selesai", "bg-emerald-500"],
               ].map(([name, status, color]) => (
                 <div key={name}>
                   <div className="flex items-center justify-between gap-2 text-xs">
@@ -448,25 +495,35 @@ export default function AdminDashboard() {
               ["✦", "AI Question Factory", "Produksi soal, kunci, dan pembahasan."],
               ["✓", "Moderasi Guru", "Telaah dan koreksi soal akademik."],
               ["▤", "Bank Soal", "Kelola koleksi soal aktif dan versinya."],
-            ].map(([icon, title, desc]) => (
+            ].map(([icon, title, desc]) => {
+              const isDisabled =
+                title === "AI Question Factory" || title === "Moderasi Guru";
+              return (
               <button
                 key={title}
+                type="button"
+                disabled={isDisabled}
                 onClick={() => {
+                  if (isDisabled) return;
                   if (title === "Bank Soal") {
-                    router.push("/admin/questions");
+                    router.push("/admin/bank/questions");
                     return;
                   }
 
                   if (title === "Import Center") {
-                    router.push("/admin/import");
+                    router.push("/admin/bank/import");
                     return;
                   }
 
                   selectMenu(title);
                 }}
-                className="rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-sm transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-md"
+                className={
+                  isDisabled
+                    ? "cursor-not-allowed rounded-2xl border border-slate-200 bg-slate-50 p-5 text-left opacity-60 shadow-sm"
+                    : "rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-sm transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-md"
+                }
               >
-                <span className="text-2xl text-blue-700">
+                <span className={`text-2xl ${isDisabled ? "text-slate-400" : "text-blue-700"}`}>
                   {icon}
                 </span>
 
@@ -478,11 +535,12 @@ export default function AdminDashboard() {
                   {desc}
                 </p>
 
-                <p className="mt-4 text-xs font-semibold text-blue-700">
-                  Buka area →
+                <p className={`mt-4 text-xs font-semibold ${isDisabled ? "text-slate-400" : "text-blue-700"}`}>
+                  {isDisabled ? "Segera hadir" : "Buka area →"}
                 </p>
               </button>
-            ))}
+              );
+            })}
           </div>
         </section>
 

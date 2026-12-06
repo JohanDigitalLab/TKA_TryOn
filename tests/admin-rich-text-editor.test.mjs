@@ -487,7 +487,7 @@ test('mounted rich-text editor handlers (React + jsdom, no live services)', asyn
     const f = await fixture(); const response = deferred(); let request;
     globalThis.fetch = async (url, options) => { request = { url, ...options }; return response.promise; };
     try {
-      const altInput = document.querySelector('input[aria-label="Alt gambar"]');
+      const altInput = document.querySelector('input[aria-label="Deskripsi gambar"]');
       await act(async () => {
         Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set.call(altInput, 'Diagram "A" < B');
         altInput.dispatchEvent(new window.Event('input', { bubbles: true }));

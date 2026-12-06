@@ -34,6 +34,14 @@ BEGIN
   END LOOP;
   RETURN result||jsonb_build_object('pagination',meta_page);
  END IF;
+ IF p_action='stats' THEN
+  RETURN jsonb_build_object(
+   'total_questions',(SELECT count(*) FROM public.questions WHERE question_status<>'ARCHIVED'),
+   'pending_review',(SELECT count(*) FROM public.questions WHERE question_status='PENDING_REVIEW'),
+   'approved',(SELECT count(*) FROM public.questions WHERE question_status IN('APPROVED','PUBLISHED')),
+   'import_batches',(SELECT count(*) FROM public.question_import_batches)
+  );
+ END IF;
  IF p_action='search' THEN
   -- Validate direct RPC callers too; status is questions.question_status, not latest version_status.
   IF p_payload ? 'filters' AND jsonb_typeof(p_payload->'filters') IS DISTINCT FROM 'object' THEN RAISE EXCEPTION 'Filter tidak valid.'; END IF;

@@ -2,6 +2,7 @@
 
 import { useId, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import { Bold, Italic, Underline, Superscript, Subscript, List, ListOrdered, RemoveFormatting, Sigma, ImagePlus, Maximize2, Minimize2 } from "lucide-react";
 import { clipboardMaterialHtml, sanitizeLearningMaterial, escapeMaterialHtml, safeMaterialUrl } from "@/lib/admin/learning-material.mjs";
 import { ICON_MAX_BYTES, ICON_TYPES, validateTopicIcon } from "@/lib/admin/master-fields.mjs";
 import { editorRange, snapshotEditorRange, moveEditorHost, restoreEditorRange, insertEditorHtml, lockEditorScroll, fullscreenEditorKeys } from "@/lib/admin/rich-text-editor-dom.mjs";
@@ -9,7 +10,16 @@ import { editorRange, snapshotEditorRange, moveEditorHost, restoreEditorRange, i
 import { MATH_EXAMPLES, formulaHtml, renderFormula, hydrateMaterialMath, hydrateLegacyMath, serializeMaterialEditor } from "@/lib/admin/material-math.mjs";
 import "./material-content.css";
 
-const commands = [["bold", "Tebal"], ["italic", "Miring"], ["underline", "Garis bawah"], ["superscript", "Pangkat"], ["subscript", "Subscript"], ["insertUnorderedList", "Daftar poin"], ["insertOrderedList", "Daftar nomor"], ["removeFormat", "Hapus format"]];
+const commands = [
+  ["bold", "Tebal", Bold],
+  ["italic", "Miring", Italic],
+  ["underline", "Garis bawah", Underline],
+  ["superscript", "Pangkat", Superscript],
+  ["subscript", "Subscript", Subscript],
+  ["insertUnorderedList", "Daftar poin", List],
+  ["insertOrderedList", "Daftar nomor", ListOrdered],
+  ["removeFormat", "Hapus format", RemoveFormatting],
+];
 const buttonClass = "rounded border border-slate-300 px-2 py-1 text-xs hover:bg-slate-100 disabled:opacity-50";
 
 export default function RichTextEditor({ id: suppliedId, value = "", onChange, onBusy, disabled = false, label = "Editor teks", uploadImage, className = "", compact = false }) {
@@ -216,31 +226,31 @@ export default function RichTextEditor({ id: suppliedId, value = "", onChange, o
         if (!event.target.closest("button,input,a,textarea,select,[data-math]")) event.preventDefault();
       }}>
       <div role="toolbar" aria-label={`Format ${label}`} className={`flex flex-wrap items-center gap-1 border-b border-slate-200 ${compact && !fullscreen ? "p-1" : "p-2"}`}>
-        {commands.map(([command, label]) => <button key={command} type="button" aria-label={label} disabled={locked} className={buttonClass}
+        {commands.map(([command, cmdLabel, Icon]) => <button key={command} type="button" aria-label={cmdLabel} title={cmdLabel} disabled={locked} className={buttonClass}
           onMouseDown={event => { event.preventDefault(); remember(); }}
           onClick={() => {
             if (locked) return;
             restoreEditorRange(editor.current, bookmark.current);
             if (typeof document.execCommand === "function") { document.execCommand(command, false); sync(); }
             else setError("Format ini tidak tersedia di browser ini. Kamu tetap dapat menempel teks berformat.");
-          }}>{label}</button>)}
-        <button type="button" className={buttonClass} disabled={locked} onMouseDown={event => { event.preventDefault(); remember(); }}
-          onClick={event => openFormula(null, event.currentTarget)}>Rumus</button>
-        {uploadImage && <><input aria-label="Alt gambar" placeholder="Alt gambar (deskripsi)" value={alt} disabled={locked} onChange={event => setAlt(event.target.value)}
+          }}><Icon size={15} className="sm:hidden" aria-hidden="true" /><span className="hidden sm:inline">{cmdLabel}</span></button>)}
+        <button type="button" aria-label="Rumus" title="Rumus" className={buttonClass} disabled={locked} onMouseDown={event => { event.preventDefault(); remember(); }}
+          onClick={event => openFormula(null, event.currentTarget)}><Sigma size={15} className="sm:hidden" aria-hidden="true" /><span className="hidden sm:inline">Rumus</span></button>
+        {uploadImage && <><input aria-label="Deskripsi gambar" placeholder="Deskripsi gambar" value={alt} disabled={locked} onChange={event => setAlt(event.target.value)}
           className="min-w-0 rounded border border-slate-300 px-2 py-1 text-xs" />
-        <button type="button" disabled={locked} className={buttonClass} onMouseDown={event => { event.preventDefault(); remember(); }}
-          onClick={() => { if (!locked) { remember(); fileInput.current.click(); } }}>Sisipkan gambar</button>
+        <button type="button" aria-label="Sisipkan gambar" title="Sisipkan gambar" disabled={locked} className={buttonClass} onMouseDown={event => { event.preventDefault(); remember(); }}
+          onClick={() => { if (!locked) { remember(); fileInput.current.click(); } }}><ImagePlus size={15} className="sm:hidden" aria-hidden="true" /><span className="hidden sm:inline">Sisipkan gambar</span></button>
         <input ref={fileInput} type="file" hidden accept="image/png,image/jpeg,image/webp" disabled={locked} aria-label="Pilih gambar materi"
           onChange={event => {
             const file = event.target.files?.[0];
             event.target.value = "";
             if (file) void upload([file], editorRange(editor.current, bookmark.current), alt);
           }} /></>}
-        <button type="button" disabled={disabled} className={buttonClass} aria-pressed={fullscreen} aria-label={fullscreen ? "Keluar layar penuh" : "Layar penuh"}
+        <button type="button" disabled={disabled} className={buttonClass} aria-pressed={fullscreen} aria-label={fullscreen ? "Keluar layar penuh" : "Layar penuh"} title={fullscreen ? "Keluar layar penuh" : "Layar penuh"}
           onMouseDown={event => event.preventDefault()} onClick={event => {
             if (!fullscreen) returnFocus.current = event.currentTarget;
             setFullscreen(previous => !previous);
-          }}>{fullscreen ? "Keluar layar penuh" : "Layar penuh"}</button>
+          }}>{fullscreen ? <Minimize2 size={15} className="sm:hidden" aria-hidden="true" /> : <Maximize2 size={15} className="sm:hidden" aria-hidden="true" />}<span className="hidden sm:inline">{fullscreen ? "Keluar layar penuh" : "Layar penuh"}</span></button>
       </div>
       <p id={`${id}-help`} className={`${compact && !fullscreen ? "px-2 py-1" : "px-3 py-2"} text-xs text-slate-600`} role="status">
         {uploading ? "Mengunggah gambar… Tunggu sebelum menyimpan atau menutup formulir." : uploadImage ? "Tempel teks/HTML atau gambar PNG, JPEG, WebP maksimal 2 MB. Hasil tempel dari Word mungkin perlu dirapikan." : "Tempel teks/HTML. Hasil tempel dari Word mungkin perlu dirapikan."}
