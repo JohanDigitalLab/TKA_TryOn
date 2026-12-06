@@ -35,7 +35,7 @@ function clientFor(data, subscribed = true) {
 test('starts exact selected topic via existing RPC and resumes through challenge dispatcher', async () => {
   const client = clientFor({ attempt_id: 'abc', attempt_type: 'EXERCISE', resumed: false });
   assert.deepEqual(await startDeepeningExercise(client, item), { href: '/student/challenge?attemptId=abc' });
-  assert.deepEqual(client.calls, [['start_student_exercise', { p_subject_code: item.subject, p_question_count: 20, p_theme: item.theme, p_topic: item.topic }]]);
+  assert.deepEqual(client.calls, [['start_student_exercise', { p_subject_code: item.subject, p_question_count: 10, p_theme: item.theme, p_topic: item.topic }]]);
   const challenge = read('src/app/student/challenge/page.js');
   assert.match(challenge, /resumeAttemptId\s*\? "resume_exam_attempt"/);
   assert.match(challenge, /<TryoutAccessGuard>/);

@@ -32,6 +32,15 @@ export default function DeepeningTopics() {
     return () => { active = false; };
   }, [retry]);
 
+  useEffect(() => {
+    if (!message && !conflict) return undefined;
+    const timer = window.setTimeout(() => {
+      setMessage('');
+      setConflict(null);
+    }, conflict?.href ? 8000 : 5000);
+    return () => window.clearTimeout(timer);
+  }, [message, conflict]);
+
   async function start(item) {
     if (busy.current) return;
     busy.current = true;
@@ -86,9 +95,35 @@ export default function DeepeningTopics() {
             </div>)}
           </>}
         {starting && <p role="status" className="p-4 text-sm text-slate-600">Menyiapkan latihan…</p>}
-        {message && <p role="alert" className="p-4 text-sm text-red-700">{message}</p>}
-        {conflict && <div role="status" className="p-4 text-sm text-amber-900"><p>{conflict.message}</p>{conflict.href && <Link href={conflict.href} className="mt-2 inline-block font-bold underline">{conflict.label}</Link>}</div>}
       </div>
+      {(message || conflict) && (
+        <div
+          role={message ? 'alert' : 'status'}
+          aria-live={message ? 'assertive' : 'polite'}
+          className={`fixed bottom-4 left-1/2 z-50 flex w-[calc(100%-2rem)] max-w-md -translate-x-1/2 items-start justify-between gap-3 rounded-xl border px-4 py-3 text-sm shadow-lg ${
+            message
+              ? 'border-red-300 bg-red-50 text-red-800'
+              : 'border-amber-300 bg-amber-50 text-amber-900'
+          }`}
+        >
+          <div className="min-w-0 flex-1">
+            <p className="font-medium">{message || conflict.message}</p>
+            {conflict?.href && (
+              <Link href={conflict.href} className="mt-1.5 inline-block font-bold underline">
+                {conflict.label}
+              </Link>
+            )}
+          </div>
+          <button
+            type="button"
+            aria-label="Tutup notifikasi"
+            onClick={() => { setMessage(''); setConflict(null); }}
+            className="shrink-0 rounded-md px-1.5 py-0.5 text-base font-bold leading-none opacity-70 hover:opacity-100"
+          >
+            ×
+          </button>
+        </div>
+      )}
     </section>
   );
 }

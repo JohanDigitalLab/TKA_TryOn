@@ -36,7 +36,7 @@ export async function startDeepeningExercise(client, item) {
   const access = await loadTryoutAccess(client);
   if (access.status !== 'allowed') throw new Error(access.status === 'blocked' ? TRYOUT_LIMIT_MESSAGE : 'Akses fitur belum dapat diverifikasi.');
   const { data, error } = await client.rpc('start_student_exercise', {
-    p_subject_code: item.subject, p_question_count: 20, p_theme: item.theme, p_topic: item.topic,
+    p_subject_code: item.subject, p_question_count: 10, p_theme: item.theme, p_topic: item.topic,
   });
   if (error) throw error;
   const conflict = getSubjectSessionConflict(data);
