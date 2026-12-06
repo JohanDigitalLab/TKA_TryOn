@@ -585,17 +585,19 @@ export default function BossFightArena() {
     setEditing(index);
   }
   const question = pool[0] || {options: [], category_items: []};
+  const eliminatedOptions = eliminated?.options || [];
+  const eliminatedStatements = eliminated?.statements || [];
   const visibleQuestion = question.type === "PGK_KATEGORI"
     ? {
         ...question,
         category_items: (question.category_items || []).filter(
-          (item) => !eliminated.statements.includes(String(item.item_number)),
+          (item) => !eliminatedStatements.includes(String(item.item_number)),
         ),
       }
-    : eliminated.options.length > 0
+    : eliminatedOptions.length > 0
       ? (() => {
           const keptDetails = (question.optionDetails || []).filter(
-            (opt) => !eliminated.options.includes(opt.option_code),
+            (opt) => !eliminatedOptions.includes(opt.option_code),
           );
           return {
             ...question,
@@ -677,11 +679,11 @@ export default function BossFightArena() {
     lockRef.current = true; setLocked(true); setSelected(choice);
     const raw = session.questions[Math.max(0, ledger.length - used)];
     const resolvedChoice =
-      choice !== null && raw?.type === "PGK_KATEGORI" && eliminated.statements.length > 0
+      choice !== null && raw?.type === "PGK_KATEGORI" && eliminatedStatements.length > 0
         ? {
             ...choice,
             ...Object.fromEntries(
-              eliminated.statements
+              eliminatedStatements
                 .map((num) => [num, raw.answer_keys?.categories?.[num]])
                 .filter(([, val]) => typeof val === "string" && val),
             ),
@@ -700,7 +702,7 @@ export default function BossFightArena() {
       const record = {
         question_id: raw.id, payload, is_timeout: choice === null, heal: healUsed,
         correct: choice !== null && gradeBossfightAnswer(raw, payload) === true,
-        selected: choice, player: currentPlayer, question,
+        selected: resolvedChoice, player: currentPlayer, question,
       };
       // Retry setelah kegagalan finalize tidak boleh menduplikasi record terakhir.
       const current = ledgerRef.current.length > ledger.length ? ledgerRef.current : ledger;
@@ -796,7 +798,8 @@ export default function BossFightArena() {
     );
     if (power === "fifty") {
       const raw = session?.questions?.[Math.max(0, ledger.length - used)];
-      const nextEliminated = computeBossfightFiftyFifty(raw);
+      const { eliminatedOptions: opts = [], eliminatedStatements: stmts = [] } = computeBossfightFiftyFifty(raw);
+      const nextEliminated = { options: opts, statements: stmts };
       setEliminated(nextEliminated);
       if (raw?.type === "PG_TUNGGAL" && selected !== null) {
         const code = raw.options?.[selected]?.option_code;
@@ -860,7 +863,7 @@ export default function BossFightArena() {
       setRecords(cached); setReview(false); setServerResult(null); setGameStatus("playing");
       setInventories([{...EMPTY_POWERS}, {...EMPTY_POWERS}]);
       setLocked(false); lockRef.current = false;
-      setTimer(TURN_SECONDS); setTimerMax(TURN_SECONDS); setSelection([]); setCategories({});
+      setTimer(TURN_SECONDS); setTimerMax(TURN_SECONDS); setSelected(null); setSelection([]); setCategories({}); setEliminated({ options: [], statements: [] });
       const battle = await acceptSession(next, useLedger || []);
       setQuestionOpen(!(next.terminal || battle.terminal));
     });

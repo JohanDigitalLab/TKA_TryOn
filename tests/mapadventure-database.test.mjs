@@ -1074,6 +1074,17 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     const upgrade=await sql('migration-mapadventure-local-answers.sql');
     await db.exec(upgrade.replace(/^BEGIN;$/m,'').replace(/^COMMIT;$/m,''));
     await db.query('UPDATE map_adventure_tools SET fiftyfifty=5,clue=5,freezetime=5 WHERE user_id=$1',[uid]);
+    // PG_TUNGGAL dengan 4 opsi dan kunci B: 50% dari total 4 opsi = 2 pilihan salah tereliminasi.
+    await db.exec("UPDATE questions SET question_type='PG_TUNGGAL' WHERE theme='A' AND topic='A1';");
+    await db.exec("DELETE FROM question_options WHERE question_version_id IN (SELECT v.id FROM question_versions v JOIN questions q ON q.id=v.question_id WHERE q.theme='A' AND q.topic='A1');");
+    await db.exec("INSERT INTO question_options SELECT v.id,x.code,x.code,x.ord,x.code='B' FROM question_versions v JOIN questions q ON q.id=v.question_id CROSS JOIN (VALUES('A',1),('B',2),('C',3),('D',4)) x(code,ord) WHERE q.theme='A' AND q.topic='A1';");
+    const singleSess=await start(nodeId,'practice');
+    const singleFifty=await rpc('use_tool',{attempt_id:singleSess.attempt_id,question_id:singleSess.questions[0].id,tool:'fiftyfifty'});
+    assert.deepEqual(singleFifty.tool_effect.eliminated,['A','C'],'PG_TUNGGAL 4 opsi mengeliminasi 2 pilihan salah sesuai urutan pool');
+    await rpc('submit',{attempt_id:singleSess.attempt_id,
+      answers:singleSess.questions.map(q=>({question_id:q.id,answer_payload:{option_codes:['B']}})),
+      tools:[{question_id:singleSess.questions[0].id,tool:'fiftyfifty'}]});
+    await db.query('UPDATE map_adventure_tools SET fiftyfifty=5 WHERE user_id=$1',[uid]);
     // PGK_MA seragam dengan 4 opsi dan kunci tunggal B (dibekukan saat start).
     await db.exec("UPDATE questions SET question_type='PGK_MA' WHERE theme='A' AND topic='A1';");
     await db.exec("DELETE FROM question_options WHERE question_version_id IN (SELECT v.id FROM question_versions v JOIN questions q ON q.id=v.question_id WHERE q.theme='A' AND q.topic='A1');");

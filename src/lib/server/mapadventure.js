@@ -77,6 +77,7 @@ function safeError(error) {
     "Invalid action": "Perintah belum tersedia di server. Pembaruan basis data MapAdventure (migrasi manual) diperlukan sebelum submit batch dapat dipakai.",
     "Invalid tool usage": "Pemakaian alat tidak dikenali untuk sesi ini. Muat ulang peta lalu coba lagi; stok belum dikurangi.",
     "No option to eliminate": "Tidak ada pilihan yang dapat dieliminasi untuk soal ini. Stok alat tidak dikurangi.",
+    "Eliminated option cannot be selected": "Pilihan yang sudah dieliminasi 50 : 50 tidak dapat dipilih. Periksa kembali jawaban lalu coba lagi.",
     "fiftyfifty unsupported question type": "50 : 50 tidak tersedia untuk tipe soal ini. Stok alat tidak dikurangi.",
     "Only sidequest questions can time out": "Hanya Misi Sampingan yang memiliki batas waktu; soal Latihan/Pos Penjaga tidak pernah timeout.",
   };

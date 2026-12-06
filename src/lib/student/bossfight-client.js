@@ -63,9 +63,7 @@ export function computeBossfightFiftyFifty(question) {
   if (options.length <= 1 || wrong.length <= 0) {
     return { eliminatedOptions: [], eliminatedStatements: [] };
   }
-  const count = question.type === 'PG_TUNGGAL'
-    ? Math.max(1, Math.floor(wrong.length / 2))
-    : Math.min(Math.floor(options.length / 2), wrong.length);
+  const count = Math.min(Math.floor(options.length / 2), wrong.length);
   return {
     eliminatedOptions: wrong.slice(0, Math.max(0, count)).map(option => option.option_code),
     eliminatedStatements: [],

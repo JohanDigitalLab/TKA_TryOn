@@ -151,9 +151,7 @@ export function computeLocalToolEffect(toolId, question, stage) {
     const keys = new Set(question.answer_keys.option_codes);
     const wrong = options.filter(option => !keys.has(option.option_code));
     if (options.length <= 1 || wrong.length <= 0) return { eliminated: [] };
-    const k = question.type === "PG_TUNGGAL"
-      ? Math.min(Math.max(1, Math.floor((options.length - 1) / 2)), wrong.length)
-      : Math.min(Math.floor(options.length / 2), wrong.length);
+    const k = Math.min(Math.floor(options.length / 2), wrong.length);
     return { eliminated: wrong.slice(0, Math.max(0, k)).map(option => option.option_code) };
   }
   return null;
