@@ -259,10 +259,10 @@ try {
     await send('Input.dispatchMouseEvent', { type: 'mouseReleased', button: 'left', clickCount: 1, ...boundary });
     await send('Input.insertText', { text: 'Y' });
     assert.equal(await evaluate(`document.getElementById('material').textContent`), 'AYBX', 'click preventDefault must not block middle-of-text caret placement');
-    await click('[aria-label="Alt gambar"]');
+    await click('[aria-label="Deskripsi gambar"]');
     await send('Input.insertText', { text: 'Diagram A' });
-    assert.equal(await evaluate(`document.activeElement.getAttribute('aria-label')`), 'Alt gambar');
-    assert.equal(await evaluate(`document.querySelector('[aria-label="Alt gambar"]').value`), 'Diagram A');
+    assert.equal(await evaluate(`document.activeElement.getAttribute('aria-label')`), 'Deskripsi gambar');
+    assert.equal(await evaluate(`document.querySelector('[aria-label="Deskripsi gambar"]').value`), 'Diagram A');
     assert.deepEqual(await evaluate('state.parents'), { click: 0, mouse: 0, escape: 0 });
   });
   await check('fullscreen viewport bounds escape transformed clipped parent; Tab/Escape/focus/selection', async () => {
@@ -284,7 +284,7 @@ try {
     await reset();
     await evaluate(`state.mode='pending';caret()`);
     chooser = null;
-    await click('input[aria-label="Alt gambar"] + button');
+    await click('input[aria-label="Deskripsi gambar"] + button');
     assert.ok(chooser, 'upload toolbar must activate a native file chooser');
     await send('DOM.setFileInputFiles', { files: [imagePath], backendNodeId: chooser.backendNodeId });
     await wait('state.pending.length===1');
