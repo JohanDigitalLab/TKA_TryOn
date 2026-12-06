@@ -129,10 +129,13 @@ test('arena answers locally with the frozen keys and submits once at the end', (
   assert.doesNotMatch(ui, /legacyFallback|setLegacyFallback/);
   assert.match(ui, /if \(!next\.terminal && !hasLocalKeys\(next\.questions, useLedger \|\| \[\]\)\)/);
   assert.match(ui, /migration-bossfight-local-answers\.sql/);
-  // Submit akhir: batch records beku dipecah ≤100, lalu finish; replay aman.
+  // Submit akhir: batch records beku dipecah ≤100, lalu finish; replay aman,
+  // dan finalize melepas lockRef/locked agar tombol "Main Lagi" (resetToReady) bisa diklik.
   assert.match(ui, /action: "batch", attempt_id: attemptId, records: records\.slice\(offset, offset \+ 100\)/);
   assert.match(ui, /action: "finish", attempt_id: attemptId, records: \[\]/);
   assert.match(ui, /clearBossfightDraft\(attemptId\)/, 'draft dibersihkan saat finish terkonfirmasi');
+  const finalizeBody = ui.slice(ui.indexOf('async function finalize('), ui.indexOf('async function acceptSession('));
+  assert.match(finalizeBody, /setLocked\(false\);\s*lockRef\.current = false;/);
   // Gate mode: hanya sesi berkunci yang diizinkan; tanpa fallback legacy.
   assert.match(ui, /hasLocalKeys/);
   assert.match(ui, /action: "refill"/);

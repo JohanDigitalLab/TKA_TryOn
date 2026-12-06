@@ -516,6 +516,8 @@ export default function BossFightArena() {
     setResultKind(finished.hp.includes(0) ? "ko" : "points");
     setGameStatus(finished.result.winner === 0 ? "draw" : finished.result.victory ? "victory" : "defeat");
     setQuestionOpen(false);
+    setSelected(null); setSelection([]); setCategories({}); setEliminated({ options: [], statements: [] });
+    setLocked(false); lockRef.current = false;
     setLedger([]);
     clearBossfightDraft(attemptId);
     return finished;
@@ -827,7 +829,7 @@ export default function BossFightArena() {
     playSound("power");
   }
   function resetToReady() {
-    if (busy || lockRef.current) return;
+    if (busy) return;
     if (session?.attempt_id) clearBossfightDraft(session.attempt_id);
     setQuestionOpen(false); setResting(false); setSettingsOpen(false); setEditing(null);
     setSession(null); setServerResult(null); setResultClosed(false); setReview(false); setResultKind(null);
