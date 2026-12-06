@@ -1,4 +1,4 @@
-import test from 'node:test';
+﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createMapadventureClient } from '../src/lib/student/mapadventure-client.js';
@@ -55,7 +55,7 @@ test('inline feedback precedes one-row controls with submit left and navigation 
   assert.match(row, /flex flex-nowrap items-center gap-2/);
   assert.doesNotMatch(row, /onClick=\{answer\}|Kirim Jawaban/);
   const previous = row.indexOf('aria-label="Sebelumnya"');
-  const next = row.indexOf('aria-label="Sesudahnya"');
+  const next = row.indexOf('aria-label="Berikutnya"');
   assert.ok(previous >= 0 && next > previous);
   assert.match(row, /className="ml-auto flex flex-nowrap items-center gap-2"/);
   assert.match(row, /navigate\("next"/);
@@ -72,7 +72,7 @@ test('quiz body uses twenty pixel mobile and twenty eight pixel desktop padding 
   assert.doesNotMatch(spaceYBlock, /<Quiz\b/, 'Quiz modal must not be a child of .space-y-5 (which adds margin-block-end in Tailwind v4)');
 });
 
-test('last question replaces Sesudahnya with a responsive finish control', () => {
+test('last question replaces Berikutnya with a responsive finish control', () => {
   assert.match(quiz, /\{hasNext \? \(/);
   assert.match(quiz, /aria-label="Selesaikan sesi"/);
   assert.match(quiz, /sm:hidden">Selesaikan</);

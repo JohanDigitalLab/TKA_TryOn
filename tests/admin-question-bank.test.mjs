@@ -19,8 +19,11 @@ test('clue, estimasi, sanitasi dan versi terbaru',()=>{
  assert.equal(latestVersion({question_versions:[{version_number:1},{version_number:3}]}).version_number,3);
 });
 test('kategori unik, maksimal empat dan kunci harus anggota kategori',()=>{
- const p={...base(),question_type:'PGK_KATEGORI',categories:['Benar','Salah'],category_items:[{item_text:'Pernyataan',correct_category:'Benar'}]};
- assert.equal(normalizeBankPayload(p).category_items[0].category_label,'Benar / Salah');
+ const p={...base(),question_type:'PGK_KATEGORI',categories:['Sesuai','Tidak Sesuai'],category_items:[{item_text:'Pernyataan',correct_category:' sesuai '}]};
+ const normalized=normalizeBankPayload(p);
+ assert.equal(normalized.category_items[0].category_label,'Sesuai / Tidak Sesuai');
+ assert.equal(normalized.category_items[0].correct_category,'Sesuai');
+ assert.equal(normalized.category_items[0].item_number,1);
  assert.throws(()=>normalizeBankPayload({...p,categories:['Benar','Benar']}),/unik/);
  assert.throws(()=>normalizeBankPayload({...p,category_items:[{item_text:'x',correct_category:'Lain'}]}),/kunci/);
 });

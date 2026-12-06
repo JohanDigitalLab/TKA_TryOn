@@ -38,7 +38,7 @@ test("halaman hasil memakai header portal dan kompetensi dari server", async () 
   assert.match(source, /kompetensi/i);
   assert.match(source, /KUAT: \{ label: "Kuat"/);
   assert.match(source, /CUKUP: \{ label: "Cukup"/);
-  assert.match(source, /KURANG: \{ label: "Perlu Pendalaman"/);
+  assert.match(source, /KURANG: \{ label: "Kurang"/);
   assert.match(source, /Skor Tryout/);
   assert.match(source, /Skor Latihan & Tugas/);
   assert.match(source, /slice\(-5\)/);

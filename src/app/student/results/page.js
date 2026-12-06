@@ -16,7 +16,7 @@ import { calculateSummaryScore } from "@/lib/student/results-summary.mjs";
 const COMPETENCY_LABELS = {
   KUAT: { label: "Kuat", tone: "border-emerald-200 bg-emerald-50 text-emerald-700", bar: "bg-emerald-600" },
   CUKUP: { label: "Cukup", tone: "border-amber-200 bg-amber-50 text-amber-700", bar: "bg-amber-500" },
-  KURANG: { label: "Perlu Pendalaman", tone: "border-rose-200 bg-rose-50 text-rose-700", bar: "bg-rose-600" },
+  KURANG: { label: "Kurang", tone: "border-rose-200 bg-rose-50 text-rose-700", bar: "bg-rose-600" },
   NA: { label: "Belum Terukur", tone: "border-slate-200 bg-slate-50 text-slate-600", bar: "bg-slate-400" },
 };
 
@@ -159,7 +159,7 @@ function SubjectSection({ section, index }) {
   return (
     <section
       aria-labelledby={`subject-title-${index}`}
-      className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
+      className="mt-8 border-t border-slate-200 pt-6 sm:mt-6 sm:rounded-2xl sm:border sm:bg-white sm:p-6 sm:shadow-sm"
     >
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
@@ -199,12 +199,12 @@ function SubjectSection({ section, index }) {
         ) : (
           <div className="mt-3 space-y-4">
             {section.themes.map((theme) => (
-              <article key={`${section.key}-${theme.title}`} className="rounded-xl border border-slate-200">
+              <article key={`${section.key}-${theme.title}`} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
                 <header className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-4 py-3">
                   <h4 className="font-bold text-slate-900">{theme.title}</h4>
                   <span className="text-xs text-slate-500">{theme.topics.length} topik</span>
                 </header>
-                <ul className="divide-y divide-slate-100">
+                <ul>
                   {theme.topics.map((topic) => {
                     const meta = competencyMeta(topic.competency_level);
                     const answered = Number(topic.no_of_questions || 0);
@@ -212,23 +212,23 @@ function SubjectSection({ section, index }) {
                     return (
                       <li
                         key={`${section.key}-${theme.title}-${topic.topic}`}
-                        className="flex flex-wrap items-center justify-between gap-3 px-4 py-3"
+                        className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-t border-slate-200 px-4 py-3 first:border-t-0 sm:flex sm:flex-wrap sm:items-center sm:justify-between"
                       >
                         <div className="min-w-0">
-                          <p className="truncate font-semibold text-slate-900">{topic.topic}</p>
+                          <p className="break-words font-semibold text-slate-900 sm:truncate">{topic.topic}</p>
                           <p className="mt-1 text-xs text-slate-500">
                             Dikerjakan <strong className="text-slate-700">{answered}</strong> · Benar{" "}
                             <strong className="text-slate-700">{correct}</strong>
                           </p>
                         </div>
-                        <div className="flex items-center gap-3">
-                          <span className="h-1.5 w-16 overflow-hidden rounded-full bg-slate-100 sm:w-24">
+                        <div className="flex flex-col items-end gap-1.5 sm:flex-row sm:items-center sm:gap-3">
+                          <span className="h-1.5 w-20 overflow-hidden rounded-full bg-slate-100 sm:w-24">
                             <span
                               className={`block h-full rounded-full ${meta.bar}`}
                               style={{ width: `${answered > 0 ? Math.min(100, (correct / answered) * 100) : 0}%` }}
                             />
                           </span>
-                          <span className={`shrink-0 rounded-full border px-3 py-1 text-xs font-bold ${meta.tone}`}>
+                          <span className={`shrink-0 rounded-full border px-2.5 py-0.5 text-xs font-bold sm:px-3 sm:py-1 ${meta.tone}`}>
                             {meta.label}
                           </span>
                         </div>

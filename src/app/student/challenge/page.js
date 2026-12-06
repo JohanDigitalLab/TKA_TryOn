@@ -7,6 +7,7 @@ import PageLoading from "@/components/page-loading";
 import TryoutAccessGuard from "@/components/student/tryout-access-guard";
 
 import BrandLogo from "@/components/brand-logo";
+import LearningMaterial from "@/components/learning-material";
 import { formatTime, getExamConfig, normalizeSubjects, normalizeGrade, normalizeType, normalizePayload, hasAnswer, getTypeLabel, getCategoryOptions, getSimulationResults } from "@/lib/student/exam";
 import { supabase } from "@/lib/supabase";
 import { QuestionNavigation, QuestionReviewList, RenderAnswer } from "@/components/student/question-review";
@@ -960,8 +961,8 @@ function ChallengeContent() {
         </div>
       )}
  <header className="sticky top-0 z-40 border-b border-slate-200 bg-white">
-   <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3 px-4 py-3">
-          <div className="flex min-w-0 items-center gap-3">
+   <div className="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center gap-3 px-4 py-3 sm:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
+          <div className="col-span-2 flex min-w-0 items-center gap-3 sm:col-span-1">
             <BrandLogo className="h-20 w-25 shrink-0" />
           <div id="logo-text">
             <h1 className="text-lg font-extrabold text-slate-900">
@@ -977,8 +978,8 @@ function ChallengeContent() {
           </div>
           </div>
 
-          <div className="flex justify-center" aria-live="polite">
-          {!untimed && (<div
+          <div className="flex justify-start sm:justify-center" aria-live="polite">
+          {!untimed ? (<div
             className={`rounded-lg border px-4 py-2 text-center ${
               timerCritical
                 ? "border-red-300 bg-red-50"
@@ -1022,7 +1023,13 @@ function ChallengeContent() {
                 Sisa waktu kurang dari 5 menit.
               </p>
             )}
-          </div>)}
+          </div>) : (
+            <div className="rounded-lg border border-slate-200 px-4 py-2 text-center">
+              <p className="text-xs font-bold text-slate-600 sm:text-sm">
+                Tidak Ada Timer
+              </p>
+            </div>
+          )}
           </div>
 
           <div className="flex items-center justify-end gap-2">
@@ -1110,13 +1117,13 @@ function ChallengeContent() {
 
           {question.stimulus && (
             <div className="mt-6 rounded-lg bg-slate-50 p-4 text-sm leading-7 text-slate-700">
-              {question.stimulus}
+              <LearningMaterial value={question.stimulus} />
             </div>
           )}
 
-          <p className="mt-6 text-base font-semibold leading-8 text-slate-900">
-            {question.question}
-          </p>
+          <div className="mt-6 text-base font-semibold leading-8 text-slate-900">
+            <LearningMaterial value={question.question} />
+          </div>
 
           {/* PILIHAN GANDA TUNGGAL */}
 
@@ -1147,9 +1154,9 @@ function ChallengeContent() {
                     >
                       {option.code}
                     </span>
-                    <span className="pt-1 text-sm leading-6">
-                      {option.text}
-                    </span>
+                    <div className="min-w-0 flex-1 pt-1 text-sm leading-6">
+                      <LearningMaterial value={option.text} />
+                    </div>
                   </button>
                 );
               })}
@@ -1188,9 +1195,9 @@ function ChallengeContent() {
                     <span className="text-sm font-bold">
                       {option.code}.
                     </span>
-                    <span className="text-sm leading-6">
-                      {option.text}
-                    </span>
+                    <div className="min-w-0 flex-1 text-sm leading-6">
+                      <LearningMaterial value={option.text} />
+                    </div>
                   </button>
                 );
               })}
@@ -1216,28 +1223,54 @@ function ChallengeContent() {
                 const number = String(item.item_number);
                 const selectedCategory =
                   currentPayload.category_answers[number] || "";
+                const itemOptions = getCategoryOptions([item]);
+                const optionsToRender =
+                  itemOptions.length > 0
+                    ? itemOptions
+                    : categoryOptions.length > 0
+                      ? categoryOptions
+                      : ["BENAR", "SALAH"];
+                const gridColsClass =
+                  optionsToRender.length === 3
+                    ? "grid-cols-1 sm:grid-cols-3"
+                    : optionsToRender.length >= 4
+                      ? "grid-cols-2 sm:grid-cols-4"
+                      : "grid-cols-2";
 
                 return (
                   <div
                     key={number}
                     className="rounded-xl border border-slate-200 bg-white p-4 transition"
                   >
-                    <p className="text-sm font-semibold leading-6 text-slate-900">
-                      {item.item_number}. {item.item_text}
-                    </p>
+                    <div className="flex items-start gap-1.5 text-sm font-semibold leading-6 text-slate-900">
+                      <span className="shrink-0">{item.item_number}.</span>
+                      <div className="min-w-0 flex-1">
+                        <LearningMaterial value={item.item_text} />
+                      </div>
+                    </div>
 
-                    <div className="mt-4 grid grid-cols-2 gap-3">
-                      {["BENAR", "SALAH"].map((category) => {
-                        const active = selectedCategory === category;
+                    <div className={`mt-4 grid gap-3 ${gridColsClass}`}>
+                      {optionsToRender.map((category) => {
+                        const normalizedCategory = category.trim().toUpperCase();
+                        const active =
+                          selectedCategory.trim().toUpperCase() ===
+                          normalizedCategory;
+                        const isNegative = [
+                          "SALAH",
+                          "TIDAK",
+                          "TIDAK SESUAI",
+                          "TIDAK SETUJU",
+                          "FALSE",
+                        ].includes(normalizedCategory);
 
                         return (
                           <label
                             key={category}
                             className={`flex cursor-pointer items-center justify-center gap-3 rounded-lg border px-4 py-3 transition ${
                               active
-                                ? category === "BENAR"
-                                  ? "border-green-600 bg-green-50 text-green-800"
-                                  : "border-red-500 bg-red-50 text-red-800"
+                                ? isNegative
+                                  ? "border-red-500 bg-red-50 text-red-800"
+                                  : "border-green-600 bg-green-50 text-green-800"
                                 : "border-slate-200 bg-white text-slate-600 hover:border-slate-400"
                             }`}
                           >
@@ -1251,9 +1284,9 @@ function ChallengeContent() {
                                 chooseCategory(number, category)
                               }
                               className={`h-4 w-4 ${
-                                category === "BENAR"
-                                  ? "accent-green-600"
-                                  : "accent-red-600"
+                                isNegative
+                                  ? "accent-red-600"
+                                  : "accent-green-600"
                               }`}
                             />
 
@@ -1276,11 +1309,11 @@ function ChallengeContent() {
             </div>
           )}
 
-          <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-5">
+          <div className="mt-8 flex items-center justify-between gap-2 border-t border-slate-200 pt-5 sm:gap-3">
             <button
               aria-pressed={marked.includes(current)}
               onClick={toggleMark}
-              className={`rounded-lg border px-4 py-3 text-sm font-semibold ${
+              className={`whitespace-nowrap rounded-lg border px-3 py-2.5 text-xs font-semibold sm:px-4 sm:py-3 sm:text-sm ${
                 marked.includes(current)
                   ? "border-amber-400 bg-amber-50 text-amber-800"
                   : "border-slate-200 text-slate-600"
@@ -1291,26 +1324,32 @@ function ChallengeContent() {
                 : "☆ Tandai Ragu-ragu"}
             </button>
 
-            <div className="flex w-full flex-wrap gap-2 sm:w-auto">
+            <div className="flex shrink-0 items-center gap-2">
               <button
+                type="button"
+                aria-label="Sebelumnya"
                 disabled={current === 0}
                 onClick={() => setCurrent((value) => value - 1)}
-                className="rounded-lg border border-slate-200 px-5 py-3 text-sm font-bold disabled:opacity-40"
+                className="rounded-lg bg-blue-700 px-3.5 py-2.5 text-sm font-bold text-white hover:bg-blue-800 disabled:opacity-40 sm:px-5 sm:py-3"
               >
-                ← Sebelumnya
+                <span aria-hidden="true">←</span>
+                <span className="hidden sm:inline"> Sebelumnya</span>
               </button>
 
               {current < questions.length - 1 ? (
                 <button
+                  type="button"
+                  aria-label="Berikutnya"
                   onClick={() => setCurrent((value) => value + 1)}
-                  className="rounded-lg bg-blue-700 px-5 py-3 text-sm font-bold text-white hover:bg-blue-800"
+                  className="rounded-lg bg-blue-700 px-3.5 py-2.5 text-sm font-bold text-white hover:bg-blue-800 sm:px-5 sm:py-3"
                 >
-                  Berikutnya →
+                  <span className="hidden sm:inline">Berikutnya </span>
+                  <span aria-hidden="true">→</span>
                 </button>
               ) : (
                 <button
                   onClick={() => setShowConfirm(true)}
-                  className="rounded-lg bg-blue-700 px-5 py-3 text-sm font-bold text-white"
+                  className="whitespace-nowrap rounded-lg bg-blue-700 px-3.5 py-2.5 text-xs font-bold text-white sm:px-5 sm:py-3 sm:text-sm"
                 >
                   Selesai Sesi
                 </button>

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { Zap } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { getTimeGreeting } from "@/lib/student/greeting.mjs";
@@ -287,7 +288,7 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
         const { data: profileData, error: profileError } = await supabase
           .from("profiles")
           .select(
-            "account_type, is_managed, is_subscribed, full_name, education_level, profile_completed",
+            "account_type, is_managed, is_subscribed, full_name, education_level, profile_completed, xp_score",
           )
           .eq("id", userData.user.id)
           .maybeSingle();
@@ -438,7 +439,14 @@ export function StudentDashboard({ requireIndependentStudent = false } = {}) {
         <section id="greeting" className="mb-10 scroll-mt-28">
           <div className="mb-5">
             <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-slate-950 sm:text-3xl">
-              {greeting}, {profile?.full_name || "Siswa"} 👋
+              {greeting}, {profile?.full_name || "Siswa"} 👋{" "}
+              <span
+                aria-label={`XP Score ${Number(profile?.xp_score ?? 0).toLocaleString("id-ID")}`}
+                className="ml-1 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-amber-300 bg-amber-50 px-3 py-1 align-middle text-xs font-extrabold tracking-normal text-amber-800 shadow-xs sm:text-sm"
+              >
+                <Zap className="h-3.5 w-3.5 fill-amber-500 text-amber-600 sm:h-4 sm:w-4" aria-hidden="true" />
+                <span>{Number(profile?.xp_score ?? 0).toLocaleString("id-ID")} XP</span>
+              </span>
             </h2>
             <p
               id="quote"

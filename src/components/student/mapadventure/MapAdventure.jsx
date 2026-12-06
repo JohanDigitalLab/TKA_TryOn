@@ -510,7 +510,7 @@ export function Quiz({ session, game }) {
             </button>
             {hasNext ? (
               <button
-                aria-label="Sesudahnya"
+                aria-label="Berikutnya"
                 className={`${button} px-3! sm:px-5!`}
                 disabled={game.busy || !q}
                 onClick={() =>
@@ -521,7 +521,7 @@ export function Quiz({ session, game }) {
                 }
               >
                 <ArrowRight size={18} className="sm:hidden" />
-                <span className="hidden sm:inline">Sesudahnya</span>
+                <span className="hidden sm:inline">Berikutnya</span>
               </button>
             ) : (
               <button

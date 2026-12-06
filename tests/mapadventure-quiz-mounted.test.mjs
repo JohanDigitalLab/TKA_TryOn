@@ -1,4 +1,4 @@
-import test from 'node:test';
+﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -73,13 +73,13 @@ test('actual mounted Quiz/choices: all types suppress instructions, no retry but
     await act(async () => { release(); await pause(5); });
     assert.match(document.body.textContent, /belum tersimpan/);
     const unload = new window.Event('beforeunload', { cancelable: true }); window.dispatchEvent(unload); assert.ok(unload.defaultPrevented);
-    await click(document.querySelector('[aria-label="Sesudahnya"]'));
+    await click(document.querySelector('[aria-label="Berikutnya"]'));
     assert.equal(calls.filter(([a]) => a === 'next').length, 0);
     mode = 'stale';
-    await click(document.querySelector('[aria-label="Sesudahnya"]'));
+    await click(document.querySelector('[aria-label="Berikutnya"]'));
     assert.equal(calls.filter(([a]) => a === 'next').length, 0, 'old reconciliation must not release draft');
     mode = 'success';
-    await click(document.querySelector('[aria-label="Sesudahnya"]'));
+    await click(document.querySelector('[aria-label="Berikutnya"]'));
     assert.deepEqual(server, { option_codes: ['B'] });
     assert.equal(calls.at(-1)[0], 'next');
     assert.doesNotMatch(document.body.textContent, /belum tersimpan|Coba simpan/);

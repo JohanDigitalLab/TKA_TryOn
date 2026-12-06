@@ -10,7 +10,7 @@ ALTER TABLE public.admin_question_bank_audit ENABLE ROW LEVEL SECURITY;
 REVOKE ALL ON public.admin_question_bank_audit FROM PUBLIC,anon,authenticated;
 CREATE OR REPLACE FUNCTION public.admin_question_bank(p_action text,p_payload jsonb)
 RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog SET lock_timeout='5s' AS $$
-DECLARE locked_question public.questions%ROWTYPE; subject public.subjects%ROWTYPE; latest uuid; result jsonb; p jsonb; typ text; target text; saved_version_id uuid; rows jsonb; total bigint; offst integer;
+DECLARE locked_question public.questions%ROWTYPE; subject public.subjects%ROWTYPE; latest uuid; result jsonb; p jsonb; rev_payload jsonb; typ text; target text; saved_version_id uuid; rows jsonb; total bigint; offst integer;
  meta_limit integer; meta_key text; meta_rows jsonb; meta_page jsonb := '{}'::jsonb;
 BEGIN
  IF NOT EXISTS(SELECT 1 FROM public.profiles pr JOIN auth.users u ON u.id=pr.id WHERE pr.id=auth.uid() AND pr.account_type='ADMIN' AND pr.account_status='active' AND u.email_confirmed_at IS NOT NULL AND u.deleted_at IS NULL AND (u.banned_until IS NULL OR u.banned_until<=now()))
@@ -118,8 +118,19 @@ BEGIN
  ) THEN RAISE EXCEPTION 'Jenis soal historis/terbit tidak dapat diganti; buat soal baru untuk jenis berbeda.'; END IF;
  -- Keep original metadata in an append-only owner-controlled audit; never rewrite old versions.
  UPDATE public.questions SET question_type=typ WHERE id=locked_question.id;
- result:=public.save_question_revision(locked_question.id,p); saved_version_id:=(result->>'version_id')::uuid;
+ -- Legacy save_question_revision only accepts BENAR/SALAH for PGK_KATEGORI; pass placeholder then store validated custom categories.
+ rev_payload:=CASE WHEN typ='PGK_KATEGORI' THEN jsonb_set(p,'{category_items}',coalesce((
+  SELECT jsonb_agg(jsonb_build_object('item_number',ord::integer,'item_text',c->>'item_text','category_label','BENAR / SALAH','correct_category','BENAR','explanation',coalesce(c->>'explanation','')) ORDER BY ord)
+  FROM jsonb_array_elements(p->'category_items') WITH ORDINALITY t(c,ord)
+ ),'[]'::jsonb)) ELSE p END;
+ result:=public.save_question_revision(locked_question.id,rev_payload); saved_version_id:=(result->>'version_id')::uuid;
  IF saved_version_id IS NULL THEN RAISE EXCEPTION 'RPC revisi tidak menghasilkan versi.'; END IF;
+ IF typ='PGK_KATEGORI' THEN
+  UPDATE public.question_category_items qci
+  SET item_text=c->>'item_text',category_label=c->>'category_label',correct_category=c->>'correct_category',explanation=nullif(btrim(coalesce(c->>'explanation','')),'')
+  FROM jsonb_array_elements(p->'category_items') WITH ORDINALITY t(c,ord)
+  WHERE qci.question_version_id=saved_version_id AND qci.item_number=ord::integer;
+ END IF;
  UPDATE public.question_versions SET clue=p->>'clue',estimate_minutes=(p->>'estimate_minutes')::numeric WHERE id=saved_version_id;
  UPDATE public.questions SET subject_code=subject.subject_code,subject_name=subject.name,education_level_id=p->>'education_level_id',grade=(p->>'grade')::integer,theme=p->>'theme',topic=p->>'topic',difficulty=p->>'difficulty' WHERE id=locked_question.id;
  -- Existing workflow enforces review, approval and publication instead of bypassing it.

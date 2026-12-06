@@ -44,7 +44,7 @@ test("tab mapel justified dan baris topik memakai gaya halaman hasil siswa", asy
 
   const results = await read("src/app/student/results/page.js");
   assert.match(results, /KUAT: \{ label: "Kuat"/);
-  assert.match(results, /KURANG: \{ label: "Perlu Pendalaman"/);
+  assert.match(results, /KURANG: \{ label: "Kurang"/);
 });
 
 test("recalc_student_competency generate saat kosong dan update incremental saat sudah ada", async () => {
@@ -83,11 +83,11 @@ test("recalc_school_competency generate saat kosong dan rata-rata ulang skor sis
   assert.match(fn, /private\.school_require\(p_school_uid\)/);
   assert.match(fn, /IF NOT v_has_rows THEN/);
   assert.match(fn, /public\.generate_school_competency\(p_school_uid, v_subject\)/);
-  // 2.1 total siswa, 2.2 siswa berskor > 0, 2.3 rata-rata, 2.4 level
+  // 2.1 total siswa, 2.2 siswa berskor non-NULL (termasuk 0), 2.3 rata-rata, 2.4 level
   assert.match(fn, /count\(DISTINCT sc\.user_id\)::integer AS students/);
-  assert.match(fn, /count\(DISTINCT sc\.user_id\) FILTER \(WHERE sc\.score > 0\)::integer AS valid_scores/);
-  assert.match(fn, /avg\(sc\.score\) FILTER \(WHERE sc\.score > 0\) AS average_score/);
-  assert.match(fn, /public\.get_competency_level\(COALESCE\(stats\.average_score, 0\)\)/);
+  assert.match(fn, /count\(DISTINCT sc\.user_id\) FILTER \(WHERE sc\.score IS NOT NULL\)::integer AS valid_scores/);
+  assert.match(fn, /avg\(sc\.score\) FILTER \(WHERE sc\.score IS NOT NULL\) AS average_score/);
+  assert.match(fn, /public\.get_competency_level\(stats\.average_score\)/);
   assert.match(fn, /ON CONFLICT \(school_id, subject_name, theme, topic\) DO UPDATE/);
   assert.match(fn, /FROM public\.student_competency sc\s+JOIN public\.profiles p ON p\.id = sc\.user_id AND p\.school_id = p_school_uid/);
 });
