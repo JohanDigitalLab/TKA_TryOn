@@ -1,5 +1,16 @@
 export const HISTORY_ALL_LIMIT = 500;
 export const HISTORY_PAGE_SIZE = 10;
+export const COMPLETED_HISTORY_STATUSES = new Set(["SUBMITTED", "EXPIRED"]);
+
+export function isCompletedHistoryAttempt(attempt) {
+  const status = String(attempt?.attempt_status ?? attempt?.status ?? "").trim().toUpperCase();
+  return !status || COMPLETED_HISTORY_STATUSES.has(status);
+}
+
+export function filterCompletedHistoryRows(rows) {
+  if (!Array.isArray(rows)) return [];
+  return rows.every(isCompletedHistoryAttempt) ? rows : rows.filter(isCompletedHistoryAttempt);
+}
 
 export function getHistoryTypeLabel(attempt) {
   if (attempt.attempt_type === "GAMIFICATION") {

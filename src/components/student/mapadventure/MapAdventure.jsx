@@ -35,7 +35,6 @@ import { IslandNavigation, TopicMap } from "./IslandMap";
 import useMapAdventure from "./useMapAdventure";
 import { useTheme } from "@/components/theme-provider";
 import useQuizPersistence from "./useQuizPersistence";
-import useQuizClock from "./useQuizClock";
 import "./mapadventure.css";
 
 const button =
@@ -219,7 +218,6 @@ function MaterialReaderSession({ material, game }) {
   const [deadline] = useState(() => performance.now() + materialWaitSeconds(material) * 1000);
   const [seconds, setSeconds] = useState(() => Math.ceil(materialWaitSeconds(material)));
   const [eligible, setEligible] = useState(false);
-  const [opened, setOpened] = useState(false);
   const url = safeMaterialUrl(material.url);
   const hasText = hasMaterialContent(material.text);
   useEffect(() => {
@@ -233,7 +231,7 @@ function MaterialReaderSession({ material, game }) {
     document.addEventListener("visibilitychange", tick);
     return () => { clearInterval(timer); document.removeEventListener("visibilitychange", tick); };
   }, [completed, deadline, seconds]);
-  const disabled = saving || (completed ? false : game.busy || !eligible || seconds > 0 || (!!url && !opened) || (!hasText && !url));
+  const disabled = saving || (completed ? false : game.busy || !eligible || seconds > 0 || (!hasText && !url));
   async function claim() {
     if (disabled || submitting.current) return;
     // Revisits explicitly close: no mutation and no second reward request.
@@ -256,7 +254,6 @@ function MaterialReaderSession({ material, game }) {
       <MaterialReaderFrame contentRef={content} onReadChange={setEligible} footer={<>
         {!completed && !eligible && <p className="mb-3 text-sm">Gulir teks sampai bagian akhir untuk melanjutkan.</p>}
         {!completed && seconds > 0 && <p className="mb-3 text-sm" role="status">Waktu baca minimum: tunggu {seconds} detik lagi.</p>}
-        {!completed && url && !opened && <p className="mb-3 text-sm">Buka sumber materi untuk melanjutkan.</p>}
         <button className={button} disabled={disabled} onClick={claim}>
           {saving ? "Menyimpan…" : "Selesai membaca"}
         </button>
@@ -270,7 +267,6 @@ function MaterialReaderSession({ material, game }) {
           sandbox=""
           referrerPolicy="no-referrer"
           className="mb-3 h-[45vh] w-full rounded-xl border"
-          onLoad={() => setOpened(true)}
         />
       )}
       {url && (
@@ -278,7 +274,6 @@ function MaterialReaderSession({ material, game }) {
           href={url.href}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => setOpened(true)}
           className="mb-4 inline-block font-bold text-indigo-600 underline"
         >
           Buka {url.pdf ? "PDF" : "sumber materi"} di tab baru ↗
@@ -294,25 +289,45 @@ function MaterialReaderSession({ material, game }) {
   );
 }
 export function Quiz({ session, game }) {
-  const { seconds, timed, totalSeconds, percent } = useQuizClock(session, game.run, game.busy);
-  const q = session.question;
-  const feedback = session.feedback;
-  const readOnly = !!feedback || (timed && seconds === 0);
-  const { draft, unsaved, navigating, status: saveStatus, changeDraft, navigate } = useQuizPersistence({ session, run: game.run, readOnly });
+  // Mode lokal (Latihan/Misi Sampingan/Pos Penjaga dengan proyeksi questions):
+  // jawaban, navigasi, timeout, dan pemakaian tool ditangani di dalam hook tanpa
+  // mengubah server; hanya "Selesaikan sesi" mengirim seluruh jawaban + pemakaian
+  // tool sekaligus (action submit) dan server baru mengurangi stok saat finalisasi.
+  const persistence = useQuizPersistence({
+    session,
+    run: game.run,
+    busy: game.busy,
+    // Stok MENTAH dari server; hook menghitung stok efektif lokal (tanpa pengurangan ganda).
+    inventory: game.rawInventory ?? game.state?.inventory,
+    onToolUse: game.setLocalTools,
+  });
+  const { draft, unsaved, navigating, status: saveStatus, changeDraft, navigate, readOnly, seconds, timed, totalSeconds, percent } = persistence;
+  const view = persistence.session;
+  const q = view.question;
   // SecondChance and Ganti soal are retired; every locked answer is final.
   const visibleTools = TOOLS.filter(
     (tool) => !(tool.id === "clue" && q?.has_clue === false),
   );
-  const answerDraft = readOnly ? session.answer_payload || {} : draft;
-  const hasNext = session.index < session.total - 1;
-  const effects = session.effects || {};
+  const answerDraft = readOnly ? view.answer_payload || {} : draft;
+  const hasNext = view.index < view.total - 1;
+  const effects = view.effects || {};
   const visibleOptions = (q?.options || []).filter(
     (option) => !effects.eliminated?.includes(option.option_code),
   );
+  // PGK_KATEGORI: pernyataan tereliminasi 50:50 disembunyikan dan dihitung benar server.
+  const visibleStatements = (q?.category_items || []).filter(
+    (item) => !(q?.type === "PGK_KATEGORI" && effects.eliminated?.includes(String(item.item_number))),
+  );
+  const questionView = q ? {
+    ...q,
+    ...(visibleOptions.length !== (q.options || []).length || visibleStatements.length !== (q.category_items || []).length
+      ? { options: visibleOptions, category_items: visibleStatements }
+      : {}),
+  } : q;
   return (
     <Modal
-      title={`${STAGES.find((s) => s.id === session.stage)?.name || "Sesi tersimpan"} · Soal ${session.index + 1}/${session.total}`}
-      subtitle={STAGES.find((s) => s.id === session.stage)?.requirement}
+      title={`${STAGES.find((s) => s.id === view.stage)?.name || "Sesi tersimpan"} · Soal ${view.index + 1}/${view.total}`}
+      subtitle={STAGES.find((s) => s.id === view.stage)?.requirement}
       onClose={game.busy || unsaved ? undefined : game.closeQuiz}
       closeOnBackdrop
       bodyClass="pt-1! px-5! pb-5! sm:pt-1! sm:px-7! sm:pb-7!"
@@ -345,12 +360,12 @@ export function Quiz({ session, game }) {
           <h3 className="mb-5 whitespace-pre-wrap text-lg font-bold">
             {q.text}
           </h3>
-          <fieldset disabled={readOnly || navigating} className="space-y-3">
+          <fieldset disabled={readOnly || navigating || persistence.toolPending} className="space-y-3">
             <legend className="sr-only">Jawaban soal</legend>
             <BossFightChoices
               showInstructions={false}
               question={{
-                ...q,
+                ...questionView,
                 optionDetails: visibleOptions,
                 options: visibleOptions.map((option) => option.option_text),
               }}
@@ -363,7 +378,7 @@ export function Quiz({ session, game }) {
                 answerDraft.option_codes?.includes(option.option_code),
               )}
               categories={answerDraft.category_answers || {}}
-              disabled={readOnly || navigating}
+              disabled={readOnly || navigating || persistence.toolPending}
               onSelect={(i) => {
                 const code = visibleOptions[i].option_code;
                 void changeDraft({
@@ -405,13 +420,17 @@ export function Quiz({ session, game }) {
             <>
               <div className="my-5 flex flex-wrap gap-2">
                 {visibleTools.map((tool) => {
-                  const used = session.tools.some(
+                  const used = persistence.tools.some(
                     (t) =>
                       t.tool === tool.id &&
                       (t.question_id === q.id ||
-                        t.question_index === session.index),
+                        t.question_index === view.index),
                   );
-                  const description = `${tool.name} · Stok: ${game.state.inventory[tool.id] || 0}${used ? " · Sudah digunakan" : ""}${tool.timedOnly && !timed ? " · Hanya tersedia pada soal bertimer" : ""}`;
+                  const stock = persistence.inventory[tool.id] || 0;
+                  const fiftySupported = persistence.local
+                    ? ["PG_TUNGGAL", "PGK_MA", "PGK_KATEGORI"].includes(q.type)
+                    : q.type === "PG_TUNGGAL";
+                  const description = `${tool.name} · Stok: ${stock}${used ? " · Sudah digunakan" : ""}${tool.timedOnly && !timed ? " · Hanya tersedia pada soal bertimer" : ""}${persistence.local && !used ? " · Pengurangan stok saat sesi dikirim" : ""}`;
                   return (
                     <span
                       key={tool.id}
@@ -424,22 +443,24 @@ export function Quiz({ session, game }) {
                         aria-label={description}
                         aria-describedby={`map-tool-${tool.id}`}
                         disabled={
-                          game.busy || unsaved || readOnly ||
+                          game.busy || unsaved || readOnly || persistence.toolPending ||
                           (tool.timedOnly && !timed) ||
                           used ||
-                          !(game.state.inventory[tool.id] > 0) ||
-                          (tool.id === "fiftyfifty" && q.type !== "PG_TUNGGAL")
+                          !(stock > 0) ||
+                          (tool.id === "fiftyfifty" && !fiftySupported)
                         }
                         onClick={() =>
-                          game.run("use_tool", {
-                            attempt_id: session.attempt_id,
-                            question_id: q.id,
-                            tool: tool.id,
-                          })
+                          persistence.local
+                            ? void persistence.applyTool(tool.id, q.id)
+                            : game.run("use_tool", {
+                                attempt_id: view.attempt_id,
+                                question_id: q.id,
+                                tool: tool.id,
+                              })
                         }
                       >
                         <span aria-hidden="true">
-                          {tool.symbol} {game.state.inventory[tool.id] || 0}
+                          {tool.symbol} {stock}
                         </span>
                       </button>
                       <span
@@ -476,10 +497,10 @@ export function Quiz({ session, game }) {
             <button
               aria-label="Sebelumnya"
               className={`${button} px-3! sm:px-5!`}
-              disabled={game.busy || !q || session.index <= 0}
+              disabled={game.busy || !q || view.index <= 0}
               onClick={() =>
                 navigate("previous", {
-                  attempt_id: session.attempt_id,
+                  attempt_id: view.attempt_id,
                   question_id: q.id,
                 })
               }
@@ -494,7 +515,7 @@ export function Quiz({ session, game }) {
                 disabled={game.busy || !q}
                 onClick={() =>
                   navigate("next", {
-                    attempt_id: session.attempt_id,
+                    attempt_id: view.attempt_id,
                     question_id: q.id,
                   })
                 }
@@ -509,8 +530,8 @@ export function Quiz({ session, game }) {
                 disabled={game.busy || !q}
                 onClick={() =>
                   navigate("complete_node", {
-                    nodeId: session.nodeId,
-                    attempt_id: session.attempt_id,
+                    nodeId: view.nodeId,
+                    attempt_id: view.attempt_id,
                   })
                 }
               >
@@ -541,6 +562,15 @@ function AdventureResult({ result, onClose }) {
     >
       {reviewing ? (
         <>
+          <div className="mb-4">
+            <button
+              type="button"
+              onClick={() => setReviewing(false)}
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              <span aria-hidden="true">←</span> Kembali ke hasil
+            </button>
+          </div>
           <BossFightReview
             records={mapadventureReviewRecords(result.review)}
             pvp={false}
@@ -1137,6 +1167,21 @@ export default function MapAdventure() {
             </Modal>
           )}
           <Feedback game={game} />
+          {state && game.busy && (
+            <div
+              role="status"
+              aria-live="polite"
+              className="pointer-events-none fixed inset-x-0 bottom-6 z-[60] flex justify-center px-4"
+            >
+              <div className="inline-flex items-center gap-3 rounded-2xl border border-indigo-200 bg-white/95 px-5 py-3 text-sm font-bold text-indigo-700 shadow-xl backdrop-blur-sm dark:border-indigo-700 dark:bg-slate-900/95 dark:text-indigo-200">
+                <span
+                  aria-hidden="true"
+                  className="h-4 w-4 animate-spin rounded-full border-2 border-indigo-600 border-t-transparent dark:border-indigo-400 dark:border-t-transparent"
+                />
+                <span>Sedang memuat data…</span>
+              </div>
+            </div>
+          )}
         </div>
       </main>
     </div>

@@ -2,9 +2,11 @@
 "use client";
 
 import AdminSidebar from "@/components/admin/admin-sidebar";
+import AdminAvatarMenu from "@/components/admin/admin-avatar-menu";
+import { AdminBreadcrumb } from "@/components/admin/admin-workspace";
 import { useAdminToast } from "@/components/admin/admin-toast";
 
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 
@@ -41,17 +43,8 @@ const stats = [
 
 const permissionGroups = [
   {
-    title: "Onboarding Sekolah",
-    items: [{ code: "school_onboarding.review", label: "Review Pengajuan Sekolah", description: "Melihat pengajuan serta menyetujui/menolak sekolah. Tidak memberi akses tiket/pesan platform atau pemulihan koordinator." }],
-  },
-  {
     title: "Bank Soal",
     items: [
-      {
-        code: "bank_soal.view",
-        label: "Melihat Bank Soal",
-        description: "Melihat daftar dan detail soal.",
-      },
       {
         code: "bank_soal.review",
         label: "Telaah Soal",
@@ -76,17 +69,6 @@ const permissionGroups = [
         code: "bank_soal.import",
         label: "Import Soal",
         description: "Menggunakan Import Center.",
-      },
-    ],
-  },
-  {
-    title: "Manajemen Profil Akademik",
-    items: [
-      {
-        code: "education_level.review",
-        label: "Telaah Perubahan Jenjang Pendidikan",
-        description:
-          "Meninjau, menyetujui, atau menolak pengajuan perubahan jenjang pendidikan siswa.",
       },
     ],
   },
@@ -128,16 +110,73 @@ export default function AdminDashboard() {
       return;
     }
 
-    setCandidates(data || []);
+    const adminIds = new Set();
+    let profileFetchFailed = false;
+    for (let offset = 0; ; offset += 500) {
+      const { data: profilePage, error: profileError } = await supabase.rpc(
+        "admin_master_list",
+        {
+          p_table: "profiles",
+          p_search: "ADMIN",
+          p_limit: 500,
+          p_offset: offset,
+        }
+      );
+      if (profileError) {
+        profileFetchFailed = true;
+        toast.error(profileError.message);
+        break;
+      }
+      const rows = Array.isArray(profilePage?.rows) ? profilePage.rows : [];
+      for (const row of rows) {
+        if (String(row?.account_type || "").toUpperCase() === "ADMIN" && row?.id) {
+          adminIds.add(row.id);
+        }
+      }
+      const total = Number(profilePage?.total ?? 0);
+      if (rows.length < 500 || offset + rows.length >= total) break;
+    }
+
+    const filtered = (data || []).filter((user) => {
+      if (user.account_type != null) {
+        return String(user.account_type).toUpperCase() === "ADMIN";
+      }
+      if (profileFetchFailed) return false;
+      return adminIds.has(user.user_id);
+    });
+
+    setCandidates(filtered);
     setLoadingCandidates(false);
   }, [toast]);
 
-  function selectMenu(label) {
-    setActiveMenu(label);
-    if (label === "Manajemen Admin") {
-      void loadCandidates();
-    }
-  }
+  const selectMenu = useCallback(
+    (label) => {
+      setActiveMenu(label);
+      if (label === "Manajemen Admin") {
+        void loadCandidates();
+      }
+    },
+    [loadCandidates]
+  );
+
+  useEffect(() => {
+    let active = true;
+    Promise.resolve().then(() => {
+      if (!active) return;
+      try {
+        const savedMenu = sessionStorage.getItem("tka-admin-active-menu");
+        if (savedMenu) {
+          sessionStorage.removeItem("tka-admin-active-menu");
+          selectMenu(savedMenu);
+        }
+      } catch {
+        /* Storage may be unavailable. */
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [selectMenu]);
 
   // ====================================================
   // PENCARIAN AKUN
@@ -496,7 +535,7 @@ export default function AdminDashboard() {
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm xl:col-span-2">
             <div className="flex items-center justify-between gap-2">
               <h4 className="font-bold text-slate-900">
-                Akun Terdaftar
+                Akun Admin
               </h4>
 
               <button
@@ -642,13 +681,6 @@ export default function AdminDashboard() {
                   </p>
                 </div>
 
-                <div className="mt-4 rounded-xl border border-blue-100 bg-blue-50 p-4 text-sm text-blue-900">
-                  Untuk alur impor sampai terbit, berikan seluruh izin Bank Soal:
-                  melihat, telaah, edit, moderasi, publikasi, dan impor.
-                  Setiap izin tetap dapat diberikan terpisah sesuai tanggung jawab operator.
-                  Soal impor wajib ditelaah dan disetujui sebelum diterbitkan.
-                </div>
-
                 {permissionGroups.map((group) => (
                   <div key={group.title} className="mt-5">
                     <h6 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">
@@ -777,10 +809,8 @@ export default function AdminDashboard() {
 
       <main className="min-w-0 flex-1">
         <header className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white px-5 py-4 md:px-8">
-          <div>
-            <p className="text-xs text-slate-400">
-              ADMINISTRATION / {activeMenu.toUpperCase()}
-            </p>
+          <div className="min-w-0 flex-1">
+            <AdminBreadcrumb breadcrumb={`DASHBOARD / ${activeMenu.toUpperCase()}`} />
 
             <h2 className="mt-1 text-xl font-bold">
               {activeMenu === "Manajemen Admin"
@@ -790,44 +820,9 @@ export default function AdminDashboard() {
           </div>
 
           <div className="flex items-center gap-3">
-            <span className="rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700">
-              ● Platform Workspace
-            </span>
-
-            <div className="flex h-9 w-9 items-center justify-center rounded-full bg-blue-100 font-bold text-blue-700">
-              A
-            </div>
+            <AdminAvatarMenu />
           </div>
         </header>
-
-        <nav aria-label="Navigasi admin layar kecil" className="flex flex-wrap gap-2 border-b border-slate-200 bg-white px-5 py-3 lg:hidden">
-          <button type="button" onClick={() => router.push("/admin/master/users")} className="min-h-11 rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-blue-50">
-            Master Data
-          </button>
-          <button
-            type="button"
-            onClick={() => selectMenu("Dashboard")}
-            aria-pressed={activeMenu === "Dashboard"}
-            className="min-h-11 rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-blue-50"
-          >
-            Dashboard
-          </button>
-          <button type="button" onClick={() => router.push("/school")} className="min-h-11 rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-blue-50">Portal sekolah</button>
-          <button type="button" onClick={() => router.push("/admin/questions")} className="min-h-11 rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-blue-50">
-            Bank Soal
-          </button>
-          <button type="button" onClick={() => router.push("/admin/import")} className="min-h-11 rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-blue-50">
-            Import Center
-          </button>
-          <button
-            type="button"
-            onClick={() => selectMenu("Manajemen Admin")}
-            aria-pressed={activeMenu === "Manajemen Admin"}
-            className="min-h-11 rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-blue-50"
-          >
-            Manajemen Admin
-          </button>
-        </nav>
 
         <div className="mx-auto max-w-7xl space-y-7 p-5 md:p-8">
           {activeMenu === "Dashboard" ? (

@@ -33,6 +33,12 @@ export const metadata = {
 
   applicationName: "TKA TryOut by TemanSiswa.Com",
 
+  icons: {
+    icon: [{ url: "/icon-temansiswa.png", type: "image/png" }],
+    shortcut: [{ url: "/icon-temansiswa.png", type: "image/png" }],
+    apple: [{ url: "/icon-temansiswa.png", type: "image/png" }],
+  },
+
   openGraph: {
     type: "website",
     locale: "id_ID",

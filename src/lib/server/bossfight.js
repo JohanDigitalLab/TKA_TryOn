@@ -19,7 +19,8 @@ export function createBossfightHandlers({ getBearerToken, getUser }) {
           const { done, value } = await reader.read();
           if (done) break;
           size += value.byteLength;
-          if (size > 65536) { await reader.cancel(); return reply({ error: "Body terlalu besar." }, 413); }
+          // 256 KiB: satu batch submit akhir berisi seluruh jawaban lokal (≤100 records).
+          if (size > 262144) { await reader.cancel(); return reply({ error: "Body terlalu besar." }, 413); }
           chunks.push(value);
         }
         const bytes = new Uint8Array(size); let offset = 0;
@@ -27,8 +28,11 @@ export function createBossfightHandlers({ getBearerToken, getUser }) {
         try { payload = JSON.parse(new TextDecoder().decode(bytes)); } catch { return reply({ error: "JSON tidak valid." }, 400); }
         if (!payload || Array.isArray(payload) || typeof payload !== "object") return reply({ error: "Payload tidak valid." }, 400);
         action = payload.action;
-        if (!["settings", "start", "batch", "finish"].includes(action)) return reply({ error: "Action tidak valid." }, 400);
-        if (["batch", "finish"].includes(action) && !UUID.test(payload.attempt_id || "")) return reply({ error: "Attempt tidak valid." }, 400);
+        // "refill": kontrak jawaban lokal — tambah batch soal unik TANPA menyentuh
+        // records/HP; penilaian tetap terjadi saat finish (lihat migration lokal).
+        if (!["settings", "start", "batch", "finish", "refill"].includes(action)) return reply({ error: "Action tidak valid." }, 400);
+        if (["batch", "finish", "refill"].includes(action) && !UUID.test(payload.attempt_id || "")) return reply({ error: "Attempt tidak valid." }, 400);
+        if (action === "refill" && Object.keys(payload).some(key => !["action", "attempt_id"].includes(key))) return reply({ error: "Payload refill tidak valid." }, 400);
       }
       const { data, error } = await identity.supabase.rpc("bossfight", { p_action: action, p_payload: payload });
       if (error) {

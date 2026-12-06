@@ -304,7 +304,7 @@ export default function HomeNewPage() {
                 <div className="absolute h-32 w-32 rounded-full border-2 border-dashed border-white/70" />
                 <span className="relative text-8xl drop-shadow-lg transition-transform duration-200 group-hover:scale-110 group-hover:-rotate-6 motion-reduce:transform-none">{game.emoji}</span>
                 <span className="absolute right-4 top-4 rotate-12 text-3xl">{game.accent}</span>
-                <span className="absolute bottom-3 left-3 -rotate-6 rounded-lg border-2 border-[#17152e] bg-white px-2 py-1 text-[9px] font-black shadow-[2px_2px_0_#17152e]">{game.badge}</span>
+                <span className="absolute bottom-3 left-3 -rotate-6 rounded-lg border-2 border-[#17152e] bg-white px-2 py-1 text-[9px] font-black text-[#17152e] shadow-[2px_2px_0_#17152e] dark:bg-[#101b2d] dark:text-white">{game.badge}</span>
                 <span className="absolute bottom-4 right-4 text-xl">✧</span>
               </div>
               <h3 className="mt-6 text-3xl font-black tracking-tight">{game.title}</h3>
@@ -406,7 +406,7 @@ export default function HomeNewPage() {
             {error && (
               <p
                 role="alert"
-                className="mt-4 rounded-xl bg-red-400/15 p-3 text-sm text-red-200"
+                className={`mt-4 rounded-xl bg-red-400/15 p-3 text-sm ${theme === "light" ? "text-slate-800" : "text-red-200"}`}
               >
                 {error}
               </p>

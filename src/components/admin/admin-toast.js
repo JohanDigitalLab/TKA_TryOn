@@ -83,7 +83,7 @@ export function AdminToastProvider({ children }) {
             >
               {ICON_BY_TYPE[toast.type]}
             </span>
-            <p className="min-w-0 flex-1 break-words font-medium leading-5">
+            <p className="min-w-0 flex-1 break-words font-medium leading-5 text-slate-800">
               {toast.message}
             </p>
             <button

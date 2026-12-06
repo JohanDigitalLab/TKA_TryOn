@@ -415,4 +415,57 @@ test('VirtualPet PostgreSQL integration: actual migrations, RPC, grading and gua
     assert.equal((await rpc('bootstrap')).pet.id, petId);
     await db.exec('RESET ROLE');
   });
+
+  await t.test('local-answers upgrade strips active keys, adds authoritative review, and is repeatable', async () => {
+    // Jalankan migrasi SQL aktual dua kali: additive dan repeatable (CREATE OR REPLACE saja).
+    const upgrade = async () => db.exec(await sql('migration-virtualpet-local-answers.sql'));
+    await upgrade(); await upgrade();
+    await bank(5);
+    const s = await start('KUIZ');
+    // Proyeksi sesi aktif: seluruh slot beku TANPA answer_keys/clue/explanation.
+    assert.equal(s.questions.length, 5);
+    for (const q of s.questions) { assert.equal(q.answer_keys, undefined); assert.equal(q.clue, undefined); assert.equal(q.explanation, undefined); assert.ok(Array.isArray(q.options)); }
+    assert.doesNotMatch(JSON.stringify(s), /answer_keys|"clue"|explanation|is_correct/);
+    // Kunci diambil dari pool privat (satu-satunya sumber kebenaran) untuk menyusun batch final.
+    const parsePool = async attempt => {
+      const raw = (await db.query('SELECT pool FROM private.virtualpet_sessions WHERE attempt_id=$1', [attempt])).rows[0].pool;
+      return typeof raw === 'string' ? JSON.parse(raw) : raw;
+    };
+    const batchFor = pool => pool.map(q => ({ question_id: q.id, answer_payload: q.type === 'PGK_KATEGORI'
+      ? { category_answers: Object.fromEntries(q.category_items.map(c => [c.item_number, q.answer_keys.category_answers[c.item_number]])) }
+      : { option_codes: q.answer_keys.option_codes } }));
+    const pool = await parsePool(s.attempt_id);
+    const batch = batchFor(pool);
+    // Satu RPC finish batch: dinilai otoritatif server + review beku dengan kunci terbuka.
+    const r = await rpc('finish', { attempt_id: s.attempt_id, answers: batch });
+    assert.equal(r.correct, 5); assert.equal(r.passed, true);
+    assert.equal(r.review.length, 5);
+    for (const record of r.review) {
+      assert.equal(record.correct, true);
+      assert.ok(record.question.answer_keys, 'kunci hanya terbuka setelah finalisasi');
+      assert.equal(record.question.clue, undefined);
+      assert.equal(record.is_timeout, false);
+    }
+    // Replay idempoten: hasil beku sama, tanpa reward/log ganda.
+    const logsBefore = await count('gamification_log');
+    const replay = await rpc('finish', { attempt_id: s.attempt_id, answers: batch });
+    assert.deepEqual(replay.review, r.review); assert.deepEqual(replay.rewards, r.rewards);
+    assert.equal(await count('gamification_log'), logsBefore);
+    // Soal asing dan jawaban cacat ditolak sebelum ada penulisan; sesi tetap IN_PROGRESS.
+    const second = await start('KUIZ');
+    const foreign = structuredClone(batch); foreign[0].question_id = other;
+    await assert.rejects(rpc('finish', { attempt_id: second.attempt_id, answers: foreign }), /frozen question pool/);
+    const incomplete = structuredClone(batch);
+    const categoryIndex = pool.findIndex(q => q.type === 'PGK_KATEGORI');
+    if (categoryIndex >= 0) incomplete[categoryIndex].answer_payload = { category_answers: { 1: 'Benar' } };
+    const singleIndex = pool.findIndex(q => q.type === 'PG_TUNGGAL');
+    if (singleIndex >= 0) incomplete[singleIndex].answer_payload = { option_codes: ['Z'] };
+    if (categoryIndex >= 0 || singleIndex >= 0) {
+      await assert.rejects(rpc('finish', { attempt_id: second.attempt_id, answers: incomplete }), /Every category|Invalid option/);
+      assert.equal((await db.query('SELECT attempt_status FROM exam_attempts WHERE id=$1', [second.attempt_id])).rows[0].attempt_status, 'IN_PROGRESS');
+    }
+    // Proyeksi sesi aktif sesi kedua juga bebas kunci (state lama tidak dipakai diam-diam).
+    assert.doesNotMatch(JSON.stringify((await rpc('start', { scenario: 'KUIZ' })).session), /answer_keys/);
+    await rpc('finish', { attempt_id: second.attempt_id, answers: batchFor(await parsePool(second.attempt_id)) });
+  });
 });

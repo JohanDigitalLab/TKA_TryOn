@@ -1,53 +1,60 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, useMemo } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { buildAnswers, missingVirtualpetAnswers, gradeVirtualpetAnswer } from "@/lib/student/virtualpet-client";
+import { buildAnswers, clearDrafts, loadDrafts, mergeAnswers, missingVirtualpetAnswers, saveDrafts, virtualpetReviewRecords } from "@/lib/student/virtualpet-client";
 import { BossFightChoices, BossFightReview } from "@/components/student/fightboss/BossFightQuestions";
 
 function mediaUrl(value) {
   try { const url = new URL(value); return ["https:", "http:"].includes(url.protocol) ? url.href : null; } catch { return null; }
 }
 
-export function VirtualpetAnswerReview({ session, answers }) {
-  const records = session.questions.map((question, questionIndex) => {
-    const answer = answers.find(item => item.question_id === question.id)?.answer_payload || {};
-    const options = question.options || [];
-    const indices = (answer.option_codes || []).map(code => options.findIndex(option => option.option_code === code)).filter(index => index >= 0);
-    return {
-      questionIndex, correct: gradeVirtualpetAnswer(question, answer),
-      selected: question.type === "PGK_KATEGORI" ? answer.category_answers || {} : question.type === "PGK_MA" ? indices : indices[0] ?? null,
-      question: { ...question, question: question.text, optionDetails: options, options: options.map(option => option.option_text), answer_keys: { options: question.answer_keys.option_codes, categories: question.answer_keys.category_answers } },
-    };
-  });
-  return <BossFightReview records={records} pvp={false} title="Review Hasil Kuis" navigationId="virtualpet-review-navigation" />;
+// Review hanya dari records otoritatif server (migrasi lokal-answers): kunci jawaban
+// dan penilaian final tidak pernah dihitung atau dikirim di luar result beku.
+export function VirtualpetAnswerReview({ records }) {
+  return <BossFightReview records={virtualpetReviewRecords(records || [])} pvp={false} title="Review Hasil Kuis" navigationId="virtualpet-review-navigation" />;
 }
 
 export default function VirtualpetQuiz({ session, busy, error, onFinish, onNotify }) {
-  const [drafts, setDrafts] = useState({});
+  // Kontrak jawaban lokal (KUIZ/HOTS/PENYELAMATAN): jawaban hanya di state + sessionStorage
+  // ter-scoped attempt; SATU RPC finish berisi seluruh jawaban saat submit akhir.
+  const local = Array.isArray(session.questions) && session.questions.length > 0;
+  const cached = useMemo(() => (local ? loadDrafts(session.attempt_id) : null), [local, session.attempt_id]);
+  const [drafts, setDrafts] = useState(() => (local ? mergeAnswers(session, cached) : {}));
+  const [index, setIndex] = useState(() => {
+    if (!local) return 0;
+    const last = session.questions.length - 1;
+    const remembered = cached?.cursor;
+    return Math.min(Math.max(0, Number.isInteger(remembered) ? remembered : 0), last);
+  });
   const finishing = useRef(false);
-  const [index, setIndex] = useState(0);
   const [validation, setValidation] = useState("");
   // Freeze the exact finish payload even on an ambiguous network failure.
   const [submitted, setSubmitted] = useState(null);
-  const q = session.questions[index];
+  const q = local ? session.questions[Math.min(index, session.questions.length - 1)] : session.questions[index];
   const draft = drafts[q.id] || { option_codes: [], category_answers: {} };
   const frozen = busy || !!submitted;
   const last = index === session.questions.length - 1;
   const link = mediaUrl(q.stimulus?.file_url);
+  function persist(next, cursor = index) {
+    if (local) saveDrafts(session.attempt_id, { answers: next, cursor });
+  }
   function selectOption(code) {
     if (frozen) return;
     const selected = draft.option_codes || [];
     const option_codes = q.type === "PG_TUNGGAL" ? [code] : selected.includes(code) ? selected.filter(item => item !== code) : [...selected, code];
-    setDrafts(previous => ({ ...previous, [q.id]: { option_codes } }));
+    const next = { ...drafts, [q.id]: { option_codes } };
+    setDrafts(next);
+    persist(next);
   }
-  function navigate(next) { setIndex(next); setValidation(""); }
+  function navigate(next) { setIndex(next); setValidation(""); persist(drafts, next); }
   async function finish() {
     if (!last || busy || finishing.current) return;
     const missing = missingVirtualpetAnswers(session, drafts);
     if (!submitted && missing.length) {
       onNotify(`Lengkapi jawaban soal ${missing.map(i => i + 1).join(", ")} sebelum menyelesaikan kuis.`);
       setIndex(missing[0]);
+      persist(drafts, missing[0]);
       return;
     }
     finishing.current = true;
@@ -55,7 +62,10 @@ export default function VirtualpetQuiz({ session, busy, error, onFinish, onNotif
       const payload = submitted || { attempt_id: session.attempt_id, answers: buildAnswers(session, drafts) };
       setSubmitted(payload);
       setValidation("");
-      await onFinish(payload);
+      const saved = await onFinish(payload);
+      // Finalisasi server terkonfirmasi: draft lokal dibersihkan. Kegagalan/pending
+      // meninggalkan draft agar tahan refresh dan dapat dikirim ulang.
+      if (saved) clearDrafts(session.attempt_id);
     } catch (failure) { setValidation(failure.message); }
     finally { finishing.current = false; }
   }
@@ -76,12 +86,12 @@ export default function VirtualpetQuiz({ session, busy, error, onFinish, onNotif
           selected={(q.options || []).findIndex(option => draft.option_codes?.includes(option.option_code))}
           categories={draft.category_answers || {}} disabled={frozen}
           onSelect={i => selectOption(q.options[i].option_code)}
-          onCategory={(number, value) => { if (!frozen) setDrafts(previous => ({ ...previous, [q.id]: { category_answers: { ...draft.category_answers, [number]: value } } })); }}
+          onCategory={(number, value) => { if (frozen) return; const next = { ...drafts, [q.id]: { category_answers: { ...draft.category_answers, [number]: value } } }; setDrafts(next); persist(next); }}
         />
       </fieldset>
       {(validation || error) && <p role="alert" className="mt-4 text-sm text-red-600">{validation || error}</p>}
       {submitted && <p className="mt-2 text-xs vp-muted">Jawaban dikunci untuk pengiriman ulang sesi yang sama. Hadiah hanya diputuskan server.</p>}
-      <p className="mt-3 text-xs vp-muted">Jawaban dapat diubah sampai kuis dikirim. Penilaian dilakukan setelah kuis selesai.</p>
+      <p className="mt-3 text-xs vp-muted">Jawaban tersimpan di perangkat sampai kuis dikirim; penilaian dilakukan server setelah submit akhir.</p>
       <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
         <div className="ml-auto flex items-center gap-2">
           <button aria-label="Sebelumnya" className="vp-btn bg-[var(--soft)]" disabled={index === 0 || busy} onClick={() => navigate(index - 1)}><ArrowLeft size={18} className="sm:hidden" /><span className="hidden sm:inline">Sebelumnya</span></button>

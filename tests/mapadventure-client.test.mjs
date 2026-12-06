@@ -169,9 +169,9 @@ test('gacha helper calls node-scoped server operation; freeze timed only and gra
   assert.deepEqual(TOOLS.map(t => t.id), ['clue', 'fiftyfifty', 'freezetime']);
   assert.equal(TOOLS.find(t => t.id === 'freezetime').timedOnly, true);
   assert.equal(TOOLS.find(t => t.id === 'freezetime').price, 40);
-  assert.equal(STAGES.find(s => s.id === 'practice').requirement, 'Lulus: 3/3 benar (100%).');
-  assert.equal(STAGES.find(s => s.id === 'sidequest').requirement, 'Lulus: 5/5 benar (100%).');
-  assert.equal(STAGES.find(s => s.id === 'gatekeeper').requirement, 'Lulus: minimal 4/5 benar (80%).');
+  assert.equal(STAGES.find(s => s.id === 'practice').requirement, 'Syarat lulus: 100% jawaban benar');
+  assert.equal(STAGES.find(s => s.id === 'sidequest').requirement, 'Syarat lulus: 100% jawaban benar');
+  assert.equal(STAGES.find(s => s.id === 'gatekeeper').requirement, 'Syarat lulus: 80% jawaban benar');
 });
 test('stage selection copy distinguishes sidequest priority and medium-only gatekeeper without retired replacement copy', () => {
   assert.equal(STAGES.find(s => s.id === 'sidequest').selection, '5 soal: prioritaskan SUSAH/SULIT atau SEDANG dengan estimasi >5 menit; kekurangan diisi SEDANG lainnya. Tidak pernah MUDAH, termasuk yang >5 menit.');
@@ -244,7 +244,7 @@ test('shared choices/review, replay controls and explicit feedback transition st
   const ui=readFileSync(new URL('../src/components/student/mapadventure/MapAdventure.jsx',import.meta.url),'utf8');
   assert.match(ui,/<BossFightChoices/); assert.match(ui,/<BossFightReview[\s\S]{0,80}records=\{mapadventureReviewRecords\(result\.review\)\}/);
   assert.match(ui,/navigationId="mapadventure-review-navigation"/); assert.match(ui,/Review jawaban/); assert.match(ui,/result.best_stars/);
-  assert.match(ui,/const feedback = session\.feedback/); assert.match(ui,/navigate\("next", \{\s*attempt_id: session\.attempt_id,\s*question_id: q\.id,?\s*\}\s*\)/);
+  assert.match(ui,/const view = persistence\.session/); assert.match(ui,/navigate\("next", \{\s*attempt_id: view\.attempt_id,\s*question_id: q\.id,?\s*\}\s*\)/);
   assert.match(ui,/disabled=\{game.busy \|\| status === "LOCKED"\}/); assert.doesNotMatch(ui,/status === "COMPLETED" && !/);
 });
 test('UI integration contract: no demo bank/local progression, reading gate, actual session/rewards, immediate tips rollback', () => {
@@ -255,10 +255,10 @@ test('UI integration contract: no demo bank/local progression, reading gate, act
   const map = readFileSync(new URL('../src/components/student/mapadventure/IslandMap.jsx', import.meta.url), 'utf8');
   assert.match(map, /islands.map/);
   assert.doesNotMatch(map, /Math\.random|localStorage|setProgress|answer_keys/);
-  for (const expected of ['state.subjects.map', 'state.wallet.points', 'state.status.stars', 'result.points', 'game.reward.tools', 'useQuizClock', 'effects.clue', 'effects.eliminated']) assert.ok(ui.includes(expected), expected);
+  for (const expected of ['state.subjects.map', 'state.wallet.points', 'state.status.stars', 'result.points', 'game.reward.tools', 'useQuizPersistence', 'effects.clue', 'effects.eliminated']) assert.ok(ui.includes(expected), expected);
   assert.doesNotMatch(ui, /secondchance|skipreplace|retried|retryFeedback/);
   assert.match(ui, /role="timer"/);
-  assert.match(ui, /useQuizClock\(session, game.run, game.busy\)/);
+  assert.match(ui, /useQuizPersistence\(\{[\s\S]{0,200}session,[\s\S]{0,200}run: game\.run,[\s\S]{0,200}busy: game\.busy,[\s\S]{0,200}inventory: game\.rawInventory \?\? game\.state\?\.inventory,[\s\S]{0,200}onToolUse: game\.setLocalTools,\s*\}\)/);
   assert.match(ui, /tool.timedOnly && !timed/);
   assert.match(hook, /timeout: timeoutMapadventure/);
   const reader = readFileSync(new URL('../src/components/student/mapadventure/MaterialReaderFrame.jsx', import.meta.url), 'utf8');
@@ -268,8 +268,8 @@ test('UI integration contract: no demo bank/local progression, reading gate, act
   assert.match(ui, /readToken: material.readToken/);
   assert.match(ui, /sandbox=""\s+referrerPolicy="no-referrer"/);
   assert.match(ui, /rel="noopener noreferrer"/);
-  assert.match(ui, /STAGES\.find\(\s*\(?\s*s\s*\)?\s*=>\s*s\.id === session\.stage\s*\)\?\.requirement/);
-  assert.match(ui, /STAGES\.find\(\s*\(?\s*s\s*\)?\s*=>\s*s\.id === session\.stage\s*\)\?\.name/);
+  assert.match(ui, /STAGES\.find\(\s*\(?\s*s\s*\)?\s*=>\s*s\.id === view\.stage\s*\)\?\.requirement/);
+  assert.match(ui, /STAGES\.find\(\s*\(?\s*s\s*\)?\s*=>\s*s\.id === view\.stage\s*\)\?\.name/);
   assert.doesNotMatch(ui + hook, /SHOW_TIPS1|tip1/);
   assert.match(hook, /SHOW_TIPS === "1" && data.tip\?\.message/);
   assert.match(hook, /SHOW_TIPS: checked \? "0" : "1"/);

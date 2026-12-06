@@ -1,7 +1,21 @@
 "use client";
 import "./fightboss.css";
 import { supabase } from "@/lib/supabase";
-import { createBossfightClient, answerPayload, bossfightDisplayNames } from "@/lib/student/bossfight-client";
+import {
+  answerPayload,
+  bossfightDisplayNames,
+  createBossfightClient,
+  clearBossfightDraft,
+  clearStaleBossfightDrafts,
+  computeBossfightFiftyFifty,
+  findBossfightDraft,
+  gradeBossfightAnswer,
+  hasBossfightKeys,
+  loadBossfightDraft,
+  normalizeQuestion,
+  saveBossfightDraft,
+  stepBossfightBattle,
+} from "@/lib/student/bossfight-client";
 import { BossFightChoices, BossFightReview } from "./BossFightQuestions";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import { useTheme } from "@/components/theme-provider";
@@ -34,7 +48,8 @@ import {
   X,
   Zap,
 } from "lucide-react";
-export const SUBJECTS = ["Acak", "Matematika", "Bahasa Indonesia"];
+export const SUBJECTS = ["Matematika", "Bahasa Indonesia"];
+export const DIFFICULTIES = ["MUDAH", "SEDANG", "SULIT"];
 
 const TURN_SECONDS = 30;
 const MAX_HP = 100;
@@ -305,6 +320,8 @@ export default function BossFightArena() {
   const [healing, setHealing] = useState(null);
   const [subject, setSubject] = useState("Matematika");
   const [draftSubject, setDraftSubject] = useState("Matematika");
+  const [difficulty, setDifficulty] = useState("MUDAH");
+  const [draftDifficulty, setDraftDifficulty] = useState("MUDAH");
   const [matchMode, setMatchMode] = useState("system");
   const [draftMatchMode, setDraftMatchMode] = useState("system");
   const [names, setNames] = useState(["Player 1", "Player2"]);
@@ -333,7 +350,7 @@ export default function BossFightArena() {
   const [records, setRecords] = useState([]);
   const [selected, setSelected] = useState(null);
   const [locked, setLocked] = useState(false);
-  const [eliminated, setEliminated] = useState([]);
+  const [eliminated, setEliminated] = useState({ options: [], statements: [] });
   const [impact, setImpact] = useState(null);
   const [muted, setMuted] = useState(false);
   const { theme, toggleTheme } = useTheme();
@@ -348,6 +365,9 @@ export default function BossFightArena() {
   const impactId = useRef(0);
   const reduceMotion = useReducedMotion();
   const [session, setSession] = useState(null);
+  const [ledger, setLedger] = useState([]);
+  const ledgerRef = useRef([]);
+  useEffect(() => { ledgerRef.current = ledger; }, [ledger]);
   const [busy, setBusy] = useState(true);
   const [error, setError] = useState("");
   const [tip, setTip] = useState(null);
@@ -368,7 +388,9 @@ export default function BossFightArena() {
   const profileNameRef = useRef("Player 1");
   function applySettings(settings, playerName) {
     if (playerName?.trim()) profileNameRef.current = playerName.trim();
-    setSubject(settings.SUBJECT || "Matematika");
+    setSubject(SUBJECTS.includes(settings.SUBJECT) ? settings.SUBJECT : "Matematika");
+    const nextDiff = String(settings.DIFFICULTY || "").toUpperCase();
+    setDifficulty(DIFFICULTIES.includes(nextDiff) ? nextDiff : "MUDAH");
     setMatchMode(settings.IS_PVP === "1" ? "pvp" : "system");
     setBattleMode(!settings.FIGHT_MODE || settings.FIGHT_MODE === "Fight to Death" ? "death" : "limited");
     setMaxQuestions(Number(settings.MAX_QUESTIONS || 5));
@@ -381,29 +403,152 @@ export default function BossFightArena() {
     catch (failure) { setError(failure.message || "Koneksi terputus. Coba lagi."); }
     finally { setBusy(false); }
   }
-  async function acceptSession(next) {
-    setSession(next); applySettings(next.settings, next.player_name);
-    setPlayerHP(next.hp[0]); setBossHP(next.hp[1]); setCombos(next.combo);
-    setMaxCombo(previous => Math.max(previous, ...next.combo));
-    setActivePlayer((next.questions[0]?.player || 1) - 1);
-    setQuestionIndex(next.used);
-    setInventories(previous => previous.map((inventory, index) => ({...inventory, heal: next.healed[index]})));
-    if (next.terminal) {
-      const finished = next.result ? next : await request({action: "finish", attempt_id: next.attempt_id, records: []});
-      setSession(finished); setServerResult(finished.result); setResultClosed(false);
-      setResultKind(finished.hp.includes(0) ? "ko" : "points");
-      setGameStatus(finished.result.winner === 0 ? "draw" : finished.result.victory ? "victory" : "defeat");
-      setQuestionOpen(false);
-    }
+  const userIdRef = useRef("");
+  // Mode lokal aktif hanya bila pool sesi (atau ledger lokal) membawa kunci jawaban,
+  // yaitu sesi buatan migration-bossfight.sql. Pool lama tanpa kunci → alur legacy.
+  function hasLocalKeys(questions, ledger) {
+    return hasBossfightKeys(questions || []) || hasBossfightKeys((ledger || []).map(record => record.question));
   }
+  // Proyeksi deterministik HP/kombo/terminal: state server (otoritatif) dilanjutkan
+  // hanya oleh record lokal yang belum diakui server. Aturan identik SQL: heal +20
+  // (sekali per pemain, maks 100) sebelum jawaban, benar 20 (30 saat kombo>=3) ke
+  // lawan, salah/timeout 20 ke diri sendiri dan reset kombo, limited terminal saat
+  // pool habis. Angka ini hanya untuk umpan balik UI; server menghitung ulang.
+  function projectBattle(view, ledger) {
+    const settings = view?.settings || {};
+    const pvp = settings.IS_PVP === "1";
+    const limited = !!settings.FIGHT_MODE && settings.FIGHT_MODE !== "Fight to Death";
+    const used = view?.used || 0;
+    const poolLength = used + (view?.questions || []).length;
+    let battle = {
+      hp: [...(view?.hp || [MAX_HP, MAX_HP])], combo: [...(view?.combo || [0, 0])],
+      correct: view?.correct || 0, healed: [...(view?.healed || [false, false])],
+      terminal: !!view?.terminal, last: null,
+    };
+    for (let position = used; position < ledger.length; position++) {
+      const record = ledger[position];
+      const step = stepBossfightBattle(battle, {
+        ok: record.correct === true, heal: record.heal === true,
+        actor: pvp ? position % 2 : 0, lastInPool: position === poolLength - 1, limited,
+      });
+      battle = { hp: step.hp, combo: step.combo, correct: step.correct, healed: step.healed,
+        terminal: step.terminal, last: { target: step.target, damage: step.damage, critical: step.critical } };
+    }
+    return battle;
+  }
+  // Ledger lokal hanya valid sepanjang awalan yang cocok dengan pool beku server.
+  function reconcileLedger(view, ledger) {
+    const used = view?.used || 0;
+    if (!ledger.length || ledger.length < used) return [];
+    const questions = view?.questions || [];
+    for (let position = used; position < ledger.length; position++) {
+      if (questions[position - used]?.id !== ledger[position].question_id) return ledger.slice(0, position);
+    }
+    return ledger;
+  }
+  function persistDraft(view, ledger) {
+    if (!view?.attempt_id || !ledger.length) return;
+    const battle = projectBattle(view, ledger);
+    saveBossfightDraft(view.attempt_id, {
+      user: userIdRef.current, attempt_id: view.attempt_id,
+      battle: { hp: battle.hp, combo: battle.combo, correct: battle.correct, healed: battle.healed },
+      records: ledger, sent: view.used || 0, pending_heal: healRef.current === true,
+    });
+  }
+  // Terapkan view server + ledger lokal ke seluruh state arena (tanpa request).
+  function applyView(next, ledger) {
+    setSession(next); applySettings(next.settings, next.player_name);
+    const battle = projectBattle(next, ledger);
+    setPlayerHP(battle.hp[0]); setBossHP(battle.hp[1]); setCombos(battle.combo);
+    setMaxCombo(previous => Math.max(previous, battle.combo[0], battle.combo[1]));
+    const head = (next.questions || [])[Math.max(0, ledger.length - (next.used || 0))];
+    setActivePlayer((head?.player || (ledger.length % 2) + 1) - 1);
+    setQuestionIndex(Math.max(next.used || 0, ledger.length));
+    const pending = healRef.current ? ledger.length % 2 : -1;
+    setInventories(previous => previous.map((inventory, index) => ({...inventory, heal: battle.healed[index] || index === pending})));
+    return battle;
+  }
+  // Records yang dikirim ke server: hanya ekor ledger yang belum diakui (idempoten
+  // terhadap replay) dan berhenti tepat pada record yang membuat pertarungan terminal
+  // menurut aturan server — jawaban sesudah KO ditolak backend.
+  function submissionRecords(view, ledger) {
+    const settings = view?.settings || {};
+    const pvpMode = settings.IS_PVP === "1";
+    const limited = !!settings.FIGHT_MODE && settings.FIGHT_MODE !== "Fight to Death";
+    const usedCount = view?.used || 0;
+    const poolLength = usedCount + (view?.questions || []).length;
+    let battle = { hp: [...(view?.hp || [MAX_HP, MAX_HP])], combo: [...(view?.combo || [0, 0])],
+      correct: view?.correct || 0, healed: [...(view?.healed || [false, false])] };
+    const out = [];
+    for (let position = usedCount; position < ledger.length; position++) {
+      const record = ledger[position];
+      out.push({ question_id: record.question_id, answer_payload: record.payload,
+        is_timeout: record.is_timeout, heal: record.heal });
+      const step = stepBossfightBattle(battle, { ok: record.correct === true, heal: record.heal === true,
+        actor: pvpMode ? position % 2 : 0, lastInPool: position === poolLength - 1, limited });
+      if (step.terminal) break;
+      battle = { hp: step.hp, combo: step.combo, correct: step.correct, healed: step.healed };
+    }
+    return out;
+  }
+  // SATU-satunya kiriman jawaban: submit akhir berisi SELURUH jawaban lokal (batch,
+  // dipecah ≤100 records/panggilan sesuai batas kontrak records). Server menilai ulang
+  // dari kunci bekunya, menghitung HP/skor/reward, dan membekukan result (replay aman).
+  async function finalize(attemptId, ledger, view, local) {
+    let current = view;
+    if (local && !current?.result) {
+      const records = submissionRecords(current, ledger);
+      for (let offset = 0; offset < records.length && !current?.result; offset += 100) {
+        try {
+          current = await request({action: "batch", attempt_id: attemptId, records: records.slice(offset, offset + 100)});
+        } catch (failure) {
+          // Proyeksi lokal bisa berbeda dari server (mis. sesi KO lebih awal sehingga
+          // sisa record sesudah terminal ditolak). Muat ulang state (read-only) untuk
+          // memutuskan; skor tetap otoritatif server, jawaban terkonfirmasi tidak hilang.
+          const state = await request({action: "start"}).catch(() => null);
+          if (state?.result || state?.terminal) { current = state; break; }
+          throw failure;
+        }
+      }
+    }
+    const finished = current?.result ? current : await request({action: "finish", attempt_id: attemptId, records: []});
+    setSession(finished); setServerResult(finished.result); setResultClosed(false);
+    setResultKind(finished.hp.includes(0) ? "ko" : "points");
+    setGameStatus(finished.result.winner === 0 ? "draw" : finished.result.victory ? "victory" : "defeat");
+    setQuestionOpen(false);
+    setLedger([]);
+    clearBossfightDraft(attemptId);
+    return finished;
+  }
+  async function acceptSession(next, ledger = []) {
+    const battle = applyView(next, ledger);
+    if (next.terminal || battle.terminal) {
+      await finalize(next.attempt_id, ledger, next, hasLocalKeys(next.questions, ledger));
+    }
+    return battle;
+  }
+  const reviewFromRecord = (record, position) => ({
+    questionIndex: position, selected: record.selected, correct: record.correct,
+    player: record.player, question: record.question,
+  });
   useEffect(() => {
     let alive = true;
     const operation = async () => {
-      const data = await request();
+      const { data } = await supabase.auth.getSession();
+      userIdRef.current = data?.session?.user?.id || "";
+      // Akun berganti di tab yang sama: draft milik pengguna lain dibuang.
+      clearStaleBossfightDrafts(userIdRef.current);
+      const boot = await request();
       if (!alive) return;
-      displayNamesRef.current = data.settings;
-      applySettings(data.settings, data.player_name);
-      setTip(data.settings.SHOW_TIPS === "1" ? data.tip : null);
+      displayNamesRef.current = boot.settings;
+      applySettings(boot.settings, boot.player_name);
+      setTip(boot.settings.SHOW_TIPS === "1" ? boot.tip : null);
+      // Resume draft lokal terjadi saat tombol "GO!" (restart) memanggil start —
+      // bukan saat mount — supaya memuat halaman tidak pernah diam-diam membuat
+      // attempt baru di server.
+      if (alive && findBossfightDraft(userIdRef.current)) {
+        setNotice("Jawaban tersimpan di perangkat ini ditemukan. Tekan GO untuk melanjutkan.");
+      }
     };
     retryRef.current = operation;
     operation().then(() => { if (alive) retryRef.current = null; })
@@ -412,11 +557,12 @@ export default function BossFightArena() {
     return () => { alive = false; };
   }, [request]);
   // The server returns the entire remaining batch in authoritative order.
-  // Consume only its head; each answer response supplies the remaining queue/refill.
-  const pool = (session?.questions || []).map(q => ({
-    ...q, optionDetails: q.options, subject, question: q.text, passage: q.stimulus?.content_text,
-    options: (q.options || []).map(option => option.option_text),
-  }));
+  // Mode lokal: jawaban hanya digeser maju lewat ledger draft (tanpa request);
+  // mode legacy: consume head per respons batch.
+  const used = session?.used || 0;
+  const local = !!session && (ledger.length > 0 || hasLocalKeys(session.questions, ledger));
+  const pool = (local ? (session?.questions || []).slice(Math.max(0, ledger.length - used)) : session?.questions || [])
+    .map(q => normalizeQuestion(q, subject));
   const bossName =
     subject === "Matematika"
       ? "Raja Aljabar"
@@ -439,8 +585,45 @@ export default function BossFightArena() {
     setEditing(index);
   }
   const question = pool[0] || {options: [], category_items: []};
-  const correctCount = serverResult?.correct ?? session?.correct ?? 0;
-  const accuracy = session?.used ? Math.round(correctCount / session.used * 100) : 0;
+  const visibleQuestion = question.type === "PGK_KATEGORI"
+    ? {
+        ...question,
+        category_items: (question.category_items || []).filter(
+          (item) => !eliminated.statements.includes(String(item.item_number)),
+        ),
+      }
+    : eliminated.options.length > 0
+      ? (() => {
+          const keptDetails = (question.optionDetails || []).filter(
+            (opt) => !eliminated.options.includes(opt.option_code),
+          );
+          return {
+            ...question,
+            optionDetails: keptDetails,
+            options: keptDetails.map((opt) => opt.option_text),
+          };
+        })()
+      : question;
+  const visibleSelected =
+    question.type === "PG_TUNGGAL" && selected !== null
+      ? (visibleQuestion.optionDetails || []).findIndex(
+          (opt) => opt.option_code === question.optionDetails?.[selected]?.option_code,
+        )
+      : -1;
+  const visibleSelection =
+    question.type === "PGK_MA"
+      ? selection
+          .map((rawIdx) =>
+            (visibleQuestion.optionDetails || []).findIndex(
+              (opt) => opt.option_code === question.optionDetails?.[rawIdx]?.option_code,
+            ),
+          )
+          .filter((idx) => idx >= 0)
+      : [];
+  const liveBattle = local && session ? projectBattle(session, ledger) : null;
+  const answeredCount = Math.max(session?.used || 0, ledger.length);
+  const correctCount = serverResult?.correct ?? liveBattle?.correct ?? session?.correct ?? 0;
+  const accuracy = answeredCount ? Math.round(correctCount / answeredCount * 100) : 0;
   const critical = comboCount >= 3;
   const playSound = useCallback((sound) => {
     if (mutedRef.current || typeof window === "undefined") return;
@@ -485,51 +668,94 @@ export default function BossFightArena() {
     },
     [],
   );
-  // Captures the displayed question and exact payload for offline retries.
+  // Mode lokal: jawaban diverifikasi di browser dengan kunci beku dari pool sesi dan
+  // disimpan di ledger draft (React state + sessionStorage) TANPA request per jawaban.
+  // Tanpa answer_keys (migrasi belum aktif), tampilkan pesan error tanpa fallback legacy.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const answer = async (choice) => {
-    if (busy || error || lockRef.current || !session || session.terminal || !session.questions.length || !questionOpen) return;
+    if (busy || error || lockRef.current || !session || session.terminal || !pool.length || !questionOpen) return;
     lockRef.current = true; setLocked(true); setSelected(choice);
-    const raw = session.questions[0];
-    const payload = { action: "batch", attempt_id: session.attempt_id, records: [{
-      question_id: raw.id, answer_payload: choice === null ? {} : answerPayload(raw, choice),
-      is_timeout: choice === null, heal: healRef.current,
-    }] };
-    const beforeCorrect = session.correct;
+    const raw = session.questions[Math.max(0, ledger.length - used)];
+    const resolvedChoice =
+      choice !== null && raw?.type === "PGK_KATEGORI" && eliminated.statements.length > 0
+        ? {
+            ...choice,
+            ...Object.fromEntries(
+              eliminated.statements
+                .map((num) => [num, raw.answer_keys?.categories?.[num]])
+                .filter(([, val]) => typeof val === "string" && val),
+            ),
+          }
+        : choice;
+    const payload = resolvedChoice === null ? {} : answerPayload(raw, resolvedChoice);
+    const healUsed = healRef.current;
     let accepted = null;
     let feedbackApplied = false;
     const operation = async () => {
-      // Once acknowledged, retry only finalization, never the answer or its effects.
-      const next = accepted ?? await request(payload);
-      accepted = next;
-      if (!feedbackApplied) {
-      feedbackApplied = true;
-      const correct = next.correct > beforeCorrect;
-      const target = correct ? 1 - currentPlayer : currentPlayer;
-      const damage = Math.max(0, session.hp[target] - next.hp[target]);
-      setQuestionOpen(false);
-      setPlayerHP(next.hp[0]); setBossHP(next.hp[1]);
-      const isCritical = correct && next.combo[currentPlayer] >= 3;
-      setNotice(pvp ? `${activeName}: ${correct ? (isCritical ? "CRITICAL! Jawaban benar" : "Jawaban benar") : choice === null ? "Waktu habis" : "Jawaban salah"} · ${names[target]} −${damage} HP` : correct ? (isCritical ? `CRITICAL! Flying kick · ${damage} damage!` : `Tepat! Pukulan masuk · ${damage} damage!`) : choice === null ? "Waktu habis! Boss melakukan double smash." : "Belum tepat! Boss membalas dengan double smash.");
-      setImpact({id: ++impactId.current, target, damage, attack: target === 0 ? "smash" : next.combo[currentPlayer] >= 3 ? "kick" : "punch"});
-      playSound(correct ? (isCritical ? "critical" : "attack") : "hurt");
-      const record = {questionIndex, selected: choice, correct, player: currentPlayer, question};
-      setRecords(previous => {
-        const updated = previous.some(r => r.question.id === question.id) ? previous : [...previous, record];
-        try { sessionStorage.setItem('bossfight-review-' + session.attempt_id, JSON.stringify(updated)); } catch {}
-        return updated;
-      });
-      healRef.current = false;
-      // Biarkan arena terlihat sampai animasi serangan dan angka damage selesai.
-      await new Promise(resolve => { pendingRef.current = setTimeout(resolve, 2200); });
-      pendingRef.current = null;
+      if (!local) {
+        setQuestionOpen(false);
+        setSelected(null); setLocked(false); lockRef.current = false;
+        throw new Error("Migrasi database BossFight (migration-bossfight-local-answers.sql) belum aktif atau kunci soal tidak tersedia. Hubungi administrator.");
       }
-      await acceptSession(next);
-      setSelection([]); setCategories({}); setEliminated([]);
+      const record = {
+        question_id: raw.id, payload, is_timeout: choice === null, heal: healUsed,
+        correct: choice !== null && gradeBossfightAnswer(raw, payload) === true,
+        selected: choice, player: currentPlayer, question,
+      };
+      // Retry setelah kegagalan finalize tidak boleh menduplikasi record terakhir.
+      const current = ledgerRef.current.length > ledger.length ? ledgerRef.current : ledger;
+      const nextLedger = current.some(entry => entry.question_id === record.question_id) ? current : [...current, record];
+      const battle = projectBattle(session, nextLedger);
+      if (!feedbackApplied) {
+        feedbackApplied = true;
+        const step = battle.last;
+        const correct = record.correct;
+        setQuestionOpen(false);
+        setPlayerHP(battle.hp[0]); setBossHP(battle.hp[1]); setCombos(battle.combo);
+        setMaxCombo(previous => Math.max(previous, battle.combo[0], battle.combo[1]));
+        setNotice(pvp ? `${activeName}: ${correct ? (step.critical ? "CRITICAL! Jawaban benar" : "Jawaban benar") : choice === null ? "Waktu habis" : "Jawaban salah"} · ${names[step.target]} −${step.damage} HP` : correct ? (step.critical ? `CRITICAL! Flying kick · ${step.damage} damage!` : `Tepat! Pukulan masuk · ${step.damage} damage!`) : choice === null ? "Waktu habis! Boss melakukan double smash." : "Belum tepat! Boss membalas dengan double smash.");
+        setImpact({id: ++impactId.current, target: step.target, damage: step.damage, attack: step.target === 0 ? "smash" : step.critical ? "kick" : "punch"});
+        playSound(correct ? (step.critical ? "critical" : "attack") : "hurt");
+        setRecords(previous => previous.some(r => r.question.id === record.question_id) ? previous : [...previous, reviewFromRecord(record, nextLedger.length - 1)]);
+        setQuestionIndex(nextLedger.length);
+        if (pvp) setActivePlayer(nextLedger.length % 2);
+        setLedger(nextLedger);
+        persistDraft(session, nextLedger);
+        healRef.current = false;
+        // Biarkan arena terlihat sampai animasi serangan dan angka damage selesai.
+        await new Promise(resolve => { pendingRef.current = setTimeout(resolve, 2200); });
+        pendingRef.current = null;
+      }
+      if (battle.terminal) { await finalize(session.attempt_id, nextLedger, session, true); return; }
+      while (nextLedger.length >= used + ((accepted ?? session).questions || []).length) {
+        // Fight to Death kehabisan batch tersaji: minta pool tambahan (action refill
+        // HANYA menambah soal unik, tidak menyentuh records/HP). Bank habis →
+        // server menandai terminal; finalisasi mengirim seluruh jawaban lokal.
+        let next = null;
+        try {
+          next = await request({action: "refill", attempt_id: session.attempt_id});
+        } catch {
+          setSelected(null); setLocked(false); lockRef.current = false;
+          throw new Error("Gagal memuat soal tambahan. Pastikan migrasi BossFight (migration-bossfight-local-answers.sql) sudah aktif.");
+        }
+        if (!next.terminal && !hasLocalKeys(next.questions, nextLedger)) {
+          setSelected(null); setLocked(false); lockRef.current = false;
+          throw new Error("Migrasi database BossFight (migration-bossfight-local-answers.sql) belum aktif atau kunci soal tidak tersedia. Hubungi administrator.");
+        }
+        accepted = next;
+        const after = applyView(next, nextLedger);
+        setLedger(nextLedger);
+        persistDraft(next, nextLedger);
+        if (next.terminal || after.terminal) {
+          await finalize(session.attempt_id, nextLedger, next, true);
+          return;
+        }
+      }
+      setSelection([]); setCategories({}); setEliminated({ options: [], statements: [] });
       setTimer(TURN_SECONDS); setTimerMax(TURN_SECONDS);
       setSelected(null); setLocked(false); lockRef.current = false;
       setNotice("Giliranmu! Pilih jawaban untuk menyerang.");
-      setQuestionOpen(!next.terminal);
+      setQuestionOpen(true);
     };
     await run(operation);
   };
@@ -559,7 +785,7 @@ export default function BossFightArena() {
       settingsOpen ||
       editing !== null ||
       !questionOpen ||
-      powers[power] || busy || error || power === "fifty"
+      powers[power] || busy || error
     )
       return;
     if (power === "heal" && activeHP === MAX_HP) return;
@@ -568,9 +794,28 @@ export default function BossFightArena() {
         index === currentPlayer ? { ...inventory, [power]: true } : inventory,
       ),
     );
-    if (power === "heal") {
+    if (power === "fifty") {
+      const raw = session?.questions?.[Math.max(0, ledger.length - used)];
+      const nextEliminated = computeBossfightFiftyFifty(raw);
+      setEliminated(nextEliminated);
+      if (raw?.type === "PG_TUNGGAL" && selected !== null) {
+        const code = raw.options?.[selected]?.option_code;
+        if (nextEliminated.options.includes(code)) setSelected(null);
+      } else if (raw?.type === "PGK_MA" && selection.length > 0) {
+        setSelection((previous) =>
+          previous.filter((idx) => !nextEliminated.options.includes(raw.options?.[idx]?.option_code)),
+        );
+      } else if (raw?.type === "PGK_KATEGORI" && nextEliminated.statements.length > 0) {
+        setCategories((previous) => {
+          const next = { ...previous };
+          for (const num of nextEliminated.statements) delete next[num];
+          return next;
+        });
+      }
+      setNotice("50:50 aktif! Sebagian pilihan telah dieliminasi.");
+    } else if (power === "heal") {
       healRef.current = true;
-      setNotice("Heal disiapkan untuk jawaban berikutnya. HP dikonfirmasi server.");
+      setNotice("Heal disiapkan untuk jawaban berikutnya (disimpan lokal; dikonfirmasi server saat submit akhir).");
     } else {
       setTimer((previous) => previous + 15);
       setTimerMax((previous) => previous + 15);
@@ -580,12 +825,14 @@ export default function BossFightArena() {
   }
   function resetToReady() {
     if (busy || lockRef.current) return;
+    if (session?.attempt_id) clearBossfightDraft(session.attempt_id);
     setQuestionOpen(false); setResting(false); setSettingsOpen(false); setEditing(null);
     setSession(null); setServerResult(null); setResultClosed(false); setReview(false); setResultKind(null);
     setGameStatus("playing"); setPlayerHP(MAX_HP); setBossHP(MAX_HP);
     setActivePlayer(0); setCombos([0, 0]); setMaxCombo(0); setQuestionIndex(0); setRecords([]);
+    setLedger([]);
     setImpact(null); setHealing(null); setSelected(null); setLocked(false);
-    setSelection([]); setCategories({}); setEliminated([]);
+    setSelection([]); setCategories({}); setEliminated({ options: [], statements: [] });
     setInventories([{...EMPTY_POWERS}, {...EMPTY_POWERS}]);
     setTimer(TURN_SECONDS); setTimerMax(TURN_SECONDS);
     lockRef.current = false; healRef.current = false; retryRef.current = null;
@@ -595,14 +842,27 @@ export default function BossFightArena() {
     if (busy || error) return;
     await run(async () => {
       const next = await request({action: "start"});
-      let cached = [];
-      try { cached = JSON.parse(sessionStorage.getItem('bossfight-review-' + next.attempt_id) || '[]'); } catch {}
+      // Mode lokal: pulihkan ledger draft attempt ini (resume tanpa request jawaban).
+      const draft = loadBossfightDraft(next.attempt_id);
+      const useLedger = draft && hasLocalKeys(next.questions, draft.records) ? reconcileLedger(next, draft.records) : null;
+      if (draft && !useLedger) clearBossfightDraft(next.attempt_id);
+      if (!next.terminal && !hasLocalKeys(next.questions, useLedger || [])) {
+        setSession(null);
+        setLedger([]);
+        setQuestionOpen(false);
+        throw new Error("Migrasi database BossFight (migration-bossfight-local-answers.sql) belum aktif atau kunci soal tidak tersedia. Hubungi administrator.");
+      }
+      const cached = useLedger ? useLedger.map(reviewFromRecord) : (() => {
+        try { return JSON.parse(sessionStorage.getItem('bossfight-review-' + next.attempt_id) || '[]'); } catch { return []; }
+      })();
+      setLedger(useLedger || []);
+      healRef.current = useLedger && draft.pending_heal === true && useLedger.length === draft.records.length;
       setRecords(cached); setReview(false); setServerResult(null); setGameStatus("playing");
       setInventories([{...EMPTY_POWERS}, {...EMPTY_POWERS}]);
-      setLocked(false); lockRef.current = false; healRef.current = false;
+      setLocked(false); lockRef.current = false;
       setTimer(TURN_SECONDS); setTimerMax(TURN_SECONDS); setSelection([]); setCategories({});
-      await acceptSession(next);
-      setQuestionOpen(!next.terminal);
+      const battle = await acceptSession(next, useLedger || []);
+      setQuestionOpen(!(next.terminal || battle.terminal));
     });
   }
   async function saveSettings(patch) {
@@ -619,7 +879,7 @@ export default function BossFightArena() {
     });
   }
   const powerButtons = [
-    { id: "fifty", icon: Sparkles, label: "50:50", detail: "Tidak tersedia tanpa kunci jawaban" },
+    { id: "fifty", icon: Sparkles, label: "50:50", detail: "Eliminasi 50% opsi" },
     { id: "heal", icon: Heart, label: "Heal", detail: "+20 HP" },
     { id: "freeze", icon: Snowflake, label: "Freeze", detail: "+15 detik" },
   ];
@@ -664,7 +924,7 @@ export default function BossFightArena() {
             >
               <span className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-slate-500 sm:text-base">
                 <span className="rounded-md bg-amber-100 px-2.5 py-1 text-xs font-black text-amber-700 sm:text-sm dark:bg-amber-500/10 dark:text-amber-400">
-                  {pvp ? "PLAYER VS PLAYER" : subject === "Acak" ? "BOSS LEVEL 10" : subject}
+                  {pvp ? "PLAYER VS PLAYER" : subject}
                 </span>
 
               </span>
@@ -689,6 +949,7 @@ export default function BossFightArena() {
                     setDraftMode(battleMode);
                     setDraftLimit(String(maxQuestions));
                     setDraftSubject(subject);
+                    setDraftDifficulty(difficulty);
                     setSettingsOpen(true);
                   }}
                   aria-label="Pengaturan pertarungan"
@@ -914,6 +1175,20 @@ export default function BossFightArena() {
                     </select>
                   </label>
                   <label className="mt-4 block text-sm font-bold">
+                    Level Kesulitan
+                    <select
+                      value={draftDifficulty}
+                      onChange={(event) => setDraftDifficulty(event.target.value)}
+                      className="mt-2 w-full rounded-xl border border-slate-300 bg-white p-3 dark:border-slate-700 dark:bg-slate-950"
+                    >
+                      {DIFFICULTIES.map((item) => (
+                        <option key={item} value={item}>
+                          {item}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="mt-4 block text-sm font-bold">
                     Mode pertarungan
                     <select
                       value={draftMode}
@@ -951,7 +1226,7 @@ export default function BossFightArena() {
                           Number(draftLimit) < 1 ||
                           Number(draftLimit) > 100)
                       }
-                      onClick={() => saveSettings({SUBJECT: draftSubject, IS_PVP: draftMatchMode === "pvp" ? "1" : "0", FIGHT_MODE: draftMode === "death" ? "Fight to Death" : "Maksimal jumlah soal", MAX_QUESTIONS: draftLimit})}
+                      onClick={() => saveSettings({SUBJECT: draftSubject, DIFFICULTY: draftDifficulty, IS_PVP: draftMatchMode === "pvp" ? "1" : "0", FIGHT_MODE: draftMode === "death" ? "Fight to Death" : "Maksimal jumlah soal", MAX_QUESTIONS: draftLimit})}
                       className="rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
                     >
                       Simpan untuk sesi berikutnya
@@ -1058,7 +1333,7 @@ export default function BossFightArena() {
                         key={id}
                         type="button"
                         disabled={
-                          settingsOpen || busy || !!error || id === "fifty" ||
+                          settingsOpen || busy || !!error ||
                           locked ||
                           gameStatus !== "playing" ||
                           powers[id] ||
@@ -1085,8 +1360,25 @@ export default function BossFightArena() {
                     ))}
                   </div>
                   <div className="space-y-4 border-t border-slate-200 p-5 dark:border-slate-800 sm:p-7">
-                    <BossFightChoices question={question} selection={selection} categories={categories} selected={selected} disabled={locked || busy || !!error || settingsOpen || gameStatus !== "playing"} onSelect={index => question.type === "PGK_MA" ? setSelection(previous => previous.includes(index) ? previous.filter(i => i !== index) : [...previous, index]) : setSelected(index)} onCategory={(number, value) => setCategories(previous => ({ ...previous, [number]: value }))} />
-                    <button className="w-full rounded-lg bg-blue-700 px-4 py-3 text-sm font-bold text-white disabled:opacity-40" disabled={locked || busy || !!error || (question.type === "PG_TUNGGAL" ? selected === null : question.type === "PGK_MA" ? !selection.length : question.category_items.some(item => !categories[item.item_number]))} onClick={() => answer(question.type === "PG_TUNGGAL" ? selected : question.type === "PGK_MA" ? selection : categories)}>Kirim Jawaban</button>
+                    <BossFightChoices
+                      question={visibleQuestion}
+                      selection={visibleSelection}
+                      categories={categories}
+                      selected={visibleSelected}
+                      disabled={locked || busy || !!error || settingsOpen || gameStatus !== "playing"}
+                      onSelect={visibleIdx => {
+                        const code = visibleQuestion.optionDetails?.[visibleIdx]?.option_code;
+                        const rawIdx = (question.optionDetails || []).findIndex(opt => opt.option_code === code);
+                        const idx = rawIdx >= 0 ? rawIdx : visibleIdx;
+                        if (question.type === "PGK_MA") {
+                          setSelection(previous => previous.includes(idx) ? previous.filter(i => i !== idx) : [...previous, idx]);
+                        } else {
+                          setSelected(idx);
+                        }
+                      }}
+                      onCategory={(number, value) => setCategories(previous => ({ ...previous, [number]: value }))}
+                    />
+                    <button className="w-full rounded-lg bg-blue-700 px-4 py-3 text-sm font-bold text-white disabled:opacity-40" disabled={locked || busy || !!error || (question.type === "PG_TUNGGAL" ? selected === null : question.type === "PGK_MA" ? !selection.length : visibleQuestion.category_items.some(item => !categories[item.item_number]))} onClick={() => answer(question.type === "PG_TUNGGAL" ? selected : question.type === "PGK_MA" ? selection : categories)}>Kirim Jawaban</button>
                   </div>
                 </section>
               </Popup>
@@ -1199,7 +1491,7 @@ export default function BossFightArena() {
                       <ArrowLeft size={16} /> Kembali ke hasil
                     </button>
                     <div className="space-y-4">
-                      {records.length < (session?.used || 0) && <p>Riwayat parsial: hanya jawaban yang tersimpan di browser ini tersedia setelah memuat ulang.</p>}
+                      {records.length < answeredCount && <p>Riwayat parsial: hanya jawaban yang tersimpan di browser ini tersedia setelah memuat ulang.</p>}
                       <BossFightReview records={records} names={names} pvp={pvp} />
                     </div>
                     <button
@@ -1274,7 +1566,7 @@ export default function BossFightArena() {
                       </div>
                     </div>
                     <p className="mt-3 text-center text-xs text-slate-500">
-                      {correctCount} benar dari {session?.used || 0} soal dijawab ·{" "}
+                      {correctCount} benar dari {answeredCount} soal dijawab ·{" "}
                       {battleMode === "death"
                         ? "Fight to Death · tanpa batas soal"
                         : `batas ${totalQuestionLimit} soal`}

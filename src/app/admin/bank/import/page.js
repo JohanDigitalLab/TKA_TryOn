@@ -554,10 +554,13 @@ export default function AdminBankImportPage() {
     <AdminWorkspace
       active="Import Bank Soal"
       title="Import Bank Soal"
-      breadcrumb="ADMINISTRATION / KONTEN AKADEMIK / IMPORT BANK SOAL"
+      breadcrumb="DASHBOARD / KONTEN AKADEMIK / IMPORT BANK SOAL"
       contentClassName="!mx-0 max-w-none"
       overlays={importOverlay}
     >
+      <p className="text-sm text-slate-600">
+        Import bank soal dari daftar di XLSX file. Untuk format XLSX file yang bisa diterima, gunakan tombol Export di halaman Bank Soal.
+      </p>
       <div className="flex flex-wrap items-center gap-3">
         <div className="min-w-60 flex-1">
           <input
