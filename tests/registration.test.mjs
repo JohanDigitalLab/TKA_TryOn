@@ -5,6 +5,23 @@ import { educationLevels, registrationContext, registrationEducationLevel, stude
 
 const context = query => registrationContext(new URLSearchParams(query));
 
+test("pilihan jenjang berurutan SD, SMP, SMA dan SMA diterima untuk pendaftaran", () => {
+  assert.deepEqual(educationLevels, [
+    { value: "sd", label: "SD / MI" },
+    { value: "smp", label: "SMP / MTs" },
+    { value: "sma", label: "SMA / MAN" },
+  ]);
+  assert.equal(registrationEducationLevel(context(""), "sma"), "sma");
+});
+
+test("modal beranda dan profil siswa memakai daftar jenjang bersama", async () => {
+  for (const path of ["../src/components/register-modal.js", "../src/app/student/profile/page.js"]) {
+    const page = await readFile(new URL(path, import.meta.url), "utf8");
+    assert.match(page, /educationLevels/);
+    assert.match(page, /educationLevels\.map\(/);
+  }
+});
+
 test("pilihan paket siswa diteruskan dan parameter asing tidak dipercaya", () => {
   assert.equal(context("method=independent").method, "independent");
   assert.equal(context("method=school").method, "school");
