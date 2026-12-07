@@ -14,7 +14,7 @@ DECLARE locked_question public.questions%ROWTYPE; subject public.subjects%ROWTYP
  meta_limit integer; meta_key text; meta_rows jsonb; meta_page jsonb := '{}'::jsonb;
 BEGIN
  IF NOT EXISTS(SELECT 1 FROM public.profiles pr JOIN auth.users u ON u.id=pr.id WHERE pr.id=auth.uid() AND pr.account_type='ADMIN' AND pr.account_status='active' AND u.email_confirmed_at IS NOT NULL AND u.deleted_at IS NULL AND (u.banned_until IS NULL OR u.banned_until<=now()))
- OR NOT private.has_admin_permission('bank_soal.view') THEN RAISE EXCEPTION 'Hanya ADMIN aktif dengan izin bank soal.' USING ERRCODE='42501'; END IF;
+ OR NOT (private.has_admin_permission('bank_soal.view') OR private.has_admin_permission('bank_soal.review') OR private.has_admin_permission('bank_soal.edit')) THEN RAISE EXCEPTION 'Hanya ADMIN aktif dengan izin bank soal.' USING ERRCODE='42501'; END IF;
  IF NOT (private.has_admin_permission('bank_soal.review') OR private.has_admin_permission('bank_soal.edit')) THEN RAISE EXCEPTION 'Izin review/edit diperlukan untuk membaca kunci.' USING ERRCODE='42501'; END IF;
  IF p_action='metadata' THEN
   offst:=greatest(0,coalesce((p_payload->>'offset')::integer,0));

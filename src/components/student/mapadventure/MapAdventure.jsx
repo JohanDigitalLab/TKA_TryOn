@@ -341,10 +341,10 @@ export function Quiz({ session, game }) {
       {q && (
         <>
           {q.stimulus && (
-            <aside className="mb-4 whitespace-pre-wrap rounded-2xl bg-sky-50 p-4 dark:bg-slate-800">
-              <strong>{q.stimulus.title}</strong>
-              <p>{q.stimulus.content_text}</p>
-              <p>{q.stimulus.media_description}</p>
+            <aside className="mb-4 rounded-2xl bg-sky-50 p-4 dark:bg-slate-800">
+              {q.stimulus.title && <strong>{q.stimulus.title}</strong>}
+              {q.stimulus.content_text && <LearningMaterial value={q.stimulus.content_text} />}
+              {q.stimulus.media_description && <p>{q.stimulus.media_description}</p>}
               {safeMaterialUrl(q.stimulus.file_url) && (
                 <a
                   className="text-indigo-600 underline"
@@ -357,9 +357,9 @@ export function Quiz({ session, game }) {
               )}
             </aside>
           )}
-          <h3 className="mb-5 whitespace-pre-wrap text-lg font-bold">
-            {q.text}
-          </h3>
+          <div className="mb-5 text-lg font-bold">
+            <LearningMaterial value={q.text} />
+          </div>
           <fieldset disabled={readOnly || navigating || persistence.toolPending} className="space-y-3">
             <legend className="sr-only">Jawaban soal</legend>
             <BossFightChoices

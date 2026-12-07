@@ -17,6 +17,7 @@ import {
   stepBossfightBattle,
 } from "@/lib/student/bossfight-client";
 import { BossFightChoices, BossFightReview } from "./BossFightQuestions";
+import LearningMaterial from "@/components/learning-material";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import { useTheme } from "@/components/theme-provider";
 
@@ -1332,15 +1333,15 @@ export default function BossFightArena() {
                             role="region"
                             aria-label="Teks bacaan, dapat digulir"
                             tabIndex={0}
-                            className="max-h-[28dvh] overflow-y-auto overscroll-contain whitespace-pre-line break-words rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm leading-7 text-slate-700 focus-visible:outline-2 focus-visible:outline-emerald-500 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 sm:max-h-[35dvh]"
+                            className="max-h-[28dvh] overflow-y-auto overscroll-contain break-words rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm leading-7 text-slate-700 focus-visible:outline-2 focus-visible:outline-emerald-500 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 sm:max-h-[35dvh]"
                           >
-                            {question.passage}
+                            <LearningMaterial value={question.passage} />
                           </div>
                         </div>
                       )}
-                      <h2 className="whitespace-pre-line break-words text-base font-bold leading-relaxed sm:text-xl">
-                        {question.question}
-                      </h2>
+                      <div className="break-words text-base font-bold leading-relaxed sm:text-xl">
+                        <LearningMaterial value={question.question} />
+                      </div>
                       {question.instruction && <p className="mt-2 text-sm">{question.instruction}</p>}
                       {question.stimulus?.file_url && <a href={question.stimulus.file_url} target="_blank" rel="noopener noreferrer" className="underline">Buka media stimulus</a>}
                       {question.formula && (

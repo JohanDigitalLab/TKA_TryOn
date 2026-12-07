@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import LearningMaterial from "@/components/learning-material";
 import { QuestionNavigation, QuestionReviewList, RenderAnswer } from "@/components/student/question-review";
 import { getTypeLabel } from "@/lib/student/exam";
 import { categoryOptions } from "@/lib/student/bossfight-client";
@@ -15,7 +16,12 @@ function ChoiceInputs({ question, selection, categories, selected, disabled, onS
   if (question.type === "PGK_KATEGORI") return <div className="space-y-4">
     {question.category_items.map(item => <fieldset key={item.item_number} disabled={disabled} className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">
       <legend className="sr-only">Pernyataan {item.item_number}</legend>
-      <p className="whitespace-pre-wrap text-sm font-semibold leading-6 text-slate-900 dark:text-slate-100">{item.item_number}. {item.item_text}</p>
+      <div className="flex items-start gap-1.5 text-sm font-semibold leading-6 text-slate-900 dark:text-slate-100">
+        <span className="shrink-0">{item.item_number}.</span>
+        <div className="min-w-0 flex-1">
+          <LearningMaterial value={item.item_text} />
+        </div>
+      </div>
       <div className="mt-4 grid grid-cols-2 gap-3">{categoryOptions([item]).map(category => {
         const active = categories[item.item_number] === category;
         const negative = category.trim().toUpperCase() === "SALAH";
@@ -32,7 +38,9 @@ function ChoiceInputs({ question, selection, categories, selected, disabled, onS
     const code = question.optionDetails?.[index]?.option_code || String.fromCharCode(65 + index);
     return <button key={`${question.id}-${code}`} type="button" disabled={disabled} onClick={() => onSelect(index)} aria-pressed={active} className={`flex w-full items-start gap-4 rounded-lg border p-4 text-left transition focus-visible:outline-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed ${active ? "border-blue-600 bg-blue-50 dark:bg-blue-950" : "border-slate-200 bg-white hover:border-blue-300 dark:border-slate-700 dark:bg-slate-900"}`}>
       {multiple ? <><span aria-hidden="true" className={`flex h-6 w-6 shrink-0 items-center justify-center rounded border text-sm font-bold ${active ? "border-blue-700 bg-blue-700 text-white" : "border-slate-300 bg-white dark:bg-slate-800"}`}>{active ? "✓" : ""}</span><span className="text-sm font-bold">{code}.</span></> : <span aria-hidden="true" className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-bold ${active ? "bg-blue-700 text-white" : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"}`}>{code}</span>}
-      <span className={`min-w-0 whitespace-pre-wrap text-sm leading-6 ${multiple ? "" : "pt-1"}`}>{option}</span>
+      <div className={`min-w-0 flex-1 text-sm leading-6 ${multiple ? "" : "pt-1"}`}>
+        <LearningMaterial value={option} />
+      </div>
     </button>;
   })}{showInstructions && multiple && <p className="text-xs text-slate-500">Dipilih: {selection.length} jawaban</p>}</div>;
 }
