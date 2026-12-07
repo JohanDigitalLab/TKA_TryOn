@@ -12,7 +12,6 @@ export const ADMIN_ACTIVE_MENU_STORAGE_KEY = "tka-admin-active-menu";
 export const ADMIN_MENU = [
   { icon: "◫", label: "Dashboard" },
   { icon: "▤", label: "Bank Soal", section: "KONTEN AKADEMIK", href: "/admin/bank/questions" },
-  { icon: "❝", label: "Stimulus", href: "/admin/stimuli", superAdminOnly: true },
   { icon: "⇪", label: "Import Bank Soal", href: "/admin/bank/import" },
   { icon: "▥", label: "Paket Simulasi", section: "UJIAN & EVALUASI" },
   { icon: "▣", label: "Hasil Ujian" },
@@ -31,7 +30,6 @@ export function getVisibleAdminMenu(isSuperAdmin) {
   let currentSection = "";
   return ADMIN_MENU.filter((item) => {
     if (item.section) currentSection = item.section;
-    if (item.superAdminOnly && !isSuperAdmin) return false;
     return currentSection !== "MANAJEMEN" || isSuperAdmin;
   });
 }
