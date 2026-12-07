@@ -6,7 +6,6 @@ BEGIN;
 CREATE OR REPLACE FUNCTION public.get_student_results(p_user_id uuid DEFAULT NULL)
 RETURNS jsonb
 LANGUAGE plpgsql
-STABLE
 SECURITY DEFINER
 SET search_path = pg_catalog
 AS $$
@@ -23,6 +22,7 @@ DECLARE
   v_subjects jsonb := '[]'::jsonb;
   v_attempts jsonb := '[]'::jsonb;
   v_competency jsonb := '[]'::jsonb;
+  v_subject record;
 BEGIN
   IF v_actor IS NULL THEN
     RAISE EXCEPTION 'Silakan login terlebih dahulu.' USING ERRCODE = '42501';
@@ -112,8 +112,27 @@ BEGIN
     FROM (
       SELECT s.name, s.subject_code
       FROM public.subjects s
-      WHERE s.subject_code ILIKE '%-' || v_target_level
+      WHERE (lower(btrim(coalesce(s.education_level_id, ''))) = v_target_level
+             OR s.subject_code ILIKE '%-' || v_target_level)
+        AND COALESCE(s.is_active, true)
     ) x;
+
+    FOR v_subject IN
+      SELECT s.subject_code
+      FROM public.subjects s
+      WHERE (lower(btrim(coalesce(s.education_level_id, ''))) = v_target_level
+             OR s.subject_code ILIKE '%-' || v_target_level)
+        AND COALESCE(s.is_active, true)
+    LOOP
+      IF NOT EXISTS (
+        SELECT 1
+        FROM public.student_competency sc
+        WHERE sc.user_id = v_target
+          AND sc.subject = v_subject.subject_code
+      ) THEN
+        PERFORM private.generate_student_competency(v_target, v_subject.subject_code);
+      END IF;
+    END LOOP;
   END IF;
 
   SELECT COALESCE(jsonb_agg(a.item ORDER BY a.started_at, a.attempt_id), '[]'::jsonb)
@@ -137,7 +156,30 @@ BEGIN
       AND e.attempt_status = 'SUBMITTED'
       -- Jangan tampilkan hasil gamifikasi di halaman Hasil. 
       -- Riwayat gamifikasi tetap bisa dilihat di halaman Gamifikasi.
-      AND e.attempt_type IN ('TRYOUT', 'PRACTICE', 'ASSIGNMENT')
+      AND e.attempt_type IN ('TRYOUT', 'EXERCISE', 'PRACTICE', 'ASSIGNMENT')
+      AND (
+        v_target_level NOT IN ('sd', 'smp', 'sma')
+        OR (
+          (
+            e.grade IS NULL
+            OR e.grade = COALESCE(
+              (SELECT el.grade FROM public.education_levels el WHERE lower(el.id) = v_target_level LIMIT 1),
+              CASE v_target_level WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 WHEN 'sma' THEN 12 END
+            )
+          )
+          AND EXISTS (
+            SELECT 1
+            FROM public.subjects s
+            WHERE (lower(btrim(coalesce(s.education_level_id, ''))) = v_target_level
+                   OR s.subject_code ILIKE '%-' || v_target_level)
+              AND COALESCE(s.is_active, true)
+              AND (
+                lower(btrim(coalesce(e.subject_name, ''))) = lower(btrim(s.name))
+                OR lower(btrim(coalesce(e.subject_name, ''))) = lower(btrim(s.subject_code))
+              )
+          )
+        )
+      )
     ORDER BY e.started_at DESC, e.id DESC
     LIMIT 200
   ) a;
@@ -157,6 +199,17 @@ BEGIN
            ) AS item
     FROM public.student_competency sc
     WHERE sc.user_id = v_target
+      AND (
+        v_target_level NOT IN ('sd', 'smp', 'sma')
+        OR EXISTS (
+          SELECT 1
+          FROM public.subjects s
+          WHERE s.subject_code = sc.subject
+            AND (lower(btrim(coalesce(s.education_level_id, ''))) = v_target_level
+                 OR s.subject_code ILIKE '%-' || v_target_level)
+            AND COALESCE(s.is_active, true)
+        )
+      )
   ) c;
 
   RETURN jsonb_build_object(

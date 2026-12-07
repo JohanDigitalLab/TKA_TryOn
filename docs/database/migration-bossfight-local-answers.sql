@@ -92,7 +92,15 @@ BEGIN
  IF jsonb_typeof(p_payload) IS DISTINCT FROM 'object' OR octet_length(p_payload::text)>262144 THEN RAISE EXCEPTION 'Invalid payload' USING ERRCODE='22023'; END IF;
  IF p_action IN('bootstrap','settings') THEN
   cfg:=private.bossfight_settings(CASE WHEN p_action='settings' THEN coalesce(p_payload->'settings','{}') ELSE '{}' END);
-  RETURN jsonb_build_object('settings',cfg,'player_name',(SELECT coalesce(nullif(btrim(nickname),''),nullif(btrim(full_name),''),'Player 1') FROM public.profiles WHERE id=u),'tip',CASE WHEN cfg->>'SHOW_TIPS'='1' THEN
+  RETURN jsonb_build_object('settings',cfg,'player_name',(SELECT coalesce(nullif(btrim(nickname),''),nullif(btrim(full_name),''),'Player 1') FROM public.profiles WHERE id=u),
+   'subjects',coalesce((
+    SELECT jsonb_agg(jsonb_build_object('name',sub.name,'subject_code',sub.subject_code) ORDER BY sub.name,sub.subject_code)
+    FROM public.subjects sub
+    WHERE (lower(btrim(coalesce(to_jsonb(sub)->>'education_level_id','')))=(SELECT lower(btrim(p.education_level)) FROM public.profiles p WHERE p.id=u)
+           OR sub.subject_code ILIKE '%-'||(SELECT lower(btrim(p.education_level)) FROM public.profiles p WHERE p.id=u))
+      AND coalesce((to_jsonb(sub)->>'is_active')::boolean,true)
+   ),'[]'::jsonb),
+   'tip',CASE WHEN cfg->>'SHOW_TIPS'='1' THEN
    (SELECT jsonb_build_object('id',id,'message',message) FROM public.gamification_tips WHERE application='BOSSFIGHT' AND is_active ORDER BY random() LIMIT 1) ELSE NULL END);
  END IF;
  PERFORM pg_advisory_xact_lock(hashtextextended('bossfight:session:'||u::text,0));
@@ -102,7 +110,7 @@ BEGIN
   cfg:=private.bossfight_settings();
   SELECT lower(btrim(education_level)) INTO lvl FROM public.profiles WHERE id=u;
   IF lvl IS NULL OR lvl NOT IN('sd','smp','sma') THEN RAISE EXCEPTION 'Education unavailable' USING ERRCODE='42501'; END IF;
-  SELECT subject_code,name INTO sc,subj FROM public.subjects WHERE name=cfg->>'SUBJECT' AND right(lower(subject_code),length(lvl)+1)='-'||lvl ORDER BY subject_code LIMIT 1;
+  SELECT sub.subject_code,sub.name INTO sc,subj FROM public.subjects sub WHERE sub.name=cfg->>'SUBJECT' AND (lower(btrim(coalesce(to_jsonb(sub)->>'education_level_id','')))=lvl OR right(lower(sub.subject_code),length(lvl)+1)='-'||lvl) AND coalesce((to_jsonb(sub)->>'is_active')::boolean,true) ORDER BY sub.subject_code LIMIT 1;
   IF sc IS NULL THEN RAISE EXCEPTION 'Subject unavailable' USING ERRCODE='22023'; END IF;
   SELECT death_initial INTO batch_limit FROM private.bossfight_config WHERE singleton;
   IF cfg->>'FIGHT_MODE'='Maksimal jumlah soal' THEN

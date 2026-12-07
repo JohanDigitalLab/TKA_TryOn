@@ -44,7 +44,11 @@ BEGIN
       ORDER BY CASE WHEN c.is_default = 1 THEN 0 ELSE 1 END, c.tka_code, c.id
       LIMIT 1
     ) configuration ON true
-    WHERE s.subject_code ILIKE '%-' || v_level
+    WHERE (
+      lower(trim(coalesce(s.education_level_id, ''))) = v_level
+      OR s.subject_code ILIKE '%-' || v_level
+    )
+      AND COALESCE(s.is_active, true)
   ), '[]'::jsonb);
 END;
 $function$;

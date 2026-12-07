@@ -93,25 +93,26 @@ function buildSubjectSections({ subjects = [], attempts = [], competency = [] })
     sections.push({ ...entry, attempts: resolveAttempts(entry), competency: resolveCompetency(entry) });
   });
 
-  // Mata pelajaran yang tidak ada pada katalog jenjang tetap ditampilkan
-  // supaya riwayat dan kompetensi siswa tidak hilang dari layar.
+  // Bila daftar mapel jenjang belum tersedia, tampilkan riwayat/kompetensi apa adanya agar tidak kosong.
   const extras = new Map();
-  const addExtra = (rawKey, title) => {
-    const key = normalizeKey(rawKey);
-    if (!key || seen.has(key)) return null;
-    if (!extras.has(key)) extras.set(key, { key, nameKey: key, title: title || rawKey, attempts: [], competency: [] });
-    const section = extras.get(key);
-    if (title && section.title === rawKey) section.title = title;
-    return section;
-  };
-  attempts.forEach((attempt) => {
-    const section = addExtra(attempt.subject_name, attempt.subject_name);
-    if (section) section.attempts.push(attempt);
-  });
-  competency.forEach((row) => {
-    const section = addExtra(row.subject, row.subject_label || row.subject);
-    if (section) section.competency.push(row);
-  });
+  if (declared.length === 0) {
+    const addExtra = (rawKey, title) => {
+      const key = normalizeKey(rawKey);
+      if (!key || seen.has(key)) return null;
+      if (!extras.has(key)) extras.set(key, { key, nameKey: key, title: title || rawKey, attempts: [], competency: [] });
+      const section = extras.get(key);
+      if (title && section.title === rawKey) section.title = title;
+      return section;
+    };
+    attempts.forEach((attempt) => {
+      const section = addExtra(attempt.subject_name, attempt.subject_name);
+      if (section) section.attempts.push(attempt);
+    });
+    competency.forEach((row) => {
+      const section = addExtra(row.subject, row.subject_label || row.subject);
+      if (section) section.competency.push(row);
+    });
+  }
 
   extras.forEach((section) => sections.push(section));
 
@@ -123,7 +124,7 @@ function buildSubjectSections({ subjects = [], attempts = [], competency = [] })
         .sort((a, b) => attemptTime(a) - attemptTime(b));
       const tryout = ordered.filter((a) => normalizeKey(a.attempt_type) === "tryout").slice(-5);
       const exam = ordered
-        .filter((a) => ["exercise", "assignment"].includes(normalizeKey(a.attempt_type)))
+        .filter((a) => ["exercise", "practice", "assignment"].includes(normalizeKey(a.attempt_type)))
         .slice(-5);
 
       const themes = new Map();
