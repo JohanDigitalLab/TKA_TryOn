@@ -321,6 +321,7 @@ export default function BossFightArena() {
   const [healing, setHealing] = useState(null);
   const [subject, setSubject] = useState("Matematika");
   const [draftSubject, setDraftSubject] = useState("Matematika");
+  const [subjects, setSubjects] = useState(SUBJECTS);
   const [difficulty, setDifficulty] = useState("MUDAH");
   const [draftDifficulty, setDraftDifficulty] = useState("MUDAH");
   const [matchMode, setMatchMode] = useState("system");
@@ -394,16 +395,25 @@ export default function BossFightArena() {
   // Latest persisted names are presentation-only; session settings remain immutable.
   const displayNamesRef = useRef({});
   const profileNameRef = useRef("Player 1");
-  function applySettings(settings, playerName) {
+  const subjectsRef = useRef(SUBJECTS);
+  const applySettings = useCallback((settings, playerName, rawSubjects) => {
     if (playerName?.trim()) profileNameRef.current = playerName.trim();
-    setSubject(SUBJECTS.includes(settings.SUBJECT) ? settings.SUBJECT : "Matematika");
+    const serverSubjects = Array.isArray(rawSubjects)
+      ? rawSubjects.map((item) => (typeof item === "string" ? item : item?.name)).filter(Boolean)
+      : [];
+    const availableSubjects = serverSubjects.length > 0 ? serverSubjects : subjectsRef.current;
+    if (serverSubjects.length > 0) {
+      subjectsRef.current = serverSubjects;
+      setSubjects(serverSubjects);
+    }
+    setSubject(availableSubjects.includes(settings.SUBJECT) ? settings.SUBJECT : availableSubjects[0] || "Matematika");
     const nextDiff = String(settings.DIFFICULTY || "").toUpperCase();
     setDifficulty(DIFFICULTIES.includes(nextDiff) ? nextDiff : "MUDAH");
     setMatchMode(settings.IS_PVP === "1" ? "pvp" : "system");
     setBattleMode(!settings.FIGHT_MODE || settings.FIGHT_MODE === "Fight to Death" ? "death" : "limited");
     setMaxQuestions(Number(settings.MAX_QUESTIONS || 5));
     setNames(bossfightDisplayNames(settings, profileNameRef.current, displayNamesRef.current));
-  }
+  }, []);
   async function run(operation) {
     retryRef.current = operation;
     setBusy(true); setError("");
@@ -551,7 +561,7 @@ export default function BossFightArena() {
       const boot = await request();
       if (!alive) return;
       displayNamesRef.current = boot.settings;
-      applySettings(boot.settings, boot.player_name);
+      applySettings(boot.settings, boot.player_name, boot.subjects);
       setTip(boot.settings.SHOW_TIPS === "1" ? boot.tip : null);
       // Resume draft lokal terjadi saat tombol "GO!" (restart) memanggil start —
       // bukan saat mount — supaya memuat halaman tidak pernah diam-diam membuat
@@ -567,7 +577,7 @@ export default function BossFightArena() {
       .catch(failure => { if (alive) setError(failure.message); })
       .finally(() => { if (alive) setBusy(false); });
     return () => { alive = false; };
-  }, [request]);
+  }, [request, applySettings]);
   // The server returns the entire remaining batch in authoritative order.
   // Mode lokal: jawaban hanya digeser maju lewat ledger draft (tanpa request);
   // mode legacy: consume head per respons batch.
@@ -1191,7 +1201,7 @@ export default function BossFightArena() {
                       onChange={(event) => setDraftSubject(event.target.value)}
                       className="mt-2 w-full rounded-xl border border-slate-300 bg-white p-3 dark:border-slate-700 dark:bg-slate-950"
                     >
-                      {SUBJECTS.map((item) => (
+                      {subjects.map((item) => (
                         <option key={item} value={item}>
                           {item}
                         </option>
