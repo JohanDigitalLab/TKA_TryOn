@@ -9,7 +9,7 @@ test("pilihan jenjang berurutan SD, SMP, SMA dan SMA diterima untuk pendaftaran"
   assert.deepEqual(educationLevels, [
     { value: "sd", label: "SD / MI" },
     { value: "smp", label: "SMP / MTs" },
-    { value: "sma", label: "SMA / MAN" },
+    { value: "sma", label: "SMA / MA / SMK" },
   ]);
   assert.equal(registrationEducationLevel(context(""), "sma"), "sma");
 });
