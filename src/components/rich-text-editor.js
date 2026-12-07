@@ -4,6 +4,7 @@ import { useId, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Bold, Italic, Underline, Superscript, Subscript, List, ListOrdered, RemoveFormatting, Sigma, ImagePlus, Maximize2, Minimize2 } from "lucide-react";
 import { clipboardMaterialHtml, sanitizeLearningMaterial, escapeMaterialHtml, safeMaterialUrl } from "@/lib/admin/learning-material.mjs";
+import { materialContentHtml } from "@/lib/material-content.mjs";
 import { ICON_MAX_BYTES, ICON_TYPES, validateTopicIcon } from "@/lib/admin/master-fields.mjs";
 import { editorRange, snapshotEditorRange, moveEditorHost, restoreEditorRange, insertEditorHtml, lockEditorScroll, fullscreenEditorKeys } from "@/lib/admin/rich-text-editor-dom.mjs";
 
@@ -90,7 +91,7 @@ export default function RichTextEditor({ id: suppliedId, value = "", onChange, o
 
   useLayoutEffect(() => {
     if (!editor.current) return;
-    const safe = sanitizeLearningMaterial(value);
+    const safe = materialContentHtml(value);
     if (safe !== lastHtml.current) {
       // External controlled replacement invalidates pending insertions into the old value.
       if (operation.current) {

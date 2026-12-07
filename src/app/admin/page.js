@@ -46,6 +46,11 @@ const permissionGroups = [
     title: "Bank Soal",
     items: [
       {
+        code: "bank_soal.view",
+        label: "Lihat Bank Soal",
+        description: "Membuka dan melihat daftar bank soal.",
+      },
+      {
         code: "bank_soal.review",
         label: "Telaah Soal",
         description: "Meninjau isi dan kualitas soal.",

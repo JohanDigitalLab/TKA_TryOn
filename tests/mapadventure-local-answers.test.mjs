@@ -1,4 +1,4 @@
-﻿import test from 'node:test';
+import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -267,6 +267,7 @@ function load(path) {
     if (name.includes('BossFightQuestions')) return load('src/components/student/fightboss/BossFightQuestions.jsx');
     if (name === '@/lib/student/bossfight-client') return { categoryOptions: items => items[0].category_label.split('/').map(s => s.trim()) };
     if (name === 'framer-motion') return { motion: new Proxy({}, { get: (_target, key) => key }) };
+    if (name === '@/components/learning-material') return { __esModule: true, default: ({ value }) => h('div', { className: 'material-content' }, value) };
     if (name.startsWith('@/') || name.startsWith('./')) return {};
     return require(name);
   }, mod, mod.exports);

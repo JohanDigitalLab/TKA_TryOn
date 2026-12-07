@@ -4,6 +4,7 @@ import { useRef, useState, useMemo } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { buildAnswers, clearDrafts, loadDrafts, mergeAnswers, missingVirtualpetAnswers, saveDrafts, virtualpetReviewRecords } from "@/lib/student/virtualpet-client";
 import { BossFightChoices, BossFightReview } from "@/components/student/fightboss/BossFightQuestions";
+import LearningMaterial from "@/components/learning-material";
 
 function mediaUrl(value) {
   try { const url = new URL(value); return ["https:", "http:"].includes(url.protocol) ? url.href : null; } catch { return null; }
@@ -73,12 +74,15 @@ export default function VirtualpetQuiz({ session, busy, error, onFinish, onNotif
     <section role="dialog" aria-modal="true" aria-labelledby="vp-question-title" className="vp-panel vp-modal m-0 w-full max-w-3xl rounded-t-3xl! rounded-b-none! p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:rounded-3xl! sm:p-7">
       <p className="text-sm font-bold">{session.scenario} · Soal {index + 1}/{session.total} · Tanpa batas waktu</p>
       <p className="mt-1 text-xs vp-muted">{q.subject} · Lulus minimal 80%</p>
-      {q.stimulus && <aside className="my-4 whitespace-pre-wrap rounded-xl bg-[var(--soft)] p-4">
-        <p>{q.stimulus.content_text}</p><p>{q.stimulus.media_description}</p>
+      {q.stimulus && <aside className="my-4 rounded-xl bg-[var(--soft)] p-4">
+        {q.stimulus.content_text && <LearningMaterial value={q.stimulus.content_text} />}
+        {q.stimulus.media_description && <p className="mt-2">{q.stimulus.media_description}</p>}
         {link && <a href={link} target="_blank" rel="noopener noreferrer" className="underline">Buka media stimulus</a>}
       </aside>}
       {q.instruction && <p className="my-3 whitespace-pre-wrap text-sm">{q.instruction}</p>}
-      <h2 id="vp-question-title" className="my-4 whitespace-pre-wrap text-lg font-bold">{q.text}</h2>
+      <div id="vp-question-title" className="my-4 text-lg font-bold">
+        <LearningMaterial value={q.text} />
+      </div>
       <fieldset disabled={frozen} className="space-y-3">
         <BossFightChoices
           question={{ ...q, optionDetails: q.options || [], options: (q.options || []).map(option => option.option_text) }}

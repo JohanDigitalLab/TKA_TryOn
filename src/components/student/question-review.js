@@ -1,4 +1,5 @@
 import React from "react";
+import LearningMaterial from "@/components/learning-material";
 import { normalizeType, normalizePayload } from "@/lib/student/exam";
 
 export function QuestionNavigation({
@@ -57,10 +58,23 @@ export function QuestionReviewList({
               </span>
             </div>
             {getTypeLabel && <p className="mt-2 text-xs font-semibold text-blue-700">{getTypeLabel(item)}</p>}
-            {item.stimulus?.content_text && <div className="mt-4 rounded-lg bg-slate-50 p-4 text-sm leading-6">{item.stimulus.content_text}</div>}
-            <p className="mt-4 text-sm font-medium leading-7 text-slate-900">{item.question_text}</p>
+            {item.stimulus?.content_text && (
+              <div className="mt-4 rounded-lg bg-slate-50 p-4 text-sm leading-6">
+                <LearningMaterial value={item.stimulus.content_text} />
+              </div>
+            )}
+            <div className="mt-4 text-sm font-medium leading-7 text-slate-900">
+              <LearningMaterial value={item.question_text} />
+            </div>
             {renderAnswer(item)}
-            {item.explanation && <div className="mt-4 rounded-lg border border-blue-100 bg-blue-50 p-4"><p className="text-xs font-bold uppercase text-blue-700">Pembahasan</p><p className="mt-2 text-sm leading-6 text-slate-700">{item.explanation}</p></div>}
+            {item.explanation && (
+              <div className="mt-4 rounded-lg border border-blue-100 bg-blue-50 p-4">
+                <p className="text-xs font-bold uppercase text-blue-700">Pembahasan</p>
+                <div className="mt-2 text-sm leading-6 text-slate-700">
+                  <LearningMaterial value={item.explanation} />
+                </div>
+              </div>
+            )}
           </article>
         );
       })}
@@ -86,7 +100,9 @@ export function RenderAnswer({ item }) {
             <div key={category.item_number} className={`rounded-lg border p-3 text-sm ${isCorrect ? "border-green-300 bg-green-50" : "border-red-300 bg-red-50"}`}>
             <div className="flex flex-wrap items-start gap-2">
               <span className="font-bold">{category.item_number}.</span>
-              <span className="min-w-0 flex-1">{category.item_text}</span>
+              <div className="min-w-0 flex-1">
+                <LearningMaterial value={category.item_text} />
+              </div>
               <div className="ml-auto flex w-full shrink-0 flex-col items-start gap-1 text-left text-xs sm:w-auto sm:items-end sm:text-right">
                 <span>Jawaban siswa: <strong>{student}</strong></span>
                 <span className="font-semibold text-green-700">Kunci jawaban: {correct}</span>
@@ -117,7 +133,9 @@ export function RenderAnswer({ item }) {
           <div key={option.option_code} className={`rounded-lg border p-3 text-sm ${boxClass}`}>
             <div className="flex items-start gap-2">
               <span className="font-bold">{option.option_code}.</span>
-              <span className="min-w-0 flex-1">{option.option_text}</span>
+              <div className="min-w-0 flex-1">
+                <LearningMaterial value={option.option_text} />
+              </div>
               {(selected || option.is_correct) && (
                 <span className="ml-auto flex shrink-0 flex-col items-end gap-1 text-right text-xs font-bold">
                   {selected && <span className="text-slate-700">Jawaban siswa</span>}
