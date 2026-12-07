@@ -102,11 +102,12 @@ test('header avatar dropdown, hapus Area Kerja, gate Manajemen untuk super_admin
     'Onboarding Sekolah',
     'Manajemen Profil Akademik',
     'Melihat Bank Soal',
-    'bank_soal.view',
     'Untuk alur impor sampai terbit',
   ]) {
     assert.equal(adminPage.includes(removed), false, removed);
   }
+  // Permission tetap digunakan; yang dihapus hanya label lama pada UI.
+  assert.match(adminPage, /code:\s*"bank_soal\.view",\s*label:\s*"Lihat Bank Soal"/);
 });
 
 test('header tanpa tombol Dashboard, breadcrumb DASHBOARD + elipsis layar kecil, dan deskripsi import bank soal', () => {

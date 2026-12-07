@@ -77,6 +77,16 @@ test("halaman profil operator membatasi akses, email read-only, dan hanya mengir
   assert.match(page, /supabase\.storage\s*\n?\s*\.from\(AVATAR_BUCKET\)/);
 });
 
+test("operator menampilkan jenjang sebagai informasi seperti email tanpa mengubah jenjang sekolah", async () => {
+  const page = await read("src/app/school/operator/page.js");
+  assert.match(page, /import \{ educationLevels \} from "@\/lib\/student\/registration\.mjs"/);
+  assert.match(page, /done: educationLevels\.some\(/);
+  assert.doesNotMatch(page, /<select|name="education_level"/);
+  assert.match(page, /educationLevels\.find\(/);
+  assert.match(page, /<p className="font-semibold text-slate-500">Jenjang pendidikan<\/p>/);
+  assert.match(page, /Jenjang pendidikan mengikuti sekolah yang ditautkan/);
+});
+
 test("RPC operator tidak lagi menyentuh kolom email profiles", async () => {
   const sql = await read("docs/database/migration-school-profile-operator.sql");
   assert.doesNotMatch(sql, /p_email/);

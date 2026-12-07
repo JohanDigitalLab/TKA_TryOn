@@ -3,6 +3,7 @@ import { localPath } from "../school/onboarding.mjs";
 export const educationLevels = [
   { value: "sd", label: "SD / MI" },
   { value: "smp", label: "SMP / MTs" },
+  { value: "sma", label: "SMA / MA / SMK" },
 ];
 
 export function registrationContext(params) {

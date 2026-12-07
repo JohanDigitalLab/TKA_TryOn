@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import PortalHeader from "@/components/portal-header";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import { supabase } from "@/lib/supabase";
+import { educationLevels } from "@/lib/student/registration.mjs";
 
 const AVATAR_BUCKET = "avatars";
 const AVATAR_MAX_BYTES = 2 * 1024 * 1024;
@@ -238,7 +239,7 @@ export default function SchoolOperatorPage() {
       { label: "Nomor WhatsApp", done: form.wa_number.trim().length > 0 },
       {
         label: "Jenjang pendidikan",
-        done: ["sd", "smp"].includes(String(form.education_level || "").toLowerCase()),
+        done: educationLevels.some((level) => level.value === String(form.education_level || "").toLowerCase()),
       },
     ],
     [form]
@@ -389,6 +390,16 @@ export default function SchoolOperatorPage() {
                 placeholder="0812xxxxxxxx"
                 hint="Dinormalisasi menjadi format +62 saat disimpan."
               />
+            </div>
+
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm">
+              <p className="font-semibold text-slate-500">Jenjang pendidikan</p>
+              <p className="mt-1 font-bold text-slate-900">
+                {educationLevels.find((level) => level.value === String(form.education_level || "").toLowerCase())?.label || "-"}
+              </p>
+              <p className="mt-1 text-xs text-slate-500">
+                Jenjang pendidikan mengikuti sekolah yang ditautkan dan tidak dapat diubah di sini.
+              </p>
             </div>
 
             <button
