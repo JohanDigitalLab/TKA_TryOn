@@ -100,7 +100,7 @@ export function RenderAnswer({ item }) {
             <div key={category.item_number} className={`rounded-lg border p-3 text-sm ${isCorrect ? "border-green-300 bg-green-50" : "border-red-300 bg-red-50"}`}>
             <div className="flex flex-wrap items-start gap-2">
               <span className="font-bold">{category.item_number}.</span>
-              <div className="min-w-0 flex-1">
+              <div className="choice-media min-w-0 flex-1">
                 <LearningMaterial value={category.item_text} />
               </div>
               <div className="ml-auto flex w-full shrink-0 flex-col items-start gap-1 text-left text-xs sm:w-auto sm:items-end sm:text-right">
@@ -133,7 +133,7 @@ export function RenderAnswer({ item }) {
           <div key={option.option_code} className={`rounded-lg border p-3 text-sm ${boxClass}`}>
             <div className="flex items-start gap-2">
               <span className="font-bold">{option.option_code}.</span>
-              <div className="min-w-0 flex-1">
+              <div className="choice-media min-w-0 flex-1">
                 <LearningMaterial value={option.option_text} />
               </div>
               {(selected || option.is_correct) && (
