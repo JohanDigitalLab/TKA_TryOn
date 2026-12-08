@@ -5,6 +5,46 @@ import { readFile } from 'node:fs/promises';
 const source = await readFile(new URL('../src/components/admin/questions-workspace.js', import.meta.url), 'utf8');
 const queries = await readFile(new URL('../src/lib/admin/question-list.mjs', import.meta.url), 'utf8');
 
+// Execute the actual event/restore bodies with batched state setters; no live client.
+import { normalizeQuestionFilterGrade } from '../src/lib/admin/question-filter-options.mjs';
+
+function runFilterBody(body, initial, extra = {}) {
+  const state = { ...initial };
+  const context = {
+    normalizeQuestionFilterGrade,
+    setFilterLevel: value => { state.level = value; },
+    setFilterGrade: value => { state.grade = value; },
+    setPage: value => { state.page = value; },
+    ...extra,
+  };
+  Function(...Object.keys(context), body)(...Object.values(context));
+  return state;
+}
+
+test('pergantian jenjang menormalkan kelas dalam handler yang sama sebelum request render berikutnya', () => {
+  const select = source.slice(source.indexOf('aria-label="Jenjang"')).split('</select>')[0];
+  const body = select.match(/onChange=\{\(event\) => \{([\s\S]*?)\}\}/)?.[1];
+  assert.ok(body);
+  for (const [level, grade, expected] of [['smp', '12', 'ALL'], ['SD', '9', 'ALL'], ['SMA', '6', 'ALL'], ['smp', '9', '9'], ['ALL', '12', '12'], ['smp', 'ALL', 'ALL']]) {
+    assert.deepEqual(runFilterBody(body, { level: 'sma', grade, page: 3 }, {
+      event: { target: { value: level } }, filterGrade: grade,
+    }), { level, grade: expected, page: 0 });
+  }
+  assert.match(source, /<option value="ALL">Semua Kelas<\/option>/);
+});
+
+test('restore storage menormalkan kelas sebelum listReady dan kedua query memakai state yang sama', () => {
+  const body = source.match(/if \(saved && typeof saved === "object"\) \{([\s\S]*?)\r?\n      \}\r?\n      setListReady\(true\)/)?.[1];
+  assert.ok(body);
+  for (const [level, grade, expected, page] of [['smp', '12', 'ALL', 0], ['sd', '9', 'ALL', 0], ['sma', '12', '12', 4], ['ALL', '8', 'ALL', 0], ['smp', 'ALL', 'ALL', 4]]) {
+    assert.deepEqual(runFilterBody(body, { level: 'ALL', grade: 'ALL', page: 0 }, {
+      saved: { level, grade, page: 4 }, PAGE_SIZE_OPTIONS: [25, 50, 100],
+    }), { level, grade: expected, page });
+  }
+  assert.equal((source.match(/education_level_id: filterLevel, grade: filterGrade/g) || []).length, 2);
+  assert.match(source, /if \(!detailOnly && !listReady\) return/);
+});
+
 test('ukuran halaman 25/50/100 dipakai untuk range database dan total halaman', () => {
   assert.match(source, /const PAGE_SIZE_OPTIONS = \[25, 50, 100\]/);
   assert.match(source, /\[pageSize, setPageSize\] = useState\(25\)/);

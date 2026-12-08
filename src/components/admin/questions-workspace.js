@@ -8,7 +8,7 @@ import { supabase } from "@/lib/supabase";
 import { loadMetadataDictionary, metadataOptions, metadataPayload, validateEstimate } from "@/lib/admin/question-metadata.mjs";
 
 import { loadQuestionPage, countQuestions } from "@/lib/admin/question-list.mjs";
-import { emptyFilterCatalog, loadQuestionFilterReferences, questionFilterOptions, rememberFilterRows } from "@/lib/admin/question-filter-options.mjs";
+import { emptyFilterCatalog, loadQuestionFilterReferences, normalizeQuestionFilterGrade, questionFilterOptions, rememberFilterRows } from "@/lib/admin/question-filter-options.mjs";
 
 const PAGE_SIZE_OPTIONS = [25, 50, 100];
 const LIST_STATE_KEY = "tka-question-list-state";
@@ -286,11 +286,14 @@ export default function QuestionsWorkspace({ questionId = null }) {
       if (saved && typeof saved === "object") {
         if (typeof saved.search === "string") setSearch(saved.search);
         if (typeof saved.level === "string") setFilterLevel(saved.level);
-        if (typeof saved.grade === "string") setFilterGrade(saved.grade);
+        const restoredGrade = normalizeQuestionFilterGrade(typeof saved.level === "string" ? saved.level : "ALL", saved.grade);
+        setFilterGrade(restoredGrade);
         if (typeof saved.subject === "string") setFilterSubject(saved.subject);
         if (typeof saved.status === "string") setFilterStatus(saved.status);
         if (PAGE_SIZE_OPTIONS.includes(saved.pageSize)) setPageSize(saved.pageSize);
-        if (Number.isSafeInteger(saved.page) && saved.page >= 0) setPage(saved.page);
+        if (Number.isSafeInteger(saved.page) && saved.page >= 0) {
+          setPage(restoredGrade !== saved.grade && saved.grade !== undefined ? 0 : saved.page);
+        }
         if (Number.isFinite(saved.scrollY)) restoreScroll.current = Math.max(0, saved.scrollY);
       }
       setListReady(true);
@@ -684,8 +687,8 @@ export default function QuestionsWorkspace({ questionId = null }) {
   // =====================================================
 
   const filterOptions = useMemo(() => questionFilterOptions(catalog, {
-    level: filterLevel, grade: filterGrade, subject: filterSubject,
-  }), [catalog, filterSubject, filterLevel, filterGrade]);
+    level: filterLevel, subject: filterSubject,
+  }), [catalog, filterSubject, filterLevel]);
 
   const visibleQuestions = useMemo(() => {
     const keyword = search.trim().toLowerCase();
@@ -1307,6 +1310,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
               value={filterLevel}
               onChange={(event) => {
                 setFilterLevel(event.target.value);
+                setFilterGrade(normalizeQuestionFilterGrade(event.target.value, filterGrade));
                 setPage(0);
               }}
               className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:border-blue-600"
@@ -1323,7 +1327,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
               aria-label="Kelas"
               value={filterGrade}
               onChange={(event) => {
-                setFilterGrade(event.target.value);
+                setFilterGrade(normalizeQuestionFilterGrade(filterLevel, event.target.value));
                 setPage(0);
               }}
               className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:border-blue-600"

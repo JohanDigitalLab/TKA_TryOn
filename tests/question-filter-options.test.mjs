@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createClient } from '@supabase/supabase-js';
-import { emptyFilterCatalog, loadQuestionFilterReferences, questionFilterOptions, rememberFilterRows } from '../src/lib/admin/question-filter-options.mjs';
+import { emptyFilterCatalog, loadQuestionFilterReferences, normalizeQuestionFilterGrade, questionFilterOptions, rememberFilterRows } from '../src/lib/admin/question-filter-options.mjs';
 import { applyQuestionFilters } from '../src/lib/admin/question-list.mjs';
 
 const masters = {
@@ -40,7 +40,7 @@ test('reference options publish before a delayed second master, never fetch ques
   } });
   await ready;
   assert.deepEqual(questionFilterOptions(catalog).levels, ['sd', 'sma', 'smp']);
-  assert.deepEqual(questionFilterOptions(catalog, { level: 'smp' }).grades, ['7', '8', '9']);
+  assert.deepEqual(questionFilterOptions(catalog, { level: 'smp' }).grades, ['9']);
   resolveSubjects();
   await loading;
   assert.deepEqual(questionFilterOptions(catalog, { level: 'sd' }).subjects, ['Matematika']);
@@ -70,12 +70,12 @@ test('dependent options retain raw legacy/selected values and server filters rem
   const sd = questionFilterOptions(catalog, { level: 'sd' });
   assert.deepEqual(sd.subjects, ['MTK-SD', 'Matematika']);
   assert.equal(sd.subjectLabels['MTK-SD'], 'Matematika');
-  assert.deepEqual(sd.grades, ['1', '2', '3', '4', '5', '6']);
+  assert.deepEqual(sd.grades, ['6']);
   const smp = questionFilterOptions(catalog, { level: 'smp', grade: '5', subject: 'MTK-SD' });
   assert.deepEqual(smp.subjects, ['IPA', 'MTK-SD']);
-  assert.deepEqual(smp.grades, ['5', '7', '8', '9']);
+  assert.deepEqual(smp.grades, ['9']);
   assert.ok(questionFilterOptions(catalog).levels.includes('lama'));
-  assert.deepEqual(questionFilterOptions(catalog, { level: 'lama' }).grades, ['13']);
+  assert.deepEqual(questionFilterOptions(catalog, { level: 'lama' }).grades, []);
   const restored = questionFilterOptions(emptyFilterCatalog(), { level: 'old', grade: '4', subject: 'Nama Legacy' });
   assert.deepEqual(restored.subjects, ['Nama Legacy']);
   assert.deepEqual(restored.levels, ['old']);
@@ -83,6 +83,33 @@ test('dependent options retain raw legacy/selected values and server filters rem
   const query = { eq(...args) { calls.push(args); return this; } };
   applyQuestionFilters(query, { education_level_id: 'SD', grade: '5', subject_name: 'MTK-SD' });
   assert.deepEqual(calls, [['education_level_id', 'SD'], ['grade', 5], ['subject_name', 'MTK-SD']]);
+});
+
+test('kelas Bank Soal dikunci meski master, legacy dan persisted selection bercampur', () => {
+  const polluted = rememberFilterRows({
+    ...masters,
+    levels: [...masters.levels.map(row => ({ ...row, grade: 4, grade_reference: 11 })), { id: 'smk', grade: 12 }],
+  }, ['sd', 'smp', 'sma', 'smk'].flatMap(education_level_id =>
+    [1, 5, 6, 7, 8, 9, 10, 11, 12, 13].map(grade => ({ education_level_id, grade }))));
+  for (const catalog of [emptyFilterCatalog(), masters, polluted]) {
+    for (const [level, expected] of [['sd', ['6']], ['SD', ['6']], ['smp', ['9']], ['SMP', ['9']], ['sma', ['12']], ['SMA', ['12']], ['ALL', ['6', '9', '12']], ['smk', []], ['unknown', []]]) {
+      for (const grade of ['ALL', '1', '5', '6', '8', '9', '12', '13']) {
+        assert.deepEqual(questionFilterOptions(catalog, { level, grade }).grades, expected);
+        const normalized = normalizeQuestionFilterGrade(level, grade);
+        assert.equal(normalized, expected.includes(grade) ? grade : 'ALL');
+        const calls = [];
+        applyQuestionFilters({ eq(...args) { calls.push(args); return this; } }, { education_level_id: level, grade: normalized });
+        assert.deepEqual(calls.filter(([key]) => key === 'grade'), normalized === 'ALL' ? [] : [['grade', Number(normalized)]]);
+      }
+    }
+  }
+  for (const level of ['constructor', 'toString', '__proto__']) {
+    assert.deepEqual(questionFilterOptions(polluted, { level }).grades, []);
+    assert.equal(normalizeQuestionFilterGrade(level, '12'), 'ALL');
+  }
+  for (const grade of [undefined, null, '', 12, {}, '012']) {
+    assert.equal(normalizeQuestionFilterGrade('smp', grade), 'ALL');
+  }
 });
 
 test('errors surface, partial options survive, and aborted reads publish nothing', async () => {
