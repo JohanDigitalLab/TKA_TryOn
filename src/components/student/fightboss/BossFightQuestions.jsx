@@ -18,7 +18,7 @@ function ChoiceInputs({ question, selection, categories, selected, disabled, onS
       <legend className="sr-only">Pernyataan {item.item_number}</legend>
       <div className="flex items-start gap-1.5 text-sm font-semibold leading-6 text-slate-900 dark:text-slate-100">
         <span className="shrink-0">{item.item_number}.</span>
-        <div className="min-w-0 flex-1">
+        <div className="choice-media min-w-0 flex-1">
           <LearningMaterial value={item.item_text} />
         </div>
       </div>
@@ -38,7 +38,7 @@ function ChoiceInputs({ question, selection, categories, selected, disabled, onS
     const code = question.optionDetails?.[index]?.option_code || String.fromCharCode(65 + index);
     return <button key={`${question.id}-${code}`} type="button" disabled={disabled} onClick={() => onSelect(index)} aria-pressed={active} className={`flex w-full items-start gap-4 rounded-lg border p-4 text-left transition focus-visible:outline-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed ${active ? "border-blue-600 bg-blue-50 dark:bg-blue-950" : "border-slate-200 bg-white hover:border-blue-300 dark:border-slate-700 dark:bg-slate-900"}`}>
       {multiple ? <><span aria-hidden="true" className={`flex h-6 w-6 shrink-0 items-center justify-center rounded border text-sm font-bold ${active ? "border-blue-700 bg-blue-700 text-white" : "border-slate-300 bg-white dark:bg-slate-800"}`}>{active ? "✓" : ""}</span><span className="text-sm font-bold">{code}.</span></> : <span aria-hidden="true" className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-bold ${active ? "bg-blue-700 text-white" : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"}`}>{code}</span>}
-      <div className={`min-w-0 flex-1 text-sm leading-6 ${multiple ? "" : "pt-1"}`}>
+      <div className={`choice-media min-w-0 flex-1 text-sm leading-6 ${multiple ? "" : "pt-1"}`}>
         <LearningMaterial value={option} />
       </div>
     </button>;
