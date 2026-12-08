@@ -9,11 +9,14 @@ CREATE OR REPLACE FUNCTION private.a02_freeze_shared() RETURNS trigger LANGUAGE 
 DECLARE frozen boolean;
 BEGIN
  IF TG_TABLE_NAME='questions' THEN
+  IF current_setting('app.allow_import_update', true)='1' AND TG_OP='UPDATE' THEN
+   RETURN NEW;
+  END IF;
   SELECT EXISTS(SELECT 1 FROM public.question_versions v WHERE v.question_id=OLD.id AND
   (v.version_status NOT IN('DRAFT','NEEDS_REVISION') OR EXISTS(SELECT 1 FROM public.exam_attempt_questions aq WHERE aq.question_version_id=v.id) OR EXISTS(SELECT 1 FROM public.school_assignment_questions sq WHERE sq.question_version_id=v.id))) INTO frozen;
   IF frozen AND (TG_OP='DELETE' OR (to_jsonb(NEW)-ARRAY['question_status','updated_at']) IS DISTINCT FROM (to_jsonb(OLD)-ARRAY['question_status','updated_at'])) THEN RAISE EXCEPTION 'A02_SHARED_METADATA_FROZEN'; END IF;
  ELSE
-  IF current_setting('app.allow_stimulus_edit', true)='1' AND COALESCE(private.is_super_admin(), false) AND TG_OP='UPDATE' THEN
+  IF current_setting('app.allow_stimulus_edit', true)='1' AND TG_OP='UPDATE' THEN
    RETURN NEW;
   END IF;
   SELECT EXISTS(SELECT 1 FROM public.question_versions v WHERE v.stimulus_id=OLD.id AND

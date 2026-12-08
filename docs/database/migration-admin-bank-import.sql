@@ -61,6 +61,7 @@ DECLARE
   v_deleted_questions integer := 0;
   v_update_existing boolean := false;
   v_existing_question public.questions%ROWTYPE;
+  v_prev_stimulus_id uuid;
   v_next_version integer := 1;
 BEGIN
   IF v_user IS NULL OR NOT EXISTS (
@@ -269,44 +270,94 @@ BEGIN
         );
         v_estimate := coalesce(nullif((v_row->>'estimate_minutes')::numeric, 0), 2);
 
-        v_stimulus_id := NULL;
-        IF nullif(btrim(coalesce(v_row->>'stimulus_text', '')), '') IS NOT NULL THEN
-          v_stimulus_code := 'IMP-' || md5(coalesce(v_row->>'stimulus_code', '') || '|' || (v_row->>'stimulus_text'));
-          v_stimulus_type := CASE
-            WHEN upper(coalesce(v_row->>'stimulus_type', '')) LIKE '%TABEL%' THEN 'TABEL'
-            WHEN upper(coalesce(v_row->>'stimulus_type', '')) LIKE '%GAMBAR%' THEN 'GAMBAR'
-            ELSE 'TEKS'
-          END;
-
-          INSERT INTO public.question_stimuli (
-            stimulus_code, stimulus_type, title, content_text,
-            source_reference, usage_rights, stimulus_status, created_by
-          )
-          VALUES (
-            v_stimulus_code, v_stimulus_type,
-            nullif(btrim(coalesce(v_row->>'stimulus_code', '')), ''),
-            v_row->>'stimulus_text',
-            v_batch_code,
-            null,
-            'DRAFT',
-            v_user
-          )
-          ON CONFLICT (stimulus_code) DO NOTHING;
-
-          SELECT id INTO v_stimulus_id
-          FROM public.question_stimuli
-          WHERE stimulus_code = v_stimulus_code;
-        END IF;
-
         SELECT * INTO v_existing_question
         FROM public.questions
         WHERE question_code = btrim(v_row->>'question_code')
         FOR UPDATE;
 
-        IF FOUND THEN
-          IF NOT v_update_existing THEN
-            RAISE EXCEPTION 'ID Soal "%" sudah ada di database.', btrim(v_row->>'question_code');
+        IF FOUND AND NOT v_update_existing THEN
+          RAISE EXCEPTION 'ID Soal "%" sudah ada di database.', btrim(v_row->>'question_code');
+        END IF;
+
+        v_stimulus_id := NULL;
+        IF nullif(btrim(coalesce(v_row->>'stimulus_text', '')), '') IS NOT NULL THEN
+          v_stimulus_type := CASE
+            WHEN upper(coalesce(v_row->>'stimulus_type', '')) LIKE '%TABEL%' THEN 'TABEL'
+            WHEN upper(coalesce(v_row->>'stimulus_type', '')) LIKE '%GAMBAR%' THEN 'GAMBAR'
+            WHEN upper(coalesce(v_row->>'stimulus_type', '')) LIKE '%CAMPURAN%' THEN 'CAMPURAN'
+            ELSE 'TEKS'
+          END;
+
+          v_prev_stimulus_id := NULL;
+          IF v_existing_question.id IS NOT NULL AND v_update_existing THEN
+            PERFORM set_config('app.allow_stimulus_edit', '1', true);
+            PERFORM set_config('app.allow_import_update', '1', true);
+            SELECT qv.stimulus_id INTO v_prev_stimulus_id
+            FROM public.question_versions qv
+            WHERE qv.question_id = v_existing_question.id
+              AND qv.stimulus_id IS NOT NULL
+            ORDER BY qv.version_number DESC
+            LIMIT 1;
           END IF;
+
+          IF v_prev_stimulus_id IS NOT NULL AND v_update_existing THEN
+            UPDATE public.question_stimuli
+            SET stimulus_type = v_stimulus_type,
+                title = coalesce(nullif(btrim(coalesce(v_row->>'stimulus_code', '')), ''), title),
+                content_text = v_row->>'stimulus_text',
+                source_reference = v_batch_code
+            WHERE id = v_prev_stimulus_id;
+            v_stimulus_id := v_prev_stimulus_id;
+          ELSIF nullif(btrim(coalesce(v_row->>'stimulus_code', '')), '') IS NOT NULL THEN
+            v_stimulus_code := 'IMP-' || md5(btrim(v_row->>'stimulus_code'));
+            INSERT INTO public.question_stimuli (
+              stimulus_code, stimulus_type, title, content_text,
+              source_reference, usage_rights, stimulus_status, created_by
+            )
+            VALUES (
+              v_stimulus_code, v_stimulus_type,
+              btrim(v_row->>'stimulus_code'),
+              v_row->>'stimulus_text',
+              v_batch_code,
+              'ORISINAL',
+              'DRAFT',
+              v_user
+            )
+            ON CONFLICT (stimulus_code) DO UPDATE
+            SET stimulus_type = CASE WHEN v_update_existing THEN EXCLUDED.stimulus_type ELSE public.question_stimuli.stimulus_type END,
+                title = CASE WHEN v_update_existing THEN EXCLUDED.title ELSE public.question_stimuli.title END,
+                content_text = CASE WHEN v_update_existing THEN EXCLUDED.content_text ELSE public.question_stimuli.content_text END,
+                source_reference = CASE WHEN v_update_existing THEN EXCLUDED.source_reference ELSE public.question_stimuli.source_reference END;
+
+            SELECT id INTO v_stimulus_id
+            FROM public.question_stimuli
+            WHERE stimulus_code = v_stimulus_code;
+          ELSE
+            v_stimulus_code := 'IMP-' || md5('|' || (v_row->>'stimulus_text'));
+            INSERT INTO public.question_stimuli (
+              stimulus_code, stimulus_type, title, content_text,
+              source_reference, usage_rights, stimulus_status, created_by
+            )
+            VALUES (
+              v_stimulus_code, v_stimulus_type,
+              null,
+              v_row->>'stimulus_text',
+              v_batch_code,
+              'ORISINAL',
+              'DRAFT',
+              v_user
+            )
+            ON CONFLICT (stimulus_code) DO UPDATE
+            SET content_text = CASE WHEN v_update_existing THEN EXCLUDED.content_text ELSE public.question_stimuli.content_text END;
+
+            SELECT id INTO v_stimulus_id
+            FROM public.question_stimuli
+            WHERE stimulus_code = v_stimulus_code;
+          END IF;
+        END IF;
+
+        IF v_existing_question.id IS NOT NULL THEN
+          PERFORM set_config('app.allow_import_update', '1', true);
 
           UPDATE public.questions
           SET education_level_id = v_subject.education_level_id,
@@ -527,6 +578,30 @@ BEGIN
       WHERE q.import_batch_id = v_batch_id
     );
 
+    IF to_regclass('public.question_reviews') IS NOT NULL THEN
+      DELETE FROM public.question_reviews
+      WHERE question_id IN (SELECT id FROM public.questions WHERE import_batch_id = v_batch_id)
+         OR question_version_id IN (
+           SELECT qv.id FROM public.question_versions qv JOIN public.questions q ON q.id = qv.question_id WHERE q.import_batch_id = v_batch_id
+         );
+    END IF;
+
+    IF to_regclass('public.question_workflow_audit') IS NOT NULL THEN
+      DELETE FROM public.question_workflow_audit
+      WHERE question_id IN (SELECT id FROM public.questions WHERE import_batch_id = v_batch_id)
+         OR question_version_id IN (
+           SELECT qv.id FROM public.question_versions qv JOIN public.questions q ON q.id = qv.question_id WHERE q.import_batch_id = v_batch_id
+         );
+    END IF;
+
+    IF to_regclass('public.admin_question_bank_audit') IS NOT NULL THEN
+      DELETE FROM public.admin_question_bank_audit
+      WHERE question_id IN (SELECT id FROM public.questions WHERE import_batch_id = v_batch_id)
+         OR version_id IN (
+           SELECT qv.id FROM public.question_versions qv JOIN public.questions q ON q.id = qv.question_id WHERE q.import_batch_id = v_batch_id
+         );
+    END IF;
+
     DELETE FROM public.question_versions
     WHERE question_id IN (
       SELECT id FROM public.questions WHERE import_batch_id = v_batch_id
@@ -536,8 +611,7 @@ BEGIN
     WHERE import_batch_id = v_batch_id;
     GET DIAGNOSTICS v_deleted_questions = ROW_COUNT;
 
-    UPDATE public.question_import_rows
-    SET imported_record_id = NULL
+    DELETE FROM public.question_import_rows
     WHERE batch_id = v_batch_id;
 
     UPDATE public.question_import_batches

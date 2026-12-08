@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import PortalHeader from "@/components/portal-header";
@@ -8,6 +8,8 @@ import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import ResultsTrendChart from "@/components/student/results-trend-chart";
 import { supabase } from "@/lib/supabase";
 import { calculateSummaryScore } from "@/lib/student/results-summary.mjs";
+import { startDeepeningExercise } from "@/lib/student/deepening.mjs";
+import { getSubjectSessionError } from "@/lib/student/subject-session";
 
 // =====================================================
 // KONSTANTA TAMPILAN
@@ -156,7 +158,7 @@ function buildSubjectSections({ subjects = [], attempts = [], competency = [] })
 // TAMPILAN PER MATA PELAJARAN
 // =====================================================
 
-function SubjectSection({ section, index }) {
+function SubjectSection({ section, index, onPractice, starting }) {
   return (
     <section
       aria-labelledby={`subject-title-${index}`}
@@ -215,14 +217,14 @@ function SubjectSection({ section, index }) {
                         key={`${section.key}-${theme.title}-${topic.topic}`}
                         className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-t border-slate-200 px-4 py-3 first:border-t-0 sm:flex sm:flex-wrap sm:items-center sm:justify-between"
                       >
-                        <div className="min-w-0">
+                        <div className="min-w-0 sm:flex-1">
                           <p className="break-words whitespace-normal font-semibold text-slate-900">{topic.topic}</p>
                           <p className="mt-1 text-xs text-slate-500">
                             Dikerjakan <strong className="text-slate-700">{answered}</strong> · Benar{" "}
                             <strong className="text-slate-700">{correct}</strong>
                           </p>
                         </div>
-                        <div className="flex flex-col items-end gap-1.5 sm:flex-row sm:items-center sm:gap-3">
+                        <div className="flex flex-col items-end gap-1.5 sm:ml-auto sm:flex-row sm:items-center sm:gap-3">
                           <span className="h-1.5 w-20 overflow-hidden rounded-full bg-slate-100 sm:w-24">
                             <span
                               className={`block h-full rounded-full ${meta.bar}`}
@@ -233,6 +235,23 @@ function SubjectSection({ section, index }) {
                             {meta.label}
                           </span>
                         </div>
+                        {onPractice && (
+                          <button
+                            type="button"
+                            disabled={starting}
+                            aria-label={`Latihan Soal: ${section.title}, ${topic.theme || theme.title}, ${topic.topic}`}
+                            onClick={() =>
+                              onPractice({
+                                subject: topic.subject,
+                                theme: topic.theme || theme.title,
+                                topic: topic.topic,
+                              })
+                            }
+                            className="col-span-2 justify-self-start rounded-lg bg-blue-700 px-3 py-1.5 text-xs font-bold text-white hover:bg-blue-800 disabled:opacity-50 sm:col-span-1 sm:shrink-0"
+                          >
+                            Latihan Soal
+                          </button>
+                        )}
                       </li>
                     );
                   })}
@@ -262,6 +281,54 @@ function ResultsContent() {
   const [error, setError] = useState("");
   const [signingOut, setSigningOut] = useState(false);
   const [reloadToken, setReloadToken] = useState(0);
+  const [startingExercise, setStartingExercise] = useState(false);
+  const [practiceToast, setPracticeToast] = useState(null);
+  const practiceBusy = useRef(false);
+  const mounted = useRef(false);
+
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!practiceToast) return undefined;
+    const timer = window.setTimeout(() => setPracticeToast(null), practiceToast.href ? 8000 : 5000);
+    return () => window.clearTimeout(timer);
+  }, [practiceToast]);
+
+  async function startTopicExercise(item) {
+    if (practiceBusy.current) return;
+    practiceBusy.current = true;
+    setStartingExercise(true);
+    setPracticeToast(null);
+    try {
+      const result = await startDeepeningExercise(supabase, item);
+      if (!mounted.current) return;
+      if (result.conflict) {
+        setPracticeToast({
+          type: "warning",
+          text: result.conflict.message,
+          href: result.conflict.href,
+          label: result.conflict.label,
+        });
+      } else {
+        router.push(result.href);
+      }
+    } catch (err) {
+      if (mounted.current) {
+        setPracticeToast({
+          type: "error",
+          text: getSubjectSessionError(err, "Latihan belum berhasil dimulai."),
+        });
+      }
+    } finally {
+      practiceBusy.current = false;
+      if (mounted.current) setStartingExercise(false);
+    }
+  }
 
   // Parameter URL adalah satu-satunya sumber pilihan siswa.
   const selectedUser = requestedUser;
@@ -427,8 +494,45 @@ function ResultsContent() {
             Belum ada hasil belajar yang tersimpan.
           </p>
         ) : (
-          sections.map((section, index) => <SubjectSection key={`${section.key}-${index}`} section={section} index={index} />)
+          sections.map((section, index) => (
+            <SubjectSection
+              key={`${section.key}-${index}`}
+              section={section}
+              index={index}
+              onPractice={!isManager ? startTopicExercise : null}
+              starting={startingExercise}
+            />
+          ))
         )}
+
+      {practiceToast && (
+        <div
+          role={practiceToast.type === "error" ? "alert" : "status"}
+          aria-live={practiceToast.type === "error" ? "assertive" : "polite"}
+          className={`fixed bottom-4 left-1/2 z-50 flex w-[calc(100%-2rem)] max-w-md -translate-x-1/2 items-start justify-between gap-3 rounded-xl border px-4 py-3 text-sm shadow-lg ${
+            practiceToast.type === "error"
+              ? "border-red-300 bg-red-50 text-red-800"
+              : "border-amber-300 bg-amber-50 text-amber-900"
+          }`}
+        >
+          <div className="min-w-0 flex-1">
+            <p className="font-medium">{practiceToast.text}</p>
+            {practiceToast.href && (
+              <Link href={practiceToast.href} className="mt-1.5 inline-block font-bold underline">
+                {practiceToast.label}
+              </Link>
+            )}
+          </div>
+          <button
+            type="button"
+            aria-label="Tutup notifikasi"
+            onClick={() => setPracticeToast(null)}
+            className="shrink-0 rounded-md px-1.5 py-0.5 text-base font-bold leading-none opacity-70 hover:opacity-100"
+          >
+            ×
+          </button>
+        </div>
+      )}
 
 </div>
     </main>

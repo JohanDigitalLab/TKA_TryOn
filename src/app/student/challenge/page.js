@@ -1154,7 +1154,7 @@ function ChallengeContent() {
                     >
                       {option.code}
                     </span>
-                    <div className="min-w-0 flex-1 pt-1 text-sm leading-6">
+                    <div className="choice-media min-w-0 flex-1 pt-1 text-sm leading-6">
                       <LearningMaterial value={option.text} />
                     </div>
                   </button>
@@ -1195,7 +1195,7 @@ function ChallengeContent() {
                     <span className="text-sm font-bold">
                       {option.code}.
                     </span>
-                    <div className="min-w-0 flex-1 text-sm leading-6">
+                    <div className="choice-media min-w-0 flex-1 text-sm leading-6">
                       <LearningMaterial value={option.text} />
                     </div>
                   </button>
@@ -1244,7 +1244,7 @@ function ChallengeContent() {
                   >
                     <div className="flex items-start gap-1.5 text-sm font-semibold leading-6 text-slate-900">
                       <span className="shrink-0">{item.item_number}.</span>
-                      <div className="min-w-0 flex-1">
+                      <div className="choice-media min-w-0 flex-1">
                         <LearningMaterial value={item.item_text} />
                       </div>
                     </div>
