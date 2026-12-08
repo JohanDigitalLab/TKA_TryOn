@@ -42,17 +42,3 @@ export async function countQuestions(provider, filters, signal) {
   if (!Number.isSafeInteger(count) || count < 0) throw new Error('Respons total soal tidak valid.');
   return count;
 }
-
-export async function loadQuestionCatalog(provider, signal) {
-  const unique = new Map();
-  for (let from = 0; ; from += 500) {
-    const { data } = await execute(provider.from('questions')
-      .select('id,education_level_id,grade,subject_name').order('id')
-      .range(from, from + 499), signal);
-    for (const row of data || []) {
-      const key = JSON.stringify([row.education_level_id, row.grade, row.subject_name]);
-      unique.set(key, { education_level_id: row.education_level_id, grade: row.grade, subject_name: row.subject_name });
-    }
-    if (!data || data.length < 500) return [...unique.values()];
-  }
-}

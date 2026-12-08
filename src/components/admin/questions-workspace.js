@@ -7,7 +7,8 @@ import BrandLogo from "@/components/brand-logo";
 import { supabase } from "@/lib/supabase";
 import { loadMetadataDictionary, metadataOptions, metadataPayload, validateEstimate } from "@/lib/admin/question-metadata.mjs";
 
-import { loadQuestionPage, loadQuestionCatalog, countQuestions } from "@/lib/admin/question-list.mjs";
+import { loadQuestionPage, countQuestions } from "@/lib/admin/question-list.mjs";
+import { emptyFilterCatalog, loadQuestionFilterReferences, questionFilterOptions, rememberFilterRows } from "@/lib/admin/question-filter-options.mjs";
 
 const PAGE_SIZE_OPTIONS = [25, 50, 100];
 const LIST_STATE_KEY = "tka-question-list-state";
@@ -268,11 +269,10 @@ export default function QuestionsWorkspace({ questionId = null }) {
   const [countRequested, setCountRequested] = useState(false);
   const [countLoading, setCountLoading] = useState(false);
   const [countError, setCountError] = useState("");
-  const [catalogRequested, setCatalogRequested] = useState(false);
-  const [catalogLoaded, setCatalogLoaded] = useState(false);
+  const [catalogRetry, setCatalogRetry] = useState(0);
   const [catalogError, setCatalogError] = useState("");
   const listRequest = useRef(null);
-  const [catalog, setCatalog] = useState([]);
+  const [catalog, setCatalog] = useState(emptyFilterCatalog);
   const [listReady, setListReady] = useState(false);
   const restoreScroll = useRef(null);
 
@@ -438,9 +438,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
       setAuthReady(false);
       setSession(newSession);
       listRequest.current?.abort();
-      setCatalog([]);
-      setCatalogLoaded(false);
-      setCatalogRequested(false);
+      setCatalog(emptyFilterCatalog());
       setCatalogError("");
       setTotalCount(null);
       setCountRequested(false);
@@ -578,6 +576,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
       }
       setQuestions(data);
       setHasNext(next);
+      setCatalog(previous => rememberFilterRows(previous, data || []));
       setTotalCount(null);
       if (restoreScroll.current !== null) {
         const scrollY = restoreScroll.current;
@@ -627,26 +626,32 @@ export default function QuestionsWorkspace({ questionId = null }) {
     return () => { controller.abort(); listRequest.current?.abort(); };
   }, [loadQuestions]);
 
-  // Catalog is loaded once on dropdown interaction, never on opening/pagination.
+  // Only small reference masters load here; never scan questions or wait for focus.
   useEffect(() => {
-    if (detailOnly || !authReady || !session || !can(PERMISSIONS.view) || !catalogRequested || catalogLoaded) return;
+    if (detailOnly || !authReady || !session || !can(PERMISSIONS.view)) return;
     const controller = new AbortController();
     async function load() {
       try {
-        const rows = await loadQuestionCatalog(supabase, controller.signal);
-        if (!controller.signal.aborted) {
-          setCatalog(rows); setCatalogLoaded(true); setCatalogError("");
-        }
+        await loadQuestionFilterReferences(supabase, {
+          superAdmin: userRole === "Super Admin",
+          signal: controller.signal,
+          onRows: (key, rows) => {
+            if (!controller.signal.aborted) setCatalog(previous => ({
+              ...previous,
+              [key]: [...new Map([...previous[key], ...rows].map(row => [row.id, row])).values()],
+            }));
+          },
+        });
+        if (!controller.signal.aborted) setCatalogError("");
       } catch (err) {
         if (!controller.signal.aborted) {
           setCatalogError("Pilihan filter gagal dimuat: " + (err.message || "Kesalahan database."));
-          setCatalogRequested(false);
         }
       }
     }
     void load();
     return () => controller.abort();
-  }, [detailOnly, authReady, session, can, catalogRequested, catalogLoaded]);
+  }, [detailOnly, authReady, session, can, userRole, catalogRetry]);
 
   useEffect(() => {
     startTransition(() => { setTotalCount(null); setCountRequested(false); setCountLoading(false); setCountError(""); });
@@ -678,16 +683,9 @@ export default function QuestionsWorkspace({ questionId = null }) {
   // FILTER DAN PENCARIAN
   // =====================================================
 
-  const filterOptions = useMemo(() => {
-    const unique = (values) =>
-      [...new Set(values.filter(Boolean))].sort();
-
-    return {
-      subjects: unique([...catalog.map((q) => q.subject_name), filterSubject !== "ALL" ? filterSubject : null]),
-      levels: unique([...catalog.map((q) => q.education_level_id), filterLevel !== "ALL" ? filterLevel : null]),
-      grades: unique([...catalog.filter((q) => q.grade != null).map((q) => String(q.grade)), filterGrade !== "ALL" ? filterGrade : null]),
-    };
-  }, [catalog, filterSubject, filterLevel, filterGrade]);
+  const filterOptions = useMemo(() => questionFilterOptions(catalog, {
+    level: filterLevel, grade: filterGrade, subject: filterSubject,
+  }), [catalog, filterSubject, filterLevel, filterGrade]);
 
   const visibleQuestions = useMemo(() => {
     const keyword = search.trim().toLowerCase();
@@ -1305,7 +1303,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
             />
 
             <select
-              aria-label="Jenjang" onFocus={() => setCatalogRequested(true)}
+              aria-label="Jenjang"
               value={filterLevel}
               onChange={(event) => {
                 setFilterLevel(event.target.value);
@@ -1322,7 +1320,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </select>
 
             <select
-              aria-label="Kelas" onFocus={() => setCatalogRequested(true)}
+              aria-label="Kelas"
               value={filterGrade}
               onChange={(event) => {
                 setFilterGrade(event.target.value);
@@ -1339,7 +1337,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </select>
 
             <select
-              aria-label="Mata Pelajaran" onFocus={() => setCatalogRequested(true)}
+              aria-label="Mata Pelajaran"
               value={filterSubject}
               onChange={(event) => {
                 setFilterSubject(event.target.value);
@@ -1350,7 +1348,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
               <option value="ALL">Semua Mata Pelajaran</option>
               {filterOptions.subjects.map((subject) => (
                 <option key={subject} value={subject}>
-                  {subject}
+                  {filterOptions.subjectLabels[subject] ? `${filterOptions.subjectLabels[subject]} (${subject})` : subject}
                 </option>
               ))}
             </select>
@@ -1541,7 +1539,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </table>
           </div>
 
-          {catalogError && <p role="alert" className="px-6 py-2 text-sm text-red-700">{catalogError} <button onClick={() => setCatalogRequested(true)}>Coba lagi pilihan filter</button></p>}
+          {catalogError && <p role="alert" className="px-6 py-2 text-sm text-red-700">{catalogError} <button onClick={() => setCatalogRetry(value => value + 1)}>Coba lagi pilihan filter</button></p>}
           {countError && <p role="alert" className="px-6 py-2 text-sm text-red-700">{countError}</p>}
           <button className="px-6 py-2 text-sm text-blue-700" disabled={countLoading || loading} onClick={() => setCountRequested(true)}>
             {countLoading ? "Menghitung total..." : "Hitung ulang total halaman"}

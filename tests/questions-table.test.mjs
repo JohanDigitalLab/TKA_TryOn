@@ -40,12 +40,15 @@ test('aksi lama dipertahankan dan aksi baru tidak melewati backend atau permissi
   assert.doesNotMatch(source, /\.delete\(/);
 });
 
-test('filter catalog tidak berasal dari halaman aktif dan halaman usang dibatasi ulang', () => {
-  assert.match(source, /catalog.map\(\(q\) => q.subject_name\)/);
-  assert.match(queries, /\.range\(from, from \+ 499\)/);
+test('filter master dimuat tanpa focus/full scan dan halaman usang dibatasi ulang', () => {
+  assert.match(source, /await loadQuestionFilterReferences\(supabase/);
+  assert.match(source, /rememberFilterRows\(previous, data \|\| \[\]\)/);
+  assert.doesNotMatch(source + queries, /loadQuestionCatalog|catalogRequested|onFocus=|from \+ 499/);
+  for (const label of ['Jenjang', 'Kelas', 'Mata Pelajaran']) {
+    const select = source.slice(source.indexOf(`aria-label="${label}"`)).split('</select>')[0];
+    assert.doesNotMatch(select, /disabled=|loading/);
+  }
   assert.match(source, /if \(!data.length && page > 0\) \{\s+setPage\(0\)/);
-  assert.match(source, /!catalogRequested \|\| catalogLoaded/);
-  assert.equal((source.match(/onFocus=\{\(\) => setCatalogRequested\(true\)\}/g) || []).length, 3);
   assert.match(source, /setSearch\(event.target.value\); setPage\(0\)/);
 });
 

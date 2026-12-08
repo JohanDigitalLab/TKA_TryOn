@@ -1,7 +1,7 @@
 import test from 'node:test';
 import { createClient } from '@supabase/supabase-js';
 import assert from 'node:assert/strict';
-import { loadQuestionPage, countQuestions, loadQuestionCatalog, QUESTION_PAGE_SELECT, PAGE_VERSION_SELECT } from '../src/lib/admin/question-list.mjs';
+import { loadQuestionPage, countQuestions, QUESTION_PAGE_SELECT, PAGE_VERSION_SELECT } from '../src/lib/admin/question-list.mjs';
 
 function mock(results) {
   const calls = [];
@@ -95,16 +95,4 @@ test('explicit total uses head-only base table count with the same filters', asy
   assert.deepEqual(provider.calls[0].find(c => c[0] === 'select'), ['select', 'id', { count: 'exact', head: true }]);
   assert.equal(provider.calls[0].filter(c => c[0] === 'eq').length, 4);
   await assert.rejects(countQuestions(mock([{ error: new Error('timeout') }]), {}), /timeout/);
-});
-
-test('catalog is lightweight, deduplicated across batches and cancellable; failures surface', async () => {
-  const row = { education_level_id: 'SD', grade: 6, subject_name: 'IPA' };
-  const provider = mock([{ data: Array.from({ length: 500 }, (_, id) => ({ ...row, id })) }, { data: [{ ...row, subject_name: 'Matematika' }] }]);
-  assert.deepEqual(await loadQuestionCatalog(provider), [row, { ...row, subject_name: 'Matematika' }]);
-  assert.deepEqual(provider.calls[1].find(c => c[0] === 'range'), ['range', 500, 999]);
-  assert.doesNotMatch(provider.calls[0].find(c => c[0] === 'select')[1], /question_versions|question_text/);
-  await assert.rejects(loadQuestionCatalog(mock([{ error: new Error('catalog timeout') }])), /catalog timeout/);
-  const controller = new AbortController();
-  const cancelled = mock([() => { controller.abort(); return { data: [] }; }]);
-  await assert.rejects(loadQuestionCatalog(cancelled, controller.signal), { name: 'AbortError' });
 });
