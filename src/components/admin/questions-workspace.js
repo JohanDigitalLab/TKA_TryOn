@@ -7,45 +7,10 @@ import BrandLogo from "@/components/brand-logo";
 import { supabase } from "@/lib/supabase";
 import { loadMetadataDictionary, metadataOptions, metadataPayload, validateEstimate } from "@/lib/admin/question-metadata.mjs";
 
+import { loadQuestionPage, loadQuestionCatalog, countQuestions } from "@/lib/admin/question-list.mjs";
+
 const PAGE_SIZE_OPTIONS = [25, 50, 100];
 const LIST_STATE_KEY = "tka-question-list-state";
-const QUESTION_LIST_SELECT = `
-  id,
-  question_code,
-  education_level_id,
-  grade,
-  school_type,
-  subject_code,
-  subject_name,
-  subject_category,
-  curriculum_reference,
-  element,
-  material,
-  sub_material,
-  theme,
-  topic,
-  competency,
-  indicator,
-  cognitive_level,
-  difficulty,
-  question_structure,
-  group_order,
-  question_type,
-  question_status,
-  source_type,
-  source_reference,
-  usage_rights,
-  created_at,
-  question_versions!inner (
-    id,
-    version_number,
-    instruction,
-    question_text,
-    version_status,
-    is_current,
-    created_at
-  )
-`;
 const QUESTION_SELECT = `
   id,
   question_code,
@@ -298,7 +263,15 @@ export default function QuestionsWorkspace({ questionId = null }) {
 
   const [page, setPage] = useState(0);
   const [pageSize, setPageSize] = useState(25);
-  const [totalCount, setTotalCount] = useState(0);
+  const [totalCount, setTotalCount] = useState(null);
+  const [hasNext, setHasNext] = useState(false);
+  const [countRequested, setCountRequested] = useState(false);
+  const [countLoading, setCountLoading] = useState(false);
+  const [countError, setCountError] = useState("");
+  const [catalogRequested, setCatalogRequested] = useState(false);
+  const [catalogLoaded, setCatalogLoaded] = useState(false);
+  const [catalogError, setCatalogError] = useState("");
+  const listRequest = useRef(null);
   const [catalog, setCatalog] = useState([]);
   const [listReady, setListReady] = useState(false);
   const restoreScroll = useRef(null);
@@ -464,6 +437,14 @@ export default function QuestionsWorkspace({ questionId = null }) {
 
       setAuthReady(false);
       setSession(newSession);
+      listRequest.current?.abort();
+      setCatalog([]);
+      setCatalogLoaded(false);
+      setCatalogRequested(false);
+      setCatalogError("");
+      setTotalCount(null);
+      setCountRequested(false);
+      setCountError("");
       setSelectedQuestion(null);
       archiveDialog.current?.close();
       setArchiveTarget(null);
@@ -556,6 +537,14 @@ export default function QuestionsWorkspace({ questionId = null }) {
     if (!authReady || !session || !isAdmin || !can(PERMISSIONS.view)) return;
     if (!detailOnly && !listReady) return;
 
+    listRequest.current?.abort();
+    const request = new AbortController();
+    listRequest.current = request;
+    const parentSignal = signal;
+    const cancel = () => request.abort();
+    parentSignal?.addEventListener("abort", cancel, { once: true });
+    if (parentSignal?.aborted) request.abort();
+    signal = request.signal;
     setLoading(true);
     setError("");
 
@@ -577,44 +566,19 @@ export default function QuestionsWorkspace({ questionId = null }) {
         else if (!currentVersion(data)) setError("Versi soal belum tersedia.");
         return;
       }
-      const from = page * pageSize;
-      const to = from + pageSize - 1;
-
-      let query = supabase
-        .from("questions")
-        .select(QUESTION_LIST_SELECT, { count: "exact" })
-        .order("created_at", { ascending: false })
-        .range(from, to);
-
-      if (filterLevel !== "ALL") {
-        query = query.eq("education_level_id", filterLevel);
-      }
-
-      if (filterGrade !== "ALL") {
-        query = query.eq("grade", Number(filterGrade));
-      }
-
-      if (filterSubject !== "ALL") {
-        query = query.eq("subject_name", filterSubject);
-      }
-
-      if (filterStatus !== "ALL") {
-        query = query.eq("question_status", filterStatus);
-      }
-
-      if (signal) query = query.abortSignal(signal);
-      const { data, error: queryError, count } = await query;
-
-      if (signal?.aborted) return;
-      if (queryError) throw queryError;
-
-      const lastPage = Math.max(0, Math.ceil((count || 0) / pageSize) - 1);
-      if (page > lastPage) {
-        setPage(lastPage);
+      const { rows: data, hasNext: next } = await loadQuestionPage(supabase, {
+        page, pageSize, signal,
+        filters: { education_level_id: filterLevel, grade: filterGrade,
+          subject_name: filterSubject, question_status: filterStatus },
+      });
+      if (signal.aborted) return;
+      if (!data.length && page > 0) {
+        setPage(0);
         return;
       }
-      setQuestions(data || []);
-      setTotalCount(count || 0);
+      setQuestions(data);
+      setHasNext(next);
+      setTotalCount(null);
       if (restoreScroll.current !== null) {
         const scrollY = restoreScroll.current;
         restoreScroll.current = null;
@@ -630,6 +594,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
       });
     } catch (err) {
       if (!signal?.aborted) {
+        console.warn("[Bank Soal] gagal memuat", { stage: detailOnly ? "detail" : "page", code: err.code || "unknown", page, pageSize });
         if (detailOnly) setSelectedQuestion(null);
         setError(
           err.message ||
@@ -637,6 +602,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
         );
       }
     } finally {
+      parentSignal?.removeEventListener("abort", cancel);
       if (!signal?.aborted) setLoading(false);
     }
   }, [
@@ -658,32 +624,55 @@ export default function QuestionsWorkspace({ questionId = null }) {
   useEffect(() => {
     const controller = new AbortController();
     startTransition(() => loadQuestions(controller.signal));
-    return () => controller.abort();
+    return () => { controller.abort(); listRequest.current?.abort(); };
   }, [loadQuestions]);
 
-  // Read the filter catalog independently of the active page, respecting RLS.
+  // Catalog is loaded once on dropdown interaction, never on opening/pagination.
   useEffect(() => {
-    if (detailOnly || !authReady || !session || !can(PERMISSIONS.view)) return;
+    if (detailOnly || !authReady || !session || !can(PERMISSIONS.view) || !catalogRequested || catalogLoaded) return;
     const controller = new AbortController();
-    async function loadCatalog() {
-      const rows = [];
-      for (let from = 0; ; from += 500) {
-        const { data, error: catalogError } = await supabase.from("questions")
-          .select("id,education_level_id,grade,subject_name")
-          .order("id").range(from, from + 499).abortSignal(controller.signal);
-        if (controller.signal.aborted) return;
-        if (catalogError) {
-          setError("Pilihan filter belum berhasil dimuat. Muat ulang halaman untuk mencoba lagi.");
-          return;
+    async function load() {
+      try {
+        const rows = await loadQuestionCatalog(supabase, controller.signal);
+        if (!controller.signal.aborted) {
+          setCatalog(rows); setCatalogLoaded(true); setCatalogError("");
         }
-        rows.push(...(data || []));
-        if (!data || data.length < 500) break;
+      } catch (err) {
+        if (!controller.signal.aborted) {
+          setCatalogError("Pilihan filter gagal dimuat: " + (err.message || "Kesalahan database."));
+          setCatalogRequested(false);
+        }
       }
-      setCatalog(rows);
     }
-    loadCatalog();
+    void load();
     return () => controller.abort();
-  }, [detailOnly, authReady, session, can]);
+  }, [detailOnly, authReady, session, can, catalogRequested, catalogLoaded]);
+
+  useEffect(() => {
+    startTransition(() => { setTotalCount(null); setCountRequested(false); setCountLoading(false); setCountError(""); });
+  }, [filterLevel, filterGrade, filterSubject, filterStatus, session]);
+
+  useEffect(() => {
+    if (detailOnly || !authReady || !session || !can(PERMISSIONS.view) || !countRequested) return;
+    const controller = new AbortController();
+    async function load() {
+      setCountLoading(true);
+      setCountError("");
+      try {
+        const count = await countQuestions(supabase, {
+          education_level_id: filterLevel, grade: filterGrade,
+          subject_name: filterSubject, question_status: filterStatus,
+        }, controller.signal);
+        if (!controller.signal.aborted) setTotalCount(count);
+      } catch (err) {
+        if (!controller.signal.aborted) setCountError("Total soal gagal dihitung: " + (err.message || "Kesalahan database."));
+      } finally {
+        if (!controller.signal.aborted) { setCountLoading(false); setCountRequested(false); }
+      }
+    }
+    void load();
+    return () => controller.abort();
+  }, [detailOnly, authReady, session, can, countRequested, filterLevel, filterGrade, filterSubject, filterStatus]);
 
   // =====================================================
   // FILTER DAN PENCARIAN
@@ -694,11 +683,11 @@ export default function QuestionsWorkspace({ questionId = null }) {
       [...new Set(values.filter(Boolean))].sort();
 
     return {
-      subjects: unique(catalog.map((q) => q.subject_name)),
-      levels: unique(catalog.map((q) => q.education_level_id)),
-      grades: unique(catalog.filter((q) => q.grade != null).map((q) => String(q.grade))),
+      subjects: unique([...catalog.map((q) => q.subject_name), filterSubject !== "ALL" ? filterSubject : null]),
+      levels: unique([...catalog.map((q) => q.education_level_id), filterLevel !== "ALL" ? filterLevel : null]),
+      grades: unique([...catalog.filter((q) => q.grade != null).map((q) => String(q.grade)), filterGrade !== "ALL" ? filterGrade : null]),
     };
-  }, [catalog]);
+  }, [catalog, filterSubject, filterLevel, filterGrade]);
 
   const visibleQuestions = useMemo(() => {
     const keyword = search.trim().toLowerCase();
@@ -727,7 +716,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
 
   const totalPages = Math.max(
     1,
-    Math.ceil(totalCount / pageSize)
+    Math.ceil((totalCount || 0) / pageSize)
   );
 
   // =====================================================
@@ -1316,7 +1305,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
             />
 
             <select
-              aria-label="Jenjang"
+              aria-label="Jenjang" onFocus={() => setCatalogRequested(true)}
               value={filterLevel}
               onChange={(event) => {
                 setFilterLevel(event.target.value);
@@ -1333,7 +1322,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </select>
 
             <select
-              aria-label="Kelas"
+              aria-label="Kelas" onFocus={() => setCatalogRequested(true)}
               value={filterGrade}
               onChange={(event) => {
                 setFilterGrade(event.target.value);
@@ -1350,7 +1339,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </select>
 
             <select
-              aria-label="Mata Pelajaran"
+              aria-label="Mata Pelajaran" onFocus={() => setCatalogRequested(true)}
               value={filterSubject}
               onChange={(event) => {
                 setFilterSubject(event.target.value);
@@ -1552,13 +1541,18 @@ export default function QuestionsWorkspace({ questionId = null }) {
             </table>
           </div>
 
+          {catalogError && <p role="alert" className="px-6 py-2 text-sm text-red-700">{catalogError} <button onClick={() => setCatalogRequested(true)}>Coba lagi pilihan filter</button></p>}
+          {countError && <p role="alert" className="px-6 py-2 text-sm text-red-700">{countError}</p>}
+          <button className="px-6 py-2 text-sm text-blue-700" disabled={countLoading || loading} onClick={() => setCountRequested(true)}>
+            {countLoading ? "Menghitung total..." : "Hitung ulang total halaman"}
+          </button>
           {/* PAGINATION */}
 
           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 px-6 py-4">
             <p className="text-sm text-slate-500" role="status" aria-live="polite">
               {loading ? "Memuat soal..." : <><span className="font-semibold text-slate-900">{visibleQuestions.length}</span> soal pada halaman ini</>}
               <span className="mx-2 text-slate-300" aria-hidden="true">·</span>
-              Halaman <span className="font-semibold text-slate-900">{page + 1}</span> dari {totalPages}
+              Halaman <span className="font-semibold text-slate-900">{page + 1}</span> {totalCount !== null ? `dari ${totalPages}` : "(total belum dihitung)"}
             </p>
 
             <div className="flex items-center gap-2">
@@ -1573,10 +1567,10 @@ export default function QuestionsWorkspace({ questionId = null }) {
               <button
                 onClick={() =>
                   setPage((current) =>
-                    Math.min(totalPages - 1, current + 1)
+                    current + 1
                   )
                 }
-                disabled={page >= totalPages - 1 || loading}
+                disabled={!hasNext || loading}
                 className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 disabled:opacity-40"
               >
                 Berikutnya

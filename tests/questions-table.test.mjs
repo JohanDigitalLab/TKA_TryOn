@@ -3,14 +3,15 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
 const source = await readFile(new URL('../src/components/admin/questions-workspace.js', import.meta.url), 'utf8');
+const queries = await readFile(new URL('../src/lib/admin/question-list.mjs', import.meta.url), 'utf8');
 
 test('ukuran halaman 25/50/100 dipakai untuk range database dan total halaman', () => {
   assert.match(source, /const PAGE_SIZE_OPTIONS = \[25, 50, 100\]/);
   assert.match(source, /\[pageSize, setPageSize\] = useState\(25\)/);
-  assert.match(source, /const from = page \* pageSize/);
-  assert.match(source, /const to = from \+ pageSize - 1/);
-  assert.match(source, /\.range\(from, to\)/);
-  assert.match(source, /Math.ceil\(totalCount \/ pageSize\)/);
+  assert.match(queries, /const from = page \* pageSize/);
+  assert.match(queries, /\.range\(from, from \+ pageSize\)/);
+  assert.match(source, /Math.ceil\(\(totalCount \|\| 0\) \/ pageSize\)/);
+  assert.match(source, /disabled=\{!hasNext \|\| loading\}/);
   assert.match(source, /setPageSize\(size\);\s+setPage\(0\)/);
   assert.match(source, /page,\s+pageSize,/);
 });
@@ -24,7 +25,7 @@ test('tabel tunggal mempertahankan identitas dan menampilkan materi serta ringka
   assert.match(source, /question.material\?\.trim\(\) \|\| "—"/);
   assert.match(source, /question.sub_material\?\.trim\(\) \|\| "—"/);
   for (const field of ['education_level_id', 'grade', 'subject_name', 'question_status']) {
-    assert.ok(source.includes(`query.eq("${field}"`), field);
+    assert.ok(source.includes(`${field}: filter`), field);
   }
   assert.match(source, /return searchable.includes\(keyword\)/);
 });
@@ -41,17 +42,20 @@ test('aksi lama dipertahankan dan aksi baru tidak melewati backend atau permissi
 
 test('filter catalog tidak berasal dari halaman aktif dan halaman usang dibatasi ulang', () => {
   assert.match(source, /catalog.map\(\(q\) => q.subject_name\)/);
-  assert.match(source, /\.order\("id"\)\.range\(from, from \+ 499\)/);
-  assert.match(source, /if \(page > lastPage\) \{\s+setPage\(lastPage\)/);
+  assert.match(queries, /\.range\(from, from \+ 499\)/);
+  assert.match(source, /if \(!data.length && page > 0\) \{\s+setPage\(0\)/);
+  assert.match(source, /!catalogRequested \|\| catalogLoaded/);
+  assert.equal((source.match(/onFocus=\{\(\) => setCatalogRequested\(true\)\}/g) || []).length, 3);
   assert.match(source, /setSearch\(event.target.value\); setPage\(0\)/);
 });
 
 test('query daftar ringan tanpa mengurangi data editor dan detail metadata', () => {
-  const listSelect = source.match(/const QUESTION_LIST_SELECT = `([\s\S]*?)`;/)?.[1];
+  const listSelect = queries.match(/QUESTION_PAGE_SELECT = '([^']+)'/)?.[1] + queries.match(/PAGE_VERSION_SELECT = '([^']+)'/)?.[1];
   const detailSelect = source.match(/const QUESTION_SELECT = `([\s\S]*?)`;/)?.[1];
   assert.ok(listSelect);
   assert.ok(detailSelect);
-  assert.match(source, /\.select\(QUESTION_LIST_SELECT, \{ count: "exact" \}\)/);
+  assert.match(source, /await loadQuestionPage\(supabase/);
+  assert.doesNotMatch(queries.match(/export async function loadQuestionPage[\s\S]*?(?=export async function countQuestions)/)[0], /count:|!inner/);
   assert.match(source, /\.select\(QUESTION_SELECT\)\.eq\("id", questionId\)/);
   for (const field of ['question_code', 'theme', 'topic', 'question_text', 'version_number', 'version_status']) {
     assert.ok(listSelect.includes(field), field);
