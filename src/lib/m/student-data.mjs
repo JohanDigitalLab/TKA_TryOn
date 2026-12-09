@@ -126,7 +126,7 @@ function sameDay(a, b) {
   return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
 }
 
-/** Strip "api aktivitas": `count` hari terakhir, terlama di kiri, hari ini di kanan. */
+/** Strip "api semangat": `count` hari terakhir, terlama di kiri, hari ini di kanan. */
 export function buildActivityDays(attempts, now = new Date(), count = 10) {
   const today = new Date(now);
   today.setHours(0, 0, 0, 0);
