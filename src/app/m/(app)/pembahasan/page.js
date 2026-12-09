@@ -183,7 +183,7 @@ function ReviewContent() {
             </div>
           )}
           <div className="flex gap-2 pt-1">
-            <button type="button" disabled={position === 0} onClick={() => setCursor(position - 1)} className="min-h-12 flex-1 rounded-full border-2 border-indigo-600 text-sm font-bold text-indigo-600 disabled:opacity-40">‹ Sebelum</button>
+            <button type="button" disabled={position === 0} onClick={() => setCursor(position - 1)} className="min-h-12 flex-1 rounded-full border-2 border-indigo-600 text-sm font-bold text-indigo-600 disabled:opacity-40 dark:bg-indigo-600 dark:text-white">‹ Sebelum</button>
             <button type="button" disabled={position >= indexes.length - 1} onClick={() => setCursor(position + 1)} className="min-h-12 flex-1 rounded-full bg-indigo-600 text-sm font-bold text-white disabled:opacity-40">Lanjut ›</button>
           </div>
         </article>

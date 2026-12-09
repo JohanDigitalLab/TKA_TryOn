@@ -6,11 +6,42 @@ import { useRouter } from "next/navigation";
 import { Zap } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import { useMobileUser } from "@/components/m/mobile-guard";
+import { useTheme } from "@/components/theme-provider";
 import { Card } from "@/components/m/ui";
 import { APP_INFO } from "@/lib/m/app-info";
 import { canEditProfile, initialsOf } from "@/lib/m/profile.mjs";
 
 const EDUCATION = { sd: "SD / MI", smp: "SMP / MTs", sma: "SMA / MA / SMK" };
+const THEME_OPTIONS = [
+  { value: "system", label: "System" },
+  { value: "dark", label: "Dark" },
+  { value: "light", label: "Light" },
+];
+
+function ModeSwitcher() {
+  const { preference, setPreference } = useTheme();
+  return (
+    <Card>
+      <div className="flex items-center justify-between gap-3">
+        <span className="text-sm font-bold">Tampilan</span>
+        <div role="radiogroup" aria-label="Mode tampilan" className="flex rounded-full border border-slate-200 bg-slate-100 p-0.5">
+          {THEME_OPTIONS.map((option) => (
+            <button
+              key={option.value}
+              type="button"
+              role="radio"
+              aria-checked={preference === option.value}
+              onClick={() => setPreference(option.value)}
+              className={`min-h-9 rounded-full px-3 text-xs font-bold ${preference === option.value ? "bg-indigo-600 text-white" : "text-slate-600"}`}
+            >
+              {option.label}
+            </button>
+          ))}
+        </div>
+      </div>
+    </Card>
+  );
+}
 
 export default function MobileProfile() {
   const router = useRouter();
@@ -64,6 +95,8 @@ export default function MobileProfile() {
           {xp.toLocaleString("id-ID")} XP
         </span>
       </div>
+
+      <ModeSwitcher />
 
       <Card>
         <div className="flex items-center justify-between">

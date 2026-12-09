@@ -18,6 +18,9 @@ test("payload dan deteksi jawaban ketiga tipe soal", () => {
   assert.equal(hasAnswer({ option_codes: ["A", "B"] }, "PGK_MA"), true);
   assert.equal(hasAnswer({ category_answers: { 1: "BENAR" } }, "PGK_KATEGORI"), true);
   assert.equal(hasAnswer(null, "PGK_KATEGORI"), false);
+  assert.equal(hasAnswer({ category_answers: { 1: "BENAR" } }, "PGK_KATEGORI", 3), false);
+  assert.equal(hasAnswer({ category_answers: { 1: "BENAR", 2: "SALAH", 3: "" } }, "PGK_KATEGORI", 3), false);
+  assert.equal(hasAnswer({ category_answers: { 1: "BENAR", 2: "SALAH", 3: "SALAH" } }, "PGK_KATEGORI", 3), true);
   assert.deepEqual(getCategoryOptions([{ category_label: "BENAR", category_options: ["BENAR", "SALAH"] }]), ["BENAR", "SALAH"]);
   assert.deepEqual(getCategoryOptions([{ category_label: "Sesuai / Tidak Sesuai" }]), ["Sesuai", "Tidak Sesuai"]);
   assert.deepEqual(getCategoryOptions([{ category_label: "Setuju | Ragu-ragu | Tidak Setuju" }]), ["Setuju", "Ragu-ragu", "Tidak Setuju"]);

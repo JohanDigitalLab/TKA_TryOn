@@ -88,7 +88,7 @@ function ChallengeContent() {
 
   const answeredCount = useMemo(() => {
     return questions.filter((q) =>
-      hasAnswer(answers[q.question_id], q.type)
+      hasAnswer(answers[q.question_id], q.type, q.category_items?.length)
     ).length;
   }, [questions, answers]);
 
@@ -1367,7 +1367,8 @@ function ChallengeContent() {
             {questions.map((item, index) => {
               const answered = hasAnswer(
                 answers[item.question_id],
-                item.type
+                item.type,
+                item.category_items?.length
               );
 
               return (

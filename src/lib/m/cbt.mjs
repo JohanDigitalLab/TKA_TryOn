@@ -1,5 +1,5 @@
 // Logika murni CBT mobile (/m/ujian). Kontrak backend sama dengan /student/challenge.
-import { getCategoryOptions, hasAnswer, normalizePayload, normalizeType } from "../student/exam.js";
+import { getCategoryOptions, normalizePayload, normalizeType } from "../student/exam.js";
 
 export const MAX_EXITS = 3;
 export const WARN_SECONDS = 300;
@@ -100,12 +100,48 @@ export function nextAnswer(question, current, choice) {
   return { option_codes: [choice], category_answers: {} };
 }
 
+/**
+ * Soal dianggap terjawab hanya bila lengkap: PGK_KATEGORI wajib menjawab SEMUA pernyataan;
+ * tipe lain minimal satu pilihan.
+ */
+export function isAnswered(question, payload) {
+  const answer = normalizePayload(payload);
+  if (question.type === "PGK_KATEGORI") {
+    const items = Array.isArray(question.items) ? question.items : [];
+    const given = (item) => String(answer.category_answers[String(item.item_number)] ?? "").trim() !== "";
+    return items.length > 0 ? items.every(given) : Object.keys(answer.category_answers).length > 0;
+  }
+  return answer.option_codes.length > 0;
+}
+
+/** Nomor soal (berbasis 1) yang belum terjawab lengkap. */
+export function unansweredNumbers(questions, answers) {
+  return questions.flatMap((question, index) => (isAnswered(question, answers[question.id]) ? [] : [index + 1]));
+}
+
+/**
+ * Posisi awal soal: sesi baru selalu mulai dari soal pertama (indeks 0);
+ * resume melompat ke soal pertama yang belum terjawab lengkap, dan kembali ke 0 bila semuanya sudah terjawab.
+ */
+export function initialQuestionIndex(questions, answers) {
+  const hasProgress = questions.some((question) => isAnswered(question, answers?.[question.id]));
+  if (!hasProgress) return 0;
+  const firstOpen = questions.findIndex((question) => !isAnswered(question, answers?.[question.id]));
+  return firstOpen === -1 ? 0 : firstOpen;
+}
+
+export function incompleteMessage(numbers) {
+  const shown = numbers.slice(0, 6).join(", ");
+  const more = numbers.length > 6 ? ` dan ${numbers.length - 6} lainnya` : "";
+  return `Belum bisa selesai: soal nomor ${shown}${more} belum dijawab lengkap.`;
+}
+
 export function summarize(questions, answers, marked = []) {
   const flagged = new Set(marked);
   let answered = 0;
   let flaggedCount = 0;
   questions.forEach((question, index) => {
-    if (hasAnswer(answers[question.id], question.type)) answered += 1;
+    if (isAnswered(question, answers[question.id])) answered += 1;
     if (flagged.has(index)) flaggedCount += 1;
   });
   return { total: questions.length, answered, unanswered: questions.length - answered, flagged: flaggedCount };
@@ -115,7 +151,7 @@ export function summarize(questions, answers, marked = []) {
 export function questionStatus(index, question, answers, marked, currentIndex) {
   if (index === currentIndex) return "current";
   if (marked.includes(index)) return "flagged";
-  return hasAnswer(answers[question.id], question.type) ? "answered" : "empty";
+  return isAnswered(question, answers[question.id]) ? "answered" : "empty";
 }
 
 export function remainingFrom(deadlineMs, now = Date.now()) {

@@ -76,7 +76,7 @@ function ResumeCard({ attempt }) {
       <p className="mt-0.5 text-base font-extrabold">
         {title} · {typeLabel}
       </p>
-      <Link href={attemptHref(attempt)} className="mt-3 inline-block rounded-full bg-white px-4 py-2 text-sm font-bold text-indigo-700">
+      <Link href={attemptHref(attempt)} className="mt-3 inline-block rounded-full bg-white px-4 py-2 text-sm font-bold text-indigo-700 dark:text-white">
         Lanjut
       </Link>
     </section>

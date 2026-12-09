@@ -159,3 +159,22 @@ html.dark :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).
 html.dark :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).hover\:bg-red-100:hover { background-color: #3a1d26; }
 html.dark :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).hover\:bg-rose-50:hover { background-color: #2c1620; }
 html.dark :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).focus\:ring-red-200:focus { --tw-ring-color: #5c2840; }
+
+/* ---------------------------------------------------------------------------
+   Mobile app (/m) dark mode: colored chips, notices, selected options and
+   review boxes keep their light tinted backgrounds, so ALL text inside them
+   must stay dark (dark yellow / dark red / dark green / dark slate).
+   Game scopes keep their own curated palettes and are excluded.
+--------------------------------------------------------------------------- */
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).bg-amber-50 { background-color: #fffbeb; color: #92400e; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).bg-amber-100 { background-color: #fef3c7; color: #92400e; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).bg-emerald-50 { background-color: #ecfdf5; color: #065f46; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).bg-emerald-100 { background-color: #d1fae5; color: #065f46; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).bg-rose-50 { background-color: #fff1f2; color: #991b1b; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).bg-rose-100 { background-color: #ffe4e6; color: #991b1b; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).bg-indigo-50 { background-color: #eef2ff; color: #1e1b4b; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-amber-50, .bg-amber-100, .bg-emerald-50, .bg-emerald-100, .bg-rose-50, .bg-rose-100, .bg-indigo-50) :is(.text-slate-400, .text-slate-500, .text-slate-600, .text-slate-700, .text-slate-800, .text-slate-900) { color: #334155; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-amber-50, .bg-amber-100) :is(.text-amber-600, .text-amber-700, .text-amber-800, .text-amber-900) { color: #92400e; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-emerald-50, .bg-emerald-100) :is(.text-emerald-600, .text-emerald-700, .text-green-600, .text-green-700, .text-green-800) { color: #065f46; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-rose-50, .bg-rose-100) :is(.text-rose-600, .text-rose-700, .text-rose-800, .text-red-600, .text-red-700, .text-red-800) { color: #991b1b; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-rose-50, .bg-rose-100) :is(.text-emerald-600, .text-emerald-700) { color: #065f46; }

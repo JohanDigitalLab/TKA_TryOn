@@ -8,6 +8,8 @@ import { formatTime } from "@/lib/student/exam.js";
 import { getSubjectSessionConflict } from "@/lib/student/subject-session";
 import { useBackNavigationLock } from "@/lib/use-back-navigation-lock";
 import {
+  incompleteMessage,
+  initialQuestionIndex,
   isStrictMode,
   nextAnswer,
   normalizeAttempt,
@@ -17,6 +19,7 @@ import {
   summarize,
   timerTone,
   toMobileExamHref,
+  unansweredNumbers,
 } from "@/lib/m/cbt.mjs";
 import { onBackButton, setExamSecure } from "@/lib/m/native";
 import { lockOnServer } from "@/lib/m/exam-lock";
@@ -66,6 +69,7 @@ function ExamContent() {
   const [sheet, setSheet] = useState(null);
   const [toast, setToast] = useState("");
   const deadline = useRef(null);
+  const answersRef = useRef({});
   const pending = useRef(new Map());
   const finishing = useRef(false);
   const examRef = useRef(null);
@@ -81,6 +85,15 @@ function ExamContent() {
   const finish = useCallback(async (reason) => {
     const current = examRef.current;
     if (finishing.current || !current) return;
+    // Gerbang manual: semua soal harus terjawab lengkap (PGK_KATEGORI = semua pernyataan terisi).
+    if (reason === "manual") {
+      const numbers = unansweredNumbers(current.questions, answersRef.current);
+      if (numbers.length) {
+        setSheet(null);
+        setToast(incompleteMessage(numbers));
+        return;
+      }
+    }
     finishing.current = true;
     lastReason.current = reason;
     setSheet(null);
@@ -118,6 +131,18 @@ function ExamContent() {
   useEffect(() => {
     let active = true;
     async function load() {
+      // Rute sama dengan query berbeda (attempt baru/resume) tidak me-remount komponen;
+      // reset state sesi agar tidak mewarisi posisi/percobaan sebelumnya.
+      setIndex(0);
+      setMarked([]);
+      setSheet(null);
+      setToast("");
+      setResult(null);
+      setRemaining(null);
+      deadline.current = null;
+      finishing.current = false;
+      pending.current = new Map();
+      lastReason.current = "manual";
       try {
         if (!attemptId && !assignmentId) throw new Error("Sesi ujian tidak ditemukan.");
         const { data, error: rpcError } = attemptId
@@ -134,7 +159,10 @@ function ExamContent() {
         const normalized = normalizeAttempt(data);
         examRef.current = normalized;
         setExam(normalized);
+        answersRef.current = normalized.answers;
         setAnswers(normalized.answers);
+        // Mulai dari soal pertama; resume: lompat ke soal pertama yang belum terjawab lengkap.
+        setIndex(initialQuestionIndex(normalized.questions, normalized.answers));
         if (normalized.remainingSeconds !== null) {
           deadline.current = Date.now() + normalized.remainingSeconds * 1000;
           setRemaining(normalized.remainingSeconds);
@@ -209,10 +237,13 @@ function ExamContent() {
   }, [toast]);
 
   function choose(choice) {
-    if (phase !== "running" || !exam) return;
+    // Izinkan mengoreksi jawaban di fase apa pun kecuali sedang/berhasil terkirim,
+    // agar percobaan kirim yang gagal (submit-error) tidak membekukan layar.
+    if (!exam || phase === "loading" || phase === "submitting" || phase === "done" || phase === "locked") return;
     const question = exam.questions[index];
     const previous = answers[question.id];
     const next = nextAnswer(question, previous, choice);
+    answersRef.current = { ...answersRef.current, [question.id]: next };
     setAnswers((current) => ({ ...current, [question.id]: next }));
     const number = index + 1;
     const run = (pending.current.get(question.id) || Promise.resolve())
@@ -226,7 +257,11 @@ function ExamContent() {
       })
       .catch((caught) => {
         // Kembalikan hanya bila belum diganti jawaban yang lebih baru.
-        setAnswers((current) => (current[question.id] === next ? { ...current, [question.id]: previous } : current));
+        setAnswers((current) => {
+          if (current[question.id] !== next) return current;
+          answersRef.current = { ...answersRef.current, [question.id]: previous };
+          return { ...current, [question.id]: previous };
+        });
         setToast(`Jawaban nomor ${number} belum tersimpan: ${caught?.message || "periksa koneksi"}. Pilih ulang.`);
       });
     pending.current.set(question.id, run);
@@ -305,6 +340,17 @@ function ExamContent() {
   const isMarked = marked.includes(index);
   const busy = phase === "submitting";
 
+  // PGK_KATEGORI baru dihitung terjawab bila semua pernyataan diisi; kirim diblokir dengan toast bila ada yang kosong.
+  function openSubmitSheet() {
+    const numbers = unansweredNumbers(exam.questions, answers);
+    if (numbers.length) {
+      setSheet(null);
+      setToast(incompleteMessage(numbers));
+      return;
+    }
+    setSheet("submit");
+  }
+
   return (
     <div className="relative flex min-h-0 flex-1 flex-col">
       <header className="shrink-0 space-y-2 border-b border-slate-200 bg-white px-4 pb-2 pt-[max(env(safe-area-inset-top),10px)]">
@@ -351,14 +397,14 @@ function ExamContent() {
             type="button"
             disabled={index === 0 || busy}
             onClick={() => setIndex((value) => value - 1)}
-            className="min-h-12 flex-1 rounded-full border-2 border-indigo-600 text-sm font-bold text-indigo-600 disabled:opacity-40"
+            className="min-h-12 flex-1 rounded-full border-2 border-indigo-600 text-sm font-bold text-indigo-600 disabled:opacity-40 dark:bg-indigo-600 dark:text-white"
           >
             ‹ Sebelum
           </button>
           <button
             type="button"
             disabled={busy}
-            onClick={() => (last ? setSheet("submit") : setIndex((value) => value + 1))}
+            onClick={() => (last ? openSubmitSheet() : setIndex((value) => value + 1))}
             className="min-h-12 flex-1 rounded-full bg-indigo-600 text-sm font-bold text-white disabled:opacity-60"
           >
             {last ? "Selesai" : "Lanjut ›"}
@@ -395,7 +441,7 @@ function ExamContent() {
               </button>
             ))}
           </div>
-          <button type="button" onClick={() => setSheet("submit")} className="w-full rounded-full bg-indigo-600 px-5 py-3 text-sm font-bold text-white">
+          <button type="button" onClick={openSubmitSheet} className="w-full rounded-full bg-indigo-600 px-5 py-3 text-sm font-bold text-white">
             Selesai &amp; Kirim
           </button>
         </Sheet>
@@ -426,11 +472,16 @@ function ExamContent() {
       )}
 
       {phase === "submit-error" && (
-        <Sheet title="Jawaban belum terkirim" onClose={() => {}}>
+        <Sheet title="Jawaban belum terkirim" onClose={() => { setPhase("running"); setToast(""); }}>
           <Notice tone="error">{toast || "Periksa koneksi internet, lalu coba lagi."}</Notice>
-          <button type="button" onClick={() => void finish(lastReason.current)} className="w-full rounded-full bg-indigo-600 px-5 py-3 text-sm font-bold text-white">
-            Coba kirim lagi
-          </button>
+          <div className="flex gap-2">
+            <button type="button" onClick={() => { setPhase("running"); setToast(""); }} className="min-h-12 flex-1 rounded-full border-2 border-indigo-600 text-sm font-bold text-indigo-600">
+              Periksa jawaban
+            </button>
+            <button type="button" onClick={() => void finish(lastReason.current)} className="min-h-12 flex-1 rounded-full bg-indigo-600 text-sm font-bold text-white">
+              Coba kirim lagi
+            </button>
+          </div>
         </Sheet>
       )}
 
