@@ -33,6 +33,7 @@ import {
 } from "@/components/student/fightboss/BossFightQuestions";
 import { IslandNavigation, TopicMap } from "./IslandMap";
 import useMapAdventure from "./useMapAdventure";
+import { useBackNavigationLock } from "@/lib/use-back-navigation-lock";
 import RecoverySettings from "./RecoverySettings";
 import { useTheme } from "@/components/theme-provider";
 import useQuizPersistence from "./useQuizPersistence";
@@ -800,6 +801,16 @@ export default function MapAdventure() {
   const { selection, setSelection } = game;
   const [bag, setBag] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [backToast, setBackToast] = useState("");
+  const backToastTimerRef = useRef(null);
+  function showBackToast(message) {
+    setBackToast(message);
+    if (backToastTimerRef.current) clearTimeout(backToastTimerRef.current);
+    backToastTimerRef.current = setTimeout(() => setBackToast(""), 3500);
+  }
+  useEffect(() => () => {
+    if (backToastTimerRef.current) clearTimeout(backToastTimerRef.current);
+  }, []);
   const mapView = useRef(null);
   const [floatingTop, setFloatingTop] = useState(null);
   const state = game.state;
@@ -810,6 +821,14 @@ export default function MapAdventure() {
     (n) => n.id === selection?.node && n.theme_id === island?.id,
   );
   const topics = state?.nodes.filter((n) => n.theme_id === island?.id) || [];
+  useBackNavigationLock(
+    Boolean(node || game.quizOpen || game.material || game.chest),
+    {
+      lockKey: "mapadventure",
+      onBlocked: () => showBackToast("Tutup peta aktif sebelum kembali."),
+      beforeUnloadMessage: "Aktivitas node masih berlangsung.",
+    },
+  );
   useEffect(() => {
     const element = mapView.current;
     if (!element) return;
@@ -1172,6 +1191,17 @@ export default function MapAdventure() {
             </Modal>
           )}
           <Feedback game={game} onSettings={() => { game.closeFeedback(); setSettingsOpen(true); }} />
+          {backToast && (
+            <div
+              role="status"
+              aria-live="polite"
+              className="pointer-events-none fixed inset-x-0 bottom-6 z-[80] flex justify-center px-4"
+            >
+              <div className="rounded-2xl border border-amber-200 bg-white/95 px-5 py-3 text-center text-sm font-bold text-amber-800 shadow-xl backdrop-blur-sm dark:border-amber-700 dark:bg-slate-900/95 dark:text-amber-200">
+                {backToast}
+              </div>
+            </div>
+          )}
           {state && game.busy && (
             <div
               role="status"

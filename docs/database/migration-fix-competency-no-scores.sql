@@ -1,5 +1,6 @@
 -- Manual upgrade as postgres after create, recalc, and initialize migrations.
 -- Definitions only: no backfill, no classifier or public student wrapper changes.
+-- public.recalc_school_competency is maintained in migration-managed-submit-competency.sql.
 BEGIN;
 
 CREATE OR REPLACE FUNCTION private.generate_student_competency(p_user_id uuid, p_subject text)
@@ -275,116 +276,12 @@ BEGIN
 END;
 $$;
 
-CREATE OR REPLACE FUNCTION public.recalc_school_competency(
-  p_school_uid uuid,
-  p_exam_attempt_uid uuid
-)
-RETURNS void
-LANGUAGE plpgsql
-SECURITY DEFINER
-SET search_path = pg_catalog
-AS $$
-DECLARE
-  v_actor uuid := auth.uid();
-  v_attempt record;
-  v_subject text;
-  v_has_rows boolean;
-BEGIN
-  IF p_school_uid IS NULL OR p_exam_attempt_uid IS NULL THEN
-    RAISE EXCEPTION 'p_school_uid dan p_exam_attempt_uid wajib diisi.' USING ERRCODE = '22023';
-  END IF;
-  IF v_actor IS NULL THEN
-    RAISE EXCEPTION 'Silakan login terlebih dahulu.' USING ERRCODE = '42501';
-  END IF;
-
-  -- Aktor harus anggota aktif sekolah (role apa pun, termasuk siswa yang
-  -- tryout-nya baru disubmit) atau super admin. Fungsi ini hanya menulis
-  -- agregat turunan dari data sekolahnya sendiri.
-  PERFORM private.school_require(p_school_uid);
-
-  SELECT ea.user_id, ea.attempt_status, p.school_id
-  INTO v_attempt
-  FROM public.exam_attempts ea
-  JOIN public.profiles p ON p.id = ea.user_id
-  WHERE ea.id = p_exam_attempt_uid;
-
-  IF NOT FOUND THEN
-    RAISE EXCEPTION 'Sesi ujian tidak ditemukan.' USING ERRCODE = 'P0002';
-  END IF;
-  IF v_attempt.attempt_status <> 'SUBMITTED' THEN
-    RAISE EXCEPTION 'Kompetensi hanya dapat dihitung ulang untuk sesi yang sudah disubmit.';
-  END IF;
-  IF v_attempt.school_id IS DISTINCT FROM p_school_uid THEN
-    RAISE EXCEPTION 'Sesi ujian bukan milik siswa sekolah ini.' USING ERRCODE = '42501';
-  END IF;
-
-  PERFORM pg_advisory_xact_lock(
-    hashtextextended('school_competency:recalc:' || p_school_uid::text, 0)
-  );
-
-  SELECT EXISTS (
-    SELECT 1 FROM public.school_competency WHERE school_id = p_school_uid
-  )
-  INTO v_has_rows;
-
-  IF NOT v_has_rows THEN
-    -- Generate penuh per subject yang muncul di attempt ini.
-    FOR v_subject IN
-      SELECT DISTINCT q.subject_code
-      FROM public.exam_attempt_questions eaq
-      JOIN public.questions q ON q.id = eaq.question_id
-      WHERE eaq.attempt_id = p_exam_attempt_uid
-        AND q.subject_code IS NOT NULL
-    LOOP
-      PERFORM public.generate_school_competency(p_school_uid, v_subject);
-    END LOOP;
-    RETURN;
-  END IF;
-
-  -- Hitung ulang penuh (idempoten) dari student_competency siswa sekolah ini:
-  -- total siswa, siswa berskor non-NULL (termasuk 0), rata-rata skor valid, lalu level kompetensi.
-  INSERT INTO public.school_competency (
-    school_id, subject_name, theme, topic, no_of_students,
-    no_of_valid_scores, average_score, competency_level
-  )
-  SELECT
-    p_school_uid,
-    stats.subject,
-    stats.theme,
-    stats.topic,
-    stats.students,
-    stats.valid_scores,
-    stats.average_score,
-    public.get_competency_level(stats.average_score)
-  FROM (
-    SELECT
-      sc.subject AS subject,
-      sc.theme,
-      sc.topic,
-      count(DISTINCT sc.user_id)::integer AS students,
-      count(DISTINCT sc.user_id) FILTER (WHERE sc.score IS NOT NULL)::integer AS valid_scores,
-      avg(sc.score) FILTER (WHERE sc.score IS NOT NULL) AS average_score
-    FROM public.student_competency sc
-    JOIN public.profiles p ON p.id = sc.user_id AND p.school_id = p_school_uid
-    GROUP BY sc.subject, sc.theme, sc.topic
-  ) stats
-  ON CONFLICT (school_id, subject_name, theme, topic) DO UPDATE
-  SET
-    no_of_students = EXCLUDED.no_of_students,
-    no_of_valid_scores = EXCLUDED.no_of_valid_scores,
-    average_score = EXCLUDED.average_score,
-    competency_level = EXCLUDED.competency_level;
-END;
-$$;
-
 ALTER FUNCTION private.generate_student_competency(uuid, text) OWNER TO postgres;
 REVOKE ALL ON FUNCTION private.generate_student_competency(uuid, text) FROM PUBLIC, anon, authenticated, service_role;
 REVOKE ALL ON FUNCTION public.generate_school_competency(uuid, text) FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.generate_school_competency(uuid, text) TO authenticated;
 REVOKE ALL ON FUNCTION public.recalc_student_competency(uuid, uuid) FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.recalc_student_competency(uuid, uuid) TO authenticated;
-REVOKE ALL ON FUNCTION public.recalc_school_competency(uuid, uuid) FROM PUBLIC, anon;
-GRANT EXECUTE ON FUNCTION public.recalc_school_competency(uuid, uuid) TO authenticated;
 
 NOTIFY pgrst, 'reload schema';
 COMMIT;

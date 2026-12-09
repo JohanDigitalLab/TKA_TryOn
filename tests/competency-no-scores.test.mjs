@@ -7,6 +7,7 @@ const create = read('migration-create-competency-tables.sql');
 const init = read('migration-initialize-student-competency.sql');
 const recalc = read('migration-recalc-competency.sql');
 const upgrade = read('migration-fix-competency-no-scores.sql');
+const managed = read('migration-managed-submit-competency.sql');
 const definition = (sql, name) => {
   const start = sql.indexOf(`CREATE OR REPLACE FUNCTION ${name}(`);
   assert.ok(start >= 0, name);
@@ -23,7 +24,7 @@ for (const [name, sql] of [['create', create], ['initialize', init], ['recalc', 
   });
 }
 
-for (const [name, sql, alias] of [['generator', create, 's'], ['recalc', recalc, 'sc'], ['upgrade', upgrade, 's'], ['upgrade recalc', upgrade, 'sc']]) {
+for (const [name, sql, alias] of [['generator', create, 's'], ['recalc', recalc, 'sc'], ['upgrade', upgrade, 's'], ['managed generator', managed, 's'], ['managed recalc', managed, 'sc']]) {
   test(`${name}: school includes real zero, excludes NULL, and classifies nullable average`, () => {
     assert.ok(sql.includes(`FILTER (WHERE ${alias}.score IS NOT NULL)`));
     assert.ok(sql.includes(`avg(${alias}.score) FILTER (WHERE ${alias}.score IS NOT NULL)`));
@@ -39,11 +40,13 @@ test('classifier keeps zero KURANG and NULL NA in both definitions', () => {
   }
 });
 
-test('upgrade definitions exactly match canonical generator/recalc and retain private ACL', () => {
-  for (const [sql, name] of [[init, 'private.generate_student_competency'], [create, 'public.generate_school_competency'], [recalc, 'public.recalc_student_competency'], [recalc, 'public.recalc_school_competency']]) {
+test('upgrade definitions match canonical generator/recalc without duplicating recalc_school_competency', () => {
+  for (const [sql, name] of [[init, 'private.generate_student_competency'], [create, 'public.generate_school_competency'], [recalc, 'public.recalc_student_competency']]) {
     assert.equal(definition(upgrade, name), definition(sql, name));
   }
-  assert.doesNotMatch(upgrade, /CREATE OR REPLACE FUNCTION public\.(generate_student_competency|get_competency_level)/);
+  assert.doesNotMatch(upgrade, /CREATE OR REPLACE FUNCTION public\.(generate_student_competency|get_competency_level|recalc_school_competency)/);
+  assert.match(managed, /CREATE OR REPLACE FUNCTION public\.recalc_school_competency\(/);
+  assert.match(managed, /p\.is_managed IS TRUE/);
   assert.match(upgrade, /REVOKE ALL ON FUNCTION private\.generate_student_competency\(uuid, text\) FROM PUBLIC, anon, authenticated, service_role/);
   assert.ok(upgrade.includes('BEGIN;') && upgrade.trimEnd().endsWith('COMMIT;'));
   assert.match(recalc, /\/ NULLIF\(student_competency\.no_of_questions \+ EXCLUDED\.no_of_questions, 0\)/);
