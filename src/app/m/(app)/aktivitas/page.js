@@ -10,9 +10,9 @@ import { Card, Notice, SectionTitle } from "@/components/m/ui";
 
 // Sementara memakai halaman web yang sudah ada; layar mobile native menyusul bertahap.
 const GAMES = [
-  { href: "/m/peta", title: "🗺️ Petualangan Peta", text: "Jelajahi pulau materi.", className: "col-span-2 from-teal-500 to-sky-500" },
-  { href: "/m/sahabat", title: "🐾 Sahabat Virtual", text: "Rawat sahabat belajarmu.", className: "from-pink-500 to-violet-500" },
-  { href: "/m/boss", title: "👹 Boss Fight", text: "Learn. Battle. Level up.", className: "from-amber-500 to-red-600" },
+  { href: "/m/peta", title: "🗺️ Petualangan Peta", text: "Jelajahi pulau materi.", className: "col-span-2 from-[#2563eb] via-[#3b4cca] to-[#5b21b6] shadow-lg shadow-indigo-900/20" },
+  { href: "/m/sahabat", title: "🐾 Sahabat Virtual", text: "Rawat sahabat belajarmu.", className: "from-[#1d8a78] via-[#1b8d63] to-[#15803d] shadow-lg shadow-emerald-950/20" },
+  { href: "/m/boss", title: "👹 Boss Fight", text: "Learn. Battle. Level up.", className: "from-[#f97316] via-[#dc2626] to-[#581c87] shadow-lg shadow-rose-950/25" },
 ];
 
 const STUDY = [

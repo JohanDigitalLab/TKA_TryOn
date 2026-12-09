@@ -1,0 +1,14 @@
+.m-pet-room main {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.m-pet-room > header,
+.m-pet-room main > header {
+  margin-bottom: 24px;
+}
+
+/* Mobile navigation is supplied by the app, not the web dashboard. */
+.m-pet-room nav[aria-label="Breadcrumb"] {
+  display: none;
+}

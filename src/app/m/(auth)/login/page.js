@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Eye, EyeOff } from "lucide-react";
 import { supabase } from "@/lib/supabase";
+import BrandLogo from "@/components/brand-logo";
 
 function errorMessage(error) {
   const message = String(error?.message || "");
@@ -46,9 +47,9 @@ export default function MobileLogin() {
     <main className="min-h-0 flex-1 overflow-y-auto px-6 pb-8 pt-[max(env(safe-area-inset-top),32px)]">
       <div className="mx-auto flex min-h-full max-w-sm flex-col justify-center gap-5">
         <div className="text-center">
-          <p className="text-5xl" aria-hidden="true">🎓</p>
+          <BrandLogo className="mx-auto h-[90px] w-[90px]" priority />
           <h1 className="mt-2 text-2xl font-extrabold">TKA TryOut</h1>
-          <p className="mt-1 text-sm text-slate-500">Latihan &amp; simulasi Tes Kemampuan Akademik</p>
+          <p className="mt-1 text-sm text-slate-500">by TemanSiswa.Com</p>
         </div>
 
         <form onSubmit={submit} className="space-y-3">
