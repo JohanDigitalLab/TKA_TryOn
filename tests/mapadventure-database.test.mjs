@@ -993,6 +993,63 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     }
     await db.exec('ROLLBACK'); isolated=false;
   });
+  await t.test('managed submit reproduces school ACL failure and repairs only own submitted aggregate',async()=>{
+    await db.exec('BEGIN'); isolated=true;
+    const install = async name => db.exec((await sql(name)).replace(/^BEGIN;$/m,'').replace(/^COMMIT;$/m,''));
+    await db.exec(`CREATE ROLE service_role;
+      ALTER TABLE profiles ADD COLUMN school_id uuid, ADD COLUMN is_managed boolean DEFAULT false;
+      CREATE TABLE schools(id uuid PRIMARY KEY,status text);
+      CREATE TABLE school_memberships(school_id uuid,user_id uuid,status text,role text);
+      CREATE FUNCTION private.is_super_admin() RETURNS boolean LANGUAGE sql AS $$ SELECT false $$;
+      INSERT INTO schools VALUES('${other}','active');
+      UPDATE profiles SET school_id='${other}',is_managed=true WHERE id='${uid}';`);
+    const onboarding=await sql('migration-stage-4-school-onboarding.sql');
+    for(const name of ['school_actor','school_require']) {
+      const begin=onboarding.indexOf(`CREATE OR REPLACE FUNCTION private.${name}(`);
+      await db.exec(onboarding.slice(begin,onboarding.indexOf('END $$;',begin)+7));
+    }
+    await install('migration-create-competency-tables.sql');
+    await install('migration-initialize-student-competency.sql');
+    await install('migration-recalc-competency.sql');
+    await install('migration-mapadventure-local-answers.sql');
+    await db.exec("UPDATE settings SET value='1' WHERE name='AUTO_CALC_COMPETENCY'");
+    const s=await start(nodeId,'practice');
+    const payload={attempt_id:s.attempt_id,answers:s.questions.map(q=>({question_id:q.id,answer_payload:good(q)}))};
+    await db.exec('SET ROLE authenticated');
+    await assert.rejects(rpc('submit',payload),e=>e.code==='42501' && /School access denied/.test(e.message));
+    await db.exec('RESET ROLE');
+    assert.equal((await rows('SELECT attempt_status FROM exam_attempts WHERE id=$1',[s.attempt_id]))[0].attempt_status,'IN_PROGRESS');
+    await install('migration-managed-submit-competency.sql'); await install('migration-managed-submit-competency.sql');
+    await db.exec('SET ROLE authenticated');
+    await db.exec('SAVEPOINT acl');
+    await assert.rejects(db.query('SELECT private.generate_school_competency($1,$2)',[other,'mat-sd']),/permission denied/);
+    await db.exec('ROLLBACK TO SAVEPOINT acl');
+    await assert.rejects(db.query('SELECT public.generate_school_competency($1,$2)',[other,'mat-sd']),/School access denied/);
+    await db.exec('ROLLBACK TO SAVEPOINT acl');
+    await db.exec('RESET ROLE');
+    for (const change of ["UPDATE schools SET status='inactive'", "UPDATE profiles SET account_status='inactive' WHERE is_managed", "UPDATE profiles SET is_managed=false WHERE is_managed"]) {
+      await db.exec('SAVEPOINT denied'); await db.exec(change); await db.exec('SET ROLE authenticated');
+      await assert.rejects(rpc('submit',payload),e=>e.code==='42501');
+      await db.exec('ROLLBACK TO SAVEPOINT denied');
+    }
+    await db.exec('SET ROLE authenticated');
+    const result=await rpc('submit',payload);
+    assert.equal(result.result.passed,true);
+    assert.deepEqual((await rpc('submit',payload)).result,result.result);
+    await db.exec('RESET ROLE');
+    assert.ok(await count('school_competency')>0);
+    const replay=await start(nodeId,'practice');
+    await db.exec('SET ROLE authenticated');
+    await rpc('submit',{attempt_id:replay.attempt_id,answers:replay.questions.map(q=>({question_id:q.id,answer_payload:good(q)}))});
+    await db.exec('RESET ROLE');
+    assert.equal((await rows('SELECT gamification_counter FROM profiles WHERE id=$1',[uid]))[0].gamification_counter>0,true);
+    await user(other); await db.exec('SET ROLE authenticated');
+    await db.exec('SAVEPOINT acl');
+    await assert.rejects(db.query('SELECT public.recalc_school_competency($1,$2)',[other,s.attempt_id]),/School access denied/);
+    await db.exec('ROLLBACK TO SAVEPOINT acl');
+    await db.exec('RESET ROLE'); await user(uid);
+    await db.exec('ROLLBACK'); isolated=false;
+  });
   await t.test('local-answers upgrade projects frozen questions, merges batch submit with server authority, and is repeatable',async()=>{
     await db.exec('BEGIN'); isolated=true;
     const upgrade=async()=>{
