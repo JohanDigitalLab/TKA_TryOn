@@ -178,3 +178,8 @@ html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-sco
 html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-emerald-50, .bg-emerald-100) :is(.text-emerald-600, .text-emerald-700, .text-green-600, .text-green-700, .text-green-800) { color: #065f46; }
 html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-rose-50, .bg-rose-100) :is(.text-rose-600, .text-rose-700, .text-rose-800, .text-red-600, .text-red-700, .text-red-800) { color: #991b1b; }
 html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *):is(.bg-rose-50, .bg-rose-100) :is(.text-emerald-600, .text-emerald-700) { color: #065f46; }
+
+/* Notifikasi Sahabat Virtual di Beranda: kartu besar, jadi mode gelapnya redup (teks terang di atas tint gelap). */
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).m-pet-alert.bg-rose-50 { background-color: #2c1620; border-color: #5c2840; color: #fca5a5; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).m-pet-alert.bg-amber-50 { background-color: #2a2412; border-color: #57471f; color: #fcd34d; }
+html.dark .m-app :not(:is(.fightboss-scope, .virtualpet-scope, .mapadventure-scope) *).m-pet-alert:is(.bg-amber-50, .bg-rose-50) .text-slate-600 { color: #a9b7c9; }
