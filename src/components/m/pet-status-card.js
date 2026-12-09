@@ -15,7 +15,7 @@ export default function PetStatusCard() {
     <Link
       href="/m/sahabat"
       aria-label={`${pet.name}: ${meta.label}`}
-      className={`flex items-center gap-3 rounded-3xl border p-3.5 ${fainted || pet.status === "sick" ? "border-rose-200 bg-rose-50" : "border-amber-200 bg-amber-50"}`}
+      className={`m-pet-alert flex items-center gap-3 rounded-3xl border p-3.5 ${fainted || pet.status === "sick" ? "border-rose-200 bg-rose-50" : "border-amber-200 bg-amber-50"}`}
     >
       <span className="size-12 shrink-0"><PetIllustration species={pet.species} status={fainted ? "fainted" : pet.status} small /></span>
       <span className="min-w-0 flex-1">

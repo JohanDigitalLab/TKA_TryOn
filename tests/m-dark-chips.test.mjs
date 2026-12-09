@@ -6,6 +6,7 @@ const css = readFileSync(new URL("../src/app/globals.css", import.meta.url), "ut
 const layout = readFileSync(new URL("../src/app/m/layout.js", import.meta.url), "utf8");
 const review = readFileSync(new URL("../src/app/m/(app)/pembahasan/page.js", import.meta.url), "utf8");
 const exam = readFileSync(new URL("../src/app/m/(exam)/ujian/page.js", import.meta.url), "utf8");
+const petCard = readFileSync(new URL("../src/components/m/pet-status-card.js", import.meta.url), "utf8");
 
 test("kerangka /m menandai akarnya dengan kelas m-app", () => {
   assert.match(layout, /className="m-app /);
@@ -52,4 +53,11 @@ test("aturan mobile tidak menimpa scope gamifikasi (palette gelap kurasi sendiri
   for (const line of mobileRules) {
     assert.match(line, /:not\(:is\(\.fightboss-scope, \.virtualpet-scope, \.mapadventure-scope\)/);
   }
+});
+
+test("mode gelap mobile: kartu notifikasi Sahabat dibuat redup (tint gelap, teks terang)", () => {
+  assert.match(petCard, /className=\{`m-pet-alert /);
+  assert.match(css, /\.m-pet-alert\.bg-rose-50 \{ background-color: #2c1620/);
+  assert.match(css, /\.m-pet-alert\.bg-amber-50 \{ background-color: #2a2412/);
+  assert.match(css, /\.m-pet-alert:is\(\.bg-amber-50, \.bg-rose-50\) \.text-slate-600 \{ color: #a9b7c9/);
 });
