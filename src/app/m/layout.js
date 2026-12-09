@@ -10,7 +10,7 @@ export const viewport = {
 
 export default function MobileLayout({ children }) {
   return (
-    <div className="fixed inset-0 z-40 flex flex-col overflow-hidden bg-[#F8F7FF] text-slate-900 dark:bg-[#0b1220] dark:text-slate-100">
+    <div className="m-app fixed inset-0 z-40 flex flex-col overflow-hidden bg-[#F8F7FF] text-slate-900 dark:bg-[#0b1220] dark:text-slate-100">
       {children}
     </div>
   );

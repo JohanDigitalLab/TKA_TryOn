@@ -3,6 +3,9 @@ import test from "node:test";
 import {
   MAX_EXITS,
   buildExitEvent,
+  incompleteMessage,
+  initialQuestionIndex,
+  isAnswered,
   isStrictMode,
   isMissingRpc,
   mergeLockResult,
@@ -16,6 +19,7 @@ import {
   summarize,
   timerTone,
   toMobileExamHref,
+  unansweredNumbers,
 } from "../src/lib/m/cbt.mjs";
 
 const raw = {
@@ -68,6 +72,64 @@ test("nextAnswer untuk tiap tipe soal", () => {
   const second = nextAnswer(category, first, { item: 2, category: "Salah" });
   assert.deepEqual(second.category_answers, { 1: "Benar", 2: "Salah" });
   assert.deepEqual(second.option_codes, []);
+});
+
+test("PGK_KATEGORI sebagian terisi dianggap belum dijawab", () => {
+  const exam = normalizeAttempt(raw);
+  const category = exam.questions[2];
+  const partial = { option_codes: [], category_answers: { 1: "Benar" } };
+  assert.equal(isAnswered(category, partial), false);
+  assert.equal(isAnswered(category, nextAnswer(category, partial, { item: 2, category: "Salah" })), true);
+  assert.deepEqual(unansweredNumbers(exam.questions, { ...exam.answers, q3: partial }), [1, 3]);
+});
+
+test("perjalanan selesai: diblokir saat ada yang kosong, terbuka kembali setelah semua terjawab", () => {
+  const exam = normalizeAttempt(raw);
+  const [single, multi, category] = exam.questions;
+  let answers = { ...exam.answers };
+
+  // q2 sudah terisi dari resume; q1 dan q3 kosong -> gerbang menolak.
+  assert.deepEqual(unansweredNumbers(exam.questions, answers), [1, 3]);
+
+  // Jawab sebagian -> masih menolak, menyebut nomor yang kosong.
+  answers = {
+    ...answers,
+    q1: nextAnswer(single, answers.q1, "A"),
+    q3: { option_codes: [], category_answers: { 1: "Benar" } },
+  };
+  assert.deepEqual(unansweredNumbers(exam.questions, answers), [3]);
+
+  // Lengkapi semuanya -> gerbang membuka (tidak ada nomor kosong lagi).
+  answers = {
+    ...answers,
+    q2: nextAnswer(multi, answers.q2, "C"),
+    q3: nextAnswer(category, answers.q3, { item: 2, category: "Salah" }),
+  };
+  assert.deepEqual(unansweredNumbers(exam.questions, answers), []);
+});
+
+test("initialQuestionIndex: sesi baru ke soal pertama, resume ke soal pertama yang belum terjawab", () => {
+  const exam = normalizeAttempt(raw);
+  const kosong = {
+    q1: { option_codes: [], category_answers: {} },
+    q2: { option_codes: [], category_answers: {} },
+    q3: { option_codes: [], category_answers: {} },
+  };
+  assert.equal(initialQuestionIndex(exam.questions, kosong), 0);
+  // Resume: q1 terjawab, q2 dan q3 kosong -> soal pertama yang belum terjawab adalah q2 (indeks 1).
+  assert.equal(initialQuestionIndex(exam.questions, { ...kosong, q1: { option_codes: ["A"], category_answers: {} } }), 1);
+  // Semua terjawab lengkap -> kembali ke soal pertama.
+  const lengkap = {
+    q1: { option_codes: ["A"], category_answers: {} },
+    q2: { option_codes: ["A", "C"], category_answers: {} },
+    q3: { option_codes: [], category_answers: { 1: "Benar", 2: "Salah" } },
+  };
+  assert.equal(initialQuestionIndex(exam.questions, lengkap), 0);
+});
+
+test("incompleteMessage mencantumkan nomor soal yang belum lengkap", () => {
+  assert.equal(incompleteMessage([1, 3]), "Belum bisa selesai: soal nomor 1, 3 belum dijawab lengkap.");
+  assert.match(incompleteMessage(Array.from({ length: 7 }, (_, i) => i + 1)), /dan 1 lainnya/);
 });
 
 test("summarize dan questionStatus", () => {

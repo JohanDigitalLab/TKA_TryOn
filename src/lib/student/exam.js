@@ -67,11 +67,13 @@ export function normalizePayload(payload) {
   };
 }
 
-export function hasAnswer(payload, type) {
+export function hasAnswer(payload, type, totalItems = 0) {
   const answer = normalizePayload(payload);
 
   if (type === "PGK_KATEGORI") {
-    return Object.keys(answer.category_answers).length > 0;
+    const filled = Object.values(answer.category_answers).filter(Boolean).length;
+    const total = Number(totalItems) || 0;
+    return total > 0 ? filled >= total : filled > 0;
   }
 
   return answer.option_codes.length > 0;
