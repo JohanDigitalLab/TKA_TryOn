@@ -54,7 +54,9 @@ export default function useQuizPersistence({ session, run, busy = false, invento
   const [timeouts, setTimeouts] = useState(() => (local && timedStage
     ? (cached?.timeouts || []).filter(id => (session.questions || []).some(item => item.id === id && !item.locked && !item.is_timeout))
     : []));
-  const [started, setStarted] = useState(() => (local ? { ...(cached?.started || {}) } : {}));
+  const [started, setStarted] = useState({});
+  const elapsed = useRef({ ...(cached?.elapsed || {}) });
+  const finalized = useRef(false);
   const [toolUses, setToolUses] = useState(() => (local ? sanitizeToolUsage(cached?.tools) : []));
   const [toolEffects, setToolEffects] = useState(() => (local ? sanitizeToolEffects(cached?.effects) : {}));
   const [toolPending, setToolPending] = useState(false);
@@ -74,15 +76,11 @@ export default function useQuizPersistence({ session, run, busy = false, invento
     const server = local ? (session.questions.find(item => item.id === questionId)?.effects || {}) : (session.effects || {});
     return { ...server, ...(toolEffects[questionId] || {}) };
   }
-  // Deadline slot: otoritas server bila ada; untuk slot yang baru dikunjungi lokal,
-  // jam sisi klien dimulai saat kunjungan pertama (kontrak jawaban lokal).
+  // Design decision: displayed-slot budget, not an absolute wall-clock deadline.
+  // Legacy deadlines cannot describe navigation performed entirely on this client.
   const currentSlotEffects = slot ? slotEffects(slot.id) : {};
-  const slotDeadline = local && timedStage && slot && !slotLocked
-    ? (slot.deadline_at
-      ? Date.parse(slot.deadline_at) + (currentSlotEffects.frozen && !slot.effects?.frozen ? 30_000 : 0)
-      : started[slot.id]
-        ? started[slot.id] + slotSeconds(slot, currentSlotEffects) * 1000
-        : null)
+  const slotDeadline = local && timedStage && slot && !slotLocked && started[slot.id]
+    ? started[slot.id] + Math.max(0, slotSeconds(slot, currentSlotEffects) * 1000 - (elapsed.current[slot.id] || 0))
     : null;
   const view = local ? {
     ...session,
@@ -115,10 +113,10 @@ export default function useQuizPersistence({ session, run, busy = false, invento
     const current = latest.current;
     const next = {
       answers: current.answers, timeouts: current.timeouts,
-      started: current.started, cursor: current.cursor,
+      started: current.started, elapsed: elapsed.current, cursor: current.cursor,
       tools: current.tools, effects: current.effects, ...overrides,
     };
-    saveDrafts(current.session.attempt_id, next);
+    if (!finalized.current) saveDrafts(current.session.attempt_id, next);
     return next;
   }
   function markTimedOut(questionId) {
@@ -142,16 +140,31 @@ export default function useQuizPersistence({ session, run, busy = false, invento
   const readOnly = timedStage
     ? (local ? (!!feedback || (clock.timed && clock.seconds === 0)) : (!!session.feedback || (clock.timed && clock.seconds === 0)))
     : false;
-  // Jam slot sidequest dimulai pada kunjungan pertama slot yang belum punya deadline server.
+  // Pause on navigation/unmount; resume only when the question is displayed again.
+  // Checkpoint preserves active time across refresh without charging closed-popup time.
+  const slotId = slot?.id;
   useEffect(() => {
-    if (!local || !timedStage || !slot || slotLocked || slot.deadline_at || started[slot.id]) return;
-    const next = { ...started, [slot.id]: Date.now() };
-    setStarted(next);
-    persist({ started: next });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [local, session.stage, session.attempt_id, slot, slotLocked, started]);
-  // Pemakaian tool lokal: RPC use_tool kini proyeksi read-only (kecuali deadline
-  // freezetime yang tetap otoritatif server); stok dikurangi server hanya saat submit.
+    if (!local || !timedStage || !slotId || slotLocked) {
+      setStarted({});
+      return;
+    }
+    const began = Date.now();
+    setStarted({ [slotId]: began });
+    const checkpoint = () => persist({ elapsed: {
+      ...elapsed.current, [slotId]: (elapsed.current[slotId] || 0) + Math.max(0, Date.now() - began),
+    } });
+    const interval = setInterval(checkpoint, 1000);
+    return () => {
+      clearInterval(interval);
+      elapsed.current = { ...elapsed.current, [slotId]: (elapsed.current[slotId] || 0) + Math.max(0, Date.now() - began) };
+      // Cleanup runs before the latest-state effect. Preserve the timeout/draft
+      // just written by this transition rather than overwriting it with old refs.
+      if (!finalized.current) saveDrafts(session.attempt_id, {
+        ...(loadDrafts(session.attempt_id) || {}), elapsed: elapsed.current,
+      });
+    };
+  }, [local, timedStage, session.attempt_id, slotId, slotLocked]);
+  // Tool lokal memakai budget slot; server memvalidasi efek dan stok saat submit.
   function scrubEliminatedDraft(item, currentAnswers, questionId, eliminated) {
     if (!Array.isArray(eliminated) || !eliminated.length) return currentAnswers;
     const existing = currentAnswers[questionId];
@@ -179,7 +192,7 @@ export default function useQuizPersistence({ session, run, busy = false, invento
     if (!current.local || !questionId || navigationLock.current) return null;
     if (current.tools.some(use => use.question_id === questionId && use.tool === toolId)) return null;
     const item = (current.session.questions || []).find(entry => entry.id === questionId);
-    if (!item || item.locked === true || item.is_timeout === true) return null;
+    if (!item || current.readOnly || current.timeouts.includes(questionId) || item.locked === true || item.is_timeout === true) return null;
     const localEffect = computeLocalToolEffect(toolId, item, current.session.stage);
     if (localEffect) {
       const nextTools = [...current.tools, { question_id: questionId, tool: toolId }];
@@ -328,7 +341,7 @@ export default function useQuizPersistence({ session, run, busy = false, invento
         navigationLock.current = true; setNavigating(true);
         try {
           const batch = questions
-            .filter(item => Object.keys(stored[item.id] || {}).length > 0)
+            .filter(item => !expired.includes(item.id) && item.locked !== true && item.is_timeout !== true && Object.keys(stored[item.id] || {}).length > 0)
             .map(item => ({ question_id: item.id, answer_payload: buildAnswer(item, stored[item.id], slotEffects(item.id)) }));
           const timeoutIds = questions
             .filter(item => expired.includes(item.id) && item.locked !== true && item.is_timeout !== true)
@@ -346,6 +359,7 @@ export default function useQuizPersistence({ session, run, busy = false, invento
           });
           if (saved?.result) {
             // Finalisasi server terkonfirmasi: hasil ditampilkan oleh useMapAdventure.
+            finalized.current = true;
             clearDrafts(current.attempt_id);
             setStatus("");
           } else if (saved) {

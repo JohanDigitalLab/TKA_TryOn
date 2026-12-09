@@ -33,6 +33,7 @@ import {
 } from "@/components/student/fightboss/BossFightQuestions";
 import { IslandNavigation, TopicMap } from "./IslandMap";
 import useMapAdventure from "./useMapAdventure";
+import RecoverySettings from "./RecoverySettings";
 import { useTheme } from "@/components/theme-provider";
 import useQuizPersistence from "./useQuizPersistence";
 import "./mapadventure.css";
@@ -155,7 +156,7 @@ function Modal({
     </div>
   );
 }
-function Feedback({ game }) {
+function Feedback({ game, onSettings }) {
   const dialog = useRef(null);
   const message = game.quizOpen ? "" : game.error || game.notice;
   useEffect(() => {
@@ -204,6 +205,11 @@ function Feedback({ game }) {
       >
         Mengerti
       </button>
+      {game.error && onSettings && (
+        <button type="button" className="mt-3 block rounded-xl border px-5 py-3 font-bold" onClick={onSettings}>
+          Buka pengaturan
+        </button>
+      )}
     </dialog>
   );
 }
@@ -870,8 +876,7 @@ export default function MapAdventure() {
                 type="button"
                 aria-label="Pengaturan"
                 aria-haspopup="dialog"
-                disabled={!state}
-                onClick={() => setSettingsOpen(true)}
+                onClick={() => { game.closeFeedback(); setSettingsOpen(true); }}
                 className="rounded-xl border border-slate-200 bg-white p-3 transition hover:border-indigo-400 disabled:opacity-40 dark:border-slate-700 dark:bg-slate-900"
               >
                 <Settings size={19} />
@@ -1017,9 +1022,9 @@ export default function MapAdventure() {
                 game={game}
               />
             )}
-          {state && settingsOpen && (
+          {settingsOpen && (
             <Modal title="Pengaturan" onClose={() => setSettingsOpen(false)}>
-              <label className="block text-sm font-bold">
+              {!state ? <RecoverySettings game={game} /> : <label className="block text-sm font-bold">
                 Mata pelajaran
                 <select
                   aria-label="Mata pelajaran"
@@ -1038,7 +1043,7 @@ export default function MapAdventure() {
                     </option>
                   ))}
                 </select>
-              </label>
+              </label>}
               <p className="mt-3 text-sm text-slate-500">
                 Progres dan posisi peta tersimpan per mata pelajaran.
               </p>
@@ -1166,7 +1171,7 @@ export default function MapAdventure() {
               </button>
             </Modal>
           )}
-          <Feedback game={game} />
+          <Feedback game={game} onSettings={() => { game.closeFeedback(); setSettingsOpen(true); }} />
           {state && game.busy && (
             <div
               role="status"

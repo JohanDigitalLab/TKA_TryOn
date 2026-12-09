@@ -54,7 +54,8 @@ test("compact header matches BossFight structure and removes redundant map label
   assert.match(page, /<DashboardBreadcrumb current="Petualangan Peta"/);
   assert.match(page, /max-w-4xl/);
   assert.match(page, /mb-8 flex items-center justify-between gap-3/);
-  assert.match(page, /state && settingsOpen[\s\S]{0,80}<Modal\s+title="Pengaturan"/);
+  assert.match(page, /settingsOpen && \([\s\S]{0,80}<Modal\s+title="Pengaturan"/);
+  assert.match(page, /!state \? <RecoverySettings game=\{game\}/);
   assert.match(page, /aria-label="Pengaturan"[\s\S]{0,40}aria-haspopup="dialog"/);
   assert.match(page, /<select[\s\S]{0,40}aria-label="Mata pelajaran"/);
   assert.match(page, /aria-label="Saldo dan bintang"/);
@@ -69,7 +70,7 @@ test("compact header matches BossFight structure and removes redundant map label
 test("notifications outside quiz use a dismissible popup while quiz validation stays inline", () => {
   const page = read("src/components/student/mapadventure/MapAdventure.jsx");
   const hook = read("src/components/student/mapadventure/useMapAdventure.js");
-  assert.equal((page.match(/<Feedback game=\{game\} \/>/g) || []).length, 1);
+  assert.equal((page.match(/<Feedback game=\{game\} onSettings=/g) || []).length, 1);
   assert.match(page, /element.showModal\(\)/);
   assert.match(page, /data-map-notification[\s\S]{0,60}aria-labelledby/);
   assert.match(page, /onCancel=\{\(event\) => \{\s*event\.preventDefault\(\);\s*game\.closeFeedback\(\);\s*\}\}/);

@@ -124,15 +124,15 @@ test('sessionStorage draft helpers round-trip, sanitize tool usage/effects, and 
   Object.defineProperty(globalThis, 'sessionStorage', { configurable: true, writable: true, value: storage });
   try {
     assert.equal(client.loadDrafts('missing'), null);
-    client.saveDrafts('attempt-a', { answers: { q1: { option_codes: ['A'] } }, timeouts: ['q2'], started: { q1: 1 }, cursor: 1,
+    client.saveDrafts('attempt-a', { answers: { q1: { option_codes: ['A'] } }, timeouts: ['q2'], started: { q1: 1 }, elapsed: {}, cursor: 1,
       tools: [{ question_id: 'q1', tool: 'fiftyfifty' }], effects: { q1: { eliminated: ['C'], answer_keys: ['secret'] } } });
-    assert.deepEqual(client.loadDrafts('attempt-a'), { answers: { q1: { option_codes: ['A'] } }, timeouts: ['q2'], started: { q1: 1 }, cursor: 1,
+    assert.deepEqual(client.loadDrafts('attempt-a'), { answers: { q1: { option_codes: ['A'] } }, timeouts: ['q2'], started: { q1: 1 }, elapsed: {}, cursor: 1,
       tools: [{ question_id: 'q1', tool: 'fiftyfifty' }], effects: { q1: { eliminated: ['C'] } } });
     memory.set(client.draftKey('broken'), '{invalid');
     assert.equal(client.loadDrafts('broken'), null);
     memory.set(client.draftKey('partial'), JSON.stringify({ answers: { q1: 5 }, timeouts: ['ok', 7, 'x'], started: { q1: 'soon' }, cursor: -2,
       tools: [{ question_id: 'q1', tool: 'secondchance' }, { tool: 'clue' }, 'x'], effects: { q1: { eliminated: 'C' }, q2: null, q3: { frozen: true, clue: 'ok', evil: 1 } } }));
-    assert.deepEqual(client.loadDrafts('partial'), { answers: {}, timeouts: ['ok', 'x'], started: {}, cursor: null,
+    assert.deepEqual(client.loadDrafts('partial'), { answers: {}, timeouts: ['ok', 'x'], started: {}, elapsed: {}, cursor: null,
       tools: [], effects: { q3: { frozen: true, clue: 'ok' } } });
     // Sanitizers berdiri sendiri (dipakai juga hook saat resume).
     assert.deepEqual(client.sanitizeToolUsage([{ question_id: 'q1', tool: 'clue' }, { question_id: 5, tool: 'clue' }]), [{ question_id: 'q1', tool: 'clue' }]);
@@ -237,6 +237,17 @@ test('untimed nodes never time out or lock: clock, draft, and submit guards stay
   assert.match(persistence, /if \(!timedStage\) return current\.length \? \[\] : current;/);
 });
 
+test('actual node inventory and SQL session constraint exhaustively identify the only timed stage', () => {
+  assert.deepEqual(client.STAGES.map(stage => stage.id), ['material', 'practice', 'sidequest', 'mysterychest', 'gatekeeper']);
+  const sql = read('docs/database/migration-mapadventure.sql');
+  assert.match(sql, /CHECK\(stage IN\('practice','sidequest','gatekeeper'\)\)/);
+  assert.match(sql, /IF s\.stage<>'sidequest' THEN/);
+  for (const stage of client.STAGES.map(item => item.id)) {
+    const session = { stage, deadline_at: new Date(Date.now() + 60000).toISOString(), remaining_seconds: 60 };
+    assert.equal(client.questionSecondsLeft(session) !== null, stage === 'sidequest', stage);
+  }
+});
+
 // ---------- Mounted Quiz: no per-answer network, single batch submit ----------
 const cache = join(process.env.LOCALAPPDATA || 'C:/Users/Yoga 7/AppData/Local', 'npm-cache', '_npx');
 let jsdom;
@@ -282,6 +293,55 @@ const localSession = (overrides = {}) => ({
   tools: [], effects: {}, feedback: null, answer_payload: {},
   questions: [pg('q1'), pg('q2'), pg('q3')],
   ...overrides,
+});
+
+for (const type of ['PG_TUNGGAL', 'PGK_MA', 'PGK_KATEGORI']) test(`sidequest/${type}: displayed-slot pause/resume, unopened timer and terminal timeout completion`, async () => {
+  dom.window.sessionStorage.clear();
+  let root = createRoot(document.getElementById('root'));
+  const calls = [];
+  const questions = [
+    { ...pg('q1'), type, category_items: type === 'PGK_KATEGORI' ? [{ item_number: 1, item_text: 'Pernyataan', category_label: 'Benar / Salah' }] : [], total_seconds: 1.8 },
+    { ...pg('q2'), total_seconds: 1.8 },
+    { ...pg('q3'), total_seconds: 1.8 },
+  ];
+  const session = localSession({ stage: 'sidequest', questions });
+  const game = { busy: false, state: { inventory: {} }, closeQuiz() {}, run: async (...args) => { calls.push(args); return { result: { attempt_id: session.attempt_id } }; } };
+  const render = async () => act(async () => { root.render(h(React.StrictMode, null, h(Quiz, { session, game }))); await pause(5); });
+  const stored = () => JSON.parse(dom.window.sessionStorage.getItem('mapadventure-drafts:attempt-local'));
+  try {
+    await render();
+    await act(async () => { await pause(350); });
+    await click(document.querySelector('[aria-label="Berikutnya"]'));
+    const spent = stored().elapsed.q1;
+    assert.ok(spent >= 300 && spent < 1000);
+    assert.equal(stored().elapsed.q3, undefined, 'unseen slot has no clock');
+    await act(async () => { await pause(350); });
+    await click(document.querySelector('[aria-label="Sebelumnya"]'));
+    assert.equal(stored().elapsed.q1, spent, 'inactive slot spends no time');
+    await act(async () => root.unmount());
+    const paused = stored().elapsed.q1;
+    await pause(500);
+    assert.equal(stored().elapsed.q1, paused, 'closed popup spends no time');
+    root = createRoot(document.getElementById('root')); await render();
+    assert.ok(stored().elapsed.q1 - paused < 100, 'remount only spends newly displayed time');
+    await act(async () => { await pause(1900); });
+    assert.match(document.body.textContent, /Waktu habis/);
+    assert.ok(stored().timeouts.includes('q1'));
+    assert.deepEqual(calls, [], 'navigation, pause and timeout never send runtime state');
+    assert.equal(stored().elapsed.q3, undefined);
+    await click(document.querySelector('[aria-label="Berikutnya"]'));
+    assert.equal(document.querySelector('fieldset').disabled, false, 'previous zero cannot expire the newly shown question');
+    await click(document.querySelector('[aria-pressed]'));
+    await click(document.querySelector('[aria-label="Berikutnya"]'));
+    await click(document.querySelector('[aria-pressed]'));
+    await click(document.querySelector('[aria-label="Selesaikan sesi"]'));
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0][0], 'submit');
+    assert.deepEqual(calls[0][1].timeouts, ['q1']);
+    assert.doesNotMatch(JSON.stringify(calls[0][1]), /elapsed|remaining|deadline|started|pending|answered/);
+    assert.deepEqual(calls[0][1].answers.map(a => a.question_id), ['q2', 'q3']);
+  } finally { await act(async () => root.unmount()); }
+  assert.equal(dom.window.sessionStorage.getItem('mapadventure-drafts:attempt-local'), null, 'cleanup cannot recreate finalized drafts');
 });
 
 test('mounted local mode: answers and navigation never hit the network; finish sends one batch submit with every answer', async () => {
@@ -364,7 +424,7 @@ test('mounted sidequest resumes server-locked slots and ignores stale server dra
     // Sidequest lokal: deadline lewat => read-only dan timeout tidak memanggil server.
     calls.length = 0;
     const expired = new Date(Date.now() - 1000).toISOString();
-    const timed = localSession({ stage: 'sidequest', questions: questions.map(q => ({ ...q, locked: false, is_timeout: false, answer_payload: {}, deadline_at: expired, total_seconds: 120 })) });
+    const timed = localSession({ stage: 'sidequest', questions: questions.map(q => ({ ...q, locked: false, is_timeout: false, answer_payload: {}, deadline_at: expired, total_seconds: 0.1 })) });
     dom.window.sessionStorage.clear();
     await act(async () => { root.render(h(Quiz, { key: 'timed', session: { ...timed, questions: timed.questions }, game })); await pause(5); });
     await act(async () => { await pause(320); });
@@ -372,7 +432,7 @@ test('mounted sidequest resumes server-locked slots and ignores stale server dra
     assert.match(document.body.textContent, /Waktu habis/);
   } finally { await act(async () => root.unmount()); }
 });
-test('mounted untimed node: fake locked/timeout projection and stale draft never lock Latihan/Pos Penjaga (pop-up close-reopen, next-back)', async () => {
+for (const stage of ['practice', 'gatekeeper']) test(`${stage}: mounted untimed stale timeout never locks on close/reopen or next/back`, async () => {
   dom.window.sessionStorage.clear();
   const root = createRoot(document.getElementById('root'));
   const calls = [];
@@ -385,7 +445,7 @@ test('mounted untimed node: fake locked/timeout projection and stale draft never
   ];
   dom.window.sessionStorage.setItem('mapadventure-drafts:attempt-local', JSON.stringify({ answers: {}, timeouts: ['q2'], started: {}, cursor: 0 }));
   try {
-    await act(async () => { root.render(h(Quiz, { session: localSession({ questions }), game })); await pause(5); });
+    await act(async () => { root.render(h(Quiz, { session: localSession({ stage, questions }), game })); await pause(5); });
     // Tidak boleh ada pesan timeout/kunci dan jawaban tetap dapat dipilih.
     assert.doesNotMatch(document.body.textContent, /time out|Waktu habis|dikunci/i);
     assert.equal(document.querySelector('fieldset').disabled, false);

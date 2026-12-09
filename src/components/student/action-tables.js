@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
 
 function ActionTable({ title, kind, dateLabel, onHasData }) {
@@ -78,10 +78,12 @@ export default function StudentActionTables({ onVisibilityChange }) {
   const [loaded, setLoaded] = useState({ assignment: false, tryout: false });
   const [hasVisibleData, setHasVisibleData] = useState(false);
 
-  const updateVisibility = (key, visible) => {
-    setLoaded((previous) => ({ ...previous, [key]: true }));
+  const updateVisibility = useCallback((key, visible) => {
+    setLoaded((previous) => previous[key] ? previous : { ...previous, [key]: true });
     if (visible) setHasVisibleData(true);
-  };
+  }, []);
+  const assignmentVisibility = useCallback((visible) => updateVisibility("assignment", visible), [updateVisibility]);
+  const tryoutVisibility = useCallback((visible) => updateVisibility("tryout", visible), [updateVisibility]);
 
   useEffect(() => {
     if (loaded.assignment && loaded.tryout) {
@@ -91,5 +93,5 @@ export default function StudentActionTables({ onVisibilityChange }) {
 
   if (loaded.assignment && loaded.tryout && !hasVisibleData) return null;
 
-  return <div className="grid gap-5 lg:grid-cols-2"><ActionTable title="Tugas Sekolah" kind="ASSIGNMENT" dateLabel="Batas Waktu" onHasData={(visible) => updateVisibility("assignment", visible)} /><ActionTable title="Try Out Bersama" kind="SCHEDULED_TRYOUT" dateLabel="Tanggal" onHasData={(visible) => updateVisibility("tryout", visible)} /></div>;
+  return <div className="grid gap-5 lg:grid-cols-2"><ActionTable title="Tugas Sekolah" kind="ASSIGNMENT" dateLabel="Batas Waktu" onHasData={assignmentVisibility} /><ActionTable title="Try Out Bersama" kind="SCHEDULED_TRYOUT" dateLabel="Tanggal" onHasData={tryoutVisibility} /></div>;
 }
