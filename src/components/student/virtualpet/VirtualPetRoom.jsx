@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import { useTheme } from "@/components/theme-provider";
 import useVirtualpetRoom from "./useVirtualpetRoom";
+import { useBackNavigationLock } from "@/lib/use-back-navigation-lock";
 import VirtualpetQuiz, { VirtualpetAnswerReview } from "./VirtualpetQuiz";
 import { MODES } from "@/lib/student/virtualpet-client";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
@@ -498,6 +499,11 @@ export default function VirtualPetRoom() {
   async function startQuiz(scenario) {
     if (await run("start", { scenario })) { setHelp(false); setBag(false); setRescueOpen(false); }
   }
+  useBackNavigationLock(Boolean(session && !tips), {
+    lockKey: "virtualpet",
+    onBlocked: () => notify("Selesaikan kuis atau misi terlebih dahulu sebelum kembali."),
+    beforeUnloadMessage: "Kuis atau misi masih berlangsung.",
+  });
   const modalOpen = loaded && !tips && !session && !result && (!pet || adopt);
   // Status loading/processing ditampilkan lewat toast, bukan paragraf inline.
   const statusToast = busy ? (!loaded ? "Memuat sahabatmu…" : "Memproses perintah…") : !loaded ? "Data VirtualPet belum dimuat." : "";

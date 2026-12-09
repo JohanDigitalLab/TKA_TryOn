@@ -20,6 +20,7 @@ import { BossFightChoices, BossFightReview } from "./BossFightQuestions";
 import LearningMaterial from "@/components/learning-material";
 import DashboardBreadcrumb from "@/components/dashboard-breadcrumb";
 import { useTheme } from "@/components/theme-provider";
+import { useBackNavigationLock } from "@/lib/use-back-navigation-lock";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
@@ -374,6 +375,11 @@ export default function BossFightArena() {
   const impactId = useRef(0);
   const reduceMotion = useReducedMotion();
   const [session, setSession] = useState(null);
+  useBackNavigationLock(Boolean(session && gameStatus === "playing"), {
+    lockKey: "bossfight",
+    onBlocked: () => showToast("Selesaikan pertarungan terlebih dahulu sebelum kembali."),
+    beforeUnloadMessage: "Pertarungan masih berlangsung.",
+  });
   const [ledger, setLedger] = useState([]);
   const ledgerRef = useRef([]);
   useEffect(() => { ledgerRef.current = ledger; }, [ledger]);

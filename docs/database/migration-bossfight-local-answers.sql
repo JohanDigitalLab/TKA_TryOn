@@ -105,8 +105,16 @@ BEGIN
  END IF;
  PERFORM pg_advisory_xact_lock(hashtextextended('bossfight:session:'||u::text,0));
  IF p_action='start' THEN
-  SELECT attempt_id INTO aid FROM private.bossfight_sessions WHERE user_id=u AND result IS NULL;
-  IF FOUND THEN RETURN private.bossfight_view(aid); END IF;
+  SELECT bs.attempt_id INTO aid FROM private.bossfight_sessions bs WHERE bs.user_id=u AND bs.result IS NULL;
+  IF FOUND THEN
+   IF EXISTS (SELECT 1 FROM public.exam_attempts ea WHERE ea.id=aid AND ea.user_id=u AND ea.attempt_status='IN_PROGRESS') THEN
+    RETURN private.bossfight_view(aid);
+   END IF;
+   UPDATE private.bossfight_sessions
+   SET terminal=true,
+       result=jsonb_build_object('victory',false,'winner',2,'xp',0,'correct',correct,'used',jsonb_array_length(records),'hp',hp,'stale',true)
+   WHERE attempt_id=aid AND user_id=u AND result IS NULL;
+  END IF;
   cfg:=private.bossfight_settings();
   SELECT lower(btrim(education_level)) INTO lvl FROM public.profiles WHERE id=u;
   IF lvl IS NULL OR lvl NOT IN('sd','smp','sma') THEN RAISE EXCEPTION 'Education unavailable' USING ERRCODE='42501'; END IF;
