@@ -2,10 +2,13 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Zap } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import { getTimeGreeting } from "@/lib/student/greeting.mjs";
 import useStartExercise from "@/components/m/use-start-exercise";
+import useRandomIndex from "@/components/m/use-random-index";
+import { LOGO_COUNT, LOGO_SIZE, logoSrc } from "@/lib/m/logos.mjs";
 import PetStatusCard from "@/components/m/pet-status-card";
 import {
   activityStreak,
@@ -92,9 +95,9 @@ function ActivityStrip({ attempts }) {
   }, [days]);
 
   return (
-    <Card aria-label="Api aktivitas">
+    <Card aria-label="Api semangat">
       <div className="flex items-center justify-between">
-        <h2 className="text-sm font-extrabold">🔥 Api Aktivitas</h2>
+        <h2 className="text-sm font-extrabold">🔥 Api Semangat</h2>
         {streak > 0 && <span className="rounded-lg bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-700">Beruntun {streak} hari</span>}
       </div>
       <div ref={ref} className="mt-3 flex gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
@@ -288,10 +291,13 @@ export default function MobileHome() {
   const weakList = useMemo(() => (data.results ? weakTopicPerSubject(data.results) : []), [data.results]);
   const resume = useMemo(() => pickActiveAttempt(data.attempts), [data.attempts]);
   const xp = Number(profile?.xp_score ?? 0);
+  const logoIndex = useRandomIndex(LOGO_COUNT);
 
   return (
     <div className="space-y-4">
-      <header>
+      <header className="flex items-center gap-3">
+      <Image src={logoSrc(logoIndex)} alt="TKA TryOut" width={LOGO_SIZE.width} height={LOGO_SIZE.height} className="h-auto w-[72px] shrink-0" />
+      <div className="min-w-0">
         <p className="text-sm text-slate-500">{greeting},</p>
         <h1 className="flex flex-wrap items-center gap-2 text-xl font-extrabold">
           {profile?.full_name || "Siswa"} 👋
@@ -300,6 +306,7 @@ export default function MobileHome() {
             {xp.toLocaleString("id-ID")} XP
           </span>
         </h1>
+      </div>
       </header>
 
       {profile?.is_subscribed !== true && <SubscriptionCta />}

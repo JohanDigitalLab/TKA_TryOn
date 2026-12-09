@@ -3,9 +3,16 @@
   padding-bottom: 12px;
 }
 
-.m-pet-room > header,
+.m-pet-room > header {
+  margin-bottom: 0px;
+}
+
 .m-pet-room main > header {
   margin-bottom: 24px;
+}
+
+.m-pet-room .vp-grid {
+  margin-top: 24px;
 }
 
 /* Mobile navigation is supplied by the app, not the web dashboard. */
