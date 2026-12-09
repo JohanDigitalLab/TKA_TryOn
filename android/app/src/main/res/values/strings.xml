@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TKA TryOut</string>
+    <string name="title_activity_main">TKA TryOut</string>
+    <string name="package_name">com.temansiswa.tka</string>
+    <string name="custom_url_scheme">com.temansiswa.tka</string>
+</resources>

@@ -1,0 +1,25 @@
+/* Breadcrumb dashboard web tidak dipakai di aplikasi; navigasi kembali ada di header cangkang game. */
+.m-game nav[aria-label="Breadcrumb"] {
+  display: none;
+}
+
+/* Petualangan Peta: padding atas/bawah 12px dan jarak header 12px (komponen web memakai py-8 / mb-8). */
+.m-game .mapadventure-scope > main {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.m-game .mapadventure-scope > main > div.relative > header {
+  margin-bottom: 12px;
+}
+
+/* Boss Fight: padding atas/bawah 12px, jarak header 12px, dan arena 24px dari header (margin bersebelahan menyatu, jadi jarak akhir 24px). */
+.m-game .fightboss-scope > main {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.m-game .fightboss-scope > main > div.relative > header {
+  margin-bottom: 12px;
+}
+.m-game .fightboss-scope section[aria-label="Arena pertarungan"] {
+  margin-top: 24px;
+}
