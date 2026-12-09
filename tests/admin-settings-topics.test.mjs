@@ -51,7 +51,7 @@ test("settings last in Master Data; topics extras editor-only; real toolbar and 
   assert.match(adapter,/supabase.auth.getSession\(\)/);
   assert.doesNotMatch(adapter,/contentEditable/);
   const editor=read('src/components/rich-text-editor.js');
-  assert.match(editor,/contentEditable/); assert.match(editor,/role="toolbar"/); assert.match(editor,/sanitizeLearningMaterial\(value\)/); assert.match(editor,/clipboardData.getData\("text\/plain"\)/);
+  assert.match(editor,/contentEditable/); assert.match(editor,/role="toolbar"/); assert.match(editor,/materialContentHtml\(value\)/); assert.match(read('src/lib/material-content.mjs'),/sanitizeLearningMaterial\(/); assert.match(editor,/clipboardData.getData\("text\/plain"\)/);
   const api=read('src/app/api/admin/topic-icon/route.js');
   assert.match(api,/export const POST = createTopicImageUploadHandler\(\{ requireSuperAdmin, directory: "topic-icons" \}\)/);
   const upload=read('src/lib/server/topic-image-upload.mjs');

@@ -139,7 +139,7 @@ export default function useMapAdventure() {
     });
     // StrictMode replays setup/cleanup synchronously; cancelling this deferred
     // initial request deduplicates bootstrap without a module/global user cache.
-    return () => { mounted.current = false; generation.current += 1; clearTimeout(timer); data.subscription.unsubscribe(); };
+    return () => { mounted.current = false; generation.current += 1; client.current = null; clearTimeout(timer); data.subscription.unsubscribe(); };
   }, [run, invalidate]);
   async function updateTips(checked) {
     if (lock.current) return;

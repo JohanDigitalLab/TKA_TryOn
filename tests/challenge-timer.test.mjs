@@ -73,7 +73,7 @@ test("start/resume share server classification; multi-subject resets before next
 });
 
 test("countdown UI and warning states require explicit timed classification", () => {
-  assert.match(page, /\{!untimed && \(<div[^]*?role="timer"[^]*?Sisa waktu kurang dari 5 menit\.[^]*?<\/div>\)\}/);
+  assert.match(page, /\{!untimed \? \(<div[^]*?role="timer"[^]*?Sisa waktu kurang dari 5 menit\.[^]*?<\/div>\) : \(/);
   for (const name of ["isTimeExpired", "timerWarning", "timerCritical"]) assert.match(page, new RegExp(`const ${name} = !untimed &&`));
 });
 

@@ -10,6 +10,7 @@ function harness({offset=25,index=7,total=63,dirty=false,cancel=false,failure=fa
  const all=Array.from({length:Math.min(total,500)},(_,id)=>({id}));
  const state={offset,index,total,rows:all.slice(offset,offset+25),form:all[offset+index],active:{search:'aktif',filters:{topic:'aktif'}},filters:{topic:'belum dicari'},BANK_PAGE_SIZE:25,lock:{current:false},uploadLock:{current:{}},calls:[],confirmations:0,opens:0};
  state.confirmLeave=()=>{if(dirty) state.confirmations++;return !dirty||!cancel;};
+  state.toast={success:text=>{state.message=text;},error:text=>{state.message=text;},warning:text=>{state.message=text;}};
  state.api=async payload=>{state.calls.push(payload);if(failure)throw Error('load gagal');return {rows:empty?[]:all.slice(payload.offset,payload.offset+25),total,capped:total>500};};
  state.open=q=>{assert.ok(q);state.form=q;state.opens++;};
  for(const key of ['Rows','Total','Capped','Offset','Busy','Message']) state[`set${key}`]=value=>{state[key.toLowerCase()]=value;};

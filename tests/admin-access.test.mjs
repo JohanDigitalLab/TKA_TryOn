@@ -32,7 +32,7 @@ test("guard portal memverifikasi login dan account_type lewat getHomeHref", asyn
 test("layout admin membatasi akses hanya untuk account_type ADMIN", async () => {
   const layout = await read("src/app/admin/layout.js");
   assert.match(layout, /import PortalGuard from "@\/components\/portal-guard"/);
-  assert.match(layout, /<PortalGuard allowedTypes=\{\["ADMIN"\]\}>\{children\}<\/PortalGuard>/);
+  assert.match(layout, /<PortalGuard allowedTypes=\{\["ADMIN"\]\}>[\s\S]*\{children\}[\s\S]*<\/PortalGuard>/);
 });
 
 test("layout school mengizinkan SCHOOL dan ADMIN, menolak tipe lain", async () => {
