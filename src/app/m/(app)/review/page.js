@@ -3,10 +3,11 @@
 import { Suspense, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { ChevronLeft } from "lucide-react";
+import { ChevronLeft, Dumbbell } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import { buildSubjectReview, levelMeta, resolveLevel } from "@/lib/m/student-data.mjs";
 import useCompetencyLevels from "@/components/m/use-competency-levels";
+import useStartExercise from "@/components/m/use-start-exercise";
 import { Card, LevelChip, Notice, SectionTitle } from "@/components/m/ui";
 
 function LineChart({ title, color, points, empty }) {
@@ -61,7 +62,8 @@ function LineChart({ title, color, points, empty }) {
   );
 }
 
-function ThemeCard({ theme }) {
+function ThemeCard({ theme, exercise }) {
+  const { start, busyKey } = exercise;
   return (
     <article className="overflow-hidden rounded-3xl border border-slate-200 bg-white">
       <header className="flex items-center justify-between bg-slate-100 px-3.5 py-2.5">
@@ -81,7 +83,19 @@ function ThemeCard({ theme }) {
                     {topic.answered > 0 ? `Dikerjakan ${topic.answered} · Benar ${topic.correct}` : "Belum dikerjakan"}
                   </p>
                 </div>
-                <LevelChip level={topic.level} />
+                <span className="flex shrink-0 items-center gap-2">
+                  <LevelChip level={topic.level} />
+                  <button
+                    type="button"
+                    disabled={busyKey !== null}
+                    onClick={() => start(topic)}
+                    aria-label={`Latihan Soal: ${theme.title}, ${topic.topic}`}
+                    title="Latihan Soal"
+                    className="grid size-9 place-items-center rounded-full bg-indigo-600 text-white disabled:opacity-60"
+                  >
+                    <Dumbbell size={16} aria-hidden="true" />
+                  </button>
+                </span>
               </div>
               <div className="h-1.5 overflow-hidden rounded-full bg-slate-100" aria-label={`Ketepatan ${Math.round(pct)}%`}>
                 <div className={`h-full rounded-full ${bar}`} style={{ width: `${pct}%` }} />
@@ -97,6 +111,8 @@ function ThemeCard({ theme }) {
 function ReviewContent() {
   const subject = useSearchParams().get("subject") || "";
   const [state, setState] = useState({ loading: true, payload: null, error: "" });
+  const exercise = useStartExercise();
+  const { notice } = exercise;
 
   useEffect(() => {
     let active = true;
@@ -144,7 +160,17 @@ function ReviewContent() {
           {review.themes.length === 0 ? (
             <Notice tone="info">Kompetensi belum tersedia. Selesaikan latihan atau simulasi terlebih dahulu.</Notice>
           ) : (
-            review.themes.map((theme) => <ThemeCard key={theme.title} theme={theme} />)
+            review.themes.map((theme) => <ThemeCard key={theme.title} theme={theme} exercise={exercise} />)
+          )}
+          {notice && (
+            <Notice tone={notice.tone === "error" ? "error" : "warn"}>
+              {notice.text}{" "}
+              {notice.href && (
+                <Link href={notice.href} className="font-bold underline">
+                  {notice.label || "Lanjutkan"}
+                </Link>
+              )}
+            </Notice>
           )}
         </>
       )}

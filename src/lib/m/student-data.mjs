@@ -213,6 +213,8 @@ export function buildSubjectReview({ subjects = [], attempts = [], competency = 
     const key = normalizeKey(title);
     if (!themes.has(key)) themes.set(key, { title, topics: [] });
     themes.get(key).topics.push({
+      subject: entry.code,
+      theme: title,
       topic: row.topic,
       level: String(row.competency_level || "NA").toUpperCase(),
       answered: Number(row.no_of_questions || 0),
