@@ -9,7 +9,7 @@ dan satu deployment dengan web. Desain: `C:\wamp64\www\genai\AndroidApp\DESIGN.m
 |---|---|
 | `/m/login`, `/m/register` | Masuk / daftar (Supabase Auth, dua kolom kata sandi) |
 | `/m/beranda` | CTA langganan, sesi aktif, api aktivitas 14 hari, status Sahabat Virtual, CTA topik lemah, skor per mapel, Tugas Sekolah, Jadwal TryOut |
-| `/m/aktivitas` | Game, Simulasi TKA, Latihan Soal, Perlu Diperkuat (inline) |
+| `/m/aktivitas` | Game, Simulasi TKA, Latihan Soal, Perlu Pendalaman (inline) |
 | `/m/simulasi`, `/m/latihan` | Mulai sesi (gate akses `loadTryoutAccess`) |
 | `/m/ujian?attemptId=` / `?assignmentId=` | CBT; mode ujian Ringan hanya untuk `TRYOUT` |
 | `/m/pembahasan?attemptId=` | Pembahasan per soal |

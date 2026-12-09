@@ -121,7 +121,7 @@ function WeakTopicsCta({ items }) {
   if (!items.length) return null;
   return (
     <Card className="border-indigo-200">
-      <p className="text-xs text-slate-500">🎯 Perlu diperkuat</p>
+      <p className="text-xs text-slate-500">🎯 Perlu Pendalaman</p>
       <div className="divide-y divide-slate-100">
         {items.map((item) => {
           const key = `${item.subject}|${item.theme}|${item.topic}`;

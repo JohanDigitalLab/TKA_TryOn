@@ -47,8 +47,8 @@ function WeakSection() {
   );
 
   return (
-    <section aria-label="Perlu diperkuat" className="space-y-2">
-      <SectionTitle>Perlu Diperkuat</SectionTitle>
+    <section aria-label="Perlu Pendalaman" className="space-y-2">
+      <SectionTitle>Perlu Pendalaman</SectionTitle>
       {state.loading && <p role="status" className="text-sm text-slate-500">Memuat…</p>}
       {state.error && <Notice tone="error">{state.error}</Notice>}
       {subjects.length > 0 && (
@@ -68,7 +68,7 @@ function WeakSection() {
         </div>
       )}
       {!state.loading && !state.error && current && items.length === 0 && (
-        <Notice tone="info">Tidak ada topik yang perlu diperkuat pada mata pelajaran ini. Pertahankan!</Notice>
+        <Notice tone="info">Tidak ada topik yang perlu pendalaman pada mata pelajaran ini. Pertahankan!</Notice>
       )}
       {items.length > 0 && (
         <Card className="divide-y divide-slate-100 !px-3.5 !py-1">
