@@ -23,11 +23,11 @@ BEGIN
 
   IF p_kind = 'ASSIGNMENT' THEN
     WITH filtered AS (
-      SELECT a.id, a.subject_name, a.deadline AS event_at
+      SELECT a.id, a.subject_name, a.deadline_at AS event_at
       FROM public.exam_attempts a
       WHERE a.user_id = v_user_id
         AND a.attempt_type = 'ASSIGNMENT'
-        AND a.status IN ('NOT_STARTED', 'IN_PROGRESS')
+        AND a.attempt_status IN ('NOT_STARTED', 'IN_PROGRESS')
         AND a.deadline_at > now()
     ), paged AS (
       SELECT * FROM filtered ORDER BY event_at, id
@@ -39,23 +39,25 @@ BEGIN
     ) INTO v_result;
   ELSE
     WITH filtered AS (
-      SELECT s.id,
+      SELECT s.tryout_id AS id,
         COALESCE((
           SELECT string_agg(subjects.subject_name, ', ' ORDER BY subjects.position)
           FROM (
-            SELECT c.subject_name, min(codes.position) AS position
-            FROM unnest(ARRAY[s.tka_code1, s.tka_code2, s.tka_code3, s.tka_code4, s.tka_code5])
+            SELECT d.name as subject_name, min(codes.position) AS position
+            FROM unnest(ARRAY[s.tka_code, s.tka_code1, s.tka_code2, s.tka_code3, s.tka_code4])
               WITH ORDINALITY AS codes(code, position)
             JOIN public.tka_configurations c ON c.tka_code = codes.code
-            GROUP BY c.subject_name
+            JOIN public.subjects d on d.subject_code=c.subject_code
+            GROUP BY d.name
           ) subjects
         ), '-') AS subject_name,
         s.start_at AT TIME ZONE 'Asia/Jakarta' AS event_at
       FROM public.tryouts s
-      WHERE s.deadline_at > (now() AT TIME ZONE 'Asia/Jakarta')
+      WHERE s.status = 'ACTIVE'
+        AND s.deadline_at > (now() AT TIME ZONE 'Asia/Jakarta')
         AND EXISTS (
-          SELECT 1 FROM public.scheduled_tryout_users u
-          WHERE u.scheduled_tryouts = s.id AND u.user_id = v_user_id
+          SELECT 1 FROM public.tryout_participants u
+          WHERE u.tryout_id = s.tryout_id AND u.user_id = v_user_id
         )
     ), paged AS (
       SELECT * FROM filtered ORDER BY event_at, id

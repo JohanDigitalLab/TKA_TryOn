@@ -1,202 +1,31 @@
--- Manual deployment only; whole transaction required. Never execute automatically.
--- REQUIRED: choose ONE setting and execute it on the SAME connection before this whole file.
--- Existing public.tryouts (including reruns):
--- SET school_tryouts.source = 'in_place';
--- Empty installation ONLY (no canonical, legacy or competing tryout relations):
--- SET school_tryouts.source = 'fresh';
--- Do not run both. No default source, automatic rename/drop/copy, or live deployment.
--- Uses base public.tryout_participants directly, explicitly approved; no recipient rename.
--- SQL Editor: prepend SET above to this WHOLE file in ONE execution (pooled sessions may change).
--- See SCHOOL_TRYOUTS.md for backup, run order and rollback.
-
--- since tables have been created in migration-create-assignments-tryouts.sql, 
--- the source is now in_place; no fallback to fresh.
-SET school_tryouts.source = 'in_place';
-
+-- Fresh deployment: run migration-create-assignments-tryouts.sql first.
+-- Manual whole-transaction deployment only.
 BEGIN;
-
 CREATE SCHEMA IF NOT EXISTS private;
-CREATE TEMP TABLE expected_tryouts (
- tryout_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_code varchar(20) NOT NULL, title varchar(255) NOT NULL,
- education_level text NOT NULL, subject text NOT NULL, grade integer NOT NULL,
- total_questions integer NOT NULL CHECK(total_questions BETWEEN 1 AND 100),
- start_at timestamp NOT NULL, deadline_at timestamp NOT NULL,
- CHECK(isfinite(start_at) AND isfinite(deadline_at) AND start_at<deadline_at),
- type text NOT NULL CHECK(type IN ('RANDOM','SET')),
- status text NOT NULL DEFAULT 'DRAFT' CHECK(status IN ('DRAFT','ACTIVE','EXPIRED','ARCHIVED')),
- school_id uuid NOT NULL,
- created_by uuid, created_at timestamp NOT NULL DEFAULT (clock_timestamp() AT TIME ZONE 'Asia/Jakarta'),
- updated_by uuid, updated_at timestamp NOT NULL DEFAULT (clock_timestamp() AT TIME ZONE 'Asia/Jakarta')
-) ON COMMIT DROP;
-CREATE TEMP TABLE expected_tryout_question_set (
- tryout_set_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_id uuid NOT NULL,
- set_code varchar(50) NOT NULL CHECK(length(btrim(set_code)) BETWEEN 1 AND 50),
- question_id uuid NOT NULL, question_version_id uuid NOT NULL,
- UNIQUE(tryout_id,set_code,question_id)
-) ON COMMIT DROP;
-CREATE TEMP TABLE expected_tryout_question_config (
- tryout_config_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_id uuid NOT NULL,
- theme varchar(255) NOT NULL, topic varchar(255) NOT NULL,
- no_of_questions integer NOT NULL CHECK(no_of_questions BETWEEN 1 AND 100), UNIQUE(tryout_id,theme,topic)
-) ON COMMIT DROP;
-CREATE TEMP TABLE expected_tryout_participants (
- tryout_participant_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_id uuid NOT NULL,
- user_id uuid NOT NULL, attempt_id uuid, UNIQUE(tryout_id,user_id)
-) ON COMMIT DROP;
-CREATE TEMP TABLE tryout_expected_fks(table_name text,column_name text,ref_table text,ref_column text) ON COMMIT DROP;
-INSERT INTO tryout_expected_fks VALUES ('tryouts','school_id','schools','id'),('tryouts','created_by','profiles','id'),('tryouts','updated_by','profiles','id'),('tryout_question_set','tryout_id','tryouts','tryout_id'),('tryout_question_set','question_id','questions','id'),('tryout_question_set','question_version_id','question_versions','id'),('tryout_question_config','tryout_id','tryouts','tryout_id'),('tryout_participants','tryout_id','tryouts','tryout_id'),('tryout_participants','user_id','profiles','id'),('tryout_participants','attempt_id','exam_attempts','id');
-
--- Embedded BEFORE target creation in migration-school-tryouts.sql; not standalone.
--- Targets use base public.tryout_participants, explicitly approved; no rename/copy/fallback.
--- In the SAME session before the WHOLE migration: SET school_tryouts.source = 'in_place';
--- Use SET school_tryouts.source = 'fresh'; ONLY when no related storage exists.
-DO $preflight$
-#variable_conflict use_column
-DECLARE mode text := current_setting('school_tryouts.source',true); r record; c record; actual record; target regclass;
+-- Allow rerunning this enhancement without replacing constraints or data.
+DO $constraints$
 BEGIN
- IF mode IS NULL OR mode NOT IN ('fresh','in_place') THEN
-  RAISE EXCEPTION 'Explicit school_tryouts.source required: fresh or in_place' USING ERRCODE='55000',
-   HINT='On the same connection run SET school_tryouts.source = ''in_place'' when public.tryouts exists, or SET school_tryouts.source = ''fresh'' only for empty storage. Then run the whole migration. No rename/drop/copy is performed.';
+ IF NOT EXISTS (SELECT 1 FROM pg_catalog.pg_constraint WHERE conrelid='public.tryouts'::regclass AND conname='school_tryouts_count') THEN
+  ALTER TABLE public.tryouts ADD CONSTRAINT school_tryouts_count CHECK(total_questions BETWEEN 1 AND 100);
  END IF;
- IF mode='fresh' AND EXISTS(SELECT 1 FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace WHERE n.nspname='public' AND c.relname IN ('scheduled_tryouts','scheduled_tryout_users','tryouts','tryout_question_set','tryout_question_config','tryout_participants','tryout_recipients','school_tryout_events','school_tryout_question_set','school_tryout_question_config','school_tryout_recipients')) THEN
-  RAISE EXCEPTION 'fresh conflicts with existing tryout relations' USING ERRCODE='55000',HINT='Use SET school_tryouts.source = ''in_place'' for reviewed public.tryouts and canonical children. Legacy/competing storage requires manual reviewed reconciliation.';
+ IF NOT EXISTS (SELECT 1 FROM pg_catalog.pg_constraint WHERE conrelid='public.tryouts'::regclass AND conname='school_tryouts_window') THEN
+  ALTER TABLE public.tryouts ADD CONSTRAINT school_tryouts_window CHECK(isfinite(start_at) AND isfinite(deadline_at) AND start_at<deadline_at);
  END IF;
- IF mode='in_place' AND EXISTS(SELECT 1 FROM pg_class rel JOIN pg_namespace ns ON ns.oid=rel.relnamespace WHERE ns.nspname='public' AND rel.relname IN ('scheduled_tryouts','scheduled_tryout_users','school_tryout_events','school_tryout_question_set','school_tryout_question_config','school_tryout_recipients')) THEN
-  RAISE EXCEPTION 'Competing tryout storage requires manual reviewed reconciliation' USING ERRCODE='55000',HINT='Preserve legacy scheduled_tryouts/scheduled_tryout_users and school snapshots, including history and consumers. No implicit source priority, rename/drop/copy or merge into public.tryouts.';
+ IF NOT EXISTS (SELECT 1 FROM pg_catalog.pg_constraint WHERE conrelid='public.tryout_question_set'::regclass AND conname='school_tryouts_set_code') THEN
+  ALTER TABLE public.tryout_question_set ADD CONSTRAINT school_tryouts_set_code CHECK(length(btrim(set_code)) BETWEEN 1 AND 50);
  END IF;
- IF mode='in_place' AND to_regclass('public.tryouts') IS NULL THEN
-  RAISE EXCEPTION 'in_place requires public.tryouts canonical parent' USING ERRCODE='55000',HINT='No automatic fallback to scheduled_tryouts or school_tryout_events. Manual reviewed reconciliation required.';
+ IF NOT EXISTS (SELECT 1 FROM pg_catalog.pg_constraint WHERE conrelid='public.tryout_question_set'::regclass AND conname='school_tryouts_set_question') THEN
+  ALTER TABLE public.tryout_question_set ADD CONSTRAINT school_tryouts_set_question UNIQUE(tryout_id,set_code,question_id);
  END IF;
- IF to_regclass('public.tryout_recipients') IS NOT NULL THEN
-  RAISE EXCEPTION 'Competing tryout_recipients requires reviewed reconciliation' USING ERRCODE='55000',HINT='Approved target is public.tryout_participants from base DDL. Preserve both stores and their consumers; no rename/drop/copy/merge or empty replacement. Do not rerun destructive base migration.';
+ IF NOT EXISTS (SELECT 1 FROM pg_catalog.pg_constraint WHERE conrelid='public.tryout_question_config'::regclass AND conname='school_tryouts_config_count') THEN
+  ALTER TABLE public.tryout_question_config ADD CONSTRAINT school_tryouts_config_count CHECK(no_of_questions BETWEEN 1 AND 100);
  END IF;
- -- No consumer rewrite is needed for base participants. Reject stale alternative strings,
- -- including common split dynamic names; arbitrary runtime/external SQL still needs review.
- IF EXISTS(SELECT 1 FROM pg_proc p JOIN pg_namespace n ON n.oid=p.pronamespace
-   WHERE n.nspname NOT IN ('pg_catalog','information_schema')
-   AND p.prosrc ~* 'tryout' AND p.prosrc ~* 'recipient') THEN
-  RAISE EXCEPTION 'Alternative recipient function references require review' USING ERRCODE='55000',
-   HINT='Run diagnose-school-tryout-storage.sql; update reviewed consumers explicitly before retry. No blanket string replacement or compatibility view is provided.';
- END IF;
- FOR r IN SELECT * FROM (VALUES ('tryouts'),('tryout_question_set'),('tryout_question_config'),('tryout_participants')) v(name) LOOP
-  target:=to_regclass('public.'||r.name);
-  IF target IS NULL THEN CONTINUE; END IF;
-  IF EXISTS(SELECT 1 FROM pg_class WHERE oid=target AND (relkind<>'r' OR relispartition OR relrowsecurity AND relforcerowsecurity))
-   OR EXISTS(SELECT 1 FROM pg_trigger WHERE tgrelid=target AND NOT tgisinternal)
-   OR EXISTS(SELECT 1 FROM pg_rewrite WHERE ev_class=target)
-   OR EXISTS(SELECT 1 FROM pg_inherits WHERE inhrelid=target OR inhparent=target) THEN
-   RAISE EXCEPTION 'Unsupported target behavior: public.%',r.name USING ERRCODE='55000',HINT='Review triggers, rules, forced RLS, partitions and inheritance manually. No source changes performed.';
-  END IF;
-  EXECUTE format('LOCK TABLE public.%I IN ACCESS EXCLUSIVE MODE',r.name);
-  FOR c IN SELECT * FROM pg_attribute WHERE attrelid=to_regclass('pg_temp.expected_'||r.name) AND attnum>0 AND NOT attisdropped LOOP
-   SELECT * INTO actual FROM pg_attribute WHERE attrelid=target AND attname=c.attname AND attnum>0 AND NOT attisdropped;
-   IF NOT FOUND THEN
-    IF r.name='tryouts' AND c.attname IN ('updated_at','updated_by') THEN CONTINUE; END IF;
-    RAISE EXCEPTION 'Incompatible public.%: missing column %',r.name,c.attname USING ERRCODE='55000',HINT='Manual reviewed reconciliation required. Legacy id/label/TKA cannot be reinterpreted as canonical tryout_id/title. No rename/drop or alternate target.';
-   END IF;
-   IF (actual.atttypid<>c.atttypid AND NOT (c.atttypid='text'::regtype AND actual.atttypid='varchar'::regtype))
-    OR (c.atttypid='varchar'::regtype AND actual.atttypmod<>-1 AND actual.atttypmod<c.atttypmod)
-    OR actual.attgenerated<>'' OR actual.attidentity<>'' THEN
-    RAISE EXCEPTION 'Incompatible public.%.% type/generation',r.name,c.attname USING ERRCODE='55000',HINT='No implicit casts, timestamp conversion or data replacement; manual reviewed reconciliation required.';
-   END IF;
-  END LOOP;
-  IF EXISTS(SELECT 1 FROM pg_attribute a WHERE a.attrelid=target AND a.attnum>0 AND NOT a.attisdropped AND a.attnotnull AND NOT a.atthasdef AND a.attgenerated='' AND NOT EXISTS(SELECT 1 FROM pg_attribute e WHERE e.attrelid=to_regclass('pg_temp.expected_'||r.name) AND e.attname=a.attname)) THEN
-   RAISE EXCEPTION 'Unsupported required extra column: public.%',r.name USING ERRCODE='55000';
-  END IF;
-  -- Existing foreign keys must retain canonical destinations and NO ACTION semantics.
-  FOR c IN SELECT con.*,a.attname FROM pg_constraint con JOIN pg_attribute a ON a.attrelid=con.conrelid AND a.attnum=con.conkey[1] WHERE con.conrelid=target AND con.contype='f' LOOP
-   IF cardinality(c.conkey)<>1 OR cardinality(c.confkey)<>1 OR c.confupdtype<>'a' OR c.confdeltype<>'a' OR c.condeferrable
-    OR NOT EXISTS(SELECT 1 FROM pg_temp.tryout_expected_fks f JOIN pg_attribute a ON a.attrelid=to_regclass('public.'||f.ref_table) AND a.attname=f.ref_column AND a.attnum=c.confkey[1] WHERE f.table_name=r.name AND f.column_name=c.attname AND to_regclass('public.'||f.ref_table)=c.confrelid) AND NOT (r.name='tryouts' AND c.attname IN ('tka_code','tka_code1','tka_code2','tka_code3','tka_code4') AND c.confrelid=to_regclass('public.tka_configurations') AND EXISTS(SELECT 1 FROM pg_attribute WHERE attrelid=c.confrelid AND attname='tka_code' AND attnum=c.confkey[1])) THEN
-    RAISE EXCEPTION 'Incompatible foreign key: public.%, %',r.name,c.conname USING ERRCODE='55000',HINT='Detail FKs must reference public.tryouts(tryout_id), not scheduled_tryouts or another parent; no implicit retargeting. Manual reviewed reconciliation required.';
-   END IF;
-  END LOOP;
-  -- Additional CHECK logic is executable business behavior: accept only reviewed expressions.
-  FOR c IN SELECT conname,regexp_replace(regexp_replace(pg_get_expr(conbin,conrelid),'::(character varying|text)(\[\])?','','g'),'[[:space:]()]','','g') expr FROM pg_constraint WHERE conrelid=target AND contype='c' LOOP
-   IF NOT EXISTS(SELECT 1 FROM pg_constraint e WHERE e.conrelid=to_regclass('pg_temp.expected_'||r.name) AND e.contype='c' AND regexp_replace(regexp_replace(pg_get_expr(e.conbin,e.conrelid),'::(character varying|text)(\[\])?','','g'),'[[:space:]()]','','g')=c.expr) THEN
-    RAISE EXCEPTION 'Unreviewed CHECK constraint: public.%, %',r.name,c.conname USING ERRCODE='55000';
-   END IF;
-  END LOOP;
- END LOOP;
-END $preflight$;
-
-CREATE TABLE IF NOT EXISTS public.tryouts (
- tryout_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_code varchar(20) NOT NULL, title varchar(255) NOT NULL,
- education_level text NOT NULL, subject text NOT NULL, grade integer NOT NULL,
- total_questions integer NOT NULL CHECK(total_questions BETWEEN 1 AND 100),
- start_at timestamp NOT NULL, deadline_at timestamp NOT NULL,
- CHECK(isfinite(start_at) AND isfinite(deadline_at) AND start_at<deadline_at),
- type text NOT NULL CHECK(type IN ('RANDOM','SET')),
- status text NOT NULL DEFAULT 'DRAFT' CHECK(status IN ('DRAFT','ACTIVE','EXPIRED','ARCHIVED')),
- school_id uuid REFERENCES public.schools(id),
- created_by uuid REFERENCES public.profiles(id), created_at timestamp NOT NULL DEFAULT (clock_timestamp() AT TIME ZONE 'Asia/Jakarta'),
- updated_by uuid REFERENCES public.profiles(id), updated_at timestamp NOT NULL DEFAULT (clock_timestamp() AT TIME ZONE 'Asia/Jakarta')
-);
-CREATE TABLE IF NOT EXISTS public.tryout_question_set (
- tryout_set_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_id uuid NOT NULL REFERENCES public.tryouts,
- set_code varchar(50) NOT NULL CHECK(length(btrim(set_code)) BETWEEN 1 AND 50),
- question_id uuid NOT NULL REFERENCES public.questions, question_version_id uuid NOT NULL REFERENCES public.question_versions,
- UNIQUE(tryout_id,set_code,question_id)
-);
-CREATE TABLE IF NOT EXISTS public.tryout_question_config (
- tryout_config_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_id uuid NOT NULL REFERENCES public.tryouts,
- theme varchar(255) NOT NULL, topic varchar(255) NOT NULL,
- no_of_questions integer NOT NULL CHECK(no_of_questions BETWEEN 1 AND 100), UNIQUE(tryout_id,theme,topic)
-);
-CREATE TABLE IF NOT EXISTS public.tryout_participants (
- tryout_participant_id uuid PRIMARY KEY DEFAULT gen_random_uuid(), tryout_id uuid NOT NULL REFERENCES public.tryouts,
- user_id uuid NOT NULL REFERENCES public.profiles, attempt_id uuid REFERENCES public.exam_attempts, UNIQUE(tryout_id,user_id)
-);
-
--- Add metadata only; preserve every existing value, including NULL tokens.
-ALTER TABLE public.tryouts ADD COLUMN IF NOT EXISTS updated_by uuid REFERENCES public.profiles(id);
-ALTER TABLE public.tryouts ADD COLUMN IF NOT EXISTS updated_at timestamp;
-DO $upgrade$
-#variable_conflict use_column
-DECLARE r record; c record; a record; name text;
-BEGIN
- FOR r IN SELECT * FROM (VALUES ('tryouts'),('tryout_question_set'),('tryout_question_config'),('tryout_participants')) v(name) LOOP
-  -- Missing NOT NULL/PK/UNIQUE/CHECK constraints are added and validated, never data-fixed.
-  FOR a IN SELECT attname FROM pg_attribute WHERE attrelid=to_regclass('pg_temp.expected_'||r.name) AND attnum>0 AND attnotnull LOOP
-   IF r.name='tryouts' AND a.attname IN ('updated_at','school_id') THEN CONTINUE; END IF;
-   EXECUTE format('ALTER TABLE public.%I ALTER COLUMN %I SET NOT NULL',r.name,a.attname);
-  END LOOP;
-  FOR c IN SELECT * FROM pg_constraint WHERE conrelid=to_regclass('pg_temp.expected_'||r.name) AND contype IN ('p','u','c') LOOP
-   IF c.contype='p' AND EXISTS(SELECT 1 FROM pg_constraint WHERE conrelid=to_regclass('public.'||r.name) AND contype='p' AND conkey<>c.conkey) THEN
-    RAISE EXCEPTION 'Incompatible primary key: %',r.name USING ERRCODE='55000';
-   END IF;
-   IF NOT EXISTS(SELECT 1 FROM pg_constraint e WHERE e.conrelid=to_regclass('public.'||r.name) AND e.contype=c.contype AND CASE WHEN c.contype='c' THEN regexp_replace(regexp_replace(pg_get_expr(e.conbin,e.conrelid),'::(character varying|text)(\[\])?','','g'),'[[:space:]()]','','g')=regexp_replace(regexp_replace(pg_get_expr(c.conbin,c.conrelid),'::(character varying|text)(\[\])?','','g'),'[[:space:]()]','','g') ELSE (SELECT array_agg(attname ORDER BY ord) FROM unnest(e.conkey) WITH ORDINALITY k(num,ord) JOIN pg_attribute a ON a.attrelid=e.conrelid AND a.attnum=k.num)=(SELECT array_agg(attname ORDER BY ord) FROM unnest(c.conkey) WITH ORDINALITY k(num,ord) JOIN pg_attribute a ON a.attrelid=c.conrelid AND a.attnum=k.num) END) THEN
-    name:='school_api_'||c.conname;
-    EXECUTE format('ALTER TABLE public.%I ADD CONSTRAINT %I %s',r.name,name,pg_get_constraintdef(c.oid));
-   END IF;
-  END LOOP;
- END LOOP;
- FOR r IN SELECT * FROM pg_temp.tryout_expected_fks LOOP
-  IF NOT EXISTS(SELECT 1 FROM pg_constraint c JOIN pg_attribute a ON a.attrelid=c.conrelid AND a.attnum=c.conkey[1] WHERE c.conrelid=to_regclass('public.'||r.table_name) AND c.contype='f' AND a.attname=r.column_name) THEN
-   EXECUTE format('ALTER TABLE public.%I ADD CONSTRAINT %I FOREIGN KEY (%I) REFERENCES public.%I(%I)',r.table_name,'school_api_'||r.table_name||'_'||r.column_name||'_fk',r.column_name,r.ref_table,r.ref_column);
-  END IF;
- END LOOP;
- FOR r IN SELECT conrelid::regclass AS tbl,conname FROM pg_constraint WHERE conrelid IN ('public.tryouts'::regclass,'public.tryout_question_set'::regclass,'public.tryout_question_config'::regclass,'public.tryout_participants'::regclass) AND NOT convalidated LOOP
-  EXECUTE format('ALTER TABLE %s VALIDATE CONSTRAINT %I',r.tbl,r.conname);
- END LOOP;
-END $upgrade$;
--- Defaults affect future writes only; no historical rows are updated.
+END $constraints$;
+-- Defaults for school RPC writes.
 ALTER TABLE public.tryouts ALTER COLUMN tryout_id SET DEFAULT gen_random_uuid(), ALTER COLUMN status SET DEFAULT 'DRAFT', ALTER COLUMN created_at SET DEFAULT (clock_timestamp() AT TIME ZONE 'Asia/Jakarta');
 ALTER TABLE public.tryout_question_set ALTER COLUMN tryout_set_id SET DEFAULT gen_random_uuid();
 ALTER TABLE public.tryout_question_config ALTER COLUMN tryout_config_id SET DEFAULT gen_random_uuid();
 ALTER TABLE public.tryout_participants ALTER COLUMN tryout_participant_id SET DEFAULT gen_random_uuid();
--- Validate historical ownership/content without rewriting rows or requiring current versions.
-DO $content$
-#variable_conflict use_column
-BEGIN
- IF EXISTS(SELECT 1 FROM public.tryout_question_set s JOIN public.question_versions v ON v.id=s.question_version_id WHERE v.question_id IS DISTINCT FROM s.question_id)
- OR EXISTS(SELECT 1 FROM public.tryout_participants r JOIN public.exam_attempts e ON e.id=r.attempt_id WHERE e.user_id IS DISTINCT FROM r.user_id)
- OR EXISTS(SELECT 1 FROM public.tryout_participants r JOIN public.profiles p ON p.id=r.user_id JOIN public.tryouts t USING(tryout_id) WHERE t.school_id IS NOT NULL AND p.school_id IS DISTINCT FROM t.school_id)
- OR EXISTS(SELECT 1 FROM public.tryouts t WHERE t.school_id IS NOT NULL AND (NOT EXISTS(SELECT 1 FROM public.subjects s WHERE s.subject_code=t.subject AND lower(s.education_level_id)=lower(t.education_level)) OR t.grade IS DISTINCT FROM CASE lower(t.education_level) WHEN 'sd' THEN 6 WHEN 'smp' THEN 9 WHEN 'sma' THEN 12 END
- OR CASE t.type WHEN 'SET' THEN (SELECT count(*) FROM public.tryout_question_set d WHERE d.tryout_id=t.tryout_id) ELSE (SELECT coalesce(sum(no_of_questions),0) FROM public.tryout_question_config d WHERE d.tryout_id=t.tryout_id) END NOT BETWEEN 1 AND t.total_questions
- OR (t.type='SET' AND EXISTS(SELECT 1 FROM public.tryout_question_config d WHERE d.tryout_id=t.tryout_id)) OR (t.type='RANDOM' AND EXISTS(SELECT 1 FROM public.tryout_question_set d WHERE d.tryout_id=t.tryout_id)))) THEN
-  RAISE EXCEPTION 'Canonical content conflict; manual reviewed reconciliation required' USING ERRCODE='55000';
- END IF;
-END $content$;
 CREATE INDEX IF NOT EXISTS school_tryouts_list_idx ON public.tryouts(school_id,created_at DESC);
 CREATE OR REPLACE FUNCTION private.tryout_school(p_school uuid DEFAULT NULL)
 RETURNS uuid LANGUAGE plpgsql STABLE SECURITY DEFINER SET search_path=pg_catalog AS $$

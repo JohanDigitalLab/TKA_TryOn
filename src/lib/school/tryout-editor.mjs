@@ -39,7 +39,7 @@ export function validateTryout(form, config, questions, now) {
   }
 }
 export function tryoutError(error) {
-  if (["PGRST202", "42P01", "42883"].includes(error?.code)) return "Layanan try out sekolah belum tersedia. Hubungi administrator untuk memeriksa migrasi school-tryouts dengan parent public.tryouts dan penerima public.tryout_participants sesuai DDL dasar. Pilih SET school_tryouts.source = 'in_place' jika tryouts sudah ada, atau 'fresh' hanya untuk instalasi kosong, pada koneksi yang sama sebelum migrasi utuh. Jika tryout_recipients juga ada, perlu review terpisah; jangan menjalankan ulang migrasi dasar atau migrasi secara otomatis.";
+  if (["PGRST202", "42P01", "42883"].includes(error?.code)) return "Layanan try out sekolah belum tersedia. Hubungi administrator untuk instalasi database baru: jalankan migration-create-assignments-tryouts.sql sebelum migration-school-tryouts.sql. Penyimpanan menggunakan public.tryouts dan public.tryout_participants. Jalankan setiap transaksi utuh secara manual; jangan menjalankan ulang bootstrap atau migrasi secara otomatis.";
   if (error?.code === "40001") return "Try out telah berubah oleh pengguna lain. Tutup lalu buka ulang Detail sebelum menyimpan.";
   return error?.message || "Operasi try out gagal. Silakan coba lagi.";
 }

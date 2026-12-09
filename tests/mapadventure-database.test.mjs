@@ -1031,20 +1031,33 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     // Tool lokal: use_tool read-only (stok tidak berkurang, efek tidak dipersist),
     // submit memuat pemakaian dan server baru mengurangi stok SEKALI (idempoten).
     s=await start(nodeId,'sidequest'); const sid=s.attempt_id;
+    await db.query('UPDATE map_adventure_tools SET freezetime=5 WHERE user_id=$1',[uid]);
+    const snapshot=async()=> (await rows('SELECT to_jsonb(ms) data FROM private.mapadventure_sessions ms WHERE attempt_id=$1',[sid]))[0].data;
+    const beforeRuntime=await snapshot();
+    await resume(s);
+    const freeze=await rpc('use_tool',{attempt_id:sid,question_id:s.questions[0].id,tool:'freezetime'});
+    assert.equal(freeze.tool_effect.frozen,true);
+    assert.deepEqual(await snapshot(),beforeRuntime,'resume/freezetime must not persist runtime state');
+    const incomplete=await rpc('submit',{attempt_id:sid,timeouts:[s.questions[0].id],
+      answers:[{question_id:s.questions[1].id,answer_payload:good(s.questions[1])}],
+      tools:[{question_id:s.questions[0].id,tool:'freezetime'}]});
+    assert.match(incomplete.notice,/Lengkapi/);
+    assert.deepEqual(await snapshot(),beforeRuntime,'incomplete submission must not persist drafts, timeout, timers or tools');
     const clue=await rpc('use_tool',{attempt_id:sid,question_id:s.questions[1].id,tool:'clue'});
     assert.equal(clue.tool_effect.clue,'Frozen clue','efek clue diproyeksikan ke klien');
     assert.equal(clue.inventory.clue,5,'stok tidak dikurangi saat pemakaian');
     assert.equal(clue.session.questions[1].effects.clue,undefined,'efek clue tidak dipersist ke ledger sesi');
     assert.equal(clue.session.tools.length,0,'ledger tools sesi tetap kosong selama sesi');
     await assert.rejects(rpc('use_tool',{attempt_id:sid,question_id:uid,tool:'clue'}),/current frozen/);
-    await expire(s);
-    const timed=await resume({attempt_id:sid,question_id:s.questions[0].id,question:s.questions[0]});
-    assert.ok(timed.feedback); assert.equal(timed.questions[0].locked,true); assert.equal(timed.questions[0].is_timeout,true);
+    assert.equal(s.deadline_at,null);
+    assert.ok(s.questions.every(q => !q.deadline_at));
+    const timed=await resume(s);
+    assert.equal(timed.feedback,null); assert.equal(timed.questions[0].locked,false);
     r=await rpc('submit',{attempt_id:sid,
       answers:[{question_id:s.questions[0].id,answer_payload:good(s.questions[0])}]
         .concat(s.questions.slice(1,3).map(q=>({question_id:q.id,answer_payload:good(q)})))
         .concat([{question_id:s.questions[4].id,answer_payload:good(s.questions[4])}]),
-      timeouts:[s.questions[3].id],
+      timeouts:[s.questions[0].id,s.questions[3].id],
       tools:[{question_id:s.questions[1].id,tool:'clue'}]});
     assert.equal(r.result.total,5); assert.equal(r.result.correct,3); assert.equal(r.result.passed,false);
     assert.equal(r.result.review[0].is_timeout,true,'draft klien tidak boleh membatalkan timeout server');
@@ -1062,6 +1075,28 @@ test('MapAdventure actual PostgreSQL migrations and transactional RPC contract',
     await assert.rejects(rpc('submit',{attempt_id:forged.attempt_id,tools:[{question_id:forged.questions[0].id,tool:'clue'},{question_id:forged.questions[0].id,tool:'clue'}]}),/Tool already used/);
     await assert.rejects(rpc('submit',{attempt_id:forged.attempt_id,tools:[{question_id:forged.questions[0].id,tool:'secondchance'}]}),/Invalid tool usage/);
     await assert.rejects(rpc('submit',{attempt_id:forged.attempt_id,tools:'clue'}),/Invalid tool usage/);
+    // Seluruh timed node aktual: sidequest. Timeout semua slot adalah final lengkap,
+    // tetapi salah; resume/proyeksi tidak memulai deadline atau menulis draft runtime.
+    for (const stage of ['sidequest']) {
+      const allTimeout = await start(nodeId,stage);
+      const id = allTimeout.attempt_id;
+      const snapshotTimed = async () => (await rows('SELECT records,tools,question_ledger,question_deadline_at FROM private.mapadventure_sessions WHERE attempt_id=$1',[id]))[0];
+      const before = await snapshotTimed();
+      for (let visit=0;visit<2;visit++) {
+        const projection = await resume(allTimeout);
+        assert.ok(projection.questions.every(q=>!q.deadline_at && !q.locked && !q.is_timeout));
+        assert.equal(projection.deadline_at,null);
+      }
+      assert.deepEqual(await snapshotTimed(),before,'closed/reopened local projection never checkpoints a timer');
+      assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[id]))[0].n),0);
+      const done = await rpc('submit',{attempt_id:id,timeouts:allTimeout.questions.map(q=>q.id)});
+      assert.equal(done.result.total,allTimeout.questions.length);
+      assert.equal(done.result.correct,0);
+      assert.equal(done.result.passed,false);
+      assert.ok(done.result.review.every(q=>q.is_timeout && !q.correct));
+      assert.equal(Number((await rows('SELECT count(*) n FROM exam_attempt_answers WHERE attempt_id=$1',[id]))[0].n),allTimeout.questions.length);
+      assert.deepEqual((await rpc('submit',{attempt_id:id})).result,done.result);
+    }
     // Aksi legacy tetap dilayani pada sesi baru.
     const legacy=await start(nodeId,'practice');
     await rpc('answer',{attempt_id:legacy.attempt_id,question_id:legacy.questions[0].id,answer_payload:good(legacy.questions[0])});

@@ -22,13 +22,13 @@
 --       tools: [{question_id, tool}] }.
 --     Aturan otoritas server saat menggabungkan draft:
 --       - HANYA stage sidequest yang boleh punya timeout: slot terkunci/timeout server tidak
---         ditimpa, deadline ledger yang lewat mengunci timeout, dan array timeouts ditolak
+--         ditimpa; tidak ada deadline server aktif, dan array timeouts ditolak
 --         untuk stage lain (node tanpa timer tidak pernah dikunci/ditandai timeout);
 --       - draft divalidasi mapadventure_draft_valid + larangan opsi tereliminasi per slot
 --         (eliminasi berasal dari ledger lama atau dihitung ulang deterministik oleh server
 --         dari pemakaian tool yang dideklarasikan);
 --       - tools divalidasi: whitelist (clue/freezetime/fiftyfifty), legal untuk tipe soal /
---         stage (freezetime butuh marker frozen di ledger sidequest, clue butuh teks clue,
+--         stage (freezetime hanya sidequest, clue butuh teks clue,
 --         fiftyfifty butuh tipe yang didukung), maksimum 1 pemakaian tool yang sama per soal,
 --         maksimum 10 item;
 --       - pengurangan stok/ledger tool terjadi SEKALI di finalisasi submit (clamp ≥0 terhadap
@@ -42,10 +42,8 @@
 --       attempt_id + question_id + kode opsi/pernyataan) — identik dengan komputasi ulang
 --       saat finalisasi;
 --     - clue: server mengembalikan teks clue tanpa menyimpannya;
---     - freezetime adalah SATU-SATUNYA pengecualian teknis yang tetap real-time: jam
---       server adalah otoritas pengunci slot sidequest, sehingga perpanjangan deadline
---       ditulis ke question_ledger (marker frozen) saat dipakai; inventory tetap tidak
---       dikurangi sampai finalisasi submit (marker ledger tetap dihitung sebagai pemakaian).
+--     - freezetime: proyeksi read-only; tambahan anggaran dan marker frozen hanya lokal.
+--       Pemakaian alat divalidasi dan didebit pada submit final, bukan saat proyeksi.
 --  4. Aturan 50:50 per tipe soal (deterministik, server-otoritatif; konvensi pembulatan
 --     didokumentasikan di ../MAPADVENTURE_LOCAL_ANSWERS.md):
 --     - PG_TUNGGAL: least(floor(total/2), jumlah salah) pilihan SALAH dibuang — 50% dari
@@ -142,6 +140,7 @@ BEGIN
  SELECT * INTO s FROM private.mapadventure_sessions WHERE attempt_id=p_attempt AND user_id=auth.uid() FOR UPDATE;
  IF NOT FOUND OR s.result IS NOT NULL THEN RETURN; END IF;
  i:=greatest(0,coalesce(s.question_index,0));
+
  IF s.stage<>'sidequest' THEN
   UPDATE private.mapadventure_sessions SET
    timing_before_untimed=coalesce(timing_before_untimed,jsonb_build_object('records',s.records,'ledger',s.question_ledger,'feedback',s.feedback,'deadline_at',s.question_deadline_at)),
@@ -153,24 +152,11 @@ BEGIN
   WHERE attempt_id=p_attempt;
   RETURN;
  END IF;
- SELECT coalesce(jsonb_agg(CASE WHEN x ? 'estimate_minutes' THEN x ELSE x||jsonb_build_object('estimate_minutes',coalesce((SELECT v.estimate_minutes FROM public.question_versions v WHERE v.id=(x->>'version')::uuid),2)) END ORDER BY ord),'[]') INTO s.pool FROM jsonb_array_elements(s.pool) WITH ORDINALITY e(x,ord);
- entry:=coalesce(s.question_ledger->i::text,'{}');
- IF NOT entry ? 'deadline_at' THEN
-  entry:=entry||jsonb_build_object('started_at',clock_timestamp(),'total_seconds',greatest(1,coalesce((s.pool->i->>'estimate_minutes')::numeric,2)*60),'deadline_at',clock_timestamp()+make_interval(secs=>greatest(1,coalesce((s.pool->i->>'estimate_minutes')::numeric,2)*60)::double precision));
-  s.question_ledger:=jsonb_set(s.question_ledger,ARRAY[i::text],entry);
- END IF;
- FOR slot IN SELECT key,value FROM jsonb_each(s.question_ledger) LOOP
-  IF (slot.value->>'deadline_at')::timestamptz<=clock_timestamp() THEN
-   SELECT value INTO rec FROM jsonb_array_elements(s.records) WHERE value->>'question_id'=s.pool->slot.key::integer->>'id';
-   rec:=coalesce(rec,jsonb_build_object('question_id',s.pool->slot.key::integer->>'id','answer_payload','{}'::jsonb));
-   rec:=rec||jsonb_build_object('locked',true,'is_timeout',NOT private.mapadventure_complete(s.pool->slot.key::integer,rec->'answer_payload'));
-   SELECT coalesce(jsonb_agg(value),'[]') INTO s.records FROM jsonb_array_elements(s.records) WHERE value->>'question_id'<>rec->>'question_id';
-   s.records:=s.records||jsonb_build_array(rec);
-  END IF;
- END LOOP;
- deadline:=(entry->>'deadline_at')::timestamptz;
- UPDATE private.mapadventure_sessions SET pool=s.pool,records=s.records,question_index=i,question_ledger=s.question_ledger,
- question_deadline_at=deadline,effects=coalesce(entry->'effects','{}'),feedback=CASE WHEN deadline<=clock_timestamp() OR EXISTS(SELECT 1 FROM jsonb_array_elements(s.records) r WHERE r->>'question_id'=s.pool->i->>'id' AND (coalesce((r->>'locked')::boolean,false) OR coalesce((r->>'is_timeout')::boolean,false))) THEN jsonb_build_object('question_id',s.pool->i->>'id','accepted',true,'is_timeout',true) ELSE NULL END WHERE attempt_id=p_attempt;
+ -- Displayed-slot local timer: bootstrap must never start/expire unseen slots.
+ UPDATE private.mapadventure_sessions SET question_index=i,question_deadline_at=NULL,feedback=NULL,
+  question_ledger=(SELECT coalesce(jsonb_object_agg(e.key,e.value-'deadline_at'-'started_at'),'{}') FROM jsonb_each(s.question_ledger) e)
+ WHERE attempt_id=p_attempt;
+ RETURN;
 END $$;
 
 CREATE OR REPLACE FUNCTION private.mapadventure_state(p_attempt uuid) RETURNS jsonb
@@ -426,7 +412,8 @@ BEGIN
      SELECT value INTO v_rec FROM jsonb_array_elements(s.records) WHERE value->>'question_id'=v_qid LIMIT 1;
      IF coalesce((v_rec->>'locked')::boolean,false) THEN CONTINUE; END IF;
      v_rec:=coalesce(v_rec,jsonb_build_object('question_id',v_qid,'answer_payload','{}'::jsonb));
-     v_rec:=v_rec||jsonb_build_object('locked',true,'is_timeout',NOT private.mapadventure_slot_complete(q,v_rec->'answer_payload',coalesce(v_elim->v_qid,'[]'::jsonb)));
+     -- Timeout is terminal and counts as answered, never as a correct answer.
+     v_rec:=v_rec||jsonb_build_object('locked',true,'is_timeout',true);
      SELECT coalesce(jsonb_agg(value),'[]') INTO s.records FROM jsonb_array_elements(s.records) WHERE value->>'question_id'<>v_qid;
      s.records:=s.records||jsonb_build_array(v_rec);
     END LOOP;
@@ -435,7 +422,7 @@ BEGIN
     RAISE EXCEPTION 'Only sidequest questions can time out' USING ERRCODE='22023';
    END IF;
    s.tools:=v_tools;
-   UPDATE private.mapadventure_sessions SET records=s.records,tools=v_tools WHERE attempt_id=aid;
+   -- Defer persistence until the final batch is complete.
   ELSIF p_action IN('answer','timeout') THEN
    IF q->>'id' IS DISTINCT FROM p_payload->>'question_id' THEN RAISE EXCEPTION 'Only current frozen question may be used' USING ERRCODE='22023'; END IF;
    -- Retired tools fail closed before any replay/debit, even on already answered slots.
@@ -464,17 +451,8 @@ BEGIN
     entry:=coalesce(s.question_ledger->idx::text,'{}');
     IF coalesce((entry->>'frozen')::boolean,false) OR EXISTS(SELECT 1 FROM jsonb_array_elements(s.tools) x WHERE (x->>'question_id'=q->>'id' OR (x->>'question_index')::integer=idx) AND x->>'tool'=tool) THEN
      RAISE EXCEPTION 'Tool already used on question'; END IF;
-    -- Pengecualian real-time: jam server otoritatif. Deadline diperpanjang + marker frozen;
-    -- inventory TIDAK dikurangi di sini (konsumsi dieksekusi server saat finalisasi submit).
-    base:=coalesce((entry->>'deadline_at')::timestamptz,
-      CASE WHEN idx=s.question_index THEN coalesce(s.question_deadline_at,clock_timestamp()+make_interval(secs=>greatest(1,coalesce((q->>'estimate_minutes')::numeric,2)*60)))
-      ELSE clock_timestamp()+make_interval(secs=>greatest(1,coalesce((q->>'estimate_minutes')::numeric,2)*60)) END);
-    UPDATE private.mapadventure_sessions SET question_ledger=jsonb_set(jsonb_set(jsonb_set(question_ledger,ARRAY[idx::text,'deadline_at'],to_jsonb(base+interval '30 seconds')),
-      ARRAY[idx::text,'total_seconds'],to_jsonb(coalesce((question_ledger->idx::text->>'total_seconds')::numeric,greatest(1,coalesce((q->>'estimate_minutes')::numeric,2)*60))+30)),
-      ARRAY[idx::text,'frozen'],to_jsonb(true)),
-     question_deadline_at=CASE WHEN idx=s.question_index THEN base+interval '30 seconds' ELSE question_deadline_at END
-     WHERE attempt_id=aid;
-    effect:=jsonb_build_object('frozen',true);
+     -- Read-only: runtime budget and frozen marker belong to browser sessionStorage.
+     effect:=jsonb_build_object('frozen',true);
    ELSIF tool='clue' THEN
     IF nullif(btrim(q->>'clue'),'') IS NULL THEN RAISE EXCEPTION 'No clue available'; END IF;
     -- Proyeksi read-only: teks clue dikirim ke klien, tidak dipersist, stok utuh sampai submit.
@@ -512,7 +490,7 @@ BEGIN
     q:=s.pool->idx;
     SELECT value INTO r FROM jsonb_array_elements(s.records) WHERE value->>'question_id'=q->>'id';
     IF NOT coalesce((r->>'is_timeout')::boolean,false) AND NOT private.mapadventure_slot_complete(q,r->'answer_payload',coalesce(v_elim->(q->>'id'),'[]'::jsonb)) THEN
-     UPDATE private.mapadventure_sessions SET question_index=idx WHERE attempt_id=aid;
+     -- Incomplete final input leaves the database snapshot unchanged.
      RETURN private.mapadventure_state(aid)||jsonb_build_object('notice','Lengkapi jawaban soal '||(idx+1)||' sebelum menyelesaikan sesi.');
     END IF;
    END LOOP;

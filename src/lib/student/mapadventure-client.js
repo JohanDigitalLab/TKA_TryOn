@@ -104,7 +104,9 @@ export function loadDrafts(attemptId) {
     const cursor = Number.isInteger(parsed.cursor) && parsed.cursor >= 0 ? parsed.cursor : null;
     const tools = sanitizeToolUsage(parsed.tools);
     const effects = sanitizeToolEffects(parsed.effects);
-    return { answers, timeouts, started, cursor, tools, effects };
+    const elapsed = parsed.elapsed && typeof parsed.elapsed === "object" && !Array.isArray(parsed.elapsed)
+      ? Object.fromEntries(Object.entries(parsed.elapsed).filter(([, value]) => Number.isFinite(value) && value >= 0)) : {};
+    return { answers, timeouts, started, elapsed, cursor, tools, effects };
   } catch { return null; }
 }
 export function saveDrafts(attemptId, value) {

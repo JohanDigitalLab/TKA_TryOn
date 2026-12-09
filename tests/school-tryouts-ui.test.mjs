@@ -45,8 +45,8 @@ test('invalid schedule, elapsed deadline, and invalid counts rejected', () => {
 test('missing deployment and conflict errors are actionable', () => {
   for (const code of ['PGRST202', '42P01', '42883']) {
     const message = tryoutError({ code });
-    for (const text of ['administrator', 'public.tryouts', "SET school_tryouts.source = 'in_place'", "'fresh'", 'koneksi yang sama', 'tryout_participants', 'jangan menjalankan ulang']) assert.ok(message.includes(text), text);
-    assert.doesNotMatch(message, /public\.scheduled_tryouts/);
+    for (const text of ['administrator', 'public.tryouts', 'migration-create-assignments-tryouts.sql', 'migration-school-tryouts.sql', 'database baru', 'tryout_participants', 'jangan menjalankan ulang']) assert.ok(message.includes(text), text);
+    assert.doesNotMatch(message, /source|in_place|reconciliation/);
   }
   assert.match(tryoutError({ code: '40001' }), /buka ulang Detail/);
 });
