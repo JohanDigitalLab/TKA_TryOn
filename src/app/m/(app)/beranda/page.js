@@ -1,0 +1,323 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
+import { Zap } from "lucide-react";
+import { supabase } from "@/lib/supabase";
+import { getTimeGreeting } from "@/lib/student/greeting.mjs";
+import useStartExercise from "@/components/m/use-start-exercise";
+import PetStatusCard from "@/components/m/pet-status-card";
+import {
+  activityStreak,
+  attemptHref,
+  buildActivityDays,
+  buildSubjectScores,
+  pickActiveAttempt,
+  resolveLevel,
+  weakTopicPerSubject,
+} from "@/lib/m/student-data.mjs";
+import useCompetencyLevels from "@/components/m/use-competency-levels";
+import { openActivationWhatsApp } from "@/lib/m/activation";
+import { assignmentHref, formatDue, homeAssignments } from "@/lib/m/assignments.mjs";
+import { useMobileUser } from "@/components/m/mobile-guard";
+import { Card, LevelChip, Notice, SectionTitle } from "@/components/m/ui";
+
+function formatEvent(value) {
+  if (!value) return "-";
+  return new Date(value).toLocaleString("id-ID", { dateStyle: "medium", timeStyle: "short" });
+}
+
+function SubscriptionCta() {
+  const [message, setMessage] = useState("");
+  async function open(plan) {
+    setMessage("");
+    try {
+      const opened = await openActivationWhatsApp(plan);
+      if (!opened) setMessage("Kontak aktivasi belum tersedia. Coba lagi nanti.");
+    } catch {
+      setMessage("Kontak aktivasi belum dapat dibuka.");
+    }
+  }
+  return (
+    <section aria-label="Berlangganan" className="space-y-2">
+      <div className="grid grid-cols-2 gap-3">
+        <div className="flex flex-col rounded-3xl border border-indigo-200 bg-indigo-50 p-3.5">
+          <span className="text-2xl" aria-hidden="true">🎓</span>
+          <p className="mt-1 text-sm font-extrabold">Berlangganan sebagai Siswa</p>
+          <p className="mt-0.5 flex-1 text-xs text-slate-600">Akses penuh latihan &amp; simulasi</p>
+          <button type="button" onClick={() => open("student")} className="mt-2 rounded-full bg-indigo-600 px-3 py-2 text-xs font-bold text-white">
+            Berlangganan
+          </button>
+        </div>
+        <div className="flex flex-col rounded-3xl border border-teal-200 bg-teal-50 p-3.5">
+          <span className="text-2xl" aria-hidden="true">🏫</span>
+          <p className="mt-1 text-sm font-extrabold">Berlangganan sebagai Sekolah</p>
+          <p className="mt-0.5 flex-1 text-xs text-slate-600">Kelola siswa &amp; tugas kelas</p>
+          <button type="button" onClick={() => open("school")} className="mt-2 rounded-full bg-teal-600 px-3 py-2 text-xs font-bold text-white">
+            Ajukan Sekolah
+          </button>
+        </div>
+      </div>
+      {message && <Notice tone="warn">{message}</Notice>}
+    </section>
+  );
+}
+
+function ResumeCard({ attempt }) {
+  const title = attempt.subject_name || "Sesi";
+  const type = String(attempt.attempt_type || "").toUpperCase();
+  const typeLabel = type === "TRYOUT" ? "Simulasi TKA" : type === "ASSIGNMENT" ? "Tugas Sekolah" : "Latihan Soal";
+  return (
+    <section aria-label="Lanjutkan sesi aktif" className="rounded-3xl bg-gradient-to-br from-indigo-600 to-violet-600 p-4 text-white">
+      <p className="text-xs text-indigo-100">▶ Lanjutkan sesi aktif</p>
+      <p className="mt-0.5 text-base font-extrabold">
+        {title} · {typeLabel}
+      </p>
+      <Link href={attemptHref(attempt)} className="mt-3 inline-block rounded-full bg-white px-4 py-2 text-sm font-bold text-indigo-700">
+        Lanjut
+      </Link>
+    </section>
+  );
+}
+
+function ActivityStrip({ attempts }) {
+  const ref = useRef(null);
+  const days = useMemo(() => buildActivityDays(attempts, new Date(), 10), [attempts]);
+  const streak = activityStreak(days);
+
+  useEffect(() => {
+    // Mulai dari hari terbaru (kanan); geser ke kiri untuk melihat hingga 10 hari.
+    const element = ref.current;
+    if (element) element.scrollLeft = element.scrollWidth;
+  }, [days]);
+
+  return (
+    <Card aria-label="Api aktivitas">
+      <div className="flex items-center justify-between">
+        <h2 className="text-sm font-extrabold">🔥 Api Aktivitas</h2>
+        {streak > 0 && <span className="rounded-lg bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-700">Beruntun {streak} hari</span>}
+      </div>
+      <div ref={ref} className="mt-3 flex gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        {days.map((day) => (
+          <div key={day.key} className={`flex w-[calc((100%-2rem)/5)] shrink-0 flex-col items-center text-[10px] ${day.today ? "font-bold text-indigo-600" : "text-slate-500"}`}>
+            <span className="capitalize">{day.weekday}</span>
+            <span
+              className={`my-1 grid size-11 place-items-center rounded-full border-2 text-xl ${day.active ? "border-orange-400 bg-white" : "border-slate-200"}`}
+              aria-label={`${day.weekday} ${day.day}: ${day.active ? "ada aktivitas" : "tidak ada aktivitas"}`}
+            >
+              <span aria-hidden="true" className={day.active ? "" : "opacity-40 grayscale"}>🔥</span>
+            </span>
+            <span>{day.day}</span>
+          </div>
+        ))}
+      </div>
+      <p className="mt-2 text-center text-[11px] text-slate-400">‹ geser untuk 10 hari terakhir</p>
+    </Card>
+  );
+}
+
+function WeakTopicsCta({ items }) {
+  const { start, busyKey, notice } = useStartExercise();
+  if (!items.length) return null;
+  return (
+    <Card className="border-indigo-200">
+      <p className="text-xs text-slate-500">🎯 Perlu Pendalaman</p>
+      <div className="divide-y divide-slate-100">
+        {items.map((item) => {
+          const key = `${item.subject}|${item.theme}|${item.topic}`;
+          return (
+            <div key={key} className="flex items-center justify-between gap-3 py-2.5">
+              <div className="min-w-0">
+                <p className="break-words text-sm font-extrabold">{item.label}</p>
+                <p className="text-xs text-slate-500">{item.subjectName}</p>
+              </div>
+              <button
+                type="button"
+                disabled={busyKey !== null}
+                onClick={() => start(item)}
+                aria-label={`Latihan Soal: ${item.subjectName}, ${item.label}`}
+                className="shrink-0 rounded-full bg-indigo-600 px-3.5 py-2 text-xs font-bold text-white disabled:opacity-60"
+              >
+                {busyKey === key ? "Memulai…" : "Latihan Soal"}
+              </button>
+            </div>
+          );
+        })}
+      </div>
+      {notice && (
+        <div className="mt-2">
+          <Notice tone={notice.tone}>
+            {notice.text}{" "}
+            {notice.href && (
+              <Link href={notice.href} className="font-bold underline">
+                {notice.label || "Lanjutkan"}
+              </Link>
+            )}
+          </Notice>
+        </div>
+      )}
+    </Card>
+  );
+}
+
+function SubjectScores({ boxes }) {
+  const scores = useMemo(() => boxes.map((box) => box.score), [boxes]);
+  const levels = useCompetencyLevels(scores);
+  if (!boxes.length) return null;
+  return (
+    <section aria-label="Skor kompetensi" className="space-y-2">
+      <SectionTitle>Skor Kompetensi</SectionTitle>
+      <div className="grid grid-cols-2 gap-3">
+        {boxes.map((box) => (
+          <Link
+            key={box.code}
+            href={`/m/review?subject=${encodeURIComponent(box.code)}`}
+            className="min-w-0 rounded-3xl border border-slate-200 bg-white p-3 active:bg-slate-50"
+          >
+            <p className="truncate text-xs text-slate-500">{box.name}</p>
+            <p className="text-2xl font-extrabold leading-tight">
+              {box.score ?? "—"}
+              <span className="text-sm font-bold text-slate-500"> / 100</span>
+            </p>
+            <LevelChip level={resolveLevel(levels[box.score], box.level)} />
+          </Link>
+        ))}
+      </div>
+      <p className="text-center text-[11px] text-slate-400">Ketuk kotak mapel untuk melihat Review per mapel ›</p>
+    </section>
+  );
+}
+
+function EventList({ title, rows, dateLabel }) {
+  if (!rows?.length) return null;
+  return (
+    <section aria-label={title} className="space-y-2">
+      <SectionTitle>{title}</SectionTitle>
+      {rows.map((row) => (
+        <Card key={row.id}>
+          <p className="text-sm font-bold">{row.subject_name || "-"}</p>
+          <p className="text-xs text-slate-500">
+            {dateLabel}: {formatEvent(row.event_at)}
+          </p>
+        </Card>
+      ))}
+    </section>
+  );
+}
+
+const noopSubscribe = () => () => {};
+const serverGreeting = () => "Halo";
+
+function AssignmentSection({ items, now }) {
+  const rows = useMemo(() => homeAssignments(items, now), [items, now]);
+  if (!rows.length) return null;
+  return (
+    <section aria-label="Tugas Sekolah" className="space-y-2">
+      <SectionTitle
+        action={
+          <Link href="/m/tugas" className="text-xs font-bold text-indigo-600">
+            Semua ›
+          </Link>
+        }
+      >
+        Tugas Sekolah
+      </SectionTitle>
+      {rows.map((item) => (
+        <Card key={item.id}>
+          <p className="text-sm font-bold">{item.title}</p>
+          <p className="text-xs text-slate-500">
+            {item.subject_name} · {item.question_count} soal · batas {formatDue(item.due_at)}
+          </p>
+          {item.availability.canStart ? (
+            <Link href={assignmentHref(item)} className="mt-2 inline-block rounded-full bg-indigo-600 px-4 py-2 text-xs font-bold text-white">
+              {item.availability.label}
+            </Link>
+          ) : (
+            <span className="mt-2 inline-block rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-600">{item.availability.label}</span>
+          )}
+        </Card>
+      ))}
+    </section>
+  );
+}
+
+export default function MobileHome() {
+  const { profile, reload } = useMobileUser();
+  const greeting = useSyncExternalStore(noopSubscribe, getTimeGreeting, serverGreeting);
+  const [data, setData] = useState({ loading: true, error: "" });
+
+  useEffect(() => {
+    let active = true;
+    async function load() {
+      void reload();
+      const managed = profile?.is_managed === true;
+      const calls = [
+        supabase.rpc("get_student_active_attempts"),
+        supabase.rpc("get_student_results", { p_user_id: null }),
+        supabase.rpc("get_student_history", { p_limit: 0 }),
+        managed ? supabase.rpc("get_student_assignments") : Promise.resolve({ data: null }),
+        managed ? supabase.rpc("get_mstudent_actions", { p_kind: "SCHEDULED_TRYOUT", p_page: 1 }) : Promise.resolve({ data: null }),
+      ];
+      const [active_, results, history, assignments, tryouts] = await Promise.allSettled(calls);
+      if (!active) return;
+      const value = (settled) => (settled.status === "fulfilled" && !settled.value.error ? settled.value.data : null);
+      const failed = [active_, results, history].some((settled) => settled.status === "rejected" || settled.value?.error);
+      setData({
+        loading: false,
+        error: failed ? "Sebagian data belum berhasil dimuat. Tarik ulang dengan membuka kembali halaman ini." : "",
+        attempts: Array.isArray(value(active_)) ? value(active_) : [],
+        results: value(results) || { subjects: [], attempts: [], competency: [] },
+        history: Array.isArray(value(history)) ? value(history) : [],
+        assignments: Array.isArray(value(assignments)) ? value(assignments) : [],
+        now: Date.now(),
+        tryouts: Array.isArray(value(tryouts)?.rows) ? value(tryouts).rows : [],
+      });
+    }
+    void load();
+    const refresh = () => {
+      if (!document.hidden) void load();
+    };
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      active = false;
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, [profile?.is_managed, reload]);
+
+  const boxes = useMemo(() => (data.results ? buildSubjectScores(data.results) : []), [data.results]);
+  const weakList = useMemo(() => (data.results ? weakTopicPerSubject(data.results) : []), [data.results]);
+  const resume = useMemo(() => pickActiveAttempt(data.attempts), [data.attempts]);
+  const xp = Number(profile?.xp_score ?? 0);
+
+  return (
+    <div className="space-y-4">
+      <header>
+        <p className="text-sm text-slate-500">{greeting},</p>
+        <h1 className="flex flex-wrap items-center gap-2 text-xl font-extrabold">
+          {profile?.full_name || "Siswa"} 👋
+          <span className="inline-flex items-center gap-1 rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-xs font-extrabold text-amber-800">
+            <Zap size={12} className="fill-amber-500 text-amber-600" aria-hidden="true" />
+            {xp.toLocaleString("id-ID")} XP
+          </span>
+        </h1>
+      </header>
+
+      {profile?.is_subscribed !== true && <SubscriptionCta />}
+
+      {data.loading ? (
+        <p role="status" className="py-8 text-center text-sm text-slate-500">Memuat ruang belajar…</p>
+      ) : (
+        <>
+          {data.error && <Notice tone="warn">{data.error}</Notice>}
+          {resume && <ResumeCard attempt={resume} />}
+          <ActivityStrip attempts={data.history} />
+          <PetStatusCard />
+          <WeakTopicsCta items={weakList} />
+          <SubjectScores boxes={boxes} />
+          <AssignmentSection items={data.assignments} now={data.now} />
+          <EventList title="Jadwal TryOut" rows={data.tryouts} dateLabel="Tanggal" />
+        </>
+      )}
+    </div>
+  );
+}

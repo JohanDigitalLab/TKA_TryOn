@@ -7,16 +7,12 @@ const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 test("dashboard /student menampilkan paket langganan tanpa redirect berputar", async () => {
   const page = await read("src/app/student/page.js");
 
-  // Akun belum berlangganan tetap berada di /student: state unsubscribed
-  // diaktifkan, profile diisi, dan fungsi kembali sebelum RPC dashboard.
-  const guard = page.slice(
-    page.indexOf("if (profileData?.is_subscribed !== true) {"),
-    page.indexOf("get_student_active_attempts")
-  );
-
-  assert.match(guard, /setUnsubscribed\(true\)/);
-  assert.match(guard, /setProfile\(/);
-  assert.match(guard, /return;/);
+  // Akun belum berlangganan tetap berada di /student: state unsubscribed diaktifkan dari profil
+  // dan hanya menentukan penawaran paket, sebelum RPC dashboard dipanggil.
+  const flag = page.indexOf("setUnsubscribed(profileData?.is_subscribed !== true)");
+  assert.ok(flag > -1);
+  assert.ok(flag < page.indexOf("get_student_active_attempts"));
+  assert.match(page, /\{unsubscribed && \(/);
 
   // Tidak boleh ada lagi redirect ke /subscription maupun prop subscriptionMode.
   assert.doesNotMatch(page, /router\.replace\("\/subscription"\)/);

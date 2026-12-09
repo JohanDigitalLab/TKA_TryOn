@@ -60,7 +60,7 @@ const CommonEditor = compiledModule.exports.default;
 
 test('bank dirty uses actual DOM/editor canonicalization for entities, legacy math and empty HTML',()=>{
   const page=readFileSync(new URL('../src/app/admin/bank/questions/page.js',import.meta.url),'utf8');
-  const functionSource=page.slice(page.indexOf('function canonicalHtml('),page.indexOf("import { supabase }"));
+  const functionSource=page.slice(page.indexOf('function canonicalHtml('),page.indexOf('\nimport ',page.indexOf('function canonicalHtml(')));
   const canonical=new Function('document','sanitizeLearningMaterial','hydrateMaterialMath','hydrateLegacyMath','serializeMaterialEditor',`${functionSource}; return canonicalHtml;`)(document,material.sanitizeLearningMaterial,math.hydrateMaterialMath,math.hydrateLegacyMath,math.serializeMaterialEditor);
   for (const value of ['A & B','<p><br></p>','<b>Teks</b>', '<span data-math="x^2" data-display="inline"></span>']) {
     const normalized=canonical(value);

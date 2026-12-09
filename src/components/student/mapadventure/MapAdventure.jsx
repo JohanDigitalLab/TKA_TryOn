@@ -494,7 +494,7 @@ export function Quiz({ session, game }) {
             {game.error || game.notice}
           </p>
         )}
-        {readOnly && <p role="status" className="rounded-xl bg-amber-100 p-3 text-sm">Waktu habis. Jawaban tersimpan sudah dikunci; hasil tersedia setelah sesi selesai.</p>}
+        {readOnly && <p role="status" className="rounded-xl bg-amber-100 p-3 text-sm text-slate-900">Waktu habis. Jawaban tersimpan sudah dikunci; hasil tersedia setelah sesi selesai.</p>}
         {saveStatus && <p role="status" className="text-sm text-amber-700">{saveStatus}</p>}
         <nav
           aria-label="Navigasi soal"
@@ -886,7 +886,7 @@ export default function MapAdventure() {
                   Petualangan Peta
                 </h1>
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-indigo-600 dark:text-indigo-400">
-                  Jelajah. Belajar. Bertumbuh.
+                  Jelajahi pulau materi.
                 </p>
               </div>
             </div>

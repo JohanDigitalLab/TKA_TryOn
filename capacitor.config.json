@@ -1,0 +1,13 @@
+{
+  "appId": "com.temansiswa.tka",
+  "appName": "TKA TryOut",
+  "webDir": "android-web",
+  "server": {
+    "url": "https://tka.temansiswa.com/m",
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

@@ -104,8 +104,8 @@ const LABEL = {
   sick: "Sedang kurang sehat",
   fainted: "Pingsan, perlu penyelamatan",
 };
-/** Self-contained vector illustration, shared by the room and adoption cards. */
-function PetIllustration({ species, status, small = false }) {
+/** Self-contained vector illustration, shared by the room and adoption cards (also used by the mobile app, /m/sahabat). */
+export function PetIllustration({ species, status, small = false }) {
   const reduced = useReducedMotion();
   const fainted = status === "fainted";
   const ill = status === "sick" || fainted;
@@ -561,7 +561,7 @@ export default function VirtualPetRoom() {
                   Sahabat Virtual
                 </h1>
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[var(--green)]">
-                  Belajar. Merawat. Tumbuh bersama.
+                  Rawat sahabat belajarmu.
                 </p>
               </div>
             </div>

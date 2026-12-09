@@ -1,0 +1,23 @@
+"use client";
+
+import Link from "next/link";
+import { ChevronLeft } from "lucide-react";
+import AccessGate from "@/components/m/access-gate";
+import VirtualPetRoom from "@/components/student/virtualpet/VirtualPetRoom";
+import "./sahabat.css";
+
+export default function MobilePet() {
+  return (
+    <AccessGate feature="GAMIFICATION">
+      <div className="m-pet-room">
+        <header className="sticky top-0 z-30 border-b border-slate-200 bg-white px-3 pt-[env(safe-area-inset-top)]">
+          <Link href="/m/aktivitas" className="flex min-h-11 items-center gap-1 text-sm font-bold text-indigo-600">
+            <ChevronLeft size={18} aria-hidden="true" />
+            Aktivitas
+          </Link>
+        </header>
+        <VirtualPetRoom />
+      </div>
+    </AccessGate>
+  );
+}

@@ -1,0 +1,140 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import {
+  activityStreak,
+  attemptHref,
+  buildActivityDays,
+  buildSubjectReview,
+  buildSubjectScores,
+  distinctScores,
+  groupHistoryByDay,
+  levelFromScore,
+  pickActiveAttempt,
+  resolveLevel,
+  weakTopicPerSubject,
+  weakTopics,
+} from "../src/lib/m/student-data.mjs";
+
+const subjects = [
+  { subject_code: "MAT", name: "Matematika" },
+  { subject_code: "BIN", name: "B. Indonesia" },
+  { subject_code: "FIS", name: "Fisika" },
+];
+const competency = [
+  { subject: "MAT", theme: "Aljabar", topic: "Persamaan Kuadrat", competency_level: "KURANG", score: 40, no_of_questions: 15, correct_answers: 6 },
+  { subject: "MAT", theme: "Aljabar", topic: "Fungsi", competency_level: "CUKUP", score: 70, no_of_questions: 10, correct_answers: 7 },
+  { subject: "MAT", theme: "Geometri", topic: "Bangun Datar", competency_level: "KUAT", score: 100, no_of_questions: 12, correct_answers: 12 },
+  { subject: "BIN", theme: "Teks", topic: "Ide Pokok", competency_level: "KURANG", score: 20 },
+  { subject: "VirtualPet", theme: "x", topic: "y", competency_level: "KURANG", score: 0 },
+];
+
+test("levelFromScore meniru get_competency_level (80/60) sebagai cadangan", () => {
+  assert.equal(levelFromScore(null), "NA");
+  assert.equal(levelFromScore(80), "KUAT");
+  assert.equal(levelFromScore(79.9), "CUKUP");
+  assert.equal(levelFromScore(60), "CUKUP");
+  assert.equal(levelFromScore(59), "KURANG");
+  assert.equal(levelFromScore(0), "KURANG");
+  assert.equal(levelFromScore(-1), "NA");
+});
+
+test("resolveLevel memakai hasil RPC yang valid, selain itu cadangan", () => {
+  assert.equal(resolveLevel("kuat", "KURANG"), "KUAT");
+  assert.equal(resolveLevel("CUKUP", "NA"), "CUKUP");
+  assert.equal(resolveLevel("???", "KURANG"), "KURANG");
+  assert.equal(resolveLevel(undefined, "NA"), "NA");
+});
+
+test("distinctScores unik, terurut, hanya bilangan", () => {
+  assert.deepEqual(distinctScores([70, null, 70, 55, NaN, undefined, 90]), [55, 70, 90]);
+  assert.deepEqual(distinctScores(null), []);
+});
+
+test("weakTopicPerSubject satu topik terlemah per mapel", () => {
+  const rows = [
+    ...competency,
+    { subject: "MAT", theme: "Geometri", topic: "Sudut", competency_level: "KURANG", score: 10 },
+  ];
+  const list = weakTopicPerSubject({ subjects, competency: rows });
+  assert.deepEqual(list.map((item) => [item.subjectName, item.label]), [
+    ["B. Indonesia", "Teks - Ide Pokok"],
+    ["Matematika", "Geometri - Sudut"],
+  ]);
+  assert.deepEqual(weakTopicPerSubject({ subjects, competency: [] }), []);
+});
+
+test("buildActivityDays default 10 hari", () => {
+  assert.equal(buildActivityDays([], new Date(2026, 11, 9)).length, 10);
+});
+
+test("buildSubjectScores satu kotak per mapel dan abaikan VirtualPet", () => {
+  const boxes = buildSubjectScores({ subjects, competency });
+  assert.deepEqual(boxes.map((box) => box.name), ["B. Indonesia", "Fisika", "Matematika"]);
+  assert.equal(boxes.find((box) => box.code === "MAT").score, 70);
+  assert.equal(boxes.find((box) => box.code === "FIS").level, "NA");
+  assert.equal(boxes.find((box) => box.code === "FIS").score, null);
+});
+
+test("weakTopics hanya KURANG, berlabel Tema - Topik, terlemah dulu", () => {
+  const all = weakTopics({ subjects, competency });
+  assert.deepEqual(all.map((item) => item.label), ["Teks - Ide Pokok", "Aljabar - Persamaan Kuadrat"]);
+  assert.equal(all[0].subjectName, "B. Indonesia");
+  assert.equal(weakTopics({ subjects, competency, subjectCode: "MAT" }).length, 1);
+});
+
+test("buildActivityDays dan activityStreak", () => {
+  const now = new Date(2026, 11, 9, 10);
+  const attempts = [
+    { started_at: new Date(2026, 11, 9, 8).toISOString() },
+    { started_at: new Date(2026, 11, 8, 20).toISOString() },
+    { started_at: new Date(2026, 11, 6, 9).toISOString() },
+  ];
+  const days = buildActivityDays(attempts, now, 14);
+  assert.equal(days.length, 14);
+  assert.equal(days.at(-1).today, true);
+  assert.equal(days.at(-1).active, true);
+  assert.equal(activityStreak(days), 2);
+  const idle = buildActivityDays([{ started_at: new Date(2026, 11, 8, 20).toISOString() }], now, 14);
+  assert.equal(activityStreak(idle), 1);
+});
+
+test("pickActiveAttempt melewati game dan memilih terbaru", () => {
+  const picked = pickActiveAttempt([
+    { attempt_id: "g", attempt_type: "GAMIFICATION", started_at: "2026-12-09T10:00:00Z" },
+    { attempt_id: "a", attempt_type: "EXERCISE", started_at: "2026-12-08T10:00:00Z" },
+    { attempt_id: "b", attempt_type: "TRYOUT", started_at: "2026-12-09T09:00:00Z" },
+  ]);
+  assert.equal(picked.attempt_id, "b");
+  assert.equal(pickActiveAttempt([]), null);
+  assert.equal(attemptHref({ attempt_id: "a b" }), "/m/ujian?attemptId=a%20b");
+});
+
+test("buildSubjectReview memisahkan deret simulasi dan latihan+tugas", () => {
+  const attempts = [
+    { attempt_id: "1", subject_name: "Matematika", attempt_type: "TRYOUT", score: 60, submitted_at: "2026-11-01T00:00:00Z" },
+    { attempt_id: "2", subject_name: "Matematika", attempt_type: "EXERCISE", score: 70, submitted_at: "2026-11-02T00:00:00Z" },
+    { attempt_id: "3", subject_name: "Matematika", attempt_type: "ASSIGNMENT", score: 90, submitted_at: "2026-11-03T00:00:00Z" },
+    { attempt_id: "4", subject_name: "Fisika", attempt_type: "TRYOUT", score: 10, submitted_at: "2026-11-03T00:00:00Z" },
+  ];
+  const review = buildSubjectReview({ subjects, attempts, competency }, "MAT");
+  assert.equal(review.name, "Matematika");
+  assert.deepEqual(review.tryout.map((p) => p.score), [60]);
+  assert.deepEqual(review.exam.map((p) => p.score), [70, 90]);
+  assert.deepEqual(review.themes.map((theme) => theme.title), ["Aljabar", "Geometri"]);
+  assert.equal(review.themes[0].topics.length, 2);
+  assert.equal(buildSubjectReview({ subjects, attempts, competency }, "XXX"), null);
+});
+
+test("groupHistoryByDay memberi judul Hari ini/Kemarin", () => {
+  const now = new Date(2026, 11, 9, 12);
+  const groups = groupHistoryByDay(
+    [
+      { attempt_id: "1", started_at: new Date(2026, 11, 9, 9).toISOString() },
+      { attempt_id: "2", started_at: new Date(2026, 11, 8, 9).toISOString() },
+      { attempt_id: "3", started_at: new Date(2026, 11, 8, 7).toISOString() },
+    ],
+    now,
+  );
+  assert.deepEqual(groups.map((group) => group.title), ["Hari ini", "Kemarin"]);
+  assert.equal(groups[1].rows.length, 2);
+});
