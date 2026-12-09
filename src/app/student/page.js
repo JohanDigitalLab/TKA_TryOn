@@ -240,6 +240,16 @@ function ActivityBadge({ attempts }) {
           );
         })}
       </div>
+      <p className="mt-6 text-center text-sm text-slate-600">
+        Ingin mengakses TKA TryOut langsung dari HP tanpa membuka browser?{" "}
+        <a
+          href="https://tka.temansiswa.com/apk/tka-tryout-release.apk"
+          download
+          className="font-bold text-blue-600 underline underline-offset-2 hover:text-blue-700"
+        >
+          Unduh aplikasi Android di sini!
+        </a>
+      </p>
     </section>
   );
 }
