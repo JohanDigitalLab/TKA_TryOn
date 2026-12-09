@@ -122,6 +122,8 @@ const React = await import('react');
 const { act, createElement: h } = React;
 const { createRoot } = await import('react-dom/client');
 const { transformSync } = require('next/dist/build/swc');
+const materialContent = await import('../src/lib/material-content.mjs');
+const materialMath = await import('../src/lib/admin/material-math.mjs');
 const loaded = new Map();
 function load(path) {
   if (loaded.has(path)) return loaded.get(path);
@@ -130,6 +132,9 @@ function load(path) {
   new Function('require', 'module', 'exports', code)(name => {
     if (name.endsWith('.css')) return {};
     if (name === '@/lib/student/virtualpet-client') return client;
+    if (name === '@/components/learning-material') return load('src/components/learning-material.js');
+    if (name === '@/lib/material-content.mjs') return materialContent;
+    if (name === '@/lib/admin/material-math.mjs') return materialMath;
     if (name.includes('BossFightQuestions')) return load('src/components/student/fightboss/BossFightQuestions.jsx');
     if (name === '@/lib/student/bossfight-client') return { categoryOptions: items => items[0].category_label.split('/').map(s => s.trim()) };
     if (name === 'framer-motion') return { motion: new Proxy({}, { get: (_target, key) => key }) };
@@ -158,6 +163,8 @@ test('mounted local mode: answers and navigation never hit the network; finish s
   const notices = [];
   try {
     await act(async () => { root.render(h(VirtualpetQuiz, { session: localSession(), busy: false, error: '', onFinish: async payload => { calls.push(payload); return finishResult; }, onNotify: message => notices.push(message) })); await pause(5); });
+    assert.equal(document.querySelector('#vp-question-title .material-content').textContent, 'Soal q1');
+    assert.deepEqual([...document.querySelectorAll('[aria-pressed] .material-content')].map(node => node.textContent), ['Satu', 'Dua']);
     await click(document.querySelector('[aria-pressed]'));
     assert.deepEqual(calls, [], 'answering must not dispatch any server action');
     await click(document.querySelector('[aria-label="Berikutnya"]'));
