@@ -122,6 +122,11 @@ test("buildSubjectReview memisahkan deret simulasi dan latihan+tugas", () => {
   assert.deepEqual(review.exam.map((p) => p.score), [70, 90]);
   assert.deepEqual(review.themes.map((theme) => theme.title), ["Aljabar", "Geometri"]);
   assert.equal(review.themes[0].topics.length, 2);
+  // Topik membawa kunci sesi latihan (subject/theme/topic) agar tombol Latihan Soal bisa memulai topik yang tepat.
+  assert.deepEqual(
+    { subject: review.themes[0].topics[0].subject, theme: review.themes[0].topics[0].theme, topic: review.themes[0].topics[0].topic },
+    { subject: "MAT", theme: "Aljabar", topic: "Fungsi" },
+  );
   assert.equal(buildSubjectReview({ subjects, attempts, competency }, "XXX"), null);
 });
 
