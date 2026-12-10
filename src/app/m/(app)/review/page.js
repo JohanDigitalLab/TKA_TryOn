@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ChevronLeft, Dumbbell } from "lucide-react";
 import { supabase } from "@/lib/supabase";
-import { buildSubjectReview, levelMeta, resolveLevel } from "@/lib/m/student-data.mjs";
+import { buildSubjectReview, levelMeta, mergeResultAttempts, resolveLevel } from "@/lib/m/student-data.mjs";
 import useCompetencyLevels from "@/components/m/use-competency-levels";
 import useStartExercise from "@/components/m/use-start-exercise";
 import { Card, LevelChip, Notice, SectionTitle, Toast } from "@/components/m/ui";
@@ -118,16 +118,37 @@ function ReviewContent() {
   useEffect(() => {
     let active = true;
     async function load() {
-      const { data, error } = await supabase.rpc("get_student_results", { p_user_id: null });
+      // get_student_results_v2(p_user_id, p_subject, p_limit): p_limit = maksimal attempt
+      // terbaru PER bucket PER mata pelajaran (default fungsi 5). Karena p_subject sudah
+      // membatasi satu mapel, tiap bucket (tryouts/exercises/gamifications) berisi 5 terbaru.
+      const { data, error } = await supabase.rpc("get_student_results_v2", {
+        p_subject: subject || null,
+        p_limit: 5,
+      });
       if (!active) return;
       if (error) setState({ loading: false, payload: null, error: error.message || "Review belum berhasil dimuat." });
-      else setState({ loading: false, payload: data || {}, error: "" });
+      else {
+        // v2 tidak lagi mengirim attempts datar: gabungkan tiga bucket menjadi attempts,
+        // dan gunakan subject_label dari competency sebagai nama mapel bila subjects kosong.
+        setState({
+          loading: false,
+          payload: data
+            ? {
+                ...data,
+                attempts: mergeResultAttempts(data),
+                subjects: Array.isArray(data.subjects) ? data.subjects : [],
+                competency: Array.isArray(data.competency) ? data.competency : [],
+              }
+            : {},
+          error: "",
+        });
+      }
     }
     void load();
-  return () => {
+    return () => {
       active = false;
     };
-  }, []);
+  }, [subject]);
 
   const review = useMemo(
     () => (state.payload && subject ? buildSubjectReview(state.payload, subject) : null),

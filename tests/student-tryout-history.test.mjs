@@ -5,8 +5,13 @@ const read = (path) => readFile(new URL(`../${path}`, import.meta.url), 'utf8');
 
 test('hasil siswa memakai RPC hasil tunggal dan tidak lagi memakai nama riwayat lama', async () => {
   const source = await read('src/app/student/results/page.js');
-  assert.match(source, /supabase\.rpc\("get_student_results", \{\s*p_user_id: isManagerAccount \? selectedUser \|\| null : null,\s*\}\)/);
+  assert.match(source, /supabase\.rpc\("get_student_results_v2", \{\s*p_user_id: isManagerAccount \? selectedUser \|\| null : null,\s*p_limit: 5,\s*\}\)/);
+  // Grafik per mapel memakai dua bucket terpisah, bukan attempts datar.
+  assert.match(source, /data\?\.tryouts/);
+  assert.match(source, /data\?\.exercises/);
+  assert.doesNotMatch(source, /mergeResultAttempts/);
   assert.match(source, /const selectedUser = requestedUser;/);
+  assert.doesNotMatch(source, /supabase\.rpc\("get_student_results"/);
   assert.doesNotMatch(source, /get_student_exam_history/);
   assert.doesNotMatch(source, /get_student_tryout_history/);
 });

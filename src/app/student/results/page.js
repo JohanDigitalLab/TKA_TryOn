@@ -355,20 +355,28 @@ function ResultsContent() {
         const isManagerAccount = accountType === "SCHOOL" || accountType === "ADMIN";
         setViewer({ accountType, fullName: profile?.full_name || "Siswa" });
 
-        const { data, error: rpcError } = await supabase.rpc("get_student_results", {
+        // v2: tryouts dan exercises sudah dipotong ke p_limit (5) attempt SUBMITTED terbaru
+        // PER mata pelajaran, persis kebutuhan kedua grafik per mapel di halaman ini.
+        const { data, error: rpcError } = await supabase.rpc("get_student_results_v2", {
           p_user_id: isManagerAccount ? selectedUser || null : null,
+          p_limit: 5,
         });
         if (!active) return;
         if (rpcError) throw rpcError;
 
         setStudents(Array.isArray(data?.students) ? data.students : []);
         // VirtualPet adalah gamifikasi, bukan mata pelajaran: jangan pernah
-        // dimasukkan ke pengelompokan hasil/kompetensi meskipun RPC lama mengirimnya.
+        // dimasukkan ke pengelompokan hasil/kompetensi meskipun RPC mengirimnya.
         const isVirtualpet = (value) => normalizeKey(value) === "virtualpet";
+        // Grafik: bucket tryouts -> Skor Tryout, bucket exercises -> Skor Latihan & Tugas.
+        // Bucket gamifications sengaja tidak dipakai di halaman Hasil.
+        const attempts = [...(Array.isArray(data?.tryouts) ? data.tryouts : []), ...(Array.isArray(data?.exercises) ? data.exercises : [])].filter(
+          (attempt) => !isVirtualpet(attempt.subject_name),
+        );
         setPayload({
           viewer: data?.viewer || null,
           subjects: Array.isArray(data?.subjects) ? data.subjects : [],
-          attempts: (Array.isArray(data?.attempts) ? data.attempts : []).filter((attempt) => !isVirtualpet(attempt.subject_name)),
+          attempts,
           competency: (Array.isArray(data?.competency) ? data.competency : []).filter((row) => !isVirtualpet(row.subject)),
         });
         setError("");

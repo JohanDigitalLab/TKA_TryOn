@@ -15,21 +15,27 @@ export function groupDeepeningTopics(rows, subjects) {
   }).filter(subject => subject.items.length);
 }
 
+// Sumber "Perlu Pendalaman Materi" = RPC get_student_competency(): satu panggilan untuk
+// daftar kompetensi siswa (dibangkitkan lebih dulu bila masih kosong) mengikuti jenjang siswa.
 export async function loadDeepeningTopics(client) {
   const { data: auth, error: authError } = await client.auth.getUser();
   if (authError || !auth?.user) throw new Error('Sesi akun tidak dapat diverifikasi.');
-  const { data: subjects, error } = await client.rpc('get_student_subjects');
+  const { data, error } = await client.rpc('get_student_competency');
   if (error) throw error;
-  const rows = [];
-  for (let offset = 0; ; offset += 500) {
-    const { data, error } = await client.from('student_competency')
-      .select('subject, theme, topic, competency_level, no_of_questions, correct_anwers, score').eq('user_id', auth.user.id)
-      .eq('competency_level', 'KURANG').order('subject').order('theme').order('topic').range(offset, offset + 499);
-    if (error) throw error;
-    rows.push(...(data || []));
-    if (!data || data.length < 500) break;
+  const rows = (Array.isArray(data) ? data : []).map((row) => ({
+    ...row,
+    competency_level: String(row.competency_level || '').toUpperCase(),
+  }));
+  // Daftar mapel diturunkan dari baris kompetensi (subject_label), tanpa RPC tambahan.
+  const subjects = [];
+  const seen = new Set();
+  for (const row of rows) {
+    const key = String(row.subject || '').trim().toLowerCase();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    subjects.push({ subject_code: row.subject, name: row.subject_label || row.subject });
   }
-  return groupDeepeningTopics(rows, subjects || []);
+  return groupDeepeningTopics(rows, subjects);
 }
 
 export async function startDeepeningExercise(client, item) {

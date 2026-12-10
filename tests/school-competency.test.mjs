@@ -63,7 +63,16 @@ test("recalc_student_competency generate saat kosong dan update incremental saat
   assert.match(fn, /public\.generate_student_competency\(p_user_uid, v_subject\)/);
   // 2. incremental: tambah answered & correct, hitung skor & level
   assert.match(fn, /no_of_questions = student_competency\.no_of_questions \+ EXCLUDED\.no_of_questions/);
+  // Kolom sudah diganti namanya menjadi correct_answers (migration-rename-correct-anwers.sql);
+  // body di bawah adalah definisi historis sebelum rename, jadi ejaan lama tetap diuji di sana.
   assert.match(fn, /correct_anwers = student_competency\.correct_anwers \+ EXCLUDED\.correct_anwers/);
+  const renamed = await read("docs/database/migration-rename-correct-anwers.sql");
+  const renamedStart = renamed.indexOf("CREATE OR REPLACE FUNCTION public.recalc_student_competency");
+  const renamedEnd = renamed.indexOf("-- 4. public.get_student_results");
+  const renamedFn = renamed.slice(renamedStart, renamedEnd);
+  assert.ok(renamedStart >= 0 && renamedEnd > renamedStart, "potongan recalc pada migration rename tidak ditemukan");
+  assert.match(renamedFn, /correct_answers = student_competency\.correct_answers \+ EXCLUDED\.correct_answers/);
+  assert.doesNotMatch(renamedFn, /correct_anwers/);
   assert.match(fn, /NULLIF\(student_competency\.no_of_questions \+ EXCLUDED\.no_of_questions, 0\)/);
   assert.match(fn, /public\.get_competency_level\(/);
   assert.match(fn, /attempt_status <> 'SUBMITTED'/);

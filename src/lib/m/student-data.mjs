@@ -206,6 +206,20 @@ function point(attempt) {
   };
 }
 
+/**
+ * get_student_results_v2 memisahkan attempts menjadi tryouts/exercises/gamifications.
+ * Kembalikan bentuk attempts datar agar buildSubjectReview tidak perlu dua varian.
+ */
+export function mergeResultAttempts(payload) {
+  if (!payload || typeof payload !== "object") return [];
+  if (Array.isArray(payload.attempts)) return payload.attempts;
+  return [
+    ...(Array.isArray(payload.tryouts) ? payload.tryouts : []),
+    ...(Array.isArray(payload.exercises) ? payload.exercises : []),
+    ...(Array.isArray(payload.gamifications) ? payload.gamifications : []),
+  ];
+}
+
 /** Data halaman Review per mapel: dua deret skor + kompetensi per tema → topik. */
 export function buildSubjectReview({ subjects = [], attempts = [], competency = [] } = {}, subjectCode) {
   const entry = subjectEntries(subjects, competency).find(
@@ -230,7 +244,7 @@ export function buildSubjectReview({ subjects = [], attempts = [], competency = 
       topic: row.topic,
       level: String(row.competency_level || "NA").toUpperCase(),
       answered: Number(row.no_of_questions || 0),
-      correct: Number(row.correct_answers ?? row.correct_anwers ?? 0),
+      correct: Number(row.correct_answers ?? 0),
     });
   }
   const grouped = [...themes.values()]

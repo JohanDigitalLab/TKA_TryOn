@@ -52,7 +52,7 @@ test("alias skor tetap didukung tetapi tidak ada fallback counter legacy", () =>
   assert.equal(calculateSummaryScore({ competency: [{ average_score: -5 }, { percentage: null }] }), 0);
   const counters = [
     { no_of_questions: 10, correct_answers: 8 },
-    { no_of_questions: "10", correct_anwers: "0" },
+    { no_of_questions: "10", correct_answers: "0" },
     { no_of_questions: 0, correct_answers: 0 },
   ];
   assert.equal(calculateSummaryScore({ competency: counters, attempts: rows([80]) }), null);

@@ -18,9 +18,10 @@ test("cache pre-load menyimpan, kedaluwarsa, dan membatasi nilai kosong", () => 
   assert.equal(getPreload(PRELOAD_KEYS.riwayatHistory), null);
 });
 
-test("beranda memuat lewat beginLoad dan prefetch rute tab sebelah", () => {
+test("beranda memuat kompetensi + riwayat lewat beginLoad dan prefetch rute tab sebelah", () => {
   const home = read("src/app/m/(app)/beranda/page.js");
-  assert.match(home, /beginLoad\(PRELOAD_KEYS\.aktivitasResults, \(\) =>\s*supabase\.rpc\("get_student_results", \{ p_user_id: null \}\)\)/);
+  // "Perlu Pendalaman" kini bersumber dari RPC get_student_competency (bukan payload results).
+  assert.match(home, /beginLoad\(PRELOAD_KEYS\.weakCompetency, \(\) =>\s*supabase\.rpc\("get_student_competency"\)\)/);
   assert.match(home, /beginLoad\(PRELOAD_KEYS\.riwayatHistory, \(\) =>\s*supabase\.rpc\("get_student_history", \{ p_limit: 500 \}\)\)/);
   assert.match(home, /router\.prefetch\("\/m\/aktivitas"\);/);
   assert.match(home, /router\.prefetch\("\/m\/riwayat"\);/);
@@ -46,14 +47,27 @@ test("aktivitas dan riwayat memakai cache serta gabung permintaan berjalan (beba
   assert.deepEqual(third.data, [{ attempt_id: "x" }]);
   // Loader yang meledak dikembalikan sebagai { data: null, error } ala supabase.
   clearPreload();
-  const broken = await loadCached(PRELOAD_KEYS.aktivitasResults, () => Promise.reject(new Error("offline")));
+  const broken = await loadCached(PRELOAD_KEYS.weakCompetency, () => Promise.reject(new Error("offline")));
   assert.equal(broken.data, null);
   assert.equal(broken.error.message, "offline");
   const activity = read("src/app/m/(app)/aktivitas/page.js");
   const history = read("src/app/m/(app)/riwayat/page.js");
-  assert.match(activity, /loadCached\(PRELOAD_KEYS\.aktivitasResults/);
-  assert.match(activity, /const cached = getPreload\(PRELOAD_KEYS\.aktivitasResults\);/);
+  assert.match(activity, /loadCached\(PRELOAD_KEYS\.weakCompetency/);
+  assert.match(activity, /const cached = getPreload\(PRELOAD_KEYS\.weakCompetency\);/);
   assert.match(history, /loadCached\(PRELOAD_KEYS\.riwayatHistory/);
+});
+
+test("aktivitas dan beranda memakai RPC get_student_competency untuk Perlu Pendalaman", () => {
+  const activity = read("src/app/m/(app)/aktivitas/page.js");
+  const home = read("src/app/m/(app)/beranda/page.js");
+  assert.match(activity, /supabase\.rpc\("get_student_competency"\)/);
+  assert.doesNotMatch(activity, /supabase\.rpc\("get_student_results"/);
+  assert.match(home, /supabase\.rpc\("get_student_competency"\)/);
+  // Skor Kompetensi Beranda kini ikut sumber get_student_competency; get_student_results tidak dipakai lagi.
+  assert.doesNotMatch(home, /supabase\.rpc\("get_student_results"/);
+  // generate_student_competency lama tidak boleh dipanggil ulang dari layar /m.
+  assert.doesNotMatch(activity, /supabase\.rpc\("generate_student_competency"/);
+  assert.doesNotMatch(home, /supabase\.rpc\("generate_student_competency"/);
 });
 
 test("daftar riwayat dibatasi maksimal 500 entri terakhir", () => {

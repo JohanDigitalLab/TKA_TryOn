@@ -34,7 +34,7 @@ test("halaman hasil memakai header portal dan kompetensi dari server", async () 
   const source = await read("src/app/student/results/page.js");
   assert.match(source, /import PortalHeader from "@\/components\/portal-header"/);
   assert.match(source, /<PortalHeader/);
-  assert.match(source, /supabase\.rpc\("get_student_results"/);
+  assert.match(source, /supabase\.rpc\("get_student_results_v2"/);
   assert.match(source, /kompetensi/i);
   assert.match(source, /KUAT: \{ label: "Kuat"/);
   assert.match(source, /CUKUP: \{ label: "Cukup"/);

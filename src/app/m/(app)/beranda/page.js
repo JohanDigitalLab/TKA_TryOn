@@ -271,22 +271,21 @@ export default function MobileHome() {
       const managed = profile?.is_managed === true;
       const calls = [
         supabase.rpc("get_student_active_attempts"),
-        // beginLoad: hasil tersimpan di cache pre-load dan bisa ditunggui halaman lain
-        // (Aktivitas/Riwayat ikut permintaan yang sama, tidak memicu RPC berat dua kali).
-        beginLoad(PRELOAD_KEYS.aktivitasResults, () => supabase.rpc("get_student_results", { p_user_id: null })),
+        // Satu sumber kompetensi untuk "Perlu Pendalaman" dan "Skor Kompetensi": RPC get_student_competency.
+        beginLoad(PRELOAD_KEYS.weakCompetency, () => supabase.rpc("get_student_competency")),
         beginLoad(PRELOAD_KEYS.riwayatHistory, () => supabase.rpc("get_student_history", { p_limit: 500 })),
         managed ? supabase.rpc("get_student_assignments") : Promise.resolve({ data: null }),
         managed ? supabase.rpc("get_mstudent_actions", { p_kind: "SCHEDULED_TRYOUT", p_page: 1 }) : Promise.resolve({ data: null }),
       ];
-      const [active_, results, history, assignments, tryouts] = await Promise.allSettled(calls);
+      const [active_, weak, history, assignments, tryouts] = await Promise.allSettled(calls);
       if (!active) return;
       const value = (settled) => (settled.status === "fulfilled" && !settled.value.error ? settled.value.data : null);
-      const failed = [active_, results, history].some((settled) => settled.status === "rejected" || settled.value?.error);
+      const failed = [active_, weak, history].some((settled) => settled.status === "rejected" || settled.value?.error);
       setData({
         loading: false,
         error: failed ? "Sebagian data belum berhasil dimuat. Tarik ulang dengan membuka kembali halaman ini." : "",
         attempts: Array.isArray(value(active_)) ? value(active_) : [],
-        results: value(results) || { subjects: [], attempts: [], competency: [] },
+        weakCompetency: Array.isArray(value(weak)) ? value(weak) : null,
         history: Array.isArray(value(history)) ? value(history) : [],
         assignments: Array.isArray(value(assignments)) ? value(assignments) : [],
         now: Date.now(),
@@ -304,8 +303,13 @@ export default function MobileHome() {
     };
   }, [profile?.is_managed, reload]);
 
-  const boxes = useMemo(() => (data.results ? buildSubjectScores(data.results) : []), [data.results]);
-  const weakList = useMemo(() => (data.results ? weakTopicPerSubject(data.results) : []), [data.results]);
+  // Satu sumber: daftar kompetensi dari RPC get_student_competency (baris memuat subject_label).
+  const competency = useMemo(
+    () => (Array.isArray(data.weakCompetency) ? data.weakCompetency : []),
+    [data.weakCompetency],
+  );
+  const boxes = useMemo(() => buildSubjectScores({ competency }), [competency]);
+  const weakList = useMemo(() => weakTopicPerSubject({ competency }), [competency]);
   const resume = useMemo(() => pickActiveAttempt(data.attempts), [data.attempts]);
   const xp = Number(profile?.xp_score ?? 0);
   const logoIndex = useRandomIndex(LOGO_COUNT);

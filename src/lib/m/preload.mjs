@@ -2,11 +2,12 @@
 // In-memory saja: cukup selama sesi SPA/Capacitor hidup; halaman tujuan tetap revalidasi ke server.
 const store = new Map();
 // Permintaan yang sedang berjalan per kunci: halaman lain boleh "ikut" hasil yang sama
-// daripada memicu RPC berat kedua (get_student_results menghitung ulang kompetensi).
+// daripada memicu RPC berat kedua (get_student_competency menghitung ulang kompetensi).
 const pending = new Map();
 
 export const PRELOAD_KEYS = {
-  aktivitasResults: "m-aktivitas:results",
+  // Daftar kompetensi (get_student_competency) dipakai bersama Beranda dan Aktivitas.
+  weakCompetency: "m-weak:competency",
   riwayatHistory: "m-riwayat:history",
 };
 
