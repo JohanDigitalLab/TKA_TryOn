@@ -43,6 +43,17 @@ test("semua tautan /m/... mengarah ke halaman yang ada", () => {
   assert.deepEqual(missing, []);
 });
 
+test("layar game mobile tidak merender bottom navigation", () => {
+  const appLayout = readFileSync(join(mobileApp, "(app)", "layout.js"), "utf8");
+  const gameLayout = readFileSync(join(mobileApp, "(game)", "layout.js"), "utf8");
+  // (app): bottom nav bersyarat pada daftar rute game.
+  assert.match(appLayout, /const GAME_PATHS = \["\/m\/sahabat", "\/m\/peta", "\/m\/boss"\];/);
+  assert.match(appLayout, /const hideBottomNav = GAME_PATHS\.some/);
+  assert.match(appLayout, /\{!hideBottomNav && <BottomNav \/>\}/);
+  // (game) memuat Peta dan Boss tanpa bottom nav sama sekali.
+  assert.doesNotMatch(gameLayout, /BottomNav/);
+});
+
 test("rute inti mobile tersedia", () => {
   const available = routes();
   for (const route of ["/m", "/m/login", "/m/register", "/m/beranda", "/m/aktivitas", "/m/riwayat", "/m/profil", "/m/review", "/m/simulasi", "/m/latihan", "/m/ujian", "/m/pembahasan", "/m/tugas", "/m/sahabat", "/m/peta", "/m/boss"]) {

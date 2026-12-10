@@ -2,9 +2,11 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { Zap } from "lucide-react";
 import { supabase } from "@/lib/supabase";
+import { PRELOAD_KEYS, setPreload } from "@/lib/m/preload.mjs";
 import { getTimeGreeting } from "@/lib/student/greeting.mjs";
 import useStartExercise from "@/components/m/use-start-exercise";
 import useRandomIndex from "@/components/m/use-random-index";
@@ -67,9 +69,17 @@ function SubscriptionCta() {
 }
 
 function ResumeCard({ attempt }) {
-  const title = attempt.subject_name || "Sesi";
   const type = String(attempt.attempt_type || "").toUpperCase();
-  const typeLabel = type === "TRYOUT" ? "Simulasi TKA" : type === "ASSIGNMENT" ? "Tugas Sekolah" : "Latihan Soal";
+  const GAME_LABELS = { BOSSFIGHT: "Boss Fight", VIRTUALPET: "Sahabat Virtual", MAPADVENTURE: "Petualangan Peta" };
+  const app = String(attempt.gamification_app ?? attempt.app ?? "").trim().toUpperCase();
+  const title = type === "GAMIFICATION" ? GAME_LABELS[app] || "Permainan" : attempt.subject_name || "Sesi";
+  const typeLabel = type === "TRYOUT"
+    ? "Simulasi TKA"
+    : type === "ASSIGNMENT"
+      ? "Tugas Sekolah"
+      : type === "GAMIFICATION"
+        ? "Gamifikasi"
+        : "Latihan Soal";
   return (
     <section aria-label="Lanjutkan sesi aktif" className="rounded-3xl bg-gradient-to-br from-indigo-600 to-violet-600 p-4 text-white">
       <p className="text-xs text-indigo-100">▶ Lanjutkan sesi aktif</p>
@@ -246,8 +256,15 @@ function AssignmentSection({ items, now }) {
 
 export default function MobileHome() {
   const { profile, reload } = useMobileUser();
+  const router = useRouter();
   const greeting = useSyncExternalStore(noopSubscribe, getTimeGreeting, serverGreeting);
   const [data, setData] = useState({ loading: true, error: "" });
+
+  // Prefetch chunk rute tab sebelah sekali; idempoten walau router berubah/StrictMode.
+  useEffect(() => {
+    router.prefetch("/m/aktivitas");
+    router.prefetch("/m/riwayat");
+  }, [router]);
 
   useEffect(() => {
     let active = true;
@@ -257,7 +274,7 @@ export default function MobileHome() {
       const calls = [
         supabase.rpc("get_student_active_attempts"),
         supabase.rpc("get_student_results", { p_user_id: null }),
-        supabase.rpc("get_student_history", { p_limit: 0 }),
+        supabase.rpc("get_student_history", { p_limit: 500 }),
         managed ? supabase.rpc("get_student_assignments") : Promise.resolve({ data: null }),
         managed ? supabase.rpc("get_mstudent_actions", { p_kind: "SCHEDULED_TRYOUT", p_page: 1 }) : Promise.resolve({ data: null }),
       ];
@@ -275,6 +292,10 @@ export default function MobileHome() {
         now: Date.now(),
         tryouts: Array.isArray(value(tryouts)?.rows) ? value(tryouts).rows : [],
       });
+      // Pre-load tab sebelah: data yang sudah terlanjur dimuat Beranda disimpan untuk
+      // Aktivitas dan Riwayat (halaman tujuan tetap revalidasi; chunk diprefetch terpisah).
+      setPreload(PRELOAD_KEYS.aktivitasResults, value(results));
+      setPreload(PRELOAD_KEYS.riwayatHistory, Array.isArray(value(history)) ? value(history) : null);
     }
     void load();
     const refresh = () => {

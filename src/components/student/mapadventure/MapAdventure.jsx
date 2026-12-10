@@ -825,7 +825,7 @@ export default function MapAdventure() {
     Boolean(node || game.quizOpen || game.material || game.chest),
     {
       lockKey: "mapadventure",
-      onBlocked: () => showBackToast("Tutup peta aktif sebelum kembali."),
+      onBlocked: () => showBackToast("Tutup peta aktif sebelum menekan tombol Kembali"),
       beforeUnloadMessage: "Aktivitas node masih berlangsung.",
     },
   );
