@@ -22,10 +22,15 @@ const STUDY = [
 ];
 
 function WeakSection() {
-  // Tampilkan hasil pre-load Beranda (bila masih segar) sambil tetap memuat ulang dari server.
+  // "Perlu Pendalaman" memakai RPC get_student_competency (kompetensi per jenjang/mapel).
+  // Hasil pre-load Beranda dipakai dulu (bila masih segar) sambil tetap memuat ulang dari server.
   const [state, setState] = useState(() => {
-    const cached = getPreload(PRELOAD_KEYS.aktivitasResults);
-    return { loading: cached === null, payload: cached, error: "" };
+    const cached = getPreload(PRELOAD_KEYS.weakCompetency);
+    return {
+      loading: cached === null,
+      payload: Array.isArray(cached) ? { subjects: [], competency: cached } : null,
+      error: "",
+    };
   });
   const [selected, setSelected] = useState(null);
   const { start, busyKey, notice, dismiss } = useStartExercise();
@@ -33,14 +38,13 @@ function WeakSection() {
   useEffect(() => {
     let active = true;
     async function load() {
-      // loadCached: pakai cache Beranda yang masih segar, atau ikut permintaan yang sedang
-      // berjalan, alih-alih menjalankan RPC berat (get_student_results) dari awal.
-      const { data, error } = await loadCached(PRELOAD_KEYS.aktivitasResults, () =>
-        supabase.rpc("get_student_results", { p_user_id: null }),
+      // loadCached: pakai cache Beranda yang masih segar, atau ikut permintaan yang sedang berjalan.
+      const { data, error } = await loadCached(PRELOAD_KEYS.weakCompetency, () =>
+        supabase.rpc("get_student_competency"),
       );
       if (!active) return;
       if (error) setState((current) => (current.payload ? current : { loading: false, payload: null, error: error.message || "Data kompetensi belum berhasil dimuat." }));
-      else setState({ loading: false, payload: data || {}, error: "" });
+      else setState({ loading: false, payload: { subjects: [], competency: Array.isArray(data) ? data : [] }, error: "" });
     }
     void load();
     return () => {

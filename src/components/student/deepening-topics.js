@@ -87,7 +87,7 @@ export default function DeepeningTopics() {
                 {group.items.map(item => <li key={JSON.stringify([item.theme, item.topic])} className="flex items-center gap-3 px-4 py-3 sm:px-5">
                   <div className="min-w-0 flex-1 break-words">
                     <p className="font-bold text-slate-900">{item.theme} · {item.topic}</p>
-                    <p className="mt-1 text-sm text-slate-500">Dikerjakan {item.no_of_questions ?? 0} · Benar {item.correct_anwers ?? 0} · Skor Kompetensi (0-100): {item.score !== null && item.score !== undefined ? Math.round(Number(item.score)) : 0}</p>
+                    <p className="mt-1 text-sm text-slate-500">Dikerjakan {item.no_of_questions ?? 0} · Benar {item.correct_answers ?? 0} · Skor Kompetensi (0-100): {item.score !== null && item.score !== undefined ? Math.round(Number(item.score)) : 0}</p>
                   </div>
                   <button type="button" disabled={starting} aria-label={`Latihan Soal: ${group.name}, ${item.theme}, ${item.topic}`} onClick={() => start(item)} className="ml-auto shrink-0 rounded-lg bg-blue-700 px-3 py-2 text-sm font-bold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:opacity-50">Latihan Soal</button>
                 </li>)}

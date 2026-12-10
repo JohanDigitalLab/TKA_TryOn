@@ -6,6 +6,7 @@ import {
   buildActivityDays,
   buildSubjectReview,
   buildSubjectScores,
+  mergeResultAttempts,
   distinctScores,
   groupHistoryByDay,
   levelFromScore,
@@ -118,6 +119,23 @@ test("attemptHref merutekan sesi game ke layar game, sesi ujian ke m/ujian", () 
   assert.equal(attemptHref({ attempt_type: "GAMIFICATION", app: "mapadventure" }), "/m/peta");
   // Game tak dikenal tetap punya tujuan aman.
   assert.equal(attemptHref({ attempt_type: "GAMIFICATION" }), "/m/aktivitas");
+});
+
+test("mergeResultAttempts menggabungkan bucket v2 dan mempertahankan attempts datar v1", () => {
+  assert.deepEqual(mergeResultAttempts(null), []);
+  assert.deepEqual(mergeResultAttempts({ attempts: [{ attempt_id: "a" }] }), [{ attempt_id: "a" }]);
+  const merged = mergeResultAttempts({
+    tryouts: [{ attempt_id: "t", attempt_type: "TRYOUT" }],
+    exercises: [{ attempt_id: "e", attempt_type: "EXERCISE" }, { attempt_id: "g", attempt_type: "ASSIGNMENT" }],
+    gamifications: [{ attempt_id: "m", attempt_type: "GAMIFICATION" }],
+  });
+  assert.deepEqual(merged.map((item) => item.attempt_id), ["t", "e", "g", "m"]);
+  // buildSubjectReview menerima hasil gabungan tanpa perubahan kontrak.
+  const review = buildSubjectReview(
+    { subjects, competency, attempts: merged.map((item) => ({ ...item, subject_name: "Matematika", submitted_at: "2026-11-04T00:00:00Z" })) },
+    "MAT",
+  );
+  assert.ok(review.tryout.length + review.exam.length >= 1);
 });
 
 test("buildSubjectReview memisahkan deret simulasi dan latihan+tugas", () => {

@@ -14,15 +14,25 @@ test('exact KURANG and subject code mapping, preserving theme/topic and deduplic
   assert.deepEqual(groupDeepeningTopics([item], [{ subject_code: 'math-smp', name: 'Matematika' }]), []);
 });
 
-test('loader authenticates, filters owner and KURANG, uses subject catalog', async () => {
+test('loader reads kompetensi via get_student_competency RPC and keeps only KURANG rows', async () => {
   const calls = [];
-  const query = {};
-  for (const method of ['select', 'eq', 'order']) query[method] = (...args) => { calls.push([method, ...args]); return query; };
-  query.range = async (...args) => { calls.push(['range', ...args]); return { data: [item] }; };
-  const client = { auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) }, rpc: async name => { assert.equal(name, 'get_student_subjects'); return { data: subjects }; }, from: name => { assert.equal(name, 'student_competency'); return query; } };
-  assert.equal((await loadDeepeningTopics(client))[0].items.length, 1);
-  assert.ok(calls.some(call => JSON.stringify(call) === JSON.stringify(['eq', 'user_id', 'owner'])));
-  assert.ok(calls.some(call => JSON.stringify(call) === JSON.stringify(['eq', 'competency_level', 'KURANG'])));
+  const rows = [
+    { ...item, subject_label: 'Matematika', correct_answers: 4 },
+    { ...item, topic: 'Bangun Datar', competency_level: 'kuat' },
+  ];
+  const client = {
+    auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) },
+    rpc: async name => { calls.push(name); assert.equal(name, 'get_student_competency'); return { data: rows }; },
+    // Query tabel langsung tidak boleh dipakai lagi (otoritas ada di RPC).
+    from: () => { throw new Error('akses tabel langsung tidak diharapkan'); },
+  };
+  const groups = await loadDeepeningTopics(client);
+  assert.deepEqual(calls, ['get_student_competency']);
+  assert.equal(groups.length, 1);
+  assert.equal(groups[0].name, 'Matematika');
+  assert.equal(groups[0].items.length, 1, 'hanya baris KURANG yang didalami');
+  assert.equal(groups[0].items[0].correct_answers, 4, 'kunci RPC diteruskan apa adanya ke UI');
+  assert.ok(!('correct_anwers' in groups[0].items[0]), 'alias typo lama tidak boleh dibuat lagi');
   client.auth.getUser = async () => ({ data: {} });
   await assert.rejects(loadDeepeningTopics(client), /Sesi akun/);
 });
