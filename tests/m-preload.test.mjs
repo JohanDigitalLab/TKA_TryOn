@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { PRELOAD_KEYS, clearPreload, getPreload, setPreload } from "../src/lib/m/preload.mjs";
+import { PRELOAD_KEYS, beginLoad, clearPreload, getPreload, loadCached, setPreload } from "../src/lib/m/preload.mjs";
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 
@@ -18,25 +18,42 @@ test("cache pre-load menyimpan, kedaluwarsa, dan membatasi nilai kosong", () => 
   assert.equal(getPreload(PRELOAD_KEYS.riwayatHistory), null);
 });
 
-test("beranda menabung hasil & riwayat lalu prefetch rute tab sebelah", () => {
+test("beranda memuat lewat beginLoad dan prefetch rute tab sebelah", () => {
   const home = read("src/app/m/(app)/beranda/page.js");
-  assert.match(home, /setPreload\(PRELOAD_KEYS\.aktivitasResults, value\(results\)\);/);
-  assert.match(home, /setPreload\(PRELOAD_KEYS\.riwayatHistory, Array\.isArray\(value\(history\)\) \? value\(history\) : null\);/);
+  assert.match(home, /beginLoad\(PRELOAD_KEYS\.aktivitasResults, \(\) =>\s*supabase\.rpc\("get_student_results", \{ p_user_id: null \}\)\)/);
+  assert.match(home, /beginLoad\(PRELOAD_KEYS\.riwayatHistory, \(\) =>\s*supabase\.rpc\("get_student_history", \{ p_limit: 500 \}\)\)/);
   assert.match(home, /router\.prefetch\("\/m\/aktivitas"\);/);
   assert.match(home, /router\.prefetch\("\/m\/riwayat"\);/);
   // Sumber data riwayat Beranda kini sama dengan halaman Riwayat (500 terakhir), bukan tanpa batas.
-  assert.match(home, /get_student_history", \{ p_limit: 500 \}/);
   assert.doesNotMatch(home, /get_student_history", \{ p_limit: 0 \}/);
 });
 
-test("aktivitas dan riwayat memakai cache pre-load sambil revalidasi", () => {
+test("aktivitas dan riwayat memakai cache serta gabung permintaan berjalan (beban RPC tidak dobel)", async () => {
+  clearPreload();
+  let calls = 0;
+  const loader = async () => {
+    calls += 1;
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    return { data: [{ attempt_id: "x" }], error: null };
+  };
+  const first = beginLoad(PRELOAD_KEYS.riwayatHistory, loader);
+  const second = await loadCached(PRELOAD_KEYS.riwayatHistory, loader);
+  assert.equal(await first, second, "permintaan kedua harus mengikuti promise yang sedang berjalan");
+  assert.equal(calls, 1, "RPC berat hanya boleh dijalankan sekali");
+  // Setelah selesai, hasil tersimpan di cache: loadCached berikutnya tidak memanggil loader.
+  const third = await loadCached(PRELOAD_KEYS.riwayatHistory, loader);
+  assert.equal(calls, 1);
+  assert.deepEqual(third.data, [{ attempt_id: "x" }]);
+  // Loader yang meledak dikembalikan sebagai { data: null, error } ala supabase.
+  clearPreload();
+  const broken = await loadCached(PRELOAD_KEYS.aktivitasResults, () => Promise.reject(new Error("offline")));
+  assert.equal(broken.data, null);
+  assert.equal(broken.error.message, "offline");
   const activity = read("src/app/m/(app)/aktivitas/page.js");
   const history = read("src/app/m/(app)/riwayat/page.js");
+  assert.match(activity, /loadCached\(PRELOAD_KEYS\.aktivitasResults/);
   assert.match(activity, /const cached = getPreload\(PRELOAD_KEYS\.aktivitasResults\);/);
-  assert.match(activity, /loading: cached === null/);
-  assert.match(activity, /supabase\.rpc\("get_student_results", \{ p_user_id: null \}\)/);
-  assert.match(history, /const cached = getPreload\(PRELOAD_KEYS\.riwayatHistory\);/);
-  assert.match(history, /loading: cached === null/);
+  assert.match(history, /loadCached\(PRELOAD_KEYS\.riwayatHistory/);
 });
 
 test("daftar riwayat dibatasi maksimal 500 entri terakhir", () => {

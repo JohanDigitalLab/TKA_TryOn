@@ -5,9 +5,9 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import { buildSubjectScores, weakTopics } from "@/lib/m/student-data.mjs";
-import { PRELOAD_KEYS, getPreload } from "@/lib/m/preload.mjs";
+import { PRELOAD_KEYS, getPreload, loadCached } from "@/lib/m/preload.mjs";
 import useStartExercise from "@/components/m/use-start-exercise";
-import { Card, Notice, SectionTitle } from "@/components/m/ui";
+import { Card, Notice, SectionTitle, Toast } from "@/components/m/ui";
 
 // Sementara memakai halaman web yang sudah ada; layar mobile native menyusul bertahap.
 const GAMES = [
@@ -28,14 +28,18 @@ function WeakSection() {
     return { loading: cached === null, payload: cached, error: "" };
   });
   const [selected, setSelected] = useState(null);
-  const { start, busyKey, notice } = useStartExercise();
+  const { start, busyKey, notice, dismiss } = useStartExercise();
 
   useEffect(() => {
     let active = true;
     async function load() {
-      const { data, error } = await supabase.rpc("get_student_results", { p_user_id: null });
+      // loadCached: pakai cache Beranda yang masih segar, atau ikut permintaan yang sedang
+      // berjalan, alih-alih menjalankan RPC berat (get_student_results) dari awal.
+      const { data, error } = await loadCached(PRELOAD_KEYS.aktivitasResults, () =>
+        supabase.rpc("get_student_results", { p_user_id: null }),
+      );
       if (!active) return;
-      if (error) setState({ loading: false, payload: null, error: error.message || "Data kompetensi belum berhasil dimuat." });
+      if (error) setState((current) => (current.payload ? current : { loading: false, payload: null, error: error.message || "Data kompetensi belum berhasil dimuat." }));
       else setState({ loading: false, payload: data || {}, error: "" });
     }
     void load();
@@ -55,7 +59,11 @@ function WeakSection() {
     <section aria-label="Perlu Pendalaman" className="space-y-2">
       <SectionTitle>Perlu Pendalaman</SectionTitle>
       {state.loading && <p role="status" className="text-sm text-slate-500">Memuat…</p>}
-      {state.error && <Notice tone="error">{state.error}</Notice>}
+      {state.error && (
+        <Toast tone="error" onDismiss={() => setState((current) => ({ ...current, error: "" }))}>
+          {state.error}
+        </Toast>
+      )}
       {subjects.length > 0 && (
         <div className="flex flex-wrap gap-2" role="tablist" aria-label="Mata pelajaran">
           {subjects.map((subject) => (
@@ -100,14 +108,14 @@ function WeakSection() {
         </Card>
       )}
       {notice && (
-        <Notice tone={notice.tone}>
+        <Toast tone={notice.tone} onDismiss={dismiss}>
           {notice.text}{" "}
           {notice.href && (
             <Link href={notice.href} className="font-bold underline">
               {notice.label || "Lanjutkan"}
             </Link>
           )}
-        </Notice>
+        </Toast>
       )}
     </section>
   );

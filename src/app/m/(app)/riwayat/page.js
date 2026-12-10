@@ -5,7 +5,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { filterCompletedHistoryRows, getHistoryTypeLabel } from "@/lib/student/history.mjs";
 import { groupHistoryByDay } from "@/lib/m/student-data.mjs";
-import { PRELOAD_KEYS, getPreload } from "@/lib/m/preload.mjs";
+import { PRELOAD_KEYS, getPreload, loadCached } from "@/lib/m/preload.mjs";
 import { Card, Notice } from "@/components/m/ui";
 
 const FILTERS = [
@@ -36,33 +36,30 @@ function HistoryList({ rows, loading, error }) {
   return groups.map((group) => (
     <section key={group.key} className="space-y-2" aria-label={group.title}>
       <h2 className="text-xs font-bold text-slate-500">{group.title}</h2>
-      <Card className="divide-y divide-slate-100 !p-0">
-        {group.rows.map((row) => {
-          const body = (
-            <div className="flex items-center gap-3 px-3.5 py-3">
-              <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-indigo-100 text-lg" aria-hidden="true">
-                {ICONS[row.attempt_type] || "✏️"}
-              </span>
-              <div className="min-w-0 flex-1">
-                <p className="truncate text-sm font-bold">
-                  {getHistoryTypeLabel(row)}
-                  {row.subject_name ? ` · ${row.subject_name}` : ""}
-                </p>
-                <p className="text-[11px] text-slate-500">
-                  {new Date(row.submitted_at || row.started_at).toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" })}
-                </p>
-              </div>
-              {row.score !== null && row.score !== undefined && (
-                <span className="rounded-lg bg-slate-100 px-2 py-0.5 text-xs font-extrabold">{row.score}</span>
-              )}
+      <Card className="divide-y divide-slate-100 !px-3.5 !py-1">
+        {group.rows.map((row) => (
+          <Link
+            key={row.attempt_id}
+            href={`/m/pembahasan?attemptId=${encodeURIComponent(row.attempt_id)}`}
+            className="flex items-center gap-3 py-2.5 active:bg-slate-50"
+          >
+            <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-indigo-100 text-lg" aria-hidden="true">
+              {ICONS[row.attempt_type] || "✏️"}
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="truncate text-sm font-bold">
+                {getHistoryTypeLabel(row)}
+                {row.subject_name ? ` · ${row.subject_name}` : ""}
+              </p>
+              <p className="text-[11px] text-slate-500">
+                {new Date(row.submitted_at || row.started_at).toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" })}
+              </p>
             </div>
-          );
-          return (
-            <Link key={row.attempt_id} href={`/m/pembahasan?attemptId=${encodeURIComponent(row.attempt_id)}`} className="block active:bg-slate-50">
-              {body}
-            </Link>
-          );
-        })}
+            {row.score !== null && row.score !== undefined && (
+              <span className="rounded-lg bg-slate-100 px-2 py-0.5 text-xs font-extrabold">{row.score}</span>
+            )}
+          </Link>
+        ))}
       </Card>
     </section>
   ));
@@ -79,7 +76,10 @@ export default function MobileHistory() {
   useEffect(() => {
     let active = true;
     async function load() {
-      const { data, error } = await supabase.rpc("get_student_history", { p_limit: 500 });
+      // Cache/permintaan Beranda dipakai bersama agar riwayat tampil tanpa menunggu RPC ulang.
+      const { data, error } = await loadCached(PRELOAD_KEYS.riwayatHistory, () =>
+        supabase.rpc("get_student_history", { p_limit: 500 }),
+      );
       if (!active) return;
       if (error) setState((current) => (current.rows.length ? { ...current, error: "" } : { loading: false, rows: [], error: error.message || "Riwayat belum berhasil dimuat." }));
       else setState({ loading: false, rows: filterCompletedHistoryRows(data).slice(0, 500), error: "" });

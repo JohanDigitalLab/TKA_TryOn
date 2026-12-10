@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { startDeepeningExercise } from "@/lib/student/deepening.mjs";
@@ -37,5 +37,7 @@ export default function useStartExercise() {
     }
   }
 
-  return { start, busyKey, notice };
+  const dismiss = useCallback(() => setNotice(null), []);
+
+  return { start, busyKey, notice, dismiss };
 }

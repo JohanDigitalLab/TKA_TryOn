@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { Zap } from "lucide-react";
 import { supabase } from "@/lib/supabase";
-import { PRELOAD_KEYS, setPreload } from "@/lib/m/preload.mjs";
+import { PRELOAD_KEYS, beginLoad } from "@/lib/m/preload.mjs";
 import { getTimeGreeting } from "@/lib/student/greeting.mjs";
 import useStartExercise from "@/components/m/use-start-exercise";
 import useRandomIndex from "@/components/m/use-random-index";
@@ -25,7 +25,7 @@ import useCompetencyLevels from "@/components/m/use-competency-levels";
 import { openActivationWhatsApp } from "@/lib/m/activation";
 import { assignmentHref, formatDue, homeAssignments } from "@/lib/m/assignments.mjs";
 import { useMobileUser } from "@/components/m/mobile-guard";
-import { Card, LevelChip, Notice, SectionTitle } from "@/components/m/ui";
+import { Card, LevelChip, SectionTitle, Toast } from "@/components/m/ui";
 
 function formatEvent(value) {
   if (!value) return "-";
@@ -63,7 +63,7 @@ function SubscriptionCta() {
           </button>
         </div>
       </div>
-      {message && <Notice tone="warn">{message}</Notice>}
+      {message && <Toast tone="warn" onDismiss={() => setMessage("")}>{message}</Toast>}
     </section>
   );
 }
@@ -130,7 +130,7 @@ function ActivityStrip({ attempts }) {
 }
 
 function WeakTopicsCta({ items }) {
-  const { start, busyKey, notice } = useStartExercise();
+  const { start, busyKey, notice, dismiss } = useStartExercise();
   if (!items.length) return null;
   return (
     <Card className="border-indigo-200">
@@ -158,16 +158,14 @@ function WeakTopicsCta({ items }) {
         })}
       </div>
       {notice && (
-        <div className="mt-2">
-          <Notice tone={notice.tone}>
-            {notice.text}{" "}
-            {notice.href && (
-              <Link href={notice.href} className="font-bold underline">
-                {notice.label || "Lanjutkan"}
-              </Link>
-            )}
-          </Notice>
-        </div>
+        <Toast tone={notice.tone} onDismiss={dismiss}>
+          {notice.text}{" "}
+          {notice.href && (
+            <Link href={notice.href} className="font-bold underline">
+              {notice.label || "Lanjutkan"}
+            </Link>
+          )}
+        </Toast>
       )}
     </Card>
   );
@@ -273,8 +271,10 @@ export default function MobileHome() {
       const managed = profile?.is_managed === true;
       const calls = [
         supabase.rpc("get_student_active_attempts"),
-        supabase.rpc("get_student_results", { p_user_id: null }),
-        supabase.rpc("get_student_history", { p_limit: 500 }),
+        // beginLoad: hasil tersimpan di cache pre-load dan bisa ditunggui halaman lain
+        // (Aktivitas/Riwayat ikut permintaan yang sama, tidak memicu RPC berat dua kali).
+        beginLoad(PRELOAD_KEYS.aktivitasResults, () => supabase.rpc("get_student_results", { p_user_id: null })),
+        beginLoad(PRELOAD_KEYS.riwayatHistory, () => supabase.rpc("get_student_history", { p_limit: 500 })),
         managed ? supabase.rpc("get_student_assignments") : Promise.resolve({ data: null }),
         managed ? supabase.rpc("get_mstudent_actions", { p_kind: "SCHEDULED_TRYOUT", p_page: 1 }) : Promise.resolve({ data: null }),
       ];
@@ -292,10 +292,6 @@ export default function MobileHome() {
         now: Date.now(),
         tryouts: Array.isArray(value(tryouts)?.rows) ? value(tryouts).rows : [],
       });
-      // Pre-load tab sebelah: data yang sudah terlanjur dimuat Beranda disimpan untuk
-      // Aktivitas dan Riwayat (halaman tujuan tetap revalidasi; chunk diprefetch terpisah).
-      setPreload(PRELOAD_KEYS.aktivitasResults, value(results));
-      setPreload(PRELOAD_KEYS.riwayatHistory, Array.isArray(value(history)) ? value(history) : null);
     }
     void load();
     const refresh = () => {
@@ -336,7 +332,11 @@ export default function MobileHome() {
         <p role="status" className="py-8 text-center text-sm text-slate-500">Memuat ruang belajar…</p>
       ) : (
         <>
-          {data.error && <Notice tone="warn">{data.error}</Notice>}
+          {data.error && (
+            <Toast tone="warn" onDismiss={() => setData((current) => ({ ...current, error: "" }))}>
+              {data.error}
+            </Toast>
+          )}
           {resume && <ResumeCard attempt={resume} />}
           <ActivityStrip attempts={data.history} />
           <PetStatusCard />

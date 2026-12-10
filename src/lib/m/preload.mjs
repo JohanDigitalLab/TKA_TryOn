@@ -1,6 +1,9 @@
 // Cache RAM kecil untuk pre-load data halaman /m dari Beranda (stale-while-revalidate).
 // In-memory saja: cukup selama sesi SPA/Capacitor hidup; halaman tujuan tetap revalidasi ke server.
 const store = new Map();
+// Permintaan yang sedang berjalan per kunci: halaman lain boleh "ikut" hasil yang sama
+// daripada memicu RPC berat kedua (get_student_results menghitung ulang kompetensi).
+const pending = new Map();
 
 export const PRELOAD_KEYS = {
   aktivitasResults: "m-aktivitas:results",
@@ -25,7 +28,42 @@ export function getPreload(key, maxAgeMs = DEFAULT_MAX_AGE_MS) {
   return entry.value;
 }
 
+/** Jalankan loader (pengembalian {data, error} ala supabase) dan simpan hasilnya ke cache. */
+export function beginLoad(key, loader) {
+  const run = (async () => {
+    try {
+      const result = await loader();
+      if (!result?.error) setPreload(key, result?.data);
+      return result;
+    } catch (caught) {
+      // Bentuk seperti error RPC supabase agar pemanggil tidak perlu try/catch.
+      return { data: null, error: caught };
+    } finally {
+      pending.delete(key);
+    }
+  })();
+  pending.set(key, run);
+  return run;
+}
+
+/**
+ * Muat data halaman: pakai cache segar → {data, error:null}; gabung permintaan berjalan →
+ * hasil loader; selain itu mulai permintaan baru via beginLoad.
+ */
+export async function loadCached(key, loader, maxAgeMs = DEFAULT_MAX_AGE_MS) {
+  const cached = getPreload(key, maxAgeMs);
+  if (cached !== null) return { data: cached, error: null };
+  const inflight = pending.get(key);
+  if (inflight) return inflight;
+  return beginLoad(key, loader);
+}
+
 export function clearPreload(key) {
-  if (key === undefined) store.clear();
-  else store.delete(key);
+  if (key === undefined) {
+    store.clear();
+    pending.clear();
+  } else {
+    store.delete(key);
+    pending.delete(key);
+  }
 }
