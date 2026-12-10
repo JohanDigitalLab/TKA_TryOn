@@ -359,7 +359,7 @@ function ExamContent() {
             {strict ? (
               <p className="truncate text-[11px] font-bold text-slate-500">🔒 {exam.subjectName} · {TYPE_LABEL[exam.attemptType]}</p>
             ) : (
-              <Link href="/m/beranda" className="text-[11px] font-bold text-indigo-600">← Keluar (jawaban tersimpan otomatis)</Link>
+              <Link href="/m/beranda" className="text-[11px] font-bold text-indigo-600 dark:text-white">← Keluar (jawaban tersimpan otomatis)</Link>
             )}
             <p className="text-base font-extrabold">Soal {index + 1} / {exam.questions.length}</p>
           </div>

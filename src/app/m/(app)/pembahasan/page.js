@@ -107,7 +107,7 @@ function ReviewContent() {
 
   return (
     <div className="space-y-4">
-      <Link href="/m/riwayat" className="flex min-h-11 items-center gap-1 text-sm font-bold text-indigo-600">
+      <Link href="/m/riwayat" className="flex min-h-11 items-center gap-1 text-sm font-bold text-indigo-600 dark:text-white">
         <ChevronLeft size={18} aria-hidden="true" />
         Pembahasan
       </Link>
@@ -118,7 +118,7 @@ function ReviewContent() {
         <Card>
           <p className="text-xs text-slate-500">{reviewTypeLabel(state.review.attempt_type)}</p>
           <div className="mt-1 flex items-end justify-between">
-            <p className="text-4xl font-extrabold text-indigo-600">{summary.score.toFixed(0)}</p>
+            <p className="text-4xl font-extrabold text-indigo-600 dark:text-white">{summary.score.toFixed(0)}</p>
             <div className="text-right text-xs">
               <p><b className="text-emerald-600">{summary.counts.correct} benar</b> · <b className="text-rose-600">{summary.counts.wrong} salah</b> · <b className="text-slate-500">{summary.counts.unanswered} kosong</b></p>
               <p className="text-slate-500">dari {summary.total} soal</p>

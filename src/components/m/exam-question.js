@@ -37,7 +37,7 @@ export default function ExamQuestion({ question, answer, onChoose, disabled }) {
     <div className={`space-y-3 ${disabled ? "pointer-events-none opacity-60" : ""}`}>
       {(question.stimulus || question.stimulusImage) && (
         <details open className="rounded-2xl border border-slate-200 bg-white p-3">
-          <summary className="cursor-pointer text-xs font-bold text-indigo-700">Bacaan / stimulus</summary>
+          <summary className="cursor-pointer text-xs font-bold text-indigo-700 dark:text-slate-300">Bacaan / stimulus</summary>
           <div className="mt-2 text-sm">
             {question.stimulusImage && (
               // eslint-disable-next-line @next/next/no-img-element
