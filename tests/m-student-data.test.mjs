@@ -14,6 +14,7 @@ import {
   resolveLevel,
   weakTopicPerSubject,
   weakTopics,
+  weakTopicsWithFallback,
 } from "../src/lib/m/student-data.mjs";
 
 const subjects = [
@@ -62,6 +63,47 @@ test("weakTopicPerSubject satu topik terlemah per mapel", () => {
     ["Matematika", "Geometri - Sudut"],
   ]);
   assert.deepEqual(weakTopicPerSubject({ subjects, competency: [] }), []);
+});
+
+test("weakTopicPerSubject fallback: tanpa KURANG, ambil satu topik NA (skor kosong)", () => {
+  const rows = [
+    { subject: "MAT", theme: "Aljabar", topic: "Persamaan Kuadrat", competency_level: "KURANG", score: 40 },
+  ];
+  // Masih ada KURANG -> perilaku lama tidak berubah (tidak ikut topik NA).
+  assert.deepEqual(weakTopicPerSubject({ subjects, competency: rows }).map((i) => i.label), ["Aljabar - Persamaan Kuadrat"]);
+  const none = [
+    { subject: "FIS", theme: "Listrik", topic: "Arus", competency_level: "NA", score: null },
+    { subject: "MAT", theme: "Geometri", topic: "Bangun Ruang", competency_level: "KUAT", score: 90 },
+    { subject: "BIN", theme: "Teks", topic: "Gagasan", competency_level: "NA", score: null },
+    { subject: "BIN", theme: "", topic: "Tanpa tema", competency_level: "NA", score: null },
+    { subject: "VirtualPet", theme: "x", topic: "y", competency_level: "NA", score: null },
+  ];
+  const list = weakTopicPerSubject({ subjects, competency: none });
+  assert.equal(list.length, 1, "tepat satu topik cadangan");
+  assert.equal(list[0].level, "NA");
+  assert.equal(list[0].label, "Teks - Gagasan", "topik NA pertama menurut urutan mapel");
+  assert.deepEqual(weakTopicPerSubject({ subjects, competency: [{ subject: "MAT", theme: "A", topic: "B", competency_level: "CUKUP", score: 65 }] }), []);
+});
+
+test("weakTopicsWithFallback: KURANG dulu, disusul NA hingga maksimal limit per mapel", () => {
+  const rows = [
+    { subject: "MAT", theme: "Aljabar", topic: "Persamaan Kuadrat", competency_level: "KURANG", score: 40 },
+    { subject: "MAT", theme: "Geometri", topic: "Bangun Datar", competency_level: "NA", score: null },
+    { subject: "MAT", theme: "Geometri", topic: "Sudut", competency_level: "NA", score: null },
+    { subject: "MAT", theme: "Statistika", topic: "Diagram", competency_level: "KUAT", score: 95 },
+    { subject: "BIN", theme: "Teks", topic: "Ide Pokok", competency_level: "NA", score: null },
+  ];
+  const mat = weakTopicsWithFallback({ subjects, competency: rows, subjectCode: "MAT" });
+  assert.deepEqual(mat.map((item) => item.label), ["Aljabar - Persamaan Kuadrat", "Geometri - Bangun Datar", "Geometri - Sudut"]);
+  assert.deepEqual(mat.map((item) => item.level), ["KURANG", "NA", "NA"]);
+  // 4 KURANG >= limit? tetap semua; dengan limit 3 hanya tiga terlemah KURANG.
+  const many = Array.from({ length: 6 }, (_, i) => ({ subject: "MAT", theme: "T", topic: `P${i}`, competency_level: "KURANG", score: 10 + i }));
+  assert.equal(weakTopicsWithFallback({ subjects, competency: many }).length, 6, "tidak menambah NA saat KURANG sudah >= 5");
+  // Batas "maksimal 5" berlaku untuk top-up NA, bukan total baris.
+  assert.equal(weakTopicsWithFallback({ subjects, competency: rows, naLimit: 1 }).length, 2);
+  assert.equal(weakTopicsWithFallback({ subjects, competency: rows, naLimit: 0 }).length, 1);
+  // Tanpa apa-2 yang memenuhi -> kosong.
+  assert.deepEqual(weakTopicsWithFallback({ subjects, competency: [], subjectCode: "FIS" }), []);
 });
 
 test("buildActivityDays default 10 hari", () => {

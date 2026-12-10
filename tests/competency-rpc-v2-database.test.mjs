@@ -60,8 +60,8 @@ test(
       "utf8",
     );
     await db.exec(migration);
-    // Draft v2 memakai kolom lama "correct_anwers" (sesuai skema saat draft diterapkan).
-    // Migration rename diterapkan setelah seeding, seperti urutan di database live.
+    // Fixture memakai kolom lama "correct_anwers" (state database live sebelum rename); body plpgsql
+    // baru divalidasi saat dipanggil, jadi migration rename diterapkan dulu sebelum fungsi dieksekusi.
     const renameMigration = await readFile(
       new URL("../docs/database/migration-rename-correct-anwers.sql", import.meta.url),
       "utf8",

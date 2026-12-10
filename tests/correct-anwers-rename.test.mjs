@@ -84,9 +84,11 @@ test("rename migration: transaksional, ACL di-assert ulang, fail-closed sebelum 
   assert.deepEqual(drops, ["DROP FUNCTION IF EXISTS public.get_student_results_v2(uuid, text);"]);
 });
 
-test("draft v2 tetap memakai kolom lama (riwayat penerapan) dengan catatan urutan", () => {
-  // Draft v2 adalah definisi "sebagaimana diterapkan" sebelum rename; rename menggantinya.
-  assert.match(v2draft, /'correct_answers', sc\.correct_anwers,/);
+test("draft v2 memakai ejaan kolom baru dengan catatan urutan rename", () => {
+  // Draft v2 kini memakai correct_answers; database lama yang memakai draft versi sebelumnya
+  // tetap harus menjalankan migration rename (kolom + definisi ulang fungsi).
+  assert.equal((v2draft.match(/sc\.correct_anwers/g) || []).length, 0);
+  assert.match(v2draft, /'correct_answers', sc\.correct_answers,/);
   assert.match(v2draft, /migration-rename-correct-anwers\.sql/);
 });
 

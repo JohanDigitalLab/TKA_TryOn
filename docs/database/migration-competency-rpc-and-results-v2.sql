@@ -18,9 +18,10 @@
 --
 -- Tidak mengubah tabel, RLS, policy, trigger, maupun objek lain. Satu-satunya DROP adalah overload
 -- get_student_results_v2(uuid, text) milik draft ini sendiri, agar tidak menjadi dua fungsi ambigu.
--- Catatan: fungsi di bawah masih memakai nama kolom lama "correct_anwers" sesuai skema saat draft ini
--- diterapkan. migration-rename-correct-anwers.sql mengganti kolom menjadi "correct_answers" dan
--- mendefinisikan ulang fungsi-fungsi ini dengan body terkoreksi; jalankan migration rename SETELAH draft ini.
+-- Catatan: fungsi di bawah sudah memakai nama kolom hasil perbaikan typo "correct_answers".
+-- Untuk database yang terlanjur menerapkan versi draft lama (kolom "correct_anwers"), jalankan
+-- migration-rename-correct-anwers.sql SETELAH draft ini: ia me-rename kolom dan mendefinisikan
+-- ulang fungsi-fungsi ini dengan body yang sama.
 -- Aman dijalankan ulang.
 BEGIN;
 SET LOCAL lock_timeout = '10s';
