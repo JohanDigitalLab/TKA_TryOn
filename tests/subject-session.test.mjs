@@ -27,6 +27,35 @@ test('old deployments show actionable conflict instructions, other errors remain
   assert.equal(getSubjectSessionError({ message: 'Not allowed' }, 'fallback'), 'Not allowed');
   assert.equal(getSubjectSessionError(null, 'fallback'), 'fallback');
 });
+
+test('duplicate active-attempt index error explains the game-session collision and its migration', () => {
+  const message = 'duplicate key value violates unique constraint "uq_exam_attempts_active_user_grade_subject"';
+  assert.match(getSubjectSessionError({ message }, 'fallback'), /masih ada sesi aktif/i);
+  assert.match(getSubjectSessionError({ message }, 'fallback'), /sesi game/i);
+  assert.match(getSubjectSessionError({ message }, 'fallback'), /migrasi indeks/i);
+});
+
+test('migration converges the active-attempt index to the canonical GAMIFICATION-excluded state', async () => {
+  const sql = await readFile(new URL('../docs/database/migration-active-index-exclude-gamification.sql', import.meta.url), 'utf8');
+  // Target kanonik: satu-satunya pengecualian berbasis attempt_type (menutup BOSSFIGHT,
+  // VIRTUALPET, MAPADVENTURE, dan app game lain), bukan daftar nama gamification_app.
+  assert.match(sql, /attempt_type IS DISTINCT FROM ''GAMIFICATION''::text/);
+  assert.doesNotMatch(sql, /gamification_app IS DISTINCT FROM ''BOSSFIGHT''/);
+  assert.match(sql, /CREATE UNIQUE INDEX ' \|\| quote_ident\(idx_name\) \|\| ' ON public\.exam_attempts/);
+  // Kedua bentuk objek lama ditangani (constraint vs index biasa), bukan ditolak.
+  assert.match(sql, /IF legacy\.constrained THEN[\s\S]*?ALTER TABLE public\.exam_attempts DROP CONSTRAINT/);
+  assert.match(sql, /ELSE[\s\S]*?DROP INDEX public\.%I/);
+  // Gagal keras bila indeks tidak ditemukan, dan memverifikasi target state sebelum commit.
+  assert.match(sql, /RAISE EXCEPTION 'Indeks public\.%/);
+  assert.match(sql, /RAISE NOTICE 'SEBELUM : %'/);
+  assert.match(sql, /RAISE NOTICE 'SESUDAH : %'/);
+  assert.match(sql, /Rebuild gagal: target state tidak terbentuk/);
+  // Idempoten hanya bila sudah persis target state (tanpa klausa gamification_app sisa).
+  assert.match(sql, /position\('GAMIFICATION_APP' IN upper\(legacy\.predicate\)\) = 0/);
+  assert.match(sql, /NOTIFY pgrst, 'reload schema';/);
+  // Tidak ada perubahan data.
+  assert.doesNotMatch(sql, /DELETE FROM|TRUNCATE|DROP TABLE/i);
+});
 test('both entry pages stop before navigation/storage on conflicts and display explicit resume link', async () => {
   for (const name of ['tryout', 'exercise']) {
     const page = await readFile(new URL(`../src/app/student/${name}/page.js`, import.meta.url), 'utf8');

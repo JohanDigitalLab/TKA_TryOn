@@ -20,8 +20,14 @@ export function getSubjectSessionConflict(data) {
 }
 
 export function getSubjectSessionError(error, fallback) {
-  if (/Finish or resume (?:the )?existing subject session/i.test(error?.message || "")) {
+  const message = error?.message || "";
+  if (/Finish or resume (?:the )?existing subject session/i.test(message)) {
     return "Masih ada sesi aktif pada mata pelajaran ini. Lanjutkan dari halaman Latihan Soal, Tugas, atau game asalnya. Jika tidak ditemukan, minta pengelola memeriksa sesi dan memperbarui RPC penanganan konflik; progresmu tidak perlu dihapus.";
   }
-  return error?.message || fallback;
+  // Indeks lama masih menghitung sesi game (mis. Boss Fight) sehingga INSERT latihan menabrak
+  // unique constraint. Terapkan docs/database/migration-active-index-exclude-gamification.sql.
+  if (/uq_exam_attempts_active_user_grade_subject/i.test(message)) {
+    return "Latihan belum bisa dimulai karena masih ada sesi aktif pada mata pelajaran yang sama (termasuk sesi game). Selesaikan sesi game tersebut, atau minta pengelola menerapkan migrasi indeks sesi aktif di database. Progresmu tidak dihapus.";
+  }
+  return message || fallback;
 }

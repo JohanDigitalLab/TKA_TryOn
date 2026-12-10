@@ -8,7 +8,7 @@ import { supabase } from "@/lib/supabase";
 import { buildSubjectReview, levelMeta, resolveLevel } from "@/lib/m/student-data.mjs";
 import useCompetencyLevels from "@/components/m/use-competency-levels";
 import useStartExercise from "@/components/m/use-start-exercise";
-import { Card, LevelChip, Notice, SectionTitle } from "@/components/m/ui";
+import { Card, LevelChip, Notice, SectionTitle, Toast } from "@/components/m/ui";
 
 function LineChart({ title, color, points, empty }) {
   const last = points.at(-1);
@@ -111,8 +111,9 @@ function ThemeCard({ theme, exercise }) {
 function ReviewContent() {
   const subject = useSearchParams().get("subject") || "";
   const [state, setState] = useState({ loading: true, payload: null, error: "" });
+  const [subjectHintDismissed, setSubjectHintDismissed] = useState(false);
   const exercise = useStartExercise();
-  const { notice } = exercise;
+  const { notice, dismiss } = exercise;
 
   useEffect(() => {
     let active = true;
@@ -150,8 +151,16 @@ function ReviewContent() {
         )}
       </div>
       {state.loading && <p role="status" className="py-8 text-center text-sm text-slate-500">Memuat review…</p>}
-      {state.error && <Notice tone="error">{state.error}</Notice>}
-      {!state.loading && !state.error && !review && <Notice tone="warn">Mata pelajaran tidak ditemukan.</Notice>}
+      {state.error && (
+        <Toast tone="error" onDismiss={() => setState((current) => ({ ...current, error: "" }))}>
+          {state.error}
+        </Toast>
+      )}
+      {!state.loading && !state.error && !review && !subjectHintDismissed && (
+        <Toast tone="warn" onDismiss={() => setSubjectHintDismissed(true)}>
+          Mata pelajaran tidak ditemukan.
+        </Toast>
+      )}
       {review && (
         <>
           <LineChart title="Skor Simulasi TKA" color="#7C3AED" points={review.tryout} empty="Belum ada simulasi selesai pada mata pelajaran ini." />
@@ -163,14 +172,14 @@ function ReviewContent() {
             review.themes.map((theme) => <ThemeCard key={theme.title} theme={theme} exercise={exercise} />)
           )}
           {notice && (
-            <Notice tone={notice.tone === "error" ? "error" : "warn"}>
+            <Toast tone={notice.tone === "error" ? "error" : "warn"} onDismiss={dismiss}>
               {notice.text}{" "}
               {notice.href && (
                 <Link href={notice.href} className="font-bold underline">
                   {notice.label || "Lanjutkan"}
                 </Link>
               )}
-            </Notice>
+            </Toast>
           )}
         </>
       )}

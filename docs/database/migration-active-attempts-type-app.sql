@@ -60,4 +60,7 @@ $function$;
 REVOKE ALL ON FUNCTION public.get_student_active_attempts() FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.get_student_active_attempts() TO authenticated;
 
+-- Muat ulang schema cache PostgREST saat transaksi commit (konvensi repo).
+NOTIFY pgrst, 'reload schema';
+
 COMMIT;
