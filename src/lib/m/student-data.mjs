@@ -55,15 +55,10 @@ function rowsFor(entry, competency) {
   return competency.filter((row) => keys.has(normalizeKey(row.subject)));
 }
 
-function isVirtualpet(value) {
-  return normalizeKey(value) === "virtualpet";
-}
-
 /** Satu kotak skor per mata pelajaran untuk Beranda. */
 export function buildSubjectScores({ subjects = [], competency = [] } = {}) {
-  const rows = (Array.isArray(competency) ? competency : []).filter((row) => !isVirtualpet(row.subject));
+  const rows = Array.isArray(competency) ? competency : [];
   return subjectEntries(subjects, rows)
-    .filter((entry) => !isVirtualpet(entry.code))
     .map((entry) => {
       const own = rowsFor(entry, rows);
       const raw = calculateSummaryScore({ competency: own });
@@ -83,9 +78,7 @@ function topicsByLevel({ subjects = [], competency = [], subjectCode = null, lev
   const seen = new Set();
   const items = [];
   for (const row of Array.isArray(competency) ? competency : []) {
-    if (isVirtualpet(row.subject)) continue;
     if (String(row.competency_level || "").toUpperCase() !== level) continue;
-    if (!String(row.theme || "").trim() || !String(row.topic || "").trim()) continue;
     if (subjectCode && normalizeKey(row.subject) !== normalizeKey(subjectCode)) continue;
     const key = JSON.stringify([row.subject, row.theme, row.topic]);
     if (seen.has(key)) continue;
@@ -142,21 +135,22 @@ export function weakTopicsWithFallback({
 }
 
 /**
- * Satu topik terlemah per mata pelajaran untuk Beranda, diurutkan menurut nama mapel.
- * Bila tidak ada satu pun topik KURANG, ambil satu topik NA (skor kosong) agar section tetap berisi.
+ * Satu topik per mata pelajaran untuk Beranda, diurutkan menurut nama mapel:
+ * topik KURANG terlemah; bila mapel itu tidak punya KURANG sama sekali, satu topik NA
+ * (skor kosong/belum dikerjakan) sebagai cadangan. Mapel tanpa keduanya dilewati.
  */
 export function weakTopicPerSubject({ subjects = [], competency = [] } = {}) {
-  const seen = new Set();
+  const rows = Array.isArray(competency) ? competency : [];
   const result = [];
-  for (const item of weakTopics({ subjects, competency })) {
-    const key = normalizeKey(item.subject);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    result.push(item);
+  for (const entry of subjectEntries(subjects, rows)) {
+    const keys = new Set([normalizeKey(entry.code), normalizeKey(entry.name)]);
+    const scoped = rows.filter((row) => keys.has(normalizeKey(row.subject)));
+    const weakest = weakTopics({ subjects, competency: scoped })[0]
+      || pendingTopics({ subjects, competency: scoped })[0]
+      || null;
+    if (weakest) result.push(weakest);
   }
-  if (result.length) return result.sort((a, b) => String(a.subjectName).localeCompare(String(b.subjectName), "id"));
-  const [fallback] = pendingTopics({ subjects, competency });
-  return fallback ? [fallback] : [];
+  return result.sort((a, b) => String(a.subjectName).localeCompare(String(b.subjectName), "id"));
 }
 
 function attemptTime(attempt) {
@@ -267,7 +261,7 @@ export function buildSubjectReview({ subjects = [], attempts = [], competency = 
     (item) => normalizeKey(item.code) === normalizeKey(subjectCode) || normalizeKey(item.name) === normalizeKey(subjectCode),
   );
   if (!entry) return null;
-  const own = rowsFor(entry, (Array.isArray(competency) ? competency : []).filter((row) => !isVirtualpet(row.subject)));
+  const own = rowsFor(entry, Array.isArray(competency) ? competency : []);
   const keys = new Set([normalizeKey(entry.code), normalizeKey(entry.name)]);
   const ordered = (Array.isArray(attempts) ? attempts : [])
     .filter((attempt) => keys.has(normalizeKey(attempt.subject_name)) && typeBucket(attempt))

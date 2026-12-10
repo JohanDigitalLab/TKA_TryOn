@@ -27,7 +27,6 @@ const competency = [
   { subject: "MAT", theme: "Aljabar", topic: "Fungsi", competency_level: "CUKUP", score: 70, no_of_questions: 10, correct_answers: 7 },
   { subject: "MAT", theme: "Geometri", topic: "Bangun Datar", competency_level: "KUAT", score: 100, no_of_questions: 12, correct_answers: 12 },
   { subject: "BIN", theme: "Teks", topic: "Ide Pokok", competency_level: "KURANG", score: 20 },
-  { subject: "VirtualPet", theme: "x", topic: "y", competency_level: "KURANG", score: 0 },
 ];
 
 test("levelFromScore meniru get_competency_level (80/60) sebagai cadangan", () => {
@@ -65,23 +64,29 @@ test("weakTopicPerSubject satu topik terlemah per mapel", () => {
   assert.deepEqual(weakTopicPerSubject({ subjects, competency: [] }), []);
 });
 
-test("weakTopicPerSubject fallback: tanpa KURANG, ambil satu topik NA (skor kosong)", () => {
-  const rows = [
+test("weakTopicPerSubject fallback per mapel: KURANG dulu, NA hanya untuk mapel tanpa KURANG", () => {
+  // MAT punya KURANG -> tetap KURANG terlemahnya; BIN hanya NA -> satu NA; FIS tanpa baris -> lewat.
+  const mixed = [
     { subject: "MAT", theme: "Aljabar", topic: "Persamaan Kuadrat", competency_level: "KURANG", score: 40 },
+    { subject: "MAT", theme: "Statistika", topic: "Diagram", competency_level: "NA", score: null },
+    { subject: "BIN", theme: "Teks", topic: "Gagasan", competency_level: "NA", score: null },
+    { subject: "BIN", theme: "Teks", topic: "Simpulan", competency_level: "NA", score: null },
   ];
-  // Masih ada KURANG -> perilaku lama tidak berubah (tidak ikut topik NA).
-  assert.deepEqual(weakTopicPerSubject({ subjects, competency: rows }).map((i) => i.label), ["Aljabar - Persamaan Kuadrat"]);
+  const list = weakTopicPerSubject({ subjects, competency: mixed });
+  assert.deepEqual(list.map((item) => [item.subjectName, item.label, item.level]), [
+    ["B. Indonesia", "Teks - Gagasan", "NA"],
+    ["Matematika", "Aljabar - Persamaan Kuadrat", "KURANG"],
+  ]);
+  // Semua KURANG nol -> tiap mapel menyumbang satu topik NA.
   const none = [
     { subject: "FIS", theme: "Listrik", topic: "Arus", competency_level: "NA", score: null },
     { subject: "MAT", theme: "Geometri", topic: "Bangun Ruang", competency_level: "KUAT", score: 90 },
     { subject: "BIN", theme: "Teks", topic: "Gagasan", competency_level: "NA", score: null },
-    { subject: "BIN", theme: "", topic: "Tanpa tema", competency_level: "NA", score: null },
-    { subject: "VirtualPet", theme: "x", topic: "y", competency_level: "NA", score: null },
   ];
-  const list = weakTopicPerSubject({ subjects, competency: none });
-  assert.equal(list.length, 1, "tepat satu topik cadangan");
-  assert.equal(list[0].level, "NA");
-  assert.equal(list[0].label, "Teks - Gagasan", "topik NA pertama menurut urutan mapel");
+  assert.deepEqual(weakTopicPerSubject({ subjects, competency: none }).map((i) => [i.subjectName, i.label]), [
+    ["B. Indonesia", "Teks - Gagasan"],
+    ["Fisika", "Listrik - Arus"],
+  ]);
   assert.deepEqual(weakTopicPerSubject({ subjects, competency: [{ subject: "MAT", theme: "A", topic: "B", competency_level: "CUKUP", score: 65 }] }), []);
 });
 
@@ -110,7 +115,7 @@ test("buildActivityDays default 10 hari", () => {
   assert.equal(buildActivityDays([], new Date(2026, 11, 9)).length, 10);
 });
 
-test("buildSubjectScores satu kotak per mapel dan abaikan VirtualPet", () => {
+test("buildSubjectScores satu kotak per mapel", () => {
   const boxes = buildSubjectScores({ subjects, competency });
   assert.deepEqual(boxes.map((box) => box.name), ["B. Indonesia", "Fisika", "Matematika"]);
   assert.equal(boxes.find((box) => box.code === "MAT").score, 70);
