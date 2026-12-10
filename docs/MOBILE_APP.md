@@ -8,7 +8,7 @@ dan satu deployment dengan web. Desain: `C:\wamp64\www\genai\AndroidApp\DESIGN.m
 | Rute | Isi |
 |---|---|
 | `/m/login`, `/m/register` | Masuk / daftar (Supabase Auth, dua kolom kata sandi) |
-| `/m/beranda` | CTA langganan, sesi aktif, api semangat 14 hari, status Sahabat Virtual, CTA topik lemah, skor per mapel, Tugas Sekolah, Jadwal TryOut |
+| `/m/beranda` | CTA langganan, sesi aktif (resume: TRYOUT/EXERCISE/ASSIGNMENT → `/m/ujian`; GAMIFICATION → `/m/boss`, `/m/sahabat`, atau `/m/peta` sesuai `gamification_app`), api semangat 14 hari, status Sahabat Virtual, CTA topik lemah, skor per mapel, Tugas Sekolah, Jadwal TryOut |
 | `/m/aktivitas` | Game, Simulasi TKA, Latihan Soal, Perlu Pendalaman (inline) |
 | `/m/simulasi`, `/m/latihan` | Mulai sesi (gate akses `loadTryoutAccess`) |
 | `/m/ujian?attemptId=` / `?assignmentId=` | CBT; mode ujian Ringan hanya untuk `TRYOUT` |
@@ -27,6 +27,8 @@ Logika murni ada di `src/lib/m/*.mjs` dan diuji di `tests/m-*.test.mjs`.
 - Aplikasi ke latar (`visibilitychange` / `@capacitor/app appStateChange`) dihitung sebagai keluar. Keluar ke-3 mengunci
   sesi dan mengirim jawaban otomatis. Hitungan disimpan lokal per attempt (`m-exam-guard:<attemptId>`).
 - Tombol Back dikunci selama ujian (history lock + `backButton` native).
+- Selama pop-up aktivitas game aktif (pertanyaan BossFight, node/kuis/material/chest MapAdventure, kuis/misi VirtualPet), `useBackNavigationLock` menahan tombol Back pada setiap tekanan (sentinel history dipasang ulang) dengan toast. Saat aktivitas selesai, sentinel dibuang sehingga satu tekanan Back langsung kembali.
+  (**Draft SQL, belum diterapkan**: `docs/database/migration-active-attempts-type-app.sql` menambahkan `attempt_type` + `gamification_app` ke payload `get_student_active_attempts()`; tanpa migrasi ini, sesi game tetap diarahkan ke `/m/aktivitas`.)
 - Server (**draft SQL, belum diterapkan**: `docs/database/migration-mobile-exam-events.sql`): `log_exam_event` mencatat keluar-aplikasi dan menghitung ke-3 secara resmi; `lock_exam_attempt` menilai jawaban tersimpan lalu mengubah `exam_attempts.status` menjadi `EXPIRED`, sehingga save/submit berikutnya ditolak. Sebelum RPC terpasang, kejadian masuk antrean `localStorage` (`m-exam-events`) dan penguncian memakai submit biasa (hanya di sisi aplikasi). Asumsi SQL yang perlu diverifikasi ada di komentar berkas migrasi.
 
 

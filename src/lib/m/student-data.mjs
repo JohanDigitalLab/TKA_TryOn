@@ -159,9 +159,16 @@ export function activityStreak(days) {
   return streak;
 }
 
-const SESSION_TYPES = new Set(["TRYOUT", "EXERCISE", "PRACTICE", "ASSIGNMENT"]);
+const SESSION_TYPES = new Set(["TRYOUT", "EXERCISE", "PRACTICE", "ASSIGNMENT", "GAMIFICATION"]);
 
-/** Sesi ujian/latihan yang masih berjalan (game tidak dihitung). */
+/** Layar game mobile per aplikasi gamifikasi (untuk melanjutkan sesi aktif). */
+const GAME_HREFS = {
+  BOSSFIGHT: "/m/boss",
+  VIRTUALPET: "/m/sahabat",
+  MAPADVENTURE: "/m/peta",
+};
+
+/** Sesi aktif yang masih berjalan: ujian/latihan dan sesi game (GAMIFICATION). */
 export function pickActiveAttempt(attempts) {
   const list = (Array.isArray(attempts) ? attempts : []).filter((attempt) => {
     const type = String(attempt?.attempt_type || "").toUpperCase();
@@ -171,6 +178,11 @@ export function pickActiveAttempt(attempts) {
 }
 
 export function attemptHref(attempt) {
+  const type = String(attempt?.attempt_type || "").toUpperCase();
+  if (type === "GAMIFICATION") {
+    const app = String(attempt?.gamification_app ?? attempt?.app ?? "").trim().toUpperCase();
+    return GAME_HREFS[app] || "/m/aktivitas";
+  }
   return `/m/ujian?attemptId=${encodeURIComponent(attempt.attempt_id)}`;
 }
 

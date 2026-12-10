@@ -377,7 +377,7 @@ export default function BossFightArena() {
   const [session, setSession] = useState(null);
   useBackNavigationLock(Boolean(session && gameStatus === "playing"), {
     lockKey: "bossfight",
-    onBlocked: () => showToast("Selesaikan pertarungan terlebih dahulu sebelum kembali."),
+    onBlocked: () => showToast("Selesaikan pertarungan sebelum menekan tombol Kembali"),
     beforeUnloadMessage: "Pertarungan masih berlangsung.",
   });
   const [ledger, setLedger] = useState([]);
@@ -1661,7 +1661,7 @@ export default function BossFightArena() {
                 ) : (
                   <Sparkles size={17} aria-hidden="true" className="shrink-0 text-emerald-500" />
                 )}
-                <span>{visibleToast}</span>
+                <span className="flex-1 text-center">{visibleToast}</span>
               </motion.div>
             )}
           </AnimatePresence>

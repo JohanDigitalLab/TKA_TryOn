@@ -98,15 +98,26 @@ test("buildActivityDays dan activityStreak", () => {
   assert.equal(activityStreak(idle), 1);
 });
 
-test("pickActiveAttempt melewati game dan memilih terbaru", () => {
+test("pickActiveAttempt memilih sesi aktif terbaru (termasuk game) berdasarkan waktu", () => {
   const picked = pickActiveAttempt([
     { attempt_id: "g", attempt_type: "GAMIFICATION", started_at: "2026-12-09T10:00:00Z" },
     { attempt_id: "a", attempt_type: "EXERCISE", started_at: "2026-12-08T10:00:00Z" },
     { attempt_id: "b", attempt_type: "TRYOUT", started_at: "2026-12-09T09:00:00Z" },
   ]);
-  assert.equal(picked.attempt_id, "b");
+  assert.equal(picked.attempt_id, "g");
   assert.equal(pickActiveAttempt([]), null);
+});
+
+test("attemptHref merutekan sesi game ke layar game, sesi ujian ke m/ujian", () => {
   assert.equal(attemptHref({ attempt_id: "a b" }), "/m/ujian?attemptId=a%20b");
+  assert.equal(attemptHref({ attempt_id: "x", attempt_type: "TRYOUT" }), "/m/ujian?attemptId=x");
+  assert.equal(attemptHref({ attempt_id: "x", attempt_type: "EXERCISE" }), "/m/ujian?attemptId=x");
+  assert.equal(attemptHref({ attempt_id: "x", attempt_type: "ASSIGNMENT" }), "/m/ujian?attemptId=x");
+  assert.equal(attemptHref({ attempt_type: "GAMIFICATION", gamification_app: "BOSSFIGHT" }), "/m/boss");
+  assert.equal(attemptHref({ attempt_type: "GAMIFICATION", gamification_app: "VirtualPet" }), "/m/sahabat");
+  assert.equal(attemptHref({ attempt_type: "GAMIFICATION", app: "mapadventure" }), "/m/peta");
+  // Game tak dikenal tetap punya tujuan aman.
+  assert.equal(attemptHref({ attempt_type: "GAMIFICATION" }), "/m/aktivitas");
 });
 
 test("buildSubjectReview memisahkan deret simulasi dan latihan+tugas", () => {

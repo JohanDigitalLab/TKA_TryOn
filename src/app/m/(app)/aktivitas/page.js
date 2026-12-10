@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import { buildSubjectScores, weakTopics } from "@/lib/m/student-data.mjs";
+import { PRELOAD_KEYS, getPreload } from "@/lib/m/preload.mjs";
 import useStartExercise from "@/components/m/use-start-exercise";
 import { Card, Notice, SectionTitle } from "@/components/m/ui";
 
@@ -21,7 +22,11 @@ const STUDY = [
 ];
 
 function WeakSection() {
-  const [state, setState] = useState({ loading: true, payload: null, error: "" });
+  // Tampilkan hasil pre-load Beranda (bila masih segar) sambil tetap memuat ulang dari server.
+  const [state, setState] = useState(() => {
+    const cached = getPreload(PRELOAD_KEYS.aktivitasResults);
+    return { loading: cached === null, payload: cached, error: "" };
+  });
   const [selected, setSelected] = useState(null);
   const { start, busyKey, notice } = useStartExercise();
 

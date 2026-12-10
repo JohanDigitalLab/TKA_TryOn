@@ -501,7 +501,7 @@ export default function VirtualPetRoom() {
   }
   useBackNavigationLock(Boolean(session && !tips), {
     lockKey: "virtualpet",
-    onBlocked: () => notify("Selesaikan kuis atau misi terlebih dahulu sebelum kembali."),
+    onBlocked: () => notify("Selesaikan kuis sebelum menekan tombol Kembali"),
     beforeUnloadMessage: "Kuis atau misi masih berlangsung.",
   });
   const modalOpen = loaded && !tips && !session && !result && (!pet || adopt);

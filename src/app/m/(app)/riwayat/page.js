@@ -5,6 +5,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { filterCompletedHistoryRows, getHistoryTypeLabel } from "@/lib/student/history.mjs";
 import { groupHistoryByDay } from "@/lib/m/student-data.mjs";
+import { PRELOAD_KEYS, getPreload } from "@/lib/m/preload.mjs";
 import { Card, Notice } from "@/components/m/ui";
 
 const FILTERS = [
@@ -68,7 +69,11 @@ function HistoryList({ rows, loading, error }) {
 }
 
 export default function MobileHistory() {
-  const [state, setState] = useState({ loading: true, rows: [], error: "" });
+  // Riwayat dibatasi 500 entri terakhir; pre-load Beranda dipakai dulu sambil revalidasi.
+  const [state, setState] = useState(() => {
+    const cached = getPreload(PRELOAD_KEYS.riwayatHistory);
+    return { loading: cached === null, rows: cached ? filterCompletedHistoryRows(cached).slice(0, 500) : [], error: "" };
+  });
   const [filter, setFilter] = useState("all");
 
   useEffect(() => {
@@ -76,8 +81,8 @@ export default function MobileHistory() {
     async function load() {
       const { data, error } = await supabase.rpc("get_student_history", { p_limit: 500 });
       if (!active) return;
-      if (error) setState({ loading: false, rows: [], error: error.message || "Riwayat belum berhasil dimuat." });
-      else setState({ loading: false, rows: filterCompletedHistoryRows(data), error: "" });
+      if (error) setState((current) => (current.rows.length ? { ...current, error: "" } : { loading: false, rows: [], error: error.message || "Riwayat belum berhasil dimuat." }));
+      else setState({ loading: false, rows: filterCompletedHistoryRows(data).slice(0, 500), error: "" });
     }
     void load();
     return () => {
