@@ -22,7 +22,7 @@ function LineChart({ title, color, points, empty }) {
   return (
     <Card>
       <div className="flex items-center justify-between">
-        <h3 className="text-xs font-extrabold" style={{ color }}>{title}</h3>
+        <h3 className="m-chart-title text-xs font-extrabold" style={{ color }}>{title}</h3>
         <span className="text-[11px] text-slate-500">{points.length} sesi terakhir</span>
       </div>
       {points.length === 0 ? (
@@ -161,7 +161,7 @@ function ReviewContent() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-2">
-        <Link href="/m/beranda" className="flex min-h-11 items-center gap-1 text-sm font-bold text-indigo-600">
+        <Link href="/m/beranda" className="flex min-h-11 items-center gap-1 text-sm font-bold text-indigo-600 dark:text-white">
           <ChevronLeft size={18} aria-hidden="true" />
           {review?.name || "Review"}
         </Link>

@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { supabase } from "@/lib/supabase";
-import { buildSubjectScores, weakTopics } from "@/lib/m/student-data.mjs";
+import { buildSubjectScores, weakTopicsWithFallback } from "@/lib/m/student-data.mjs";
 import { PRELOAD_KEYS, getPreload, loadCached } from "@/lib/m/preload.mjs";
 import useStartExercise from "@/components/m/use-start-exercise";
 import { Card, Notice, SectionTitle, Toast } from "@/components/m/ui";
@@ -54,8 +54,9 @@ function WeakSection() {
 
   const subjects = useMemo(() => (state.payload ? buildSubjectScores(state.payload) : []), [state.payload]);
   const current = selected ?? subjects[0]?.code ?? null;
+  // KURANG diprioritaskan; bila < 5, disusul topik NA (skor kosong) hingga maksimal 5 baris.
   const items = useMemo(
-    () => (state.payload && current ? weakTopics({ ...state.payload, subjectCode: current }) : []),
+    () => (state.payload && current ? weakTopicsWithFallback({ ...state.payload, subjectCode: current }) : []),
     [state.payload, current],
   );
 
@@ -95,7 +96,11 @@ function WeakSection() {
               <div key={key} className="flex items-center justify-between gap-3 py-2.5">
                 <div className="min-w-0">
                   <p className="break-words text-sm font-bold">{item.label}</p>
-                  <span className="mt-0.5 inline-block rounded-lg bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700">Kurang</span>
+                  <span
+                    className={`mt-0.5 inline-block rounded-lg px-2 py-0.5 text-[11px] font-bold ${item.level === "NA" ? "bg-slate-100 text-slate-600" : "bg-rose-100 text-rose-700"}`}
+                  >
+                    {item.level === "NA" ? "Belum dikerjakan" : "Kurang"}
+                  </span>
                 </div>
                 <button
                   type="button"

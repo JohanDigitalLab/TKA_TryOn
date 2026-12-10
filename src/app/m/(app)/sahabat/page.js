@@ -11,9 +11,9 @@ export default function MobilePet() {
     <AccessGate feature="GAMIFICATION">
       <div className="m-pet-room">
         <header id="sticky-header" style={{ marginBottom: 0 }} className="sticky top-0 z-30 border-b border-slate-200 bg-white px-3 pt-[env(safe-area-inset-top)]">
-          <Link href="/m/aktivitas" className="flex min-h-11 items-center gap-1 text-sm font-bold text-indigo-600">
+          <Link href="/m/aktivitas" className="flex min-h-11 items-center gap-1 text-sm font-bold text-indigo-600 dark:text-white">
             <ChevronLeft size={18} aria-hidden="true" />
-            Aktivitas
+            Permainan
           </Link>
         </header>
         <VirtualPetRoom />

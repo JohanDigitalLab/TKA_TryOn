@@ -73,8 +73,8 @@ export function buildSubjectScores({ subjects = [], competency = [] } = {}) {
     .sort((a, b) => String(a.name).localeCompare(String(b.name), "id"));
 }
 
-/** Topik berlevel KURANG (definisi sama dengan DeepeningTopics di web), terlemah lebih dulu. */
-export function weakTopics({ subjects = [], competency = [], subjectCode = null } = {}) {
+/** Kumpulkan baris kompetensi per level (KURANG/NA) berlabel "Tema - Topik", tanpa duplikat. */
+function topicsByLevel({ subjects = [], competency = [], subjectCode = null, level }) {
   const names = new Map();
   for (const entry of subjectEntries(subjects, competency)) {
     names.set(normalizeKey(entry.code), entry.name);
@@ -84,7 +84,7 @@ export function weakTopics({ subjects = [], competency = [], subjectCode = null 
   const items = [];
   for (const row of Array.isArray(competency) ? competency : []) {
     if (isVirtualpet(row.subject)) continue;
-    if (String(row.competency_level || "").toUpperCase() !== "KURANG") continue;
+    if (String(row.competency_level || "").toUpperCase() !== level) continue;
     if (!String(row.theme || "").trim() || !String(row.topic || "").trim()) continue;
     if (subjectCode && normalizeKey(row.subject) !== normalizeKey(subjectCode)) continue;
     const key = JSON.stringify([row.subject, row.theme, row.topic]);
@@ -97,15 +97,54 @@ export function weakTopics({ subjects = [], competency = [], subjectCode = null 
       theme: row.theme,
       topic: row.topic,
       label: `${row.theme} - ${row.topic}`,
+      level,
       score: Number.isFinite(raw) ? raw : 0,
     });
   }
-  return items.sort(
+  return items;
+}
+
+/** Topik berlevel KURANG (definisi sama dengan DeepeningTopics di web), terlemah lebih dulu. */
+export function weakTopics({ subjects = [], competency = [], subjectCode = null } = {}) {
+  return topicsByLevel({ subjects, competency, subjectCode, level: "KURANG" }).sort(
     (a, b) => a.score - b.score || a.theme.localeCompare(b.theme, "id") || a.topic.localeCompare(b.topic, "id"),
   );
 }
 
-/** Satu topik terlemah per mata pelajaran (bila ada), diurutkan menurut nama mapel. */
+/** Topik berlevel NA (skor kosong/belum dikerjakan), terurut nama mapel lalu tema/topik. */
+export function pendingTopics({ subjects = [], competency = [], subjectCode = null } = {}) {
+  return topicsByLevel({ subjects, competency, subjectCode, level: "NA" }).sort(
+    (a, b) =>
+      String(a.subjectName).localeCompare(String(b.subjectName), "id") ||
+      a.theme.localeCompare(b.theme, "id") ||
+      a.topic.localeCompare(b.topic, "id"),
+  );
+}
+
+/**
+ * Daftar "Perlu Pendalaman" per mapel (m/aktivitas): topik KURANG lebih dulu; bila jumlahnya
+ * kurang dari `minKurang` (5), disusul topik NA (skor kosong) hingga maksimal `naLimit` baris.
+ */
+export function weakTopicsWithFallback({
+  minKurang = 5,
+  naLimit = 5,
+  subjects = [],
+  competency = [],
+  subjectCode = null,
+} = {}) {
+  const items = weakTopics({ subjects, competency, subjectCode });
+  if (items.length >= minKurang || naLimit <= 0) return items;
+  const taken = new Set(items.map((item) => JSON.stringify([item.subject, item.theme, item.topic])));
+  const fill = pendingTopics({ subjects, competency, subjectCode }).filter(
+    (item) => !taken.has(JSON.stringify([item.subject, item.theme, item.topic])),
+  );
+  return [...items, ...fill.slice(0, naLimit)];
+}
+
+/**
+ * Satu topik terlemah per mata pelajaran untuk Beranda, diurutkan menurut nama mapel.
+ * Bila tidak ada satu pun topik KURANG, ambil satu topik NA (skor kosong) agar section tetap berisi.
+ */
 export function weakTopicPerSubject({ subjects = [], competency = [] } = {}) {
   const seen = new Set();
   const result = [];
@@ -115,7 +154,9 @@ export function weakTopicPerSubject({ subjects = [], competency = [] } = {}) {
     seen.add(key);
     result.push(item);
   }
-  return result.sort((a, b) => String(a.subjectName).localeCompare(String(b.subjectName), "id"));
+  if (result.length) return result.sort((a, b) => String(a.subjectName).localeCompare(String(b.subjectName), "id"));
+  const [fallback] = pendingTopics({ subjects, competency });
+  return fallback ? [fallback] : [];
 }
 
 function attemptTime(attempt) {
