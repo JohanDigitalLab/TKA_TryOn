@@ -1,6 +1,8 @@
 package com.temansiswa.tka;
 
+import android.content.res.Configuration;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.view.View;
 import android.view.ViewGroup;
 import android.webkit.WebResourceError;
@@ -15,8 +17,12 @@ public class MainActivity extends BridgeActivity {
 
     private static final String APP_URL = "https://tka.temansiswa.com/m";
     private static final String OFFLINE_URL = "file:///android_asset/public/offline.html";
+    private static final long MIN_SPLASH_MS = 2000L;
+    private static final long MAX_SPLASH_MS = 8000L;
 
     private ImageView splashOverlay;
+    private long splashShownAt;
+    private boolean hideScheduled = false;
     private boolean splashHidden = false;
 
     @Override
@@ -25,8 +31,10 @@ public class MainActivity extends BridgeActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
 
+        boolean isNight =
+            (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
         WebView webView = getBridge().getWebView();
-        webView.setBackgroundColor(0xFFF8F7FF);
+        webView.setBackgroundColor(isNight ? 0xFF0B1220 : 0xFFF8F7FF);
         attachSplashOverlay(webView);
 
         getBridge().setWebViewClient(new BridgeWebViewClient(getBridge()) {
@@ -41,7 +49,7 @@ public class MainActivity extends BridgeActivity {
             @Override
             public void onPageFinished(WebView view, String url) {
                 super.onPageFinished(view, url);
-                hideSplash();
+                scheduleHideSplash(view);
             }
         });
 
@@ -49,12 +57,14 @@ public class MainActivity extends BridgeActivity {
         webView.stopLoading();
         webView.loadUrl(APP_URL);
         // Batas aman agar splash tidak pernah macet pada koneksi sangat lambat.
-        webView.postDelayed(this::hideSplash, 8000);
+        webView.postDelayed(this::hideSplash, MAX_SPLASH_MS);
     }
 
     private void attachSplashOverlay(WebView webView) {
         if (!(webView.getParent() instanceof ViewGroup parent)) return;
+        splashShownAt = SystemClock.elapsedRealtime();
         splashOverlay = new ImageView(this);
+        // R.drawable.splash otomatis memilih varian terang atau gelap (-night) sesuai mode sistem.
         splashOverlay.setImageResource(R.drawable.splash);
         splashOverlay.setScaleType(ImageView.ScaleType.CENTER_CROP);
         splashOverlay.setClickable(true);
@@ -62,6 +72,14 @@ public class MainActivity extends BridgeActivity {
             splashOverlay,
             new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
         );
+    }
+
+    private void scheduleHideSplash(WebView view) {
+        if (splashHidden || hideScheduled) return;
+        hideScheduled = true;
+        long elapsed = SystemClock.elapsedRealtime() - splashShownAt;
+        long remaining = Math.max(0L, MIN_SPLASH_MS - elapsed);
+        view.postDelayed(this::hideSplash, remaining);
     }
 
     private void hideSplash() {
