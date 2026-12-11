@@ -5,11 +5,27 @@ BEGIN;
 SET LOCAL lock_timeout = '10s';
 SET LOCAL statement_timeout = '120s';
 
+-- Indeks opsional untuk scan akun test (predicate LIKE prefix di fungsi ini).
+-- auth.users dimiliki supabase_auth_admin; bila peran Anda bukan pemilik/anggota,
+-- CREATE INDEX gagal 42501 — itu TIDAK fatal: fungsi tetap benar, hanya lebih
+-- lambat (seq scan). Solusi: jalankan baris CREATE INDEX di bawah sebagai
+-- supabase_auth_admin, atau abaikan (skala 10k baris tetap cepat).
+DO $$
+BEGIN
+  EXECUTE 'CREATE INDEX IF NOT EXISTS test_users_email_prefix_idx
+             ON auth.users ((lower(btrim(email)) COLLATE "C") text_pattern_ops)';
+  RAISE NOTICE 'Indeks test_users_email_prefix_idx siap.';
+EXCEPTION WHEN insufficient_privilege THEN
+  RAISE NOTICE 'Lewati indeks auth.users: peran berjalan bukan pemilik tabel (42501). Fungsi tetap berfungsi normal.';
+END;
+$$;
+
 CREATE OR REPLACE FUNCTION public.test_create_users(p_total_users integer)
 RETURNS jsonb
 LANGUAGE plpgsql
 SECURITY DEFINER
 SET search_path = pg_catalog, extensions
+SET statement_timeout = '10min'
 AS $$
 DECLARE
   v_actor uuid := auth.uid();
@@ -17,6 +33,8 @@ DECLARE
   v_created integer := 0;
   v_skipped integer := 0;
   v_new_ids uuid[];
+  v_start integer;
+  v_end integer;
 BEGIN
   IF v_actor IS NULL THEN
     RAISE EXCEPTION 'Silakan login terlebih dahulu.' USING ERRCODE = '42501';
@@ -28,17 +46,43 @@ BEGIN
     RAISE EXCEPTION 'p_total_users harus antara 1 dan 10000.' USING ERRCODE = '22023';
   END IF;
 
-  -- Hitung bcrypt hash sekali agar pembuatan ribuan user cepat.
-  v_pw_hash := crypt('2wsxZAQ!', gen_salt('bf'));
+  -- Cegah dua pemanggilan bersamaan saling menyisipkan email yang sama.
+  PERFORM pg_advisory_xact_lock(hashtext('perf-test-create-users'), 0);
 
+  -- Lanjutkan dari running number tertinggi yang sudah ada (test-user-xxxx@jejakku.id),
+  -- bukan mulai ulang dari 1.
+  SELECT coalesce(max((substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@'))::int), 0) + 1
+    INTO v_start
+  FROM auth.users u
+  WHERE lower(btrim(u.email)) COLLATE "C" LIKE 'test-user-%@jejakku.id'
+    AND (substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@')) IS NOT NULL;
+
+  IF v_start > 10000 THEN
+    RAISE EXCEPTION 'Kuota 10000 test user sudah tercapai (seq terakhir 10000).' USING ERRCODE = '22023';
+  END IF;
+  v_end := least(v_start + p_total_users - 1, 10000);
+
+  -- Hitung bcrypt hash sekali agar pembuatan ribuan user cepat.
+  -- Cost 10 eksplisit: GoTrue/Supabase Auth menolak hash bcrypt ber-cost rendah
+  -- (gen_salt('bf') default = cost 6 -> login "Invalid login credentials").
+  v_pw_hash := crypt('2wsxZAQ!', gen_salt('bf', 10));
+
+  -- lpad() PostgreSQL MEMOTONG string yang lebih panjang dari width:
+  -- lpad('10000',4,'0') = '1000' sehingga bentrok dengan gs=1000
+  -- (duplicate "users_email_partial_key"). Untuk gs > 9999 pakai angka apa adanya.
   WITH desired AS (
     SELECT
       gen_random_uuid() AS id,
-      lpad(gs::text, 4, '0') AS seq,
-      'test-user-' || lpad(gs::text, 4, '0') || '@jejakku.id' AS email,
-      'Test User ' || lpad(gs::text, 4, '0') AS full_name,
-      CASE WHEN random() < 0.5 THEN 'sd' ELSE 'smp' END AS edu_level
-    FROM generate_series(1, p_total_users) AS gs
+      s.seq,
+      'test-user-' || s.seq || '@jejakku.id' AS email,
+      'Test User ' || s.seq AS full_name,
+      'sd' AS edu_level
+    FROM (
+      SELECT
+        gs,
+        CASE WHEN gs <= 9999 THEN lpad(gs::text, 4, '0') ELSE gs::text END AS seq
+      FROM generate_series(v_start, v_end) AS gs
+    ) s
   ),
   to_insert AS (
     SELECT d.*
@@ -53,6 +97,7 @@ BEGIN
       raw_app_meta_data, raw_user_meta_data, created_at, updated_at,
       confirmation_token, recovery_token, is_sso_user
     )
+    -- Token harus NULL, bukan '' (GoTrue memperlakukan string kosong sebagai token valid).
     SELECT
       t.id,
       'authenticated',
@@ -64,8 +109,8 @@ BEGIN
       jsonb_build_object('full_name', t.full_name, 'registration_method', 'independent'),
       now(),
       now(),
-      '',
-      '',
+      NULL,
+      NULL,
       false
     FROM to_insert t
     RETURNING id
@@ -99,6 +144,64 @@ BEGIN
   )
   SELECT array_agg(id) INTO v_new_ids FROM upserted_profiles;
 
+  -- Standarkan password SEMUA test user ke hash bcrypt cost-10 terbaru,
+  -- termasuk akun buatan versi lama (hash cost-6 pernah ditolak GoTrue).
+  UPDATE auth.users u
+  SET encrypted_password = v_pw_hash, updated_at = now()
+  WHERE lower(btrim(u.email)) COLLATE "C" LIKE 'test-user-%@jejakku.id'
+    AND (substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@')) IS NOT NULL
+    AND u.encrypted_password IS DISTINCT FROM v_pw_hash;
+
+  -- GoTrue modern menyimpan email kanonis di auth.emails; tanpa baris ini,
+  -- lookup login "email not found" -> "Invalid login credentials" (terlihat seperti
+  -- salah password). Backfill untuk SEMUA test user, termasuk buatan versi lama.
+  IF to_regclass('auth.emails') IS NOT NULL AND EXISTS (
+    SELECT 1 FROM information_schema.columns
+    WHERE table_schema = 'auth' AND table_name = 'emails' AND column_name = 'user_id'
+  ) THEN
+    INSERT INTO auth.emails (id, email, user_id, email_confirmed_at, created_at, updated_at)
+    SELECT
+      gen_random_uuid(),
+      lower(btrim(u.email)),
+      u.id,
+      coalesce(u.email_confirmed_at, now()),
+      now(),
+      now()
+    FROM auth.users u
+    WHERE lower(btrim(u.email)) COLLATE "C" LIKE 'test-user-%@jejakku.id'
+      AND (substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@')) IS NOT NULL
+      AND NOT EXISTS (
+        SELECT 1 FROM auth.emails e WHERE lower(e.email) = lower(btrim(u.email))
+      );
+  END IF;
+
+  -- Pastikan auth.identities ada untuk SEMUA test user (termasuk yang dibuat versi
+  -- lama tanpa identity); ON CONFLICT menjaga agar tidak duplikat.
+  IF to_regclass('auth.identities') IS NOT NULL AND EXISTS (
+    SELECT 1 FROM information_schema.columns
+    WHERE table_schema = 'auth' AND table_name = 'identities' AND column_name = 'provider_id'
+  ) THEN
+    INSERT INTO auth.identities (
+      id, provider_id, user_id, identity_data, provider,
+      last_sign_in_at, created_at, updated_at
+    )
+    SELECT
+      gen_random_uuid(),
+      u.id::text,
+      u.id,
+      jsonb_build_object('sub', u.id::text, 'email', u.email, 'email_verified', true),
+      'email',
+      NULL,
+      now(),
+      now()
+    FROM auth.users u
+    WHERE lower(btrim(u.email)) COLLATE "C" LIKE 'test-user-%@jejakku.id'
+      AND (substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@')) IS NOT NULL
+      AND NOT EXISTS (
+        SELECT 1 FROM auth.identities i WHERE i.user_id = u.id AND i.provider = 'email'
+      );
+  END IF;
+
   v_created := COALESCE(array_length(v_new_ids, 1), 0);
   v_skipped := p_total_users - v_created;
 
@@ -106,16 +209,21 @@ BEGIN
     'success', true,
     'requested', p_total_users,
     'created', v_created,
-    'skipped', v_skipped
+    'skipped', v_skipped,
+    'from_seq', v_start,
+    'to_seq', v_end
   );
 END;
 $$;
 
-CREATE OR REPLACE FUNCTION public.test_destroy_users()
+-- Hapus per batch (default 1.000 user/panggilan) agar tiap statement cepat dan
+-- tidak menabrak statement_timeout. Panggil berulang sampai remaining = 0.
+CREATE OR REPLACE FUNCTION public.test_destroy_users(p_limit integer DEFAULT 1000)
 RETURNS jsonb
 LANGUAGE plpgsql
 SECURITY DEFINER
 SET search_path = pg_catalog
+SET statement_timeout = '10min'
 AS $$
 DECLARE
   v_actor uuid := auth.uid();
@@ -124,6 +232,9 @@ DECLARE
   v_pet_ids uuid[];
   v_deleted_users integer := 0;
   v_deleted_attempts integer := 0;
+  v_rows integer := 0;
+  v_remaining bigint := 0;
+  v_limit integer := LEAST(GREATEST(coalesce(p_limit, 1000), 1), 5000);
 BEGIN
   IF v_actor IS NULL THEN
     RAISE EXCEPTION 'Silakan login terlebih dahulu.' USING ERRCODE = '42501';
@@ -132,16 +243,34 @@ BEGIN
     RAISE EXCEPTION 'Hanya super admin yang dapat menjalankan fungsi performance test.' USING ERRCODE = '42501';
   END IF;
 
-  SELECT array_agg(u.id)
-  INTO v_user_ids
+  -- Cegah dua pemanggilan bersamaan.
+  PERFORM pg_advisory_xact_lock(hashtext('perf-test-destroy-users'), 0);
+
+  -- Sisa dihitung sekali di awal (index-assisted); setelah hapus dihitung
+  -- aritmetis sehingga hemat satu scan penuh auth.users per panggilan.
+  SELECT count(*) INTO v_remaining
   FROM auth.users u
-  WHERE lower(u.email) ~ '^test-user-[0-9]+@jejakku\.id$';
+  WHERE lower(btrim(u.email)) COLLATE "C" LIKE 'test-user-%@jejakku.id'
+    AND (substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@')) IS NOT NULL;
+
+  -- Ambil hanya p_limit user terkecil per batch (urut running number).
+  SELECT array_agg(s.id)
+  INTO v_user_ids
+  FROM (
+    SELECT u.id
+    FROM auth.users u
+    WHERE lower(btrim(u.email)) COLLATE "C" LIKE 'test-user-%@jejakku.id'
+      AND (substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@')) IS NOT NULL
+    ORDER BY (substring(lower(btrim(u.email)) from '^test-user-([0-9]+)@'))::int
+    LIMIT v_limit
+  ) s;
 
   IF v_user_ids IS NULL OR array_length(v_user_ids, 1) IS NULL THEN
     RETURN jsonb_build_object(
       'success', true,
       'deleted_users', 0,
-      'deleted_attempts', 0
+      'deleted_attempts', 0,
+      'remaining', v_remaining
     );
   END IF;
 
@@ -155,22 +284,23 @@ BEGIN
   FROM public.virtual_pets vp
   WHERE vp.user_id = ANY(v_user_ids);
 
-  -- 1. Hapus data gamifikasi (private sessions & public tables) sebelum exam_attempts
+  -- 1. Hapus data gamifikasi (private sessions & public tables) sebelum exam_attempts.
+  --    Hindari "OR ANY()" pada dua kolom berbeda: pecah dua DELETE agar tetap indeks-friendly.
   IF to_regclass('private.bossfight_sessions') IS NOT NULL THEN
-    DELETE FROM private.bossfight_sessions
-    WHERE user_id = ANY(v_user_ids) OR attempt_id = ANY(v_attempt_ids);
+    DELETE FROM private.bossfight_sessions WHERE user_id = ANY(v_user_ids);
+    DELETE FROM private.bossfight_sessions WHERE attempt_id = ANY(v_attempt_ids);
   END IF;
   IF to_regclass('private.mapadventure_sessions') IS NOT NULL THEN
-    DELETE FROM private.mapadventure_sessions
-    WHERE user_id = ANY(v_user_ids) OR attempt_id = ANY(v_attempt_ids);
+    DELETE FROM private.mapadventure_sessions WHERE user_id = ANY(v_user_ids);
+    DELETE FROM private.mapadventure_sessions WHERE attempt_id = ANY(v_attempt_ids);
   END IF;
   IF to_regclass('private.mapadventure_reads') IS NOT NULL THEN
     DELETE FROM private.mapadventure_reads
     WHERE user_id = ANY(v_user_ids);
   END IF;
   IF to_regclass('private.virtualpet_sessions') IS NOT NULL THEN
-    DELETE FROM private.virtualpet_sessions
-    WHERE user_id = ANY(v_user_ids) OR attempt_id = ANY(v_attempt_ids);
+    DELETE FROM private.virtualpet_sessions WHERE user_id = ANY(v_user_ids);
+    DELETE FROM private.virtualpet_sessions WHERE attempt_id = ANY(v_attempt_ids);
   END IF;
   IF to_regclass('private.virtualpet_decay') IS NOT NULL AND array_length(v_pet_ids, 1) > 0 THEN
     DELETE FROM private.virtualpet_decay
@@ -220,9 +350,11 @@ BEGIN
       DELETE FROM public.exam_attempt_subjects WHERE attempt_id = ANY(v_attempt_ids);
     END IF;
   END IF;
-  DELETE FROM public.exam_attempts
-  WHERE id = ANY(v_attempt_ids) OR user_id = ANY(v_user_ids);
+  DELETE FROM public.exam_attempts WHERE id = ANY(v_attempt_ids);
   GET DIAGNOSTICS v_deleted_attempts = ROW_COUNT;
+  DELETE FROM public.exam_attempts WHERE user_id = ANY(v_user_ids);
+  GET DIAGNOSTICS v_rows = ROW_COUNT;
+  v_deleted_attempts := v_deleted_attempts + v_rows;
 
   -- 3. Hapus user_settings & competency
   IF to_regclass('public.user_settings') IS NOT NULL THEN
@@ -235,23 +367,37 @@ BEGIN
     DELETE FROM public.user_competency WHERE user_id = ANY(v_user_ids);
   END IF;
 
-  -- 4. Hapus profil & akun auth.users
+  -- 4. Hapus profil & akun auth.users (identities/emails dibersihkan eksplisit
+  --    agar aman meski cascade FK tidak tersedia di beberapa versi GoTrue)
+  IF to_regclass('auth.identities') IS NOT NULL THEN
+    DELETE FROM auth.identities WHERE user_id = ANY(v_user_ids);
+  END IF;
+  IF to_regclass('auth.emails') IS NOT NULL AND EXISTS (
+    SELECT 1 FROM information_schema.columns
+    WHERE table_schema = 'auth' AND table_name = 'emails' AND column_name = 'user_id'
+  ) THEN
+    DELETE FROM auth.emails WHERE user_id = ANY(v_user_ids);
+  END IF;
   DELETE FROM public.profiles WHERE id = ANY(v_user_ids);
   DELETE FROM auth.users WHERE id = ANY(v_user_ids);
   GET DIAGNOSTICS v_deleted_users = ROW_COUNT;
 
+  v_remaining := greatest(0, v_remaining - v_deleted_users);
+
   RETURN jsonb_build_object(
     'success', true,
     'deleted_users', v_deleted_users,
-    'deleted_attempts', v_deleted_attempts
+    'deleted_attempts', v_deleted_attempts,
+    'remaining', v_remaining
   );
 END;
 $$;
 
 REVOKE ALL ON FUNCTION public.test_create_users(integer) FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.test_create_users(integer) TO authenticated;
-REVOKE ALL ON FUNCTION public.test_destroy_users() FROM PUBLIC, anon;
-GRANT EXECUTE ON FUNCTION public.test_destroy_users() TO authenticated;
+DROP FUNCTION IF EXISTS public.test_destroy_users();
+REVOKE ALL ON FUNCTION public.test_destroy_users(integer) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION public.test_destroy_users(integer) TO authenticated;
 
 NOTIFY pgrst, 'reload schema';
 
