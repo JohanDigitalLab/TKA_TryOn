@@ -39,9 +39,10 @@ test('aksi lama dipertahankan dan aksi baru tidak melewati backend atau permissi
   assert.doesNotMatch(source, /\.delete\(/);
 });
 
-test('filter catalog tidak berasal dari halaman aktif dan halaman usang dibatasi ulang', () => {
-  assert.match(source, /catalog.map\(\(q\) => q.subject_name\)/);
-  assert.match(source, /\.order\("id"\)\.range\(from, from \+ 499\)/);
+test('filter catalog memakai RPC DISTINCT (bukan paginasi offset) dan halaman usang dibatasi ulang', () => {
+  assert.match(source, /supabase\s*\n?\s*\.rpc\("get_question_filter_options"\)/);
+  assert.match(source, /subjects:\s*catalog\.subjects/);
+  assert.doesNotMatch(source, /\.range\(from, from \+ 499\)/);
   assert.match(source, /if \(page > lastPage\) \{\s+setPage\(lastPage\)/);
   assert.match(source, /setSearch\(event.target.value\); setPage\(0\)/);
 });
