@@ -77,7 +77,7 @@ Tanpa parameter; permission bank_soal.view. Output array empat objek: grade, sub
 
 ### [a02_classify](migration-stage-5-addendum-foundation.sql:195)
 
-Input: p_version_id UUID, p_expected_revision integer, p_taxonomy_id UUID, p_topic_id UUID, p_node_ids array UUID unik. Permission bank_soal.edit. Versi harus DRAFT/NEEDS_REVISION dan belum dipakai attempt/tugas. Taksonomi aktif harus cocok grade/mapel soal; node/topik aktif pada versi yang sama. Sertakan seluruh parent dalam node_ids atau topik. Wajib indikator dan tingkat kognitif; matematika juga domain/subdomain/kompetensi, membaca juga kompetensi/subkompetensi/jenis teks.
+Input: p_version_id UUID, p_expected_revision integer, p_taxonomy_id UUID, p_topic_id UUID, p_node_ids array UUID unik. Permission bank_soal.edit. Versi harus DRAFT/REVISION_NEEDED dan belum dipakai attempt/tugas. Taksonomi aktif harus cocok grade/mapel soal; node/topik aktif pada versi yang sama. Sertakan seluruh parent dalam node_ids atau topik. Wajib indikator dan tingkat kognitif; matematika juga domain/subdomain/kompetensi, membaca juga kompetensi/subkompetensi/jenis teks.
 
 Output: version_id, revision (token baru), classification (snapshot). Snapshot memuat provenance version_snapshot, taxonomy, source, topic, nodes, question_type, difficulty, source_reference, usage_rights. Snapshot menyimpan makna saat klasifikasi, tidak mengikuti label master terkini secara retroaktif.
 
@@ -97,9 +97,9 @@ Input p_version_id, p_expected_status, p_expected_classification_revision, p_act
 
 | Aksi | Permission | Transisi |
 |---|---|---|
-| submit | bank_soal.edit | DRAFT/NEEDS_REVISION → PENDING_REVIEW; metadata lengkap |
+| submit | bank_soal.edit | DRAFT/REVISION_NEEDED → PENDING_REVIEW; metadata lengkap |
 | approve | bank_soal.review | PENDING_REVIEW → APPROVED; reviewer bukan pembuat/pengirim versi |
-| request_revision | bank_soal.review | PENDING_REVIEW → NEEDS_REVISION; larangan self-review tetap berlaku |
+| request_revision | bank_soal.review | PENDING_REVIEW → REVISION_NEEDED; larangan self-review tetap berlaku |
 | publish | bank_soal.publish | APPROVED → PUBLISHED/current; wajib approval independen versi persis setelah submit terbaru |
 | archive | bank_soal.moderate | status soal → ARCHIVED; tidak menghapus versi/payload histori |
 

@@ -1397,7 +1397,7 @@ export default function ImportCenterPage() {
                     </div>
                   ))}
                 </div>
-                <p className="rounded-lg bg-amber-50 p-3">Kandidat → PENDING_REVIEW; rekonstruksi → NEEDS_REVISION. Semua versi tidak aktif. Hak penggunaan belum diverifikasi; tidak otomatis dianggap ORISINAL.</p>
+                <p className="rounded-lg bg-amber-50 p-3">Kandidat → PENDING_REVIEW; rekonstruksi → REVISION_NEEDED. Semua versi tidak aktif. Hak penggunaan belum diverifikasi; tidak otomatis dianggap ORISINAL.</p>
                 <details>
                   <summary>Pratinjau seluruh soal dan metadata sumber</summary>
                   <div className="max-h-96 space-y-2 overflow-auto">

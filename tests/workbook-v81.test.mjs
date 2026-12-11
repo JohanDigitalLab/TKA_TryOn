@@ -77,7 +77,11 @@ test("migrasi memperluas entrypoint lama, status aman dan private ACL", () => {
   assert.match(sql, /public\.save_question_import_batch\(jsonb\)/);
   assert.match(sql, /REVOKE ALL ON FUNCTION private\.save_v81_import_batch\(jsonb\) FROM PUBLIC,anon,authenticated/);
   assert.match(sql, /pg_advisory_xact_lock/); assert.match(sql, /FOR UPDATE/);
+  // Draft historis stage-8 memakai ejaan lama; migration-rename-needs-revision.sql
+  // mendefinisikan ulang fungsi ini dengan ejaan baku REVISION_NEEDED.
   assert.match(sql, /'NEEDS_REVISION' ELSE 'PENDING_REVIEW'/);
+  const renamed = fs.readFileSync(new URL("../docs/database/migration-rename-needs-revision.sql", import.meta.url), "utf8");
+  assert.match(renamed, /'REVISION_NEEDED' ELSE 'PENDING_REVIEW'/);
   assert.match(sql, /Hak penggunaan belum diverifikasi/);
   assert.match(sql, /rekonstruksi wajib direvisi/);
 });

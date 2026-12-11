@@ -119,7 +119,7 @@ function statusStyle(status) {
   if (value === "DRAFT") return "bg-amber-100 text-amber-700";
   if (value === "REVIEW" || value === "PENDING_REVIEW")
     return "bg-blue-100 text-blue-700";
-  if (value === "REJECTED" || value === "NEEDS_REVISION")
+  if (value === "REJECTED" || value === "REVISION_NEEDED")
     return "bg-red-100 text-red-700";
 
   return "bg-slate-100 text-slate-600";
@@ -1310,7 +1310,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
               <option value="PENDING_REVIEW">Menunggu Telaah</option>
               <option value="APPROVED">Disetujui</option>
               <option value="PUBLISHED">Terbit</option>
-              <option value="NEEDS_REVISION">Perlu Revisi</option>
+              <option value="REVISION_NEEDED">Perlu Revisi</option>
               <option value="ARCHIVED">Arsip</option>
             </select>
           </div>
@@ -1810,7 +1810,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
               </label>
               <div className="mt-3 flex flex-wrap gap-3">
                 {[
-                  ["REVIEW", "Simpan telaah", PERMISSIONS.review, ["DRAFT", "PENDING_REVIEW", "NEEDS_REVISION"]],
+                  ["REVIEW", "Simpan telaah", PERMISSIONS.review, ["DRAFT", "PENDING_REVIEW", "REVISION_NEEDED"]],
                   ["REQUEST_REVISION", "Minta revisi", PERMISSIONS.moderate, ["DRAFT", "PENDING_REVIEW"]],
                   ["APPROVE", "Setujui versi", PERMISSIONS.moderate, ["DRAFT", "PENDING_REVIEW"]],
                   ["PUBLISH", "Terbitkan soal", PERMISSIONS.publish, ["APPROVED"]],
