@@ -28,12 +28,51 @@ export async function onAppActiveChange(callback) {
   }
 }
 
-/** Tombol Back perangkat (native). */
+/** Tombol Back perangkat (native). Handler terakhir yang didaftarkan dipanggil lebih dulu. */
+const backHandlers = [];
+let backListener = null;
+
+async function ensureBackListener() {
+  if (backListener) return;
+  backListener = Promise.resolve(null);
+  try {
+    const { App } = await import("@capacitor/app");
+    backListener = App.addListener("backButton", () => {
+      const top = backHandlers[backHandlers.length - 1];
+      if (top) top();
+      else App.exitApp();
+    });
+    await backListener;
+  } catch {
+    backListener = null;
+  }
+}
+
 export async function onBackButton(callback) {
+  if (!isNative()) return () => {};
+  backHandlers.push(callback);
+  await ensureBackListener();
+  return () => {
+    const i = backHandlers.lastIndexOf(callback);
+    if (i >= 0) backHandlers.splice(i, 1);
+  };
+}
+
+/** Keluar dari aplikasi (native). */
+export async function exitApp() {
+  if (!isNative()) return;
+  try {
+    const { App } = await import("@capacitor/app");
+    await App.exitApp();
+  } catch {}
+}
+
+/** Deep link yang masuk saat app berjalan (native). */
+export async function onDeepLink(callback) {
   if (!isNative()) return () => {};
   try {
     const { App } = await import("@capacitor/app");
-    const handle = await App.addListener("backButton", () => callback());
+    const handle = await App.addListener("appUrlOpen", ({ url }) => callback(url));
     return () => handle.remove();
   } catch {
     return () => {};

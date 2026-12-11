@@ -5,9 +5,11 @@
   "server": {
     "url": "https://tka.temansiswa.com/m",
     "androidScheme": "https",
-    "cleartext": false
+    "cleartext": false,
+    "allowNavigation": ["tka.temansiswa.com"]
   },
   "android": {
-    "allowMixedContent": false
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
   }
 }
