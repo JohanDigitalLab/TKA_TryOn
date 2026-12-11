@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import * as XLSX from "xlsx";
 import {
+  formatExportStatus,
   normalizeEducationLevel,
   normalizeQuestionStatus,
   resolveActiveSubject,
@@ -45,9 +46,27 @@ const MOCK_SUBJECTS = [
 test("normalizeEducationLevel and normalizeQuestionStatus", () => {
   assert.equal(normalizeEducationLevel("SD"), "sd");
   assert.equal(normalizeEducationLevel("SMP/MTs Kelas 9"), "smp");
-  assert.equal(normalizeQuestionStatus("NEED_REVIEW"), "PENDING_REVIEW");
+  // PENDING_REVIEW tidak berubah makna; NEED_REVIEW/NEEDS_REVISION dibakukan.
+  assert.equal(normalizeQuestionStatus("PENDING_REVIEW"), "PENDING_REVIEW");
+  assert.equal(normalizeQuestionStatus("NEED_REVIEW"), "REVISION_NEEDED");
+  assert.equal(normalizeQuestionStatus("NEEDS_REVIEW"), "REVISION_NEEDED");
+  assert.equal(normalizeQuestionStatus("NEEDS_REVISION"), "REVISION_NEEDED");
+  assert.equal(normalizeQuestionStatus("REVISION_NEEDED"), "REVISION_NEEDED");
   assert.equal(normalizeQuestionStatus("DRAFT"), "DRAFT");
   assert.equal(normalizeQuestionStatus("PUBLISHED"), "PUBLISHED");
+});
+
+test("formatExportStatus menulis status database apa adanya (round-trip aman)", () => {
+  assert.equal(formatExportStatus("DRAFT"), "DRAFT");
+  assert.equal(formatExportStatus("PENDING_REVIEW"), "PENDING_REVIEW");
+  assert.equal(formatExportStatus("REVISION_NEEDED"), "REVISION_NEEDED");
+  assert.equal(formatExportStatus("APPROVED"), "APPROVED");
+  assert.equal(formatExportStatus("PUBLISHED"), "PUBLISHED");
+  // Status tak tersimpan di questions (mis. SUPERSEDED/ARCHIVED) turun ke DRAFT.
+  assert.equal(formatExportStatus("SUPERSEDED"), "DRAFT");
+  assert.equal(formatExportStatus(undefined), "DRAFT");
+  // Alias lama dibakukan sebelum ditulis ke sheet.
+  assert.equal(formatExportStatus("NEEDS_REVISION"), "REVISION_NEEDED");
 });
 
 test("resolveActiveSubject ignores inactive subjects", () => {
@@ -161,7 +180,7 @@ test("parseBankImportWorkbook skips Panduan and validates rows", () => {
   assert.equal(result.summary.total, 2);
   assert.equal(result.summary.valid, 2);
   assert.equal(result.rows[0].subject_code, "SD-BIND");
-  assert.equal(result.rows[0].question_status, "PENDING_REVIEW");
+  assert.equal(result.rows[0].question_status, "REVISION_NEEDED");
   assert.equal(result.rows[1].subject_code, "SMP-MAT");
   assert.equal(result.rows[1].category_items.length, 2);
 });

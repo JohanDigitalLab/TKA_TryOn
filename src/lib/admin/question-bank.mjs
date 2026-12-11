@@ -2,10 +2,10 @@ import { sanitizeLearningMaterial } from './learning-material.mjs';
 export const BANK_PAGE_SIZE = 25;
 
 export const FILTER_FIELDS = ['education_level_id', 'grade', 'subject_code', 'theme', 'topic', 'difficulty'];
-export const BANK_STATUSES = ['DRAFT', 'PENDING_REVIEW', 'NEEDS_REVISION', 'APPROVED', 'PUBLISHED'];
+export const BANK_STATUSES = ['DRAFT', 'PENDING_REVIEW', 'REVISION_NEEDED', 'APPROVED', 'PUBLISHED'];
 // Filter-only controls must not be rendered by the review metadata cascade.
 export const BANK_TYPES = ['PG_TUNGGAL', 'PGK_MA', 'PGK_KATEGORI'];
-export const BANK_STATUS_LABELS = {DRAFT:'Draf', PENDING_REVIEW:'Menunggu Review', NEEDS_REVISION:'Perlu Revisi', APPROVED:'Disetujui', PUBLISHED:'Diterbitkan'};
+export const BANK_STATUS_LABELS = {DRAFT:'Draf', PENDING_REVIEW:'Menunggu Review', REVISION_NEEDED:'Perlu Revisi', APPROVED:'Disetujui', PUBLISHED:'Diterbitkan'};
 export function normalizeBankSearch(input) {
   const source = input.filters ?? {};
   if (!source || typeof source !== 'object' || Array.isArray(source)) throw new Error('Filter tidak valid.');

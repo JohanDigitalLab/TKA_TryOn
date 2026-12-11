@@ -43,8 +43,8 @@ Kelima dimensi teks element/material/sub_material/competency/indicator serta cog
 
 Nama, tipe, nullability, default, constraint, serta signature lengkap tersedia pada lampiran katalog di bawah; bukan asumsi dari migration source.
 
-- [questions](ADDENDUM_02_AUDIT.md:1): kode soal unik; grade 1–12; subject_name wajib tetapi subject_code bukan FK ke subjects. Status: DRAFT, PENDING_REVIEW, NEEDS_REVISION, APPROVED, PUBLISHED, ARCHIVED. Sumber: AI/GURU/MITRA/IMPORT. Struktur SOAL_TUNGGAL/SOAL_GRUP; tipe PG_TUNGGAL/PGK_MA/PGK_KATEGORI; kategori mapel WAJIB/PILIHAN.
-- [question_versions](ADDENDUM_02_AUDIT.md:1): nomor versi positif unik per soal; indeks unik parsial menjamin **maksimal satu** current, bukan minimal satu. Status DRAFT/PENDING_REVIEW/NEEDS_REVISION/APPROVED/PUBLISHED/SUPERSEDED. Pertahankan ID versi sebagai snapshot attempt. Jangan mengganti versi yang sudah digunakan attempt.
+- [questions](ADDENDUM_02_AUDIT.md:1): kode soal unik; grade 1–12; subject_name wajib tetapi subject_code bukan FK ke subjects. Status: DRAFT, PENDING_REVIEW, REVISION_NEEDED, APPROVED, PUBLISHED, ARCHIVED. Sumber: AI/GURU/MITRA/IMPORT. Struktur SOAL_TUNGGAL/SOAL_GRUP; tipe PG_TUNGGAL/PGK_MA/PGK_KATEGORI; kategori mapel WAJIB/PILIHAN.
+- [question_versions](ADDENDUM_02_AUDIT.md:1): nomor versi positif unik per soal; indeks unik parsial menjamin **maksimal satu** current, bukan minimal satu. Status DRAFT/PENDING_REVIEW/REVISION_NEEDED/APPROVED/PUBLISHED/SUPERSEDED. Pertahankan ID versi sebagai snapshot attempt. Jangan mengganti versi yang sudah digunakan attempt.
 - [question_reviews](ADDENDUM_02_AUDIT.md:1): reviewer wajib, timestamp wajib, aksi SUBMIT/APPROVE/REQUEST_REVISION/REJECT/COMMENT; FK komposit memastikan review menunjuk versi milik soal yang sama. Atribusi akun/timestamp merupakan jejak audit, **bukan bukti kriptografis bahwa manusia benar-benar menelaah**.
 - Tidak ada public RPC review/publish soal di 29 fungsi public yang terambil. Policy soal/versi yang terlihat hanya SELECT untuk izin bank_soal.view; tidak ada policy review. Kode izin bank_soal.review/moderate/publish tersedia, tetapi keberadaan kode izin bukan implementasi workflow.
 
@@ -560,7 +560,7 @@ Constraint:
 - [question_versions_question_id_version_number_key](ADDENDUM_02_AUDIT.md:1): [UNIQUE (question_id, version_number)](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
 - [question_versions_stimulus_id_fkey](ADDENDUM_02_AUDIT.md:1): [FOREIGN KEY (stimulus_id) REFERENCES question_stimuli(id) ON DELETE RESTRICT](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
 - [question_versions_version_number_check](ADDENDUM_02_AUDIT.md:1): [CHECK (version_number > 0)](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
-- [question_versions_version_status_check](ADDENDUM_02_AUDIT.md:1): [CHECK (version_status = ANY (ARRAY['DRAFT'::text, 'PENDING_REVIEW'::text, 'NEEDS_REVISION'::text, 'APPROVED'::text, 'PUBLISHED'::text, 'SUPERSEDED'::text]))](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
+- [question_versions_version_status_check](ADDENDUM_02_AUDIT.md:1): [CHECK (version_status = ANY (ARRAY['DRAFT'::text, 'PENDING_REVIEW'::text, 'REVISION_NEEDED'::text, 'APPROVED'::text, 'PUBLISHED'::text, 'SUPERSEDED'::text]))](ADDENDUM_02_AUDIT.md:1); tervalidasi true. Ejaan baku REVISION_NEEDED dipasang ulang oleh [migration-rename-needs-revision.sql](migration-rename-needs-revision.sql:1) (sebelumnya NEEDS_REVISION).
 
 #### [questions](ADDENDUM_02_AUDIT.md:1)
 
@@ -604,7 +604,7 @@ Constraint:
 - [questions_import_batch_id_fkey](ADDENDUM_02_AUDIT.md:1): [FOREIGN KEY (import_batch_id) REFERENCES question_import_batches(id)](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
 - [questions_pkey](ADDENDUM_02_AUDIT.md:1): [PRIMARY KEY (id)](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
 - [questions_question_code_key](ADDENDUM_02_AUDIT.md:1): [UNIQUE (question_code)](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
-- [questions_question_status_check](ADDENDUM_02_AUDIT.md:1): [CHECK (question_status = ANY (ARRAY['DRAFT'::text, 'PENDING_REVIEW'::text, 'NEEDS_REVISION'::text, 'APPROVED'::text, 'PUBLISHED'::text, 'ARCHIVED'::text]))](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
+- [questions_question_status_check](ADDENDUM_02_AUDIT.md:1): [CHECK (question_status = ANY (ARRAY['DRAFT'::text, 'PENDING_REVIEW'::text, 'REVISION_NEEDED'::text, 'APPROVED'::text, 'PUBLISHED'::text, 'ARCHIVED'::text]))](ADDENDUM_02_AUDIT.md:1); tervalidasi true. Ejaan baku REVISION_NEEDED dipasang ulang oleh [migration-rename-needs-revision.sql](migration-rename-needs-revision.sql:1) (sebelumnya NEEDS_REVISION).
 - [questions_question_structure_check](ADDENDUM_02_AUDIT.md:1): [CHECK (question_structure = ANY (ARRAY['SOAL_TUNGGAL'::text, 'SOAL_GRUP'::text]))](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
 - [questions_question_type_check](ADDENDUM_02_AUDIT.md:1): [CHECK (question_type = ANY (ARRAY['PG_TUNGGAL'::text, 'PGK_MA'::text, 'PGK_KATEGORI'::text]))](ADDENDUM_02_AUDIT.md:1); tervalidasi true.
 - [questions_source_type_check](ADDENDUM_02_AUDIT.md:1): [CHECK (source_type = ANY (ARRAY['AI'::text, 'GURU'::text, 'MITRA'::text, 'IMPORT'::text]))](ADDENDUM_02_AUDIT.md:1); tervalidasi true.

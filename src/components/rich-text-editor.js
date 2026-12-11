@@ -91,6 +91,12 @@ export default function RichTextEditor({ id: suppliedId, value = "", onChange, o
 
   useLayoutEffect(() => {
     if (!editor.current) return;
+    // Nilai yang dikirim kembali parent setelah onChange adalah hasil serialisasi editor itu sendiri.
+    // Menormalkannya lagi TIDAK idempoten: teks tanpa tag di-escape ulang sehingga "a&nbsp;" menjadi
+    // "a&nbsp;" (dan "&" menjadi "&"). Dulu hal itu menulis ulang innerHTML pada setiap ketikan —
+    // spasi tampak "terkonversi" menjadi &nbsp; dan caret melompat ke awal. Konversi normal kini hanya
+    // berjalan untuk nilai eksternal (saat loading/restore), tidak selama mengetik.
+    if (String(value ?? "") === lastHtml.current) return;
     const safe = materialContentHtml(value);
     if (safe !== lastHtml.current) {
       // External controlled replacement invalidates pending insertions into the old value.

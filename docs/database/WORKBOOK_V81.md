@@ -10,7 +10,7 @@
 - Batch produksi: `IMP-V81-3ed5141563da4fe1b8684a741bec646d`.
 - Tidak ada soal impor yang aktif/current atau masuk pool CBT.
 - 338 soal: `PENDING_REVIEW`.
-- 136 soal: `NEEDS_REVISION` karena status sumber `REKONSTRUKSI WAJIB — BELUM SIAP DIGUNAKAN`.
+- 136 soal: `REVISION_NEEDED` karena status sumber `REKONSTRUKSI WAJIB — BELUM SIAP DIGUNAKAN`.
 - Hak penggunaan tidak tersedia di workbook, sehingga disimpan sebagai belum diverifikasi dan tidak otomatis dianggap `ORISINAL`.
 - 200 soal lama yang ID-nya bertabrakan diarsipkan dengan kode `LEGACY-V81-<uuid>-<kode-lama>`; UUID internal, versi, snapshot dan jawaban siswa dipertahankan.
 
@@ -28,7 +28,7 @@ Idempotensi:
 Audit pascapenerapan:
 
 - Batch v8.1 `COMPLETED`, `imported_rows=474`, `question_rows=474`.
-- Status database: 338 `PENDING_REVIEW`, 136 `NEEDS_REVISION`.
+- Status database: 338 `PENDING_REVIEW`, 136 `REVISION_NEEDED`.
 - Semua versi baru `is_current=false`.
 - Riwayat tidak berubah: 500 `exam_attempt_questions`, 86 `exam_attempt_answers`.
 - Migrasi tahap 7 operator dan tahap 8 workbook diterapkan oleh runner terverifikasi.

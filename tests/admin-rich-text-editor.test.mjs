@@ -292,6 +292,45 @@ test('mounted rich-text editor handlers (React + jsdom, no live services)', asyn
       assert.match(document.querySelector('[role=alert]').textContent, /tidak tersedia/);
     } finally { await f.unmount(); }
   });
+  await t.test('typing keeps DOM and caret intact: no re-normalization of echoed values (regression: space -> &nbsp; + caret jump)', async () => {
+    const f = await fixture('');
+    // Ketik langsung di contentEditable lalu dispatch input, meniru perilaku browser.
+    async function type(html, offset) {
+      await act(async () => {
+        const box = f.textbox();
+        box.innerHTML = html;
+        const node = box.lastChild;
+        const range = document.createRange();
+        const target = node.firstChild || node;
+        range.setStart(target, Math.min(offset, target.length ?? 0));
+        range.collapse(true);
+        box.focus();
+        document.getSelection().removeAllRanges();
+        document.getSelection().addRange(range);
+        box.dispatchEvent(new window.Event('input', { bubbles: true }));
+      });
+    }
+    try {
+      await type('A & B', 5);
+      assert.equal(f.changes.at(-1), 'A &amp; B', 'serialize meng-escape & tepat sekali');
+      assert.equal(f.textbox().textContent, 'A & B', 'DOM tidak ditulis ulang saat mengetik');
+      await type('A & C', 5);
+      assert.equal(f.changes.at(-1), 'A &amp; C');
+      assert.doesNotMatch(f.changes.at(-1), /&amp;amp;/, 'tidak ada double-escape menumpuk');
+      assert.equal(document.getSelection().anchorOffset, 5, 'caret tidak melompat ke awal');
+      // Spasi ganda / nbsp hasil browser tetap utuh dan tidak memicu penulisan ulang.
+      await type('A\u00a0 B', 4);
+      assert.equal(f.textbox().textContent, 'A\u00a0 B');
+      assert.equal(document.getSelection().anchorOffset, 4);
+      // Konversi tetap berjalan untuk nilai EKSTERNAL (loading/restore).
+      await f.replace('x&nbsp;y');
+      assert.equal(f.textbox().textContent, 'x&nbsp;y', 'plain text literal di-escape saat dimuat');
+      await f.replace('<p>a&nbsp;b</p>');
+      assert.equal(f.textbox().innerHTML, '<p>a&nbsp;b</p>', 'entity kontrak dipertahankan');
+      await f.replace('<span data-math="x^{2}" data-display="inline"></span>');
+      assert.ok(f.textbox().querySelector('.msupsub'), 'rumus tetap di-hydrate saat dimuat');
+    } finally { await f.unmount(); }
+  });
   await t.test('formula insert/edit, canonical controlled rerender/reload, legacy source, Escape priority and unsafe preview', async () => {
     const f = await fixture();
     const input = async value => act(async () => {

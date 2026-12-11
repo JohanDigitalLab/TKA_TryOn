@@ -45,12 +45,18 @@ export function normalizeQuestionType(value) {
   return raw;
 }
 
+// Nilai status yang sah untuk kolom questions.question_status (ejaan baku hasil
+// migration-rename-needs-revision.sql).
+export const IMPORTABLE_STATUSES = ["DRAFT", "PENDING_REVIEW", "REVISION_NEEDED", "APPROVED", "PUBLISHED"];
+
 export function normalizeQuestionStatus(value) {
   const raw = upper(value);
-  if (raw === "NEED_REVIEW" || raw === "NEEDS_REVIEW" || raw === "PENDING_REVIEW") {
-    return "PENDING_REVIEW";
+  // PENDING_REVIEW tetap berarti "menunggu review".
+  if (raw === "PENDING_REVIEW") return "PENDING_REVIEW";
+  // Ejaan lama/alias yang dibakukan menjadi REVISION_NEEDED.
+  if (raw === "NEED_REVIEW" || raw === "NEEDS_REVIEW" || raw === "NEEDS_REVISION") {
+    return "REVISION_NEEDED";
   }
-  if (raw === "DRAFT" || raw === "PUBLISHED") return raw;
   return raw;
 }
 
@@ -252,8 +258,8 @@ export function parseBankImportWorkbook(workbook, activeSubjects = []) {
       if (!["PG_TUNGGAL", "PGK_MA", "PGK_KATEGORI"].includes(questionType)) {
         rowErrors.push(`Bentuk Soal "${raw["Bentuk Soal"]}" harus PG_TUNGGAL, PGK_MA, atau PGK_KATEGORI.`);
       }
-      if (!["DRAFT", "PENDING_REVIEW", "PUBLISHED"].includes(questionStatus)) {
-        rowErrors.push(`Status "${raw["Status"]}" harus DRAFT, NEED_REVIEW, atau PUBLISHED.`);
+      if (!IMPORTABLE_STATUSES.includes(questionStatus)) {
+        rowErrors.push(`Status "${raw["Status"]}" harus ${IMPORTABLE_STATUSES.join(", ")}.`);
       }
       if (!Number.isFinite(estimateMinutes) || estimateMinutes <= 0) {
         rowErrors.push("Estimasi Pengerjaan (Menit) harus berupa angka > 0.");
@@ -370,13 +376,12 @@ export function formatExportEducationLevel(levelId) {
   return raw || "";
 }
 
+// Ekspor memakai status database apa adanya agar round-trip ekspor -> impor tidak
+// mengubah makna status. Status tak dikenal (mis. SUPERSEDED/ARCHIVED) diturunkan
+// menjadi DRAFT agar tidak menulis nilai yang ditolak validator impor.
 export function formatExportStatus(status) {
-  const raw = upper(status);
-  if (raw === "PENDING_REVIEW" || raw === "NEEDS_REVISION" || raw === "NEED_REVIEW") {
-    return "NEED_REVIEW";
-  }
-  if (raw === "PUBLISHED" || raw === "APPROVED") return "PUBLISHED";
-  return "DRAFT";
+  const raw = normalizeQuestionStatus(status);
+  return IMPORTABLE_STATUSES.includes(raw) ? raw : "DRAFT";
 }
 
 export function mapQuestionToExportRow(question) {
