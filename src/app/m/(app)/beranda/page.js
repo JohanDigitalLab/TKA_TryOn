@@ -313,11 +313,24 @@ export default function MobileHome() {
   const resume = useMemo(() => pickActiveAttempt(data.attempts), [data.attempts]);
   const xp = Number(profile?.xp_score ?? 0);
   const logoIndex = useRandomIndex(LOGO_COUNT);
+  const [fallbackLogo, setFallbackLogo] = useState(null);
+  const [lastLoadedLogo, setLastLoadedLogo] = useState(0);
+  const activeLogo = fallbackLogo ?? logoIndex;
 
   return (
     <div className="space-y-4">
       <header className="flex items-center gap-3">
-      <Image src={logoSrc(logoIndex)} alt="TKA TryOut" width={LOGO_SIZE.width} height={LOGO_SIZE.height} className="h-auto w-[72px] shrink-0" />
+      <Image
+        src={logoSrc(activeLogo)}
+        alt="TKA TryOut"
+        width={LOGO_SIZE.width}
+        height={LOGO_SIZE.height}
+        className="h-auto w-[72px] shrink-0"
+        onLoad={() => setLastLoadedLogo(activeLogo)}
+        onError={() => {
+          if (activeLogo !== lastLoadedLogo) setFallbackLogo(lastLoadedLogo);
+        }}
+      />
       <div className="min-w-0">
         <p className="text-sm text-slate-500">{greeting},</p>
         <h1 className="flex flex-wrap items-center gap-2 text-xl font-extrabold">
