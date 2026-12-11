@@ -24,6 +24,7 @@ export const ADMIN_MENU = [
   { icon: "⚙", label: "Settings", href: "/admin/master/settings" },
   { icon: "♙", label: "Manajemen Admin", section: "MANAJEMEN" },
   { icon: "⚙", label: "Pengaturan" },
+  { icon: "⚡", label: "Stress Test", href: "/admin/stresstest" },
 ];
 
 export function getVisibleAdminMenu(isSuperAdmin) {

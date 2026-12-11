@@ -253,7 +253,7 @@ export default function QuestionsWorkspace({ questionId = null }) {
   const [page, setPage] = useState(0);
   const [pageSize, setPageSize] = useState(25);
   const [totalCount, setTotalCount] = useState(0);
-  const [catalog, setCatalog] = useState([]);
+  const [catalog, setCatalog] = useState({ levels: [], grades: [], subjects: [] });
   const [listReady, setListReady] = useState(false);
   const restoreScroll = useRef(null);
 
@@ -627,44 +627,43 @@ export default function QuestionsWorkspace({ questionId = null }) {
     return () => controller.abort();
   }, [loadQuestions]);
 
-  // Read the filter catalog independently of the active page, respecting RLS.
+  // Read the filter catalog via one DISTINCT RPC instead of paginating the whole
+  // table (O(N) rows + O(N^2/500) offset scans). SECURITY INVOKER keeps RLS.
   useEffect(() => {
     if (detailOnly || !authReady || !session || !can(PERMISSIONS.view)) return;
     const controller = new AbortController();
     async function loadCatalog() {
-      const rows = [];
-      for (let from = 0; ; from += 500) {
-        const { data, error: catalogError } = await supabase.from("questions")
-          .select("id,education_level_id,grade,subject_name")
-          .order("id").range(from, from + 499).abortSignal(controller.signal);
-        if (controller.signal.aborted) return;
-        if (catalogError) {
+      const { data, error: catalogError } = await supabase
+        .rpc("get_question_filter_options")
+        .abortSignal(controller.signal);
+      if (controller.signal.aborted) return;
+      if (catalogError) {
+        if (catalogError.code === "PGRST202" || catalogError.code === "42883") {
+          setError("RPC get_question_filter_options belum tersedia. Jalankan migration-question-filter-options.sql di Supabase SQL Editor.");
+        } else {
           setError("Pilihan filter belum berhasil dimuat. Muat ulang halaman untuk mencoba lagi.");
-          return;
         }
-        rows.push(...(data || []));
-        if (!data || data.length < 500) break;
+        return;
       }
-      setCatalog(rows);
+      setCatalog({
+        levels: Array.isArray(data?.levels) ? data.levels : [],
+        grades: Array.isArray(data?.grades) ? data.grades : [],
+        subjects: Array.isArray(data?.subjects) ? data.subjects : [],
+      });
     }
     loadCatalog();
     return () => controller.abort();
-  }, [detailOnly, authReady, session, can]);
+  }, [detailOnly, authReady, session, can, setError]);
 
   // =====================================================
   // FILTER DAN PENCARIAN
   // =====================================================
 
-  const filterOptions = useMemo(() => {
-    const unique = (values) =>
-      [...new Set(values.filter(Boolean))].sort();
-
-    return {
-      subjects: unique(catalog.map((q) => q.subject_name)),
-      levels: unique(catalog.map((q) => q.education_level_id)),
-      grades: unique(catalog.filter((q) => q.grade != null).map((q) => String(q.grade))),
-    };
-  }, [catalog]);
+  const filterOptions = useMemo(() => ({
+    subjects: catalog.subjects,
+    levels: catalog.levels,
+    grades: catalog.grades.map((grade) => String(grade)),
+  }), [catalog]);
 
   const visibleQuestions = useMemo(() => {
     const keyword = search.trim().toLowerCase();
