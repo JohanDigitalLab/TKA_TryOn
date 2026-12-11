@@ -266,7 +266,18 @@ export default function MobileHome() {
 
   useEffect(() => {
     let active = true;
+    let retryTimer = null;
+    let needsRetry = false;
+
+    function scheduleRetry() {
+      clearTimeout(retryTimer);
+      retryTimer = setTimeout(() => {
+        if (active && !document.hidden) void load();
+      }, 30_000);
+    }
+
     async function load() {
+      clearTimeout(retryTimer);
       void reload();
       const managed = profile?.is_managed === true;
       const calls = [
@@ -281,6 +292,8 @@ export default function MobileHome() {
       if (!active) return;
       const value = (settled) => (settled.status === "fulfilled" && !settled.value.error ? settled.value.data : null);
       const failed = [active_, weak, history].some((settled) => settled.status === "rejected" || settled.value?.error);
+      const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+      needsRetry = failed || offline;
       setData({
         loading: false,
         error: failed ? "Sebagian data belum berhasil dimuat. Tarik ulang dengan membuka kembali halaman ini." : "",
@@ -291,15 +304,28 @@ export default function MobileHome() {
         now: Date.now(),
         tryouts: Array.isArray(value(tryouts)?.rows) ? value(tryouts).rows : [],
       });
+      if (needsRetry) scheduleRetry();
     }
     void load();
     const refresh = () => {
       if (!document.hidden) void load();
     };
+    const onOffline = () => {
+      needsRetry = true;
+      scheduleRetry();
+    };
+    const onOnline = () => {
+      if (needsRetry && !document.hidden) void load();
+    };
     document.addEventListener("visibilitychange", refresh);
+    window.addEventListener("offline", onOffline);
+    window.addEventListener("online", onOnline);
     return () => {
       active = false;
+      clearTimeout(retryTimer);
       document.removeEventListener("visibilitychange", refresh);
+      window.removeEventListener("offline", onOffline);
+      window.removeEventListener("online", onOnline);
     };
   }, [profile?.is_managed, reload]);
 
